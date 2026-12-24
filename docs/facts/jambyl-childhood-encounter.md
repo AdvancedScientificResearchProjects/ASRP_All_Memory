@@ -75,13 +75,14 @@ The author says the roughly 15-minute event divided his life into before and aft
 
 Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
 - **Say (EN):** Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
+- **Replaces:** `jambyl-childhood-encounter.object-description@2021-06-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.rational-explanation-search"></a>
@@ -91,13 +92,14 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 
 The author says that while writing he tried to find the most rational earthly origin of the object, promising the result in the next part.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
-- **Say (EN):** He says he looked for an earthly explanation first.
-- **Говорить (RU):** Он говорит, что сначала искал земное объяснение.
+- **Say (EN):** He says that while writing he also looked for the most rational earthly explanation.
+- **Говорить (RU):** Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение.
+- **Replaces:** `jambyl-childhood-encounter.rational-explanation-search@2021-06-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.setting"></a>

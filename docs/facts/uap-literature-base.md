@@ -154,8 +154,9 @@ The one published precedent of a laboratory test of an alleged UAP fragment that
 
 Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L38
 - **Say (EN):** Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Из внешних источников, на которые ссылается исследование UAP, 15 процитированы верно, 2 преувеличены, 8 переданы неверно.
+- **Replaces:** `uap-literature-base.verdict-totals@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

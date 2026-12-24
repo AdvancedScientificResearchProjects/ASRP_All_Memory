@@ -11,9 +11,10 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: documented): See the correction in the linked record.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Replaces:** `ref-jain-mills-2010-biofield.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-jain-mills-2010-biofield.reading"></a>
 <a id="ref-jain-mills-2010-biofield.reading"></a>

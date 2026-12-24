@@ -97,7 +97,7 @@
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
 
-- Утверждение (англ.): Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Открыто: Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован, данных пока нет. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Утверждение (англ.): Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Открыто: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет, порядок A/B/C зафиксирован. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 

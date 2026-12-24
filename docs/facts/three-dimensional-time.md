@@ -9,15 +9,16 @@ Around these facts: research context: [QTDSA oscillator-array concept](../../pag
 
 ### `three-dimensional-time.definition`
 
-3DT - Three-Dimensional Time: T+/T0/T- formalism, temporal backbone of the platform. An EXTERNAL publication (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work.
+3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the external paper is not a source for it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** Gunther Kletetschka
 - **Publisher:** World Scientific Pub Co Pte Ltd
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1142/S2424942425500045
 - **Say (EN):** Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
 - **Говорить (RU):** Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
+- **Replaces:** `three-dimensional-time.definition@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-three-dimensional-time.kletetschka-doi"></a>

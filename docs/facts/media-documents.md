@@ -90,15 +90,16 @@ Not for outside use (status: stated): Hub claim registry of media-documents: 46 
 
 ### `media-documents.k-corpus`
 
-Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
+Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw 1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/manifest.yaml#L4
-- **Say (EN):** Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё 1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано 94, вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw 1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1271 (ядро 237, сырьё 1034; статус записи proven 679, stated 492, open 100; основа own-text 744, study-text 527), источников 235 (опознано 94, вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.
+- **Replaces:** `media-documents.k-corpus@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-media-documents.k-corpus-2026-12-12"></a>
@@ -123,15 +124,16 @@ Not for outside use (status: stated): Knowledge corner media-documents (standard
 
 ### `media-documents.k-evidence`
 
-Not for outside use (status: stated): Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.
+Not for outside use (status: stated): Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text 152, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174, E1 65, по основе own-text 154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
+- **Say (EN):** Not for outside use (status: stated): Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text 152, study-text 85. In a content hub `proven` on own-text means only that the document says it.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы media-documents по уровню опоры: E0 997, E1 274; ядро 237 по уровню E0 174, E1 63, по основе own-text 152, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
+- **Replaces:** `media-documents.k-evidence@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-media-documents.k-evidence-2026-12-12"></a>

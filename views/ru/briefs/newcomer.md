@@ -120,7 +120,7 @@
 - DOI 10.55186/2413046X_2023_8_8_414. <sub>[pub-banchenko-market.doi](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.doi)</sub>
 - Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками. (с оговоркой) <sub>[pub-banchenko-market.full-text-located](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located)</sub>
 - По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем 38 рабочих дней. (с оговоркой) <sub>[pub-banchenko-market.grant-time-statistic](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic)</sub>
-- В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз. (с оговоркой) <sub>[pub-banchenko-market.induction-result-as-restated](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated)</sub>
+- В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания курса; у пятерых таких снов было от двух до шести. (с оговоркой) <sub>[pub-banchenko-market.induction-result-as-restated](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated)</sub>
 - Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г. (с оговоркой) <sub>[pub-banchenko-market.published-2023-08](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.published-2023-08)</sub>
 - Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня ВАК (категория К3), индексируемом в РИНЦ. (с оговоркой) <sub>[pub-banchenko-market.venue-status-2026-11-20](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20)</sub>
 - Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат. (с оговоркой) <sub>[pub-banchenko-market.what-it-is](../../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is)</sub>
@@ -436,7 +436,7 @@
 
 - Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект. (с оговоркой) <sub>[jambyl-childhood-encounter.aftermath](../../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.aftermath)</sub>
 - Он говорит, что тот вечер разделил его жизнь на до и после. (с оговоркой) <sub>[jambyl-childhood-encounter.life-divider](../../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.life-divider)</sub>
-- Он говорит, что сначала искал земное объяснение. (с оговоркой) <sub>[jambyl-childhood-encounter.rational-explanation-search](../../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.rational-explanation-search)</sub>
+- Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение. (с оговоркой) <sub>[jambyl-childhood-encounter.rational-explanation-search](../../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.rational-explanation-search)</sub>
 - Он описывает детскую встречу в Джамбуле одним летним вечером. (с оговоркой) <sub>[jambyl-childhood-encounter.setting](../../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.setting)</sub>
 
 </details>
@@ -488,7 +488,7 @@
 - Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution. (с оговоркой) <sub>[pub-lucid-dreaming-induction.licence-cc-by](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.licence-cc-by)</sub>
 - Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них случились сразу после курса. (с оговоркой) <sub>[pub-lucid-dreaming-induction.lucid-dream-counts-table2](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2)</sub>
 - Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют результаты субъективными. (с оговоркой) <sub>[pub-lucid-dreaming-induction.no-eeg-self-report](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report)</sub>
-- Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности. (с оговоркой) <sub>[pub-lucid-dreaming-induction.routine-components](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)</sub>
+- Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, дневник снов и проверки реальности несколько раз в день. (с оговоркой) <sub>[pub-lucid-dreaming-induction.routine-components](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)</sub>
 - Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца. (с оговоркой) <sub>[pub-lucid-dreaming-induction.sample-and-dropout](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout)</sub>
 - Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023. (с оговоркой) <sub>[pub-lucid-dreaming-induction.submit-accept-publish-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023)</sub>
 - Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию, не индексируемом в PubMed и DOAJ. (с оговоркой) <sub>[pub-lucid-dreaming-induction.venue-status-2026-11-20](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20)</sub>
@@ -583,7 +583,7 @@
 
 <details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (1)</summary>
 
-- Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69. (с оговоркой) <sub>[asrp-art.printed-mention-2024](../../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
+- Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI» №6/2024, стр. 66–69. (с оговоркой) <sub>[asrp-art.printed-mention-2024](../../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
 
 </details>
 
@@ -716,7 +716,7 @@
 - Дорохов говорит, что тема диссертации об осознанных снах была утверждена в его институте РАН после первоначального отказа — по его мнению, впервые в России (его слова, не проверено). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта. (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.academic-council](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.academic-council)</sub>
 - Дорохов в интервью ASRP.media: диалог со спящим позволяет изучать сон объективно, а не по рассказам после пробуждения. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта. (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.dialogue-objective-tool](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.dialogue-objective-tool)</sub>
 - Дорохов говорит, что результаты его лаборатории по диалогу со спящим (один опытный сновидец) вышли в российском журнале и не вошли в совместную международную статью (его рассказ). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта. (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.dialogue-study-dropped](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.dialogue-study-dropped)</sub>
-- Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта. (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.keys-2021-comment](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment)</sub>
+- Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это комментарий газете «АиФ-Самара» (17.11.2021), а не поддержка проекта. (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.keys-2021-comment](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment)</sub>
 - Дорохов рассказал ASRP.media личный случай: двое спящих коллег разговаривали друг с другом о совместной работе; это рассказ, сами сны не проверялись. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта. (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.sleep-talk-anecdote](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.sleep-talk-anecdote)</sub>
 - В апреле 2023 года ASRP.media опубликовало интервью с сомнологом В. Б. Дороховым (ИВНД и НФ РАН). (с оговоркой) <sub>[asrp-media-interview-2023-dorokhov.what](../../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.what)</sub>
 
@@ -785,7 +785,7 @@
 
 <details><summary><b>Arcanum12th BOT — дневник снов</b> (2)</summary>
 
-- Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th. <sub>[arcanum12th-bot.media-chain](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
+- Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th. <sub>[arcanum12th-bot.media-chain](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP). (с оговоркой) <sub>[arcanum12th-bot.origin-2023-media](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
 </details>
@@ -1050,7 +1050,7 @@
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- У ASRP есть страница в Facebook для кросс-постинга. <sub>[facebook-asrp-tech.crosspost](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.crosspost)</sub>
+- У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ. <sub>[facebook-asrp-tech.crosspost](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.crosspost)</sub>
 
 </details>
 
@@ -1160,7 +1160,7 @@
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (22)</summary>
 
 - Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
-- Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено. (с оговоркой) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
+- Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано. (с оговоркой) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
 - Цифры -37%/-42% получены детектором с долей ложных срабатываний свыше 95%. <sub>[hyperbolic-blood-plasma.c19-detector](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-detector)</sub>
 - Авторы сами пишут, что значимость не выдерживает поправки на множественность. <sub>[hyperbolic-blood-plasma.c19-multiplicity](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity)</sub>
 - p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
@@ -1186,16 +1186,16 @@
 
 <details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (33)</summary>
 
-- В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
+- В репозитории 972 снимка под микроскопом и пять графиков отчёта; фото излучателя или чашек во время облучения нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - Один из трёх циклов по дрожжам противоречит результату. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
-- Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток. <sub>[hyperbolic-saccharomyces.c20-n2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
+- Заявленные +83 % — разность счёта клеток на снимках только двух циклов. <sub>[hyperbolic-saccharomyces.c20-n2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
 - Файл пререгистрации по дрожжам закоммичен после данных, это не проспективная пререгистрация. <sub>[hyperbolic-saccharomyces.c20-prereg](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128. (с оговоркой) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
 - В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3. (с оговоркой) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом цифры. (с оговоркой) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
 - В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов. (с оговоркой) <sub>[hyperbolic-saccharomyces.dishes-48](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - Клетки реально подсчитаны на 398 из 972 снимков; остальные показатели охватывают больше снимков. (с оговоркой) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
-- Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
+- Заявленные +83 % — предварительная разность счёта клеток на снимках циклов 2–3; в цикле 1 счёта нет, а по занятости порядок там другой. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Съёмка дрожжей проведена 19-22 апреля 2026 г. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. (с оговоркой) <sub>[hyperbolic-saccharomyces.literature-base-40](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - Репозиторий исследования дрожжей открыт на GitHub (на 21.12.2026). (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
@@ -1210,7 +1210,7 @@
 - В пилоте использованы обычные сухие пекарские дрожжи из магазина в двух средах (нейтральной и питательной); состав сред не записан. (с оговоркой) <sub>[hyperbolic-saccharomyces.protocol-organism-batch](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-organism-batch)</sub>
 - Планировалось семь моментов наблюдения; проанализированные снимки — одиночные конечные кадры без записанного момента времени. (с оговоркой) <sub>[hyperbolic-saccharomyces.protocol-schedule-vs-data](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data)</sub>
 - Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-correlation](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation)</sub>
-- Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
+- Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81 %, а 377 полей, для которых есть и слепая оценка ИИ, — +84,04 %. Скорость не измерялась. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
 - Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-mix](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix)</sub>
 - Плотность клеток на поле 100×, циклы 2–3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (−21 %); пересчитано из CSV, равно отчёту - Предварительно; ранг CH17=1, CH21=4 в обоих циклах с данными 100× <sub>[hyperbolic-saccharomyces.s-sac-1](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-1)</sub>
 - Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно ≥5 циклов в одном протоколе съёмки <sub>[hyperbolic-saccharomyces.s-sac-2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
@@ -1479,7 +1479,7 @@
 
 <details><summary><b>Алгоритм Банченко</b> (1)</summary>
 
-- Алгоритм Банченко опубликован в марте 2023 года. (с оговоркой) <sub>[banchenko-algorithm.first-appearance](../../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
+- Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён к 2022 году. (с оговоркой) <sub>[banchenko-algorithm.first-appearance](../../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
 
 </details>
 

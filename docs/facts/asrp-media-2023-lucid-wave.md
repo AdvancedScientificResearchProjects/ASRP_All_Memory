@@ -9,15 +9,16 @@ Around these facts: [definition](../../pages/definitions.md#asrpmedia-lucid-drea
 
 ### `asrp-media-2023-lucid-wave.algorithm-explainer`
 
-Not for outside use (status: stated): The induction method is described publicly as seven daily components (routine, diet, breathing, movement, hand and visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
+Not for outside use (status: stated): The induction method is described publicly as seven components (daily routine, diet, breathing, movement, hand and visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-15 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-09-15 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L1-L17
-- **Say (EN):** Not for outside use (status: stated): The induction method is described publicly as seven daily components (routine, diet, breathing, movement, hand and visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метод индукции публично описан как семь ежедневных компонентов (режим, питание, дыхание, движение, упражнения для рук и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
+- **Say (EN):** Not for outside use (status: stated): The induction method is described publicly as seven components (daily routine, diet, breathing, movement, hand and visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метод индукции публично описан как семь компонентов (режим дня, питание, дыхание, движение, упражнения для рук и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
+- **Replaces:** `asrp-media-2023-lucid-wave.algorithm-explainer@2023-09-15`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.aristotle-partly-wrong"></a>
@@ -205,11 +206,12 @@ Not for outside use (status: stated): A participant of the 2022 induction study 
 
 Not for outside use (status: stated): Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British journal".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-11 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-09-11 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L1
 - **Say (EN):** Not for outside use (status: stated): Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British journal".
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Говорить «опубликовано в журнале Brain and Nerves (OAText; год выпуска по Crossref — 2022)»; не говорить «престижный британский журнал».
+- **Replaces:** `asrp-media-2023-lucid-wave.prestigious-journal-wording@2023-09-11`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

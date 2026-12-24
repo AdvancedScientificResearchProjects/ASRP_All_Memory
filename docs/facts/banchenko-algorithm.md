@@ -9,10 +9,11 @@ Around these facts: [story page](../../pages/projects/banchenko-dream-research.m
 
 ### `banchenko-algorithm.first-appearance`
 
-The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 2023-03-24 (18 participants, 7 reached lucid dreams per the 2023 market article); the ASRP.media article about it is dated 2023-09-15; the algorithm already contains a diet and breathing techniques.
+The Banchenko Algorithm is first documented in the paper in Brain and Nerves, which the publisher dates 2023-03-24 and Crossref lists under issue year 2022 (open conflict; 18 participants, 7 reached lucid dreams, two of them shortly after the course); the ASRP.media article about it is dated 2023-09-15; the algorithm already contains a diet and breathing techniques.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2023-03-24 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2023-03-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** The Banchenko Algorithm was published in March 2023.
-- **Говорить (RU):** Алгоритм Банченко опубликован в марте 2023 года.
+- **Say (EN):** The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under 2022.
+- **Говорить (RU):** Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён к 2022 году.
+- **Replaces:** `banchenko-algorithm.first-appearance@2023-03-24`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

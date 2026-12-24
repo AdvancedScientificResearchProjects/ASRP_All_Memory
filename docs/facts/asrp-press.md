@@ -226,7 +226,7 @@ Not for outside use (status: stated): Findings of press by evidence level: E0 68
 
 Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm study, is the corpus's most-used source (4 documents) and is cited for different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -242,7 +242,7 @@ Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm st
 
 Not for outside use (status: stated): ASRP press texts call the AI dream-matching model accurate (2023-2024) but give no figure; its code, data and hold-out check are not published.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -258,7 +258,7 @@ Not for outside use (status: stated): ASRP press texts call the AI dream-matchin
 
 Not for outside use (status: stated): On lucid dreams the retellings diverge: the 2023 column says dreams synchronised 'including lucid dreams', while the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements can both hold, so this is a divergence of emphasis, not a contradiction.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -274,7 +274,7 @@ Not for outside use (status: stated): On lucid dreams the retellings diverge: th
 
 Not for outside use (status: stated): A recurring idea is that dreams carry information that can be decoded: all dreams are prophetic and only decoding algorithms are lacking (2021), an AI model trained on a dream database reveals hidden patterns (2023), and a new generation of highly accurate dream books will come from the group's work (2024). The 2021 statement predates the ASRP forecasting papers.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -304,15 +304,16 @@ Not for outside use (status: stated): Finland is the corpus's recurring diet evi
 
 ### `asrp-press.kc-implicit-science-catch-all`
 
-Not for outside use (status: stated): 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
+Not for outside use (status: stated): As of 9 December 2026 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1897
-- **Say (EN):** Not for outside use (status: stated): 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов опираются только на неявные источники (неназванные «последние научные данные», «исследования показывают», «американские учёные»), 22 из них — core.
+- **Say (EN):** Not for outside use (status: stated): As of 9 December 2026 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 9 декабря 2026 года «учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов опираются только на неявные источники (неназванные «последние научные данные», «исследования показывают», «американские учёные»), 22 из них — core.
+- **Replaces:** `asrp-press.kc-implicit-science-catch-all@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-press.kc-incandescent-lamp-basis-shifts"></a>
@@ -386,7 +387,7 @@ Not for outside use (status: stated): On the safety of lucid-dream practice the 
 
 Not for outside use (status: stated): Lucid dreaming is taught as a learnable skill with techniques: dream diary, reality checks, a dream plan, self-suggestion and waking after about 4.5 hours (an RAS laboratory employee); Banchenko's 'several effective methods' are said to stand beside MILD and WILD. No piece shows a success rate.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

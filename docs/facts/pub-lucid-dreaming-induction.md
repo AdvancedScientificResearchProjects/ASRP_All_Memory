@@ -167,13 +167,14 @@ Not for outside use (status: documented): The induction paper has a counting sli
 
 ### `pub-lucid-dreaming-induction.routine-components`
 
-The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a handwritten dream journal with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion, visual exercises with negative after-images, and an hourly ten-action reality check; plus daily self-measurements 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio.
+The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a dream journal with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion, visual exercises with negative after-images, and a ten-action reality check (hourly on the first two days, then every two and every three hours); plus daily self-measurements 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks.
-- **Говорить (RU):** Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a dream journal and reality checks several times a day.
+- **Говорить (RU):** Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, дневник снов и проверки реальности несколько раз в день.
+- **Replaces:** `pub-lucid-dreaming-induction.routine-components@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-lucid-dreaming-induction.sample-and-dropout"></a>
 <a id="pub-lucid-dreaming-induction.sample-and-dropout"></a>
@@ -211,11 +212,12 @@ Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain an
 
 Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Replaces:** `pub-lucid-dreaming-induction.twelve-hypotheses-none-measured@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-lucid-dreaming-induction.venue-status-2026-11-20"></a>
 <a id="pub-lucid-dreaming-induction.venue-status-2026-11-20"></a>

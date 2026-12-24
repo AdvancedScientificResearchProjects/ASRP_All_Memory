@@ -1,11 +1,11 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: 5686d1efdbb3ff8fd5a47004d30855ea679366cf
+to: bc98af291f7bf42027803d0eb4d581dde7bc7f33
 scope: full
 counted:
-  source_changed: 241
-  metadata: 473
+  source_changed: 238
+  metadata: 443
 entries:
 - id: ai-agents.public-catalog-entry-2026-12-21
   class: added
@@ -19,6 +19,35 @@ entries:
     school site.
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей); подробности и покупка — на сайте школы.
   source: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:6
+- id: arcanum12th-bot.media-chain
+  class: clarified
+  by: editor
+  external: ok
+  status:
+  - proven
+  - proven
+  key: a20f6114e75a2d5cf4f5c68f3fc18f8520693241f7f32160162b95c9857fa8a4
+  old_ru: Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th.
+  new_en: ASRP media articles on the dream research lead readers to the Arcanum12th bot.
+  new_ru: Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
+  source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:27
+  reason_en: A typing error in the Russian text is corrected.
+  reason_ru: Исправлена опечатка в русском тексте.
+- id: arcanum12th-documents.kc-lm-studio-guide-twice
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: e0dcf6864427bd5a8880c383f755ac17e78a2ba345446648d74e617dc4d9a032
+  new_en: 'Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying
+    the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same
+    verdict; both texts label themselves drafts.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Руководство по LM Studio существует как два документа (английский
+    и русский) с одной миссией, одним утверждением по собственным тестам, что 4-битные модели достигают качества почти FP16,
+    без измерений, и одним выводом; оба текста называют себя черновиками.'
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2501
 - id: arcanum12th-documents.society-of-magi-en-truncated
   class: weakened
   by: editor
@@ -214,6 +243,19 @@ entries:
     statement.
   reason_ru: О затравочных кристаллах лекция не говорит; выращивание из купленных кристаллов теперь приведено как утверждение
     самого автора.
+- id: artifacts.hub-lessons
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 9b6a16f7742e51859cb52b1b100a26d3e0a1b2045e5717f34a8a0e281ca48709
+  new_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
+  new_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
+  source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13
+  reason_en: Line counts of one lesson are recounted.
+  reason_ru: Пересчитаны строки одного урока.
 - id: artifacts.magic-ahead-of-science
   class: weakened
   by: editor
@@ -282,6 +324,36 @@ entries:
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:207
   reason_en: The captions show only four tarot cards (13, 15, 17 and 20), not every Major Arcanum.
   reason_ru: В подписях показаны только четыре карты таро (13, 15, 17 и 20), а не все Старшие арканы.
+- id: asrp-art.printed-mention-2024
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 7fc6b09f19c9c83bc735f7ba06bb83d0b873f4a77a28ef476685085452c09643
+  old_en: ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).
+  old_ru: Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
+  new_en: An article on art and lucid dreams whose annotation names ASRP was printed in 'Russkaya Galereya XXI' no. 6, 2024
+    (pp. 66-69).
+  new_ru: Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI» №6/2024,
+    стр. 66–69.
+  source: closed ASRP materials
+  reason_en: The annotation names ASRP, not ASRP.art; "first" is not established, and the pages are 66-69.
+  reason_ru: В аннотации назван ASRP, а не ASRP.art; «первое» не установлено, страницы — 66–69.
+- id: asrp-ecosystem-map.claims-vs-evidence-count
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 5d60210125d3647d5e2072e23e7a7d75417881d2fe228d85a9e25a98659a6b06
+  new_en: 'Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence
+    tables are not verified.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Карта экосистемы — автопортрет; более 100 строк её таблиц доказательств
+    не подтверждены.'
+  source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
 - id: asrp-ecosystem-map.components-active-development-12
   class: added
   by: script
@@ -315,6 +387,21 @@ entries:
   new_en: 3 components are planned.
   new_ru: 3 компонента запланированы.
   source: sources/ecosystem-map/README.md:269
+- id: asrp-ecosystem-map.k-claims
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 44f3e0755fa55faaa4fe8e8f118aba67911c7b82c045e4dcbde15d8167d6f479
+  new_en: 'Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check
+    by a second agent, 8 failed and stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner
+    (commerce, money, IP, legal, people).'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Реестр утверждений хаба ecosystem-map: утверждений 28; смысловую
+    проверку вторым агентом прошли 20, не прошли 8 (остаются open); в памяти фактами — 19 из 20, владельцу — 0 (коммерция,
+    деньги, ИС, юридическое, люди).'
+  source: sources/ecosystem-map/knowledge/claims.yaml:1
 - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
   class: weakened
   by: editor
@@ -463,6 +550,21 @@ entries:
   new_en: The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private.
   new_ru: На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты.
   source: sources/ecosystem-map/README.md:269
+- id: asrp-media-2023-lucid-wave.algorithm-explainer
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: da517b7f7f02e00b45a9eb057ef161e3f65f03b73adfad9293bcb953c1270569
+  new_en: 'Not for outside use (status: stated): The induction method is described publicly as seven components (daily routine,
+    diet, breathing, movement, hand and visual exercises, dream diary, reality checks). The health-benefit wording in the
+    title is not evidenced.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Метод индукции публично описан как семь компонентов (режим дня,
+    питание, дыхание, движение, упражнения для рук и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья
+    в заголовке не подтверждены.'
+  source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1-17
 - id: asrp-media-2023-lucid-wave.composition
   class: value_fixed
   by: editor
@@ -493,6 +595,44 @@ entries:
     с общепринятой наукой о сне (диапазон веретён, дата Бергера, мозг «на 20 Гц»); поправки здесь не подкреплены источником,
     поэтому отрывок без исправления не использовать.'
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
+- id: asrp-media-grivtsova-stress-interview-2024.what
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 0740af45047a857bd853f8d347a485244d6542dc44206c792e8fca6c1eac8a38
+  new_en: In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside
+    the lucid-dream induction programme.
+  new_ru: В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах,
+    который применяется вместе с программой индукции осознанных снов.
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:308-312
+  reason_en: The interview does not present itself as a companion of the journal paper.
+  reason_ru: Интервью не называет себя дополнением к журнальной статье.
+- id: asrp-media-interview-2023-dorokhov.keys-2021-comment
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 7c62e79133a08087b8e4c8e49f45c360b1997c59b0fcddacfb1868112f83114b
+  old_en: 'Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims
+    of travel in such dreams are not scientifically proven. Reuse of the interviewee''s words on a campaign page needs the
+    interviewee''s permission; cite as an ASRP.media interview, never as an endorsement.'
+  old_ru: 'Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно
+    не доказаны. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка
+    проекта.'
+  new_en: 'Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims
+    of travel in such dreams are not scientifically proven. Reuse of the interviewee''s words on a campaign page needs the
+    interviewee''s permission; cite as a comment to AiF Samara (17 November 2021), never as an endorsement.'
+  new_ru: 'Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно
+    не доказаны. Цитировать на странице кампании только с разрешения собеседника; это комментарий газете «АиФ-Самара» (17.11.2021),
+    а не поддержка проекта.'
+  source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49
+  reason_en: The words were given to AiF Samara, not to ASRP.media.
+  reason_ru: Слова сказаны газете «АиФ-Самара», а не ASRP.media.
 - id: asrp-media.articles-2023-cluster
   class: weakened
   by: editor
@@ -522,6 +662,21 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): Перекрёстные баннеры - это замысел на карте; одна партнёрская
     продажа сообщена владельцем и не проверена, документов нет.'
   source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:77
+- id: asrp-media.giza-what
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 6659ba53fe4fcf5bec56328241eda7d2d049b37b1ef2bea524fbbf6b04f3b13f
+  new_en: In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry
+    models of space-time.
+  new_ru: В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института,
+    работающего над финслеровыми моделями пространства-времени.
+  source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3-9
+  reason_en: The introductory question is counted separately from the 14 labelled ones.
+  reason_ru: Вводный вопрос посчитан отдельно от 14 подписанных.
 - id: asrp-media.no-journal-links
   class: value_fixed
   by: editor
@@ -631,6 +786,21 @@ entries:
     press не содержат связей с исследованиями (links_research пуст во всех 55 записях); проверка записей документов: pass
     38, pending 17. Позже в тот же день, на 1aa6154, связи с исследованиями в записях снова есть.'
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents
+- id: asrp-press.kc-implicit-science-catch-all
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: aae039b4f5cff4b56716c633ecd273e07b7492dbfe9d3f8d6e82c357e7b47075
+  new_en: 'Not for outside use (status: stated): As of 9 December 2026 ''Scientists say'' is the corpus''s most common basis
+    beyond the texts'' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed ''latest scientific
+    data'', ''research shows'', ''American scientists''), 22 of them core.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): На 9 декабря 2026 года «учёные говорят» — самое частое основание
+    корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов опираются только на неявные источники (неназванные
+    «последние научные данные», «исследования показывают», «американские учёные»), 22 из них — core.'
+  source: sources/press/knowledge/claims.yaml:1897
 - id: asrp-science.oq-jrn-1
   class: clarified
   by: editor
@@ -784,6 +954,23 @@ entries:
   new_en: Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
   new_ru: Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
   source: sources/ecosystem-map/docs/TEAM.md:25
+- id: banchenko-algorithm.first-appearance
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: bf280a00350691fef0de53ff9e6c5526dbc48c405456923244ef9901270d54c6
+  old_en: The Banchenko Algorithm was published in March 2023.
+  old_ru: Алгоритм Банченко опубликован в марте 2023 года.
+  new_en: The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under
+    2022.
+  new_ru: Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён
+    к 2022 году.
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
+  reason_en: The publisher and Crossref give different years; the conflict is open and is now named.
+  reason_ru: Издатель и Crossref указывают разные годы; расхождение открыто и теперь названо.
 - id: banchenko-dream-research.k-content-change
   class: clarified
   by: editor
@@ -906,6 +1093,19 @@ entries:
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Образовательный
     материал, не медицинская рекомендация.
   source: ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:6
+- id: body-food-system.first-appearance
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: d2cd39b8f7c40fd10652af4b16af2744682751a1368b5389e66a57325b074e72
+  new_en: Body Food System dates from 2018 and was publicly described in 2021.
+  new_ru: Body Food System датируется 2018 годом, публично описана в 2021.
+  source: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
+  reason_en: The term is in a course title already in 2024.
+  reason_ru: Термин есть в названии курса уже в 2024 году.
 - id: breathing-practices.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -931,6 +1131,19 @@ entries:
     school site.
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.
   source: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:6
+- id: crystals-chakras-article-2025.en-file-is-russian
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - proven
+  - proven
+  key: dba16fd542b3480ba82078a6d23e9d4fb6474d101d2db36033d64e4a1d9b2a9a
+  new_en: 'Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version
+    would have to be translated.'
+  new_ru: 'Не для внешнего использования (статус: задокументировано): Статья о кристаллах 2025 года существует только на русском;
+    английскую версию нужно переводить.'
+  source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:1
 - id: crystals-chakras-article-2025.lai-2012-checked-against-primary
   class: value_fixed
   by: editor
@@ -1251,6 +1464,19 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): Самое раннее найденное в источниках памяти употребление названия
     DAAT - аукцион 2020 года в материалах школы; документов о связи этого артефакта с более поздним кристаллом нет.'
   source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
+- id: era-2020-school.system-channels-are-arcana
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - proven
+  - proven
+  key: c69866b9a7f006207c77ee9d51075f9fdef8c4987d1c18ad13a861d888402a85
+  new_en: 'Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears
+    in the school articles of 2020.'
+  new_ru: 'Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов:
+    она есть в статьях школы 2020 года.'
+  source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
 - id: extrasensory.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -1265,6 +1491,21 @@ entries:
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка - на сайте школы. Курс
     подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
   source: ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:6
+- id: facebook-asrp-tech.crosspost
+  class: value_fixed
+  by: editor
+  external: ok
+  status:
+  - stated
+  - stated
+  key: 7e7787f041673bfd9acbac35d806b275cd0e00b0a1a6e5659468e1dcba30a360
+  old_en: ASRP has a Facebook page used for cross-posting.
+  old_ru: У ASRP есть страница в Facebook для кросс-постинга.
+  new_en: ASRP has a Facebook page, described as a cross-industry AI solutions page.
+  new_ru: У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183
+  reason_en: The source describes a page on AI solutions; it does not say cross-posting.
+  reason_ru: Источник описывает страницу об ИИ-решениях; о кросс-постинге он не говорит.
 - id: finsler-geometry.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -1277,6 +1518,18 @@ entries:
     school site.
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (3 модуля); подробности и покупка — на сайте школы.
   source: ext/ASRP_Courses_Catalog/data/courses/finsler-geometry.yaml:6
+- id: genetic-bracelet-episode.origin-circumstances
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 82a8e8f4c10f9a1eae3c265f6011fe22e239c987deeae42912cd77022214d7ac
+  new_en: 'Not for outside use (status: stated): He says he was given a device called a genetic bracelet.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Он говорит, что получил устройство под названием «генетический
+    браслет».'
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
 - id: gfs.idea-first-text-2024-10-06
   class: clarified
   by: editor
@@ -1322,6 +1575,19 @@ entries:
     выборки первой регрессии не указан. Для её предикторов ни одно приведённое p-значение не достигает порога значимости 5%.
     Прогностическая способность не установлена.'
   source: https://doi.org/10.33425/2690-8077.1119
+- id: gms.definition
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 21286c8d8098fa6b6424d4b7a9663baf6d0dff3dc99d185c80d7614a9619d454
+  new_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
+  new_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
+  source: closed ASRP materials
+  reason_en: Dream and biosensor input is listed for GFS, not for GMS.
+  reason_ru: Данные снов и биосенсоров на карте указаны у GFS, а не у GMS.
 - id: gms.k-3-whitepaper-mechanism
   class: clarified
   by: editor
@@ -1381,6 +1647,18 @@ entries:
     названы предварительными и указано, что прежний результат по интенсивности зелёной окраски не воспроизвёлся. Выводы пилота
     не устанавливают эффект воздействия.'
   source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:179
+- id: hyperbolic-agricultural.no-backer-object
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: c1b18a0d42685887aa83fd4ab97a8a3a7879d02dc7be8f34a92621e2fdd16849
+  new_en: 'Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): В исследовании растений пока нет ничего, оформленного для людей
+    вне лаборатории.'
+  source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:21
 - id: hyperbolic-agricultural.reanalysis-area
   class: added
   by: script
@@ -1479,6 +1757,21 @@ entries:
   source: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md
   reason_en: The English wording no longer calls the schedule open; the result is still missing and the issues remain open.
   reason_ru: Из английской формулировки убраны слова об открытом графике; результата по-прежнему нет, задачи остаются открытыми.
+- id: hyperbolic-blood-plasma.c19-data-unlocated
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 53b7911ec8e10c001243ad4520dfda2c80756d3e054a6b498d3bae9c0286c221
+  old_en: The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here.
+  old_ru: Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено.
+  new_en: The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
+  new_ru: Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано.
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:37-45
+  reason_en: The report lists the sets of each of the 5 donors; the earlier text said the number was not confirmed.
+  reason_ru: Отчёт приводит наборы каждого из 5 доноров; прежний текст говорил, что число не подтверждено.
 - id: hyperbolic-blood-plasma.gwa9e-timing-field
   class: weakened
   by: editor
@@ -1651,23 +1944,22 @@ entries:
   reason_ru: Русская формулировка стала короче и больше не приводит проценты слепых прогонов и число снимков; вывод о том,
     что воспроизводимого сигнала между моделями не показано, не изменился.
 - id: hyperbolic-blood-plasma.s-blp-8
-  class: weakened
+  class: clarified
   by: editor
   external: caveat
   status:
   - open
   - open
-  key: 5eb36209e432f822305983c166a24c4fcfbfe08ba4f46316dc8689d336f3c039
+  key: 0cf205d1720ad606558a7d97a6fa80ee9c59b071b820c59b589fe640cc703dc8
   old_en: Clotting time, the biochemical panel and randomized blinding are not done.
   old_ru: Нет данных / фиксированный порядок A/B/C / планы
-  new_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed
-    and there are no data yet.
-  new_ru: 'Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован,
-    данных пока нет.'
+  new_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them,
+    and the A/B/C order is fixed.
+  new_ru: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет,
+    порядок A/B/C зафиксирован.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
-  reason_en: English now adds the fixed A/B/C order and the lack of data; Russian now names the measurements and blinding
-    not done.
-  reason_ru: В английском добавлены порядок A/B/C и отсутствие данных; в русском названы несделанные измерения и ослепление.
+  reason_en: Data are missing for the listed items, not for the whole study, which has photographs.
+  reason_ru: 'Данных нет по перечисленным пунктам, а не по всему исследованию: фотографии в нём есть.'
 - id: hyperbolic-daat-crystal.osf-m9h6g
   class: refuted
   by: script
@@ -1685,6 +1977,19 @@ entries:
   source: https://api.osf.io/v2/guids/m9h6g/
   reason_en: The OSF record shows a user account, not a protocol.
   reason_ru: Запись OSF — это учётная запись пользователя, а не протокол.
+- id: hyperbolic-field.no-independent-replication
+  class: weakened
+  by: editor
+  external: ok
+  status:
+  - proven
+  - proven
+  key: 5bfc6e0665c62a87e7dc017df90ddd34115a02356370d536e28cebda3b255e6e
+  new_en: Results so far are preliminary, self-published, and not independently replicated.
+  new_ru: Результаты предварительные, самоопубликованные и независимо не воспроизведены.
+  source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  reason_en: That this is the only publication goes beyond what was checked.
+  reason_ru: Что это единственная публикация, проверкой не установлено.
 - id: hyperbolic-field.osf-jgt3h-live-2026-11-20
   class: clarified
   by: editor
@@ -1779,37 +2084,55 @@ entries:
   source: https://api.osf.io/v2/nodes/jgt3h/
   reason_en: The OSF record shows a project, not a registration.
   reason_ru: Запись OSF — это проект, а не регистрация.
+- id: hyperbolic-saccharomyces.asset-inventory-2026-11-20
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 5e63b5dbd76f5dbb7e02d35b3e575df4475753bc2a6f0aa82c16ce55191f5a06
+  old_en: The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes
+    during exposure.
+  old_ru: В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет.
+  new_en: The repository holds 972 microscope photos and five report charts; there is no photo of the emitter or of the dishes
+    during exposure.
+  new_ru: В репозитории 972 снимка под микроскопом и пять графиков отчёта; фото излучателя или чашек во время облучения нет.
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:83
+  reason_en: A guide diagram does show cycle 1; the statement is limited to the report charts.
+  reason_ru: Схема руководства показывает цикл 1; утверждение ограничено графиками отчёта.
 - id: hyperbolic-saccharomyces.c20-n2
-  class: weakened
+  class: value_fixed
   by: editor
   external: ok
   status:
   - proven
   - proven
-  key: 9640b2e46b42f0ed2881df3eaeb2f43aeb8a83ad6069a169fbbc6e91f7c744b3
+  key: 66a33e05fb7fc03c00b22413b157e5d2b125da9a596d1148fbb37c9713658606
   old_en: The yeast +83% rests on two cycles only.
   old_ru: +83% по дрожжам основано всего на двух циклах.
-  new_en: The reported +83% is a two-cycle image count contrast sensitive to label matching.
-  new_ru: Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток.
+  new_en: The reported +83% is a difference in image cell counts from two cycles only.
+  new_ru: Заявленные +83 % — разность счёта клеток на снимках только двух циклов.
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
-  reason_en: 'A limit was added: the +83% image-count contrast depends on how labels are matched.'
-  reason_ru: 'Добавлено ограничение: разность +83% по счёту на снимках зависит от сопоставления меток.'
+  reason_en: The lab-journal mapping labels every counted field, so the figure does not depend on label matching.
+  reason_ru: Журнал съёмки даёт метку каждому посчитанному полю, поэтому число не зависит от сопоставления меток.
 - id: hyperbolic-saccharomyces.group2-correction
-  class: weakened
+  class: value_fixed
   by: editor
   external: caveat
   status:
   - proven
   - proven
-  key: 94da3e5dcd421f13c85e1530194033ab2dfe142522bbed2c8eae175e1014c873
+  key: 6e4bf3dd1c70fe557f31f36286da0898890a1b09901a79c7fcdd3e2ad7825676
   old_en: The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.
   old_ru: Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.
-  new_en: The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.
-  new_ru: Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.
+  new_en: The reported +83% is a preliminary difference in cell counts on images from cycles 2–3; cycle 1 has no counts, and
+    its occupancy measure gives a different order.
+  new_ru: Заявленные +83 % — предварительная разность счёта клеток на снимках циклов 2–3; в цикле 1 счёта нет, а по занятости
+    порядок там другой.
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:106
-  reason_en: The wording now speaks of a count contrast that depends on label matching and no longer names channel 17 or an
-    effect.
-  reason_ru: Теперь сказано о разности счёта, зависящей от сопоставления меток; канал 17 и эффект больше не названы.
+  reason_en: The limit is the missing cycle 1, not label matching.
+  reason_ru: Ограничение — отсутствие счёта в цикле 1, а не сопоставление меток.
 - id: hyperbolic-saccharomyces.k-ch19-division-not-supported
   class: clarified
   by: editor
@@ -1823,20 +2146,40 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): По записи исследования дрожжей, этот набор снимков в конечной
     точке не подтвердил гипотезу об ускоренном делении и о том, что клетки становятся тоньше и более вытянутыми.'
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
-- id: hyperbolic-saccharomyces.k-density-order
-  class: clarified
+- id: hyperbolic-saccharomyces.k-context
+  class: value_fixed
   by: editor
   external: 'no'
   status:
   - stated
   - stated
-  key: 1c2aa1cf878aa07c98e6897a722c819e77ec2a1e00bf5166c9ab6bec6edd9f48
+  key: 645b366601231bdffedbbf9031dfd769fc084e0bc2504716ada51e52ec8ff81a
+  new_en: 'Not for outside use (status: stated): No independent work on the ASRP hyperbolic field emitter or on its channels
+    was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth
+    was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast
+    growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither
+    supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Независимых работ по излучателю гиперболического поля ASRP и
+    его каналам не найдено, поэтому ни одно внешнее исследование не проверяет тезис напрямую; обзоров и метаанализов о влиянии
+    полей на рост дрожжей тоже не найдено. Работы по другим полям неоднозначны: сильные статические, 50 Гц и гипомагнитные
+    воздействия дают изменения роста или жизнеспособности дрожжей, а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают.
+    Эта литература не подтверждает и не опровергает тезис для данного излучателя, а работы различаются типом поля, дозой и
+    исходом.'
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:77
+- id: hyperbolic-saccharomyces.k-density-order
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: fe2d40074c0c78a281cb55965dfdd48f9ac08154f98cae591d7525e20fcc70e5
   new_en: 'Not for outside use (status: stated): The yeast study record reports that across the two cycles with cell counts,
-    one exposure group had more cells than the control and the other had fewer. The ordering was the same across the analysis
-    methods used.'
+    channel 17 had more cells than the control and channel 21 fewer. Channel 17 ranked first and channel 21 last in every
+    analysis method.'
   new_ru: 'Не для внешнего использования (статус: заявлено): По записи исследования дрожжей, по двум циклам с подсчётом клеток
-    в одной группе воздействия клеток было больше, чем в контроле, а в другой меньше. Порядок групп совпадал при всех использованных
-    методах анализа.'
+    при канале 17 клеток было больше, чем в контроле, а при канале 21 меньше. Канал 17 был первым, а канал 21 последним во
+    всех методах анализа.'
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
 - id: hyperbolic-saccharomyces.k-evidence
   class: weakened
@@ -1920,7 +2263,7 @@ entries:
   status:
   - stated
   - stated
-  key: 7add6e8a7a371431c139d4ef35d66fd1e1b3f07c422fd084e9cdc8a1dc25a982
+  key: 81721636bc8fbaf7d270461f502e3b8abf39735dfde80470116437057f692bbc
   old_en: The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.
   old_ru: Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.
   new_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does
@@ -1928,10 +2271,8 @@ entries:
   new_ru: По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает,
     что исследование зарегистрировали до сбора всех данных.
   source: https://osf.io/vxkum
-  reason_en: The registration record is not public, so it cannot show whether the study was registered before all data were
-    collected.
-  reason_ru: Запись о регистрации не публична, поэтому по ней нельзя установить, было ли исследование зарегистрировано до
-    сбора всех данных.
+  reason_en: The dates come from the study protocol; the OSF record is not public and does not show the order of events.
+  reason_ru: Даты взяты из протокола исследования; запись OSF не публична и порядок событий не показывает.
 - id: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
   class: clarified
   by: editor
@@ -1963,11 +2304,11 @@ entries:
   status:
   - null
   - stated
-  key: c33cd7fdcf4d13a9d58f06e880b7020057b1b22cb9c4241583a7b1d03eded7ff
-  new_en: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments
-    give +82.81%. This is not a rate measurement.
-  new_ru: Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления
-    меток дают +82,81 %. Скорость не измерялась.
+  key: 673ef885cf8ab7ef5db2befc3f21ac7fa040d6d5b49644b4fffdd5670cc4ab15
+  new_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
+    +82.81%; the 377 fields that also have a blind AI score give +84.04%. This is not a rate measurement.'
+  new_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
+    %, а 377 полей, для которых есть и слепая оценка ИИ, — +84,04 %. Скорость не измерялась.'
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
 - id: hyperbolic-saccharomyces.reanalysis-mix
   class: added
@@ -2058,6 +2399,33 @@ entries:
   reason_en: Office documents now confirm the filing and the formal examination; this concerns the application, not whether
     the device works.
   reason_ru: Подача и формальная экспертиза подтверждены документами ведомства; это касается заявки, а не действия устройства.
+- id: jambyl-childhood-encounter.object-description
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 41cd98b7af91e0cee5103514ba34878f2e025d1da5e6da10498ce4dec5c925c6
+  new_en: 'Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm''s length.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков,
+    пролетевший на расстоянии вытянутой руки.'
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+- id: jambyl-childhood-encounter.rational-explanation-search
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 5ef14dfd30c8f2433093554cc3dcc244f0d7b8d63f3526c495dde5196524e513
+  old_en: He says he looked for an earthly explanation first.
+  old_ru: Он говорит, что сначала искал земное объяснение.
+  new_en: He says that while writing he also looked for the most rational earthly explanation.
+  new_ru: Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение.
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+  reason_en: The author says "also", not "first".
+  reason_ru: Автор говорит «также», а не «сначала».
 - id: kazpatent.filed-by-individuals-no-assignment
   class: added
   by: script
@@ -2121,6 +2489,36 @@ entries:
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы. Курс
     подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
   source: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:6
+- id: media-documents.k-corpus
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 68915e1b89779282e09834d054f82912812336f039e7aeb548763815a855edcb
+  new_en: 'Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document
+    records, 1271 findings (core 237, raw 1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text
+    527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей
+    документов 31, выводов 1271 (ядро 237, сырьё 1034; статус записи proven 679, stated 492, open 100; основа own-text 744,
+    study-text 527), источников 235 (опознано 94, вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.'
+  source: sources/knowledge/media-documents/knowledge/manifest.yaml:4
+- id: media-documents.k-evidence
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 35b94db0b03fe06b0202faa4c20f53afbd27db56f1be80f4d8fea2e63c53bcb3
+  new_en: 'Not for outside use (status: stated): Findings of media-documents by evidence level: E0 997, E1 274; core 237 by
+    level E0 174, E1 63, by basis own-text 152, study-text 85. In a content hub `proven` on own-text means only that the document
+    says it.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Выводы media-documents по уровню опоры: E0 997, E1 274; ядро
+    237 по уровню E0 174, E1 63, по основе own-text 152, study-text 85. В контент-хабе `proven` у собственного текста значит
+    лишь: документ это говорит.'
+  source: sources/knowledge/media-documents/knowledge/README.md:1
 - id: microelectronics.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -2133,6 +2531,19 @@ entries:
     school site.
   new_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.
   source: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:6
+- id: mykhailo-kapustin.press-titles
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: c98c6e94ec5d92be3c8a4aeef07beefbb8da0da23ea9f882a4b20b5fffca10d3
+  new_en: 'Not for outside use (status: stated): Press gave Kapustin the titles ''CTO'' and ''technical director''; these
+    are press wording, not a registry title.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Пресса называла Капустина «CTO» и «техническим директором»; это
+    формулировки прессы, а не реестровая должность.'
+  source: closed ASRP materials
 - id: osf.prereg-jgt3h-2026-04-22
   class: refuted
   by: script
@@ -2242,6 +2653,19 @@ entries:
     рост акций и фьючерсов на какао и что группа подтвердила гипотезу о влиянии какао на индукцию осознанных снов; данных
     не приведено. Не повторять.'
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:39
+- id: press-2024-06-10-economy-of-dreams.dual-use-and-personal
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: d8a4d7a9531e9b2a90177b06527d6fe16aeb607b331202fa779f905bb2217d2c
+  new_en: 'Not for outside use (status: stated): Dual-use framing contradicts Blokhin''s own 2023 answer ("More likely no
+    than yes"); it and the "combat parapsychology" framing should stay out of campaigns.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Рамка «двойного назначения» противоречит ответу самого Блохина
+    2023 года («скорее нет, чем да»); её и рамку «боевой парапсихологии» в кампаниях не используем.'
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
 - id: press-2024-06-10-economy-of-dreams.four-countries
   class: weakened
   by: editor
@@ -2305,6 +2729,77 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года говорит, что программисты лидировали
     в исследовании индукции осознанных снов; по статье не проверено.'
   source: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
+- id: pub-banchenko-business-model.osf-2024
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 98c2457d78a3081ce495b230528db128fa331dcecb9fe4e971f0e1ec7bbabf12
+  new_en: The Banchenko Business Model text is an OSF preprint, not a journal article.
+  new_ru: Banchenko Business Model — препринт на OSF, не журнальная статья.
+  source: https://osf.io/3k7tn
+  reason_en: An old row number is removed.
+  reason_ru: Убран старый номер строки.
+- id: pub-banchenko-business-model.osf-doi
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: e8b55ed6fc5c19d58ee30bca37a841a3fb19ce2331a2bd23b1445eea872b4d8b
+  new_en: An OSF preprint (10.31219/osf.io/3k7tn).
+  new_ru: Препринт на OSF (10.31219/osf.io/3k7tn).
+  source: https://doi.org/10.31219/osf.io/3k7tn
+  reason_en: That there is no other DOI is stated as a search result.
+  reason_ru: Отсутствие другого DOI подано как результат поиска.
+- id: pub-banchenko-market.induction-result-as-restated
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: be492c4bbbbdbcda88f75eb76936128272dd366529b7a818bd52b90caf5f8ca9
+  old_en: In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times.
+  old_ru: В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз.
+  new_en: In the 2023 pilot 7 of 18 participants reported a lucid dream, two of them shortly after the course ended; five
+    reported between two and six.
+  new_ru: В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания курса;
+    у пятерых таких снов было от двух до шести.
+  source: https://doi.org/10.55186/2413046X_2023_8_8_414
+  reason_en: Two of the seven dreams came shortly after the course.
+  reason_ru: Два из семи снов пришлись на время вскоре после курса.
+- id: pub-banchenko-market.what-it-is
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 3e509b216de7f750dc5ca776fa9951016bd162442a5372a214e02eccaddde5e2
+  new_en: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers'
+    own digital tokens; it describes an idea, not a result.
+  new_ru: Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей
+    авторских цифровых токенов; описана идея, а не результат.
+  source: https://doi.org/10.55186/2413046X_2023_8_8_414
+  reason_en: The published abstract names the sale of authors' tokens as the funding model.
+  reason_ru: Опубликованная аннотация называет моделью финансирования продажу авторских токенов.
+- id: pub-bci-neural-review.dated-2025-10
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 76aac5e915afb5fa82ef7b36999fe4fa3a30472321e8f2d23d6eed31d618b36a
+  new_en: The BCI neural review is dated October 2025.
+  new_ru: Обзор по BCI датирован октябрём 2025 г.
+  source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:10
+  reason_en: The source is now the public record of the report.
+  reason_ru: Источником стала открытая карточка отчёта.
 - id: pub-chrono-regulatory.caveat-no-ethics
   class: weakened
   by: editor
@@ -2533,6 +3028,38 @@ entries:
   source: https://doi.org/10.15761/JBN.1000134
   reason_en: 'The year 2023 is no longer stated as fact: the hub registry gives 2023 and Crossref gives 2022.'
   reason_ru: '2023 год больше не утверждается как факт: в реестре хаба 2023, в Crossref 2022.'
+- id: pub-lucid-dreaming-induction.routine-components
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 0accbaa96c179b60c1caf853e3c7aed2946e75a3646f7b61f2387a0eb1024b44
+  old_en: The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening,
+    a handwritten dream journal and hourly reality checks.
+  old_ru: 'Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером,
+    рукописный дневник снов и ежечасные проверки реальности.'
+  new_en: The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening,
+    a dream journal and reality checks several times a day.
+  new_ru: 'Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером,
+    дневник снов и проверки реальности несколько раз в день.'
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3
+  reason_en: The paper does not say the journal is handwritten; reality checks are hourly only on the first two days.
+  reason_ru: Статья не говорит, что дневник рукописный; ежечасные проверки — только в первые два дня.
+- id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - proven
+  - proven
+  key: a1e2dd93501ac365c723f83be1fda36ad84be8859d8931d43b95abef1e47739e
+  new_en: 'Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it
+    measured none of the biological ones.'
+  new_ru: 'Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может
+    работать; ни одна биологическая не измерялась.'
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3
 - id: public-claims.ai-model-therapy-2023
   class: weakened
   by: editor
@@ -2959,6 +3486,19 @@ entries:
   reason_en: The statement now names copper sulphate pentahydrate, rules out only bulk linear piezoelectricity, and adds the
     same for pyroelectricity.
   reason_ru: Теперь назван пентагидрат сульфата меди, исключён только объёмный линейный пьезоэффект и добавлено то же о пироэффекте.
+- id: ref-beevers-lipson-1934-cuso4.record
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 7bcee67fbcecf390739baa3200731f9c90af69baf997aefb8b0959e6530fa95a
+  new_en: 'External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570.'
+  new_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.'
+  source: https://doi.org/10.1098/rspa.1934.0173
+  reason_en: '"First" is not supported by the record.'
+  reason_ru: «Первая» записью не подтверждено.
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading
   class: value_fixed
   by: editor
@@ -2976,6 +3516,17 @@ entries:
   source: https://doi.org/10.3389/fpsyg.2020.01383
   reason_en: The paper shows one night for each MILD group and two nights for the control group of 11.
   reason_ru: По статье в каждой группе MILD была одна ночь, а в контрольной из 11 человек две.
+- id: ref-jain-mills-2010-biofield.finding
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - proven
+  - proven
+  key: 1b0f578f2e0e7a83d6a9f6c5efab2e37ea66ff3f34966d7d0c535c78c4cfdd43
+  new_en: 'Not for outside use (status: documented): '
+  new_ru: 'Не для внешнего использования (статус: задокументировано): '
+  source: https://doi.org/10.1007/s12529-009-9062-4
 - id: ref-jorgensen-tyers-2004-growth-division.asrp-use
   class: clarified
   by: editor
@@ -3276,7 +3827,7 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): Выводы science-documents по уровню опоры: E0 269, E1 461; ядро
     33 по уровню E0 12, E1 21, по основе own-text 17, own-data 9, study-text 7. В контент-хабе `proven` у собственного текста
     значит лишь: документ это говорит.'
-  source: sources/science-documents/knowledge/README.md:1
+  source: sources/science-documents/knowledge/README.md:33
 - id: science-documents.kc-articles-state-own-evidence-limits
   class: added
   by: script
@@ -3467,6 +4018,19 @@ entries:
     сил между «тонкими телами», которое можно считать по формулам гравитации; это учение автора без измерений, наружу его
     можно подавать только как метафору школы.'
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:175
+- id: sixth-channel-tarot-spread-article-2020.what-it-is
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 2a322ccfb358a31142094af857cf225f7e5821eefd23c3247231cdddc5798e37
+  new_en: The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020.
+  new_ru: Школа опубликовала свой метод одного расклада таро - расклада 6-го Старшего аркана - в 2020 году.
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml:8
+  reason_en: Line counts are given for each language.
+  reason_ru: Число строк дано для каждого языка.
 - id: stanford-nolan.c22-admin-handoff
   class: weakened
   by: editor
@@ -3541,6 +4105,45 @@ entries:
   source: https://habr.com/ru/articles/947040/
   reason_en: The wording now relies on ASRP's own report of a demo video and says the report documents no win.
   reason_ru: Теперь утверждение опирается на сообщение самой ASRP о деморолике и говорит, что сведений о победе в нём нет.
+- id: three-dimensional-time.definition
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 4c5ee81f55a6351f09e59496cfe9ca796b2a43d92ed84e54e70b470b061fb296
+  new_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
+  new_ru: Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
+  source: https://doi.org/10.1142/S2424942425500045
+  reason_en: The T+/T0/T- notation is ASRP's own and is not from the external paper.
+  reason_ru: Обозначения T+/T0/T- принадлежат ASRP, а не внешней статье.
+- id: tiktok-asrp-tech.main-reach
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 0423c0d0db11981c5b2d6dd2be40c28b4d4699d8013046616d45a5f9d7b61d1c
+  new_en: ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2).
+  new_ru: Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2).
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:168
+  reason_en: The source does not describe the content as derivative.
+  reason_ru: Источник не называет материалы производными.
+- id: uap-literature-base.verdict-totals
+  class: weakened
+  by: editor
+  external: 'no'
+  status:
+  - proven
+  - proven
+  key: 6f99ecd73da0139f9eec633552b5f6c901c07a109c158d9b825f232d07a7747f
+  new_en: 'Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2
+    are overstated and 8 are misreported.'
+  new_ru: 'Не для внешнего использования (статус: задокументировано): Из внешних источников, на которые ссылается исследование
+    UAP, 15 процитированы верно, 2 преувеличены, 8 переданы неверно.'
+  source: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:38
 - id: uap-reverse-engineering.course-in-development-2026-12-21
   class: added
   by: script
@@ -3765,3 +4368,29 @@ entries:
   new_en: Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE).
   new_ru: Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE).
   source: sources/research-hub/README.md:130
+- id: vidrush.derivative-fanout
+  class: weakened
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 2733ec199be9cc2cbc0c59ef580e1e3f21565f9650f6991037679045b11a24b0
+  new_en: 'Not for outside use (status: stated): ASRP''s plan is to produce most social posts automatically from a few primary
+    materials; the public map shows a target, not a running system.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): По плану ASRP большинство соцпостов должно автоматически производиться
+    из нескольких первичных материалов; открытая карта показывает цель, а не работающую систему.'
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51
+- id: youtube-asrptech.main-reach
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: 90bea76617a82ae8c917a06d9540bba0bc4da23bf839fcbcbb9bb28716af7649
+  new_en: ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
+  new_ru: Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:174
+  reason_en: The source does not say the content lives nowhere else.
+  reason_ru: Источник не говорит, что этих материалов больше нигде нет.

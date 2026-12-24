@@ -134,12 +134,13 @@ Original claim refuted. Correction — The Gaia papers the lecture cites are rea
 
 ### `artifacts.hub-lessons`
 
-Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03 hub date; EN file holds 50 of the 116 RU lines) and the 2025 crystals-and-chakras article. The 2020 fragments name the author as Lord Denis Banchenko.
+Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03 hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras article. The 2020 fragments name the author as Lord Denis Banchenko.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml#L13
 - **Say (EN):** The Artifacts course has four published fragments on the school site, from 2020 to 2025.
 - **Говорить (RU):** У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
+- **Replaces:** `artifacts.hub-lessons@2025-09-29`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-artifacts.link-object-to-person-ar-analogy"></a>

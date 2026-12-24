@@ -353,15 +353,16 @@ On UFO sightings Pavlov says: "I am extremely skeptical about any messages regar
 
 ### `asrp-media.giza-what`
 
-Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12, topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.
+Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12, topic "UAP and Cosmology") is a conversation of 14 labelled questions after an introductory one with Dmitry Pavlov, introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-03-12 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-03-12 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L3-L9
 - **Say (EN):** In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time.
 - **Говорить (RU):** В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института, работающего над финслеровыми моделями пространства-времени.
+- **Replaces:** `asrp-media.giza-what@2025-03-12`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.hyperbolic-fields-2025-03-12"></a>

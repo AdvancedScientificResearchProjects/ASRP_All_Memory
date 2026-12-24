@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Body Food System is registered with the US Copyright Office as TXu002116250 (a copyright record, not a patent); the public record is publicrecords.copyright.gov record 30445851, linked from the 2021 press item on Body Food System.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-19 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** publicrecords.copyright.gov
 - **Archive:** unknown
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30445851
 - **Say (EN):** Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent.
 - **Говорить (RU):** У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент.
+- **Replaces:** `copyright-txu002116250.public-record@2026-12-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

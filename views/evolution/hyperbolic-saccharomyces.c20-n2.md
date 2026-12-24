@@ -9,9 +9,9 @@
 
 [Evidence history](../evolution.md)
 
-The reported +83% is a two-cycle image count contrast sensitive to label matching.
+The reported +83% is a difference in image cell counts from two cycles only.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-24 · Journal cutoff 2026-12-24
 
 E1 · supports · ok · normal
 

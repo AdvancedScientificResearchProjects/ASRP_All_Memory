@@ -233,13 +233,14 @@ In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had m
 
 Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L21
 - **Say (EN):** Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
+- **Replaces:** `hyperbolic-agricultural.no-backer-object@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.oq-agr-1"></a>

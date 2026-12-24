@@ -312,13 +312,14 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?" 
 
 Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of them only as PROBABLE matches: postnews.ru and the 2022-01-18 announcement), and 5 have no outside original (insomnia explainer 2023-02-28; "How to Learn Lucid Dreaming" 2022-01-24; BTC/NFT 2022-09-23; shared-dream digest 2024-01-18; the Moscow Economic Journal page itself, replaced by a phasetoday.com mirror). Liveness was not re-checked on 2026-11-20.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/README_pre-showcase_52b5a7a.md#L87
 - **Say (EN):** About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.
 - **Говорить (RU):** Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
+- **Replaces:** `press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.typology"></a>

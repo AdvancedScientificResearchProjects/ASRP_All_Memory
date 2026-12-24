@@ -11,10 +11,11 @@ Around these facts: [definition](../../pages/definitions.md#article-crystals-and
 
 Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version would have to be translated.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L1
 - **Say (EN):** Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version would have to be translated.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
+- **Replaces:** `crystals-chakras-article-2025.en-file-is-russian@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.four-testable-pathways"></a>

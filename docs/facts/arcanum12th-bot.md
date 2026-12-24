@@ -11,10 +11,11 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · c
 
 Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article, which ends with a step "Go to the Arcanum12th bot".
 
-- **Status:** documented · **source support:** supports · **as of** 2023 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2023 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Say (EN):** ASRP media articles on the dream research lead readers to the Arcanum12th bot.
-- **Говорить (RU):** Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th.
+- **Говорить (RU):** Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
+- **Replaces:** `arcanum12th-bot.media-chain@2023`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-bot.origin-2023-media"></a>
