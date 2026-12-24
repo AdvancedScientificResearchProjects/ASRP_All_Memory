@@ -4,7 +4,8 @@
 
 A reference is closed when it is a `sources/...` path outside rules/public-sources.yaml, an `ext/<repo>/...` path or a
 github.com/AdvancedScientificResearchProjects/<repo> link to a repository not in rules/public-repos.yaml, or a
-`private/...` path, or a `v1:` reference (memory v1 lives only in closed history). Public records carry `closed ASRP materials` instead; the exact reference is kept in
+`private/...` path, or a `v1:` reference (memory v1 lives only in closed history). The descriptive id of a hub claim that is
+not in the public registry, and `<corner>:<finding id>` of a non-public study, are closed references too. Public records carry `closed ASRP materials` instead; the exact reference is kept in
 private/brain/closed-sources.yaml (tools/mask_closed_sources.py).
 """
 import fnmatch
@@ -21,6 +22,10 @@ ORG = "AdvancedScientificResearchProjects"
 SRC_RE = re.compile(r"(?<![\w/.-])(?:sources|private)/[^\s'\"`)\]>|,;]+")
 EXT_RE = re.compile(r"(?<![\w/.-])ext/([A-Za-z0-9._-]+)/[^\s'\"`)\]>|,;]*")
 V1_RE = re.compile(r"(?<![\w/.-])v1:[^\s'\"`)\]>|,;]+")   # memory v1: old history only (not public)
+HUB_RE = re.compile(r"(?<![\w/:.-])(?:asrp\.)?research-hub:(c-[a-z0-9-]*[a-z0-9])")
+HUB_LIST_RE = re.compile(r"(?<!passing )\bhub claim\(s\): ((?:(?:c-[a-z0-9-]*[a-z0-9]|closed ASRP materials)(?:,\s*)?)+)")   # note of a generated hub-claims link
+CORNER_RE = re.compile(r"(?<![\w/:.-])([a-z0-9][a-z0-9-]*):[a-z]{1,3}-[a-z0-9…-]*[a-z0-9]")   # `…`: a shortened id still tells the finding
+CLOSED_ID_RE = re.compile(r"([a-z0-9][a-z0-9.-]*):[a-z]{1,3}-[a-z0-9…-]+")   # `<corner>:<id>`; masked as `<corner>:(closed …)`
 GH_RE = re.compile(r"https?://github\.com/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
 
 
@@ -34,7 +39,10 @@ class Closed:
     def __init__(self, root=ROOT):
         root = Path(root)
         self.configured = (root / "rules/public-sources.yaml").exists()
-        ps = (_ld(root / "rules/public-sources.yaml") or {}).get("public") or []
+        rules = _ld(root / "rules/public-sources.yaml") or {}
+        ps = rules.get("public") or []
+        self.hub_claims = set(rules["hub_claims"]) if "hub_claims" in rules else None   # None: rule not configured
+        self.corners = set(rules.get("closed_corners") or [])
         self.roots = {e["path"].rstrip("/"): list(e.get("nested") or []) for e in ps}
         self.repos = {r.lower() for r in ((_ld(root / "rules/public-repos.yaml") or {}).get("public") or [])}
 
@@ -60,6 +68,11 @@ class Closed:
         out += [m.group(0) for m in EXT_RE.finditer(s) if m.group(1).lower() not in self.repos]
         out += [m.group(0) for m in V1_RE.finditer(s)]
         out += [m.group(0) for m in GH_RE.finditer(s) if re.sub(r"\.git$", "", m.group(1)).lower() not in self.repos]
+        out += [m.group(0) for m in CORNER_RE.finditer(s) if m.group(1) in self.corners]
+        if self.hub_claims is not None:
+            out += [m.group(0) for m in HUB_RE.finditer(s) if m.group(1) not in self.hub_claims]
+            out += [i for m in HUB_LIST_RE.finditer(s) for i in re.findall(r"c-[a-z0-9-]*[a-z0-9]", m.group(1))
+                    if i not in self.hub_claims]
         return out
 
 

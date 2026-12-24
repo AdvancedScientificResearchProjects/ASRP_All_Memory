@@ -27,7 +27,7 @@ propose the generated files `GROUNDS.md` and `GROUNDS.ru.md` by PR (ADR-0018 D12
 | Finding | One checkable statement, taken from a source with a verbatim quote. |
 | Argument | The corner's thesis and the premises that hold it up, each resting on findings. |
 | Run | One batch of agent work, with its inputs, outputs and models (replaces Hierarchy receipts, ADR-0006 D8). |
-| Global ID | `<corner>:<local-id>`, e.g. `hyperbolic-daat-crystal:f-lai-2012-eeg`. `<corner>` is the hub slug of the repo. |
+| Global ID | `<corner>:<local-id>`, e.g. `demo-study:f-lai-2012-eeg`. `<corner>` is the hub slug of the repo. |
 
 ## 2. Layout in a corner
 
@@ -170,7 +170,7 @@ premises:
     critical: true             # the thesis falls without it
     rests_on:
       - {finding: f-lai-2012-eeg-alpha, relation: supports}
-      - {finding: "banchenko-dream-research:f-sync-366", relation: hypothesis_source}
+      - {finding: "demo-study:f-count-366", relation: hypothesis_source}
     falsifiable_by_en: "…"
     falsifiable_by_ru: "…"
     assumptions_en: ["…"]
@@ -329,7 +329,7 @@ document:
     - {target: "research-hub:c-…", relation: explains, strength: direct, finding: f-time-med-…, note_en: "…", note_ru: "…"}
       # relation: explains | hypothesis_source | supports | undermines | qualifies | same_topic
       # strength: direct (the article names the study, device or result; `finding` quotes that) | thematic
-    - {target: "<study-slug>:(private finding)", relation: same_topic}   # A14: a private study, fact of the link only
+    - {target: "<study-slug>:(closed ASRP materials)", relation: same_topic}   # A14: a private study, fact of the link only
   links_other_hubs:                       # courses, media, products: global id if a corner, else "<kind>: <name>"
     - {target: "course: Lucid Dreams", relation: promotes, note_en: "…", note_ru: "…"}
       # promotes | mentions | part_of | cites | same_topic
@@ -454,10 +454,13 @@ They are closed here; numbering follows the ADR.
 
 - **A14 private-study link.** When the hub is public (`hub_public`, ADR-0007 D9, ADR-0008 D8) and a document is
   linked to a study that is not public, `links_research` carries only the fact of the link:
-  `target: "<study-slug>:(private finding)"` — the study slug, never a finding, premise or claim id. `relation` is
+  `target: "<study-slug>:(closed ASRP materials)"` — the study slug, never a finding, premise or claim id. `relation` is
   required as usual (K22 still applies: a retelling of ASRP research is `explains`). `strength` may be left out or set
   to `unknown`; `direct` and `thematic` are not allowed, because nobody outside the closed module can check them.
   `note_en/note_ru` must be absent or null (no text of the private claim). `unknown` with any other target is an error.
+  Since 2026-12-24 (owner) the form is `(closed ASRP materials)`, the wording of ADR-0009 D9; the earlier
+  `(private finding)` is still accepted. It is also the form for a hub claim that is only in the closed registry
+  (`research-hub:(closed ASRP materials)`). Names of closed studies stay public.
   The local `finding` may be given (it is the document's own public text). The target is not resolved with
   `--corners`; the full link, with its id and strength, lives in the closed module. Checks: schema (K1: target
   pattern, `strength` required for every other target, no note) and K19 (slug is another corner; `unknown` only here);
@@ -473,11 +476,13 @@ They are closed here; numbering follows the ADR.
 - ADR-0008 A14 (link to a private study) is the corner-side case of ADR-0009 D4: the public side shows only the fact
   that a link exists.
 - Nothing else in 1.2 changes; corners that pass 1.2 pass 1.3.
-- Since 1.4 the form `<study-slug>:(private finding)` is being replaced by `target: closed` (§15.5).
+- Since 1.4 the form `<study-slug>:(private finding)` and the form `<corner>:(closed ASRP materials)` (§13.3) are replaced by
+  `target: closed` with a key (§15.5); they are accepted with a warning.
 
 ## 15. Version 1.4 — grounds: what a statement rests on (2026-12-24, ADR-0018)
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
+Not implemented yet: the snapshot, `refresh`, `sync` and the generated blocks. `grounds-check` and the schemas are.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
 nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5). A repository without a corner may hold `grounds.yaml` alone.
 
@@ -611,8 +616,12 @@ disproved; a public mark says which of the two happened.
 2. **A ground must reach a root** without passing through the statement, its record or the file it stands in. Roots are
    an outside source (not made by ASRP or its people and not a retelling of ASRP material), or a data series, protocol,
    registration or original document declared in `brain/evidence.yaml`. ASRP's own publication is a root only if declared
-   there. The DOI, URL and file of one work are one node. A source of unknown origin does not count. A memory fact, a hub claim, a README and a press text are never roots. Otherwise the ground is circular and does not
-   count: a warning in old data, an error in a new link.
+   there: an article in an outside journal, a deposit with a DOI. ASRP Science (10.66082) is our own imprint and is never
+   a root. The DOI, URL, registry record and file of one work are one node. A source of unknown origin does not count, so
+   `publisher_affiliation` must be `independent`. A memory fact, a hub claim, a README, a press text, a blog and a profile
+   (`never_roots`) are never roots. Otherwise the ground is circular and does not count: an error for
+   `basis: grounded`, a warning for the other values of `basis`. A root with `pin_required` (a specification, a plan) needs a
+   pin on every link of a statement with `basis: grounded` that reaches it.
 3. **Roots are counted, not links.** Three retellings of one series are one root.
 4. **Only `relies_on` and `derived_from` can ground a statement,** and `replicates` through its own data. A `derived_from`
    read from `hypothesis_source` shows where the idea came from and never grounds. `same` in a hub claim counts only

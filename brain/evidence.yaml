@@ -85,10 +85,17 @@ roots:
 - {root: 'series:yeast', corner: hyperbolic-saccharomyces, path: results/}
 - {root: 'series:yeast', corner: hyperbolic-saccharomyces, path: reports/2026-06-09_density-analysis/}
 - {root: 'doc:yeast-protocol', corner: hyperbolic-saccharomyces, path: reports/experiment_protocol_en.md}
-- {root: 'doc:yeast-osf-preregistration', corner: hyperbolic-saccharomyces, path: OSF_PREREGISTRATION.md}
+- root: 'doc:yeast-osf-preregistration'
+  corner: hyperbolic-saccharomyces
+  path: OSF_PREREGISTRATION.md
+  pin_required: true
+  note_en: The text has no DOI yet and holds a result that was added after the experiment; it grounds the plan, not the result.
+  note_ru: DOI ещё нет, в тексте есть результат, внесённый после опыта; это основание для плана, а не для результата.
 - {root: 'series:plants', corner: hyperbolic-agricultural, path: data/}
 - {root: 'series:plants', corner: hyperbolic-agricultural, path: results/}
-- {root: 'series:plants', corner: hyperbolic-agricultural, path: studies/2026-11-28-channel17/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: studies/2026-11-28-channel17/evidence/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: studies/2026-11-28-channel17/frames/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: studies/2026-11-28-channel17/originals/}
 - {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-06-16_llm-blind-photo/}
 - {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-06-29_exp29-setup-observation/}
 - {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-07-02_microscopy-cell-structure/}
@@ -121,3 +128,6 @@ roots:
 - {root: 'doi:10.58372/2835-6276.1206', doi: 10.58372/2835-6276.1206}
 - {root: 'doi:10.58372/2835-6276.1206', corner: research-hub, path: reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf}
 - {root: 'doc:osf-gwa9e', doi: 10.17605/OSF.IO/GWA9E}
+
+# Hosts whose pages are never a root: press, blogs and profiles, also when ASRP people wrote or paid for the page (ADR-0018 D15).
+never_roots: [astanahub.com, eurekalert.org, habr.com, medium.com, tproger.ru, udemy.com]
