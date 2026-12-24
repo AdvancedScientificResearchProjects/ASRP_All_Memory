@@ -229,7 +229,7 @@ Not for outside use (status: stated): QTDSA is a concept and specification only,
 
 Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Минимум каналов: ТЗ — 8, Фаза 1 — 4–8, issue-шаблон — не менее 8 (какой — ворота Фазы 1?); разрешение «≤10–50 пс» против «≤50 пс»; атомные часы Фазы 4 против эталонов GPSDO/рубидий/OCXO
@@ -242,7 +242,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L314
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет состав команды («TBD»); контакт для инвестиций («pending», без URL)
@@ -285,7 +285,7 @@ The QTDSA snapshot provides design targets but no measurement series. The propos
 
 The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself says hardware is not built, firmware not written, data not collected.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
@@ -301,7 +301,7 @@ The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA pat
 
 Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks last. Design targets without hardware or measurements; formula not validated; no phase started.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
@@ -317,7 +317,7 @@ Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_cor
 
 Claim: the term 'Quantum-Grade' in the name. It is not defined in the text.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA

@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: stated): Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP's article, and that the group confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

@@ -37,7 +37,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства.

@@ -25,7 +25,7 @@ Not for outside use (status: documented): A 2020 article by the school's founder
 
 Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-21 · external: no
+- **Status:** documented · **source support:** supports · **as of** 2020-10-09 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161
 - **Say (EN):** Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Курсы 2020 года - короткие курсы выходного дня; в статье цены указаны в тройских унциях золота с эквивалентом в фунтах стерлингов.

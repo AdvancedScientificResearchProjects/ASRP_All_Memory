@@ -40,7 +40,7 @@ ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE
 
 The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Biomedical Engineer), citing the owner ruling of 2026-12-19; it lists Mykhailo Kapustin as CTO and co-founder.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

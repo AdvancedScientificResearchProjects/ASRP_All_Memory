@@ -27,7 +27,7 @@ The map says seven topics were featured in external media under the asrp.tech 'T
 
 Agent count over the press archive (29 items) and the media archive (29 documents) plus four items found on the web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated): outside-outlet items by year 2021: 7, 2022: 7, 2023: 12, 2024: 5 (3 archived plus the 2 tproger articles found on the web), 2025: 1, 2026: 0; ASRP.media items by year 2023: 20, 2024: 3, 2025: 6, 2026: 0. All outside items found are in Russian-language outlets; ASRP.media is EN/RU. No outside item after 2025-09-17 was found.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -88,7 +88,7 @@ Founder's line in the interview: "Have you noticed that dreams are forgotten aft
 
 Plan as described: record the artist's polysomnography, then EEG through a portable neurointerface while painting, film everything, hang the painting in a gallery and record visitors' EEG while they look; "This concept is currently in the implementation stage" and "we are preparing for a large-scale study". No viewer data are reported in the interview.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-12-18 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -339,7 +339,7 @@ Pavlov states the limits himself: "Our theory, which we have not yet fully creat
 
 On UFO sightings Pavlov says: "I am extremely skeptical about any messages regarding observations of devices from a highly developed civilization", keeps the speed-of-light limit, and calls his own "perpendicular worlds" idea "quite serious fiction". He nevertheless asserts that the pyramids are an engineering device of an earlier advanced civilisation that acted remotely.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-03-12 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-03-12 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -539,7 +539,7 @@ Outside voices in the 29 media documents, by reading: sleep and dream researcher
 
 The 2026-07-10 check of the original 29 press mentions (2021–2024) recorded 24 live links (18 with full text, 6 metadata-only) and 5 not found by web search. The archive states that outlet names and dates come from the original articles.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-07-10 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

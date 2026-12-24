@@ -539,7 +539,7 @@ statements:
     source:
       source_id: s-66d4d90895a1c560dec42a93ec6a38fa69b7171bfeaf71366600595879beb19b
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -891,7 +891,7 @@ statements:
     also:
     - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -952,7 +952,7 @@ statements:
     also:
     - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1078,7 +1078,7 @@ statements:
     source:
       source_id: s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1354,14 +1354,14 @@ statements:
     source:
       source_id: s-4144fe38b39144e053c17e1504febb96c137c117fdf98993d5ec5b23593dd392
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1715,7 +1715,7 @@ statements:
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2118,7 +2118,7 @@ statements:
     source:
       source_id: s-02ed72b264e5daa7b9bd210c982aec5dec7f03588a223bac79588d9c8612aaa7
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2623,7 +2623,7 @@ statements:
     source:
       source_id: s-d7ea765393ef159de9f4017fed088ea68e8cb551d40f51374fbaacf011280a50
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2738,13 +2738,13 @@ statements:
     also:
     - source_id: s-f9f45160becec04499d8d3486a5793690c199ce0457e99c41cd8ce7954fd44f5
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-43d5b3392f737e21fbf34d76fc3138b40ddb0cc08dc50e23f30e31a3340a8f83
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2908,7 +2908,7 @@ statements:
     source:
       source_id: s-a79192aa7e7276385239b830f9e619c219ec206c893ea2ad17511f93ffa0ea6d
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2992,4 +2992,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 8fb32ae0de77a4a01b7ad4900f1e45897cb29adef133a3edc595343461bdf567
+checksum: 0a91e14a22ffc1705481587a4ec46dae61a097b3313adf8098d6a1214c895609

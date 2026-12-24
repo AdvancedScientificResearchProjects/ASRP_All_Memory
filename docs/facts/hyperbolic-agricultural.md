@@ -207,7 +207,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-16 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-16 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L95
 - **Say (EN):** A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.
 - **Говорить (RU):** Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
@@ -327,7 +327,7 @@ The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgre
 
 Preliminary photos span 2026-05-02..2026-06-10; 2026-07-07 working summary on 'censor' sessions before a blind plant protocol; 2026-07-08 batch 'earlier samples' (frames 29.06-02.07) received.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/README.md#L47
 - **Say (EN):** The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026.
 - **Говорить (RU):** Предварительные фото агро-исследования охватывают 2 мая - 10 июня 2026; партия «earlier samples» поступила 8 июля 2026.
@@ -422,7 +422,7 @@ The reported frame-level density p-value of 0.002 reproduces after rounding (0.0
 
 The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -452,7 +452,7 @@ Not for outside use (status: documented): The agricultural report itself names i
 
 No quantitative RCT results exist; target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo is assigned to any of the 13 RCT bins; CH19 and CH21 have 0 photos.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study

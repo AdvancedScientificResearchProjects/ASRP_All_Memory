@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#forecasting-paper-ba
 
 Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown

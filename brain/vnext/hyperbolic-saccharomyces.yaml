@@ -189,7 +189,7 @@ statements:
     also:
     - source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2469,4 +2469,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: bb8ec3445b631ec3467c46fed61e36a66467ca6469a8989930f9da89f5f3fc9b
+checksum: 46c0eddabd06ec0c028c0e8beef3d6b075bde420816fae52e82e75afb54e4d0e

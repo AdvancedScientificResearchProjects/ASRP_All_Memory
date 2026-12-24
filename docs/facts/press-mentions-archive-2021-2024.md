@@ -150,7 +150,7 @@ SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep 
 
 Not for outside use (status: stated): Not for citing: popular IQ-decline figures without sources.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-05-17 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-05-17 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -264,7 +264,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-15 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-09-15 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

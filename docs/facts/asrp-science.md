@@ -69,7 +69,7 @@ Web check 2026-11-20 of the venues of the six ASRP-authored papers published out
 
 The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13), although the journal record is dated 2026-04-11.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-13 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-13 · checked 2026-11-20 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** The article header carries the date 13 Sept 2025; the journal record was created in April 2026.
 - **Говорить (RU):** В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.

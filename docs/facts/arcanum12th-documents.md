@@ -513,7 +513,7 @@ Not for outside use (status: stated): Six documents defer their key mechanisms (
 
 Not for outside use (status: stated): Four documents state that human brains are linked into one planet-wide system: the brains of all REM sleepers join into a 'biological mainframe' (two texts, near-identical wording), and the Schumann resonance synchronises the brains of all living beings (two texts); none cites a study of sleeping or synchronised humans.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

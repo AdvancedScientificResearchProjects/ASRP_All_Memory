@@ -80,7 +80,7 @@ Not for outside use (status: open): NOT FOUND.
 
 Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible but preliminary cross-system signal, not proof".
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -96,7 +96,7 @@ Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-
 
 Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP's article and "confirmation" of a cacao hypothesis; no data and no cocoa study is in memory. Never repeat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP's article and "confirmation" of a cacao hypothesis; no data and no cocoa study is in memory. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в интервью 2024 года заявлен рост акций почти на 90% после статьи ASRP и «подтверждение» гипотезы о какао; ни данных, ни исследования какао в памяти нет. Не повторять.
@@ -140,7 +140,7 @@ Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensi
 
 Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-06-16 · checked 2026-11-21 · external: caveat
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -373,7 +373,7 @@ Original claim refuted. Correction — The article's title does not by itself es
 
 Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности.
@@ -386,7 +386,7 @@ Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not m
 
 Not for outside use (status: open): NOT FOUND: the article prints no test, p-value or confidence interval.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-04-11 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-04-11 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the article prints no test, p-value or confidence interval.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в статье нет ни теста, ни p-значения.
@@ -546,7 +546,7 @@ Not for outside use (status: stated): Stated only: a promise of financial return
 
 Not for outside use (status: open): NOT FOUND: no reference given.
 
-- **Status:** open · **source support:** supports in part · **as of** 2022-01-25 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2022-01-25 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L29
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no reference given.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: ссылки нет.
@@ -559,7 +559,7 @@ Not for outside use (status: open): NOT FOUND: no reference given.
 
 Not for outside use (status: open): NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement, programme or joint output is in memory.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L119
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement, programme or joint output is in memory.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: конференция в Падуе и план объединить исследования заявлены только стороной ASRP; ни соглашения, ни программы, ни совместного результата в памяти нет.
@@ -673,7 +673,7 @@ Not for outside use (status: open): NOT FOUND: the founder says in a 2022 interv
 
 Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to partially synchronize dreams ... We managed to combine dream elements in a group of seven people."
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-06-10 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -690,7 +690,7 @@ Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to
 
 Not for outside use (status: stated): Stated only (overstated): the published paper notes, without numbers, that some clients' dreams turned negative and then neutral.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

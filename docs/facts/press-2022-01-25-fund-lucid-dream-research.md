@@ -59,7 +59,7 @@ Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT
 
 Not for outside use (status: stated): Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2022-01-25 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2022-01-25 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

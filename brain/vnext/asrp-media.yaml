@@ -1303,7 +1303,7 @@ statements:
     source:
       source_id: s-c3548807a79af09e62a2f520e8b2205b1281bfa51711dbf2f7983300861a4972
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2433,4 +2433,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: ff8d53efc6bada07e386254f04fc9b70ac98454e99248089645358d385d327bd
+checksum: 11c1dfab1020f52b029ecb5470005ac3c12f77278ec26e7d7e73cd2e2588754b

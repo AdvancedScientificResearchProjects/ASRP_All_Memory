@@ -104,7 +104,7 @@ Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hu
 
 The catalog groups the 15 courses into six groups: engineering stack 6 (microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging; suggested order: microelectronics, embedded systems, RTOS, protocols, then robotics or security), artificial intelligence 1 (AI agents), mathematics and physics 1 (Finsler geometry), body and health practice 2 (breathing practices, bodybuilding), consciousness and practice 4 (lucid dreams, tarot, extrasensory, artifacts), UAP studies 1 (UAP reverse engineering).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 6 groups
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L96
 - **Say (EN):** The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies.

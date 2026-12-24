@@ -635,7 +635,7 @@ statements:
     source:
       source_id: s-1d31590bfa65686d00aab10e5a12f0ffb8d1898813c3543049000f666fa51e0a
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1065,26 +1065,26 @@ statements:
     source:
       source_id: s-74e6ae16c28917c6cb0649af8ae3dfdcb9140224f88b01515d27732627bf2141
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b03daa6419202f6d4de719e84096bdf57407f98d1b353573fef50ff9ce78737a
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-4f46d5d2995d9c7c05ca897dae8980aed45f8d8f35446ffd66417c2a2e355560
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-2d7bb13023edd12400dd4b4792cf5760edb56358ec0d2e51f6de5be8fbe1fadd
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1321,4 +1321,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: fcac73d004700ace61dfc457c2b4d218138e65ccd178cbf458cabdb82a50ab8d
+checksum: 92f69f7e4a54b34d6269d4f686e40774dff69068298afdefb82692a873911ee5

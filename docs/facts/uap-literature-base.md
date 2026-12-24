@@ -37,7 +37,7 @@ Not for outside use (status: documented): The UAP study graph has a new, unpubli
 
 Not for outside use (status: open): Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L25
 - **Say (EN):** Not for outside use (status: open): Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не писать, что ИЮПАК признал 115-й элемент из-за повторения в GSI; писать, что он признан 30 декабря 2015 года.

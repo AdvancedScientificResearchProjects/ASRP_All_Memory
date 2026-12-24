@@ -64,7 +64,7 @@ The lecture describes the Tree of Sephiroth as the structure of the planet's con
 
 Not for outside use (status: stated): The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-09-30 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -248,7 +248,7 @@ Not for outside use (status: stated): The society-of-magi fragment is internal d
 
 Captions in the market lecture define tarot as "a system of cryptographic visual glyphs for tuning the consciousness and human brain to the corresponding systemic channels of Gaia" and attach example "forms" to the 13th, 15th, 17th and 20th Major Arcana; the 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully synchronizing the left and right hemispheres".
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207
 - **Say (EN):** Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck.
 - **Говорить (RU):** Подписи в лекции о рынке 2020 года называют таро системой визуальных глифов для настройки сознания и мозга на «системные каналы» Гайи; показаны четыре карты (13, 15, 17 и 20), а не вся колода.

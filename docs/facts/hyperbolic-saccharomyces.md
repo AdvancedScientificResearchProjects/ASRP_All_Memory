@@ -137,7 +137,7 @@ The journal mapping (81 data rows) resolves to 48 distinct dishes: 3 cycles x 4 
 
 Of 972 eyepiece photos, cell counts exist for 398 fields at 100x (cycles 2-3; CH0 82, CH17 112, CH19 110, CH21 94); 389 fields are 10x; cycle 1 has 186 journal fields (182 analysed) with no magnification split; the blind LLM scored 920 fields; occupancy was computed on all 972. The 18 PNG digital-microscope frames are not in the channel analysis.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L36
 - **Say (EN):** Cells were actually counted in 398 of the 972 photos; the other measures cover more photos.
 - **Говорить (RU):** Клетки реально подсчитаны на 398 из 972 снимков; остальные показатели охватывают больше снимков.
@@ -354,7 +354,7 @@ At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead
 
 Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 %), CH19 290 (n=250), CH21 200 (n=221, -35 %); per-field Spearman agreement at 100x: count vs occupancy 0.88, occupancy vs LLM 0.89, count vs LLM 0.81; at 10x occupancy vs LLM 0.62. The report notes the methods share the same images, so agreement does not exclude an imaging confound.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L123
 - **Say (EN):** A blind AI scoring gave the same order as the cell counter, but both looked at the same photos.
 - **Говорить (RU):** Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки.
@@ -423,7 +423,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Группа CH17+CH19 в README/гипотезах H9–H11, но не в условиях OSF, не в маппинге журнала, не в данных (N=25–50 под пять групп, в данных четыре); `data/README.md` — 198 фото/180 HEIC и «NOT attribute photos», против 990 изображений и маппинга; пилотные слепые прогоны предполагают окраску, которой не было; заголовок OSF («…Cell Dynamics and Morphology») против подзаголовка README («…Fermentation Dynamics»); «randomized double-blind» без записи рандомизации
@@ -520,7 +520,7 @@ The protocol's equipment table gives the emitter only by observable parameters: 
 
 Protocol exposure conditions: 80 minutes per session, Petri dishes, basement (-1 floor) in complete darkness at 10 C, lab on the 3rd floor at 18 C; DHT11 temperature/humidity sensor next to each sample and photoresistors for light. What the control dishes experienced (place, distance, device state) is not stated.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L16
 - **Say (EN):** Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood.
 - **Говорить (RU):** Чашки облучали 80 минут в тёмном подвале при 10 C; где стояли контрольные чашки, в протоколе не сказано.

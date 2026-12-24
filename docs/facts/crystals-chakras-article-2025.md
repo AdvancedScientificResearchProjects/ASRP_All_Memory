@@ -97,7 +97,7 @@ The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 to
 
 The article ends with the comparison of the two cited studies and has no conclusions section; it never names DAAT, a product, a growth method or any ASRP experiment of its own.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139
 - **Say (EN):** The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product.
 - **Говорить (RU):** Статья 2025 года - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт не назван.
@@ -181,7 +181,7 @@ Not for outside use (status: documented): Some sentences of the article are stro
 
 The article says chakras should be read not as mystical vortices but as neuro-endocrine nodes (nerve plexuses plus endocrine glands), "energy" as measurable quantities (local electromagnetic fields, ultra-weak photon emission, resonant modes of tissue), and crystals as a physical model of resonant structures that could couple to tissue through piezoelectricity, electromagnetic resonance and possibly quantum coherence.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

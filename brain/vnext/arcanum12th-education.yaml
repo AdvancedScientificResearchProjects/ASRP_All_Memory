@@ -666,7 +666,7 @@ statements:
     source:
       source_id: s-9aa6c252d8e23212ca8107267ed5e5ce48cabec7792d84ed40054db5546062c8
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -679,13 +679,13 @@ statements:
       level: LEVEL_U
     - source_id: s-7335870c2a360f49a954b09cffb5477a604c11b36efe9a4cc14f4bc2fa2515a2
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-36cdc120dba98b80ed8fafc0580e916dc09c8ec90b92809fb9dcecbe40612567
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1190,4 +1190,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: c7b39141682ef10b2928321df79b8433b0ae84b472f0f3afe78e4530cff99c7f
+checksum: e7f34ef115e00c3fd3bd65a99537288a90da826f269397683a8676cda741ffd1

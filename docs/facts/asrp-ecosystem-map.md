@@ -40,7 +40,7 @@ Not for outside use (status: stated): The ecosystem map is a self-portrait; 121 
 
 The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -57,7 +57,7 @@ The ecosystem README lists 12 components as 'active development' - its own label
 
 The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -288,7 +288,7 @@ Not for outside use (status: stated): Findings of ecosystem-map by evidence leve
 
 Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend is graded unconfirmed in the claim table, the figure description and the claims file, but contradicted in one gap entry that cites an AARO secondary statement that no such programme exists.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -416,7 +416,7 @@ Not for outside use (status: stated): The market pages grade their own outside f
 
 Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims checked, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -625,7 +625,7 @@ Model scenario in the ecosystem valuation page: the ecosystem aggregate, base sc
 
 Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -642,7 +642,7 @@ Model estimate in the ecosystem valuation page: the measured repository portfoli
 
 Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

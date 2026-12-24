@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/uap-reverse-engineering.md
 
 2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological double.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-04-09 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-04-09 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md
 - **Say (EN):** An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike.
 - **Говорить (RU):** Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника.
@@ -24,7 +24,7 @@ Around these facts: [story page](../../pages/projects/uap-reverse-engineering.md
 
 Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the 'bio/organic' prompt; the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped image.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-04-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-04-09 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L71
 - **Say (EN):** In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).
 - **Говорить (RU):** В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99).
@@ -37,7 +37,7 @@ Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0
 
 ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published; the catalog says claims about UAP propulsion, materials and origin are hypotheses, not established facts, and that the course does not confirm that any such technology exists (frame: research).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L6
 - **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026); the catalog treats UAP technology claims as hypotheses, not established facts.
 - **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами.
@@ -364,7 +364,7 @@ The report labels the SD of 0.1738 for five controls as a population SD (divisor
 
 The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 parameters; the report itself rejects independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the object earlier; no chance baseline.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L87
 - **Say (EN):** The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken.
 - **Говорить (RU):** ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет

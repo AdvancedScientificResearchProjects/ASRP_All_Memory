@@ -112,7 +112,7 @@ Not for outside use (status: stated): The lecture links psychoactive substances 
 
 The lecture "Assembly point" explains the term through the camera obscura: perception is assembled through a small opening that shows only a fragment of the whole; "the assembly point works like the hole of a camera obscura, only the hole is multidimensional". The position of the point is said to decide which part of reality a person perceives (their "picture of the world").
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-07 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-11-07 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L79
 - **Say (EN):** The school's lecture explains the "assembly point" with a camera obscura: we see only the part of the world our viewpoint lets through.
 - **Говорить (RU):** Лекция школы объясняет «точку сборки» через камеру-обскуру: мы видим только ту часть мира, которую пропускает наша точка зрения.
@@ -196,7 +196,7 @@ The course "The Art of Dreaming - The First Gates" is described in its lecture f
 
 The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres and subcortex of all sleeping people "are joined by means of biological communication systems into a single network", forming "a kind of biological mainframe". This is the author's thesis; the lecture offers no measurement of it in humans.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

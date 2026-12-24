@@ -91,7 +91,7 @@ The study repeats the interviewee's figure "approximately 70 atoms in 40 days" f
 
 Article with publication_date 2025-12-09, topic "UAP and Cosmology": an interview with an unnamed "representative of the Joint Institute for Nuclear Research" which the editorial note says was recorded on 2021-09-28 and held back for years; names are concealed. No byline in the English text.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2025-12-09 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L1-L13
 - **Say (EN):** In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy elements.
 - **Говорить (RU):** В декабре 2025 года ASRP.media опубликовало интервью 2021 года с неназванным представителем ОИЯИ (Дубна) о сверхтяжёлых элементах.

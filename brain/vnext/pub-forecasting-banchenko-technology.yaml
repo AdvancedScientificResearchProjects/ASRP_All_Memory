@@ -132,7 +132,7 @@ statements:
     also:
     - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -887,4 +887,4 @@ statements:
       the ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
       to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: ebfaf078f07a827388ea1179ee6673a0cad63b6772c773087d86cc71c51713e9
+checksum: 3a2b8e72d1990aeeb1ad4fe6a6ddde232bbd0812d1c0ced8bc12ff41a9b54a89

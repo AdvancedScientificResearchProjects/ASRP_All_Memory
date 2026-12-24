@@ -107,7 +107,7 @@ The author says that while writing he tried to find the most rational earthly or
 
 The author says the event happened on one summer evening in the city of Jambul (now Taraz); the year is not stated.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
