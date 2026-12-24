@@ -194,26 +194,28 @@ The regression tables are extractable text. Table 1 has ten rows dated 21.12.202
 
 ### `pub-forecasting-banchenko-technology.submit-accept-publish-2024`
 
-Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.
+The first page of the forecasting paper (publisher PDF) prints: received 21 June 2024, accepted 30 June 2024, publication date 4 July 2024. Crossref gives 2024-06-30 as the date of online publication, the same day as the printed acceptance; its record was created on 2024-07-05.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
-- **Say (EN):** The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024.
-- **Говорить (RU):** Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** The forecasting methodology paper was received on 21 June 2024, accepted on 30 June and published on 4 July 2024, as printed in the paper. Crossref lists 30 June 2024 as the online date; cite 4 July 2024 as the publication date.
+- **Говорить (RU):** Статья о методологии прогнозирования получена 21 июня 2024, принята 30 июня и опубликована 4 июля 2024 — так напечатано в самой статье. В Crossref датой онлайн-публикации указано 30 июня 2024; датой публикации называть 4 июля 2024.
+- **Replaces:** `pub-forecasting-banchenko-technology.submit-accept-publish-2024@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-forecasting-banchenko-technology.venue-status-2026-11-20"></a>
 <a id="pub-forecasting-banchenko-technology.venue-status-2026-11-20"></a>
 
 ### `pub-forecasting-banchenko-technology.venue-status-2026-11-20`
 
-Web check 2026-11-20: the DOI is registered in Crossref by SciVision Publishers LLC ('Japan Journal of Research', ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). Receipt to acceptance took 9 days (21 to 30 June 2024). The fee charged was not found. The title suggests a Japanese journal; the registered publisher is a US company.
+Web check 2026-11-20: the DOI is registered in Crossref by SciVision Publishers LLC ('Japan Journal of Research', ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30 (the paper itself prints 4 July 2024 as its publication date), cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). Receipt to acceptance took 9 days (21 to 30 June 2024). The fee charged was not found. The title suggests a Japanese journal; the registered publisher is a US company.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ.
 - **Говорить (RU):** Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом в PubMed и DOAJ.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
+- **Replaces:** `pub-forecasting-banchenko-technology.venue-status-2026-11-20@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -42,23 +42,30 @@ facts:
     -> 615'
   verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
-  claim: 'The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call
-    the result exploratory; self-assessment: ''preliminary cross-system signal, not proof''.'
+  claim: 'Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%),
+    says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published: the
+    one-sided binomial test at 33.3% that the article names gives 0.024.'
   status: proven
   derived_from: [series:plasma]
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
   - sources/research-hub/metadata.yaml:615
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The plasma result is exploratory and not corrected for multiple comparisons.
-  say_ru: Результат по плазме — предварительный, без поправки на множественные сравнения.
-  supersedes: null
-  verified_by: provenance-auditor
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+  say_en: The plasma result is exploratory and does not survive correction for multiple comparisons. The article prints p = 0.027;
+    the one-sided binomial test it names gives 0.024 for 11 of 19 when recalculated.
+  say_ru: Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения. В статье напечатано p = 0,027;
+    названный в ней односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024.
+  supersedes: pub-chrono-regulatory.caveat-p-0.027-multiplicity@2026-11-19
+  verified_by: agent:facts-2026-12-24
+  note: '0.027 is the published number, 0.024 the recalculation: facts hyperbolic-blood-plasma.reanalysis-tail and hyperbolic-blood-plasma.comparative-llm-p-exact.
+    Both are below 0.05 before correction and above the threshold of about 0.008 that the article names after it. Re-sourced
+    2026-12-19 to the public record (ADR-0009 D4, A14).'
 - id: pub-chrono-regulatory.caveat-yeast-ch17
   claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
   status: proven

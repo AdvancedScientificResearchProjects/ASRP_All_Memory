@@ -47,7 +47,7 @@
 - Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~2.7 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~2.8 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.3 MB, raw file)
 
 ## Topic pages
@@ -452,7 +452,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-science.oq-jrn-1 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | asrp-science.oq-jrn-3 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | asrp-science.s-jrn-3 | 2026-11-19 | 2026-12-21 | — | unverifiable |
-| asrp-science.s-jrn-4 | 2026-11-19 | 2026-12-22 | 2027-06-20 | current |
+| asrp-science.s-jrn-4 | 2026-11-19 | 2026-12-24 | 2027-06-22 | current |
 | asrp-science.s-jrn-5 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | asrp-science.self-published-journal | 2026-11-19 | 2026-12-22 | — | unverifiable |
 | asrp-science.site-counters-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
@@ -556,7 +556,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | era-2020-school.daat-artifact-auction-2020 | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.first-gates-course-2020 | 2020-08-08 | 2026-11-20 | — | current |
 | era-2020-school.first-published-on-medium-facebook | 2020-11-14 | 2026-11-21 | — | current |
-| era-2020-school.press-mentions-2021-2024 | 2024-06-10 | 2026-11-20 | — | current |
+| era-2020-school.press-mentions-2021-2024 | 2024-06-10 | 2026-12-24 | — | current |
 | era-2020-school.system-channels-are-arcana | 2020-10-09 | 2026-11-20 | — | current |
 | era-2020-school.thread-2020-to-2026 | 2026-01-11 | 2026-11-21 | — | current |
 | era-2023-dream-publications.media-chronology | 2026-11-20 | 2026-11-20 | — | current |
@@ -626,9 +626,9 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-blood-plasma.c19-data-unlocated | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | hyperbolic-blood-plasma.c19-detector | 2026-11-19 | 2026-11-20 | — | unverifiable |
 | hyperbolic-blood-plasma.c19-multiplicity | 2026-11-19 | 2026-11-20 | — | unverifiable |
-| hyperbolic-blood-plasma.c19-pvalue | 2026-11-19 | 2026-11-19 | — | unverifiable |
+| hyperbolic-blood-plasma.c19-pvalue | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-blood-plasma.comparative-llm-2026-03-12 | 2026-03-12 | 2026-11-20 | — | unverifiable |
-| hyperbolic-blood-plasma.comparative-llm-p-exact | 2026-11-20 | 2026-11-20 | — | unverifiable |
+| hyperbolic-blood-plasma.comparative-llm-p-exact | 2026-11-20 | 2026-12-24 | — | unverifiable |
 | hyperbolic-blood-plasma.data-collection-2026-01-24 | 2026-01-24 | 2026-11-20 | — | unverifiable |
 | hyperbolic-blood-plasma.donor-files-under-review | 2026-12-19 | 2026-12-19 | — | unverifiable |
 | hyperbolic-blood-plasma.file-inventory-2026-11-19 | 2026-11-19 | 2026-11-20 | — | unverifiable |
@@ -647,18 +647,18 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-blood-plasma.llm-report-2026-02-26 | 2026-02-26 | 2026-11-20 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-1 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-2 | 2026-11-19 | 2026-12-21 | — | unverifiable |
-| hyperbolic-blood-plasma.oq-blp-3 | 2026-11-19 | 2026-11-19 | — | unverifiable |
+| hyperbolic-blood-plasma.oq-blp-3 | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-4 | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-7 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.osf-prereg-8q42f | 2026-11-19 | 2026-12-22 | — | unverifiable |
 | hyperbolic-blood-plasma.readme-no-coagulation-measure | 2026-11-20 | 2026-12-13 | — | unverifiable |
 | hyperbolic-blood-plasma.reanalysis-selection | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| hyperbolic-blood-plasma.reanalysis-tail | 2026-12-21 | 2026-12-21 | — | unverifiable |
+| hyperbolic-blood-plasma.reanalysis-tail | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-1 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-2 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-3 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-4 | 2026-11-19 | 2026-12-21 | — | unverifiable |
-| hyperbolic-blood-plasma.s-blp-5 | 2026-11-19 | 2026-11-19 | — | unverifiable |
+| hyperbolic-blood-plasma.s-blp-5 | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-6 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-7 | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-8 | 2026-11-19 | 2026-12-21 | — | unverifiable |
@@ -887,7 +887,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-bci-neural-review.what-it-is | 2026-11-20 | 2026-11-21 | — | unverifiable |
 | pub-chrono-regulatory.caveat-affiliation-proprietary | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
 | pub-chrono-regulatory.caveat-no-ethics | 2026-11-19 | 2026-12-22 | 2027-12-22 | current |
-| pub-chrono-regulatory.caveat-p-0.027-multiplicity | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
+| pub-chrono-regulatory.caveat-p-0.027-multiplicity | 2026-11-19 | 2026-12-24 | 2027-12-24 | current |
 | pub-chrono-regulatory.caveat-plants-rct-empty | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
 | pub-chrono-regulatory.caveat-yeast-ch17 | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
 | pub-chrono-regulatory.doi-first-hyperbolic-pub | 2026-07-19 | 2026-11-20 | 2027-11-20 | current |
@@ -928,8 +928,8 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-forecasting-banchenko-technology.psi-meta-analyses-cited | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-forecasting-banchenko-technology.published-2024 | 2024 | 2026-12-20 | 2027-12-20 | current |
 | pub-forecasting-banchenko-technology.regression-tables-values | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-forecasting-banchenko-technology.submit-accept-publish-2024 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |
-| pub-forecasting-banchenko-technology.venue-status-2026-11-20 | 2026-11-20 | 2026-11-21 | 2027-05-20 | current |
+| pub-forecasting-banchenko-technology.submit-accept-publish-2024 | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
+| pub-forecasting-banchenko-technology.venue-status-2026-11-20 | 2026-11-20 | 2026-12-24 | 2027-06-22 | current |
 | pub-gms-gfs-whitepaper.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |
 | pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
@@ -984,7 +984,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.all-dreams-prophetic-2021 | 2021-11-17 | 2026-11-21 | — | unverifiable |
 | public-claims.asrpart-canvas-valuations-2024 | 2024-12-18 | 2026-11-21 | — | unverifiable |
 | public-claims.atlantis-neurointerface-2021 | 2021-08-10 | 2026-11-21 | — | unverifiable |
-| public-claims.chrono-reproducible-signal-2026 | 2026-07-19 | 2026-11-21 | — | unverifiable |
+| public-claims.chrono-reproducible-signal-2026 | 2026-07-19 | 2026-12-24 | — | unverifiable |
 | public-claims.cocoa-shares-90-2024 | 2024-06-10 | 2026-12-21 | — | unverifiable |
 | public-claims.darpa-tesla-accreditations | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | public-claims.dream-matching-database-2023 | 2023-06-16 | 2026-12-21 | — | unverifiable |

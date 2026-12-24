@@ -30,14 +30,14 @@ statements:
   - id: asrp-science.s-jrn-3#t5
     text_en: 5 of 12 percentages in article 001 do not recompute from their own before/after.
 - statement: asrp-science.s-jrn-4
-  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
+  revision: 70feae6b3941d36c5909eb1fc748aaa7eab5e8bec2b7d42a2f295feca33162f4
   theses:
   - id: asrp-science.s-jrn-4#t1
     text_en: 'The claim for article 003 (hyperbolic field) reads: ''confirmed, though preliminary, empirical line''; patent.'
   - id: asrp-science.s-jrn-4#t2
     text_en: The article's text itself says it is not proof.
   - id: asrp-science.s-jrn-4#t3
-    text_en: The only significant blind detector has p=0.027, which does not survive Bonferroni.
+    text_en: The only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni.
   - id: asrp-science.s-jrn-4#t4
     text_en: External replication is excluded.
   - id: asrp-science.s-jrn-4#t5

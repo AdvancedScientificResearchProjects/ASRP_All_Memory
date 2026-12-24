@@ -16,14 +16,18 @@ statements:
   - id: pub-forecasting-banchenko-technology.published-2024#t2
     text_en: 'Publication #5 (Forecasting / Banchenko-Technology) is dated 2024.'
 - statement: pub-forecasting-banchenko-technology.submit-accept-publish-2024
-  revision: 8fb845f70dccbae3b495f541d2f44494931bc7bc726606065b0880b4922c0504
+  revision: 26a39f4d2dc1daf7496f46bce6b16acb3b9d653c07803ee7e9a6c0ef785b665d
   theses:
   - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t1
-    text_en: Paper 2 (forecasting methodology) was received on 2024-06-21.
+    text_en: 'The first page of the forecasting paper prints: received 21 June 2024.'
   - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t2
-    text_en: Paper 2 (forecasting methodology) was accepted on 2024-06-30.
+    text_en: 'The first page of the forecasting paper prints: accepted 30 June 2024.'
   - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t3
-    text_en: Paper 2 (forecasting methodology) was published on 2024-07-04.
+    text_en: 'The first page of the forecasting paper prints the publication date 4 July 2024.'
+  - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t4
+    text_en: 'Crossref gives 2024-06-30 as the date of online publication of the forecasting paper, the same day as the printed acceptance.'
+  - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t5
+    text_en: 'The Crossref record of the forecasting paper was created on 2024-07-05.'
 - statement: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020
   revision: 01c7b38c7f2dc4d89e7349ee5fc99d12ce906f2a38fb1817a9b7dca0940c4c1d
   theses:

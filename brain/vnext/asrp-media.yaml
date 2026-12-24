@@ -1110,7 +1110,7 @@ statements:
       version 2026-12-21 (round 4 narrowing): quotes around "realised" dropped (not in the map); the map line :98 says "owner-reported,
       not verified".'
 - id: asrp-media.about-us-seven-topics-stated
-  revision: 9e779231c43549a56f918859fb78256c2ca75b69f25efc2c1bb98ea3332851ed
+  revision: 7b8a7719afbe734cfd569f19941c4cdf4ea12c02a870c7de63611bbef0397f1a
   order:
   - id
   - claim
@@ -1131,8 +1131,9 @@ statements:
       served from the press archive.
     status: stated
     external: caveat
-    say_en: Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
-    say_ru: Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
+    say_en: Describe the block as press items archived in the press repo, some of them written by ASRP people; it is not a
+      count of outlets.
+    say_ru: Описывать блок как материалы из архива прессы, часть которых написана людьми ASRP; это не число изданий.
   qualifiers:
     as_of: '2026-11-17'
     checked: '2026-12-21'
@@ -2436,4 +2437,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: 30fc07d3c95e0f107a7b9153c6261d31e4fc517d646e50cdc77a95772031fa2f
+checksum: 835949df81145ed1326692a55a3d1e32f46bae78dd543b79ece07256288c8f82

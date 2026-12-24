@@ -16,8 +16,8 @@ The map says seven topics were featured in external media under the asrp.tech 'T
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L223
-- **Say (EN):** Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
-- **Говорить (RU):** Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
+- **Say (EN):** Describe the block as press items archived in the press repo, some of them written by ASRP people; it is not a count of outlets.
+- **Говорить (RU):** Описывать блок как материалы из архива прессы, часть которых написана людьми ASRP; это не число изданий.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.activity-by-year-2026-11-21"></a>

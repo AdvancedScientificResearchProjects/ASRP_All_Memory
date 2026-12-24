@@ -13,7 +13,9 @@ sources:
   s-050ba142c534b7d63d58e8222b0ea83c96671248cc82b54da844636a59c45046: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:165
   s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
   s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
+  s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:5
+  s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1: sources/press/archive/README_pre-showcase_52b5a7a.md:52
   s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:135
   s-e674de348c47a10f2342d52cf4abaaf588ee85f991ae4122e95c8c234e798287: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
   s-02e791ec8546a96b7d92f6e8ea7f64e31c2bf765d13087625b957d2fd2e7e215: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
@@ -222,7 +224,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: era-2020-school.press-mentions-2021-2024
-  revision: c9d9c22220224df73bb0a5b6512146570fa7069ca85aede288f6155961d9b734
+  revision: 1d1fa889085522286fb0f346d91ae3cd2959481510b231fc9aa42129d3a2b207
   order:
   - id
   - claim
@@ -236,23 +238,40 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml,
-      line 5).
+    claim: The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party
+      coverage, but eight of the 28 items that were opened are written or co-written by ASRP people.
     status: proven
     external: caveat
-    say_en: Press mentions of ASRP and its founders span 2021 to mid-2024.
-    say_ru: Упоминания в прессе охватывают период с 2021 до середины 2024 года.
+    say_en: ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight
+      of the 28 opened were written or co-written by ASRP people.
+    say_ru: В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь
+      из 28 открытых написаны людьми ASRP или при их участии.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: era-2020-school.press-mentions-2021-2024@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a
+      source_id: s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1
       relation: cited
       support: unknown
       availability: unknown
@@ -262,7 +281,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:facts-2026-12-24
+    note: 'New version 2026-12-24: "third-party" removed from the claim. The eight items are located in press-mentions-archive-2021-2024.typology;
+      one of them, the AiF item of 2022-02-22, is co-bylined.'
 - id: era-2020-school.channels-17-15-daat-artifact
   revision: 3c1510b4048f1a1646f9435f69e830f44a965ab625d174937ab01b7b34edd992
   order:
@@ -516,4 +537,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 8abc9a781d2f772b1b206e83eb0bc897fd8063bd55e7b7f06ccfc89949e96d39
+checksum: f69d14e22359c8e129a74815e907a49dd82db0159b9adbf6b1ddbe3f199766c6

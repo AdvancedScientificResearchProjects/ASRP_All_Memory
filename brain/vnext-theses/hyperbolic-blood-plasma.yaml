@@ -40,7 +40,7 @@ statements:
   - id: hyperbolic-blood-plasma.c19-detector#t2
     text_en: The automatic detector has a '95 %+ false positive rate'.
 - statement: hyperbolic-blood-plasma.c19-pvalue
-  revision: 87ba577b02e5b742d377e021ea80f3f60247fcedd378e889f99c5580d78f56a7
+  revision: 9de05cefdead5b600168779b802e78308e9e90803bbe32741244403a8ec597bc
   theses:
   - id: hyperbolic-blood-plasma.c19-pvalue#t1
     text_en: p=0.027 is one run of one model (11 of 19).
@@ -49,7 +49,7 @@ statements:
   - id: hyperbolic-blood-plasma.c19-pvalue#t3
     text_en: The exact one-sided binomial for 11/19 at 1/3 is 0.024.
   - id: hyperbolic-blood-plasma.c19-pvalue#t4
-    text_en: The method for 0.027 is not given and no stats script exists.
+    text_en: The test named for 0.027 is that same binomial test, so 0.027 does not reproduce, and no stats script exists.
   - id: hyperbolic-blood-plasma.c19-pvalue#t5
     text_en: Blinding labels are in fixed order (A control / B ch19 / C ch21), with no shuffle.
 - statement: hyperbolic-blood-plasma.s-blp-1
@@ -83,20 +83,20 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-4#t2
     text_en: Exactly 1 of 101 photos shows lysis (ch19), an n=1 observation.
 - statement: hyperbolic-blood-plasma.s-blp-5
-  revision: 5540c4d945e905f3aface2dac99d03d9148c945bb2790d15698794d10caead27
+  revision: 12f8c401f46ff64ffe8c60f2429f64ecd682c2ec63beabd20d0173e8546eb626
   theses:
   - id: hyperbolic-blood-plasma.s-blp-5#t1
-    text_en: Issue 1 states 'Hypothesis Supported'.
+    text_en: 'Issue 1 states ''Hypothesis Supported''.'
   - id: hyperbolic-blood-plasma.s-blp-5#t2
-    text_en: The README states p=0.027 'Significant'.
+    text_en: 'The README states p=0.027 ''Significant''.'
   - id: hyperbolic-blood-plasma.s-blp-5#t3
-    text_en: Issue 8 states 'statistically significant findings ready for publication'.
+    text_en: 'Issue 8 states ''statistically significant findings ready for publication''.'
   - id: hyperbolic-blood-plasma.s-blp-5#t4
-    text_en: Behind the Issue 1, README and Issue 8 statements is unblinded CV/LLM with no inferential test.
+    text_en: 'Behind p=0.027 is one blinded run.'
   - id: hyperbolic-blood-plasma.s-blp-5#t5
-    text_en: The exact one-sided binomial for 11/19 at 1/3 is 0.024; the method for 0.027 is not stated and no stats script exists.
+    text_en: 'The one-sided binomial test named in the reports gives 0.024 for 11/19 at 1/3; no stats script exists.'
   - id: hyperbolic-blood-plasma.s-blp-5#t6
-    text_en: The -37 %/-42 % figures have no test.
+    text_en: 'The -37 %/-42 % figures have no test.'
 - statement: hyperbolic-blood-plasma.s-blp-6
   revision: e863dad94dceeabd0bf736ca9995aae7a34dea212fab0e7293d82e925b886f37
   theses:
@@ -159,7 +159,7 @@ statements:
   - id: hyperbolic-blood-plasma.oq-blp-2#t5
     text_en: The OSF date 25.01.2026 is contrasted with an earlier donor log.
 - statement: hyperbolic-blood-plasma.oq-blp-3
-  revision: 0a3de64902015964a97a30918df424c22abe6db0489a54b9d2a52652a2b9369f
+  revision: 528d97792387a2fa2a45bee4359c54c24687a04090ccd5365144deff63b1dcf6
   theses:
   - id: hyperbolic-blood-plasma.oq-blp-3#t1
     text_en: 'Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 ''samples''.'
@@ -168,7 +168,7 @@ statements:
   - id: hyperbolic-blood-plasma.oq-blp-3#t3
     text_en: Multichannel photo counts are 24 vs 34; 24+10 reconciles, which is an inference.
   - id: hyperbolic-blood-plasma.oq-blp-3#t4
-    text_en: The p value is 0.027 vs exact 0.024, and the method for 0.027 is unstated.
+    text_en: The p value is 0.027 vs exact 0.024 by the same named test, and the cause of the difference is unknown.
 - statement: hyperbolic-blood-plasma.oq-blp-4
   revision: a7c531717026807fef680376de2bc0a8d9462086d788b470df34098f18f67f72
   theses:
@@ -246,14 +246,16 @@ statements:
   - id: hyperbolic-blood-plasma.c19-data-unlocated#t3
     text_en: A CV/ML report refers to '19 sets' only.
 - statement: hyperbolic-blood-plasma.comparative-llm-p-exact
-  revision: 1ed6f41587708b16a467079a425f86e27d83bef0db646b1ab5325c7a24617589
+  revision: daeec8e6a6b392116fecd67a69e07074e73962c5eef06aae348d96db18200dbd
   theses:
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t1
-    text_en: The exact one-sided binomial p for 11 of 19 at 1/3 is 0.024.
+    text_en: 'The exact one-sided binomial p for 11 of 19 at 1/3 is 0.024.'
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t2
-    text_en: The 0.027 quoted in reports has no stated method.
+    text_en: 'The 2026-03-14 report names the one-sided binomial test and prints 0.027 for 11 of 19.'
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t3
-    text_en: No statistics script exists.
+    text_en: 'The four other p-values in the 2026-03-14 report reproduce exactly.'
+  - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t4
+    text_en: 'No statistics script exists in the study repository.'
 - statement: hyperbolic-blood-plasma.file-inventory-2026-11-19
   revision: 1ae8ea0d06bc96ec2c6f4178eaed8d6e991ec7512133f52567f02760332b294e
   theses:
@@ -421,14 +423,14 @@ statements:
   - id: hyperbolic-blood-plasma.donor-files-under-review#t2
     text_en: The study's showcase pages carry aggregates only.
 - statement: hyperbolic-blood-plasma.reanalysis-tail
-  revision: 3453cd5fdd5b7ec7b7831d1c69434d4b529f7adc6c5608701a6ca677788cbc26
+  revision: 1edbb54ec958028c39b8013a497463be844007dcd567f772d780dca5ef9b19f1
   theses:
   - id: hyperbolic-blood-plasma.reanalysis-tail#t1
-    text_en: The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072).
+    text_en: 'The published 0.027 does not match the test the authors name, a one-sided binomial test for 11 of 19 at 1/3 (0.024072).'
   - id: hyperbolic-blood-plasma.reanalysis-tail#t2
-    text_en: The published method for the 0.027 value is unclear.
+    text_en: 'The cause of the difference between 0.027 and 0.024072 is unknown.'
   - id: hyperbolic-blood-plasma.reanalysis-tail#t3
-    text_en: The 11-of-19 results are model choices on images, not direct coagulation measurements.
+    text_en: 'The 11-of-19 results are model choices on images, not direct coagulation measurements.'
 - statement: hyperbolic-blood-plasma.reanalysis-selection
   revision: 490e31d24b7c72f8f231e60698c7f1d08ebecd840357fccad54bcdc026e8f83f
   theses:

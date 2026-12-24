@@ -67,18 +67,25 @@ facts:
   origin: fill:G1
   verified_by: provenance-auditor
 - id: era-2020-school.press-mentions-2021-2024
-  claim: The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml,
-    line 5).
+  claim: The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party coverage,
+    but eight of the 28 items that were opened are written or co-written by ASRP people.
   status: proven
-  source: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:5
+  source: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   as_of: '2024-06-10'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Press mentions of ASRP and its founders span 2021 to mid-2024.
-  say_ru: Упоминания в прессе охватывают период с 2021 до середины 2024 года.
-  supersedes: null
+  say_en: ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight of the
+    28 opened were written or co-written by ASRP people.
+  say_ru: В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь из
+    28 открытых написаны людьми ASRP или при их участии.
+  supersedes: era-2020-school.press-mentions-2021-2024@2024-06-10
   origin: fill:G1
-  verified_by: provenance-auditor
+  verified_by: agent:facts-2026-12-24
+  also:
+  - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:5
+  - sources/press/archive/README_pre-showcase_52b5a7a.md:52
+  note: 'New version 2026-12-24: "third-party" removed from the claim. The eight items are located in press-mentions-archive-2021-2024.typology;
+    one of them, the AiF item of 2022-02-22, is co-bylined.'
 - id: era-2020-school.channels-17-15-daat-artifact
   claim: A 2020-10-09 article says the artifact 'Daat or Artificial Sephira' (auctioned on the author's personal Facebook
     profile) contains the frequencies of two channels of the 'Earth Genius', the seventeenth and the fifteenth; the author

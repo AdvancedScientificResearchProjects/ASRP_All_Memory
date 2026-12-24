@@ -319,8 +319,8 @@ facts:
   as_of: '2026-11-17'
   checked: '2026-12-21'
   external: caveat
-  say_en: Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
-  say_ru: Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
+  say_en: Describe the block as press items archived in the press repo, some of them written by ASRP people; it is not a count of outlets.
+  say_ru: Описывать блок как материалы из архива прессы, часть которых написана людьми ASRP; это не число изданий.
   supersedes: null
   origin: agent:whole-2026-11-20
 - id: asrp-media.asrpart-what

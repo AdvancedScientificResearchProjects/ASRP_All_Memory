@@ -80,13 +80,14 @@ Not for outside use (status: open): NOT FOUND.
 
 Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible but preliminary cross-system signal, not proof".
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run).
+- **Say (EN):** Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated as 0.024, that does not survive multiplicity; plant RCT not run).
 - **Говорить (RU):** Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.
+- **Replaces:** `public-claims.chrono-reproducible-signal-2026@2026-07-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.cocoa-shares-90-2024"></a>

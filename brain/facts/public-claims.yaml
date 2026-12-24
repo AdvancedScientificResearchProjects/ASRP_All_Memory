@@ -595,12 +595,12 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:615
   as_of: '2026-07-19'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive
-    multiplicity; plant RCT not run).'
+  say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027,
+    recalculated as 0.024, that does not survive multiplicity; plant RCT not run).'
   say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
-  supersedes: null
+  supersedes: public-claims.chrono-reproducible-signal-2026@2026-07-19
   origin: agent:2026-11-21
   basis: ASRP document (full text)
   support: stated only

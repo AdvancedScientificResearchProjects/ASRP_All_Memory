@@ -38,13 +38,14 @@ Article 003 says in its section 10 that no ethics-committee approval and no docu
 
 ### `pub-chrono-regulatory.caveat-p-0.027-multiplicity`
 
-The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call the result exploratory; self-assessment: 'preliminary cross-system signal, not proof'.
+Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%), says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published: the one-sided binomial test at 33.3% that the article names gives 0.024.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The plasma result is exploratory and not corrected for multiple comparisons.
-- **Говорить (RU):** Результат по плазме — предварительный, без поправки на множественные сравнения.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** The plasma result is exploratory and does not survive correction for multiple comparisons. The article prints p = 0.027; the one-sided binomial test it names gives 0.024 for 11 of 19 when recalculated.
+- **Говорить (RU):** Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения. В статье напечатано p = 0,027; названный в ней односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024.
+- **Replaces:** `pub-chrono-regulatory.caveat-p-0.027-multiplicity@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-chrono-regulatory.caveat-plants-rct-empty"></a>
 <a id="pub-chrono-regulatory.caveat-plants-rct-empty"></a>
