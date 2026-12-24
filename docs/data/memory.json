@@ -35685,7 +35685,7 @@
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
-  "note": "status `proven` is shown as 'documented': a document says so (path:line), not that the claim is true; hypotheses are weak links, never evidence; patents are applications; facts that only list a private repository are not exported.",
+  "note": "status `proven` is shown as 'documented': a document says so (path:line), not that the claim is true; suggested links (key `hypotheses`) are hints where to look, never evidence; patents are applications; facts that only list a private repository are not exported.",
   "provenance_coverage": {
    "archive": {
     "missing": 0,
