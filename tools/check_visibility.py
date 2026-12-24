@@ -151,10 +151,11 @@ def sidecar_strings(root):
                     yield f"{rel}:{n}", k, sv
 
 
-# Every other file under brain/ (ADR-0020 D5): scanned whole, key names included. Listed here is only what has its own reader
-# above or in check(), so a new data file (source-archive.yaml, changes/, eval/, hypotheses.yaml, evidence.yaml,
+# Every other file under brain/ (ADR-0020 D5): scanned whole, key names included. Listed here are only the files that have their
+# own reader above or in check(), so a new data file (source-archive.yaml, changes/, eval/, hypotheses.yaml, evidence.yaml,
 # evidence-events.jsonl, ...) is covered from the day it is added.
-OWN_READER = re.compile(r"brain/(facts/|links/|usage/|vnext/|vnext-support/|vnext-theses/|vnext-edge-events|entities\.yaml$|conflicts\.yaml$)")
+OWN_READER = re.compile(r"brain/(facts/[^/]+\.yaml|links/(strong|weak)\.yaml|usage/log\.jsonl|vnext/.+|vnext-support/.+|vnext-theses/.+"
+                        r"|vnext-edge-events[^/]*\.jsonl|entities\.yaml|conflicts\.yaml)")
 CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
 LINE_SUFFIXES = (".md", ".txt", ".tsv", ".csv")
 
@@ -173,40 +174,40 @@ def _all_strings(o):
 
 
 def file_strings(path, name):
-    """Yield (where, text) for a data file; (where, None) when it cannot be scanned, which is an error for the caller."""
+    """Yield (where, text) for a data file; (where, None) when it cannot be scanned, which is an error for the caller.
+    Structured files are read twice: parsed (escapes, folded lines) and as raw lines (comments, duplicate or overridden keys)."""
     path = Path(path)
     try:
         text = path.read_text(encoding="utf-8")
+        lines = [(f"{name}:{n}", line) for n, line in enumerate(text.splitlines(), 1)]
         if path.suffix in (".yaml", ".yml"):
-            for x in yaml.safe_load_all(text):
-                for s in _all_strings(x):
-                    yield name, s
-            for n, line in enumerate(text.splitlines(), 1):  # comments are public too
-                if "#" in line:
-                    yield f"{name}:{n}", line[line.index("#"):]
+            parsed = [(name, s) for x in yaml.safe_load_all(text) for s in _all_strings(x)]
         elif path.suffix == ".json":
-            for s in _all_strings(json.loads(text)):
-                yield name, s
+            parsed = [(name, s) for s in _all_strings(json.loads(text, object_pairs_hook=list))]
         elif path.suffix == ".jsonl":
-            for n, line in enumerate(text.splitlines(), 1):
-                if line.strip():
-                    for s in _all_strings(json.loads(line)):
-                        yield f"{name}:{n}", s
+            parsed = [(w, s) for w, line in lines if line.strip() for s in _all_strings(json.loads(line, object_pairs_hook=list))]
         elif path.suffix in LINE_SUFFIXES or path.name == "SHA256SUMS":
-            for n, line in enumerate(text.splitlines(), 1):
-                yield f"{name}:{n}", line
+            parsed = []
         else:
-            yield name, None
-    except (ValueError, yaml.YAMLError):  # UnicodeDecodeError and JSONDecodeError are ValueErrors
-        yield name, None
+            lines, parsed = [], [(name, None)]
+    except Exception:  # any parser failure; its message may quote the text, so it is not shown
+        lines, parsed = [], [(name, None)]
+    yield from lines
+    yield from parsed
 
 
 def data_strings(root):
     base = Path(root) / "brain"
     for f in sorted(base.rglob("*")) if base.is_dir() else []:
         rel = f.relative_to(root).as_posix()
-        if f.is_file() and not OWN_READER.match(rel):
-            yield from file_strings(f, rel)
+        if f.is_symlink():  # git publishes the target path
+            yield rel, None
+        elif f.is_file() and not OWN_READER.fullmatch(rel) and f.name != ".gitkeep":
+            leak = leaks_in(rel)
+            name = f"{f.parent.relative_to(root).as_posix()}/{mask(f.name)}" if leak else rel
+            if leak:
+                yield name, rel
+            yield from file_strings(f, name)
 
 
 def scan_strings(pairs, closed):

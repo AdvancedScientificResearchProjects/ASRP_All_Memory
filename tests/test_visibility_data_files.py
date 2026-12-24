@@ -15,7 +15,8 @@ MAIL = "jane.doe" + "@" + "example.com"
 # one per file named in ADR-0020 D5, plus a name nobody has thought of yet
 FILES = ["brain/source-archive.yaml", "brain/changes/2026.12.1.yaml", "brain/eval/questions.yaml", "brain/hypotheses.yaml",
          "brain/evidence.yaml", "brain/evidence-events.jsonl", "brain/some-new-file.yaml", "brain/eval/results/run.json",
-         "brain/new.tsv", "brain/vnext-other.yaml"]
+         "brain/new.tsv", "brain/vnext-other.yaml",
+         "brain/facts/sub/x.yaml", "brain/links/new.yaml", "brain/usage/notes.md", "brain/vnext-edge-events.yaml"]
 RELEASE = ["RELEASE.json", "SHA256SUMS", "fact-versions.jsonl"]
 
 
@@ -77,6 +78,34 @@ class T(unittest.TestCase):
                 p.write_bytes(body)
                 self.assertTrue(any(f in e and "cannot be scanned" in e for e in self.errs()))
                 p.unlink()
+
+    def test_shadowed_values(self):
+        for f, body in (("brain/eval/a.yaml", f"url: {CLOSED}\nurl: ok\n"), ("brain/eval/b.yaml", f"{{<<: {{u: '{CLOSED}'}}, u: ok}}\n"),
+                        ("brain/eval/c.json", json.dumps({"u": CLOSED})[:-1] + ', "u": "ok"}'),
+                        ("brain/eval/d.json", '{"u": "' + CLOSED.replace("github", "\\u0067ithub") + '", "u": "ok"}')):
+            with self.subTest(f):
+                p = self.root / f
+                p.parent.mkdir(exist_ok=True)
+                p.write_text(body)
+                self.assertTrue(any(e.startswith("V7 " + f) for e in self.errs()))
+                p.unlink()
+
+    def test_parser_crash_does_not_print_the_text(self):
+        p = self.root / "brain/x.yaml"
+        for body in (f"a: !!bool {MAIL}\n", f"&a [*a, {MAIL}]\n"):
+            p.write_text(body)
+            e = self.errs()
+            self.assertTrue(any("cannot be scanned" in x for x in e))
+            self.assertFalse(any(MAIL in x for x in e))
+
+    def test_symlink_and_file_name(self):
+        (self.root / "brain/link.yaml").symlink_to("../private/x.yaml")
+        self.assertTrue(any("brain/link.yaml" in e for e in self.errs()))
+        (self.root / "brain/link.yaml").unlink()
+        (self.root / f"brain/{MAIL}.yaml").write_text("[]\n")
+        e = self.errs()
+        self.assertTrue(any("email" in x for x in e))
+        self.assertFalse(any(MAIL in x for x in e))
 
     def test_release_files(self):
         for f in RELEASE:
