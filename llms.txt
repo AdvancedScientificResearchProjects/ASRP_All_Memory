@@ -127,7 +127,7 @@
 
 Review snapshot: 2026-12-24.
 
-For a dated answer cite each fact’s As of value, retaining its original precision. Last verified refers to the source check. The snapshot date applies to scheduling only. `unverifiable` in the last column means that no next review date can be computed: no review period is set for this kind of fact, or a date is missing. It says nothing about whether the fact can be verified: see its sources.
+For a dated answer cite each fact’s As of value, retaining its original precision. Last verified refers to the source check. The snapshot date applies to scheduling only. `unverifiable` in the last column means that no next review date can be computed: no review period is set for this kind of fact, or its check date is missing or later than the snapshot. It says nothing about whether the fact can be verified: see its sources.
 
 | Fact ID | As of | Last verified | Next review | Review status |
 |---|---|---|---|---|
@@ -538,7 +538,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | denis-banchenko.wrote-way-home-series | 2021-06-08 | 2026-11-20 | — | unverifiable |
 | direct-sales-daat.c6-realised | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | direct-sales-daat.stated-10-units-prepaid | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| doe-los-alamos.c22-first-reader | 2026-11-19 | 2026-11-20 | — | current |
+| doe-los-alamos.c22-first-reader | 2026-11-19 | 2026-12-24 | — | current |
 | drift-patent.application-number | 2026-07-14 | 2026-12-21 | — | unverifiable |
 | ecp-2026-04-04-session.definition | 2026-11-19 | 2026-12-20 | — | current |
 | ecp-2026-04-04-session.session-2026-04-04 | 2026-04-04 | 2026-11-19 | — | current |

@@ -24801,7 +24801,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L112",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/doe-los-alamos.c22-first-reader",
    "sameAs": [],
    "isPartOf": {
@@ -24809,7 +24809,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
