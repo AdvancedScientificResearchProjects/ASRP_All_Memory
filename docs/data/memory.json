@@ -14427,7 +14427,7 @@
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55",
    "status": "stated",
    "status_label": "stated",
-   "supersedes": null,
+   "supersedes": "hyperbolic-agricultural.reanalysis-area@2026-12-21",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area",
    "value": null
@@ -17180,7 +17180,7 @@
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399",
    "status": "stated",
    "status_label": "stated",
-   "supersedes": "hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21",
+   "supersedes": "hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.medium-split-recomputed",
    "value": null

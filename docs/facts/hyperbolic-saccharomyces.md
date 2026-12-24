@@ -374,7 +374,7 @@ Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field o
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
 - **Say (EN):** Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are counts on images; they do not establish an effect.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет). Это счёт по снимкам; эффект он не устанавливает.
-- **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21`
+- **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.morphometry-area"></a>

@@ -465,7 +465,7 @@ facts:
   say_ru: При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная
     +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
     Это счёт по снимкам; эффект он не устанавливает.
-  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21
+  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
   origin: agent:2026-11-20
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:19-82

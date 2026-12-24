@@ -610,7 +610,7 @@ facts:
     Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект
     на уровне растений.
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: hyperbolic-agricultural.reanalysis-area@2026-12-21
   reproduction:
     verdict: depends_on_choice
     code: tools/reproductions/agro/reproduce.py

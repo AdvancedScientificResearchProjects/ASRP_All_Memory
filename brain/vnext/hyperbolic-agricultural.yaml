@@ -1784,7 +1784,7 @@ statements:
       result: results.tsv:38
       metric: coherence.p
 - id: hyperbolic-agricultural.reanalysis-area
-  revision: 6d7cc80b30f279ec21fcd80bfbae795dd4892f09798986c9a9f266c4432c67d3
+  revision: 0c02299127bb5da3eb0b8e39b7b7b4ef751474cb28570ae74f191e1f51498bb3
   order:
   - id
   - claim
@@ -1816,7 +1816,7 @@ statements:
     checked: '2026-12-21'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: hyperbolic-agricultural.reanalysis-area@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -1998,4 +1998,4 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: a2482bbfec29ea1e337a0edafc848c69316630b19815068ed18793b5666ef7d8
+checksum: a4092def03701c3dd12bd5703d0a103ea8af1e7f43c5a3be1ad4539028becccd

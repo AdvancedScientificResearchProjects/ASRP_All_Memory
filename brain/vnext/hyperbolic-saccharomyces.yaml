@@ -1449,7 +1449,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     verified_by: agent:memory-verify-2026-11-21
 - id: hyperbolic-saccharomyces.medium-split-recomputed
-  revision: 41a30ae31b7edbeedc8620ced61b820c21181181f0e2476e80532741f3a89a93
+  revision: f615ab2d5d6ef24ff8f596319d8cd864fbb9d3aa5ba30842302d100b5be1a840
   order:
   - id
   - claim
@@ -1486,7 +1486,7 @@ statements:
     checked: '2026-12-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21
+    supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -2469,4 +2469,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: d40804a6357eeeb6130876b053e8ca4a59e783719968c9609e1a4a302a1be1f5
+checksum: 1a952fce2520f70d712587686d120b80c12d109ce97579de77c30bb90cdd7ac4
