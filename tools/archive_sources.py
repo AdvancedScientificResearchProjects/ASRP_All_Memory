@@ -31,6 +31,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 FILE = "brain/source-archive.yaml"
 SITES = "rules/source-sites.yaml"
+MEDIA = r"[\w.+-]+/[\w.+-]+"
 REDIRECTS = (301, 302, 303, 307, 308)
 ORG = "github.com/advancedscientificresearchprojects"
 AGENT = "source-archive-check/1.0"
@@ -46,7 +47,7 @@ HEAD = ("# Outside sources of the public memory: what was seen, when, and its ha
 Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 URL_RE = re.compile(r"https?://[^\s\"'<>`|]+")
-SECRET_KEY = re.compile(r"(?i)^(.*token|.*secret|sess(ion)?(_?id)?|sid|sig(nature)?|auth|password|pwd|(.*[_-])?key|apikey|(.*[_-])?(signature|credential)|x-amz-.*|x-goog-.*"
+SECRET_KEY = re.compile(r"(?i)^(.*token|.*secret|sess(ion)?(_?id)?|sid|sig(nature)?|auth|password|pwd|(.*[_-])?key|(api|access)key|view_only|ticket|(.*[_-])?(signature|credential)|x-amz-.*|x-goog-.*"
                         r"|(j|php|asp|aspx?)sess.*|email|phone|utm_\w+|fbclid|gclid)$")
 
 
@@ -71,7 +72,7 @@ class Sites:
 
     @staticmethod
     def _in(url, names):
-        h = (urlsplit(url).hostname or "").lower()
+        h = (urlsplit(url).hostname or "").lower().rstrip(".")
         return next((n for n in names if h == n or h.endswith("." + n)), None)
 
     def is_own(self, u):
@@ -107,7 +108,13 @@ def addresses(root=ROOT):
 
 def bad_address(u):
     """Why an address may not be published (tokens, sessions, contacts), or None."""
-    p = urlsplit(u)
+    try:
+        p = urlsplit(u)
+        host = p.hostname or ""
+    except ValueError:
+        return "is malformed"
+    if not re.fullmatch(r"[\w.-]+|[0-9a-f:.]+", host):  # curl would expand {a,b} and [1-9]
+        return "has a malformed host"
     if p.username or p.password:
         return "holds a login"
     params = [(x.split("=")[0], "") for x in p.path.split(";")[1:]]  # /page;jsessionid=…
@@ -119,8 +126,10 @@ def bad_address(u):
 
 def plain(u):
     """The address a redirect led to, without what the site added to it (sessions, signatures, tracking)."""
-    p = urlsplit(u or "")
-    return f"{p.scheme}://{p.hostname}{p.path.split(';')[0]}" if p.hostname else None
+    p = urlsplit(u)
+    query = "&".join(x for x in p.query.split("&") if x and not SECRET_KEY.match(unquote(x.split("=")[0])))
+    out = f"{p.scheme}://{p.netloc.rsplit('@', 1)[-1]}{p.path.split(';')[0]}" + (f"?{query}" if query else "")
+    return None if bad_address(out) else out
 
 
 def route(u):
@@ -203,8 +212,9 @@ def _crossref(d):
     m = d["message"]
     if "title" not in m and "prefix" in m:
         return {"name": m.get("name"), "prefix": str(m["prefix"]).rsplit("/", 1)[-1]}
-    # some publishers deposit job titles and employers as `name` entries next to the people: only names of authors are kept
-    people = [a for a in m.get("author") or [] if a.get("family")] or m.get("author") or []
+    # some publishers deposit job titles and employers as `name` entries next to the people: only names of people and groups are kept
+    affiliation = lambda a: not a.get("family") and ("," in a.get("name", "") or len(a.get("name", "")) > 80)
+    people = [a for a in m.get("author") or [] if not affiliation(a)]
     issued = ((m.get("issued") or {}).get("date-parts") or [[]])[0]
     return {"title": _plain((m.get("title") or [""])[0]),
             "authors": [_plain(a.get("name") or f"{a.get('given', '')} {a.get('family', '')}") for a in people],
@@ -302,14 +312,15 @@ class Net:
             time.sleep(wait)
         try:
             with tempfile.TemporaryDirectory() as d:
-                p = subprocess.run(["curl", "-q", "-sS", "--compressed", "--proto", "=http,https", "-m", "40", "--max-filesize", "60000000", "-A", AGENT,
+                p = subprocess.run(["curl", "-q", "-g", "-sS", "--compressed", "--proto", "=http,https", "-m", "40", "--max-filesize", "60000000", "-A", AGENT,
                                     "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}\n%header{x-robots-tag}", "--url", url],
                                    capture_output=True, text=True, timeout=60)
                 code, to, media, tag = (p.stdout.split("\n") + [""] * 4)[:4]
-                if p.returncode or not code.isdigit() or code == "000":
+                if p.returncode or not code.isdigit() or code == "000" or int(code) > 599:
                     return {"http": None}
                 body = Path(f"{d}/b").read_bytes() if Path(f"{d}/b").exists() else b""
-                return {"http": int(code), "next": to or None, "media_type": media.split(";")[0].strip().lower() or None, "robots_tag": tag, "body": body}
+                media = media.split(";")[0].strip().lower()
+                return {"http": int(code), "next": to or None, "media_type": media if re.fullmatch(MEDIA, media) else None, "robots_tag": tag, "body": body}
         except (OSError, subprocess.TimeoutExpired):
             return {"http": None}
         finally:
@@ -395,6 +406,9 @@ def visit(url, sites, net, now):
         return (outcome, None, {}) if outcome == "skipped" else (outcome, entry, extra)
     at, codes, hash_it = url, [], True
     for _ in range(9):  # the rules of every site on the way apply, not only those of the first
+        why = bad_address(at)
+        if why and why.startswith(("is malf", "has a malf")):
+            return "failed", entry, {}
         if sites.mode(at) == "no_fetch":
             return "skipped", None, {}
         hash_it = hash_it and sites.mode(at) == "fetch"
@@ -505,7 +519,7 @@ CHECK_TYPES = {
     "taken": lambda v: _str(v) and re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", v),
     "final_url": lambda v: v is None or _str(v) and re.match(r"https?://", v) and not bad_address(v),
     "http": lambda v: v is None or _int(v) and 100 <= v < 600,
-    "media_type": lambda v: v is None or _str(v) and re.fullmatch(r"[\w.+-]+/[\w.+-]+", v),
+    "media_type": lambda v: v is None or _str(v) and re.fullmatch(MEDIA, v),
     "bytes": lambda v: v is None or _int(v) and v >= 0,
     "text_sha256": lambda v: v is None or _str(v) and re.fullmatch(r"[0-9a-f]{64}", v),
     "text_recipe": lambda v: v in (None, RECIPE, "file"),
@@ -548,7 +562,7 @@ def record_errors(r, mode):
     if (state == "gone_with_capture" and not caps) or (state == "gone" and caps):
         out.append(f"state {state} does not fit `wayback`")
     rec, via = r.get("record"), r.get("via")
-    if (rec is None) != (via is None):
+    if (rec is None) != (via is None) or not (via is None or _str(via)):
         out.append("`record` and `via` go together")
     elif rec is not None:
         plain_value = lambda v: isinstance(v, (str, int, bool)) or isinstance(v, list) and all(_str(x) for x in v)
@@ -617,7 +631,7 @@ def run(urls, recs, sites, net, now, lanes=4):
             for r in part:
                 recs[r["url"]] = r
     for u in urls:  # one lane: a single service
-        if recs[u]["class"] == "page" and sites.mode(u) == "fetch" and not recs[u].get("wayback"):
+        if recs[u]["class"] == "page" and sites.mode(u) == "fetch" and recs[u]["state"] != "gone" and not recs[u].get("wayback"):
             recs[u]["wayback"] = net.captures(u)
     return recs
 
