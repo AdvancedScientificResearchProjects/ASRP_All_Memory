@@ -23,6 +23,9 @@ sources:
   s-893dbe63ebd7c4df5d8e7ed5e5a8cb8417ea5489121b5b450d309eb4e5216e2d: sources/ecosystem-map/docs/VALUATION.md:537
   s-7ac5a6f38c2b7d9154dab7538145cacd0b43ea9e1e3b95885719f45c2cd4015d: sources/ecosystem-map/docs/VALUATION.md:235
   s-f6c55f8db5a6963b87e2053fd47e717c366044ccaf191e6d059341f0a24e8e4e: sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
+  s-14119db342dbea6d842437650c31a17bc5f5f623745ce003456e3cbe16ecdc2c: sources/ecosystem-map/docs/VALUATION.md:234
+  s-17dbf7f48bf0c8f29e27a784e298e4d87d86ae33a004320ea2a666b893ce45aa: sources/ecosystem-map/docs/VALUATION.md:236
+  s-83425cf13989c9115195f08e3fa8f50d740f577df0ae79088b6a088abc3ae766: sources/ecosystem-map/docs/VALUATION.md:237
   s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
   s-4a69fdc9d50347351f25b1791405a3d9e3f2a01ecfca8583c96cf2869d019040: sources/ecosystem-map/docs/TRACK_RECORD.md
   s-23cdbc09fd33862f7c7eb17d0de316c15f82588f8e6710c21a7428b1e8a03fea: sources/ecosystem-map/docs/OUTREACH.md
@@ -87,7 +90,7 @@ sources:
   s-825708f848c8560fe605a40080d5228900caeba6ebf95b7faf30e8e1c58cbd53: sources/ecosystem-map/docs/VALUATION.md:35
 statements:
 - id: asrp-ecosystem-map.not-verified-prototypes-recruitment-domain
-  revision: 30528a6251411a0f2c2fdd57360bc9377ac98099e9741f66e7eff5f6a23939fa
+  revision: 1227a7965a9dde9c2a6735bacb32ed9ff9e55c2865b3411b0343a571a13ae810
   order:
   - id
   - claim
@@ -103,14 +106,14 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
-      has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+    claim: 'The ecosystem map''s own check of 17 November 2026 marks these statements, among others, as not verified: that
+      ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
     status: stated
     external: caveat
-    say_en: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
-      has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
-    say_ru: 'Собственная проверка карты экосистемы от 17 ноября 2026 года помечает три её утверждения как непроверенные: что
-      у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен ASRPshop куплен.'
+    say_en: 'The ecosystem map''s own check of 17 November 2026 marks these statements, among others, as not verified: that
+      ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+    say_ru: 'Собственная проверка карты экосистемы от 17 ноября 2026 года помечает как непроверенные, среди прочих, такие
+      утверждения: что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен для ASRPshop приобретён.'
   qualifiers:
     as_of: '2026-11-17'
     checked: '2026-12-24'
@@ -334,7 +337,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.site-crawl-url-totals-disagree
-  revision: e52ac7973c0dc68482d19d601477c6995791d17f7e5e67cea7ef348a0caa9217
+  revision: 9715e4e2b25c2b9336281c637f7aef0b3fa69d104783748a0477bf03fc3b70d4
   order:
   - id
   - claim
@@ -389,6 +392,24 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-f6c55f8db5a6963b87e2053fd47e717c366044ccaf191e6d059341f0a24e8e4e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-14119db342dbea6d842437650c31a17bc5f5f623745ce003456e3cbe16ecdc2c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-17dbf7f48bf0c8f29e27a784e298e4d87d86ae33a004320ea2a666b893ce45aa
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-83425cf13989c9115195f08e3fa8f50d740f577df0ae79088b6a088abc3ae766
       relation: cited
       support: unknown
       availability: unknown
@@ -3109,4 +3130,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 9681023474b9a96f256a01619f902c21d884b3a670a13dac2eae1d4dfd0e0150
+checksum: 58ca7ccabe6feb014308813653c817092d4815516025d3f228706474e706a93a

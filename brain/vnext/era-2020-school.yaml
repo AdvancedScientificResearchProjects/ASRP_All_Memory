@@ -31,7 +31,7 @@ sources:
   s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
 statements:
 - id: era-2020-school.extrasensory-course-february-2020
-  revision: 5def570a233dbf1e64684f364a60bb4f425eee83883f659689fbe1a3a2e2067c
+  revision: 2d5dad63ce697f29737a908abfecec801dd47a52a9aada5a0deb7917b4c853f5
   order:
   - id
   - claim
@@ -47,14 +47,17 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9
-      February 2020: the earliest dated school event recorded here.'
+    claim: A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past
+      course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event
+      found in this memory so far.
     status: stated
     external: caveat
-    say_en: 'A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9
-      February 2020: the earliest dated school event recorded here.'
-    say_ru: Текст школы от 3 декабря 2020 года называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020
-      года — самое раннее датированное мероприятие школы в этой памяти.
+    say_en: A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past
+      course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event
+      found in this memory so far.
+    say_ru: Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет
+      прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие
+      школы, найденное пока в этой памяти.
   qualifiers:
     as_of: '2020-02-09'
     checked: '2026-12-24'
@@ -573,4 +576,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 980a40e0618010eb3dd7b567ee8513c1e304cf91b50b3017c049b2824ead616b
+checksum: 8b73d5f8a5c2035baa7943fa2c1d0a21c9b13be4061b942195a1dac324bf11d2

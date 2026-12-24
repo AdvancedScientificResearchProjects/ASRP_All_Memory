@@ -12,6 +12,10 @@ sources:
   s-66b49ae8f6329934ff8ea05097a52d3bf940d08aadb22e54f1789e0c75cafd7f: sources/science-documents/metadata.yaml:82
   s-0bea61fd68cc12d9996a5d1bcecdcd46df833c3b9a96edb0d18a4854fe73018f: sources/science-documents/metadata.yaml:83
   s-37dc94609bd99be1c8e8041e0d1187ad4d2183d7193d655aba565e1d347435ce: sources/science-documents/metadata.yaml:144
+  s-c01dc343ddc285a27314453ef6b79e9e23f92c15cf21b9b7cc8ee428f4a89bbb: sources/science-documents/metadata.yaml:43
+  s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd: sources/science-documents/metadata.yaml:115
+  s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618: sources/science-documents/metadata.yaml:116
+  s-83b26c3368c53db9608af7485b950fe3ed07857d6d52afe2e96f125ac61a18b9: sources/science-documents/NOTICE:9
   s-98f7e609ea8d36b63a077dc824997dd1631374ceb5175764f1625368cebeeddd: sources/science-documents/metadata.yaml:7
   s-87c26f22e16c1b4b4da371bc17ad044e2ba0aef7441ad022b5947d532d2b3dcf: sources/science-documents/metadata.yaml:98
   s-fa7ea8c135d04c550914d4efa985847378553b64bdf02dac8e62b92420acd487: sources/science-documents/knowledge/manifest.yaml:4
@@ -27,7 +31,7 @@ sources:
   s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7: sources/science-documents/knowledge/claims.yaml:369
 statements:
 - id: science-documents.files-held-per-article-2026-12-22
-  revision: 21e7083d88b0c0a0e650b4f8ccd9c55c6f71fb119e5e5d68bac00fab237382d9
+  revision: f0ebfb5724f0887bbed5fae01cf96d068faf7e4bf9a73a5fa5b4fb6dd9d51ba6
   order:
   - id
   - claim
@@ -43,16 +47,16 @@ statements:
   - origin
   assertion:
     claim: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
-      002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in
-      both languages, without the PDF and Figure 2.'
+      002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic
+      field) as full text in both languages, without the PDF and Figure 2.'
     status: proven
     external: caveat
     say_en: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
-      002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in
-      both languages, without the PDF and Figure 2.'
+      002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic
+      field) as full text in both languages, without the PDF and Figure 2.'
     say_ru: 'Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья
-      002 (реинкарнация) — аннотации на двух языках и русский PDF; статья 003 (гиперболическое поле) — полный текст на двух
-      языках, без PDF и рисунка 2.'
+      002 (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое
+      поле) — полный текст на двух языках, без PDF и рисунка 2.'
   qualifiers:
     as_of: '2026-12-22'
     checked: '2026-12-24'
@@ -82,6 +86,30 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-37dc94609bd99be1c8e8041e0d1187ad4d2183d7193d655aba565e1d347435ce
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c01dc343ddc285a27314453ef6b79e9e23f92c15cf21b9b7cc8ee428f4a89bbb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-83b26c3368c53db9608af7485b950fe3ed07857d6d52afe2e96f125ac61a18b9
       relation: cited
       support: unknown
       availability: unknown
@@ -767,4 +795,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: f51f510f6eb84fd513fd900323df75199a025e8cde15a28e2a13cf12cc0871e7
+checksum: f2983e788b03a63e55dec4cd0832a44c3873edbe594978418bab3f8be981c4b7

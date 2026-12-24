@@ -10,12 +10,14 @@ metadata:
 sources:
   s-53b2c5bd78ae631912bc8a566667d1a00dd2ca3193809f93105ab1dbe21dd5e5: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:18
   s-f50f31b2ebd966ae3db228716b281d98bf6e0d6d21ed6206098e802765d5ca3c: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:13
+  s-017b8e86b1134062bf326ef70a70eda33eda224c706971eabd1c0a6ac43da67c: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:16
+  s-0d6103ab6b5bbf84f301d352c661f4359b7f1ffcf7b62c122b69cc3fa634d8c2: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:14
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: theta-hackathon-berlin.linkedin-post-third-place-wording
-  revision: ef9196cd5dcfb520aa852d0f86b7f21a85bef4bdb981adbc0c5b507d35fd4ddc
+  revision: 070316efd0f39f62f9fadb72834d92d474cebe59a088a97eb37da3c1a43053b4
   order:
   - id
   - claim
@@ -65,6 +67,18 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-f50f31b2ebd966ae3db228716b281d98bf6e0d6d21ed6206098e802765d5ca3c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-017b8e86b1134062bf326ef70a70eda33eda224c706971eabd1c0a6ac43da67c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0d6103ab6b5bbf84f301d352c661f4359b7f1ffcf7b62c122b69cc3fa634d8c2
       relation: cited
       support: unknown
       availability: unknown
@@ -177,4 +191,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: ec34796475c80fb33ce1b59749a6543fee8686893c900451650974f0fab151b2
+checksum: 21a95d13b0ccdf294980b8b17c859a232eeac7c1d5e9cc1c1b0944fd5483618f

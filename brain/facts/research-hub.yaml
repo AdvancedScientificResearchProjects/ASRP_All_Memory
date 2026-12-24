@@ -2,9 +2,10 @@ entity: research-hub
 visibility: public
 facts:
 - id: research-hub.registry-status-split-2026-12-19
-  claim: The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned,
-    no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art).
-    Available means that material can be opened, not that an effect is proven.
+  claim: 'The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones
+    "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art).
+    The registry file behind it still gives those last two the status Available, although their repositories are private.
+    Available does not mean that an effect is proven.'
   status: proven
   source: sources/research-hub/docs/studies/README.md:52
   also:
@@ -12,15 +13,19 @@ facts:
   - sources/research-hub/docs/studies/README.md:54
   - sources/research-hub/docs/studies/README.md:55
   - sources/research-hub/metadata.yaml:706
+  - sources/research-hub/metadata.yaml:266
+  - sources/research-hub/metadata.yaml:328
   as_of: '2026-12-19'
   checked: '2026-12-24'
   external: caveat
-  say_en: The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned,
-    no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art).
-    Available means that material can be opened, not that an effect is proven.
-  say_ru: Каталог Research Hub из 14 исследований отмечает 3 как Available (плазма крови, дрожжи, QTDSA), 2 публичных как
-    «Planned, no results» (сельское хозяйство, UAP) и 7 неопубликованных как Planned и 2 только как Not yet published (кристалл
-    DAAT, ASRP.art). Available значит, что материалы можно открыть, а не что эффект доказан.
+  say_en: 'The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones
+    "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art).
+    The registry file behind it still gives those last two the status Available, although their repositories are private.
+    Available does not mean that an effect is proven.'
+  say_ru: 'Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 2 публичных
+    — «Planned, no results» (сельское хозяйство, UAP), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT,
+    ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не
+    означает, что эффект доказан.'
   supersedes: null
   origin: agent:2026-12-24
 - id: research-hub.public-since-2026-12-19
@@ -44,6 +49,8 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:261
   - sources/research-hub/metadata.yaml:72
+  - sources/research-hub/metadata.yaml:215
+  - sources/research-hub/metadata.yaml:238
   as_of: '2026-12-19'
   checked: '2026-12-24'
   external: caveat

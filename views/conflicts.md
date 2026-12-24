@@ -5231,7 +5231,7 @@ type `F-F` · importance L · status `open` · `documented_disagreement`
   - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
 
 - **B** (RU): Архив прессы по странице издателя указывает страницы 66–69 того же номера; русская и английская карточки описывают одну статью.
-  - snapshot (RU): Архив прессы, снимок 1b5ad71; страница издателя прочитана по копии от 2025-03-12.
+  - snapshot (RU): Архив прессы, снимок 1b5ad71. Русская карточка опирается на веб-копию страницы издателя от 2025-03-12, английская — на просмотр страницы в браузере 2026-12-14.
   - crosscheck: [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/meta.yaml#L13) · [ASRP.press_Documents:README.md#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12)
 
 Evidence needed (RU): Открыть печатный номер «Русская галерея-XXI век» № 6 (48), 2024, или его содержание у издателя и записать страницы статьи.

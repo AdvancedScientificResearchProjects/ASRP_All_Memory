@@ -9,15 +9,15 @@ Around these facts: [story page](../../pages/projects/gms.md) · [definition](..
 
 ### `gms.concept-flow-only-entry-runs`
 
-The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.
+The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L166
-- **Say (EN):** The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.
-- **Говорить (RU):** Карта экосистемы рисует GMS как схему из восьми шагов (на второй квартал 2026 года), где работает только первый — пользователь в боте Arcanum12th; дальнейшие шаги помечены как концепция, разработка, план или цель.
+- **Say (EN):** The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked.
+- **Говорить (RU):** Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года) и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов GMS работают или активно разрабатываются; это не перепроверяли.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.definition"></a>

@@ -11,6 +11,7 @@ sources:
   s-ac2565b6d5a2ae3c01fd96c4c8e73df75302448236be809f2b9ffc721587bb47: sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:6
   s-d19a7bc493f9a8f1e2d514e72d1589e0e0b73067342855bd741a502ef1642d5e: sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:15
   s-cfb4f500f707d48dd226a9313008994bf39e011f43d5f3ba9ef3ab77af737aa8: sources/press/press-mentions/asrpmedia-lucid-dreaming-induction-video/meta.yaml:5
+  s-60505db7036a22e8ba1e4cff1a370fea05b11f797263f930e1afa2a57e6c2ee0: sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:14
   s-813fe9ca486b323097b7375580d134cc30bd987df2cb21e3c3d89eb97c65271e: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:9
   s-55f099b5ca0adc7b1b96284c246b86721414da1998c6b1a3adcf5e80606d35be: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:15
   s-9e095e44cabe0efb5919af8e7739b1c9a3a3247c28a5f3d1898485b1d0e3faa5: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:18
@@ -72,7 +73,7 @@ sources:
   s-495c5719a0f2678683c3eef43943a3f1c75eb6b86afc050d476b304668c57248: sources/press/README.md:11
 statements:
 - id: asrp-media.induction-interview-video-and-text-dates
-  revision: d49dd0bcbba389719897cb6b1e243fc590418bd0ee15dfab986d0ed7d79c4f9f
+  revision: fa3c2d6f230414f5d57c7d573fbddcf413190e2efad97cfb8eda8542a002a40b
   order:
   - id
   - claim
@@ -89,15 +90,16 @@ statements:
   - origin
   assertion:
     claim: ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025
-      and as a text on ASRP.media on 6 March 2025. The page calls the interviewer an Izvestia journalist; no Izvestia publication
-      was found.
+      and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while
+      the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.
     status: stated
     external: caveat
     say_en: ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025
-      and as a text on ASRP.media on 6 March 2025. The page calls the interviewer an Izvestia journalist; no Izvestia publication
-      was found.
+      and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while
+      the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.
     say_ru: Интервью ASRP об индукции осознанных снов вышло видео на YouTube-канале ASRPmedia 5 февраля 2025 года и текстом
-      на ASRP.media 6 марта 2025 года. Страница называет интервьюера журналистом «Известий»; публикации в «Известиях» не нашли.
+      на ASRP.media 6 марта 2025 года. Аннотация страницы называет интервьюера журналистом «Известий», но на той же странице
+      этот человек указан как журналист ASRP.media; публикации в «Известиях» не нашли.
   qualifiers:
     as_of: '2025-03-06'
     checked: '2026-12-24'
@@ -126,6 +128,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-60505db7036a22e8ba1e4cff1a370fea05b11f797263f930e1afa2a57e6c2ee0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -135,7 +143,7 @@ statements:
       publisher: ASRP.media
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-media.sepehri-interview-2025-03-05
-  revision: c866909d23ec77582b508e159711faca5a1ee476379ca63948a71ce8746c66aa
+  revision: f038db8c4a4c05131e458228bb61c9c5466ddb5a311038fd5ae9264fc773860f
   order:
   - id
   - claim
@@ -157,8 +165,8 @@ statements:
     external: caveat
     say_en: 'ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages:
       Russian, English, Persian and Spanish. It is ASRP''s own interview.'
-    say_ru: 'ASRP.media опубликовало интервью с Алирезой Сепехри 5 марта 2025 года; в его карточке четыре языка: русский,
-      английский, фарси и испанский. Это собственное интервью ASRP.'
+    say_ru: 'ASRP.media опубликовало интервью с доктором Алирезой Сепехри 5 марта 2025 года; в его карточке четыре языка:
+      русский, английский, фарси и испанский. Это собственное интервью ASRP.'
   qualifiers:
     as_of: '2025-03-05'
     checked: '2026-12-24'
@@ -2563,4 +2571,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: b53124c603de393b0a5caa14001a9c51c24a6189fe959cd63eb024f7c5f7335c
+checksum: bdd937db0de927ae68f7c603b86ccc4094e4a75eb98d5b43327f1bd90adf735c

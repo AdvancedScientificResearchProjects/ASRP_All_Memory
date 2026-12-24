@@ -338,12 +338,12 @@ The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP 
 
 ### `research-hub.registry-status-split-2026-12-19`
 
-The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned, no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art). Available means that material can be opened, not that an effect is proven.
+The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/README.md#L52
-- **Say (EN):** The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned, no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art). Available means that material can be opened, not that an effect is proven.
-- **Говорить (RU):** Каталог Research Hub из 14 исследований отмечает 3 как Available (плазма крови, дрожжи, QTDSA), 2 публичных как «Planned, no results» (сельское хозяйство, UAP) и 7 неопубликованных как Planned и 2 только как Not yet published (кристалл DAAT, ASRP.art). Available значит, что материалы можно открыть, а не что эффект доказан.
+- **Say (EN):** The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
+- **Говорить (RU):** Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 2 публичных — «Planned, no results» (сельское хозяйство, UAP), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT, ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не означает, что эффект доказан.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-research-hub.two-large-studies-by-pointer"></a>

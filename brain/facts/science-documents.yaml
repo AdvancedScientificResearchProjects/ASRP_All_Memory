@@ -3,23 +3,27 @@ visibility: public
 facts:
 - id: science-documents.files-held-per-article-2026-12-22
   claim: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
-    002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in both
-    languages, without the PDF and Figure 2.'
+    002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field)
+    as full text in both languages, without the PDF and Figure 2.'
   status: proven
   source: sources/science-documents/metadata.yaml:44
   also:
   - sources/science-documents/metadata.yaml:82
   - sources/science-documents/metadata.yaml:83
   - sources/science-documents/metadata.yaml:144
+  - sources/science-documents/metadata.yaml:43
+  - sources/science-documents/metadata.yaml:115
+  - sources/science-documents/metadata.yaml:116
+  - sources/science-documents/NOTICE:9
   as_of: '2026-12-22'
   checked: '2026-12-24'
   external: caveat
   say_en: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
-    002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in both
-    languages, without the PDF and Figure 2.'
+    002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field)
+    as full text in both languages, without the PDF and Figure 2.'
   say_ru: 'Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002
-    (реинкарнация) — аннотации на двух языках и русский PDF; статья 003 (гиперболическое поле) — полный текст на двух языках,
-    без PDF и рисунка 2.'
+    (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое поле)
+    — полный текст на двух языках, без PDF и рисунка 2.'
   supersedes: null
   origin: agent:2026-12-24
 - id: science-documents.articles-licence-cc-by-and-figure-exception

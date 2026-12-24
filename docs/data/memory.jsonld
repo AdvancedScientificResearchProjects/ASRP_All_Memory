@@ -18052,7 +18052,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.not-verified-prototypes-recruitment-domain"
    },
    "identifier": "asrp-ecosystem-map.not-verified-prototypes-recruitment-domain",
-   "text": "The ecosystem map's own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.",
+   "text": "The ecosystem map's own check of 17 November 2026 marks these statements, among others, as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
@@ -21454,7 +21454,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates"
    },
    "identifier": "asrp-media.induction-interview-video-and-text-dates",
-   "text": "ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025 and as a text on ASRP.media on 6 March 2025. The page calls the interviewer an Izvestia journalist; no Izvestia publication was found.",
+   "text": "ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025 and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
@@ -22183,7 +22183,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04"
    },
    "identifier": "asrp-press.izvestia-geomagnetic-comment-2024-09-04",
-   "text": "Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name \"Перспективные Научно-Исследовательские Разработки (ПНИР)\"; the name ASRP is not in the text.",
+   "text": "On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a scientist of \"Перспективные Научно-Исследовательские Разработки (ПНИР)\", the Russian name of ASRP; the name ASRP itself is not in the text.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
    },
@@ -23560,7 +23560,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24"
    },
    "identifier": "asrp-tech.contacts-address-404-2026-12-24",
-   "text": "The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. Write to info@asrp.tech instead.",
+   "text": "The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-tech"
    },
@@ -23992,7 +23992,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.two-posts-listed-2025-10-29"
    },
    "identifier": "astanahub-asrp-blog-posts.two-posts-listed-2025-10-29",
-   "text": "Two more ASRP posts on the Astana Hub blog are listed under 29 October 2025: one retells the September 2025 GFS hackathon, the other, on AI and lucid dreams, shows 16 June 2023 on its page, the date of the earlier tproger.ru article.",
+   "text": "The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the September 2025 hackathon where ASRP showed its Global Forecasting System (GFS). The other, on AI and lucid dreams, shows 16 June 2023 on its own page, the date of the earlier tproger.ru article.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-astanahub-asrp-blog-posts"
    },
@@ -25936,7 +25936,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-functions"
    },
    "identifier": "engineering-portfolio.ai-agent-platform-functions",
-   "text": "By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the search index. No independent audit is cited.",
+   "text": "By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
@@ -26071,7 +26071,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-queue-rebuilt"
    },
    "identifier": "engineering-portfolio.cloud-telephony-queue-rebuilt",
-   "text": "In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered one.",
+   "text": "In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered one.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
@@ -26314,7 +26314,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.extrasensory-course-february-2020"
    },
    "identifier": "era-2020-school.extrasensory-course-february-2020",
-   "text": "A school text dated 3 December 2020 lists a past course, \"Fundamentals of extrasensory perception\", held on 7-9 February 2020: the earliest dated school event recorded here.",
+   "text": "A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, \"Fundamentals of extrasensory perception\", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
@@ -27043,7 +27043,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gms.md#gms.concept-flow-only-entry-runs"
    },
    "identifier": "gms.concept-flow-only-entry-runs",
-   "text": "The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.",
+   "text": "The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
    },
@@ -42406,7 +42406,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19"
    },
    "identifier": "research-hub.registry-status-split-2026-12-19",
-   "text": "The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as \"Planned, no results\" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art). Available means that material can be opened, not that an effect is proven.",
+   "text": "The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones \"Planned, no results\" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
@@ -43324,7 +43324,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.files-held-per-article-2026-12-22"
    },
    "identifier": "science-documents.files-held-per-article-2026-12-22",
-   "text": "What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.",
+   "text": "What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },

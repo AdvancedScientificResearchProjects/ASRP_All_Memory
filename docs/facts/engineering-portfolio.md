@@ -9,15 +9,15 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `engineering-portfolio.ai-agent-platform-functions`
 
-By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the search index. No independent audit is cited.
+By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-08-20 · checked 2026-12-24 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/ai-agent-platform/README.md#L49
-- **Say (EN):** By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the search index. No independent audit is cited.
-- **Говорить (RU):** По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент) и разделяет данные клиентов в хранилище и в поисковом индексе. Независимый аудит не указан.
+- **Say (EN):** By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
+- **Говорить (RU):** По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-engineering-portfolio.ai-agent-platform-in-production"></a>
@@ -89,14 +89,14 @@ The portfolio gives November 2025 to July 2026 as the period of the cloud-teleph
 
 ### `engineering-portfolio.cloud-telephony-queue-rebuilt`
 
-In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered one.
+In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered one.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-07-11 · checked 2026-12-24 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L145
-- **Say (EN):** In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered one.
+- **Say (EN):** In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered one.
 - **Говорить (RU):** В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили; позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

@@ -2,7 +2,7 @@ entity: asrp-ecosystem-map
 visibility: public
 facts:
 - id: asrp-ecosystem-map.not-verified-prototypes-recruitment-domain
-  claim: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
+  claim: 'The ecosystem map''s own check of 17 November 2026 marks these statements, among others, as not verified: that ASRP.drift
     has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
   status: stated
   provenance:
@@ -17,10 +17,10 @@ facts:
   as_of: '2026-11-17'
   checked: '2026-12-24'
   external: caveat
-  say_en: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
-    has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
-  say_ru: 'Собственная проверка карты экосистемы от 17 ноября 2026 года помечает три её утверждения как непроверенные: что
-    у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен ASRPshop куплен.'
+  say_en: 'The ecosystem map''s own check of 17 November 2026 marks these statements, among others, as not verified: that
+    ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+  say_ru: 'Собственная проверка карты экосистемы от 17 ноября 2026 года помечает как непроверенные, среди прочих, такие утверждения:
+    что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен для ASRPshop приобретён.'
   supersedes: null
   origin: agent:2026-12-24
 - id: asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17
@@ -102,6 +102,9 @@ facts:
   - sources/ecosystem-map/docs/VALUATION.md:537
   - sources/ecosystem-map/docs/VALUATION.md:235
   - sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
+  - sources/ecosystem-map/docs/VALUATION.md:234
+  - sources/ecosystem-map/docs/VALUATION.md:236
+  - sources/ecosystem-map/docs/VALUATION.md:237
   as_of: '2026-12-01'
   checked: '2026-12-24'
   external: 'no'

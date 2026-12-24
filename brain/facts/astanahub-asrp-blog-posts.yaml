@@ -2,8 +2,9 @@ entity: astanahub-asrp-blog-posts
 visibility: public
 facts:
 - id: astanahub-asrp-blog-posts.two-posts-listed-2025-10-29
-  claim: 'Two more ASRP posts on the Astana Hub blog are listed under 29 October 2025: one retells the September 2025 GFS
-    hackathon, the other, on AI and lucid dreams, shows 16 June 2023 on its page, the date of the earlier tproger.ru article.'
+  claim: The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the September 2025 hackathon where ASRP
+    showed its Global Forecasting System (GFS). The other, on AI and lucid dreams, shows 16 June 2023 on its own page, the
+    date of the earlier tproger.ru article.
   status: stated
   provenance:
     author: ASRP
@@ -12,14 +13,16 @@ facts:
   source: sources/press/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml:13
   also:
   - sources/press/press-mentions/how-ai-helps-study-lucid-dreams/meta.yaml:14
+  - sources/press/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml:14
   as_of: '2025-10-29'
   checked: '2026-12-24'
   external: caveat
-  say_en: 'Two more ASRP posts on the Astana Hub blog are listed under 29 October 2025: one retells the September 2025 GFS
-    hackathon, the other, on AI and lucid dreams, shows 16 June 2023 on its page, the date of the earlier tproger.ru article.'
-  say_ru: 'Ещё две записи ASRP в блоге Astana Hub стоят в списке под 29 октября 2025 года: одна пересказывает сентябрьский
-    хакатон 2025 года с GFS, другая, об ИИ и осознанных снах, на своей странице показывает 16 июня 2023 года — дату более
-    ранней статьи на tproger.ru.'
+  say_en: The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the September 2025 hackathon where ASRP
+    showed its Global Forecasting System (GFS). The other, on AI and lucid dreams, shows 16 June 2023 on its own page, the
+    date of the earlier tproger.ru article.
+  say_ru: В блоге Astana Hub под 29 октября 2025 года стоят две записи ASRP. Одна пересказывает сентябрьский хакатон 2025
+    года, где ASRP показала Global Forecasting System (GFS). Другая, об ИИ и осознанных снах, на своей странице показывает
+    16 июня 2023 года — дату более ранней статьи на tproger.ru.
   supersedes: null
   origin: agent:2026-12-24
 - id: astanahub-asrp-blog-posts.what

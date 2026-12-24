@@ -22,12 +22,12 @@ The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with
 
 ### `science-documents.files-held-per-article-2026-12-22`
 
-What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
+What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/metadata.yaml#L44
-- **Say (EN):** What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
-- **Говорить (RU):** Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002 (реинкарнация) — аннотации на двух языках и русский PDF; статья 003 (гиперболическое поле) — полный текст на двух языках, без PDF и рисунка 2.
+- **Say (EN):** What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
+- **Говорить (RU):** Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002 (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое поле) — полный текст на двух языках, без PDF и рисунка 2.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.k-bridges"></a>

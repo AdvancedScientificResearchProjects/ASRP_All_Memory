@@ -92,8 +92,8 @@ facts:
   origin: agent:2026-12-24
   note: Wording compared with the web-archive copy of 2026-08-17 on 2026-12-24.
 - id: asrp-press.izvestia-geomagnetic-comment-2024-09-04
-  claim: Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные
-    Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
+  claim: On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a scientist of "Перспективные Научно-Исследовательские
+    Разработки (ПНИР)", the Russian name of ASRP; the name ASRP itself is not in the text.
   status: stated
   provenance:
     author: Izvestia
@@ -103,13 +103,14 @@ facts:
   also:
   - sources/press/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml:13
   - sources/press/press-mentions/magnetic-storms-september-2024-izvestia/README.md:18
+  - sources/press/press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
   as_of: '2024-09-04'
   checked: '2026-12-24'
   external: caveat
-  say_en: Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные
-    Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
-  say_ru: «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности под названием «Перспективные
-    Научно-Исследовательские Разработки (ПНИР)»; имени ASRP в тексте нет.
+  say_en: On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a scientist of "Перспективные Научно-Исследовательские
+    Разработки (ПНИР)", the Russian name of ASRP; the name ASRP itself is not in the text.
+  say_ru: «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности как учёного из «Перспективных
+    Научно-Исследовательских Разработок (ПНИР)» — это русское название ASRP; самого имени ASRP в тексте нет.
   supersedes: null
   origin: agent:2026-12-24
 - id: asrp-press.decornews-hoff-same-wording
@@ -165,6 +166,8 @@ facts:
   - sources/press/metadata.yaml:44
   - sources/press/metadata.yaml:50
   - sources/press/metadata.yaml:51
+  - sources/press/metadata.yaml:39
+  - sources/press/metadata.yaml:49
   as_of: '2026-12-19'
   checked: '2026-12-24'
   external: caveat
@@ -210,6 +213,9 @@ facts:
     publisher: braintools.ru
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml:12
+  also:
+  - sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml:5
+  - sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml:13
   as_of: '2026-02-28'
   checked: '2026-12-24'
   external: caveat

@@ -25,8 +25,8 @@ facts:
   note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.ai-agent-platform-functions
   claim: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
-    in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the
-    search index. No independent audit is cited.
+    in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
+    indexed knowledge by client. No independent audit is cited.
   status: stated
   provenance:
     author: ASRP
@@ -37,15 +37,16 @@ facts:
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:45
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:42
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:47
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:48
   as_of: '2026-08-20'
   checked: '2026-12-24'
   external: caveat
   say_en: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
-    in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the
-    search index. No independent audit is cited.
+    in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
+    indexed knowledge by client. No independent audit is cited.
   say_ru: По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх
-    каналах (чат на сайте, надстройка почты, автономный почтовый агент) и разделяет данные клиентов в хранилище и в поисковом
-    индексе. Независимый аудит не указан.
+    каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает
+    проиндексированные знания по клиенту. Независимый аудит не указан.
   supersedes: null
   origin: agent:2026-12-24
   note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
@@ -73,7 +74,8 @@ facts:
   note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.cloud-telephony-queue-rebuilt
   claim: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted;
-    it was later rebuilt without either, and the first answered call wins. The first design is not the delivered one.
+    it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered
+    one.
   status: stated
   provenance:
     author: ASRP
@@ -83,12 +85,13 @@ facts:
   also:
   - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:147
   - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:149
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:143
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat
   say_en: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully
-    reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered
-    one.
+    reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is
+    not the delivered one.
   say_ru: В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили;
     позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
   supersedes: null
@@ -103,6 +106,9 @@ facts:
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
   source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:202
+  also:
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:242
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat

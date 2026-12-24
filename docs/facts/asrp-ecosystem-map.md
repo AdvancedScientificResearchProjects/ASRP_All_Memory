@@ -689,15 +689,15 @@ Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.sc
 
 ### `asrp-ecosystem-map.not-verified-prototypes-recruitment-domain`
 
-The ecosystem map's own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.
+The ecosystem map's own check of 17 November 2026 marks these statements, among others, as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-24 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L186
-- **Say (EN):** The ecosystem map's own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.
-- **Говорить (RU):** Собственная проверка карты экосистемы от 17 ноября 2026 года помечает три её утверждения как непроверенные: что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен ASRPshop куплен.
+- **Say (EN):** The ecosystem map's own check of 17 November 2026 marks these statements, among others, as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.
+- **Говорить (RU):** Собственная проверка карты экосистемы от 17 ноября 2026 года помечает как непроверенные, среди прочих, такие утверждения: что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен для ASRPshop приобретён.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.one-account-claim"></a>

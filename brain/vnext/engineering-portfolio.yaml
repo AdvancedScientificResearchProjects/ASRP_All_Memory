@@ -15,13 +15,17 @@ sources:
   s-2ede090d8f1182a504c2c4bdf1238cdd602e50667323d34f7bae235edea1a97e: sources/engineering-portfolio/projects/ai-agent-platform/README.md:45
   s-0935248c98ad8c887450f62858751610544fe0aa059685c27356a14ecee8484a: sources/engineering-portfolio/projects/ai-agent-platform/README.md:42
   s-ef2b68fe17bb312b4d3fdb4eecacb8899d9d7f6eb64a30bfcfcff1e0436dd6f6: sources/engineering-portfolio/projects/ai-agent-platform/README.md:47
+  s-37f85516519632c23edd129e761eceebb736446b7578d2e9ec67e2882481ab66: sources/engineering-portfolio/projects/ai-agent-platform/README.md:48
   s-7b73bc2a61ec5eb9e70ad0c6b91c326cca5cec25cb16d6326489243a24c19897: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:7
   s-59b5925e2a809ddb743736c7442465e7c3a0d78367ae137b792db7c6cc6ed0f5: sources/engineering-portfolio/metadata.yaml:44
   s-847279e2b77ae39e618501329748ebbcb0eeae58afd917ebb5b70ae9651b0ad0: sources/engineering-portfolio/metadata.yaml:43
   s-adf442feb10606eb105bccb2b843a30e0a4bf839bf89446f6a8bba8783ac05c3: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:145
   s-d93fb969ac27bab8f6762412b4a6a9eddf84f0dcf7b325c9a96bb8999c0cfd80: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:147
   s-529d3ca43408ee178f821b6619fb1729a6212dd4f10a1d583e2c95269f83b446: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:149
+  s-6cde1a2f8aa48e492b6befc15a64089853bbdfe80c467d337979cc64192e364e: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:143
   s-22ed1d3c462dc0c369ddf01c380430578de968925e89bdc90c806ba3722da56b: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:202
+  s-b949f50bd46a9aff15327a06669edeeaefbdda603f56af562f4dc061e34ac386: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
+  s-b9d53227bef46190259de690feceedbbc35978599513aeedd287bd98ce2fb94a: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:242
   s-8243c992c43d43f2fef6f3cdc71c8d389558976573d9bb542c81c87259ccfdd9: sources/engineering-portfolio/README.md:7
   s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348: sources/engineering-portfolio/README.md:9
   s-464ed4763252c24a589eefe42c9be1680189947c65c9494cc4aa8d82317ddf30: sources/engineering-portfolio/projects/ai-agent-platform/README.md:61-63
@@ -31,7 +35,6 @@ sources:
   s-25ab3dfd48a4996341e4b3730c6b92393f26e263421d623f9a8a50c2712822ad: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:26
   s-db19b36a676fe4d4ef9242d8eade36538d46940a13618ef08801ef31969fa17d: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:9
   s-1277276641690eefd728552458c19119b127ea6b4e09890b5af2f333b17dbb0d: sources/engineering-portfolio/README.md:23
-  s-b949f50bd46a9aff15327a06669edeeaefbdda603f56af562f4dc061e34ac386: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
   s-e404518aec3b1f8b94464cdef2353bf7b25f3a358a2c0fc827b1ffa8d4b60d32: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:213
 statements:
 - id: engineering-portfolio.ai-agent-platform-in-production
@@ -98,7 +101,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.ai-agent-platform-functions
-  revision: 939557c867108dec74480686f1ccbbaaa74d4457148887b2cf750c5cc0fc9e17
+  revision: 6655772431ae237b1a48f81f9daa57fd18c7f59cab125ca3f003600e59821aac
   order:
   - id
   - claim
@@ -116,16 +119,16 @@ statements:
   - note
   assertion:
     claim: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
-      in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the
-      search index. No independent audit is cited.
+      in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
+      indexed knowledge by client. No independent audit is cited.
     status: stated
     external: caveat
     say_en: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
-      in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the
-      search index. No independent audit is cited.
+      in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
+      indexed knowledge by client. No independent audit is cited.
     say_ru: По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в
-      трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент) и разделяет данные клиентов в хранилище и в
-      поисковом индексе. Независимый аудит не указан.
+      трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище
+      и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
   qualifiers:
     as_of: '2026-08-20'
     checked: '2026-12-24'
@@ -155,6 +158,12 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-ef2b68fe17bb312b4d3fdb4eecacb8899d9d7f6eb64a30bfcfcff1e0436dd6f6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-37f85516519632c23edd129e761eceebb736446b7578d2e9ec67e2882481ab66
       relation: cited
       support: unknown
       availability: unknown
@@ -233,7 +242,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.cloud-telephony-queue-rebuilt
-  revision: a0e4f90766289ced89e7338637b7fc3470261351984abb704115c19519285315
+  revision: 798b92aa9baf05b7107b64ba11df6cfb9614f921ab9cdcd30c891d0f6772357c
   order:
   - id
   - claim
@@ -251,13 +260,13 @@ statements:
   - note
   assertion:
     claim: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully
-      reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered
-      one.
+      reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is
+      not the delivered one.
     status: stated
     external: caveat
     say_en: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully
-      reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered
-      one.
+      reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is
+      not the delivered one.
     say_ru: В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили;
       позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
   qualifiers:
@@ -288,6 +297,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-6cde1a2f8aa48e492b6befc15a64089853bbdfe80c467d337979cc64192e364e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -298,13 +313,14 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.cloud-telephony-voice-self-test
-  revision: f54dd66cb96274ac48d41c4e1bc5a8f7fe8b4e8938edb0733a1f8d48856d8651
+  revision: e6d9e96ed1d3c685e7fe7946578b04ec680801e555d86e4cd69f43ac7e07f479
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -332,6 +348,19 @@ statements:
   evidence:
     source:
       source_id: s-22ed1d3c462dc0c369ddf01c380430578de968925e89bdc90c806ba3722da56b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b949f50bd46a9aff15327a06669edeeaefbdda603f56af562f4dc061e34ac386
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b9d53227bef46190259de690feceedbbc35978599513aeedd287bd98ce2fb94a
       relation: cited
       support: unknown
       availability: unknown
@@ -589,4 +618,4 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
-checksum: ae35029a90fbfba8902dc1b813a43b7b3f899c5ddc855850057f6e3de44e0eb0
+checksum: f6898c6e424cc59669990872930daf42369157e1a91644a437d3b6fc0e295ddc

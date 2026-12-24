@@ -3,8 +3,8 @@ visibility: public
 facts:
 - id: asrp-media.induction-interview-video-and-text-dates
   claim: ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025
-    and as a text on ASRP.media on 6 March 2025. The page calls the interviewer an Izvestia journalist; no Izvestia publication
-    was found.
+    and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while
+    the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.
   status: stated
   provenance:
     author: ASRP
@@ -14,14 +14,16 @@ facts:
   also:
   - sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:15
   - sources/press/press-mentions/asrpmedia-lucid-dreaming-induction-video/meta.yaml:5
+  - sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:14
   as_of: '2025-03-06'
   checked: '2026-12-24'
   external: caveat
   say_en: ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025
-    and as a text on ASRP.media on 6 March 2025. The page calls the interviewer an Izvestia journalist; no Izvestia publication
-    was found.
+    and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while
+    the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.
   say_ru: Интервью ASRP об индукции осознанных снов вышло видео на YouTube-канале ASRPmedia 5 февраля 2025 года и текстом
-    на ASRP.media 6 марта 2025 года. Страница называет интервьюера журналистом «Известий»; публикации в «Известиях» не нашли.
+    на ASRP.media 6 марта 2025 года. Аннотация страницы называет интервьюера журналистом «Известий», но на той же странице
+    этот человек указан как журналист ASRP.media; публикации в «Известиях» не нашли.
   supersedes: null
   origin: agent:2026-12-24
 - id: asrp-media.sepehri-interview-2025-03-05
@@ -41,8 +43,8 @@ facts:
   external: caveat
   say_en: 'ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages: Russian,
     English, Persian and Spanish. It is ASRP''s own interview.'
-  say_ru: 'ASRP.media опубликовало интервью с Алирезой Сепехри 5 марта 2025 года; в его карточке четыре языка: русский, английский,
-    фарси и испанский. Это собственное интервью ASRP.'
+  say_ru: 'ASRP.media опубликовало интервью с доктором Алирезой Сепехри 5 марта 2025 года; в его карточке четыре языка: русский,
+    английский, фарси и испанский. Это собственное интервью ASRP.'
   supersedes: null
   origin: agent:2026-12-24
 - id: asrp-media.bot-cta-in-articles

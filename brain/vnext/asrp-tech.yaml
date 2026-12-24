@@ -9,6 +9,8 @@ metadata:
   visibility: public
 sources:
   s-3a161ee9683233f79e30a2130760fe5ba4a82b133163db07bf1cce851da793fb: sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:63
+  s-397956f5857040a46decf2048e9fba12328185b92a58d85d4f9c570da6231e18: sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:50
+  s-e50ecbca9323fc091d5ee3607ceeae2704525a604fde053260620a9de580936d: sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:62
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
   s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
@@ -17,13 +19,14 @@ sources:
   s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d: https://asrp.tech/en/about
 statements:
 - id: asrp-tech.contacts-address-404-2026-12-24
-  revision: 0fcad8f9cd5b1497636e4c68ab2c8aab732aeb4f116aa2e0d6e593c4b1836a6d
+  revision: b1528943d5cda680a5230d3475a22b1b1dcc67cad8a2ad00eb60ae22736b516d
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -34,13 +37,13 @@ statements:
   - note
   assertion:
     claim: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
-      again on 24 December 2026. Write to info@asrp.tech instead.'
+      again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
     status: stated
     external: caveat
     say_en: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
-      again on 24 December 2026. Write to info@asrp.tech instead.'
+      again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
     say_ru: 'Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря
-      2026 года. Писать на info@asrp.tech.'
+      2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.'
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -51,6 +54,19 @@ statements:
   evidence:
     source:
       source_id: s-3a161ee9683233f79e30a2130760fe5ba4a82b133163db07bf1cce851da793fb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-397956f5857040a46decf2048e9fba12328185b92a58d85d4f9c570da6231e18
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e50ecbca9323fc091d5ee3607ceeae2704525a604fde053260620a9de580936d
       relation: cited
       support: unknown
       availability: unknown
@@ -470,4 +486,4 @@ statements:
       publisher: asrp.tech
       archive: unknown
     basis: web page (fetched 2026-11-21)
-checksum: 0f2354dd35d9b30b036a130607dccf72e21ff9e772edb7777b8854a356b67115
+checksum: 7a3ca4ab892f1c14bccf0c97cdf17fff1e4ecfa733ee66f2abde85b0a28a9e5d

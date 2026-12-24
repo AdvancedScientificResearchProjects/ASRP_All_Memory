@@ -13,10 +13,14 @@ sources:
   s-5e3dcb5d8cc4c30b6614ca2e1c3176f1e8ce291aad277371ea38b0814b3dbb0a: sources/research-hub/docs/studies/README.md:54
   s-b613821d13760545106896e956cb3554c0edd0e45e7c647fc56d0c22cbdcae3d: sources/research-hub/docs/studies/README.md:55
   s-63555dadde43320cadbfd8593053359d72e5ff1aa1d51df95df1e801bedd069e: sources/research-hub/metadata.yaml:706
+  s-cab1b39891a3b972d4874017f0a63b53e6caa7b8c4b8584630f633a3518ab730: sources/research-hub/metadata.yaml:266
+  s-470ca6627666127a61a117bc5df84679afb77b7850d76d5a67ee52e09ab1044a: sources/research-hub/metadata.yaml:328
   s-5d21ab4eb8f591a1a8eecd59c6c3eef92e55adb90cd9a4fc78e17cdaac7c8141: sources/research-hub/metadata.yaml:15
   s-9a0376436371cf48f5a9530a7845b38a75b918cff7fab1c74251144bd8a6a620: sources/research-hub/metadata.yaml:236
   s-5a143829b20d74c7e9d0912e0463a7e251b9e6ac4f0c1316e39f628a776c8a35: sources/research-hub/metadata.yaml:261
   s-f98d96fe445e223c3026375e3925884000c177688133418d193f7c45681fe110: sources/research-hub/metadata.yaml:72
+  s-b17e6e823ac9fba0536ae032490248b71b636e3985e2b37987773dc98ef5fe64: sources/research-hub/metadata.yaml:215
+  s-dd862bc5439500f8638578aa927112e1d2c37414921357bbd7208d64166fcb49: sources/research-hub/metadata.yaml:238
   s-6cb7f0b92b0c34481d047e74db1887a5abfb46737bc8594ee93c194f19ce8693: sources/research-hub/knowledge/argument.yaml:4
   s-b5a7f7ac6d1718cd4ac8689e282301c55b115325bdca5679e3addcf1529e4ca4: sources/research-hub/knowledge/findings.yaml:1
   s-0f969bb553a531b20ad72e1167d116edc4079024c9a191aa1c407ddd5ea31faf: sources/research-hub/knowledge/argument.yaml:87
@@ -40,7 +44,7 @@ sources:
   s-92265d1859bcd87200fbcbd866822ef8722cb1d62e9c6eb5d5dde095456344c6: sources/research-hub/metadata.yaml:484
 statements:
 - id: research-hub.registry-status-split-2026-12-19
-  revision: 0001b4337836a896206bec5463639f846c10855abaa1efbce0b4a6f14bb27d3f
+  revision: 405be35566a346f8ef2639174035dd0da26d06554a05775cbad724a8a2745732
   order:
   - id
   - claim
@@ -55,17 +59,20 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned,
-      no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art).
-      Available means that material can be opened, not that an effect is proven.
+    claim: 'The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones
+      "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art).
+      The registry file behind it still gives those last two the status Available, although their repositories are private.
+      Available does not mean that an effect is proven.'
     status: proven
     external: caveat
-    say_en: The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned,
-      no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art).
-      Available means that material can be opened, not that an effect is proven.
-    say_ru: Каталог Research Hub из 14 исследований отмечает 3 как Available (плазма крови, дрожжи, QTDSA), 2 публичных как
-      «Planned, no results» (сельское хозяйство, UAP) и 7 неопубликованных как Planned и 2 только как Not yet published (кристалл
-      DAAT, ASRP.art). Available значит, что материалы можно открыть, а не что эффект доказан.
+    say_en: 'The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones
+      "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art).
+      The registry file behind it still gives those last two the status Available, although their repositories are private.
+      Available does not mean that an effect is proven.'
+    say_ru: 'Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 2 публичных
+      — «Planned, no results» (сельское хозяйство, UAP), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT,
+      ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не
+      означает, что эффект доказан.'
   qualifiers:
     as_of: '2026-12-19'
     checked: '2026-12-24'
@@ -101,6 +108,18 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-63555dadde43320cadbfd8593053359d72e5ff1aa1d51df95df1e801bedd069e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cab1b39891a3b972d4874017f0a63b53e6caa7b8c4b8584630f633a3518ab730
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-470ca6627666127a61a117bc5df84679afb77b7850d76d5a67ee52e09ab1044a
       relation: cited
       support: unknown
       availability: unknown
@@ -152,7 +171,7 @@ statements:
   disputes: []
   extensions: {}
 - id: research-hub.two-large-studies-by-pointer
-  revision: f8d9470a9996315de314d6f76cba11eff5bc1296ff067beff72468655604070a
+  revision: 649dfca986c4586f2bab227ad64a63e973307ccbae2c4935cbec7b99f30f43c7
   order:
   - id
   - claim
@@ -198,6 +217,18 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-f98d96fe445e223c3026375e3925884000c177688133418d193f7c45681fe110
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b17e6e823ac9fba0536ae032490248b71b636e3985e2b37987773dc98ef5fe64
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dd862bc5439500f8638578aa927112e1d2c37414921357bbd7208d64166fcb49
       relation: cited
       support: unknown
       availability: unknown
@@ -1259,4 +1290,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
-checksum: afb6edabc108627565b240fff5a6b34631025461110d1480d7a043482a942d0a
+checksum: 48a83acf4c22aa2b4d2b66fefc0f4adf41bcf293ef2d7053550cf18abd129be6

@@ -9,18 +9,21 @@ metadata:
   visibility: public
 sources:
   s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
+  s-e94062c201a3c01874588a60c75a5c5256d2d365b645e843a97929b106249927: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:172
+  s-fe1dc6c3acdff734def40403c733a3431d7d29834e0594d483883ab6c80dc27f: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:200
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4: https://doi.org/10.33140/JIBF.03.01.03
   s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184: sources/research-hub/metadata.yaml:518
 statements:
 - id: gms.concept-flow-only-entry-runs
-  revision: 6408de3a3b9ed1f6cea78d9b5717d10de352abb2ecc7bd1989d9e1c00368b181
+  revision: 2fbd2fe5e4de65b8e2c9555ec944f3fe4a53160100d7f5648956739ea306e0e5
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -29,14 +32,20 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first
-      step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.
+    claim: The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter
+      of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot
+      is stated by the project; the later steps are marked as concept, in development, planned or target. The same document
+      elsewhere says that all five GMS components are live or in active development, which was not re-checked.
     status: stated
     external: caveat
-    say_en: The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first
-      step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.
-    say_ru: Карта экосистемы рисует GMS как схему из восьми шагов (на второй квартал 2026 года), где работает только первый
-      — пользователь в боте Arcanum12th; дальнейшие шаги помечены как концепция, разработка, план или цель.
+    say_en: The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second
+      quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through
+      the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same
+      document elsewhere says that all five GMS components are live or in active development, which was not re-checked.
+    say_ru: Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года)
+      и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом;
+      дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять
+      компонентов GMS работают или активно разрабатываются; это не перепроверяли.
   qualifiers:
     as_of: '2026-06-30'
     checked: '2026-12-24'
@@ -47,6 +56,19 @@ statements:
   evidence:
     source:
       source_id: s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e94062c201a3c01874588a60c75a5c5256d2d365b645e843a97929b106249927
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fe1dc6c3acdff734def40403c733a3431d7d29834e0594d483883ab6c80dc27f
       relation: cited
       support: unknown
       availability: unknown
@@ -170,4 +192,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: ef2215e0b994d253a703b86ea8c9328064fbc6ea1bbadb5042016b76dbf9b851
+checksum: 01a017d78d57beb0a288e4f7a0659bba63abae0e3fdf4cbbeace2bf15f307da6

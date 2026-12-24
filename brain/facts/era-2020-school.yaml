@@ -2,8 +2,9 @@ entity: era-2020-school
 visibility: public
 facts:
 - id: era-2020-school.extrasensory-course-february-2020
-  claim: 'A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9
-    February 2020: the earliest dated school event recorded here.'
+  claim: A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past
+    course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found
+    in this memory so far.
   status: stated
   provenance:
     author: Denis Banchenko
@@ -15,10 +16,12 @@ facts:
   as_of: '2020-02-09'
   checked: '2026-12-24'
   external: caveat
-  say_en: 'A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9
-    February 2020: the earliest dated school event recorded here.'
-  say_ru: Текст школы от 3 декабря 2020 года называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020
-    года — самое раннее датированное мероприятие школы в этой памяти.
+  say_en: A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past
+    course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found
+    in this memory so far.
+  say_ru: Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет
+    прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие школы,
+    найденное пока в этой памяти.
   supersedes: null
   origin: agent:2026-12-24
 - id: era-2020-school.first-gates-course-2020

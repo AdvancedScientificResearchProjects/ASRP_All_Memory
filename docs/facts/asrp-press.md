@@ -86,15 +86,15 @@ The press archive dates six Habr articles by ASRP's CTO: Google ADK interface (4
 
 ### `asrp-press.izvestia-geomagnetic-comment-2024-09-04`
 
-Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
+On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a scientist of "Перспективные Научно-Исследовательские Разработки (ПНИР)", the Russian name of ASRP; the name ASRP itself is not in the text.
 
 - **Status:** stated · **source support:** not checked · **as of** 2024-09-04 · checked 2026-12-24 · external: caveat
 - **Author:** Izvestia
 - **Publisher:** Izvestia
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14
-- **Say (EN):** Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
-- **Говорить (RU):** «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности под названием «Перспективные Научно-Исследовательские Разработки (ПНИР)»; имени ASRP в тексте нет.
+- **Say (EN):** On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a scientist of "Перспективные Научно-Исследовательские Разработки (ПНИР)", the Russian name of ASRP; the name ASRP itself is not in the text.
+- **Говорить (RU):** «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности как учёного из «Перспективных Научно-Исследовательских Разработок (ПНИР)» — это русское название ASRP; самого имени ASRP в тексте нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-press.k-bridges"></a>

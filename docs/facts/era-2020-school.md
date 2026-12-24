@@ -67,15 +67,15 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 
 ### `era-2020-school.extrasensory-course-february-2020`
 
-A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020: the earliest dated school event recorded here.
+A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.
 
 - **Status:** stated · **source support:** not checked · **as of** 2020-02-09 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko
 - **Publisher:** Arcanum12th school
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md#L123
-- **Say (EN):** A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020: the earliest dated school event recorded here.
-- **Говорить (RU):** Текст школы от 3 декабря 2020 года называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года — самое раннее датированное мероприятие школы в этой памяти.
+- **Say (EN):** A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.
+- **Говорить (RU):** Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие школы, найденное пока в этой памяти.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.first-gates-course-2020"></a>
