@@ -5,6 +5,7 @@
 
     python3 tools/check_visibility.py              # V1–V5 on the public tree; exit 1 on errors when enforced
     python3 tools/check_visibility.py --selftest   # fixtures in tools/fixtures/visibility must behave
+    python3 tools/check_visibility.py --files F…   # V4 and V7 on files outside the tree (files attached to a release, ADR-0020 D5)
     python3 tools/check_visibility.py --build-deny # private/rules/deny-terms.yaml -> rules/deny.hmac (needs MEMORY_DENY_KEY)
 
 Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, ADR-0009 D7). Before that the
@@ -193,6 +194,105 @@ def sidecar_strings(root):
                     yield f"{rel}:{n}", k, sv
 
 
+# Every other file under brain/ (ADR-0020 D5): scanned whole, key names included. Listed here are only the files that have their
+# own reader above or in check(), so a new data file (source-archive.yaml, changes/, eval/, hypotheses.yaml, evidence.yaml,
+# evidence-events.jsonl, ...) is covered from the day it is added.
+OWN_READER = re.compile(r"brain/(facts/[^/]+\.yaml|links/(strong|weak)\.yaml|usage/log\.jsonl|vnext/.+|vnext-support/.+|vnext-theses/.+"
+                        r"|vnext-edge-events[^/]*\.jsonl|entities\.yaml|conflicts\.yaml)")
+CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
+LINE_SUFFIXES = (".md", ".txt", ".tsv", ".csv")
+
+
+def _all_strings(o):
+    """Every scalar and every key name; numbers and dates as text."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield str(k)
+            yield from _all_strings(v)
+    elif isinstance(o, (list, tuple)):
+        for v in o:
+            yield from _all_strings(v)
+    elif o is not None and not isinstance(o, bool):
+        yield str(o)
+
+
+def _node_strings(text):
+    """Every scalar of a YAML text as written, unescaped: also under a key that a later duplicate or an override replaces."""
+    seen, todo = set(), list(yaml.compose_all(text, Loader=yaml.SafeLoader))
+    while todo:
+        n = todo.pop()
+        if n is None or id(n) in seen:
+            continue
+        seen.add(id(n))
+        if isinstance(n, yaml.ScalarNode):
+            yield n.value
+        else:
+            todo += [y for x in n.value for y in (x if isinstance(x, tuple) else (x,))]
+
+
+def file_strings(path, name):
+    """Yield (where, text) for a data file; (where, None) when it cannot be scanned, which is an error for the caller.
+    Structured files are read twice: parsed (escapes, folded lines) and as raw lines (comments, duplicate or overridden keys)."""
+    path = Path(path)
+    try:
+        text = path.read_text(encoding="utf-8")
+        lines = [(f"{name}:{n}", line) for n, line in enumerate(text.splitlines(), 1)]
+        if path.suffix in (".yaml", ".yml"):
+            parsed = [(name, s) for x in yaml.safe_load_all(text) for s in _all_strings(x)]
+            parsed += [(name, s) for s in _node_strings(text)]
+        elif path.suffix == ".json":
+            parsed = [(name, s) for s in _all_strings(json.loads(text, object_pairs_hook=list))]
+        elif path.suffix == ".jsonl":
+            parsed = [(w, s) for w, line in lines if line.strip() for s in _all_strings(json.loads(line, object_pairs_hook=list))]
+        elif path.suffix in LINE_SUFFIXES or path.name == "SHA256SUMS":
+            parsed = []
+        else:
+            lines, parsed = [], [(name, None)]
+    except Exception:  # any parser failure; its message may quote the text, so it is not shown
+        lines, parsed = [], [(name, None)]
+    yield from lines
+    yield from parsed
+
+
+def data_strings(root):
+    base = Path(root) / "brain"
+    for f in sorted(base.rglob("*")) if base.is_dir() else []:
+        rel = f.relative_to(root).as_posix()
+        name = "/".join(mask(x) if leaks_in(x) else x for x in rel.split("/"))
+        if f.is_symlink():  # git publishes the target path
+            yield name, None
+        elif f.is_file() and not OWN_READER.fullmatch(rel) and not (f.name == ".gitkeep" and not f.stat().st_size):
+            yield name, rel
+            yield from file_strings(f, name)
+
+
+def scan_strings(pairs, closed):
+    """V4 and V7 errors of (where, text) pairs."""
+    err = []
+    for where, s in pairs:
+        if s is None:
+            err.append(f"V4 {where}: cannot be scanned (unknown type or unparseable)")
+            continue
+        if CLOSED_SRC.search(s):
+            err.append(f"V4 {where}: cites a closed source tree")
+        err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s)]
+        if closed.configured:
+            err += [f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in closed.refs(s)]
+    return list(dict.fromkeys(err))
+
+
+def check_files(paths, root=ROOT):
+    """V4 and V7 on files that are not in the tree: the files attached to a release (ADR-0020 D5, D8)."""
+    closed = Closed(root)
+    err = [] if closed.configured else ["V7 rules/public-sources.yaml missing: closed references cannot be checked"]
+    for p in paths:
+        if not Path(p).is_file():
+            err.append(f"V4 {Path(p).name}: no such file")
+            continue
+        err += scan_strings(file_strings(p, Path(p).name), closed)
+    return err
+
+
 def mask(s):
     return f"{s[:2]}…({len(s)} chars)"
 
@@ -320,7 +420,6 @@ def check(root, deny=None, key=None):
             # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
             export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
             texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
-    CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
     scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
     for where, k, sv, amount_ok, closed in scanned:
         if k is None:
@@ -358,6 +457,9 @@ def check(root, deny=None, key=None):
             for s in (walk_strings(rec) if isinstance(rec, dict) else [rec]):
                 for r in cl.refs(s):
                     err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
+    data = list(data_strings(t.root))
+    err += scan_strings(data, cl)
+    texts += [(w, sv, False) for w, sv in data if sv is not None]  # V5 below
     # V5 deny-list (HMAC of closed names/terms)
     if key and not deny:
         err.append("V5 rules/deny.hmac is missing or empty: build it with --build-deny (needs private/)")
@@ -430,6 +532,12 @@ def main(a):
         if not key:
             print("MEMORY_DENY_KEY not set"); return 1
         return build_deny(key)
+    if a[:1] == ["--files"]:
+        err = check_files(a[1:]) if a[1:] else ["V4 --files needs at least one path"]
+        print(f"visibility of {len(a) - 1} file(s): {len(err)} errors")
+        for e in err[:60]:
+            print("  ERROR", e)
+        return 1 if err else 0
     cfg = ld(ROOT / "rules/visibility.yaml") or {}
     if os.environ.get("VIS_REQUIRE_KEY") == "1" and not key:
         print("visibility: MEMORY_DENY_KEY is required here (VIS_REQUIRE_KEY=1)"); return 1
