@@ -699,6 +699,7 @@ class Sync(Case):
 
     def test_words(self):
         for text, want in (("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
+                           ("A commercial version exists.", ["money"]), ("Есть коммерческая версия.", ["money"]), ("Коммерциализация идёт.", ["money"]),
                                           ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]),
                            ("Стало больше и болота.", []), ("The order is secure and accurate.", [])):
             self.assertEqual(S._human("a:x", G.Node("a:x", text)), want, text)
@@ -744,6 +745,88 @@ class Sync(Case):
         self.assertEqual(self.db(d), [])
         self.verified()
 
+    def retire(self, old, new, text):
+        """Study: `old` leaves, `new` stands for it."""
+        fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
+        fs.append({**fs.pop(next(n for n, f in enumerate(fs) if f["id"] == old)), "id": new, "claim_en": text})
+        gone = (self.w.files["Study"].get("knowledge/grounds.yaml") or {}).get("retired") or []
+        self.w.grounds("Study", "study", retired=[*gone, {"id": old, "at": "2026-12-24", "reason": "r", "replaced_by": new}])
+
+    def test_a_class_stays_when_the_record_is_retired(self):
+        d = self.gh()
+        self.w.finding(claim_en="The patient recovered.")
+        self.merged("--apply")
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        self.w.hub(self.w.field(self.w.rel("study:f-data")))
+        self.merged("--apply")
+        self.assertEqual(self.w.edge("hub:s-n")["state"], "ok")
+        self.retire("f-data", "f-new", "Gemini picked 13 of 19.")
+        self.assertIn("needs a human hub:s-n relies_on study:f-data", self.merged("--apply"))
+        last = self.w.events()[-1]
+        self.assertEqual((last["event"], last["replaced_by"], last.get("human")), ("retired", "study:f-new", ["health"]))
+        self.w.hub(self.w.field(self.w.rel("study:f-new")))
+        self.merged("--apply")
+        self.w.finding(n=-1, claim_en="Gemini picked 14 of 19.")
+        self.assertIn("needs a human hub:s-n relies_on study:f-new", self.merged("--apply"), "the new record keeps the class")
+        self.assertEqual(self.w.events()[-1].get("human"), ["health"])
+        self.assertEqual(self.db(d), [])
+        self.verified()
+
+    def test_a_class_between_two_states_reaches_the_last_replacement(self):
+        d = self.gh()
+        self.w.finding(claim_en="The patient recovered.")
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        self.retire("f-data", "f-mid", "Gemini picked 13 of 19.")
+        self.retire("f-mid", "f-new", "Gemini picked 14 of 19.")
+        self.w.hub(self.w.field(self.w.rel("study:f-new")))
+        self.merged("--apply")
+        self.assertEqual(self.w.state()["nodes"]["study:f-new"].get("human"), ["health"])
+        self.assertTrue(all(r.get("human") == ["health"] for r in self.w.events() if r.get("target") == "study:f-data" and "source" not in r), self.w.events())
+        self.assertEqual(self.db(d), [])
+        self.verified()
+
+    def test_a_class_passes_through_two_replacements(self):
+        d = self.gh()
+        self.w.finding(claim_en="The patient recovered.")
+        self.merged("--apply")
+        self.retire("f-data", "f-mid", "Gemini picked 13 of 19.")
+        self.retire("f-mid", "f-new", "Gemini picked 14 of 19.")
+        self.assertIn("needs a human hub:s-n relies_on study:f-data", self.merged("--apply"))
+        s = self.w.state()
+        self.assertEqual((self.w.edge("hub:s-n")["state"], s["retired"], s["nodes"]["study:f-new"].get("human")),
+                         ("recheck", {"study:f-data": "study:f-new"}, ["health"]))
+        self.verified()
+        self.w.hub(self.w.field(self.w.rel("study:f-new")))
+        self.merged("--apply")
+        self.assertEqual(self.w.edge("hub:s-n")["state"], "ok")
+        self.w.finding(n=-1, claim_en="Gemini picked 15 of 19.")
+        self.assertIn("needs a human hub:s-n relies_on study:f-new", self.merged("--apply"))
+        self.assertEqual((self.db(d), self.w.refresh()), ([], []))
+        self.verified()
+
+    def test_replacements_in_a_circle_are_broken(self):
+        self.gh()
+        self.retire("f-data", "f-mid", "Gemini picked 13 of 19.")
+        self.retire("f-mid", "f-new", "Gemini picked 14 of 19.")
+        self.retire("f-new", "f-end", "Gemini picked 15 of 19.")
+        del self.w.files["Study"]["knowledge/findings.yaml"]["findings"][-1]
+        gone = self.w.files["Study"]["knowledge/grounds.yaml"]["retired"]
+        gone[-1]["replaced_by"] = "f-mid"
+        self.w.grounds("Study", "study", retired=gone)
+        self.assertIn("needs a human hub:s-n relies_on broken", self.merged("--apply"))
+        self.assertEqual((self.w.edge("hub:s-n")["state"], self.w.state()["retired"]), ("broken", {}))
+        self.verified()
+
+    def test_an_event_of_the_registry_carries_the_kept_class(self):
+        self.w.finding(claim_en="The patient recovered.")
+        self.w.refresh()
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        self.w.refresh()
+        self.w.files[MEM]["brain/conflicts.yaml"] = {"entries": [
+            {"id": "P1", "status": "open", "sides": [{"label": "A", "statement": "study:f-data"}]}]}
+        self.w.commit(MEM)
+        self.assertEqual([(r["what"], r.get("human")) for r in self.w.refresh()], [(["standing"], ["health"])])
+
     def test_issue_of_a_link_that_is_gone_or_has_no_class_is_for_a_person(self):
         d = self.gh()
         self.w.finding(claim_en="Gemini picked 12 of 19.")
@@ -767,6 +850,12 @@ class Sync(Case):
         self.w.commit(MEM)
         self.w.run("sync", "--apply")
         self.assertEqual(len(self.db(d)), 2, "a mark in the issue of a stranger does not stop ours")
+        others = [{**spoof, "number": 1}, {**spoof, "number": 2, "state": "CLOSED"}, {**spoof, "number": 3, "body": "no mark"}]
+        (d / "db").write_text(json.dumps(others))
+        out = self.w.run("sync")
+        self.assertIn("not counted  hub: 2 issues with our mark by other authors", out)
+        self.assertNotIn("stranger", out)
+        self.assertNotIn("not counted", self.w.run("sync", "--author", "stranger"))
         (d / "db").write_text(json.dumps([spoof]))
         self.assertNotIn("would open", self.w.run("sync", "--author", "stranger"))
 

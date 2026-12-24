@@ -38,6 +38,7 @@ BLOCK = re.compile(r"<!-- asrp-grounds:begin sha256:([0-9a-f]{64}) [^\n]*-->\n(.
 SIGN = "tools/grounds_blocks.py, do not edit"
 MEMORY_REPO = "ASRP_All_Memory"
 LIMITS = (320, 160, 80, 40)                     # characters of one statement text; a page that is too large takes the next one
+WORSE = ("ok", "not checked", "translation", "recheck", "broken", "closed")     # of two states of one link the later one is shown
 SIZE = 400_000                                  # bytes of one page: GitHub shows no rendered Markdown far above it
 ORDER = ("relies_on", "derived_from", "idea", "replicates", "qualifies", "contradicts", "corrects", "supersedes", "announces", "cites")
 
@@ -205,11 +206,11 @@ class Book:
         self._lines, self.limit = {}, LIMITS[0]
         self.accepted = S.load_state(cfg.memory)
         live = {self.link_id(e) for e in g.edges}
-        self.links, self.converted = {}, {}
+        self.links, self.converted = {}, set()  # `converted`: statement and relation of the links that became closed
         for x in (self.accepted or {"edges": []})["edges"]:
             self.links[S.link_id(x)] = x
-            if x["target"] in (None, "closed") and S.link_id(x) not in live:
-                self.converted[S.link_id(x)[:3]] = "closed" if x["target"] else x["state"]
+            if x["target"] == "closed" and S.link_id(x) not in live:
+                self.converted.add(S.link_id(x)[:3])
 
     @staticmethod
     def link_id(e):
@@ -247,21 +248,25 @@ class Book:
         return f"https://github.com/{G.ORG}/{repo}/blob/main/{quote(path)}{anchor}"
 
     def state(self, e):
-        """(state, note about the target, open events): state of the text and standing of the target (D7), from the accepted
-        state when there is one; a link that is newer than it is read as it stands."""
+        """(state, note about the target, open events): state of the text and standing of the target (D7): the worse of what the
+        records say now and of the accepted state, so that a state that lags behind hides nothing."""
         s, x = self.g.state(e), self.links.get(self.link_id(e))
         if e.dst not in self.g.nodes and e.dst in self.g.retired:
             return ("recheck" if self.replacement(e) else "broken"), None, []
+        corner = e.dst.split(":", 1)[0]
+        if e.dst not in self.g.nodes and self.link_id(e)[:3] in self.converted and corner != "memory" and not self.cfg.readable(corner):
+            return "closed", None, []           # the repository is not public any more; a link that does not resolve stays broken
         if s in ("closed", "broken", "not checked"):
             return s, None, []
         standing, note = self.standing.get(e.dst), None
-        if x:
-            s = x["state"]
-            if x.get("standing") == "weak" or standing != "unsettled":      # a mere dispute is shown in the graph only
-                standing = x.get("standing") if x.get("standing") == "weak" else None
-        elif self.accepted and self.link_id(e)[:3] in self.converted:
-            return self.converted[self.link_id(e)[:3]], None, []
         s = "not checked" if s == "unpinned" else s
+        if x:
+            level = G.LEVEL.get(self.g.nodes[e.dst].level, 0) if e.dst in self.g.nodes else 0
+            if isinstance(e.pin, dict) and (x.get("pin") or {}).get("commit") == e.pin.get("commit") and level < G.LEVEL.get(x.get("pin_level"), 0):
+                s = "recheck"                   # the evidence level fell since the pin
+            s = max(s, "not checked" if x["state"] == "unpinned" else x["state"], key=WORSE.index)
+            if x.get("standing") == "weak":     # `unsettled` may be a mere dispute, which is shown in the graph only
+                standing = "weak"
         opened = (x or {}).get("open") or []
         if opened:
             s = "recheck"
@@ -273,9 +278,8 @@ class Book:
 
     def replacement(self, e):
         """Key of the record that stands for a retired target, or None."""
-        by = self.g.retired.get(e.dst)
-        k = G.address(self.cfg, e.dst.split(":", 1)[0], by) if by else None
-        return k if k in self.g.nodes else None
+        by = self.g.retired.get
+        return S.heir(e.dst, self.g.nodes, lambda k: G.address(self.cfg, k.split(":", 1)[0], by(k)) if by(k) else None)
 
     def marks(self, key):
         """Public marks of an announcement whose ground weakened (D13)."""
