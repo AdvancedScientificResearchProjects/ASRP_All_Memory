@@ -497,8 +497,8 @@ statements:
     source:
       source_id: s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -511,4 +511,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: pointer :43 -> :47.'
-checksum: 2581b493d4c5389a89246099bd000416b9d5191df287e3c971845bac1435a336
+checksum: 1418dfd5a35983c8f7097652c2a385496d26006b84cd9d19058e27083cb8e118

@@ -924,15 +924,15 @@ statements:
     source:
       source_id: s-7d8031da6505c303e24357451159d59daa605d25d2e09993963f2b7e65c3a33a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-6c80da07b51998e58b88a2295471569f98358009faa59f0a99c64511c79dc254
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1990,4 +1990,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 21f3cf1243c123ec123b4bed4aa18bff677fc11391e045fadbf1247dc47b91ff
+checksum: e3b7a827f22b6ef28d1e554912c836c10f280cc6ef5644117e7fb0f9571a9f49

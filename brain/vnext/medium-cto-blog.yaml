@@ -41,12 +41,12 @@ statements:
     source:
       source_id: s-5b9c73bfed5828915f87b2180db9762f636b84378af195154fe4b4a5de071e1e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 768ce95f4f6b4bc69571a2cffc53912a1f3ca48497db400d4895b3788c0b8246
+checksum: b62083f0a7db437de5615c4106c519b9606e16d2fd98c1999965ed00529b7fc8

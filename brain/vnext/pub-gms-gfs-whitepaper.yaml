@@ -131,8 +131,8 @@ statements:
     source:
       source_id: s-464d88541d6f916f3452f33e43a8e2168f2536e2fe9aa9d0881e49006fb59bcb
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_supported
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
@@ -144,20 +144,20 @@ statements:
       level: LEVEL_U
     - source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_supported
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-3ceb6087edf811158a93e769180b339b00330dfaba28e2c115285d5c8f76388e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_supported
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-65bfcbb3cdbfd6d961a83d5665584fe7bc60d91445f0e5c3946a235c7fa4bd68
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_supported
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -321,15 +321,15 @@ statements:
     source:
       source_id: s-2d8444ec860c31ff004e8954578d5dec1d1b0633395c5e91bac38c597eb01c8c
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
@@ -340,8 +340,8 @@ statements:
       level: LEVEL_U
     - source_id: s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -354,4 +354,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     note: 'New version 2026-12-24: the timeline separates the preprint from the journal article; the old wording is cited
       at the commit where it stands.'
-checksum: 10c7e071e1c55fb6a32862680d8bcc6d78a0c79ed328c32390ac88192e30274d
+checksum: e03b8c7ebd5d74b2fccab438d877fe30f754595a41427f52c309a5a6abbc85dc

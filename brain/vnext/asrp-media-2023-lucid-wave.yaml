@@ -69,21 +69,21 @@ statements:
     source:
       source_id: s-42b0ec8b024b7d9af9622bfb56f804d749e0541c840abc68b963e6d5f7ec23bd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-334eb12678d486bfbad25dada41548c37404c10272a0e962c3cdb04e15b402dd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -785,4 +785,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the
       dream-dictionary explainer has no translator line (counted over the 20 2023 folders).'
-checksum: e10c9a572b535429360d568865be0abca92971ff67e39effa9d6f43adf6e8f09
+checksum: ee90e9c2d28533e5c8c100944c8a3e88511971faf8dc4a0aae9f53befd194a37

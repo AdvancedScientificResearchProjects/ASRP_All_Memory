@@ -44,8 +44,8 @@ statements:
     source:
       source_id: s-c4d90740651278046b52f5ec79e5c7ea62ff07b15a7112de58a65e314ca59f02
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -108,4 +108,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: f041782cb10924247afc97d9f24b4f292f3416dd71ae6a8b411bc35595d81e3c
+checksum: a5a2bdb33787e07fb8aa25a5bf4fd447434a6f1b5b323925a0baa9725632d8ce

@@ -46,8 +46,8 @@ statements:
     source:
       source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -59,4 +59,4 @@ statements:
       publisher: unknown
       archive: unknown
     basis: ASRP document (website)
-checksum: d3c924d1ce28251869505c94952ddb7df50add0b50c48cb80cbc796505b01cd6
+checksum: 0a37229964c7c16fb303e47572e45bbb0a05cd7d4305b05d680b18759cdf0197

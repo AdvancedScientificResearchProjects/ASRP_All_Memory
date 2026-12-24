@@ -53,8 +53,8 @@ statements:
     source:
       source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -246,4 +246,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: f5f2e9ba2f70ba96ce7f45a35829511cbe4cd3b3c6e21dd41958edba87c0e75b
+checksum: f3ba7e39c07f9a66b76ebc2319a099cb01fdb01c8933a66c027a3be5df50e594

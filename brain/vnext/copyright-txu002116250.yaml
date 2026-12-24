@@ -55,8 +55,8 @@ statements:
     also:
     - source_id: s-476b9589531e51d73ae12808b1a34ee2ee4c5f09dbb8101466e7fb115f21fdbe
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc
@@ -77,4 +77,4 @@ statements:
       itself was not opened (network not used); the press README line is from the press repo as of 2026-12-19 (commit 874b695).
       New version 2026-12-24: pointer README.md:169 -> :201.'
     verified_by: agent:fullcheck-2026-12-24
-checksum: 5595056d081ca348ee55ef293b44483ac668a5ef558edd398be6a2f05cd6ab8f
+checksum: ee04a60371b3301f34feeb57181dce77ea2ca5c12b6b5c42eeb3c346719468ae

@@ -139,8 +139,8 @@ statements:
       level: LEVEL_U
     - source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -668,8 +668,8 @@ statements:
       level: LEVEL_U
     - source_id: s-ae4cbd1551b212fe30a2ca683e924a391a0cfcade328b966da2414dc0e2b11f5
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -828,8 +828,8 @@ statements:
     also:
     - source_id: s-ddf8c15e153de0c952e1b2833ea70831fab52d4e90a2efd273c8bd314b4169b8
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-8b9c55dfffa834e71481a197bf8794395597fc8ec44a2abe7cca9dcc1a56b155
@@ -840,8 +840,8 @@ statements:
       level: LEVEL_U
     - source_id: s-1f66f234bc4e6c455542bbcf0f5f8909263ea50891176ab41bbbdd7a450ac79a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -911,4 +911,4 @@ statements:
       the ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
       to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: 7dd5d88b5b785bc32df29f2314fa217cc954b71efa0801bcc291f3abdef42c7c
+checksum: 97175c8a228ab0d3d9e3be322ddb8903a643e9e331e04fba171bf15d163729bd

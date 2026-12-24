@@ -64,7 +64,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-tegmark-2000-decoherence.finding
-  revision: 1cb4a680a27bafcdae0a37de72210909384b613fe3da39e6bfa01001708dd597
+  revision: 58acd2e0ae6d62c9510e1ccfea222defc5a915be21731dcb569bd96df83ceeec
   order:
   - id
   - claim
@@ -87,7 +87,7 @@ statements:
     external: caveat
     say_en: Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s.
       The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff
-      and Tuszynski disputed them in a 2002 reply.
+      and Tuszynski disputed these estimates in a 2002 reply.
     say_ru: 'По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с.
       Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский
       оспорили эти оценки в ответе 2002 года.'
@@ -174,4 +174,4 @@ statements:
       publisher: American Physical Society (APS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 5c4f894e4a2fe36d9128917dc96b62bf85a329c2c7cbeeca16d7dfe8a5118d5f
+checksum: da33419ce694e38c11aba55f56e1dff1c9662da64f4fb4ce72e0b027066632d4

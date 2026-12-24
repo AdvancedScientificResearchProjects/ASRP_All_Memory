@@ -282,8 +282,8 @@ statements:
     source:
       source_id: s-c3cdffc163764f1773594b5c79b3f345633f0a5b1085982c49244d750b9f5160
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -326,15 +326,15 @@ statements:
     source:
       source_id: s-3d503345da2e636baf179d7a401e7e82db670ceff9f7906078f7904db915f511
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-348024f2232840cd5719abf5379cf31a52eae3ccb1cbcb3b6566e4a6fc615074
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -890,21 +890,21 @@ statements:
     source:
       source_id: s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-205419959b0a42ef7ef3d973d051e25ef82f15478142986d9249ca6d06c9b656
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-9b4fd22c2eab02c4f4653cb5359340c9078fb67e09e90f33c00db98141d29289
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1262,8 +1262,8 @@ statements:
     source:
       source_id: s-c6d5213f64e9ebfedd4d64b60f807b5b346c054c2df2db480b222df9d443e02f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1325,4 +1325,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 600764d6222d9d0d62192794f77d051605fe5b72b4e1272b7aaf5b22dbcb19c5
+checksum: 1256635682081421d2c65dab8a4433def2c983bbde55e161158626ebf34918a1
