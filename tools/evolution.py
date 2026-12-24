@@ -382,6 +382,7 @@ def history_levels(rows):
 def render(root, facts, public, out, write, tr):
     """Expose only permitted card IDs. No free-form source text is interpolated."""
     path = root / "brain/evidence-events.jsonl"
+    import check_quotations
     rows = journal(path)
     verify_prefix(path)
     items = {f["id"]: f for f in facts if (f["_e"], f["id"]) in public}
@@ -405,7 +406,7 @@ def render(root, facts, public, out, write, tr):
         visible_claims.add(key)
         index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
-                 tr(f["say_en"], f["say_ru"]), "",
+                 tr(check_quotations.verdict(f) + f["say_en"], check_quotations.verdict(f, True) + f["say_ru"]), "",
                  record_dates(f, as_at, tr), "",
                  f"{state['evidence']} · "
                  f"{state['support']} · {state['external']} · {state['rank']}", "",

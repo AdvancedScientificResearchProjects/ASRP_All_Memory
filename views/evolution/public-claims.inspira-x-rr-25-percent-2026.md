@@ -9,7 +9,7 @@
 
 [Evidence history](../evolution.md)
 
-Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
+Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
 Fact as of (`as_of`) 2026-04-11 · Source checked 2026-11-21 · Journal cutoff 2026-12-24
 

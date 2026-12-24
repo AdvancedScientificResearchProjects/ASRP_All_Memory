@@ -9,7 +9,7 @@
 
 [Evidence history](../evolution.md)
 
-The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
+Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
 Fact as of (`as_of`) 2026-04-11 · Source checked 2026-11-21 · Journal cutoff 2026-12-24
 

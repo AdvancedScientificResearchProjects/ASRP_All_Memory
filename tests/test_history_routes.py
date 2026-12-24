@@ -4,6 +4,8 @@ import json
 import re
 from pathlib import Path
 import unittest
+
+import yaml
 from unittest.mock import patch
 
 from tools import agenda_history, evolution, project_events
@@ -156,6 +158,14 @@ class HistoryRoutes(unittest.TestCase):
                     self.assertIn(f"pages/projects/{key}.md)", text)
                 dates = sorted(e["date"] for e in self.rows if key in e.get("projects", []))
                 self.assertEqual(dates, re.findall(r"(?m)^\| (\d{4}-\d\d-\d\d) \|", text))
+
+    def test_history_of_a_refuted_fact_says_so(self):
+        from tools import check_quotations
+        facts = {f["id"]: f for p in (ROOT / "brain/facts").glob("*.yaml") for f in yaml.safe_load(p.read_text())["facts"]}
+        for folder, ru in (("views/evolution", False), ("views/ru/evolution", True)):
+            for page in (ROOT / folder).glob("*.md"):
+                if facts.get(page.stem, {}).get("status") == "refuted":
+                    self.assertIn(check_quotations.verdict(facts[page.stem], ru), page.read_text(), page.name)
 
     def test_language_switch_exists_on_first_build(self):
         from tools.build_public import view_head
