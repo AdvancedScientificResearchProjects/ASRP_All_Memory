@@ -438,11 +438,22 @@ def inside_brain(root, path):
         return True
 
 
+def shallow(root):
+    """True when the git history is incomplete (blame and thesis-text lookups would be wrong)."""
+    r = subprocess.run(["git", "-C", str(root), "rev-parse", "--is-shallow-repository"], capture_output=True, text=True)
+    return r.stdout.strip() == "true"
+
+
+SHALLOW_MSG = "the repository is shallow: history lookups (blame, thesis text at the verdict commit) are unreliable; run `git fetch --unshallow` first"
+
+
 def import_sidecar(root, file, link_sha, recorded, today):
     """Late sidecar -> events appended to the journal. -> (events, journal bytes to write, info lines, errors); nothing is written here."""
     import vnext_corpus as vc
     root = Path(root)
     file = Path(file)
+    if shallow(root):
+        return [], b"", [], [SHALLOW_MSG]
     if vc.switch(root)[0] != "vnext":
         return [], b"", [], [f"{vc.SWITCH} says canonical: v2; until the switch write verdicts to brain/vnext-support/"]
     if not file.is_file() or file.suffix != ".yaml":
@@ -463,15 +474,32 @@ def import_sidecar(root, file, link_sha, recorded, today):
     errs = errs + ve.validate(old, today)
     if errs:
         return [], b"", [], [f"{ve.JOURNAL} is invalid: {errs[0]}"]
+    key = lambda e: (e["claim"], e["slot"], e["position"], e.get("thesis"))
+    body = lambda e: tuple(e.get(k) for k in ("support", "availability", "inferred", "by", "date", "note"))
+    seen = collections.defaultdict(list)
+    for _, e in old:
+        seen[key(e)].append(e)
     taken = {e["id"] for _, e in old}
-    events = []
+    events, dups, conflicts = [], 0, []
     for e in conv["events"]:
+        prior = seen.get(key(e), [])
+        if any(body(p) == body(e) for p in prior):
+            dups += 1   # already in the journal (the switch imported the whole file)
+            continue
+        later = [p for p in prior if p["date"] > e["date"]]
+        if later:
+            conflicts.append((e, later[-1]))
+            continue
         base, n = e["id"], 1
         while e["id"] in taken:
             n += 1
             e["id"] = f"{base}.{n}"
         taken.add(e["id"])
         events.append(e)
+    if conflicts:
+        return [], b"", [f"new {len(events)}", f"duplicate skipped {dups}", f"conflict {len(conflicts)}"], [
+            f"conflict {e['source']} {e['claim']} {e['slot']}{e['position']} thesis {e.get('thesis')}: "
+            f"the journal has {p['id']} dated {p['date']} (row dated {e['date']}) with different content" for e, p in conflicts]
     rows = old + [(len(old) + i, e) for i, e in enumerate(events, 1)]
     errs = ve.validate(rows, today) + round_trip_errors(root, conv)
     if errs:
@@ -479,7 +507,7 @@ def import_sidecar(root, file, link_sha, recorded, today):
     state, orphans = ve.replay([e for _, e in rows], ve.load_index(root), ve.load_aliases(root))
     mine = {e["id"] for e in events}
     new_orphans = [(e, w) for e, w in orphans if e["id"] in mine]
-    info = [f"rows {conv['rows']}", f"events appended {len(events)}", f"applicable {len(events) - len(new_orphans)}",
+    info = [f"rows {conv['rows']}", f"new {len(events)}", f"duplicate skipped {dups}", f"conflict 0", f"events appended {len(events)}", f"applicable {len(events) - len(new_orphans)}",
             f"orphans {len(new_orphans)}"] + [f"ORPHAN {e['id']}: {w}" for e, w in new_orphans]
     return events, raw + "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in events).encode("utf-8"), info, []
 
@@ -572,6 +600,9 @@ def main(argv=None):
         sha = r.stdout.strip()
     if not SHA40.fullmatch(sha or ""):
         print("ERROR --link-sha must be 40 hex characters")
+        return 2
+    if a.write and shallow(root):
+        print("ERROR --write refused:", SHALLOW_MSG)
         return 2
     wpath = (root / ve.JOURNAL if a.write == ve.JOURNAL else Path(a.write)) if a.write else None
     if wpath and inside_brain(root, wpath):

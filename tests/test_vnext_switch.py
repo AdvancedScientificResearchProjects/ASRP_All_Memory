@@ -529,6 +529,63 @@ class ImportSidecar(Base):
         ids = [json.loads(x)["id"] for x in (self.root / ve.JOURNAL).read_text().splitlines()]
         self.assertEqual(ids, ["vs.e.one.source0", "vs.e.one.source0.2"])
 
+    def _judge(self, **kw):
+        """A later verdict appended to the journal (what vnext_judge does) on the first event's edge."""
+        j = self.root / ve.JOURNAL
+        e = json.loads(j.read_text().splitlines()[0])
+        e.update(id=e["id"] + ".judge", date="2026-12-10", recorded=REC, **kw)
+        j.write_text(j.read_text() + json.dumps(e) + "\n")
+
+    def test_duplicate_only_import_writes_nothing_and_keeps_a_later_verdict(self):
+        f, sha = self._repo(late_rows=[row()])   # the same row the switch already imported
+        self._judge(support="partial")
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual((rc, j.read_bytes()), (0, before), out)
+        self.assertIn("duplicate skipped 1", out)
+        self.assertIn("new 0", out)
+        rows, errs = ve.parse(j.read_bytes())
+        state, _ = ve.replay([e for _, e in rows], ve.load_index(self.root), ve.load_aliases(self.root))
+        self.assertEqual({v["support"] for v in state.values()}, {"partial"})
+
+    def test_mixed_import_skips_duplicates_and_appends_new(self):
+        f, sha = self._repo(late_rows=[row(), row(slot="also", pos=0, sid=SB, support="partial")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 0, out)
+        self.assertIn("new 1", out)
+        self.assertIn("duplicate skipped 1", out)
+        self.assertEqual(len((self.root / ve.JOURNAL).read_text().splitlines()), 2)
+
+    def test_conflict_with_a_later_event_refuses_everything(self):
+        f, sha = self._repo(late_rows=[row(support="not_supported"), row(slot="also", pos=0, sid=SB, support="partial")])
+        self._judge(support="partial")   # dated after the late row
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
+        self.assertIn("conflict 1", out)
+        self.assertIn("new 1", out)
+        self.assertIn("ERROR conflict", out)
+
+    def test_refused_on_a_shallow_repository(self):
+        f, sha = self._repo()
+        orig = sw.shallow
+        sw.shallow = lambda root: True
+        try:
+            j = self.root / ve.JOURNAL
+            before = j.read_bytes()
+            rc, out = self.run_import(f, sha, [])
+            self.assertEqual((rc, j.read_bytes()), (1, before), out)
+            self.assertIn("shallow", out)
+            with contextlib.redirect_stdout(io.StringIO()) as o2:
+                rc2 = sw.main(["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", sha])
+            self.assertEqual(rc2, 2)
+            self.assertIn("shallow", o2.getvalue())
+        finally:
+            sw.shallow = orig
+
     def test_refused_failures_write_nothing(self):
         f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB), row(rev="r-nowhere")])
         j = self.root / ve.JOURNAL
