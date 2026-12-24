@@ -499,7 +499,7 @@ class Closed(Case):
         shutil.copytree(ROOT / "tools/fixtures/visibility/good", d)
         before = len(V.check(d)[0])
         (d / "brain").mkdir(exist_ok=True)
-        (d / S.EVENTS).write_text('{"x":"someone@example.org"}\n')
+        (d / S.EVENTS).write_text('{"x":"someone' + "@" + 'example.org"}\n')
         self.assertEqual(len(V.check(d)[0]), before + 1)
 
 
@@ -611,7 +611,7 @@ class Sync(Case):
         g = G.Graph(None)
         g.nodes["a:x"] = G.Node("a:x", "Plain.")
         for n, (text, want) in enumerate((("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
-                                          ("Стоимость 100 тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]))):
+                                          ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]))):
             g.nodes[f"a:{n}"] = G.Node(f"a:{n}", text)
             self.assertEqual(S._human(g, "a:x", f"a:{n}"), want, text)
 
