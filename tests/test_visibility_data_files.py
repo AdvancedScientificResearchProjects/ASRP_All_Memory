@@ -81,6 +81,7 @@ class T(unittest.TestCase):
 
     def test_shadowed_values(self):
         for f, body in (("brain/eval/a.yaml", f"url: {CLOSED}\nurl: ok\n"), ("brain/eval/b.yaml", f"{{<<: {{u: '{CLOSED}'}}, u: ok}}\n"),
+                        ("brain/eval/e.yaml", 'url: "' + CLOSED.replace("github", "\\x67ithub") + '"\nurl: ok\n'),
                         ("brain/eval/c.json", json.dumps({"u": CLOSED})[:-1] + ', "u": "ok"}'),
                         ("brain/eval/d.json", '{"u": "' + CLOSED.replace("github", "\\u0067ithub") + '", "u": "ok"}')):
             with self.subTest(f):
@@ -102,10 +103,23 @@ class T(unittest.TestCase):
         (self.root / "brain/link.yaml").symlink_to("../private/x.yaml")
         self.assertTrue(any("brain/link.yaml" in e for e in self.errs()))
         (self.root / "brain/link.yaml").unlink()
-        (self.root / f"brain/{MAIL}.yaml").write_text("[]\n")
-        e = self.errs()
-        self.assertTrue(any("email" in x for x in e))
-        self.assertFalse(any(MAIL in x for x in e))
+        (self.root / f"brain/{MAIL}").mkdir()
+        for f in (f"brain/{MAIL}.yaml", f"brain/{MAIL}/x.yaml"):
+            (self.root / f).write_text("[]\n")
+            e = self.errs()
+            self.assertTrue(any("email" in x for x in e), f)
+            self.assertFalse(any(MAIL in x for x in e), f)
+            (self.root / f).unlink()
+        (self.root / f"brain/{MAIL}.yaml").symlink_to("x")
+        self.assertFalse(any(MAIL in x for x in self.errs()))
+
+    def test_gitkeep(self):
+        p = self.root / "brain/eval/.gitkeep"
+        p.parent.mkdir()
+        p.write_text("")
+        self.assertEqual(self.errs(), [])
+        p.write_text(CLOSED)
+        self.assertTrue(self.errs())
 
     def test_release_files(self):
         for f in RELEASE:

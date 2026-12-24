@@ -173,6 +173,20 @@ def _all_strings(o):
         yield str(o)
 
 
+def _node_strings(text):
+    """Every scalar of a YAML text as written, unescaped: also under a key that a later duplicate or an override replaces."""
+    seen, todo = set(), list(yaml.compose_all(text, Loader=yaml.SafeLoader))
+    while todo:
+        n = todo.pop()
+        if n is None or id(n) in seen:
+            continue
+        seen.add(id(n))
+        if isinstance(n, yaml.ScalarNode):
+            yield n.value
+        else:
+            todo += [y for x in n.value for y in (x if isinstance(x, tuple) else (x,))]
+
+
 def file_strings(path, name):
     """Yield (where, text) for a data file; (where, None) when it cannot be scanned, which is an error for the caller.
     Structured files are read twice: parsed (escapes, folded lines) and as raw lines (comments, duplicate or overridden keys)."""
@@ -182,6 +196,7 @@ def file_strings(path, name):
         lines = [(f"{name}:{n}", line) for n, line in enumerate(text.splitlines(), 1)]
         if path.suffix in (".yaml", ".yml"):
             parsed = [(name, s) for x in yaml.safe_load_all(text) for s in _all_strings(x)]
+            parsed += [(name, s) for s in _node_strings(text)]
         elif path.suffix == ".json":
             parsed = [(name, s) for s in _all_strings(json.loads(text, object_pairs_hook=list))]
         elif path.suffix == ".jsonl":
@@ -200,13 +215,11 @@ def data_strings(root):
     base = Path(root) / "brain"
     for f in sorted(base.rglob("*")) if base.is_dir() else []:
         rel = f.relative_to(root).as_posix()
+        name = "/".join(mask(x) if leaks_in(x) else x for x in rel.split("/"))
         if f.is_symlink():  # git publishes the target path
-            yield rel, None
-        elif f.is_file() and not OWN_READER.fullmatch(rel) and f.name != ".gitkeep":
-            leak = leaks_in(rel)
-            name = f"{f.parent.relative_to(root).as_posix()}/{mask(f.name)}" if leak else rel
-            if leak:
-                yield name, rel
+            yield name, None
+        elif f.is_file() and not OWN_READER.fullmatch(rel) and not (f.name == ".gitkeep" and not f.stat().st_size):
+            yield name, rel
             yield from file_strings(f, name)
 
 
