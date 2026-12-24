@@ -31,6 +31,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 FILE = "brain/source-archive.yaml"
 SITES = "rules/source-sites.yaml"
+REDIRECTS = (301, 302, 303, 307, 308)
 ORG = "github.com/advancedscientificresearchprojects"
 AGENT = "source-archive-check/1.0"
 RECIPE = "t1"  # version of page_text(); a new rule needs a new name, hashes of different recipes are never compared
@@ -45,7 +46,8 @@ HEAD = ("# Outside sources of the public memory: what was seen, when, and its ha
 Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 URL_RE = re.compile(r"https?://[^\s\"'<>`|]+")
-SECRET_KEY = re.compile(r"(?i)^(.*token|.*secret|sess(ion)?(_?id)?|sid|sig(nature)?|auth|password|pwd|api_?key|key|email|phone|utm_\w+|fbclid|gclid)$")
+SECRET_KEY = re.compile(r"(?i)^(.*token|.*secret|sess(ion)?(_?id)?|sid|sig(nature)?|auth|password|pwd|(.*[_-])?key|apikey|(.*[_-])?(signature|credential)|x-amz-.*|x-goog-.*"
+                        r"|(j|php|asp|aspx?)sess.*|email|phone|utm_\w+|fbclid|gclid)$")
 
 
 def ld(p):
@@ -108,16 +110,25 @@ def bad_address(u):
     p = urlsplit(u)
     if p.username or p.password:
         return "holds a login"
-    for k, _ in parse_qsl(p.query, keep_blank_values=True):
+    params = [(x.split("=")[0], "") for x in p.path.split(";")[1:]]  # /page;jsessionid=…
+    for k, _ in parse_qsl(p.query.replace(";", "&"), keep_blank_values=True) + params:
         if SECRET_KEY.match(k):
             return f"holds the parameter {k!r}"
     return "holds an e-mail address" if re.search(r"[\w.+-]+@[\w-]+\.\w{2,}", unquote(u)) else None
+
+
+def plain(u):
+    """The address a redirect led to, without what the site added to it (sessions, signatures, tracking)."""
+    p = urlsplit(u or "")
+    return f"{p.scheme}://{p.hostname}{p.path.split(';')[0]}" if p.hostname else None
 
 
 def route(u):
     """(class, registry, id): DOIs and registry pages are asked in the registry, not on the publisher's page (D3)."""
     p = urlsplit(u)
     h, path = (p.hostname or "").lower(), unquote(p.path)
+    if p.query:  # a search or filter is its own answer, not the record of one id
+        return "page", None, None
     if h in ("doi.org", "dx.doi.org"):
         return "doi", "doi", path.strip("/")
     for host, rx, reg in (("api.crossref.org", r"/works/(10\..+)", "crossref"), ("api.crossref.org", r"/prefixes/(10\.\d+)", "crossref-prefix"),
@@ -192,9 +203,11 @@ def _crossref(d):
     m = d["message"]
     if "title" not in m and "prefix" in m:
         return {"name": m.get("name"), "prefix": str(m["prefix"]).rsplit("/", 1)[-1]}
+    # some publishers deposit job titles and employers as `name` entries next to the people: only names of authors are kept
+    people = [a for a in m.get("author") or [] if a.get("family")] or m.get("author") or []
     issued = ((m.get("issued") or {}).get("date-parts") or [[]])[0]
     return {"title": _plain((m.get("title") or [""])[0]),
-            "authors": [_plain(a.get("name") or f"{a.get('given', '')} {a.get('family', '')}") for a in m.get("author") or []],
+            "authors": [_plain(a.get("name") or f"{a.get('given', '')} {a.get('family', '')}") for a in people],
             "published": _day(issued), "container": _plain((m.get("container-title") or [""])[0]), "publisher": _plain(m.get("publisher")),
             "type": m.get("type"), "doi": str(m.get("DOI", "")).lower(),
             "notices": sorted({f"{x.get('type')} {str(x.get('DOI', '')).lower()}".strip() for x in m.get("updated-by") or []})}
@@ -223,6 +236,8 @@ def _ncbi(d):
 
 def _osf(d):
     a = d["data"]["attributes"]
+    if d["data"].get("type") == "users":  # a person's account: only that it exists
+        return {"type": "users", "id": d["data"].get("id")}
     return {"title": _plain(a.get("title") or a.get("name")), "type": d["data"].get("type"), "id": d["data"].get("id"),
             "published": str(a.get("date_published") or a.get("date_registered") or a.get("date_created") or "")[:10] or None,
             "withdrawn": bool(a.get("withdrawn") or a.get("date_withdrawn"))}
@@ -271,54 +286,65 @@ REGISTRY = {
 # ---- network ---------------------------------------------------------------------------------------------------------
 
 class Net:
-    """GET with a pause per host. `get` returns {http, final_url, permanent, media_type, body} or {http: None}."""
+    """GET with a pause per host. `hop` makes one request and never follows a redirect; the callers decide about each next address."""
     PAUSE = 1.0
     FAST = {"api.crossref.org": 0.25, "api.datacite.org": 0.25, "eutils.ncbi.nlm.nih.gov": 0.5}
 
     def __init__(self, sites):
         self.sites, self.last, self.robots = sites, {}, {}
 
-    def get(self, url):
+    def hop(self, url):
+        """-> {http, next, media_type, body}; http None: no answer. `next`: where a redirect points."""
         host = urlsplit(url).hostname
         gap = self.sites.pause(url) or self.FAST.get(host, self.PAUSE)
         wait = self.last.get(host, -1e9) + gap - time.monotonic()
         if wait > 0:
             time.sleep(wait)
         try:
-            return self._get(url)
+            with tempfile.TemporaryDirectory() as d:
+                p = subprocess.run(["curl", "-q", "-sS", "--compressed", "--proto", "=http,https", "-m", "40", "--max-filesize", "60000000", "-A", AGENT,
+                                    "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}", "--url", url],
+                                   capture_output=True, text=True, timeout=60)
+                code, to, media = (p.stdout.split("\n") + ["", "", ""])[:3]
+                if p.returncode or not code.isdigit() or code == "000":
+                    return {"http": None}
+                body = Path(f"{d}/b").read_bytes() if Path(f"{d}/b").exists() else b""
+                return {"http": int(code), "next": to or None, "media_type": media.split(";")[0].strip().lower() or None, "body": body}
+        except (OSError, subprocess.TimeoutExpired):
+            return {"http": None}
         finally:
             self.last[host] = time.monotonic()
 
-    def _get(self, url):
-        with tempfile.TemporaryDirectory() as d:
-            try:
-                p = subprocess.run(["curl", "-sSL", "--compressed", "--proto", "=http,https", "--max-redirs", "8", "-m", "40", "--max-filesize", "60000000",
-                                    "-A", AGENT, "-D", f"{d}/h", "-o", f"{d}/b", "-w", "%{http_code}\n%{url_effective}\n%{content_type}", "--url", url],
-                                   capture_output=True, text=True, timeout=60)
-            except (OSError, subprocess.TimeoutExpired):
-                return {"http": None}
-            code, final, media = (p.stdout.split("\n") + ["", "", ""])[:3]
-            if p.returncode or not code.isdigit() or code == "000":
-                return {"http": None}
-            hops = [int(x) for x in re.findall(r"(?m)^HTTP/\S+ (3\d\d)", Path(f"{d}/h").read_text(errors="replace"))]
-            body = Path(f"{d}/b").read_bytes() if Path(f"{d}/b").exists() else b""
-            return {"http": int(code), "final_url": final, "permanent": bool(hops) and set(hops) <= {301, 308},
-                    "media_type": media.split(";")[0].strip().lower() or None, "body": body}
+    def api(self, url):
+        """A registry's API: redirects are followed only inside the same host."""
+        for _ in range(6):
+            r = self.hop(url)
+            if not (r["http"] in REDIRECTS and r["next"] and urlsplit(r["next"]).hostname == urlsplit(url).hostname):
+                return r
+            url = r["next"]
+        return {"http": None}
 
     def allowed(self, url):
-        """robots.txt of the site, for our agent. No file, or an unreadable one: allowed, as the standard says for 4xx."""
+        """robots.txt of the site for our agent: True, False, or None when the site did not answer. A missing file (4xx) allows."""
         p = urlsplit(url)
         base = f"{p.scheme}://{p.netloc}"
         if base not in self.robots:
-            r = self.get(base + "/robots.txt")
+            at = base + "/robots.txt"
+            for _ in range(6):
+                r = self.hop(at)
+                if r["http"] not in REDIRECTS or not r["next"] or self.sites.mode(r["next"]) == "no_fetch":
+                    break
+                at = r["next"]
+            if r["http"] is None or r["http"] >= 500:
+                return None
             rp = urllib.robotparser.RobotFileParser()
-            rp.parse(r["body"].decode("utf-8", "replace").splitlines() if r["http"] == 200 and r.get("media_type") != "text/html" else [])
+            rp.parse(r["body"].decode("utf-8", "replace").splitlines() if r["http"] == 200 and r["media_type"] != "text/html" else [])
             self.robots[base] = rp
         return self.robots[base].can_fetch(AGENT, url)
 
     def captures(self, url):
         """Timestamps of the newest Wayback captures, or None when the service did not answer."""
-        r = self.get("https://web.archive.org/cdx/search/cdx?output=json&fl=timestamp&filter=statuscode:200&limit=-2&url=" + quote(url, safe=""))
+        r = self.api("https://web.archive.org/cdx/search/cdx?output=json&fl=timestamp&filter=statuscode:200&limit=-2&url=" + quote(url, safe=""))
         try:
             return [int(x[0]) for x in json.loads(r["body"] or b"[]")[1:]] if r["http"] == 200 else None
         except (ValueError, KeyError, IndexError):
@@ -327,43 +353,69 @@ class Net:
 
 # ---- one visit -------------------------------------------------------------------------------------------------------
 
+def ask_registry(reg, ident, net, entry):
+    """-> (outcome, extra). Fills the check entry."""
+    outcome = "missing"
+    for via, api, parse in REGISTRY[reg](ident):
+        r = net.api(api)
+        entry.update(final_url=api, http=r["http"], media_type=r.get("media_type"))
+        if r["http"] == 200:
+            try:
+                rec = {k: v for k, v in parse(json.loads(r["body"])).items() if v not in (None, [], "")}
+            except LookupError as e:
+                if e.args == ("no such record",):
+                    continue
+                return "failed", {}
+            except (ValueError, TypeError, AttributeError):
+                return "failed", {}
+            entry.update(text_sha256=fields_hash(rec), fields=sorted(rec))
+            return "ok", {"via": via, "record": rec}
+        if r["http"] not in (404, 410):
+            return ("refused" if r["http"] in (401, 403, 429) else "failed"), {}
+    if reg == "doi":  # neither Crossref nor DataCite has it: is it a DOI of another agency?
+        r = net.api("https://doi.org/doiRA/" + _q(ident))
+        try:
+            answer = json.loads(r["body"])[0] if r["http"] == 200 else {}
+        except (ValueError, KeyError, IndexError):
+            answer = {}
+        if answer.get("RA"):
+            return ("failed" if answer["RA"] in ("Crossref", "DataCite") else "skipped"), {}
+        outcome = "missing" if answer.get("status") else "failed"
+    return outcome, {}
+
+
 def visit(url, sites, net, now):
     """-> (outcome, check entry or None, extra record keys). outcome: ok | refused | missing | failed | skipped"""
-    cls, reg, ident = route(url)
-    mode = sites.mode(url)
-    if mode == "no_fetch":
+    if sites.mode(url) == "no_fetch":
         return "skipped", None, {}
     entry = {"taken": now, "final_url": None, "http": None, "media_type": None, "bytes": None, "text_sha256": None, "text_recipe": None, "fields": None}
+    _, reg, ident = route(url)
     if reg:
-        outcome = "missing"
-        for via, api, parse in REGISTRY[reg](ident):
-            r = net.get(api)
-            entry.update(final_url=api, http=r["http"], media_type=r.get("media_type"))
-            if r["http"] == 200:
-                try:
-                    rec = {k: v for k, v in parse(json.loads(r["body"])).items() if v not in (None, [], "")}
-                except LookupError as e:
-                    outcome = "missing" if e.args == ("no such record",) else "failed"
-                    continue
-                except (ValueError, TypeError, AttributeError):
-                    outcome = "failed"
-                    continue
-                entry.update(text_sha256=fields_hash(rec), fields=sorted(rec))
-                return "ok", entry, {"via": via, "record": rec}
-            if r["http"] not in (404, 410):
-                return ("refused" if r["http"] in (401, 403, 429) else "failed"), entry, {}
-        return outcome, entry, {}
-    if not net.allowed(url):
-        return "skipped", None, {}
-    r = net.get(url)
-    entry.update(http=r["http"], final_url=r.get("final_url"), media_type=r.get("media_type"))
+        outcome, extra = ask_registry(reg, ident, net, entry)
+        return (outcome, None, {}) if outcome == "skipped" else (outcome, entry, extra)
+    at, codes, hash_it = url, [], True
+    for _ in range(9):  # the rules of every site on the way apply, not only those of the first
+        if sites.mode(at) == "no_fetch":
+            return "skipped", None, {}
+        hash_it = hash_it and sites.mode(at) == "fetch"
+        ok = net.allowed(at)
+        if ok is None:
+            return "failed", entry, {}
+        if not ok:
+            return "skipped", None, {}
+        r = net.hop(at)
+        if r["http"] not in REDIRECTS or not r["next"]:
+            break
+        codes.append(r["http"])
+        at = r["next"]
+    entry.update(http=r["http"], final_url=url if at == url else plain(at), media_type=r.get("media_type"))
     if r["http"] in (401, 403, 429):
         return "refused", entry, {}
     if r["http"] in (404, 410):
         return "missing", entry, {}
     if r["http"] != 200:
         return "failed", entry, {}
-    if mode == "fetch":
+    if hash_it:
         entry["bytes"] = len(r["body"])
         if r["media_type"] in ("text/html", "application/xhtml+xml"):
             text = page_text(r["body"])[0]
@@ -371,7 +423,7 @@ def visit(url, sites, net, now):
                 entry.update(text_sha256=sha(text.encode()), text_recipe=RECIPE)
         else:
             entry.update(text_sha256=sha(r["body"]), text_recipe="file")  # a PDF or data file: hash of the file itself
-    return "ok", dict(entry, _permanent=r["permanent"]), {}
+    return "ok", dict(entry, _permanent=bool(codes) and set(codes) <= {301, 308}), {}
 
 
 def same_address(a, b):
@@ -387,6 +439,8 @@ def apply(rec, outcome, entry, extra):
     """The new record after one visit (D3). One failure never means `gone`: it sets `pending`, and only confirm_gone() ends a source."""
     rec = {**rec, "checks": list(rec.get("checks") or [])}
     first_ok = next((c for c in rec["checks"] if c.get("text_sha256")), None)
+    if outcome != "failed" and outcome != "missing":
+        rec.pop("pending", None)
     if outcome == "skipped":
         rec.update(state="not_checked")
         return rec
@@ -394,7 +448,6 @@ def apply(rec, outcome, entry, extra):
     before = rec["checks"][-1] if rec["checks"] else None
     rec["checked"] = entry["taken"][:10]
     if outcome == "ok":
-        rec.pop("pending", None)
         comparable = first_ok and entry["text_sha256"] and first_ok["text_recipe"] == entry["text_recipe"]
         if comparable and first_ok["text_sha256"] != entry["text_sha256"]:
             rec["state"] = "changed"
@@ -402,7 +455,7 @@ def apply(rec, outcome, entry, extra):
             rec["state"] = "moved"
         else:
             rec["state"] = "live"
-        rec.update({k: v for k, v in extra.items() if not first_ok or rec["state"] != "live"} if rec.get("record") else extra)
+        rec.update(extra)
     elif outcome == "refused":
         rec["state"] = "refused"
     else:
@@ -442,6 +495,76 @@ def save(recs, root=ROOT):
     (Path(root) / FILE).write_text(HEAD + yaml.safe_dump(rows, allow_unicode=True, sort_keys=False, width=130), encoding="utf-8")
 
 
+BIBLIO = {"title", "authors", "published", "container", "publisher", "type", "doi", "notices"}
+RECORD_KEYS = {"crossref": BIBLIO | {"name", "prefix"}, "datacite": BIBLIO, "pubmed": BIBLIO, "pmc": BIBLIO, "copyright": {"number", "title", "date", "claimants"},
+               "osf": {"title", "type", "id", "published", "withdrawn"}, "ror": {"id", "names", "status", "types", "established", "locations"},
+               "openalex": {"id", "display_name", "type", "issn_l", "issn", "host_organization_name"}}
+_str = lambda v: isinstance(v, str)
+_int = lambda v: type(v) is int
+CHECK_TYPES = {
+    "taken": lambda v: _str(v) and re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", v),
+    "final_url": lambda v: v is None or _str(v) and re.match(r"https?://", v) and not bad_address(v),
+    "http": lambda v: v is None or _int(v) and 100 <= v < 600,
+    "media_type": lambda v: v is None or _str(v) and re.fullmatch(r"[\w.+-]+/[\w.+-]+", v),
+    "bytes": lambda v: v is None or _int(v) and v >= 0,
+    "text_sha256": lambda v: v is None or _str(v) and re.fullmatch(r"[0-9a-f]{64}", v),
+    "text_recipe": lambda v: v in (None, RECIPE, "file"),
+    "fields": lambda v: v is None or isinstance(v, list) and all(_str(x) and re.fullmatch(r"[a-z_]+", x) for x in v),
+}
+
+
+def record_errors(r, mode):
+    """What is wrong with one record of the file, whoever wrote it."""
+    out, u = [], r["url"]
+    if set(r) - KEYS:
+        out.append(f"unknown keys {sorted(map(str, set(r) - KEYS))}")
+    if r.get("class") != route(u)[0]:
+        out.append(f"class {r.get('class')!r}, expected {route(u)[0]!r}")
+    state, checks, caps = r.get("state"), r.get("checks"), r.get("wayback")
+    if state not in STATES:
+        out.append(f"state must be one of {STATES}")
+    if r.get("pending") not in (None, "retry", "confirm_gone"):
+        out.append("pending must be retry or confirm_gone")
+    if caps is not None and not (isinstance(caps, list) and all(_int(t) and re.fullmatch(r"\d{14}", str(t)) for t in caps)):
+        out.append("`wayback` holds 14-digit capture times")
+    if not isinstance(checks, list) or not all(isinstance(c, dict) and set(c) == CHECK_KEYS for c in checks):
+        return out + [f"every check has exactly the keys {sorted(CHECK_KEYS)}"]
+    wrong = sorted({k for c in checks for k, ok in CHECK_TYPES.items() if not ok(c[k])})
+    if wrong:
+        return out + [f"bad value in checks: {', '.join(wrong)}"]
+    if r.get("checked") != (checks[-1]["taken"][:10] if checks else None):
+        out.append("`checked` is not the date of the last check")
+    if mode == "no_fetch" and (checks or state != "not_checked" or r.get("quote")):
+        out.append("the site is on `no_fetch`: no checks, no quote, state not_checked")
+    if mode == "open_only" and any(c["text_sha256"] or c["bytes"] for c in checks):
+        out.append("the site is on `open_only`: no hash, no size")
+    last = checks[-1]["http"] if checks else None
+    if state in ("live", "changed", "moved") and last != 200 and not r.get("pending"):
+        out.append(f"state {state}, but the last check did not open the source")
+    if state == "refused" and last not in (401, 403, 429) and not r.get("pending"):
+        out.append("state refused, but the last check was not refused")
+    if str(state).startswith("gone") and (last == 200 or not checks):
+        out.append(f"state {state} without a failed last check")
+    if (state == "gone_with_capture" and not caps) or (state == "gone" and caps):
+        out.append(f"state {state} does not fit `wayback`")
+    rec, via = r.get("record"), r.get("via")
+    if (rec is None) != (via is None):
+        out.append("`record` and `via` go together")
+    elif rec is not None:
+        plain_value = lambda v: isinstance(v, (str, int, bool)) or isinstance(v, list) and all(_str(x) for x in v)
+        if via not in RECORD_KEYS or not isinstance(rec, dict) or not set(rec) <= RECORD_KEYS[via] or not all(map(plain_value, rec.values())):
+            out.append("`record` holds a field that is not kept for this registry (ADR-0020 D2)")
+        elif next((c["text_sha256"] for c in reversed(checks) if c["text_sha256"]), None) != fields_hash(rec):
+            out.append("`record` does not match its hash: it was edited by hand")
+    q = r.get("quote")
+    if q is not None:
+        if not (isinstance(q, dict) and set(q) == {"text", "author", "title", "accessed"} and all(_str(v) and v.strip() for v in q.values())):
+            out.append("`quote` needs text, author (or 'author not named'), title, accessed")
+        elif len(q["text"].split()) > 50 or len(re.findall(r"[.!?…](?=\s|$)", q["text"].strip())) > 2:
+            out.append("a quote has at most 2 sentences and 50 words (ADR-0020 D2)")
+    return out
+
+
 def check(root=ROOT):
     """Offline validation -> (errors, warnings)."""
     err, warn, sites = [], [], Sites(root)
@@ -453,59 +576,19 @@ def check(root=ROOT):
     try:
         rows = ld(Path(root) / FILE) or []
     except yaml.YAMLError:
-        return [f"{FILE}: not valid YAML"], warn
-    if not isinstance(rows, list) or not all(isinstance(r, dict) and isinstance(r.get("url"), str) for r in rows):
-        return [f"{FILE}: must be a list of records with `url`"], warn
+        return err + [f"{FILE}: not valid YAML"], warn
+    if not isinstance(rows, list) or not all(isinstance(r, dict) and _str(r.get("url")) for r in rows):
+        return err + [f"{FILE}: must be a list of records with `url`"], warn
     urls = [r["url"] for r in rows]
     if urls != sorted(set(urls)):
         err.append(f"{FILE}: addresses must be unique and sorted (written only by tools/archive_sources.py)")
     for n, r in enumerate(rows, 1):
-        w, u, mode = f"{FILE}: record {n}", r["url"], sites.mode(r["url"])
-        bad = lambda msg: err.append(f"{w}: {msg}")
-        if bad_address(u):
-            bad(f"address {bad_address(u)}")
+        u, why = r["url"], bad_address(r["url"])
+        if why:
+            err.append(f"{FILE}: record {n}: address {why}")
             continue
-        w = f"{FILE}: {u}"
-        if set(r) - KEYS:
-            bad(f"unknown keys {sorted(set(r) - KEYS)}")
-        if r.get("class") != route(u)[0]:
-            bad(f"class {r.get('class')!r}, expected {route(u)[0]!r}")
-        if r.get("state") not in STATES:
-            bad(f"state {r.get('state')!r} not in {STATES}")
-        if r.get("pending") not in (None, "retry", "confirm_gone"):
-            bad(f"pending {r.get('pending')!r}")
-        checks = r.get("checks") or []
-        if any(set(c) != CHECK_KEYS for c in checks):
-            bad(f"a check must have exactly the keys {sorted(CHECK_KEYS)}")
-            continue
-        for c in checks:
-            if not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", str(c["taken"])):
-                bad("`taken` must be a UTC time YYYY-MM-DDTHH:MM:SSZ")
-            if c["text_sha256"] is not None and not re.fullmatch(r"[0-9a-f]{64}", str(c["text_sha256"])):
-                bad("`text_sha256` is not a SHA-256")
-            if c["final_url"] and bad_address(c["final_url"]):
-                bad(f"final address {bad_address(c['final_url'])}")
-        if checks and str(r.get("checked")) != str(checks[-1]["taken"])[:10]:
-            bad("`checked` is not the date of the last check")
-        if mode == "no_fetch" and (checks or r.get("state") != "not_checked" or r.get("quote")):
-            bad("the site is on `no_fetch`: no checks, no quote, state not_checked")
-        if mode == "open_only" and any(c["text_sha256"] for c in checks):
-            bad("the site is on `open_only`: no hash")
-        if r.get("state") in ("live", "changed", "moved") and not checks:
-            bad(f"state {r['state']} without a check")
-        if r.get("state") == "gone_with_capture" and not r.get("wayback"):
-            bad("gone_with_capture without a capture")
-        if any(not re.fullmatch(r"\d{14}", str(t)) for t in r.get("wayback") or []):
-            bad("`wayback` holds 14-digit capture times")
-        rec = r.get("record")
-        if bool(rec) != bool(r.get("via")) or (rec and "abstract" in rec):
-            bad("`record` and `via` go together, and a record never holds an abstract")
-        q = r.get("quote")
-        if q is not None and not (isinstance(q, dict) and set(q) == {"text", "author", "title", "accessed"} and all(q.values())):
-            bad("`quote` needs text, author (or 'author not named'), title, accessed")
-        elif q and (len(q["text"].split()) > 50 or len(re.findall(r"[.!?…](?=\s|$)", q["text"].strip())) > 2):
-            bad("a quote has at most 2 sentences and 50 words (ADR-0020 D2)")
-        if u not in cited:
+        err += [f"{FILE}: {u}: {m}" for m in record_errors(r, sites.mode(u))]
+        if u not in cited and not str(r.get("state")).startswith("gone"):
             warn.append(f"{u}: recorded, but no public record cites it")
         if r.get("pending") == "confirm_gone":
             warn.append(f"{u}: did not open twice, or its registry has no entry; look and run --confirm-gone")
@@ -551,7 +634,10 @@ def main(a):
             return 2
         urls = urls or pool
         run(urls, recs, sites, Net(sites), now)
-        save({u: r for u, r in recs.items() if u in cited})
+        unused = [u for u in recs if u not in cited and not recs[u]["state"].startswith("gone")]
+        save({u: r for u, r in recs.items() if u not in unused})
+        for u in unused:
+            print("  removed, no longer cited:", u)
         count = {}
         for u in urls:
             k = recs[u]["state"] + (f" ({recs[u]['pending']})" if recs[u].get("pending") else "")
