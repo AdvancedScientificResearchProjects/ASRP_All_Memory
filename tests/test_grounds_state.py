@@ -699,6 +699,7 @@ class Sync(Case):
 
     def test_words(self):
         for text, want in (("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
+                           ("A commercial version exists.", ["money"]), ("Есть коммерческая версия.", ["money"]), ("Коммерциализация идёт.", ["money"]),
                                           ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]),
                            ("Стало больше и болота.", []), ("The order is secure and accurate.", [])):
             self.assertEqual(S._human("a:x", G.Node("a:x", text)), want, text)
@@ -782,6 +783,38 @@ class Sync(Case):
         self.assertEqual(self.w.state()["nodes"]["study:f-new"].get("human"), ["health"])
         self.assertTrue(all(r.get("human") == ["health"] for r in self.w.events() if r.get("target") == "study:f-data" and "source" not in r), self.w.events())
         self.assertEqual(self.db(d), [])
+        self.verified()
+
+    def test_a_class_passes_through_two_replacements(self):
+        d = self.gh()
+        self.w.finding(claim_en="The patient recovered.")
+        self.merged("--apply")
+        self.retire("f-data", "f-mid", "Gemini picked 13 of 19.")
+        self.retire("f-mid", "f-new", "Gemini picked 14 of 19.")
+        self.assertIn("needs a human hub:s-n relies_on study:f-data", self.merged("--apply"))
+        s = self.w.state()
+        self.assertEqual((self.w.edge("hub:s-n")["state"], s["retired"], s["nodes"]["study:f-new"].get("human")),
+                         ("recheck", {"study:f-data": "study:f-new"}, ["health"]))
+        self.verified()
+        self.w.hub(self.w.field(self.w.rel("study:f-new")))
+        self.merged("--apply")
+        self.assertEqual(self.w.edge("hub:s-n")["state"], "ok")
+        self.w.finding(n=-1, claim_en="Gemini picked 15 of 19.")
+        self.assertIn("needs a human hub:s-n relies_on study:f-new", self.merged("--apply"))
+        self.assertEqual((self.db(d), self.w.refresh()), ([], []))
+        self.verified()
+
+    def test_replacements_in_a_circle_are_broken(self):
+        self.gh()
+        self.retire("f-data", "f-mid", "Gemini picked 13 of 19.")
+        self.retire("f-mid", "f-new", "Gemini picked 14 of 19.")
+        self.retire("f-new", "f-end", "Gemini picked 15 of 19.")
+        del self.w.files["Study"]["knowledge/findings.yaml"]["findings"][-1]
+        gone = self.w.files["Study"]["knowledge/grounds.yaml"]["retired"]
+        gone[-1]["replaced_by"] = "f-mid"
+        self.w.grounds("Study", "study", retired=gone)
+        self.assertIn("needs a human hub:s-n relies_on broken", self.merged("--apply"))
+        self.assertEqual((self.w.edge("hub:s-n")["state"], self.w.state()["retired"]), ("broken", {}))
         self.verified()
 
     def test_an_event_of_the_registry_carries_the_kept_class(self):

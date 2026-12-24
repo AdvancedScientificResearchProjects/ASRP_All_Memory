@@ -206,12 +206,11 @@ class Book:
         self._lines, self.limit = {}, LIMITS[0]
         self.accepted = S.load_state(cfg.memory)
         live = {self.link_id(e) for e in g.edges}
-        self.links, self.converted = {}, {}
+        self.links, self.converted = {}, set()  # `converted`: statement and relation of the links that became closed
         for x in (self.accepted or {"edges": []})["edges"]:
             self.links[S.link_id(x)] = x
-            if x["target"] in (None, "closed") and S.link_id(x) not in live:
-                k = S.link_id(x)[:3]
-                self.converted[k] = "closed" if x["target"] else self.converted.get(k, x["state"])
+            if x["target"] == "closed" and S.link_id(x) not in live:
+                self.converted.add(S.link_id(x)[:3])
 
     @staticmethod
     def link_id(e):
@@ -254,9 +253,9 @@ class Book:
         s, x = self.g.state(e), self.links.get(self.link_id(e))
         if e.dst not in self.g.nodes and e.dst in self.g.retired:
             return ("recheck" if self.replacement(e) else "broken"), None, []
-        corner, was = e.dst.split(":", 1)[0], self.converted.get(self.link_id(e)[:3])
-        if was == "closed" and corner != "memory" and not self.cfg.readable(corner):
-            return was, None, []                # the repository is not public any more; a link that does not resolve stays broken
+        corner = e.dst.split(":", 1)[0]
+        if e.dst not in self.g.nodes and self.link_id(e)[:3] in self.converted and corner != "memory" and not self.cfg.readable(corner):
+            return "closed", None, []           # the repository is not public any more; a link that does not resolve stays broken
         if s in ("closed", "broken", "not checked"):
             return s, None, []
         standing, note = self.standing.get(e.dst), None
@@ -268,8 +267,6 @@ class Book:
             s = max(s, "not checked" if x["state"] == "unpinned" else x["state"], key=WORSE.index)
             if x.get("standing") == "weak":     # `unsettled` may be a mere dispute, which is shown in the graph only
                 standing = "weak"
-        elif was:
-            return was, None, []
         opened = (x or {}).get("open") or []
         if opened:
             s = "recheck"
@@ -281,9 +278,8 @@ class Book:
 
     def replacement(self, e):
         """Key of the record that stands for a retired target, or None."""
-        by = self.g.retired.get(e.dst)
-        k = G.address(self.cfg, e.dst.split(":", 1)[0], by) if by else None
-        return k if k in self.g.nodes else None
+        by = self.g.retired.get
+        return S.heir(e.dst, self.g.nodes, lambda k: G.address(self.cfg, k.split(":", 1)[0], by(k)) if by(k) else None)
 
     def marks(self, key):
         """Public marks of an announcement whose ground weakened (D13)."""

@@ -284,15 +284,19 @@ class Accepted(Runs, X.Case):
         row = json.loads((self.w.t / "out/study.json").read_text())["statements"]["f-data"]["cited_by"]
         self.assertEqual([(r["state"], r.get("open")) for r in row if r["by"] == "hub:s-n"], [("recheck", ["ge-000001"])])
 
-    def test_closed_in_the_state_is_closed_on_the_page(self):
+    def test_a_new_public_ground_beside_a_closed_one_is_shown(self):
         self.w.hub(self.w.field({"rel": "relies_on", "target": "closed", "key": KEY}))
         self.w.refresh()
         self.w.hub(self.w.field(self.w.rel("study:f-data")))
         en, _ = self.written("Hub")
         part = en[en.index("s-n`]"):en.index("### knowledge/claims.yaml")]
-        self.assertIn("**closed**: closed ASRP materials", part)
-        self.assertNotIn("f-data", part)
-        self.assertNotIn("hub:s-n", self.written("Study")[0])
+        self.assertIn("**ok**: Gemini", part)
+        self.assertNotIn("**closed**", part)
+        self.assertIn("hub:s-n", self.written("Study")[0])
+        self.w.hub(self.w.field({"rel": "relies_on", "target": "closed", "key": KEY[:-1] + "c"}, self.w.rel("study:f-data")))
+        en, _ = self.written("Hub")             # the closed one got another key
+        part = en[en.index("s-n`]"):en.index("### knowledge/claims.yaml")]
+        self.assertEqual((part.count("**ok**: Gemini"), part.count("**closed**")), (1, 1))
 
     def test_a_ground_that_was_refuted_after_the_state(self):
         self.w.finding(record_status="refuted")             # no refresh here and in the next three
@@ -340,6 +344,15 @@ class Accepted(Runs, X.Case):
         en, ru = self.written("Hub")
         self.assertIn("**recheck**: retired, replaced by: The new words. — [`study:f-new`]", en)
         self.assertIn("выведено из обращения, замена:", ru)
+
+    def test_a_replacement_that_was_replaced_names_the_last_one(self):
+        fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
+        fs.append({**fs.pop(0), "id": "f-new", "claim_en": "The new words."})
+        gone = lambda i, by: {"id": i, "at": "2026-12-24", "reason": "r", "replaced_by": by}
+        self.w.grounds("Study", "study", retired=[gone("f-data", "f-mid"), gone("f-mid", "f-new")])
+        self.assertIn("**recheck**: retired, replaced by: The new words. — [`study:f-new`]", self.written("Hub")[0])
+        self.w.grounds("Study", "study", retired=[gone("f-data", "f-mid"), gone("f-mid", "f-data")])
+        self.assertIn("**broken**: retired, without a replacement", self.written("Hub")[0])
 
     def test_links_inside_a_repository_are_counted(self):
         self.w.hub(self.w.field(self.w.rel("study:f-data")), {**self.w.field(self.w.rel("hub:c-main")), "id": "s-own"})
