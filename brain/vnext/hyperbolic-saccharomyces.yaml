@@ -56,7 +56,7 @@ sources:
   s-16ac1c244847c3a53ed68825a4806ffff7358f1bdee256d18436fcb6843b9f35: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
   s-62dcf606c88b3469ddd47331e18a741fd5137abdc66ea74ea6c1d48d4e6601b4: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
   s-f12b3ee96cba71c18185747dd7038976ccce4930170542faf4c6798cba52be43: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/sources.yaml:1
-  s-0973ff6379eab4dcc5e1113e066ed36503fffbcd562942966141968b66658393: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
+  s-29a7f3d7b4c8218e40bbe5543431af7591e497e4962a254fe092a22d5cd0428e: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:77
   s-d8d478582ba50c11d8893ba8f1f43f49c41d9237428066eacfdae89ab03455f0: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
   s-7dcc869285b702f03f764ef6c7b50539ffe470a7ad1e5d67545e4bed513865a6: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
   s-7c221e86d82f2d4dd6a203dc72acb5b52ae9d76cba0eb342ec5ab058a083a30a: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
@@ -2249,7 +2249,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
 - id: hyperbolic-saccharomyces.k-context
-  revision: d9799bc8970461a95dcfe1755638254ff6de52da44be28ce4cc63295e80ea4be
+  revision: 14142de367a1c0e5fa2b4e4e7e9ef299562378630c64ebd2914572e9f9b21162
   order:
   - id
   - claim
@@ -2291,7 +2291,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-0973ff6379eab4dcc5e1113e066ed36503fffbcd562942966141968b66658393
+      source_id: s-29a7f3d7b4c8218e40bbe5543431af7591e497e4962a254fe092a22d5cd0428e
       relation: cited
       support: unknown
       availability: unknown
@@ -2466,4 +2466,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 08a5fb89adab14c8e8bd02348b919ceae8c6b6a5ff5f6da869a133d9a266f4eb
+checksum: a5df0c01982b15d84e362111dc71553124d5b8d4202840c0159eca1bbc8a5997

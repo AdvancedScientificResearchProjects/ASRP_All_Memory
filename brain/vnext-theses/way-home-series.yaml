@@ -46,7 +46,7 @@ statements:
   - id: way-home-series.unfinished#t2
     text_en: The document set contains no part later than part ten.
 - statement: way-home-series.title-meaning-open
-  revision: 1adafff414e49437b34ab7404557fc1407daf6e5e82e97eaa622d09e2dcf21ed
+  revision: 0410b84e4fef6a0f2d5028922ab4163f6562ff72def3b6ec9f54e94778027d85
   theses:
   - id: way-home-series.title-meaning-open#t1
     text_en: The search on 2026-11-20 found no passage explaining what 'my way home' means in parts 1-11 of the Way Home series.

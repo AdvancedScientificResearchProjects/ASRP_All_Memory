@@ -19,8 +19,9 @@ sources:
   s-86d9ebe42af220238e95d56d6577e62b27040750297d3ece84a5f0a7035bc144: sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml:11
   s-030b9d3d032e5b7b8e3238a4c988d0645498cefa2b1d09cc7f9efd6991a345c0: sources/press/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml:11
   s-af981c8a93c387cdb995d4e297dbf818dbe8a8da0ef155f344aaeea40f044f0b: sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml:11
-  s-e33db9f0af6e18115159775570f9c7fa61f1adf3c93ab095246db06181cd893d: sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml:11
-  s-14a1fe17e2dc8483454cef131cba28b6d6864c90d28cae00488f6b4f3fb14c61: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:19
+  s-c3cdffc163764f1773594b5c79b3f345633f0a5b1085982c49244d750b9f5160: sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml:3-12
+  s-3d503345da2e636baf179d7a401e7e82db670ceff9f7906078f7904db915f511: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:23
+  s-348024f2232840cd5719abf5379cf31a52eae3ccb1cbcb3b6566e4a6fc615074: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/meta.yaml:3-7
   s-c563723402f667dc758c6790d00ae08eec4e6cc17606a82f49ee757c8dcab2f9: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:15-44
   s-dd0ebf923e26a0141f13b2ebb1aa321eb857478a92169d57088e8aebc760a9b0: sources/press/press-mentions/how-to-learn-lucid-dreaming/meta.yaml:11
   s-97694805ac73cb4142705fa36a0649e4e1aa57de7ea8fbbb727f3a9468567f22: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:11
@@ -40,8 +41,9 @@ sources:
   s-dc1a1036b2e7172a44ff2a0634ea0fefdb25523f3691f701b0a6c9b5220a22ce: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:21
   s-63785eeaeae06d7c0f88d26e23af38cd6a88a98bb1672585b87ab93fa538ff7f: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml:5-6
   s-f65441b12fb51dd4c7faee28f5d7ef21a2d7b7060e7b24445d6c082d92ad5702: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml:11
-  s-21965d919dbe341f1b8e1394d3fbc40ee9f8bc476a75853857be1a5cc3837beb: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:15
+  s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
   s-205419959b0a42ef7ef3d973d051e25ef82f15478142986d9249ca6d06c9b656: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:11
+  s-9b4fd22c2eab02c4f4653cb5359340c9078fb67e09e90f33c00db98141d29289: https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov
   s-b16da25ecb1da0ac70f1f4569f679bb5f89c4f35ad2015e0b1e37c4285847698: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:5-29
   s-1a2a4f1887cf3966bca0ba3dc3c786bc619b316a0bb9bc29b1acc45d5b8e10cd: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:11
   s-904d174369de79bd1701a9011988d3bda8f24b3117fbe5d40ce8c7bf269ef8f4: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:1-41
@@ -247,7 +249,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: press-mentions-archive-2021-2024.2021-10-14-kp-ritual
-  revision: 19381ddb4b67d1353954c344df84c037ad7341c419633477d04840a7b58c6a18
+  revision: b776b1346ba3e949659e80110fe564f7a87a361d91a53736d4c1e89c21038c4b
   order:
   - id
   - claim
@@ -270,17 +272,17 @@ statements:
     say_ru: 'Не для цитирования: врезка в криминальной заметке, где он назван «мистиком, психокинетиком».'
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-e33db9f0af6e18115159775570f9c7fa61f1adf3c93ab095246db06181cd893d
+      source_id: s-c3cdffc163764f1773594b5c79b3f345633f0a5b1085982c49244d750b9f5160
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -289,12 +291,13 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum
-  revision: b9b0c0e69b14d1b34bd8b44a7129b6010ffd2ce4942d9ae352d696eac51f07fd
+  revision: 635c4dc0f3d7f7dd15e2dfb5c960ff291a80e7baf1fac040b60c537bcad30338
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -313,17 +316,24 @@ statements:
     say_ru: 'Не для цитирования: один абзац комментария в медицинской статье вне его области.'
   qualifiers:
     as_of: '2021-10-27'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-14a1fe17e2dc8483454cef131cba28b6d6864c90d28cae00488f6b4f3fb14c61
+      source_id: s-3d503345da2e636baf179d7a401e7e82db670ceff9f7906078f7904db915f511
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-348024f2232840cd5719abf5379cf31a52eae3ccb1cbcb3b6566e4a6fc615074
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -841,7 +851,7 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:3-17 -> article.en.md:9-13 New version 2026-12-21 (round
       4 narrowing): "only as market items" removed: the digest presents the items as said to help lucidity.'
 - id: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
-  revision: ecafdd49faf7c5ed1761e780eaaa0aea14f37dfa7b9497da167d27932f61af8b
+  revision: 63b9767279cbbd1b4caa129f86183af73ac0bee815a0d677529c0d65521f4e64
   order:
   - id
   - claim
@@ -857,8 +867,9 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'tproger.ru, 2023-09-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
+    claim: 'tproger.ru, 2023-10-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
       "Banchenko''s Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions
       with more vivid and longer dreams. This occupational result needs checking against the paper before reuse.'
     status: stated
@@ -868,25 +879,31 @@ statements:
     say_ru: Гостевая статья 2023 года говорит, что программисты лидировали в исследовании индукции осознанных снов; по статье
       не проверено.
   qualifiers:
-    as_of: '2023-09-02'
-    checked: '2026-11-21'
+    as_of: '2023-10-02'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code@2023-09-02
   measurement: {}
   evidence:
     source:
-      source_id: s-21965d919dbe341f1b8e1394d3fbc40ee9f8bc476a75853857be1a5cc3837beb
+      source_id: s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-205419959b0a42ef7ef3d973d051e25ef82f15478142986d9249ca6d06c9b656
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9b4fd22c2eab02c4f4653cb5359340c9078fb67e09e90f33c00db98141d29289
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -898,6 +915,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
+    note: 'Date corrected 2026-12-24: the page itself gives datePublished 2023-10-02; the press archive had 2023-09-02. The
+      id keeps the old date.'
 - id: press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies
   revision: 5dae87036bf963453622f969d6ce58935b8bb4439a0ad0744fbb2aaaa5fc3197
   order:
@@ -1302,4 +1321,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 6e82f60c442dad35762dcc81b63e7296c1df69d0ec2d3b230c7ac88baef3d479
+checksum: fcac73d004700ace61dfc457c2b4d218138e65ccd178cbf458cabdb82a50ab8d

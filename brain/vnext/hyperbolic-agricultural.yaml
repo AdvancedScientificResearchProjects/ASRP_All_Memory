@@ -9,6 +9,9 @@ metadata:
   visibility: public
 sources:
   s-a0a19242a7d60f0a49e7d079991ef440a314c99badac649a6f95eb10e841f4f1: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76
+  s-9fb24950f897f5bbe112abdf2284fd251526ee7891dd5e6d0e5816b6c928dd39: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:91-92
+  s-10fdec0c47ce01d61062f664c927a9b11b4d1e0ed8a915f9aaba0f14fda63fca: sources/ecosystem-map/docs/TRACK_RECORD.md:32
+  s-fae4831c2d6a77d4785cf2b1b3d8586d70f2d838f10757774fb69cb1e7037e54: sources/ecosystem-map/docs/ROADMAP.md:29-30
   s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
   s-e5819e87597cec8253d30ef801a3c694272e9d5cf8346d0149f1beeb382b8b6e: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362
   s-83396b176aa740c6b9054cad9d8c23cc92088dd44a16b2edcd1ea0a64745f099: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241
@@ -18,8 +21,14 @@ sources:
   s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7: sources/research-hub/studies/hyperbolic-agricultural/README.md
   s-cdf5704c4cd1f9a5897b7a306ffbc7261488c68a1af96eb358ba22348120d4ea: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md
   s-2825b8f225cb8d6546dcb8bb24319dff15aa271e5cc9df3d55860f2867ffee78: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
-  s-a3787689e5ac1f9b7d85b6a45d8e755d0fca6da8f870697eadbac9a44494fbad: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md
+  s-1cd00a3668e80c4a45e04a43a7532d1a89df438301b9062b6e730ef8c7fb506b: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:17
+  s-bece2b3832ffc62d2fa4259ae36ce0764cd3c23326306903ec32b8bd9f85be2a: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:4-5
+  s-2138e0ee1c59f2d97f3475ae72da7beb3724cfd20e6274a3c0a3a2af0f18e80b: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:27
+  s-bcff5f5dc644f77063645d27decf040962204545bfde988592bc3b605fc18706: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:47-49
   s-c8bb89dc4ad5abb4f6900e7b1b28b3ad21a18e397f2057bc2805457d70b7e397: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md
+  s-bcf9e5abe22c84222d8b7acf1e94494433a1d3a1f5b89a598c2f784551f642b4: sources/research-hub/studies/hyperbolic-agricultural/README.md:285
+  s-46d66bef1498402d807e72afcf93a5b7ef3e28e6da53c44c16980d960b498f60: sources/research-hub/studies/hyperbolic-agricultural/README.md:240
+  s-b547f88680b6fe87e9ffdf6d3900c6c6a2449e317e734a52b4d60964311407c7: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:23-25
   s-3f208cec4b2528836177a026b866b216c607ceb0265690c8e0dec9f827a2f17d: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
   s-1cada7a9a44a1ac8cbd10a749e6d68fbf116aab660df0cc036a25e16b3b798aa: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:95
   s-4465830c0822934c57f783743012bcf45eb58d39fa6eebfd317041cdecdb5783: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
@@ -52,6 +61,7 @@ sources:
   s-d825234c1caaca94ee35bb61d3a957663e3bcd74c230a0f77aaf17f7b919750c: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:142
   s-308c28a349e610e0dbaa68f0848519ef26c1392687d560c2efe4d6813e2f3c12: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:179
   s-5a35bb360528614c1efdcaa228fa3b5434dc3346eadf91ec3ba3ceaef302d0e3: sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:1
+  s-8b55bd16c60f2f4249edd2d82509d837bebb425565266841a32149e30ddf403e: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:88
   s-ff99fa17535a04e694d9dd16d3e8250a73d0c6eb7c2ec373e14f0b1a1595814c: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57
   s-bfb86b30a427faa9bd5c0799d2623091d8da94cf6faed3ea11e890bed395c6fe: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
   s-252dcf27dc1812ed90900495ffe11b876c1b554573d3bb81a12bde8ab6648192: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56
@@ -59,12 +69,13 @@ sources:
   s-9e3116f93006f6d6a4f40eacc62b779f2a8640796c37b445078c1398c46d3492: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
 statements:
 - id: hyperbolic-agricultural.c21-claim
-  revision: 5af588938f491a2fc07309aafb14bb217ace248a8c2cf5e13e2dc2e53be3cd28
+  revision: 08fad8f1cb63394d5254ee29477eca69b374fa034d0633d0e039bc2bb05fd172
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -83,7 +94,7 @@ statements:
     say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     supersedes: null
   measurement: {}
@@ -95,15 +106,35 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-9fb24950f897f5bbe112abdf2284fd251526ee7891dd5e6d0e5816b6c928dd39
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-10fdec0c47ce01d61062f664c927a9b11b4d1e0ed8a915f9aaba0f14fda63fca
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fae4831c2d6a77d4785cf2b1b3d8586d70f2d838f10757774fb69cb1e7037e54
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: provenance-auditor
     ledger: C21
-    note: 'pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
-      -> sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76. Lines 60-76
-      at 739c269: protocol v8.3, no quantitative results, preliminary photo set; no double-blind run shown.'
+    note: 'Sources 2026-12-24: the claim itself stands in ASRP''s ecosystem map (field trials, Day-4+, double-blind: `also`);
+      the study''s README, lines 60-76 at 739c269, contradicts it: protocol v8.3, no quantitative results, preliminary photo
+      set, no double-blind run shown. For the HFAS part no public document was found; it comes from an earlier ledger of this
+      memory (C21).'
 - id: hyperbolic-agricultural.c21-no-results
   revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
   order:
@@ -448,13 +479,14 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     ledger: S-AGR-5
 - id: hyperbolic-agricultural.s-agr-6
-  revision: 4a1e9fba075f863afa697b3f83e5e4d8b01fe6cd4bca14c2baf80674ec53a79b
+  revision: 65d34d22cc39d566748638ebd4f09c15ade242f43c0f6f74998349923ea438d1
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -462,22 +494,45 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - note
   assertion:
-    claim: 'Claim: percipient impressions on plant trays (n=3) and ''censored'' sessions. Subjective, post-hoc codes, not
-      blind, ''zero evidential value''.'
+    claim: 'Claim: one percipient session on plant trays (n=3), blind to the percipient. The impressions are subjective, the
+      outcome codes were added post hoc by the researcher, and the summary allows them for generating hypotheses, not for
+      proving an effect. Its words ''NOT blind'' and ''zero value'' are about other sessions, on the fractal, not on plants.'
     status: stated
     external: caveat
-    say_en: Percipient impressions on plant trays have no evidential value by the repo's own assessment.
-    say_ru: Субъективно, пост-хок коды; не слепые, «zero evidential value»
+    say_en: Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective,
+      coded afterwards, and by the study's own summary good for hypotheses, not for proof.
+    say_ru: Впечатления перципиента по трём лоткам с растениями получены в одном сеансе, слепом для перципиента; они субъективны,
+      коды добавлены позже, и по сводке самого исследования годятся для гипотез, а не для доказательства.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.s-agr-6@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-a3787689e5ac1f9b7d85b6a45d8e755d0fca6da8f870697eadbac9a44494fbad
+      source_id: s-1cd00a3668e80c4a45e04a43a7532d1a89df438301b9062b6e730ef8c7fb506b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bece2b3832ffc62d2fa4259ae36ce0764cd3c23326306903ec32b8bd9f85be2a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2138e0ee1c59f2d97f3475ae72da7beb3724cfd20e6274a3c0a3a2af0f18e80b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bcff5f5dc644f77063645d27decf040962204545bfde988592bc3b605fc18706
       relation: cited
       support: unknown
       availability: unknown
@@ -492,6 +547,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     ledger: S-AGR-6
+    note: 'Corrected 2026-12-24: the previous version applied ''not blind, zero evidential value'' to the plant session; the
+      source says it of the fractal sessions.'
 - id: hyperbolic-agricultural.s-agr-7
   revision: f0a95f743f15edcad118df8bc7ad9a9b9654a8cd9a759ee5d4e85d291eb7a01f
   order:
@@ -576,12 +633,13 @@ statements:
   extensions:
     ledger: AGR-1
 - id: hyperbolic-agricultural.oq-agr-2
-  revision: 0ca250fdbbcf768eb02f388db9463e2ae4208ec3be3fe9b01adb24bb52a0f81e
+  revision: 384830aa7bca79b7a45e34c816f6eb015ecb49d664597fffb4afde2528a03ee9
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - external
@@ -601,13 +659,26 @@ statements:
       основного эксперимента; hot-linked диаграммы старого имени репо'
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-24'
   provenance:
     supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+      source_id: s-bcf9e5abe22c84222d8b7acf1e94494433a1d3a1f5b89a598c2f784551f642b4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-46d66bef1498402d807e72afcf93a5b7ef3e28e6da53c44c16980d960b498f60
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b547f88680b6fe87e9ffdf6d3900c6c6a2449e317e734a52b4d60964311407c7
       relation: cited
       support: unknown
       availability: unknown
@@ -1668,7 +1739,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
 - id: hyperbolic-agricultural.k-context
-  revision: 10d7e00ae495ba21804295d1a53c7675ab3d171026317db12bbeaa5edaed203b
+  revision: 0292ca8af3215f217a6d8751bbe186808395c45e52e2ac9e217d9e072a28eff1
   order:
   - id
   - claim
@@ -1715,7 +1786,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8adbe8e0a943ff8ef1e0ee742200ca46fdd1afdde5a7e6d123d268c67aee5505
+      source_id: s-8b55bd16c60f2f4249edd2d82509d837bebb425565266841a32149e30ddf403e
       relation: cited
       support: unknown
       availability: unknown
@@ -1993,4 +2064,4 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: aa9d8d17b42a9135d114cfc28ef6830c21c4b5e5fa8633619c25b02649384197
+checksum: c4f55e2a3e0b7123a1af5877319081b4267eccd2ee4aa51ec6aa82e8ca01c38b

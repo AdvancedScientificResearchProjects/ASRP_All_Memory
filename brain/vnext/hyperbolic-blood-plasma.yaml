@@ -59,6 +59,7 @@ sources:
   s-d876edab32d23a0cf5a1f805488ac6b1ba235c4ab3e47be0219af3f6621cd74d: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:224
   s-a5944e28f0e4c2f63aeb02ec524df11172370bd31a863a3dd39fdf3a67d7a228: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:3
   s-a77f3fb5dd5105008b64b1c11711b2e329ca97d1675eb17cc766f18b503ce8f7: tools/import_corners.py:114-121
+  s-3e9f320b65a6dd10796828e45ee26375af3fe59bb6dcf9c3c80d36230f2116f3: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:41
   s-adfac9e90b3b5373700950375f81bd6372a05f5ee43effe7b67a4f955cf6acde: sources/research-hub/studies/hyperbolic-blood-plasma/guide/ETHICS.md:24
   s-a6438f8f21132b6b7250b5d84478713eddc787cfde59ea936fa8f85013fe5539: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61
   s-357a884d59e37d9d6fa578895407ca2204930646a5cc5921249f4275709fb56e: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108
@@ -2033,7 +2034,7 @@ statements:
       [also sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:3, tools/import_corners.py:114-121].
       Counts only the sources used by the core findings (tools/import_corners.py:114-121); all 20 are ASRP-linked and appraised.'
 - id: hyperbolic-blood-plasma.k-context
-  revision: 12548aa811265f98e2c3b0e1409c8f2e7a9854149ffadd071c598b2bde17ca08
+  revision: a99c28c430d4866933c32b40c4eb9842e0a89e62031079141f17fd6e28904295
   order:
   - id
   - claim
@@ -2081,7 +2082,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8b1908f7024ff4098e365b39e7b11a98b474742246199e9c6e057c00f5fdf387
+      source_id: s-3e9f320b65a6dd10796828e45ee26375af3fe59bb6dcf9c3c80d36230f2116f3
       relation: cited
       support: unknown
       availability: unknown
@@ -2264,4 +2265,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
-checksum: 4ef4a9b37c46a72613aaf7cbb4da93133340af116e44b7c53fa629f6be9ad130
+checksum: b12aa0f92103c04b6ee8bbfd39bf048c3c576cb49f4f9d6ccc9b8d1c0064dd03

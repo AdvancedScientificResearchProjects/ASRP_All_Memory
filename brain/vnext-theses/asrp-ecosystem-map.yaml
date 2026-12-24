@@ -13,7 +13,7 @@ statements:
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t4
     text_en: The pages carry the note 'as of 2026-Q2, stated by the project'.
 - statement: asrp-ecosystem-map.uk-reinstatement-claim
-  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  revision: ae98e8a38831e178c6b00f6d499dff49c1b234ecfa9e32330676c44dddcfa0f9
   theses:
   - id: asrp-ecosystem-map.uk-reinstatement-claim#t1
     text_en: The map says a UK entity is under corporate-status reinstatement.
