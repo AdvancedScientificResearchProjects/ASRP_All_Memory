@@ -217,6 +217,42 @@
     - title
     - type
   wayback: null
+- url: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: crossref
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    authors:
+    - Denis Banchenko
+    - Grivtcova Irina
+    - Mykhailo Mykhailovich Kapustin
+    - Ivan Savelev
+    - Sofya Reshetnyak
+    published: '2024-07-27'
+    publisher: Center for Open Science
+    type: posted-content
+    doi: 10.31219/osf.io/trbq5_v1
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 10f70137f0480b304b6be6987c58733475c82344517b27bac3ecd749a75341c4
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://api.crossref.org/works/10.31219/osf.io/yq5wt
   class: registry
   state: live
@@ -995,6 +1031,35 @@
     media_type: application/vnd.api+json
     bytes: null
     text_sha256: 254956b51d4bd2b5a4d51a58f40f4d2f5778fe98ae74a5f8a56627b37de5d627
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
+- url: https://api.osf.io/v2/preprints/trbq5/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: osf
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    type: preprints
+    id: trbq5_v1
+    published: '2024-07-27'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://api.osf.io/v2/preprints/trbq5/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: fbdbef5e3af7f40bfdb83006951c4eaebb063b7bb1b43a441259b85f877d17c4
     text_recipe: null
     fields:
     - id
@@ -6107,6 +6172,42 @@
     text_recipe: null
     fields: null
   wayback: []
+- url: https://doi.org/10.31219/osf.io/trbq5_v1
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: crossref
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    authors:
+    - Denis Banchenko
+    - Grivtcova Irina
+    - Mykhailo Mykhailovich Kapustin
+    - Ivan Savelev
+    - Sofya Reshetnyak
+    published: '2024-07-27'
+    publisher: Center for Open Science
+    type: posted-content
+    doi: 10.31219/osf.io/trbq5_v1
+  checks:
+  - taken: '2026-12-24T18:16:47Z'
+    final_url: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 10f70137f0480b304b6be6987c58733475c82344517b27bac3ecd749a75341c4
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.31275/20222415
   class: doi
   state: live
@@ -7071,6 +7172,35 @@
     - type
     - withdrawn
   wayback: null
+- url: https://osf.io/trbq5
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: osf
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    type: preprints
+    id: trbq5_v1
+    published: '2024-07-27'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-24T18:16:47Z'
+    final_url: https://api.osf.io/v2/guids/trbq5/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: fbdbef5e3af7f40bfdb83006951c4eaebb063b7bb1b43a441259b85f877d17c4
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
 - url: https://osf.io/vxkum
   class: registry
   state: refused
@@ -7850,6 +7980,23 @@
     text_recipe: null
     fields: null
   wayback: []
+- url: https://theta-euro.com/block-jam/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://theta-euro.com/block-jam/
+    http: 200
+    media_type: text/html
+    bytes: 159073
+    text_sha256: be94aaaa0eaa91df85e192a8e941e2b6348122faf474893436e87ed944fecd95
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260515050328
+  - 20260818145222
 - url: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   class: page
   state: live
@@ -8054,3 +8201,19 @@
   checked: null
   checks: []
   wayback: null
+- url: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
+    http: 200
+    media_type: application/pdf
+    bytes: 464014
+    text_sha256: 90eb553af48b351829a7573b7d042fd2c0a76803cbf2ddb29505b940a4de8165
+    text_recipe: file
+    fields: null
+  wayback:
+  - 20251008195435

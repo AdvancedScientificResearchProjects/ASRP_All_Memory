@@ -11575,6 +11575,11 @@
     {
      "checked": "2026-12-24",
      "state": "live",
+     "url": "https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
      "url": "https://doi.org/10.1109/ICSAI.2012.6223314"
     }
    ],
@@ -24783,6 +24788,21 @@
    "source_state": [
     {
      "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.31219/osf.io/trbq5_v1"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/preprints/trbq5/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.31219/osf.io/trbq5_v1"
+    },
+    {
+     "checked": "2026-12-24",
      "state": "gone",
      "url": "https://doi.org/10.31219/osf.io/trbq5"
     }
@@ -26673,6 +26693,11 @@
      "checked": "2026-12-24",
      "state": "live",
      "url": "https://habr.com/ru/articles/947040/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://theta-euro.com/block-jam/"
     }
    ],
    "source_support": "unknown",

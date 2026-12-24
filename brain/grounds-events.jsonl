@@ -12,3 +12,6 @@
 {"id":"ge-000012","event":"weakened","date":"2026-12-24","commit":"05cf2b37cc34b640cc6b6ea6de05c6b310442fbd","target":"memory:uap-literature-base.non-trivial-prediction-sentence","reason":"refuted"}
 {"id":"ge-000013","event":"changed","date":"2026-12-24","commit":"a0d2924e13c8bb043cea041d39bb3ba6223837df","target":"memory:pub-gms-gfs-whitepaper.p9khu-not-article-doi","what":["text"]}
 {"id":"ge-000014","event":"changed","date":"2026-12-24","commit":"29ff661231737f21395cc63d725cc0134db4912f","target":"memory:doe-los-alamos.c22-first-reader","what":["text"]}
+{"id":"ge-000015","event":"changed","date":"2026-12-24","commit":"a9484a5d3ec3d83a6d9c304a6ed4d4051e107893","target":"memory:crystals-chakras-article-2025.lai-2012-checked-against-primary","what":["text"],"human":["health"]}
+{"id":"ge-000016","event":"changed","date":"2026-12-24","commit":"a9484a5d3ec3d83a6d9c304a6ed4d4051e107893","target":"memory:pub-grivtsova-stress.osf-trbq5-dead","what":["text"],"human":["health"]}
+{"id":"ge-000017","event":"changed","date":"2026-12-24","commit":"a9484a5d3ec3d83a6d9c304a6ed4d4051e107893","target":"memory:public-claims.dream-sync-confirmed-2023","what":["text","standing"],"from":"weak","to":"unsettled"}
