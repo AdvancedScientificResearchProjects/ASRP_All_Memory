@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: ff1d3bb1d2b51b860ff9cde22b4ef03bd4eac40c
+to: cb657d34a1293fb8736dab6c03ca1f43e9e7ed7b
 scope: full
 counted:
   source_changed: 229
@@ -172,9 +172,9 @@ entries:
   new_ru: В лекции дана ссылка на статью Кокса и соавторов о симпатической нервной системе и врождённом иммунном ответе у
     человека.
   source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+  withheld: true
   reason_en: The wording no longer says what the cited study showed; it says only that the lecture cites the paper.
   reason_ru: Формулировка больше не говорит, что показало исследование; сказано только, что лекция ссылается на эту статью.
-  withheld: true
 - id: artifacts.assembly-point-fixed-by-artifacts
   class: weakened
   by: editor
@@ -188,11 +188,11 @@ entries:
   new_ru: В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более
     высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:85
+  withheld: true
   reason_en: The wording now reports what the cited lecture says; this is the lecture's claim, not evidence of any effect,
     and not a reason to use an artifact as a remedy.
   reason_ru: Теперь передано то, что говорит цитируемая лекция; это утверждение лекции, а не доказательство какого-либо эффекта
     и не основание использовать артефакт как лекарство.
-  withheld: true
 - id: artifacts.daat-ver-2-origin-story
   class: weakened
   by: editor
@@ -617,7 +617,7 @@ entries:
     38, pending 17. Позже в тот же день, на 1aa6154, связи с исследованиями в записях снова есть.'
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents
 - id: asrp-science.oq-jrn-1
-  class: weakened
+  class: clarified
   by: editor
   external: 'no'
   status:
@@ -652,7 +652,7 @@ entries:
   reason_en: The wording now states what the article does not describe or provide, not what the study itself lacked.
   reason_ru: Теперь сказано, что именно не описано и не представлено в статье, а не чего не было в самом исследовании.
 - id: asrp-science.s-jrn-4
-  class: weakened
+  class: clarified
   by: editor
   external: caveat
   status:
@@ -834,9 +834,10 @@ entries:
   new_ru: В треке 2 синхронизации снов (366 снов) после начала синхронизации записано больше снов, но меньше осознанных; в
     статье сказано, что синхронизация не повышает осознанность, а авторы отмечают малую выборку.
   source: https://doi.org/10.33140/iimj.02.01.06
-  reason_en: The wording says what was recorded after synchronisation began, not what caused it, and names the small sample.
-  reason_ru: Сказано, что записано после начала синхронизации, а не что стало причиной; оговорка о малой выборке сохранена,
-    подробные числа убраны.
+  reason_en: The wording says what was recorded after synchronisation began, not what caused it, and keeps the note on the
+    small sample. The Russian wording no longer gives the detailed counts or says there was no funding.
+  reason_ru: Сказано, что записано после начала синхронизации, а не что стало причиной; оговорка о малой выборке сохранена.
+    Из русской формулировки убраны подробные числа и сообщение об отсутствии финансирования.
 - id: banchenko-dream-research.s-drm-2
   class: value_fixed
   by: editor
@@ -1361,11 +1362,13 @@ entries:
   status:
   - null
   - stated
-  key: e21013940265271f0f3fd1ff5328622409be3e71a76ccd52aed1d04f0c1fac83
+  key: 2e0d546cdcb2b0870454523a09fa62401c721554b4e02562a5bdfa686a587770
   new_en: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639
-    under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+    under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of frames does
+    not establish a plant-level effect.
   new_ru: Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без
-    поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.
+    поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне
+    растений.
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
 - id: hyperbolic-agricultural.reanalysis-classifier
   class: added
@@ -1571,7 +1574,7 @@ entries:
     неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
 - id: hyperbolic-blood-plasma.s-blp-4
-  class: weakened
+  class: clarified
   by: editor
   external: ok
   status:
@@ -1586,7 +1589,7 @@ entries:
   reason_en: The Russian wording no longer names the channel of the one photograph that shows lysis.
   reason_ru: В русской формулировке больше не назван канал единственного снимка с лизисом.
 - id: hyperbolic-blood-plasma.s-blp-7
-  class: weakened
+  class: clarified
   by: editor
   external: caveat
   status:
@@ -1658,8 +1661,6 @@ entries:
   - open
   - open
   key: 8be48bc3b5637ddb814a36fcb44afcfd8bb24eaee64be9ea64966ce25ad47eaf
-  old_en: The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence.
-  old_ru: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства.
   new_en: 'The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while
     the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency,
     not a code import.'
@@ -1671,6 +1672,7 @@ entries:
     study is evidence for the yeast hypotheses.
   reason_ru: Теперь передано, что говорят о зависимости два файла README; это не значит, что исследование плазмы доказывает
     гипотезы о дрожжах.
+  withheld: true
 - id: hyperbolic-field.zafar-doi-not-asrp
   class: clarified
   by: editor
@@ -1858,13 +1860,13 @@ entries:
   status:
   - stated
   - stated
-  key: 38db1339e6e8b0c10bbbb82a1c2d410dc5e448323133971714d72be898b34cb8
+  key: 6febbc33154287c4140f032a603f208debc18548b9c6c5465fba2aba2ac13e18
   new_en: 'Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in
     both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames,
-    not in the study report).'
+    not in the study report). These are counts on images; they do not establish an effect.'
   new_ru: 'Не для внешнего использования (статус: заявлено): При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля
     в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента
-    по кадрам, в отчёте исследования этого нет).'
+    по кадрам, в отчёте исследования этого нет). Это счёт по снимкам; эффект он не устанавливает.'
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:2-399
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
   class: weakened
@@ -1950,7 +1952,7 @@ entries:
     результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
 - id: hyperbolic-saccharomyces.s-sac-7
-  class: weakened
+  class: clarified
   by: editor
   external: ok
   status:
@@ -2227,11 +2229,11 @@ entries:
   new_ru: 'В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская
     компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан.'
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
+  withheld: true
   reason_en: The year and document type that the interview does not give were removed; the change does not withdraw any concern
     about dream-incubation advertising, and the test has no named source.
   reason_ru: Убраны год и вид документа, которых нет в интервью; это не отменяет опасений по поводу рекламы через инкубацию
     снов, а источник теста не назван.
-  withheld: true
 - id: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market
   class: clarified
   by: editor
@@ -2263,7 +2265,7 @@ entries:
   reason_en: The statement is now limited to what article 003 says about its own plasma experiment.
   reason_ru: Утверждение теперь ограничено тем, что статья 003 говорит о собственном опыте с плазмой.
 - id: pub-chrono-regulatory.caveat-plants-rct-empty
-  class: weakened
+  class: value_fixed
   by: editor
   external: caveat
   status:
@@ -2419,11 +2421,11 @@ entries:
   new_ru: Исходное утверждение опровергнуто. Поправка — В указанной статье описан пилот до и после; группа сравнения не описана.
     Публикация не устанавливает регуляторную валидацию устройства.
   source: https://doi.org/10.66082/asrp-2026-001
+  withheld: true
   reason_en: The wording now speaks of regulatory validation and names the missing comparison group; it does not mean that
     the article validates the device clinically or proves that it works.
   reason_ru: Теперь речь идёт о регуляторной валидации и названо отсутствие описания группы сравнения; это не значит, что
     статья клинически подтверждает устройство или доказывает его действие.
-  withheld: true
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
   class: clarified
   by: editor
@@ -2578,11 +2580,11 @@ entries:
   new_ru: Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную
     валидацию; в статье описан пилот до и после, группа сравнения не описана.
   source: sources/science-documents/documents/inspira-x/content.en.md:27
+  withheld: true
   reason_en: The wording is narrower and no longer lists all the limits of the study; it does not mean that the article validates
     the device clinically or proves that it works.
   reason_ru: Формулировка сужена и больше не перечисляет все ограничения исследования; это не значит, что статья клинически
     подтверждает устройство или доказывает его действие.
-  withheld: true
 - id: public-claims.inspira-x-rr-25-percent-2026
   class: weakened
   by: editor
@@ -2596,13 +2598,13 @@ entries:
   new_ru: Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это
     сообщаемый результат до и после, а не доказательство лечебной эффективности.
   source: https://doi.org/10.66082/asrp-2026-001
+  withheld: true
   reason_en: The wording is now limited to the Table 1 figure, which is not proof of efficacy; the finding that 5 of 12 percentages
     do not recompute is not withdrawn.
   reason_ru: Формулировка теперь ограничена числом из таблицы 1, которое не доказывает эффективность; вывод о том, что 5 из
     12 процентных показателей не пересчитываются, не отозван.
-  withheld: true
 - id: public-claims.journal-peer-reviewed
-  class: weakened
+  class: clarified
   by: editor
   external: 'no'
   status:
@@ -3604,7 +3606,7 @@ entries:
     is needed.'
   reason_ru: 'Результат привязан к отчёту: по изображению нельзя определить состав и происхождение, нужен лабораторный анализ.'
 - id: uap-reverse-engineering.s-uap-3
-  class: weakened
+  class: clarified
   by: editor
   external: ok
   status:
