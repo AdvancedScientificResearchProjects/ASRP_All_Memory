@@ -522,12 +522,15 @@ class ImportSidecar(Base):
         rows, errs = ve.parse(after)
         self.assertEqual(errs + ve.validate(rows, TODAY), [])
 
-    def test_taken_id_gets_a_suffix(self):
-        f, sha = self._repo(late_rows=[row(support="partial")])
-        rc, out = self.run_import(f, sha, [])
-        self.assertEqual(rc, 0, out)
-        ids = [json.loads(x)["id"] for x in (self.root / ve.JOURNAL).read_text().splitlines()]
-        self.assertEqual(ids, ["vs.e.one.source0", "vs.e.one.source0.2"])
+    def test_same_date_different_row_on_a_judged_edge_is_refused(self):
+        f, sha = self._repo(late_rows=[row(support="partial")])   # same edge and date as the imported row, other verdict
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
+        self.assertIn("edge already judged", out)
+        self.assertIn("tools/vnext_judge.py", out)
 
     def _judge(self, **kw):
         """A later verdict appended to the journal (what vnext_judge does) on the first event's edge."""
@@ -557,9 +560,9 @@ class ImportSidecar(Base):
         self.assertIn("duplicate skipped 1", out)
         self.assertEqual(len((self.root / ve.JOURNAL).read_text().splitlines()), 2)
 
-    def test_conflict_with_a_later_event_refuses_everything(self):
-        f, sha = self._repo(late_rows=[row(support="not_supported"), row(slot="also", pos=0, sid=SB, support="partial")])
-        self._judge(support="partial")   # dated after the late row
+    def test_per_thesis_verdicts_then_an_older_whole_edge_import_is_refused(self):
+        f, sha = self._repo(late_rows=[row(support="not_supported", judged_at="2026-11-01"), row(slot="also", pos=0, sid=SB, support="partial")])
+        self._judge(support="partial", thesis="e.one#t1", thesis_sha="a" * 64)
         j = self.root / ve.JOURNAL
         before = j.read_bytes()
         rebuilt = []
@@ -567,7 +570,14 @@ class ImportSidecar(Base):
         self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
         self.assertIn("conflict 1", out)
         self.assertIn("new 1", out)
-        self.assertIn("ERROR conflict", out)
+        self.assertIn("edge already judged", out)
+
+    def test_new_edge_import_works(self):
+        f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB, support="partial")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 0, out)
+        self.assertIn("new 1", out)
+        self.assertIn("conflict 0", out)
 
     def test_refused_on_a_shallow_repository(self):
         f, sha = self._repo()

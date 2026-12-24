@@ -475,20 +475,20 @@ def import_sidecar(root, file, link_sha, recorded, today):
     if errs:
         return [], b"", [], [f"{ve.JOURNAL} is invalid: {errs[0]}"]
     key = lambda e: (e["claim"], e["slot"], e["position"], e.get("thesis"))
+    edge = lambda e: (e["claim"], e["slot"], e["position"])
     body = lambda e: tuple(e.get(k) for k in ("support", "availability", "inferred", "by", "date", "note"))
-    seen = collections.defaultdict(list)
+    seen, judged = collections.defaultdict(list), collections.defaultdict(list)
     for _, e in old:
         seen[key(e)].append(e)
+        judged[edge(e)].append(e)
     taken = {e["id"] for _, e in old}
     events, dups, conflicts = [], 0, []
     for e in conv["events"]:
-        prior = seen.get(key(e), [])
-        if any(body(p) == body(e) for p in prior):
+        if any(body(p) == body(e) for p in seen.get(key(e), [])):
             dups += 1   # already in the journal (the switch imported the whole file)
             continue
-        later = [p for p in prior if p["date"] > e["date"]]
-        if later:
-            conflicts.append((e, later[-1]))
+        if judged.get(edge(e)):
+            conflicts.append((e, judged[edge(e)][-1]))   # the edge has events already: no date logic, use the judge
             continue
         base, n = e["id"], 1
         while e["id"] in taken:
@@ -499,7 +499,7 @@ def import_sidecar(root, file, link_sha, recorded, today):
     if conflicts:
         return [], b"", [f"new {len(events)}", f"duplicate skipped {dups}", f"conflict {len(conflicts)}"], [
             f"conflict {e['source']} {e['claim']} {e['slot']}{e['position']} thesis {e.get('thesis')}: "
-            f"the journal has {p['id']} dated {p['date']} (row dated {e['date']}) with different content" for e, p in conflicts]
+            f"edge already judged ({p['id']}): use tools/vnext_judge.py" for e, p in conflicts]
     rows = old + [(len(old) + i, e) for i, e in enumerate(events, 1)]
     errs = ve.validate(rows, today) + round_trip_errors(root, conv)
     if errs:
