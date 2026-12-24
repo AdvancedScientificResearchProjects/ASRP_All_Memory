@@ -8,6 +8,17 @@ metadata:
   entity: science-documents
   visibility: public
 sources:
+  s-5b8b5486746302622844042ef5f82dbb353fb253ab9ea65bfe5f2fe5a84d2c95: sources/science-documents/metadata.yaml:44
+  s-66b49ae8f6329934ff8ea05097a52d3bf940d08aadb22e54f1789e0c75cafd7f: sources/science-documents/metadata.yaml:82
+  s-0bea61fd68cc12d9996a5d1bcecdcd46df833c3b9a96edb0d18a4854fe73018f: sources/science-documents/metadata.yaml:83
+  s-37dc94609bd99be1c8e8041e0d1187ad4d2183d7193d655aba565e1d347435ce: sources/science-documents/metadata.yaml:144
+  s-c01dc343ddc285a27314453ef6b79e9e23f92c15cf21b9b7cc8ee428f4a89bbb: sources/science-documents/metadata.yaml:43
+  s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd: sources/science-documents/metadata.yaml:115
+  s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618: sources/science-documents/metadata.yaml:116
+  s-9a7fabc7cc29618473bd1d38dc2acd25da81ac128074d20f366eb72a6f4873c5: sources/science-documents/NOTICE:8
+  s-83b26c3368c53db9608af7485b950fe3ed07857d6d52afe2e96f125ac61a18b9: sources/science-documents/NOTICE:9
+  s-98f7e609ea8d36b63a077dc824997dd1631374ceb5175764f1625368cebeeddd: sources/science-documents/metadata.yaml:7
+  s-87c26f22e16c1b4b4da371bc17ad044e2ba0aef7441ad022b5947d532d2b3dcf: sources/science-documents/metadata.yaml:98
   s-fa7ea8c135d04c550914d4efa985847378553b64bdf02dac8e62b92420acd487: sources/science-documents/knowledge/manifest.yaml:4
   s-c8c13e89325a1bac21acd305f685de03107f45285edda339d3dff541551bd988: sources/science-documents/knowledge/README.md:1
   s-b2049af6493c7b3da5913d7ce4a01c9d4d4f498586317ae738b19504e0bd9c02: sources/science-documents/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml:1
@@ -20,6 +31,151 @@ sources:
   s-76e8d8a74e9fc6f40bb644cf087e39c173a85ce1c660c683f3be5555d2dee10d: sources/science-documents/knowledge/claims.yaml:310
   s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7: sources/science-documents/knowledge/claims.yaml:369
 statements:
+- id: science-documents.files-held-per-article-2026-12-22
+  revision: ab489cad3d1a364f5f55c6b085fef73b8c7316bd56f03252807f0c2c8e169bd7
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
+      002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic
+      field) as full text in both languages, without the PDF and Figure 2.'
+    status: proven
+    external: caveat
+    say_en: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
+      002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic
+      field) as full text in both languages, without the PDF and Figure 2.'
+    say_ru: 'Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья
+      002 (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое
+      поле) — полный текст на двух языках, без PDF и рисунка 2.'
+  qualifiers:
+    as_of: '2026-12-22'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-5b8b5486746302622844042ef5f82dbb353fb253ab9ea65bfe5f2fe5a84d2c95
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-66b49ae8f6329934ff8ea05097a52d3bf940d08aadb22e54f1789e0c75cafd7f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0bea61fd68cc12d9996a5d1bcecdcd46df833c3b9a96edb0d18a4854fe73018f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-37dc94609bd99be1c8e8041e0d1187ad4d2183d7193d655aba565e1d347435ce
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c01dc343ddc285a27314453ef6b79e9e23f92c15cf21b9b7cc8ee428f4a89bbb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9a7fabc7cc29618473bd1d38dc2acd25da81ac128074d20f366eb72a6f4873c5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-83b26c3368c53db9608af7485b950fe3ed07857d6d52afe2e96f125ac61a18b9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: science-documents.articles-licence-cc-by-and-figure-exception
+  revision: 667bd59bf98c1fe6ba538b6d0cd06d0da9e430bd4c7deea63c0d8e02095086aa
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure
+      1 of article 002 (PDF page 16) is under CC BY-SA 4.0.
+    status: proven
+    external: caveat
+    say_en: The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE;
+      Figure 1 of article 002 (PDF page 16) is under CC BY-SA 4.0.
+    say_ru: Три статьи ASRP.science с 22 декабря 2026 года — под CC BY 4.0, исключения перечислены в NOTICE; рисунок 1 статьи
+      002 (с. 16 PDF) — под CC BY-SA 4.0.
+  qualifiers:
+    as_of: '2026-12-22'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-98f7e609ea8d36b63a077dc824997dd1631374ceb5175764f1625368cebeeddd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-87c26f22e16c1b4b4da371bc17ad044e2ba0aef7441ad022b5947d532d2b3dcf
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
 - id: science-documents.k-corpus
   revision: a1c3f73a2acb9afb1acab4a3c3bb9d348d934174df84e9b7a64a50fa6c68af95
   order:
@@ -646,4 +802,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: 4639b5f35ab648524933d3621a3677cc1aaa3d479eda7da5b514e5394d8a2f61
+checksum: 0cce2dc64b38b12aa3ba7164b6b18145df5f2746669170d676511313fbd9f579

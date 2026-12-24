@@ -1,6 +1,26 @@
 entity: asrp-media-you-have-match-interview-2024
 visibility: public
 facts:
+- id: asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces
+  claim: In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices
+    and works with those who do. This describes the position at that date.
+  status: stated
+  provenance:
+    author: Denis Banchenko
+    publisher: ASRP.media
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+  source: sources/knowledge/media-documents/documents/you-have-match/content.ru.md:9
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  as_of: '2024-10-06'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices
+    and works with those who do. This describes the position at that date.
+  say_ru: В интервью от 6 октября 2024 года Денис Банченко говорит, что ASRP сама не разрабатывает нейроинтерфейсы и устройства,
+    а сотрудничает с теми, кто этим занимается. Это позиция на дату интервью.
+  supersedes: null
+  origin: agent:2026-12-24
 - id: asrp-media-you-have-match-interview-2024.what
   claim: Long conversation piece with publication_date 2024-10-06 between Denis Banchenko and Alexandra Bernadotte, presented
     as founder of the neurotechnology companies Rebis and NeuroSputnik, about her team-compatibility tool (a neurointerface

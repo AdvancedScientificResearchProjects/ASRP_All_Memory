@@ -67,12 +67,15 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>ASRP research hub (studies + reports)</b> (4)</summary>
+<details><summary><b>ASRP research hub (studies + reports)</b> (7)</summary>
 
+- The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private. (caveat) <sub>[research-hub.public-since-2026-12-19](../../docs/facts/research-hub.md#research-hub.public-since-2026-12-19)</sub>
 - The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>[research-hub.registry-10-dois](../../docs/facts/research-hub.md#research-hub.registry-10-dois)</sub>
 - The ASRP Research Hub lists 14 studies. (caveat) <sub>[research-hub.registry-14-studies](../../docs/facts/research-hub.md#research-hub.registry-14-studies)</sub>
 - 5 of the 14 studies have public repositories (as of 2026-12-19). (caveat) <sub>[research-hub.registry-5-public-studies](../../docs/facts/research-hub.md#research-hub.registry-5-public-studies)</sub>
 - The studies fall into 8 study families. (caveat) <sub>[research-hub.registry-8-families](../../docs/facts/research-hub.md#research-hub.registry-8-families)</sub>
+- The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven. (caveat) <sub>[research-hub.registry-status-split-2026-12-19](../../docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19)</sub>
+- The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing. (caveat) <sub>[research-hub.two-large-studies-by-pointer](../../docs/facts/research-hub.md#research-hub.two-large-studies-by-pointer)</sub>
 
 </details>
 
@@ -91,9 +94,10 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 ## consciousness
 
-<details><summary><b>ASRP.art</b> (1)</summary>
+<details><summary><b>ASRP.art</b> (2)</summary>
 
 - ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). (caveat) <sub>[asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
+- ASRP states that ASRP.art has a prototype platform and a bilingual podcast. The check of 17 November 2026 opened the project page without re-checking its content; the study repository is not public. (caveat) <sub>[asrp-art.prototype-and-podcast-stated-2026-11-17](../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17)</sub>
 
 </details>
 
@@ -103,8 +107,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Global Mental System (GMS)</b> (1)</summary>
+<details><summary><b>Global Mental System (GMS)</b> (2)</summary>
 
+- The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked. (caveat) <sub>[gms.concept-flow-only-entry-runs](../../docs/facts/gms.md#gms.concept-flow-only-entry-runs)</sub>
 - GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. (caveat) <sub>[gms.definition](../../docs/facts/gms.md#gms.definition)</sub>
 
 </details>
@@ -112,7 +117,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 ## education
 
-<details><summary><b>Arcanum12th.education</b> (15)</summary>
+<details><summary><b>Arcanum12th.education</b> (16)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - The platform catalogue has 14 courses. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
@@ -124,6 +129,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>[arcanum12th-education.courses-catalog-groups](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
 - The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation. (caveat) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
 - The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -157,7 +163,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 ## media
 
-<details><summary><b>ASRP.media</b> (35)</summary>
+<details><summary><b>ASRP.media</b> (37)</summary>
 
 - Describe the block as third-party mentions archived in the press repo, not as a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
 - ASRP's outside media activity peaked in 2023 and has been almost silent since 2025. (caveat) <sub>[asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
@@ -179,6 +185,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation. (caveat) <sub>[asrp-media.giza-ufo-skeptic](../../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)</sub>
 - In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time. (caveat) <sub>[asrp-media.giza-what](../../docs/facts/asrp-media.md#asrp-media.giza-what)</sub>
 - The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies. (caveat) <sub>[asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)</sub>
+- ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025 and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while the same page lists this person as an ASRP.media journalist; no Izvestia publication was found. (caveat) <sub>[asrp-media.induction-interview-video-and-text-dates](../../docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates)</sub>
 - Some ASRP papers cite ASRP.media interviews as sources. (caveat) <sub>[asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media)</sub>
 - The journal is ASRP's own self-published venue. (caveat) <sub>[asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line)</sub>
 - Say 'ASRP.science is ASRP's own journal'; no peer review is documented. (caveat) <sub>[asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)</sub>
@@ -190,6 +197,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
 - The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked. (caveat) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
 - Much of ASRP's outside media is its own material re-told in new outlets. (caveat) <sub>[asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
+- ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages: Russian, English, Persian and Spanish. It is ASRP's own interview. (caveat) <sub>[asrp-media.sepehri-interview-2025-03-05](../../docs/facts/asrp-media.md#asrp-media.sepehri-interview-2025-03-05)</sub>
 - ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>[asrp-media.site-about-scope](../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
 - ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>[asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
 - ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. (caveat) <sub>[asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21)</sub>
@@ -197,9 +205,10 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>asrp.tech</b> (5)</summary>
+<details><summary><b>asrp.tech</b> (6)</summary>
 
 - The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
+- The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested. (caveat) <sub>[asrp-tech.contacts-address-404-2026-12-24](../../docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24)</sub>
 - The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>

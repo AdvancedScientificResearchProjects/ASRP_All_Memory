@@ -1,6 +1,124 @@
 entity: engineering-portfolio
 visibility: public
 facts:
+- id: engineering-portfolio.ai-agent-platform-in-production
+  claim: ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last checked
+    on 20 August 2026.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  source: sources/engineering-portfolio/metadata.yaml:28
+  also:
+  - sources/engineering-portfolio/metadata.yaml:29
+  - sources/engineering-portfolio/metadata.yaml:26
+  as_of: '2026-08-20'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last
+    checked on 20 August 2026.
+  say_ru: Портфолио ASRP ведёт кейс платформы ИИ-агентов с 2025 года и отмечает его как работающий в продакшне; этот статус
+    последний раз проверяли 20 августа 2026 года.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.ai-agent-platform-functions
+  claim: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
+    in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
+    indexed knowledge by client. No independent audit is cited.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:49
+  also:
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:45
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:42
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:47
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:48
+  as_of: '2026-08-20'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
+    in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
+    indexed knowledge by client. No independent audit is cited.
+  say_ru: По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх
+    каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает
+    проиндексированные знания по клиенту. Независимый аудит не указан.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.cloud-telephony-period
+  claim: The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status,
+    on 11 July 2026, is pilot.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:7
+  also:
+  - sources/engineering-portfolio/metadata.yaml:44
+  - sources/engineering-portfolio/metadata.yaml:43
+  as_of: '2026-07-11'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status,
+    on 11 July 2026, is pilot.
+  say_ru: Портфолио указывает для кейса облачной телефонии период с ноября 2025 по июль 2026 года; последний записанный статус,
+    на 11 июля 2026 года, — пилот.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.cloud-telephony-queue-rebuilt
+  claim: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted;
+    it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered
+    one.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:145
+  also:
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:147
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:149
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:143
+  as_of: '2026-07-11'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully
+    reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is
+    not the delivered one.
+  say_ru: В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили;
+    позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.cloud-telephony-voice-self-test
+  claim: The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case
+    reports no quality figures from production traffic.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:202
+  also:
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:242
+  as_of: '2026-07-11'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case
+    reports no quality figures from production traffic.
+  say_ru: В поставку по телефонии вошёл фреймворк самотестирования голосового агента на сценарных сессиях. Показателей качества
+    на промышленном трафике кейс не приводит.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.two-anonymized-cases
   claim: "The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP's own account and have not been independently verified. It is not the 18-project list on asrp.tech (neuron portfolio)."
   status: stated

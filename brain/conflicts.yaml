@@ -11137,3 +11137,69 @@ entries:
       field: source
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L1
       source_pin: 8c9d2df19e2e84f397ba4410f35be7c88e0eb692
+- id: R3-F2001
+  second_key: F2001
+  type: F-F
+  importance: L
+  status: open
+  finding: documented_disagreement
+  deciding_role: Редактор ссылок и атрибуции
+  evidence_needed: Открыть печатный номер «Русская галерея-XXI век» № 6 (48), 2024, или его содержание у издателя и записать
+    страницы статьи.
+  sides:
+  - label: A
+    register_text: Память указывает страницы 67–69 для первой печатной статьи об ASRP.art.
+    snapshot: Память на 2026-12-24.
+    facts:
+    - asrp-art.printed-mention-2024
+  - label: B
+    register_text: Архив прессы по странице издателя указывает страницы 66–69 того же номера; русская и английская карточки
+      описывают одну статью.
+    snapshot: Архив прессы, снимок 1b5ad71. Русская карточка опирается на веб-копию страницы издателя от 2025-03-12, английская — на просмотр страницы в браузере 2026-12-14.
+    sources:
+    - source_kind: crosscheck
+      field: source
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/meta.yaml#L13
+      source_pin: 1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6
+    - source_kind: crosscheck
+      field: source
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12
+      source_pin: 1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6
+- id: R3-F2002
+  second_key: F2002
+  type: F-F
+  importance: M
+  status: open
+  finding: documented_disagreement
+  deciding_role: Редактор ссылок и атрибуции
+  evidence_needed: Решить, что считать независимой публикацией об ASRP, отдельно от упоминания или комментария в чужом тексте,
+    и по проверке происхождения записей архива прессы уточнить формулировку для внешнего ответа.
+  sides:
+  - label: A
+    register_text: Поиск 2026-11-21 не нашёл независимых материалов об ASRP за 2024–2026 годы; все находки написаны людьми
+      ASRP.
+    snapshot: Веб-поиск 2026-11-21.
+    facts:
+    - asrp-media.no-independent-coverage-2026-11-21
+  - label: B
+    register_text: 'Архив прессы хранит тексты чужих изданий за те же годы, где ASRP или её основатель упомянуты: «Известия»
+      2024-09-04, РИА Новости 2025-06-20, колонка на forbes.ru 2026-02-26. Это упоминания и комментарии, а не материалы об
+      ASRP.'
+    snapshot: Архив прессы, снимок 1b5ad71.
+    facts:
+    - asrp-press.izvestia-geomagnetic-comment-2024-09-04
+    - asrp-press.ria-moon-phases-protocols-since-2021
+    - asrp-press.forbes-column-names-asrp-2026-02-26
+    sources:
+    - source_kind: crosscheck
+      field: source
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14
+      source_pin: 1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6
+    - source_kind: crosscheck
+      field: source
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75
+      source_pin: 1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6
+    - source_kind: crosscheck
+      field: source
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml#L13
+      source_pin: 1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6

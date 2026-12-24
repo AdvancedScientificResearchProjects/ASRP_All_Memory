@@ -1,6 +1,48 @@
 entity: science-documents
 visibility: public
 facts:
+- id: science-documents.files-held-per-article-2026-12-22
+  claim: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
+    002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field)
+    as full text in both languages, without the PDF and Figure 2.'
+  status: proven
+  source: sources/science-documents/metadata.yaml:44
+  also:
+  - sources/science-documents/metadata.yaml:82
+  - sources/science-documents/metadata.yaml:83
+  - sources/science-documents/metadata.yaml:144
+  - sources/science-documents/metadata.yaml:43
+  - sources/science-documents/metadata.yaml:115
+  - sources/science-documents/metadata.yaml:116
+  - sources/science-documents/NOTICE:8
+  - sources/science-documents/NOTICE:9
+  as_of: '2026-12-22'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article
+    002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field)
+    as full text in both languages, without the PDF and Figure 2.'
+  say_ru: 'Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002
+    (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое поле)
+    — полный текст на двух языках, без PDF и рисунка 2.'
+  supersedes: null
+  origin: agent:2026-12-24
+- id: science-documents.articles-licence-cc-by-and-figure-exception
+  claim: The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure
+    1 of article 002 (PDF page 16) is under CC BY-SA 4.0.
+  status: proven
+  source: sources/science-documents/metadata.yaml:7
+  also:
+  - sources/science-documents/metadata.yaml:98
+  as_of: '2026-12-22'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure
+    1 of article 002 (PDF page 16) is under CC BY-SA 4.0.
+  say_ru: Три статьи ASRP.science с 22 декабря 2026 года — под CC BY 4.0, исключения перечислены в NOTICE; рисунок 1 статьи
+    002 (с. 16 PDF) — под CC BY-SA 4.0.
+  supersedes: null
+  origin: agent:2026-12-24
 # --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - id: science-documents.k-corpus
   claim: 'Knowledge corner science-documents (standard 1.2, content hub): 3 document records, 730 findings (core 33, raw 697;

@@ -1,6 +1,33 @@
 entity: gms
 visibility: public
 facts:
+- id: gms.concept-flow-only-entry-runs
+  claim: The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter
+    of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is
+    stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere
+    says that all five GMS components are live or in active development, which was not re-checked.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:172
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:200
+  as_of: '2026-06-30'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter
+    of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is
+    stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere
+    says that all five GMS components are live or in active development, which was not re-checked.
+  say_ru: Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года)
+    и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие
+    шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов
+    GMS работают или активно разрабатываются; это не перепроверяли.
+  supersedes: null
+  origin: agent:2026-12-24
 - id: gms.definition
   claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
     economy (inputs: dreams plus biosensors from arcanum12th).'

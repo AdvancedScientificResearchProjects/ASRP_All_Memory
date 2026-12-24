@@ -8,6 +8,8 @@ metadata:
   entity: arcanum12th-education
   visibility: public
 sources:
+  s-7ce7fa74825a954a762affc82bfc139831963440cd55c3a5986ab3c087b8fa4f: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md:51
+  s-f91538d5588aa253e9e44de2eb24079c61811fa42905b824b2750f6e525f9d30: sources/press/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml:5
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1: https://arcanum12th.education/en
   s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d: sources/knowledge/arcanum12th-documents/metadata.yaml:31-34
@@ -76,6 +78,61 @@ sources:
   s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868: ext/ASRP_Courses_Catalog/metadata.yaml:26
   s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6: ext/ASRP_Courses_Catalog/metadata.yaml:27
 statements:
+- id: arcanum12th-education.cto-says-llm-agents-in-platform
+  revision: 0a423cfc4958b7f7c7c66d7c12f7aae6a3bc7e4c7d92a42b0bc04efe899e71de
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments,
+      tests and dialogues. The article gives no launch date, number of students or evaluation.
+    status: stated
+    external: caveat
+    say_en: In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments,
+      tests and dialogues. The article gives no launch date, number of students or evaluation.
+    say_ru: В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th
+      с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет.
+  qualifiers:
+    as_of: '2025-09-01'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-7ce7fa74825a954a762affc82bfc139831963440cd55c3a5986ab3c087b8fa4f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f91538d5588aa253e9e44de2eb24079c61811fa42905b824b2750f6e525f9d30
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP's CTO
+      publisher: habr.com
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-education.catalogue-14-courses
   revision: 483344932c73b5ae5526471db52a9cb76e2f63834bcf94d9a9f6e3112aeb5607
   order:
@@ -1190,4 +1247,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: c7b39141682ef10b2928321df79b8433b0ae84b472f0f3afe78e4530cff99c7f
+checksum: 39ab38e11be185760b7a9e51d06ab0dd0897b029b4e7b5a7b611c6346996517f

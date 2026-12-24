@@ -33,3 +33,19 @@ ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin o
 - **Говорить (RU):** По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
 - **Replaces:** `theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+
+<a id="f-theta-hackathon-berlin.linkedin-post-third-place-wording"></a>
+<a id="theta-hackathon-berlin.linkedin-post-third-place-wording"></a>
+
+### `theta-hackathon-berlin.linkedin-post-third-place-wording`
+
+ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place for GFS.
+
+- **Status:** stated · **source support:** not checked · **as of** 2025-09-14 · checked 2026-12-24 · external: caveat
+- **Author:** ASRP
+- **Publisher:** linkedin.com
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L18
+- **Say (EN):** ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place for GFS.
+- **Говорить (RU):** Пост ASRP в LinkedIn (около 14 сентября 2025) сообщает, что команда представила GFS в Берлине и что 12 сентября объявили обладателя третьего места. В сохранённых цитатах не сказано, кто его занял; независимых подтверждений места для GFS нет.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

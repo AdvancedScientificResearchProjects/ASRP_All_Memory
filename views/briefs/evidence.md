@@ -33,16 +33,16 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 
 | direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|
-| business-ip | 17 | 1 | 0 | 0 | 0 | 0 |
+| business-ip | 20 | 1 | 0 | 0 | 0 | 0 |
 | commerce | 3 | 4 | 0 | 0 | 0 | 0 |
-| consciousness | 5 | 2 | 0 | 0 | 0 | 0 |
-| consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
-| education | 13 | 66 | 0 | 0 | 0 | 0 |
+| consciousness | 7 | 2 | 0 | 0 | 0 | 0 |
+| consciousness-dreams | 44 | 16 | 0 | 0 | 0 | 0 |
+| education | 15 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
-| media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 65 | 87 | 5 | 0 | 5 | 3 |
-| school-media-journal | 18 | 9 | 0 | 0 | 2 | 2 |
-| science | 13 | 18 | 3 | 0 | 0 | 1 |
+| media | 41 | 11 | 0 | 0 | 0 | 0 |
+| rnd | 66 | 87 | 5 | 0 | 5 | 3 |
+| school-media-journal | 27 | 12 | 0 | 0 | 2 | 2 |
+| science | 13 | 20 | 3 | 0 | 0 | 1 |
 
 ## business-ip
 
@@ -60,9 +60,9 @@ No fact documents independent replication.
 1 fact; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (17)
+### claimed (stated) (20)
 
-17 facts; see the neuron pages and the role briefs for the lines.
+20 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
@@ -124,9 +124,9 @@ No fact documents independent replication.
 2 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (5)
+### claimed (stated) (7)
 
-5 facts; see the neuron pages and the role briefs for the lines.
+7 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
@@ -156,9 +156,9 @@ No fact documents independent replication.
 16 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (43)
+### claimed (stated) (44)
 
-43 facts; see the neuron pages and the role briefs for the lines.
+44 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
@@ -188,9 +188,9 @@ No fact documents independent replication.
 66 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (13)
+### claimed (stated) (15)
 
-13 facts; see the neuron pages and the role briefs for the lines.
+15 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
@@ -264,9 +264,9 @@ No fact documents independent replication.
 11 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (38)
+### claimed (stated) (41)
 
-38 facts; see the neuron pages and the role briefs for the lines.
+41 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
@@ -306,9 +306,9 @@ No fact documents independent replication.
 87 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (65)
+### claimed (stated) (66)
 
-65 facts; see the neuron pages and the role briefs for the lines.
+66 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (5)
@@ -397,14 +397,14 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (9)
+### documented (12)
 
-9 facts; see the neuron pages and the role briefs for the lines.
+12 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (18)
+### claimed (stated) (27)
 
-18 facts; see the neuron pages and the role briefs for the lines.
+27 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (2)
@@ -461,9 +461,9 @@ No fact documents independent replication.
 </details>
 
 
-### documented (18)
+### documented (20)
 
-18 facts; see the neuron pages and the role briefs for the lines.
+20 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (13)
@@ -732,7 +732,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 132 facts, not rated.
+Neurons without a direction: 140 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 

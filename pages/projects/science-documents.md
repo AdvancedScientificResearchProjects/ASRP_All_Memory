@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.science documents - journal articles as a knowledge corner**
 
-> Neuron `science-documents` · kind `work` · 11 public facts (0 documented, 11 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/science-documents.yaml`](../../brain/facts/science-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `science-documents` · kind `work` · 13 public facts (2 documented, 11 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/science-documents.yaml`](../../brain/facts/science-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpscience-documents--science-documents)
 

@@ -1,6 +1,24 @@
 entity: arcanum12th-documents
 visibility: public
 facts:
+- id: arcanum12th-documents.public-release-1-0-0-and-licence
+  claim: The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party
+    material is not covered by the licence.
+  status: proven
+  source: sources/knowledge/arcanum12th-documents/CHANGELOG.md:20
+  also:
+  - sources/knowledge/arcanum12th-documents/CHANGELOG.md:24
+  - sources/knowledge/arcanum12th-documents/CHANGELOG.md:27
+  - sources/knowledge/arcanum12th-documents/CHANGELOG.md:28
+  as_of: '2026-12-19'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0;
+    third-party material is not covered by the licence.
+  say_ru: Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы третьих
+    лиц лицензия не распространяется.
+  supersedes: null
+  origin: agent:2026-12-24
 - id: arcanum12th-documents.k-corpus-2026-12-12
   claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618,
     raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources

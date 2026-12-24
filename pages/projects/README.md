@@ -25,22 +25,22 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Neuron | Facts | By status |
 |---|--:|---|
 | Arcanum12th BOT<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education<br>`unknown` | 16 | ■ 16 · □ 0 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education<br>`unknown` | 17 | ■ 16 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP project portfolio<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
-| ASRP research hub<br>`active` | 20 | ■ 4 · □ 16 · ┄ 0 · ✕ 0 |
-| [ASRP.art](asrp-art.md)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP research hub<br>`active` | 23 | ■ 7 · □ 16 · ┄ 0 · ✕ 0 |
+| [ASRP.art](asrp-art.md)<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | [ASRP.drift (PlayOne)](asrp-drift.md)<br>`unknown` | 0 | page only, facts pending |
 | ASRP.exchange / ASRP Market<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.fashion<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| [ASRP.media](asrp-media.md)<br>`unknown` | 44 | ■ 8 · □ 35 · ┄ 1 · ✕ 0 |
+| [ASRP.media](asrp-media.md)<br>`unknown` | 46 | ■ 8 · □ 37 · ┄ 1 · ✕ 0 |
 | [ASRP.science (ASRP's own imprint)](asrp-science-journal.md)<br>`unknown` | 14 | ■ 5 · □ 6 · ┄ 3 · ✕ 0 |
-| asrp.tech<br>`unknown` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
+| asrp.tech<br>`unknown` | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | ASRPshop<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md)<br>`unknown` | 10 | ■ 7 · □ 3 · ┄ 0 · ✕ 0 |
 | Body Food System<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | DAAT Crystal<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | GFS — Global Forecasting System (project)<br>`unknown` | 7 | ■ 4 · □ 2 · ┄ 0 · ✕ 1 |
-| [Global Mental System](gms.md)<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| [Global Mental System](gms.md)<br>`unknown` | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
 | [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>`unknown` | 38 | ■ 15 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study](hyperbolic-blood-plasma.md)<br>`unknown` | 41 | ■ 17 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study](hyperbolic-daat-crystal.md)<br>`planned` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |

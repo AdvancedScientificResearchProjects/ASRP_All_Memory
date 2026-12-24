@@ -554,6 +554,19 @@ Not for outside use (status: stated): The teaching that a species Totem withdraw
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Учение о том, что Тотем вида перед землетрясением выводит своё сознание из животных, оставляя их в состоянии, подобном анабиозу, изложено одинаково в мемуаре о Covid (2020-10) и в лекции о Тотеме (2021-03).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-arcanum12th-documents.public-release-1-0-0-and-licence"></a>
+<a id="arcanum12th-documents.public-release-1-0-0-and-licence"></a>
+
+### `arcanum12th-documents.public-release-1-0-0-and-licence`
+
+The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/CHANGELOG.md#L20
+- **Say (EN):** The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence.
+- **Говорить (RU):** Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы третьих лиц лицензия не распространяется.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
 <a id="f-arcanum12th-documents.reimann-2017-numbers-misstated"></a>
 <a id="arcanum12th-documents.reimann-2017-numbers-misstated"></a>
 

@@ -1,6 +1,29 @@
 entity: asrp-tech
 visibility: public
 facts:
+- id: asrp-tech.contacts-address-404-2026-12-24
+  claim: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
+    again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:63
+  also:
+  - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:50
+  - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:62
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
+    again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
+  say_ru: 'Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря
+    2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.'
+  supersedes: null
+  origin: agent:2026-12-24
+  note: 'Checked on 2026-12-24 for /contacts, /en/contacts and /ru/contacts: 404 each. The rest of the site was not tested
+    here.'
 - id: asrp-tech.public-partner-count
   claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they
     were on the site but missing in the registry).
