@@ -152,7 +152,7 @@ class Amounts(Base):
         self.facts(self.OLD)
         self.git("add", "-A")
         self.git("commit", "-qm", "old")
-        self.old = self.git("rev-parse", "HEAD")
+        self.old, self.to = self.git("rev-parse", "HEAD"), None
         self.facts(self.PUB)
         self.ok = {"id": "a.open", "old_en": f"Sold for {self.OLD}.", "new_en": f"Sold for {self.PUB}."}
 
@@ -161,7 +161,7 @@ class Amounts(Base):
         (self.root / "brain/facts/a.yaml").write_text(yaml.safe_dump({"visibility": "public", "facts": facts}))
 
     def amounts(self, *entries, comment="", start=None):
-        doc = {"from": start or self.old, "entries": list(entries)}
+        doc = {"from": start or self.old, "to": self.to or self.old, "entries": list(entries)}
         (self.root / "brain/changes/2026.12.1.yaml").write_text(yaml.safe_dump(doc, width=60) + comment)
         return [e for e in self.errs() if "amount" in e]
 
@@ -187,6 +187,20 @@ class Amounts(Base):
         with tempfile.TemporaryDirectory() as d:
             self.git("clone", "-q", "--depth", "1", f"file://{self.root}", d + "/c", cwd=d)
             self.assertEqual([e for e in cv.check(Path(d) / "c")[0] if "amount" in e], [])
+
+    def test_released_list_survives_a_later_correction(self):
+        self.git("commit", "-qam", "release 1")
+        self.to = self.git("rev-parse", "HEAD")
+        self.facts("$" + "2.5 million")
+        self.assertEqual(self.amounts(self.ok), [])
+        self.assertTrue(self.amounts({**self.ok, "reason_en": self.OTHER}))
+        self.git("checkout", "-q", "--orphan", "elsewhere")
+        self.git("commit", "-qam", "other history")
+        self.assertTrue(self.amounts(self.ok))
+
+    def test_wrapped_line(self):
+        for n in range(20, 60):
+            self.assertEqual(self.amounts({**self.ok, "reason_en": "x" * n + f" sold for {self.PUB} in all"}), [], n)
 
     def test_scale_is_part_of_the_amount(self):
         self.assertTrue(self.amounts({**self.ok, "reason_en": self.PUB.replace("million", "billion")}))

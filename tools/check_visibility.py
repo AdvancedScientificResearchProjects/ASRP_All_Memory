@@ -236,13 +236,16 @@ def _amounts(text):
 
 
 def _facts_at(root, commit):
-    """Facts of an earlier commit, or None when this clone does not have it. A shallow clone (CI) asks origin for that one commit."""
+    """Facts of an earlier commit of this branch, or None. A shallow clone (CI) asks origin for that one commit and cannot see the ancestry."""
     git = lambda *a: subprocess.run(["git", *a], cwd=root, capture_output=True, text=True)
     if not re.fullmatch(r"[0-9a-f]{40}", str(commit)):
         return None
+    shallow = git("rev-parse", "--is-shallow-repository").stdout.strip() == "true"
     if git("cat-file", "-e", commit + "^{commit}").returncode:
-        if git("rev-parse", "--is-shallow-repository").stdout.strip() != "true" or git("fetch", "-q", "--depth", "1", "origin", commit).returncode:
+        if not shallow or git("fetch", "-q", "--depth", "1", "origin", commit).returncode:
             return None
+    if not shallow and git("merge-base", "--is-ancestor", commit, "HEAD").returncode:
+        return None
     out = []
     for name in git("ls-tree", "--name-only", commit, "brain/facts/").stdout.split("\n"):
         if name.endswith(".yaml"):
@@ -252,7 +255,8 @@ def _facts_at(root, commit):
 
 class Amounts:
     """Amounts already published with a fact that has amount_public: `ids` {fact id: amounts}. A list of changes, the pages made from it
-    and release files may repeat them. The list itself allows nothing: an old amount has to stand in the fact at the commit `from`."""
+    and release files may repeat them. The list itself allows nothing: an amount that
+    is not in the fact now has to stand in it at the commit `from` or `to` of the list (a later release may have changed it again)."""
 
     def __init__(self, root):
         self.root, self.ids, self.errors = Path(root), {}, []
@@ -265,15 +269,17 @@ class Amounts:
                 entries = [(e.get("id"), set().union(*map(_amounts, _all_strings(e)))) for e in doc["entries"]]
             except Exception:  # not a list of changes: nothing is allowed, and file_strings reports what cannot be read
                 continue
-            if any(i in now and found - self.ids[i] for i, found in entries):
-                old = _facts_at(self.root, doc.get("from"))
-                if old is None:
-                    self.errors.append(f"V4 {f.relative_to(self.root).as_posix()}: the commit `from` is not in this clone, old amounts cannot be checked")
-                self.add([x for x in old or [] if x.get("id") in now])
+            for end in ("from", "to"):
+                if any(i in now and found - self.ids[i] for i, found in entries):
+                    old = _facts_at(self.root, doc.get(end))
+                    if old is None:
+                        self.errors.append(f"V4 {f.relative_to(self.root).as_posix()}: commit `{end}` is not in the history of this clone, its amounts cannot be checked")
+                    self.add([x for x in old or [] if x.get("id") in now])
             for i, found in entries:
                 self.errors += [f"V4 {f.relative_to(self.root).as_posix()}: amount {mask(a)} is not published with the fact of this entry"
                                 for a in sorted(found - self.ids.get(i, set()))]
         self.all = set().union(*self.ids.values())
+        self.all |= {SCALE.sub("", a).strip() for a in self.all if SCALE.search(a)}  # a wrapped line may end before the scale
 
     def add(self, facts):
         for x in facts:
