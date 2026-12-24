@@ -365,16 +365,16 @@ Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 
 
 ### `hyperbolic-saccharomyces.medium-split-recomputed`
 
-Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are counts on images; they do not establish an effect.
 
 - **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
-- **Say (EN):** Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
-- **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21`
+- **Say (EN):** Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are counts on images; they do not establish an effect.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет). Это счёт по снимкам; эффект он не устанавливает.
+- **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.morphometry-area"></a>
