@@ -15,7 +15,7 @@ Not for outside use (status: stated): The article attributes PAT/AVF terms to th
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
 - **Say (EN):** Not for outside use (status: stated): The article attributes PAT/AVF terms to the DoD; the quoted DoD text only contains UAP.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья приписывает термины ПАТ/АВФ Минобороны США; в приведённой цитате только НВЯ.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ The author uses 'progressive aerospace transport' (PAT, ПАТ) for craft of unk
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
 - **Say (EN):** He uses PAT for craft of unknown origin and ancient vimanas.
 - **Говорить (RU):** Он использует ПАТ для аппаратов неизвестного происхождения и древних вимана.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ The author argues that the change of official names is important because searchi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
 - **Say (EN):** He says new terms matter for finding current information.
 - **Говорить (RU):** Он считает смену терминов важной для поиска актуальной информации.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): He treats such craft as ancient artifacts.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
 - **Say (EN):** Not for outside use (status: stated): He treats such craft as ancient artifacts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он считает такие аппараты древними артефактами.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

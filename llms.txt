@@ -275,12 +275,12 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-ecosystem-map.model-web-properties-140-7k | 2026-12-01 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.one-account-claim | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.patron-figure | 2026-11-20 | 2026-12-21 | — | unverifiable |
-| asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status | 2026-12-12 | 2026-12-21 | 2027-06-19 | current |
+| asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status | 2026-12-24 | 2026-12-24 | 2027-06-22 | current |
 | asrp-ecosystem-map.six-clusters | 2026-11-20 | 2026-11-21 | — | unverifiable |
 | asrp-ecosystem-map.stated-chocolate-60-bars | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| asrp-ecosystem-map.stated-product-revenue-38240 | 2026-12-21 | 2026-12-21 | — | unverifiable |
+| asrp-ecosystem-map.stated-product-revenue-38240 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | asrp-ecosystem-map.studies-seven-stated | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| asrp-ecosystem-map.uk-reinstatement-claim | 2026-11-20 | 2026-12-24 | — | unverifiable |
+| asrp-ecosystem-map.uk-reinstatement-claim | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | asrp-llc-florida.crossref-prefix | 2026-11-19 | 2026-11-20 | — | unverifiable |
 | asrp-media-2023-lucid-wave.algorithm-explainer | 2023-09-15 | 2026-11-21 | — | unverifiable |
 | asrp-media-2023-lucid-wave.aristotle-partly-wrong | 2023-09-17 | 2026-11-21 | — | unverifiable |
@@ -467,7 +467,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-tech.site-gfs-two-descriptions | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | asrp-tech.site-journal-called-peer-reviewed | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | asrp-trademark-kz-94456.logo-mark | 2024-09-30 | 2026-11-20 | — | unverifiable |
-| asrp-uk-entity.mf15-uk | 2026-07-14 | 2026-12-24 | — | unverifiable |
+| asrp-uk-entity.mf15-uk | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | asrp.ror-id | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | asrp.ror-location-review | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | asrp.team-cbe-cofounder | 2026-12-21 | 2026-12-21 | — | unverifiable |
@@ -583,7 +583,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | gms.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | gms.k-3-whitepaper-mechanism | 2026-12-07 | 2026-12-21 | — | unverifiable |
 | grivtsova-method.definition | 2026-11-19 | 2026-12-20 | — | unverifiable |
-| hyperbolic-agricultural.c21-claim | 2026-11-19 | 2026-12-24 | — | unverifiable |
+| hyperbolic-agricultural.c21-claim | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | hyperbolic-agricultural.c21-no-results | 2026-11-19 | 2026-11-20 | 2027-05-19 | current |
 | hyperbolic-agricultural.c21-pilot | 2026-11-19 | 2026-11-20 | — | unverifiable |
 | hyperbolic-agricultural.exp29-design | 2026-06-29 | 2026-11-20 | — | unverifiable |
@@ -931,7 +931,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-forecasting-banchenko-technology.submit-accept-publish-2024 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |
 | pub-forecasting-banchenko-technology.venue-status-2026-11-20 | 2026-11-20 | 2026-11-21 | 2027-05-20 | current |
 | pub-gms-gfs-whitepaper.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |
-| pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
+| pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
 | pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
 | pub-gms-gfs-whitepaper.published-2025-01 | 2025-01 | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.submit-accept-2024-12 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |
@@ -1135,9 +1135,9 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | research-hub.k-pr-self-published | 2026-12-07 | 2026-12-21 | — | unverifiable |
 | research-hub.k-sources | 2026-12-07 | 2026-12-21 | — | unverifiable |
 | research-hub.k-thesis | 2026-12-07 | 2026-12-07 | — | unverifiable |
-| research-hub.kc-blind-llm-panels-near-chance-on-field-images | 2026-12-07 | 2026-12-07 | — | unverifiable |
+| research-hub.kc-blind-llm-panels-near-chance-on-field-images | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | research-hub.kc-blind-llm-pick-above-chance-not-evidence-without-randomised-cues | 2026-12-07 | 2026-12-07 | — | unverifiable |
-| research-hub.kc-blinded-llm-scoring-position-and-orientation-confound | 2026-12-07 | 2026-12-07 | — | unverifiable |
+| research-hub.kc-blinded-llm-scoring-position-and-orientation-confound | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive | 2026-12-07 | 2026-12-07 | — | unverifiable |
 | research-hub.kc-percipient-sessions-lack-blinding-and-baseline | 2026-12-07 | 2026-12-07 | — | unverifiable |
 | research-hub.kc-preregistration-did-not-fix-analysis-before-data | 2026-12-07 | 2026-12-07 | — | unverifiable |

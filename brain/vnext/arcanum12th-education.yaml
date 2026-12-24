@@ -15,7 +15,7 @@ sources:
   s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba: sources/knowledge/arcanum12th-documents/documents/README.md:19-22
   s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b: sources/knowledge/arcanum12th-documents/documents/README.md:46-113
   s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:52-56
-  s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:151-153
+  s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:152-154
   s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:72-73
   s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7: sources/knowledge/arcanum12th-documents/topics/README.md:7
   s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514: sources/knowledge/arcanum12th-documents/topics/README.md:11
@@ -208,7 +208,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.hub-article-counts-disagree
-  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  revision: b299d53162aff7dc53b1863971e2094f5192e21007fb62b440ebd590a5e710b8
   order:
   - id
   - claim
@@ -273,7 +273,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+    - source_id: s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2
       relation: cited
       support: unknown
       availability: unknown
@@ -1190,4 +1190,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: c7b39141682ef10b2928321df79b8433b0ae84b472f0f3afe78e4530cff99c7f
+checksum: 9f2bcd40613faff5a2a939b594ad633b9a79530eae0963b9a70d3c10c37cb7a5

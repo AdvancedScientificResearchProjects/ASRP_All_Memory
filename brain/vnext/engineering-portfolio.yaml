@@ -10,15 +10,15 @@ metadata:
 sources:
   s-8243c992c43d43f2fef6f3cdc71c8d389558976573d9bb542c81c87259ccfdd9: sources/engineering-portfolio/README.md:7
   s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348: sources/engineering-portfolio/README.md:9
-  s-464ed4763252c24a589eefe42c9be1680189947c65c9494cc4aa8d82317ddf30: sources/engineering-portfolio/projects/ai-agent-platform/README.md:61-63
-  s-277feaf5c38100305fb63fc7658e374b7fb542210d6a46d5b19c4ee30d01e6ad: sources/engineering-portfolio/projects/ai-agent-platform/README.md:9
-  s-79ca10b54b867c530e4a3dc515d805fa6cc09908c04615e8baf137f025554851: sources/engineering-portfolio/projects/ai-agent-platform/README.md:16
-  s-126f82f95a152e1c26403d5ce0df3a20c843f6255790db630de1d9f59692c944: sources/engineering-portfolio/README.md:22
-  s-25ab3dfd48a4996341e4b3730c6b92393f26e263421d623f9a8a50c2712822ad: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:26
-  s-db19b36a676fe4d4ef9242d8eade36538d46940a13618ef08801ef31969fa17d: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:9
-  s-1277276641690eefd728552458c19119b127ea6b4e09890b5af2f333b17dbb0d: sources/engineering-portfolio/README.md:23
-  s-b949f50bd46a9aff15327a06669edeeaefbdda603f56af562f4dc061e34ac386: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
-  s-e404518aec3b1f8b94464cdef2353bf7b25f3a358a2c0fc827b1ffa8d4b60d32: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:213
+  s-277d0e378bc54409aba19a48e3818ede7a5e55302e04bae556d29c197e2d596f: sources/engineering-portfolio/projects/ai-agent-platform/README.md:95-97
+  s-176179bc28443dab8f9c58304f1a38a882f4ee048767d7ffc4273b3b8ba72236: sources/engineering-portfolio/projects/ai-agent-platform/README.md:24
+  s-ba734f8b3cc8edcd01bd021a505fd2bd203d235180d39287aaf3c310c85602dc: sources/engineering-portfolio/projects/ai-agent-platform/README.md:31
+  s-09169f32d45be5f1b4e8dd508defddad2963217c852e6f22bc4f595eeca3d093: sources/engineering-portfolio/README.md:40
+  s-4737fa9367c83553c6464c0dde4254bffe9fa3a71140499ed38e864e3cfa757a: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:41
+  s-754612d8b63e7149939a9d42048f93cea5a1e05075064c249c921e8c4d2bca9a: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:24
+  s-f1021e256e54fea23769a5dff280dafb0655025f757f987e6237629a89779562: sources/engineering-portfolio/README.md:41
+  s-9a88fe1109238a6e843a866fd0a7e5b08b5fb94245317a3fc2f3a13efb4f073a: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:243
+  s-225ffc53b351eef896e8fcf6a0643c6e6647880c48d0fc088b06ce348cddc9c0: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:247
 statements:
 - id: engineering-portfolio.two-anonymized-cases
   revision: 88347c5400a853827d2a8df993610f0d23d3f9df75cb37ce8b4d61b8b38f406f
@@ -76,7 +76,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: knowledge corner `portfolio`, standard 1.2; the corner was not imported
 - id: engineering-portfolio.ai-agent-platform-scope
-  revision: 9572fc21b2e7e24991ba5e766e4aa1647a878adaf89d300ae455307c51a762d2
+  revision: 3c29b7de5819fa7504a4ef5a0342664afd214a1b2496f2f02b4865a448773bd0
   order:
   - id
   - claim
@@ -109,26 +109,26 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-464ed4763252c24a589eefe42c9be1680189947c65c9494cc4aa8d82317ddf30
+      source_id: s-277d0e378bc54409aba19a48e3818ede7a5e55302e04bae556d29c197e2d596f
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-277feaf5c38100305fb63fc7658e374b7fb542210d6a46d5b19c4ee30d01e6ad
+    - source_id: s-176179bc28443dab8f9c58304f1a38a882f4ee048767d7ffc4273b3b8ba72236
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-79ca10b54b867c530e4a3dc515d805fa6cc09908c04615e8baf137f025554851
+    - source_id: s-ba734f8b3cc8edcd01bd021a505fd2bd203d235180d39287aaf3c310c85602dc
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-126f82f95a152e1c26403d5ce0df3a20c843f6255790db630de1d9f59692c944
+    - source_id: s-09169f32d45be5f1b4e8dd508defddad2963217c852e6f22bc4f595eeca3d093
       relation: cited
       support: unknown
       availability: unknown
@@ -144,7 +144,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.cloud-telephony-scope
-  revision: 95f7cb093fe4b235351502542c17eb9375b87d311a371d6b58315d2939574a52
+  revision: 3d5cda0ade51e168955ae5e13ecd00fa3e8f1179488df79e95d085476dd13808
   order:
   - id
   - claim
@@ -178,20 +178,20 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-25ab3dfd48a4996341e4b3730c6b92393f26e263421d623f9a8a50c2712822ad
+      source_id: s-4737fa9367c83553c6464c0dde4254bffe9fa3a71140499ed38e864e3cfa757a
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-db19b36a676fe4d4ef9242d8eade36538d46940a13618ef08801ef31969fa17d
+    - source_id: s-754612d8b63e7149939a9d42048f93cea5a1e05075064c249c921e8c4d2bca9a
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-1277276641690eefd728552458c19119b127ea6b4e09890b5af2f333b17dbb0d
+    - source_id: s-f1021e256e54fea23769a5dff280dafb0655025f757f987e6237629a89779562
       relation: cited
       support: unknown
       availability: unknown
@@ -207,7 +207,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.cloud-telephony-limits
-  revision: f1b2eaaeb591417c7c60fb585d264b33e904db29ef9db112f017eac4e2882654
+  revision: 8d760bd541fd5693283244f2faad648dcb0d476d42b1f97ca2d284c1a72b4558
   order:
   - id
   - claim
@@ -241,14 +241,14 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-b949f50bd46a9aff15327a06669edeeaefbdda603f56af562f4dc061e34ac386
+      source_id: s-9a88fe1109238a6e843a866fd0a7e5b08b5fb94245317a3fc2f3a13efb4f073a
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-e404518aec3b1f8b94464cdef2353bf7b25f3a358a2c0fc827b1ffa8d4b60d32
+    - source_id: s-225ffc53b351eef896e8fcf6a0643c6e6647880c48d0fc088b06ce348cddc9c0
       relation: cited
       support: unknown
       availability: unknown
@@ -263,4 +263,4 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
-checksum: e2476bced6b550743df14cd81767b4e6f0a78d624f9c9f32de924988c64ccbc4
+checksum: c8894fd4c3259d8b94db0ef950c1d4b347b9acce2dc5df94ee532bfabf3e5acf

@@ -11,10 +11,11 @@ Around these facts: [story page](../../pages/projects/hyperbolic-agricultural.md
 
 Original claim refuted. Correction — There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60-L76
 - **Say (EN):** Original claim refuted. Correction — There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
+- **Replaces:** `hyperbolic-agricultural.c21-claim@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.c21-no-results"></a>

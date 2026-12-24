@@ -15,7 +15,7 @@ Not for outside use (status: stated): A January 2022 item reports that a RAS lab
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L9-L13
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L9-L13
 - **Say (EN):** Not for outside use (status: stated): A January 2022 item reports that a RAS laboratory head and Banchenko "agreed" on a joint experiment funded by Banchenko; this is the item's statement only, the outcome is not documented and the original URL is only a probable match.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Заметка января 2022 года сообщает, что руководитель лаборатории РАН и Банченко «договорились» о совместном эксперименте на средства Банченко; это только утверждение заметки, результат не задокументирован, исходный URL - лишь вероятное совпадение.
 - **Replaces:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2026-11-21`
@@ -29,7 +29,7 @@ Not for outside use (status: stated): A January 2022 item reports that a RAS lab
 AiF Samara article "The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming", 2022-02-22, co-bylined by Denis Banchenko; the archive holds metadata only (no full text) and marks it live on 2026-07-10; the note says it references the RAS institute and NeuroIDSS.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L11
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L11
 - **Say (EN):** AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko.
 - **Говорить (RU):** В феврале 2022 года «АиФ-Самара» опубликовала статью об исследованиях осознанных снов, соавтор — Денис Банченко.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

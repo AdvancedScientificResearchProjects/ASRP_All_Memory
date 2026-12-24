@@ -12,7 +12,7 @@ Around these facts: cited on: [Global Forecasting System study](../../pages/proj
 The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while the ecosystem map lists DAAT Crystal as its own product component.
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ECOSYSTEM.md#L115
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115
 - **Say (EN):** On the site DAAT Crystal appears only as a study.
 - **Говорить (RU):** На сайте DAAT Crystal представлен только исследованием.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -28,7 +28,7 @@ ASRP.dance is described by the ecosystem map as a research-project stage with no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L108
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L108
 - **Say (EN):** ASRP.dance is a concept with no published study.
 - **Говорить (RU):** ASRP.dance — концепция без опубликованного исследования.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -44,7 +44,7 @@ ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grow
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ECOSYSTEM.md#L114
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L114
 - **Say (EN):** ASRP.fashion is a product idea; no prototype is documented.
 - **Говорить (RU):** ASRP.fashion — продуктовая идея; прототип не задокументирован.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

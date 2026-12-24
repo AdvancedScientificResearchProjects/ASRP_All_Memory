@@ -15,27 +15,27 @@ sources:
   s-c0516a1a38f7f3d748e2eec3b4a92a50c20d86f4756d15d4e13761aa53b7a87f: sources/knowledge/media-documents/knowledge/claims.yaml:66
   s-06a59ac30bd9338cf4b3d3b467f3adbc1dbcbe4f52b58c0f455fe51c4937541d: sources/knowledge/media-documents/knowledge/claims.yaml:98
   s-6437cdfdc4941630cdfa6bebbf339485eb662da85889e9d9fd97f9a0c4f86739: sources/knowledge/media-documents/knowledge/claims.yaml:157
-  s-b5156555e6f268db52b72080b59574679a2293744271d4882727abb0e1bd0f3d: sources/knowledge/media-documents/knowledge/claims.yaml:385
-  s-acafdf791daedbcfbc249a4ed9efe61c6c5af69d04329adf032f8af756ca25a5: sources/knowledge/media-documents/knowledge/claims.yaml:418
-  s-115f3811ab7f05fb407582a94ad7f77e58f6050a17192727cc9bcf5b7e16c5de: sources/knowledge/media-documents/knowledge/claims.yaml:450
-  s-6ea390e7d5c10924924d4ec338a18bdb33a84ff64dd38a00e763b70bd01f4696: sources/knowledge/media-documents/knowledge/claims.yaml:512
-  s-57c79470550a30667cac8653221460093276069a54aad8e9d4e72a2675f7b511: sources/knowledge/media-documents/knowledge/claims.yaml:572
-  s-4270ff3ce30f2b3e53a4d375bd5d0d296c78a2ced657f833fd2cda926b8d24f4: sources/knowledge/media-documents/knowledge/claims.yaml:613
-  s-f7711e4864b3567f9f8a08a40b1259b19080a9fd8ff4bda99c6df6bf7ab85c41: sources/knowledge/media-documents/knowledge/claims.yaml:679
-  s-a6a7ff0d78ee29a4e0ed5badc6a98918d147ac85e15d5c60e13eabd60710d25f: sources/knowledge/media-documents/knowledge/claims.yaml:722
-  s-7d8bb553ed199b12b71cb12f28aad0bc4709d0df6f4c89aa9db268e06c2dd3b8: sources/knowledge/media-documents/knowledge/claims.yaml:759
-  s-014edd5c1e055b378a32e0665e4847a607277c9dfdd26e561c1d60ab4fcf9042: sources/knowledge/media-documents/knowledge/claims.yaml:966
-  s-6b06cf87ce5ba80d6ab9cac57830d59deb616609d9499ca567bc965927e20380: sources/knowledge/media-documents/knowledge/claims.yaml:1011
-  s-975eabc836f7c21c26543f60ddeaa5758373c502b2115501dc89558a97a3f126: sources/knowledge/media-documents/knowledge/claims.yaml:1042
-  s-279be545db4fa2084d0a65e6685acc5271dbd21894ad937f31a517df74d52f8e: sources/knowledge/media-documents/knowledge/claims.yaml:1339
-  s-aa65f7c6ebe56b2c4c2192264972939ae3e5cf4e3b26c0b78d04548c2db7b06c: sources/knowledge/media-documents/knowledge/claims.yaml:1426
-  s-4a636146349f9e9abd0805d7ce87eacaf369e6c346127c15b9e456c886ab8e2f: sources/knowledge/media-documents/knowledge/claims.yaml:1464
-  s-7f149c688c2888831124d878c90946ab2a31ecf32dd3a3b4df06191247e02948: sources/knowledge/media-documents/knowledge/claims.yaml:1507
-  s-b39da73c591edeb8c0f5203be5212feaada0044afd312f9a33b1feddfe7ad031: sources/knowledge/media-documents/knowledge/claims.yaml:1535
-  s-73919f0ea9ef4bcc2fba7614dfcc3ad2a1632ceec2ad220313c3e8ea2b3caf47: sources/knowledge/media-documents/knowledge/claims.yaml:1715
-  s-c017439fefbcb52e45f90a33b3d3d8b7bea20abd46a971d9ab06e0e4985b8d46: sources/knowledge/media-documents/knowledge/claims.yaml:1750
-  s-3d557e4f29fc5a077a6bf4e7fc564ac394c5ed5beed79e735123c6a96b9e059e: sources/knowledge/media-documents/knowledge/claims.yaml:1781
-  s-22954e412d1726e8244c32ea39d2148cb962d55294417ecad1e523a99f1e6177: sources/knowledge/media-documents/knowledge/claims.yaml:1861
+  s-fdfaad6932410bd18f9a246d9cc4ee917ffc46c85ce77205490e3d5d0db00079: sources/knowledge/media-documents/knowledge/claims.yaml:381
+  s-9210c34dbf3a2be4e7f850458402846d614ad7787980872f414540d9e66e254e: sources/knowledge/media-documents/knowledge/claims.yaml:414
+  s-ad868e338d4413315b8dc023aafe0d4586b8c0478ac7d3a21c8cd55c8cbb327f: sources/knowledge/media-documents/knowledge/claims.yaml:446
+  s-f1bb0f8941bfe07810340e0b2cd48fb87c933a425b2a9910aebb7b9032a71f10: sources/knowledge/media-documents/knowledge/claims.yaml:508
+  s-1d432ac48fbf5cf9dafb84e0abcd8567c6b2ea68a85fe97967c9e605f83a04ff: sources/knowledge/media-documents/knowledge/claims.yaml:562
+  s-5f9333801718468027775fd89055de24b66bc8d3e2fd9c53728c68d589e4cc3e: sources/knowledge/media-documents/knowledge/claims.yaml:599
+  s-18297ce89403389056c702cd8521b254aad7325b9887b51ee2ca1b2860565e3d: sources/knowledge/media-documents/knowledge/claims.yaml:665
+  s-e2a781b69e6445691295964d7301f3597754e76c15b0008584bbc81d6a7c298d: sources/knowledge/media-documents/knowledge/claims.yaml:704
+  s-29c1a28662be6586624eaf6fff7e33486b3c1723566e2d4c3f48a9812ebccd54: sources/knowledge/media-documents/knowledge/claims.yaml:735
+  s-5dccabab298c7692eecc738ca323ab36a8994d18b245e682255cb5cb9fce0662: sources/knowledge/media-documents/knowledge/claims.yaml:924
+  s-db098463958ca1aeb7f3733b2e4668cef6d7b05483ed78426db7b88793cbd6f3: sources/knowledge/media-documents/knowledge/claims.yaml:965
+  s-0e77a293f61a29dd45f90a1382dc53836c10995c0fa5e8fb9b86198625be42a0: sources/knowledge/media-documents/knowledge/claims.yaml:994
+  s-c8a17a6df8b4718889cfea12f48562d96e7b92f46950c0313ab9706e38fad981: sources/knowledge/media-documents/knowledge/claims.yaml:1279
+  s-220b4d4425a2e5fc4ead8a521a1a6fbf4e6a1a0efb678ce4e476f2ff6634bff0: sources/knowledge/media-documents/knowledge/claims.yaml:1365
+  s-27b685f8a249de6c5c3f7db8cc88425696816e8c558585589b67ad16edb944d0: sources/knowledge/media-documents/knowledge/claims.yaml:1403
+  s-ac78c11399b96a6125c3ae6d3dffb102b471584729951058f5782a6afc00fa76: sources/knowledge/media-documents/knowledge/claims.yaml:1446
+  s-08c994161b5d9047101b8cc6eb417c2673fd80e56c99ea517b7f82066a6ffc2c: sources/knowledge/media-documents/knowledge/claims.yaml:1474
+  s-fbaa73680846c2950b27a50f7030ead3613267351d6e50ab2543f51bc261ed52: sources/knowledge/media-documents/knowledge/claims.yaml:1654
+  s-da6df3a741a0addb38d2c1d212ab4c79e32972dd4478ffe3152504a8fa6aa310: sources/knowledge/media-documents/knowledge/claims.yaml:1689
+  s-2390813499366acaf8ed216e2a6d01f2b196af269270d77c4e35fe18240b37af: sources/knowledge/media-documents/knowledge/claims.yaml:1720
+  s-b67827ad0ac650b8d5c67f27bb5d2200b76e70a9fc01ef08c59abb2dfef20454: sources/knowledge/media-documents/knowledge/claims.yaml:1800
 statements:
 - id: media-documents.k-corpus-2026-12-12
   revision: 3d242a4300871f0f70b5df544bdf983fcb350b08138560e1a4fa634714b13d39
@@ -679,7 +679,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies
-  revision: 65005fbd83bcfb27ab2e196a6b4d6590299adff7590fc2dd82dec3c0dc5343bd
+  revision: f1620803050bb57bccf394b4bf8267e8dff41e59604c330648152003f8a1cf20
   order:
   - id
   - claim
@@ -713,7 +713,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-b5156555e6f268db52b72080b59574679a2293744271d4882727abb0e1bd0f3d
+      source_id: s-fdfaad6932410bd18f9a246d9cc4ee917ffc46c85ce77205490e3d5d0db00079
       relation: cited
       support: unknown
       availability: unknown
@@ -730,7 +730,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-clinical-use-nightmares-and-ptsd
-  revision: 25bcfaf04777763c574f232b34a1ca51f0a7e7a5fec1168b2b581981e4822798
+  revision: 58885204f51d4ebc08874f60e428d9378ccb76680eb37bf757436942cb4ad6e7
   order:
   - id
   - claim
@@ -766,7 +766,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-acafdf791daedbcfbc249a4ed9efe61c6c5af69d04329adf032f8af756ca25a5
+      source_id: s-9210c34dbf3a2be4e7f850458402846d614ad7787980872f414540d9e66e254e
       relation: cited
       support: unknown
       availability: unknown
@@ -783,7 +783,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-lucid-rehearsal-improves-skills
-  revision: 43331f6d06763c97039ca33d332504641308cc3f2fc465fdd436d3dd7bbd5994
+  revision: 5d1410f81f49bac6ba869beb32bf8713ee00ad731b7bc36c28032e543273e8cd
   order:
   - id
   - claim
@@ -819,7 +819,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-115f3811ab7f05fb407582a94ad7f77e58f6050a17192727cc9bcf5b7e16c5de
+      source_id: s-ad868e338d4413315b8dc023aafe0d4586b8c0478ac7d3a21c8cd55c8cbb327f
       relation: cited
       support: unknown
       availability: unknown
@@ -836,7 +836,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-banchenko-algorithm-presented-as-working-method
-  revision: feb4858f7d442cab27552aad463120e17f83641723189f99c157e0451aec4a95
+  revision: 4c5433c4b2fd46076ecfb1e2bfe240bb7d233d578304ad799c98a7865295efb6
   order:
   - id
   - claim
@@ -878,10 +878,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-6ea390e7d5c10924924d4ec338a18bdb33a84ff64dd38a00e763b70bd01f4696
+      source_id: s-f1bb0f8941bfe07810340e0b2cd48fb87c933a425b2a9910aebb7b9032a71f10
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -895,7 +895,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-algorithm-articles-stronger-than-study
-  revision: c4f14705c0139c960202c368be4b1ab826f0b92167398757aefac0d57010b939
+  revision: d3ef248080e38bcb8081d946cf37f03d0206e3b53f883bac1d6907bfc20cb6a3
   order:
   - id
   - claim
@@ -933,7 +933,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-57c79470550a30667cac8653221460093276069a54aad8e9d4e72a2675f7b511
+      source_id: s-1d432ac48fbf5cf9dafb84e0abcd8567c6b2ea68a85fe97967c9e605f83a04ff
       relation: cited
       support: unknown
       availability: unknown
@@ -950,7 +950,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-algorithm-content-drifts-across-documents
-  revision: d18c7716ef0a21635ec3bbb3ae02d0b3f6df0864d3a15c1706e1977c6e7eebbd
+  revision: 7276a3936ae422596e692f9fc5360ba5481bc2b1d25cdee35d0b5bba6b1743e2
   order:
   - id
   - claim
@@ -992,7 +992,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-4270ff3ce30f2b3e53a4d375bd5d0d296c78a2ced657f833fd2cda926b8d24f4
+      source_id: s-5f9333801718468027775fd89055de24b66bc8d3e2fd9c53728c68d589e4cc3e
       relation: cited
       support: unknown
       availability: unknown
@@ -1009,7 +1009,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-arcanum12th-presented-as-research-product
-  revision: 64d89e0c46e3a845e59e93b687024c5b9d903c4706e861bad06dbe24e2ef5853
+  revision: a01fa05b1d9da7eb9da5c889f2db051119ee43239b5e39b55551d6c40c4796ad
   order:
   - id
   - claim
@@ -1048,7 +1048,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-f7711e4864b3567f9f8a08a40b1259b19080a9fd8ff4bda99c6df6bf7ab85c41
+      source_id: s-18297ce89403389056c702cd8521b254aad7325b9887b51ee2ca1b2860565e3d
       relation: cited
       support: unknown
       availability: unknown
@@ -1065,7 +1065,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-dream-sync-retold-as-aim-not-result
-  revision: aedaa54d96519b68917ebe43a240b60a2ee7d9df20ef70236f0c108f3637219a
+  revision: fb00570697ca100637de14a007f1c2fe162b24aae692f73bab8da32d5e4cf190
   order:
   - id
   - claim
@@ -1101,7 +1101,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a6a7ff0d78ee29a4e0ed5badc6a98918d147ac85e15d5c60e13eabd60710d25f
+      source_id: s-e2a781b69e6445691295964d7301f3597754e76c15b0008584bbc81d6a7c298d
       relation: cited
       support: unknown
       availability: unknown
@@ -1118,7 +1118,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-sync-brain-rhythms-stronger-than-pilot
-  revision: 7e001eebb2ce07845e0a681cec9d26b9a906fbcfb7f92d9c593f2aacb19ae916
+  revision: 25b3803ce7c4e7cb54aa54723cdd8a0883de7d3fd650c6b1b0a7cec9a9534d41
   order:
   - id
   - claim
@@ -1154,7 +1154,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7d8bb553ed199b12b71cb12f28aad0bc4709d0df6f4c89aa9db268e06c2dd3b8
+      source_id: s-29c1a28662be6586624eaf6fff7e33486b3c1723566e2d4c3f48a9812ebccd54
       relation: cited
       support: unknown
       availability: unknown
@@ -1171,7 +1171,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-predictive-dreams-recur-without-accuracy
-  revision: 8b96f0e3323418081f6da5d365cffa660d33b21ff2cd2b28047ebdf45c7e0278
+  revision: 3c93fac9e5b64bb1cfcb0715de8161abf58d109c6a094cd7772cfd769be13c8f
   order:
   - id
   - claim
@@ -1210,10 +1210,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-014edd5c1e055b378a32e0665e4847a607277c9dfdd26e561c1d60ab4fcf9042
+      source_id: s-5dccabab298c7692eecc738ca323ab36a8994d18b245e682255cb5cb9fce0662
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1227,7 +1227,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-gfs-gms-dataflow-asserted
-  revision: f0b1d3918277e452866754e9d216e69426dd2e444983792cb9d8061cf04166b4
+  revision: 91ddc825b82ea1213e04fb37d84d662be2f8d155b35d66cd3965a95a38b0238b
   order:
   - id
   - claim
@@ -1263,10 +1263,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-6b06cf87ce5ba80d6ab9cac57830d59deb616609d9499ca567bc965927e20380
+      source_id: s-db098463958ca1aeb7f3733b2e4668cef6d7b05483ed78426db7b88793cbd6f3
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1280,7 +1280,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-grivtsova-method-retold-without-limits
-  revision: 8589930aa6576687a8f92a6636c0d0a04f41ce20206f512d5a87477a13b05606
+  revision: 25619308ff62caad0ec2806481ca938b5161e40031e8ee8085eebb00eeaa6740
   order:
   - id
   - claim
@@ -1322,7 +1322,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-975eabc836f7c21c26543f60ddeaa5758373c502b2115501dc89558a97a3f126
+      source_id: s-0e77a293f61a29dd45f90a1382dc53836c10995c0fa5e8fb9b86198625be42a0
       relation: cited
       support: unknown
       availability: unknown
@@ -1339,7 +1339,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-lazar-element-115-shared-frame
-  revision: 08cca10c9229b0e02bcebc3a868b9ae0a94f477e107859b93b43a375d04e8f0c
+  revision: 8d26166b67c41e34128cd78bd3fe550cf118400f0f0ccff453ed696c7ac67e90
   order:
   - id
   - claim
@@ -1381,10 +1381,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-279be545db4fa2084d0a65e6685acc5271dbd21894ad937f31a517df74d52f8e
+      source_id: s-c8a17a6df8b4718889cfea12f48562d96e7b92f46950c0313ab9706e38fad981
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1398,7 +1398,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-shared-dreams-reported-but-not-accepted
-  revision: 160af1eb8e08b3160a0641804e71a4afba80f40f8bebb45a44630fcc17cb5265
+  revision: afc51450806f28a780311d410aa9743962c70e54f3ff0865894866acac4382cb
   order:
   - id
   - claim
@@ -1437,7 +1437,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-aa65f7c6ebe56b2c4c2192264972939ae3e5cf4e3b26c0b78d04548c2db7b06c
+      source_id: s-220b4d4425a2e5fc4ead8a521a1a6fbf4e6a1a0efb678ce4e476f2ff6634bff0
       relation: cited
       support: unknown
       availability: unknown
@@ -1454,7 +1454,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-what-a-dream-is-differs
-  revision: f46b39852b0d49d75d841bee66765af3cd4b39291655fa7edac5706761d2b93c
+  revision: c3217d067f4150edeb014324a1ef5efa6ecffc336d41d1fda9f334450a94168e
   order:
   - id
   - claim
@@ -1492,7 +1492,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-4a636146349f9e9abd0805d7ce87eacaf369e6c346127c15b9e456c886ab8e2f
+      source_id: s-27b685f8a249de6c5c3f7db8cc88425696816e8c558585589b67ad16edb944d0
       relation: cited
       support: unknown
       availability: unknown
@@ -1509,7 +1509,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-castaneda-as-vocabulary
-  revision: 595571b8d76e1372c786b6a484bfab2b466355e0072afdd5093ee8a47e464f9b
+  revision: 242618b530ef30359fe2ccf070fd2de62817da2a20e9283419aca75e36e41019
   order:
   - id
   - claim
@@ -1545,7 +1545,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7f149c688c2888831124d878c90946ab2a31ecf32dd3a3b4df06191247e02948
+      source_id: s-ac78c11399b96a6125c3ae6d3dffb102b471584729951058f5782a6afc00fa76
       relation: cited
       support: unknown
       availability: unknown
@@ -1562,7 +1562,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-guests-decline-the-questions-premises
-  revision: b38da0c598f37eb4088dfe2988c74630ad49481f249d9a86c83e8510316f13d7
+  revision: 4f66256a5684fa43d021d8c4e126076f29a04c3803bae288e0562b9f9f85f360
   order:
   - id
   - claim
@@ -1601,10 +1601,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-b39da73c591edeb8c0f5203be5212feaada0044afd312f9a33b1feddfe7ad031
+      source_id: s-08c994161b5d9047101b8cc6eb417c2673fd80e56c99ea517b7f82066a6ffc2c
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1618,7 +1618,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-explainer-cluster-cites-itself
-  revision: 4434c71e60bba8d1791479fd994265dc64deffef9a4501107d2207d8a0e6e2f4
+  revision: eabab1a29dca2bb5af94fe5d7d1d4ce29e7e090cc282b41e876f6b3c86c82dc4
   order:
   - id
   - claim
@@ -1656,7 +1656,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-73919f0ea9ef4bcc2fba7614dfcc3ad2a1632ceec2ad220313c3e8ea2b3caf47
+      source_id: s-fbaa73680846c2950b27a50f7030ead3613267351d6e50ab2543f51bc261ed52
       relation: cited
       support: unknown
       availability: unknown
@@ -1673,7 +1673,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-history-pieces-name-figures-not-passages
-  revision: 11435d2b6434a865f6ac8d30dfa2340f25eea9d9f5439e7180417d4d81bb9e5c
+  revision: cc052e0b031b9a8510215bf4414d50f6a6202d754a34401929c1a219d88f50cd
   order:
   - id
   - claim
@@ -1709,7 +1709,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-c017439fefbcb52e45f90a33b3d3d8b7bea20abd46a971d9ab06e0e4985b8d46
+      source_id: s-da6df3a741a0addb38d2c1d212ab4c79e32972dd4478ffe3152504a8fa6aa310
       relation: cited
       support: unknown
       availability: unknown
@@ -1726,7 +1726,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-texts-contradict-themselves
-  revision: ca8702093c950ea9eb55d59bba02e18fab38f004bb7311e80e5f33223d4ab1b7
+  revision: 531c03e5748a6807cf06cb062afeabd69238f3ebd7546c064756c7b87657f568
   order:
   - id
   - claim
@@ -1768,7 +1768,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-3d557e4f29fc5a077a6bf4e7fc564ac394c5ed5beed79e735123c6a96b9e059e
+      source_id: s-2390813499366acaf8ed216e2a6d01f2b196af269270d77c4e35fe18240b37af
       relation: cited
       support: unknown
       availability: unknown
@@ -1785,7 +1785,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-health-claims-without-evidence
-  revision: 34c29c87926c6fdcbfc6ef9f2ccbff4e077bbabac87747446d5c93ae17dfe89f
+  revision: 25a30063bc46703227e5a82b8814b809508d3a914edbdba8e9fd32ef018d965f
   order:
   - id
   - claim
@@ -1824,7 +1824,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-22954e412d1726e8244c32ea39d2148cb962d55294417ecad1e523a99f1e6177
+      source_id: s-b67827ad0ac650b8d5c67f27bb5d2200b76e70a9fc01ef08c59abb2dfef20454
       relation: cited
       support: unknown
       availability: unknown
@@ -1840,4 +1840,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-checksum: 644541ba1add75e10caaf0a3f2fc9f2b4793f48fe53fb080ea64eb95f485f7be
+checksum: ed282874e44e16c6162eb112230b37dd72723ae9ae8b1145b690ff70080d7e94

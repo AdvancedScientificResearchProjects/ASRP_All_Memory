@@ -25,16 +25,17 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 3
 
 ### `pub-gms-gfs-whitepaper.marketing-date-oct-2024`
 
-Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
+Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475
-- **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024). В хронологии маркетингового хаба октябрь 2024 теперь указан только для препринта; ни Research Hub, ни запись DOI эту дату препринта не подтверждают.
+- **Replaces:** `pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-21`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
 <a id="pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>

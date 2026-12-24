@@ -18,13 +18,13 @@ sources:
   s-1f456e00c466547ff56a4fb9f0d3f29533c53816207a358ab63ec5e6efec6c32: sources/research-hub/knowledge/findings.yaml:955-14571
   s-ce016151a96bed70dde84560585afe0e91dcbe501c571ede5658cd09e52dfc27: sources/research-hub/knowledge/argument.yaml:71
   s-0c7036d6ea5c6297b9659be742405f1f3363e70a485f94876d00b141358d9745: sources/research-hub/knowledge/claims.yaml:6
-  s-028f28d52cfba710d4d3da9e32621b26c355889e44d57162480f8cafc078b088: sources/research-hub/knowledge/claims.yaml:35
-  s-21cb65bc8975de3b72556bb501c867b1f90ea8e4ab7de3845eb21b6b08e7a569: sources/research-hub/knowledge/claims.yaml:70
-  s-413e41b31c21846caf7399319f4111eb184e6d7890865a83bd6be5dab41ed667: sources/research-hub/knowledge/claims.yaml:90
-  s-7307a2d0404906598a30d002e1d7f63758f074e18beb74a5caee4d315dbda3c9: sources/research-hub/knowledge/claims.yaml:114
-  s-b3a7d860420833cd7fc2758dcc99f55cf07e1ec24d438f4fd5ac14a14b5cc7f6: sources/research-hub/knowledge/claims.yaml:143
-  s-71132ec98190e6f5efd0ce4a5137c39d0cf21083c88587c048cbe2cf2a8b3723: sources/research-hub/knowledge/claims.yaml:164
-  s-2af6cbeebd367d6e56283bfc799e4ec0306701e1b2fa7a9c0b3ba96afffcd256: sources/research-hub/knowledge/claims.yaml:190
+  s-1941c675a09d5bef20a1274c5800814e1a8d25cd3767d27d1a74a89cfa266bc4: sources/research-hub/knowledge/claims.yaml:37
+  s-027a1f82a05295997d814668240898c099118d9e36c751669102bda64badb5b1: sources/research-hub/knowledge/claims.yaml:80
+  s-5dc2a9b226f9db25d86b716c7f4b537f47a7ed0e57d9ef3ab1f270eaa64cf5f2: sources/research-hub/knowledge/claims.yaml:103
+  s-45c50cb0d3a1cfa5dba1202d70e154591801dc0c801ed61a7877dab373fb31e8: sources/research-hub/knowledge/claims.yaml:132
+  s-e4cc812fe090cb32013b2f35ea2cf843486b5998c598a9eb41645c834d1ccf0d: sources/research-hub/knowledge/claims.yaml:168
+  s-770b644af86e3d5b8913f59fd2136223a226a95b9de9f89bdd09a4c225038911: sources/research-hub/knowledge/claims.yaml:193
+  s-e60cb771250cac89cebf0ad1f7d11b2998014aa5fe1ea44d929829d2cf252cc6: sources/research-hub/knowledge/claims.yaml:224
   s-4937b00ac55cb1bb19b490c6f3300286e751493e694a8a83028611e57afe961a: sources/research-hub/metadata.yaml:192-483
   s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf: sources/research-hub/metadata.yaml:96-191
   s-89e4e1ab6926752d2b25f28614b2696f744ca6d0ed9b619cf1f158a3e0326e0a: sources/research-hub/metadata.yaml:192
@@ -532,7 +532,7 @@ statements:
     note: Hub claim registry c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues (ADR-0007 D3); members are
       findings in the study corners, by global id.
 - id: research-hub.kc-blind-llm-panels-near-chance-on-field-images
-  revision: 76bb9d2b6fd0ad980468b2c79b4cdff918017d936dcc829ba42f61574ed7c1e9
+  revision: 1d81fe4d9cc67b499c04bd2bf153f38b974eb9c7e0772eea20808d44c0e47c01
   order:
   - id
   - claim
@@ -552,22 +552,22 @@ statements:
       above-chance results are single runs or single frames.
     status: stated
     external: 'no'
-    say_en: 'Cross-study claim (contested, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
+    say_en: 'Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
       control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural,
-      hyperbolic-blood-plasma; undermine: hyperbolic-saccharomyces.'
-    say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Слепые панели LLM, различающие изображения под
-      гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны
-      или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; подрывают: hyperbolic-saccharomyces.'
+      hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.'
+    say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Слепые панели LLM, различающие изображения
+      под гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны
+      или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.'
   qualifiers:
-    as_of: '2026-12-07'
-    checked: '2026-12-07'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: hub-claim:c-blind-llm-panels-near-chance-on-field-images
-    supersedes: null
+    supersedes: research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-028f28d52cfba710d4d3da9e32621b26c355889e44d57162480f8cafc078b088
+      source_id: s-1941c675a09d5bef20a1274c5800814e1a8d25cd3767d27d1a74a89cfa266bc4
       relation: cited
       support: unknown
       availability: unknown
@@ -581,10 +581,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
-      corners, by global id.
+    note: 'Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
+      corners, by global id. New version 2026-12-24: the hub re-read the yeast finding as a narrower scope (density scoring,
+      a different task), not a contradiction.'
 - id: research-hub.kc-unblinded-llm-image-analysis-label-primed
-  revision: 5e2af5a7fd5cbca72be0d0f46ab5b403284003a0cecb52b4d650f6c5c4ad130f
+  revision: d9f2d8b63f18c4b196e40d13a491f978c0b325d18151470a2ecd4aa16aa1737b
   order:
   - id
   - claim
@@ -619,7 +620,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-21cb65bc8975de3b72556bb501c867b1f90ea8e4ab7de3845eb21b6b08e7a569
+      source_id: s-027a1f82a05295997d814668240898c099118d9e36c751669102bda64badb5b1
       relation: cited
       support: unknown
       availability: unknown
@@ -636,7 +637,7 @@ statements:
     note: Hub claim registry c-unblinded-llm-image-analysis-label-primed (ADR-0007 D3); members are findings in the study
       corners, by global id.
 - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data
-  revision: 0c7fb95cb66e0f3fe732e04b08e36b7b669b63c3c259ce40ed5d6fb6ac725ee6
+  revision: 961bc651be18b0f8c74b8256137e20fedea99360cf7af647811b0f4b92d4cf45
   order:
   - id
   - claim
@@ -674,7 +675,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-413e41b31c21846caf7399319f4111eb184e6d7890865a83bd6be5dab41ed667
+      source_id: s-5dc2a9b226f9db25d86b716c7f4b537f47a7ed0e57d9ef3ab1f270eaa64cf5f2
       relation: cited
       support: unknown
       availability: unknown
@@ -691,7 +692,7 @@ statements:
     note: Hub claim registry c-preregistration-did-not-fix-analysis-before-data (ADR-0007 D3); members are findings in the
       study corners, by global id.
 - id: research-hub.kc-smartphone-photo-capture-not-standardised
-  revision: 4d6eec77b3b626b11c3b0ebc2b210cbffbf03e176e9ef79f3e4aa13541622c2b
+  revision: 50fa272e35040c1ffd26699d54715efb4e77355b43d965b2a7d3c65a60aa69c4
   order:
   - id
   - claim
@@ -727,7 +728,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7307a2d0404906598a30d002e1d7f63758f074e18beb74a5caee4d315dbda3c9
+      source_id: s-45c50cb0d3a1cfa5dba1202d70e154591801dc0c801ed61a7877dab373fb31e8
       relation: cited
       support: unknown
       availability: unknown
@@ -744,7 +745,7 @@ statements:
     note: Hub claim registry c-smartphone-photo-capture-not-standardised (ADR-0007 D3); members are findings in the study
       corners, by global id.
 - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline
-  revision: 68f8d09b4d56f4db7d9c40d4eb143335481bbc9cabbe6bb324635a670e29642e
+  revision: 8ef3a2d146274338c3e26f6cda1dcdaefa03814ae26d85374f79592d501383c6
   order:
   - id
   - claim
@@ -779,7 +780,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-b3a7d860420833cd7fc2758dcc99f55cf07e1ec24d438f4fd5ac14a14b5cc7f6
+      source_id: s-e4cc812fe090cb32013b2f35ea2cf843486b5998c598a9eb41645c834d1ccf0d
       relation: cited
       support: unknown
       availability: unknown
@@ -796,7 +797,7 @@ statements:
     note: Hub claim registry c-percipient-sessions-lack-blinding-and-baseline (ADR-0007 D3); members are findings in the study
       corners, by global id.
 - id: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
-  revision: bab6679c7ff97bdeeacedb00749ef97d677cebeaa8a7574263e57a2df3198971
+  revision: 47b236d1bcdef19980d31d11bfa9a9925ee729270b834389fbebb6c552ef7889
   order:
   - id
   - claim
@@ -831,7 +832,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-71132ec98190e6f5efd0ce4a5137c39d0cf21083c88587c048cbe2cf2a8b3723
+      source_id: s-770b644af86e3d5b8913f59fd2136223a226a95b9de9f89bdd09a4c225038911
       relation: cited
       support: unknown
       availability: unknown
@@ -848,7 +849,7 @@ statements:
     note: Hub claim registry c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive (ADR-0007 D3); members are findings
       in the study corners, by global id.
 - id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
-  revision: ada90cbc2046d21f1c32860cfbd62056a12b3d4658a85e53b1eb6b203c93b29b
+  revision: b0b99f606b0764d1d4f5b6953452939bd33c283b9abf09344dbd9045e88fd555
   order:
   - id
   - claim
@@ -868,24 +869,24 @@ statements:
     status: stated
     external: 'no'
     say_en: 'Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control
-      images show a field effect. — agree: hyperbolic-agricultural, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural,
-      hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+      images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma,
+      hyperbolic-saccharomyces.'
     say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Выше-случайные вердикты слепой vision-LLM по снимкам
-      обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural, hyperbolic-saccharomyces;
-      подрывают: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+      обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural; подрывают: hyperbolic-agricultural,
+      hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
   qualifiers:
-    as_of: '2026-12-07'
-    checked: '2026-12-07'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
-    supersedes: null
+    supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-2af6cbeebd367d6e56283bfc799e4ec0306701e1b2fa7a9c0b3ba96afffcd256
+      source_id: s-e60cb771250cac89cebf0ad1f7d11b2998014aa5fe1ea44d929829d2cf252cc6
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -896,8 +897,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings in
-      the study corners, by global id.
+    note: 'Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings
+      in the study corners, by global id. New version 2026-12-24: the hub no longer lists a yeast finding in support of this
+      claim.'
 - id: research-hub.registry-14-studies
   revision: 0463c90c0a8ed7b42f578bffb6f775f0ba6b0422778c711782c566d3e4abf3e0
   order:
@@ -1082,4 +1084,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
-checksum: 4fb023afe85a0c784484e728245d69e06c221e85e45db1a544bc714db39d8b5f
+checksum: d7081fe928b1255812da5e624ad692f1e9c65ad0f7df536df1effa84688ad4a7

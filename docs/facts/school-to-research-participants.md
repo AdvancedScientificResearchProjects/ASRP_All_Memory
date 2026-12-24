@@ -12,7 +12,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 Not for outside use (status: open): Do not claim the school collects participants' biodata or that it feeds forecasts.
 
 - **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ECOSYSTEM.md#L164
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L164
 - **Say (EN):** Not for outside use (status: open): Do not claim the school collects participants' biodata or that it feeds forecasts.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не утверждать, что школа собирает биоданные учеников и питает прогнозы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -28,7 +28,7 @@ Not for outside use (status: stated): Statement of the funnel design; the code i
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md#L112
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L112
 - **Say (EN):** Not for outside use (status: stated): Statement of the funnel design; the code ingests free-text dreams only.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Описание воронки; код принимает только текст снов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

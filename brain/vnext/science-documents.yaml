@@ -15,10 +15,10 @@ sources:
   s-96e7f09c7f105d0da65957f5beef30b6045e0bbfb244c7138de66cd86a2df093: sources/science-documents/knowledge/claims.yaml:36
   s-64e5370a142057ac88b44d979334d87b948fd154b9a2ff688f3b3de8d51b93a1: sources/science-documents/knowledge/claims.yaml:81
   s-aecd1c9659c90676703be6407889c8a26f8ef5f8e363ae6165b557e810d0b3ab: sources/science-documents/knowledge/claims.yaml:146
-  s-7feb145786312a2ec0796505e1a1bc4db302a7e78344d08f2c1d7db6a2e05216: sources/science-documents/knowledge/claims.yaml:204
-  s-a52e2751f0453d23c7c5ceb011958d2c1f28ac42a30724410d52db764cdda16c: sources/science-documents/knowledge/claims.yaml:256
-  s-76e8d8a74e9fc6f40bb644cf087e39c173a85ce1c660c683f3be5555d2dee10d: sources/science-documents/knowledge/claims.yaml:310
-  s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7: sources/science-documents/knowledge/claims.yaml:369
+  s-265ccd8f5d663cc89a47742ff8d9bec521ea4b805b509ecd7d037e7d84d935fa: sources/science-documents/knowledge/claims.yaml:205
+  s-e5585e70b242b51ea8258b8634b4c1ac3a7a3c58ed4943960287a6337f962db2: sources/science-documents/knowledge/claims.yaml:259
+  s-d67c731ee6e3f957e83ffc619e84bbe56114f925ed1132f1c1c91fafcc5160a8: sources/science-documents/knowledge/claims.yaml:313
+  s-b9cca4ad922f07ad8507bf253e65c8c7f752dd4f622776b294c3db2022484564: sources/science-documents/knowledge/claims.yaml:372
 statements:
 - id: science-documents.k-corpus
   revision: a1c3f73a2acb9afb1acab4a3c3bb9d348d934174df84e9b7a64a50fa6c68af95
@@ -405,7 +405,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-plasma-ch19-result-and-its-limits
-  revision: 0a65df40fbb01159911df2ad2a0366c13171cc808a7503fd1ca4683296e29e0e
+  revision: 27d8d2b9d21ea25ff559a200b3cda7672842056d5d8697264b1e6c2cea36607e
   order:
   - id
   - claim
@@ -446,7 +446,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7feb145786312a2ec0796505e1a1bc4db302a7e78344d08f2c1d7db6a2e05216
+      source_id: s-265ccd8f5d663cc89a47742ff8d9bec521ea4b805b509ecd7d037e7d84d935fa
       relation: cited
       support: unknown
       availability: unknown
@@ -464,7 +464,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-reincarnation-leans-on-asrp-field-programme
-  revision: 72ac87fcbd6328141273dcfb1b7f8115f21c8a71213e7d088dd98bf1cbd72bb9
+  revision: d7928f855c9aa42cee91d4e01b27edb714b28df306ee9b3f898771019cc24798
   order:
   - id
   - claim
@@ -508,7 +508,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a52e2751f0453d23c7c5ceb011958d2c1f28ac42a30724410d52db764cdda16c
+      source_id: s-e5585e70b242b51ea8258b8634b4c1ac3a7a3c58ed4943960287a6337f962db2
       relation: cited
       support: unknown
       availability: unknown
@@ -526,7 +526,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-reference-lists-wider-than-their-use
-  revision: 5d57ac3abc1175151e3ac3658bb55e6f920f69690799894b5daba4e31672e97d
+  revision: 5c35c237c575c31c9fa9728f1df2a3c1051c9bce18708ecb815a7edd8727aa90
   order:
   - id
   - claim
@@ -566,7 +566,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-76e8d8a74e9fc6f40bb644cf087e39c173a85ce1c660c683f3be5555d2dee10d
+      source_id: s-d67c731ee6e3f957e83ffc619e84bbe56114f925ed1132f1c1c91fafcc5160a8
       relation: cited
       support: unknown
       availability: unknown
@@ -584,7 +584,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-documented-and-speculative-layers-kept-apart
-  revision: e20ea2dc609bbba058778cde0f50da6f7f9bc90774cfadedda2b5e9f0e01e082
+  revision: c5dce53d833986aff6cb02159523c121e1bee612e44f8bc47ce5575890325b05
   order:
   - id
   - claim
@@ -629,7 +629,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7
+      source_id: s-b9cca4ad922f07ad8507bf253e65c8c7f752dd4f622776b294c3db2022484564
       relation: cited
       support: unknown
       availability: unknown
@@ -646,4 +646,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: 4639b5f35ab648524933d3621a3677cc1aaa3d479eda7da5b514e5394d8a2f61
+checksum: c0d9eaadb990cd09335f733615e65afa1987ccba3052f8d452837b25145cb870

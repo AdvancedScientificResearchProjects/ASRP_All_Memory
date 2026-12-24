@@ -12,7 +12,7 @@ Around these facts: [definition](../../pages/definitions.md#era-2020-2022-school
 Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135
 - **Say (EN):** Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье 2020 года основатель школы пишет от своего имени, что его артефакт Даат содержит частоты двух нумерованных каналов (17 и 15).
 - **Replaces:** `era-2020-school.channels-17-15-daat-artifact@2026-11-20`
@@ -26,7 +26,7 @@ Not for outside use (status: documented): A 2020 article by the school's founder
 Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161
 - **Say (EN):** Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Курсы 2020 года - короткие курсы выходного дня; в статье цены указаны в тройских унциях золота с эквивалентом в фунтах стерлингов.
 - **Replaces:** `era-2020-school.course-format-and-price@2026-11-20`
@@ -40,7 +40,7 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the media archive metadata.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
 - **Say (EN):** The earliest school-era article in the archive is dated October 2020.
 - **Говорить (RU):** Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -56,7 +56,7 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133
 - **Say (EN):** Not for outside use (status: stated): The earliest use of the name DAAT found in the memory's sources is a 2020 school-era auction post; no document ties that artifact to the later crystal study.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Самое раннее найденное в источниках памяти употребление названия DAAT - аукцион 2020 года в материалах школы; документов о связи этого артефакта с более поздним кристаллом нет.
 - **Replaces:** `era-2020-school.daat-artifact-auction-2020@2026-11-20`
@@ -70,7 +70,7 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-08-08 (announced as a past event in later articles).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-08-08 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139
 - **Say (EN):** Banchenko ran his first dreaming course in summer 2020.
 - **Говорить (RU):** Банченко провёл первый курс по сновидениям летом 2020 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -83,7 +83,7 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles (for example "first publication of this material was on Medium on 14 November 2020"); the hub publish dates of that layer share an identical time of day, a sign of bulk import, so day-level dates are only approximate.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
 - **Say (EN):** The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site.
 - **Говорить (RU):** Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -96,7 +96,7 @@ The 2020 lessons state that they were first published on Medium or in the author
 The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml, line 5).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L5
 - **Say (EN):** Press mentions of ASRP and its founders span 2021 to mid-2024.
 - **Говорить (RU):** Упоминания в прессе охватывают период с 2021 до середины 2024 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -109,7 +109,7 @@ The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (
 Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
 - **Say (EN):** Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -122,7 +122,7 @@ Not for outside use (status: documented): The numbered-channel idea is older tha
 The same four ideas run from the 2020 school texts to the 2025-2026 research texts: a made object meant to have a "registrable" effect on a person (2020 artifact definition; 2026 DAAT study); a crystal grown in a device (2020 "DAAT Ver. 2.0 grown in the magic machine"; 2026 "crystals grown under conditions that generate complex morphology"); numbered channels (2020 system channels as arcana; later channel numbering in field experiments); the body's centres (2020 chakras "like computer ports"; 2025 chakras as neuro-endocrine nodes). The tone changes from assertion in 2020 to hypothesis with stated limits in 2025-2026.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-11 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
 - **Say (EN):** ASRP's crystal study did not appear from nowhere: its ideas were taught as doctrine in 2020 and rewritten as testable hypotheses in 2025-2026.
 - **Говорить (RU):** Исследование кристаллов ASRP возникло не на пустом месте: его идеи преподавались как доктрина в 2020 году и были переписаны как проверяемые гипотезы в 2025-2026 годах.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

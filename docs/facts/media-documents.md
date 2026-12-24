@@ -15,7 +15,7 @@ Not for outside use (status: stated): Document records of media-documents hold 6
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка записей документов: pending 20, pass 10, none 1.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): Document records of media-documents hold 6
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка записей документов: pending 20, pass 10, none 1.
 - **Replaces:** `media-documents.k-bridges@2026-12-09`
@@ -48,7 +48,7 @@ Not for outside use (status: stated): media-documents checks the repository's ow
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): media-documents checks the repository's own statements against outside sources in 76 findings: partly 50, consistent 18, unconfirmed 5, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): media-documents сверяет собственные утверждения репозитория с внешними источниками в 76 выводах: partly 50, consistent 18, unconfirmed 5, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -64,7 +64,7 @@ Not for outside use (status: stated): media-documents checks the repository's ow
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): media-documents checks the repository's own statements against outside sources in 76 findings: unconfirmed 55, consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): media-documents сверяет собственные утверждения репозитория с внешними источниками в 76 выводах: unconfirmed 55, consistent 18, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -80,7 +80,7 @@ Not for outside use (status: stated): Hub claim registry of media-documents: 46 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Hub claim registry of media-documents: 46 claims; 29 passed the semantic check by a second agent, 17 failed and stay open; memory holds 24 passing claims as facts and routes 5 to the owner (commerce, money, IP, legal, people).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба media-documents: утверждений 46; смысловую проверку вторым агентом прошли 29, не прошли 17 (остаются open); в памяти фактами — 24, владельцу — 5 (коммерция, деньги, ИС, юридическое, люди).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -96,7 +96,7 @@ Not for outside use (status: stated): Knowledge corner media-documents (standard
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/manifest.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё 1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано 94, вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -112,7 +112,7 @@ Not for outside use (status: stated): Knowledge corner media-documents (standard
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/manifest.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё 1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано 70, вероятно 32, не опознано 133; до слияния дублей 237), записей прогонов 30.
 - **Replaces:** `media-documents.k-corpus@2026-12-09`
@@ -129,7 +129,7 @@ Not for outside use (status: stated): Findings of media-documents by evidence le
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174, E1 65, по основе own-text 154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -145,7 +145,7 @@ Not for outside use (status: stated): Findings of media-documents by evidence le
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174, E1 65, по основе own-text 154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
 - **Replaces:** `media-documents.k-evidence@2026-12-09`
@@ -162,7 +162,7 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L98
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L98
 - **Say (EN):** Not for outside use (status: stated): The corpus holds two stances on who can reach lucid dreams: the ASRP practice texts say the Banchenko algorithm needs no inclination or prior training and that induction has become accessible to the masses, while the researchers interviewed (Dorokhov, Fan and Tan, Erlacher) say induction is hard, skilled dreamers are rare and no method guarantees it; inside ASRP's own voice Banshenko also says an ordinary person without training cannot hold the needed state. This is a difference of stance, not a contradiction of quoted statements.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В корпусе две позиции о том, кому доступны осознанные сны: практические тексты ASRP говорят, что алгоритм Банченко не требует склонности и подготовки, а индукция стала массово доступной; опрошенные исследователи (Дорохов, Фань и Тань, Эрлахер) говорят, что индукция трудна, опытные сновидцы редки и ни один метод её не гарантирует; и в собственном голосе ASRP Банщенко говорит, что обычный человек без подготовки нужного состояния не удержит. Это различие позиций, а не противоречие цитат.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -174,11 +174,11 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 
 Not for outside use (status: stated): Where the articles go beyond the study: they say the algorithm works without any inclination or training, is 'the leading method' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid dreams in the laboratory.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L572
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L562
 - **Say (EN):** Not for outside use (status: stated): Where the articles go beyond the study: they say the algorithm works without any inclination or training, is 'the leading method' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid dreams in the laboratory.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Где статьи сильнее исследования: они говорят, что алгоритм работает без склонности и подготовки, что он «ведущий метод» и полезен для здоровья, тогда как отчёт, записанный хабом исследований, потерял 11 из 18 добровольцев и судил об успехе по самоотчёту, а опрошенные учёные, связанные с ASRP, говорят, что в лаборатории осознанные сны пока не вызвали.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -190,11 +190,11 @@ Not for outside use (status: stated): Where the articles go beyond the study: th
 
 Not for outside use (status: stated): What the Banchenko algorithm is drifts across documents and dates: in September 2023 it is seven practices (diet, day mode, breathing, movement, hand and visual exercises, diary, ten unreal actions) and the study in which an AI dream model was trained; in December 2024 one interview says it includes Grivtsova's stress method and was developed and researched for twenty years, and another calls it the leading method of lucid-dream research. The algorithm article itself names neither Grivtsova nor an AI model.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L613
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L599
 - **Say (EN):** Not for outside use (status: stated): What the Banchenko algorithm is drifts across documents and dates: in September 2023 it is seven practices (diet, day mode, breathing, movement, hand and visual exercises, diary, ten unreal actions) and the study in which an AI dream model was trained; in December 2024 one interview says it includes Grivtsova's stress method and was developed and researched for twenty years, and another calls it the leading method of lucid-dream research. The algorithm article itself names neither Grivtsova nor an AI model.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Что такое алгоритм Банченко, меняется по документам и датам: в сентябре 2023 это семь практик (диета, режим, дыхание, движение, упражнения для рук и зрения, дневник, десять нереальных действий) и исследование, в котором обучили ИИ-модель снов; в декабре 2024 одно интервью говорит, что он включает метод Гривцовой против стресса и разрабатывался и исследовался двадцать лет, другое называет его ведущим методом исследований осознанных снов. Сама статья об алгоритме не называет ни Гривцову, ни ИИ-модель.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -206,11 +206,11 @@ Not for outside use (status: stated): What the Banchenko algorithm is drifts acr
 
 Not for outside use (status: stated): Two documents present ASRP's AI dream book and Telegram bot (Arcanum12th) as built on research (the Banchenko study, the 'Kapustin model') that finds common symbols and matches between users' dreams; no accuracy, user data or evaluation is given, one feature is admitted not to exist yet, and the research hub records that the matching model's code, data and hold-out check are unpublished.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L679
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L665
 - **Say (EN):** Not for outside use (status: stated): Two documents present ASRP's AI dream book and Telegram bot (Arcanum12th) as built on research (the Banchenko study, the 'Kapustin model') that finds common symbols and matches between users' dreams; no accuracy, user data or evaluation is given, one feature is admitted not to exist yet, and the research hub records that the matching model's code, data and hold-out check are unpublished.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два документа представляют ИИ-сонник и Telegram-бот ASRP (Arcanum12th) как построенные на исследованиях (исследование Банченко, «модель Капустина»), находящие общие символы и совпадения снов пользователей; точности, данных пользователей или оценки нет, одна функция признана ещё не существующей, а хаб исследований фиксирует, что код, данные и отложенная проверка модели сопоставления не опубликованы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -222,11 +222,11 @@ Not for outside use (status: stated): Two documents present ASRP's AI dream book
 
 Not for outside use (status: stated): Six documents name the Banchenko algorithm and present it as a working lucid-dream method (the leading method, increases duration and depth, benefits health, basis of the bot and the AI model, includes Grivtsova's method), and a seventh retells two months of practice under Banchenko's research; none gives a participant count, a rate or a measure. The research hub records the report behind it as 18 volunteers, 11 dropouts and success judged by self-report, so these articles retell the programme's claim, not a shown result.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L512
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L508
 - **Say (EN):** Not for outside use (status: stated): Six documents name the Banchenko algorithm and present it as a working lucid-dream method (the leading method, increases duration and depth, benefits health, basis of the bot and the AI model, includes Grivtsova's method), and a seventh retells two months of practice under Banchenko's research; none gives a participant count, a rate or a measure. The research hub records the report behind it as 18 volunteers, 11 dropouts and success judged by self-report, so these articles retell the programme's claim, not a shown result.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шесть документов называют алгоритм Банченко и подают его как работающий метод осознанных снов (ведущий метод, увеличивает длительность и глубину, полезен для здоровья, основа бота и ИИ-модели, включает метод Гривцовой), седьмой пересказывает два месяца практик в исследовании Банченко; ни один не даёт числа участников, доли успеха или меры. Хаб исследований фиксирует отчёт за ним: 18 добровольцев, 11 выбыли, успех по самоотчёту, — так что статьи пересказывают утверждение программы, а не показанный результат.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -238,11 +238,11 @@ Not for outside use (status: stated): Six documents name the Banchenko algorithm
 
 Not for outside use (status: stated): Two explainers say that brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm lucid dreams as a genuine, wake-like state, and every such statement rests on 'studies show' with no study, author or year named.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L385
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L381
 - **Say (EN):** Not for outside use (status: stated): Two explainers say that brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm lucid dreams as a genuine, wake-like state, and every such statement rests on 'studies show' with no study, author or year named.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два объясняющих материала говорят, что исследования мозга (фМРТ, fNIRS, ЭКоГ, ЭЭГ) подтверждают осознанные сны как подлинное, подобное бодрствованию состояние, и каждое такое утверждение опирается на «исследования показывают» без названия работы, автора или года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -254,11 +254,11 @@ Not for outside use (status: stated): Two explainers say that brain-imaging stud
 
 Not for outside use (status: stated): Carlos Castaneda's books supply the vocabulary of two lucid-dreaming interviews: the course participant explains her experience as a shift of the assemblage point and names his Emissary, and the interviewer of Nelin names Castaneda's 'double position' as a dream-control technique; neither treats the books as evidence, they serve as a frame.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1507
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1446
 - **Say (EN):** Not for outside use (status: stated): Carlos Castaneda's books supply the vocabulary of two lucid-dreaming interviews: the course participant explains her experience as a shift of the assemblage point and names his Emissary, and the interviewer of Nelin names Castaneda's 'double position' as a dream-control technique; neither treats the books as evidence, they serve as a frame.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Книги Карлоса Кастанеды дают словарь двум интервью об осознанных снах: участница курса объясняет свой опыт сдвигом точки сборки и называет его Эмиссара, а интервьюер Нелина называет «двойную позицию» Кастанеды техникой управления снами; ни один не считает книги доказательством — они служат рамкой.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -270,11 +270,11 @@ Not for outside use (status: stated): Carlos Castaneda's books supply the vocabu
 
 Not for outside use (status: stated): Three documents name a clinical use of dream work, nightmares and PTSD; only the Schredl interview names a paper (Lüth, Schmitt and Schredl 2021, a single-session intervention that 'may be sufficient'), the history piece names none, and Erlacher's survey places dealing with nightmares second among lucid dreamers' uses, after entertainment.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L418
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L414
 - **Say (EN):** Not for outside use (status: stated): Three documents name a clinical use of dream work, nightmares and PTSD; only the Schredl interview names a paper (Lüth, Schmitt and Schredl 2021, a single-session intervention that 'may be sufficient'), the history piece names none, and Erlacher's survey places dealing with nightmares second among lucid dreamers' uses, after entertainment.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Три документа называют клиническое применение работы со снами — кошмары и ПТСР; статью называет только интервью со Шредлем (Lüth, Schmitt, Schredl 2021, одна сессия «может быть достаточно»), исторический очерк не называет ничего, а опрос Эрлахера ставит работу с кошмарами на второе место среди применений осознанных снов, после развлечения.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -286,11 +286,11 @@ Not for outside use (status: stated): Three documents name a clinical use of dre
 
 Not for outside use (status: stated): ASRP's dream-synchronisation research appears in two interviews only as an aim or a method (shared memes, joint films and games); none retells its result. The research catalogue records the pilot as 8 people with group-featuring dreams rising from 21 to 55 and lucid dreams falling from 62 to 48, with no control group.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L722
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L704
 - **Say (EN):** Not for outside use (status: stated): ASRP's dream-synchronisation research appears in two interviews only as an aim or a method (shared memes, joint films and games); none retells its result. The research catalogue records the pilot as 8 people with group-featuring dreams rising from 21 to 55 and lucid dreams falling from 62 to 48, with no control group.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование синхронизации снов ASRP появляется в двух интервью только как цель или метод (общие мемы, совместные фильмы и игры); результат не пересказывает ни одно. Каталог исследований фиксирует пилот: 8 человек, сны с участием группы выросли с 21 до 55, осознанные снизились с 62 до 48, контрольной группы нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -302,11 +302,11 @@ Not for outside use (status: stated): ASRP's dream-synchronisation research appe
 
 Not for outside use (status: stated): The explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI dream book, gadgets) point mainly to each other: the algorithm article sends the reader to the dream-book, LaBerge and history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book. These pointers are cross-references inside ASRP.media, not support from outside it.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1715
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1654
 - **Say (EN):** Not for outside use (status: stated): The explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI dream book, gadgets) point mainly to each other: the algorithm article sends the reader to the dream-book, LaBerge and history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book. These pointers are cross-references inside ASRP.media, not support from outside it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Объясняющие материалы, опубликованные 11-27 сентября 2023 (алгоритм, история, методы, Аристотель, Альхазен, Лабердж, ИИ-сонник, гаджеты), ссылаются в основном друг на друга: статья об алгоритме отправляет к сонику, Лаберджу и истории; история — к Лаберджу и методам; Аристотель — к соннику. Это перекрёстные ссылки внутри ASRP.media, а не внешняя опора.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -318,11 +318,11 @@ Not for outside use (status: stated): The explainers published 11-27 September 2
 
 Not for outside use (status: stated): The 2024-10 interview chains ASRP projects together (employee-dream observations built GFS, GFS became part of GMS, GMS sells states), and the ASRP.art interview names the shared GMS/GFS preprint; these links are stated from ASRP's side only, which is what the research hub records for ecosystem data flows.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1011
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L965
 - **Say (EN):** Not for outside use (status: stated): The 2024-10 interview chains ASRP projects together (employee-dream observations built GFS, GFS became part of GMS, GMS sells states), and the ASRP.art interview names the shared GMS/GFS preprint; these links are stated from ASRP's side only, which is what the research hub records for ecosystem data flows.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Интервью 2024-10 связывает проекты ASRP в цепочку (наблюдения за снами сотрудников породили GFS, GFS стала частью GMS, GMS продаёт состояния), а интервью об ASRP.art называет общий препринт GMS/GFS; эти связи утверждаются только со стороны ASRP — то же хаб исследований фиксирует для потоков данных экосистемы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -334,11 +334,11 @@ Not for outside use (status: stated): The 2024-10 interview chains ASRP projects
 
 Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Two documents present the EEG-matched binaural alpha method as effective (highly effective, no contraindications; contributed to relaxation) with no data, while the research hub records that it rests on one single-centre uncontrolled study of 25 mixed patients whose paper asks for larger studies. The interview with its author also says that a stable effect needs comprehensive therapy, which the corpus records as an internal inconsistency.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1042
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L994
 - **Say (EN):** Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Two documents present the EEG-matched binaural alpha method as effective (highly effective, no contraindications; contributed to relaxation) with no data, while the research hub records that it rests on one single-centre uncontrolled study of 25 mixed patients whose paper asks for larger studies. The interview with its author also says that a stable effect needs comprehensive therapy, which the corpus records as an internal inconsistency.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Два документа подают метод бинауральной альфа-стимуляции по ЭЭГ как эффективный (высокоэффективен, противопоказаний нет; способствовал расслаблению) без данных, тогда как хаб исследований фиксирует, что он опирается на одно одноцентровое неконтролируемое исследование 25 разных пациентов, статья которого сама просит больших исследований. Интервью с автором метода также говорит, что стойкий эффект требует комплексной терапии, — корпус записывает это как внутреннее противоречие.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -350,11 +350,11 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 
 Not for outside use (status: stated): A pattern across eight interviews: the editor's question carries a premise (participants lost their abilities, shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar's fuel theory, anyone can sell dream art) and the guest does not endorse it.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1535
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1474
 - **Say (EN):** Not for outside use (status: stated): A pattern across eight interviews: the editor's question carries a premise (participants lost their abilities, shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar's fuel theory, anyone can sell dream art) and the guest does not endorse it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Закономерность в восьми интервью: вопрос редактора несёт посылку (участники утратили способности, общие сны установлены, архетипические локации снов существуют, осознанные сны — утраченная природная способность, рынок еды или веществ для осознанных снов, мозговой песок как гиперболические линзы, топливная теория Лазара, любой может продавать искусство из снов), а собеседник её не поддерживает.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -366,11 +366,11 @@ Not for outside use (status: stated): A pattern across eight interviews: the edi
 
 Not for outside use (status: stated): Health benefits are claimed in three documents with no measure: the algorithm 'benefits physical and psychological well-being', the bot rests on a method with 'a positive impact on health', alpha neurotraining corrects any addiction and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances and food for lucid dreaming says the data are inconclusive.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1861
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1800
 - **Say (EN):** Not for outside use (status: stated): Health benefits are claimed in three documents with no measure: the algorithm 'benefits physical and psychological well-being', the bot rests on a method with 'a positive impact on health', alpha neurotraining corrects any addiction and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances and food for lucid dreaming says the data are inconclusive.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Польза для здоровья заявлена в трёх документах без каких-либо измерений: алгоритм «полезен для физического и психологического благополучия», бот основан на методе с «положительным влиянием на здоровье», альфа-нейротренинг исправляет любую зависимость и не имеет противопоказаний, а в поддержку приведены анонимные примеры из практики; единственный собеседник, которого спросили о веществах и еде для осознанных снов, говорит, что данные неубедительны.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -382,11 +382,11 @@ Not for outside use (status: stated): Health benefits are claimed in three docum
 
 Not for outside use (status: stated): The four history and profile explainers rest on named figures (Aristotle, Al-Hazen, Freud, LaBerge) but quote no passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming is retold, not shown.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1750
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1689
 - **Say (EN):** Not for outside use (status: stated): The four history and profile explainers rest on named figures (Aristotle, Al-Hazen, Freud, LaBerge) but quote no passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming is retold, not shown.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Четыре исторических и биографических материала опираются на названных людей (Аристотель, Альхазен, Фрейд, Лабердж), но не приводят ни одной цитаты и не ссылаются на издание, перевод, статью или историка; что Аристотель или Альхазен писали об осознанном сне, пересказано, а не показано.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -402,7 +402,7 @@ Not for outside use (status: stated): The gadget survey presents masks, EEG head
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L157
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L157
 - **Say (EN):** Not for outside use (status: stated): The gadget survey presents masks, EEG headbands and other devices as research-based and expects them to become everyday tools, while Erlacher says no cue device gives a guarantee because cue strength and cue recognition are unsolved, and Raduga says the topic stays a niche until an easy device exists; the survey's own support is unlisted footnotes.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Обзор гаджетов представляет маски, ЭЭГ-повязки и другие устройства как основанные на исследованиях и ждёт, что они станут обыденными, а Эрлахер говорит, что ни одно устройство с сигналом не даёт гарантии (не решены сила сигнала и его распознавание), и Радуга говорит, что тема останется нишевой, пока нет простого устройства; опора самого обзора — сноски без списка литературы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -414,11 +414,11 @@ Not for outside use (status: stated): The gadget survey presents masks, EEG head
 
 Not for outside use (status: stated): Bob Lazar's element-115 and S-4 story is a shared frame of two 2025 pieces: the Dubna article uses it to frame a JINR interview and reads the speaker's restrained reply as indirect evidence of classified work, and the Banshenko interview cites Lazar for EG&G's secret programmes; the JINR speaker himself says superheavy elements exist as single short-lived atoms with no practical use. The UAP research study records such archive tracks as claims recorded, not validated.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1339
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1279
 - **Say (EN):** Not for outside use (status: stated): Bob Lazar's element-115 and S-4 story is a shared frame of two 2025 pieces: the Dubna article uses it to frame a JINR interview and reads the speaker's restrained reply as indirect evidence of classified work, and the Banshenko interview cites Lazar for EG&G's secret programmes; the JINR speaker himself says superheavy elements exist as single short-lived atoms with no practical use. The UAP research study records such archive tracks as claims recorded, not validated.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): История Боба Лазара об элементе 115 и S-4 — общая рамка двух материалов 2025 года: статья о Дубне обрамляет ею интервью с представителем ОИЯИ и читает его сдержанный ответ как косвенное свидетельство секретных работ, а интервью Банщенко ссылается на Лазара о секретных программах EG&G; сам собеседник из ОИЯИ говорит, что сверхтяжёлые элементы получают единичными короткоживущими атомами и практического применения нет. Исследование НЛО фиксирует такие архивные линии как записанные, а не подтверждённые утверждения.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -430,11 +430,11 @@ Not for outside use (status: stated): Bob Lazar's element-115 and S-4 story is a
 
 Not for outside use (status: stated): Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that simple motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory; Erlacher limits the claim to simple movements and to material first learned awake.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L450
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L446
 - **Say (EN):** Not for outside use (status: stated): Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that simple motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory; Erlacher limits the claim to simple movements and to material first learned awake.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два интервью говорят, что осознанные сны можно использовать для репетиции и обучения: Эрлахер по своим исследованиям сообщает об улучшении простых моторных навыков вроде постукивания пальцем, а Фань и Тань ожидают, что целевые осознанные сны помогут памяти; Эрлахер ограничивает утверждение простыми движениями и материалом, сначала выученным наяву.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -450,7 +450,7 @@ Not for outside use (status: stated): Two documents teach MILD in the same form 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L66
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L66
 - **Say (EN):** Not for outside use (status: stated): Two documents teach MILD in the same form (repeat a phrase such as 'I realise that I am dreaming' before sleep) and say it helps; the LaBerge profile names LaBerge as its developer, the life-hacks guide names no origin, and neither cites the study that introduced or tested it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два документа учат MILD в одной форме (повторять перед сном фразу вроде «я осознаю, что сплю») и говорят, что он помогает; профиль Лаберджа называет Лаберджа автором, гайд с лайфхаками происхождения не называет, и ни один не ссылается на работу, где метод введён или проверен.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -462,11 +462,11 @@ Not for outside use (status: stated): Two documents teach MILD in the same form 
 
 Not for outside use (status: stated): That dreams can carry information about the future recurs in three documents in different forms: Aristotle's predictive dreams (retold), Pavlov's 'possible by the equations but needs experiments', employee dreams that reveal intentions in advance, and GFS described as predicting social and economic events. No document gives a hit rate or an example; the research hub records no aggregate forecast accuracy for dream-based forecasting by GFS.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L966
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L924
 - **Say (EN):** Not for outside use (status: stated): That dreams can carry information about the future recurs in three documents in different forms: Aristotle's predictive dreams (retold), Pavlov's 'possible by the equations but needs experiments', employee dreams that reveal intentions in advance, and GFS described as predicting social and economic events. No document gives a hit rate or an example; the research hub records no aggregate forecast accuracy for dream-based forecasting by GFS.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Мысль, что сны могут нести сведения о будущем, повторяется в трёх документах в разных формах: вещие сны у Аристотеля (пересказ), «по уравнениям возможно, но нужны эксперименты» у Павлова, сны сотрудников, заранее выдающие намерения, и GFS, описанная как предсказывающая социальные и экономические события. Ни один документ не даёт доли попаданий или примера; хаб исследований фиксирует, что совокупной точности прогнозов по снам для GFS нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -478,11 +478,11 @@ Not for outside use (status: stated): That dreams can carry information about th
 
 Not for outside use (status: stated): Shared dreaming runs through the corpus without settling: Dorokhov tells his own observation of two workmates sharing a dream, Gorelik (asked about that interview) says he does not understand how shared dreams could be as described and asks for tests first, Blokhin offers a model of dream spaces built by several people that he says cannot yet be tested, and ASRP's synchronisation work is retold as an aim.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1426
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1365
 - **Say (EN):** Not for outside use (status: stated): Shared dreaming runs through the corpus without settling: Dorokhov tells his own observation of two workmates sharing a dream, Gorelik (asked about that interview) says he does not understand how shared dreams could be as described and asks for tests first, Blokhin offers a model of dream spaces built by several people that he says cannot yet be tested, and ASRP's synchronisation work is retold as an aim.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Общие сны проходят через корпус, не приходя к выводу: Дорохов рассказывает своё наблюдение двух рабочих с общим сном, Горелик (в ответ на вопрос о том интервью) говорит, что не понимает, как общие сны могут быть такими, как описано, и просит сначала проверки, Блохин предлагает модель пространств сна, построенных несколькими людьми, которую, по его словам, пока нельзя проверить, а работа ASRP по синхронизации пересказана как цель.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -494,11 +494,11 @@ Not for outside use (status: stated): Shared dreaming runs through the corpus wi
 
 Not for outside use (status: stated): The interviews describe synchronisation as synchronising brain rhythms among groups of people (and use the word for brain responses in the bIIrёzka game), while the dream-synchronisation pilot the research hub records measured no brain, electromagnetic or physiological signal; 'synchronisation' there meant doing the same activity at the same time.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L759
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L735
 - **Say (EN):** Not for outside use (status: stated): The interviews describe synchronisation as synchronising brain rhythms among groups of people (and use the word for brain responses in the bIIrёzka game), while the dream-synchronisation pilot the research hub records measured no brain, electromagnetic or physiological signal; 'synchronisation' there meant doing the same activity at the same time.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Интервью описывают синхронизацию как синхронизацию ритмов мозга в группах людей (и тем же словом называют реакции мозга в игре bIIrёzka), а пилот синхронизации снов, записанный хабом исследований, не измерял никаких мозговых, электромагнитных или физиологических сигналов; «синхронизация» там означала одно и то же занятие в одно время.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -510,11 +510,11 @@ Not for outside use (status: stated): The interviews describe synchronisation as
 
 Not for outside use (status: stated): Several documents contain internal inconsistencies recorded with both quotes: the stress interview (no medication and no contraindications vs comprehensive therapy needed; works for any stress vs no method suits everyone; three alpha ranges), the Pavlov interview (data lacking vs astonishing results), the life-hacks guide (six titled, five given), the 2024-10 interview (automation impossible vs possible), the Dubna piece (element 115 vs '155th element') and the Gorelik interview (science studied dreams from its inception vs no one approached them scientifically).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1781
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1720
 - **Say (EN):** Not for outside use (status: stated): Several documents contain internal inconsistencies recorded with both quotes: the stress interview (no medication and no contraindications vs comprehensive therapy needed; works for any stress vs no method suits everyone; three alpha ranges), the Pavlov interview (data lacking vs astonishing results), the life-hacks guide (six titled, five given), the 2024-10 interview (automation impossible vs possible), the Dubna piece (element 115 vs '155th element') and the Gorelik interview (science studied dreams from its inception vs no one approached them scientifically).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В нескольких документах записаны внутренние противоречия с обеими цитатами: интервью о стрессе (без лекарств и противопоказаний — и нужна комплексная терапия; работает при любом стрессе — и ни один метод не подходит всем; три разных альфа-диапазона), интервью Павлова (данных нет — и удивительные результаты), гайд с лайфхаками (в заголовке шесть, дано пять), интервью 2024-10 (автоматизация невозможна — и возможна), материал о Дубне (элемент 115 — и «155-й элемент») и интервью Горелика (наука изучала сны с самого начала — и никто не подходил к ним научно).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -526,11 +526,11 @@ Not for outside use (status: stated): Several documents contain internal inconsi
 
 Not for outside use (status: stated): Interviewees in ASRP.media describe dreams differently: a real subjective experience but not a separate reality (Schredl); a derivative of bodily experience (an interviewee); a space several people build together (Blokhin); a personal 'Sandbox' (Nelin); a dimension shared with spirits (the Ngobe, as Karkotis reports). These are different stances, not contradictions.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/knowledge/claims.yaml#L1464
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/claims.yaml#L1403
 - **Say (EN):** Not for outside use (status: stated): Interviewees in ASRP.media describe dreams differently: a real subjective experience but not a separate reality (Schredl); a derivative of bodily experience (an interviewee); a space several people build together (Blokhin); a personal 'Sandbox' (Nelin); a dimension shared with spirits (the Ngobe, as Karkotis reports). These are different stances, not contradictions.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Собеседники ASRP.media описывают сон по-разному: реальный субъективный опыт, но не отдельная реальность (Шредль); производное телесного опыта (собеседник); пространство, которое строят несколько человек (Блохин); личная «Песочница» (Нелин); измерение, общее с духами (у нгобе, по словам Каркотиса). Это разные позиции, а не противоречия.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
