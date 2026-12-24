@@ -569,6 +569,19 @@ class Closed(Case):
         self.silent(out)
         self.assertEqual(self.outputs(), before)
 
+    def test_a_public_neuron_is_not_a_closed_address(self):
+        self.w.hub(self.w.field(self.w.rel("memory:a.data")))
+        p = self.w.t / MEM / "private/brain/closed-grounds.yaml"
+        p.parent.mkdir(parents=True)
+        def closed(address):
+            p.write_text(yaml.safe_dump({"keys": {"g-0123456789ab": {"corner": "hub", "subject": "x", "address": address}}}))
+        closed("a")                                            # brain/facts/a.yaml holds public facts
+        with mock.patch.object(S, "public", lambda *_: {"x": "see a"}):
+            self.assertNotIn("STOPPED", self.w.run("refresh"))
+        closed("z")                                            # brain/facts/z.yaml is internal
+        with mock.patch.object(S, "public", lambda *_: {"x": "see z"}):
+            self.assertIn("nothing was written", self.w.run("refresh", rc=2))
+
     def test_an_error_text_is_not_printed(self):
         with mock.patch.object(S, "read_all", side_effect=KeyError(HIDDEN)):
             out = self.w.run("refresh", rc=2)

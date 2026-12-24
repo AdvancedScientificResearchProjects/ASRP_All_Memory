@@ -952,6 +952,7 @@ def gate(cfg, state, texts):
     none of its addresses. (Paths need no look: they were found in the tree of a public repository.)"""
     refs = sum(len(cfg.lists.refs(x)) for n in state["nodes"].values() for x in n.get("outside") or [])
     public_ids = {k.split(":", 1)[1] for k in state["nodes"]}
+    public_ids |= {Path(p).stem for p in state["inputs"].get("memory", {}).get("files") or [] if p.startswith("brain/facts/")}  # neurons with public facts
     f = cfg.memory / "private/brain/closed-grounds.yaml"
     if f.exists():
         for v in (G.load_yaml(f.read_text(encoding="utf-8")).get("keys") or {}).values():
