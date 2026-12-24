@@ -32,9 +32,11 @@ facts:
   checked: '2026-12-24'
   external: 'no'
   say_en: "The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted
-    2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered: doi.org answered HTTP 404 on 2026-12-24."
+    2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers
+    HTTP 404); its earlier state is not known."
   say_ru: "Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref,
-    размещён 2024-07-27). Не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5: 2026-12-24 doi.org ответил HTTP 404."
+    размещён 2024-07-27). На 2026-12-24 не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5
+    (doi.org отвечает HTTP 404); её прежнее состояние неизвестно."
   supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-21
   note: 'New version 2026-12-24: narrowed from "the DOI does not resolve" to the form without a version. The word "dead" in
     the ID is historical: neither the preprint nor its page is dead. 10.17605/OSF.IO/JGUBD is a separate OSF registration.'

@@ -169,7 +169,7 @@ statements:
     ledger: S-JRN-3
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
-  revision: 70feae6b3941d36c5909eb1fc748aaa7eab5e8bec2b7d42a2f295feca33162f4
+  revision: 5baf754764754d61c91b7a8a2bccb916dc29ef56743d3ab95c1e533dffbf2a73
   order:
   - id
   - claim
@@ -192,8 +192,10 @@ statements:
       consent is on record for the plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).'
     status: stated
     external: caveat
-    say_en: Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is
-      only an application.
+    say_en: 'Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024)
+      does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee
+      approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted.
+      The yeast data on OSF are unavailable (HTTP 401).'
     say_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024)
       не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического
       комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast
@@ -240,7 +242,8 @@ statements:
       publisher: ASRP.science
       archive: unknown
     ledger: S-JRN-4
-    note: 'New version 2026-12-24: 0.027 is marked as the published number; the recalculation is fact hyperbolic-blood-plasma.reanalysis-tail.'
+    note: 'New version 2026-12-24: 0.027 is marked as the published number; the recalculation is fact hyperbolic-blood-plasma.reanalysis-tail.
+      say_en now carries the content of say_ru.'
 - id: asrp-science.s-jrn-5
   revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
   order:
@@ -837,4 +840,4 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: 647be79640089787ec146811ee028ae9a317bfc1194b518f0002855c1aad32ae
+checksum: bb0334dad0f1bc5c1425403a1353a41243f038d4f0f495fcae4bc159cabc054b

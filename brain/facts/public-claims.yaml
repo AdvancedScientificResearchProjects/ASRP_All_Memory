@@ -326,13 +326,14 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
+  claim: 'Not confirmed. Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
     hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
-    AI model "demonstrated a statistically significant increase in accuracy". Not confirmed: ASRP''s own paper reports no increase
+    AI model "demonstrated a statistically significant increase in accuracy". ASRP''s own paper reports no increase
     in lucid dreams, has no comparison group and gives no significance test for the model.'
   status: open
   source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
   also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   - https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
@@ -341,12 +342,12 @@ facts:
   external: 'no'
   say_en: 'NOT CONFIRMED: ASRP''s own paper (eight participants, no comparison group) reports that shared daytime topics showed
     up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase
-    (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no accuracy figure or significance test for the
-    AI model.'
+    (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy
+    figure or significance test for it.'
   say_ru: 'НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы
     чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных
-    снов больше не стало (62 до, 48 после), механизм — гипотеза, показателя точности и проверки значимости для ИИ-модели в
-    статье нет.'
+    снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья называет ИИ-модель эффективной, но не приводит ни показателя
+    точности, ни проверки значимости.'
   supersedes: public-claims.dream-sync-confirmed-2023@2023-09-05
   origin: agent:2026-11-21
   basis: press vs ASRP paper (full text)
@@ -550,9 +551,9 @@ facts:
   checked: '2026-12-24'
   external: 'no'
   say_en: "NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation;
-    the organiser's page announces three winners but names none. Do not state a win, and do not state that there was none."
+    the organiser's page lists prizes but names no winners. Do not state a win, and do not state that there was none."
   say_ru: "НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление;
-    страница организатора сообщает о трёх победителях, но не называет их. Не утверждать ни победу, ни её отсутствие."
+    на странице организатора перечислены призы, но победители не названы. Не утверждать ни победу, ни её отсутствие."
   supersedes: public-claims.gfs-hackathon-win@2025-09
   origin: agent:2026-11-21
   basis: web record
@@ -599,7 +600,9 @@ facts:
   external: caveat
   say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027,
     recalculated as 0.024, that does not survive multiplicity; plant RCT not run).'
-  say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
+  say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно
+    опубликованное p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на
+    растениях не проведён).'
   supersedes: public-claims.chrono-reproducible-signal-2026@2026-07-19
   origin: agent:2026-11-21
   basis: ASRP document (full text)

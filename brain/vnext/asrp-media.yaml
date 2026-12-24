@@ -1110,7 +1110,7 @@ statements:
       version 2026-12-21 (round 4 narrowing): quotes around "realised" dropped (not in the map); the map line :98 says "owner-reported,
       not verified".'
 - id: asrp-media.about-us-seven-topics-stated
-  revision: 7b8a7719afbe734cfd569f19941c4cdf4ea12c02a870c7de63611bbef0397f1a
+  revision: f85fb43868a864bb01bd813e16777224532f056850bb2230591c7b5c7b8bd01b
   order:
   - id
   - claim
@@ -1125,21 +1125,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence
       table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles
       served from the press archive.
     status: stated
     external: caveat
-    say_en: Describe the block as press items archived in the press repo, some of them written by ASRP people; it is not a
-      count of outlets.
-    say_ru: Описывать блок как материалы из архива прессы, часть которых написана людьми ASRP; это не число изданий.
+    say_en: Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not
+      a count of outlets.
+    say_ru: Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий.
   qualifiers:
     as_of: '2026-11-17'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:whole-2026-11-20
-    supersedes: null
+    supersedes: asrp-media.about-us-seven-topics-stated@2026-11-17
   measurement: {}
   evidence:
     source:
@@ -1164,6 +1165,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+    note: 'New version 2026-12-24: "third-party mentions" removed from the wording. The share of ASRP authors is counted for
+      the archive (press-mentions-archive-2021-2024.typology), not for this block.'
 - id: asrp-media.asrpart-what
   revision: f3eba07de2a3f24e5d5ac2b21b007d5d9beda9f12db7bfb49be9e48a20950c88
   order:
@@ -2437,4 +2440,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: 835949df81145ed1326692a55a3d1e32f46bae78dd543b79ece07256288c8f82
+checksum: 39fa34bcffd15c71d669318a3fdcb8493bd61fe825bfd3540969725fb88e779d

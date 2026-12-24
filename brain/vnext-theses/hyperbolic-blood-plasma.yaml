@@ -40,7 +40,7 @@ statements:
   - id: hyperbolic-blood-plasma.c19-detector#t2
     text_en: The automatic detector has a '95 %+ false positive rate'.
 - statement: hyperbolic-blood-plasma.c19-pvalue
-  revision: 9de05cefdead5b600168779b802e78308e9e90803bbe32741244403a8ec597bc
+  revision: 952f5e60d71bef67640fbe3a72fda967f1645fc53620cb1f918cb80541adb2d6
   theses:
   - id: hyperbolic-blood-plasma.c19-pvalue#t1
     text_en: p=0.027 is one run of one model (11 of 19).
@@ -49,7 +49,7 @@ statements:
   - id: hyperbolic-blood-plasma.c19-pvalue#t3
     text_en: The exact one-sided binomial for 11/19 at 1/3 is 0.024.
   - id: hyperbolic-blood-plasma.c19-pvalue#t4
-    text_en: The test named for 0.027 is that same binomial test, so 0.027 does not reproduce, and no stats script exists.
+    text_en: The test named for 0.027 is that same binomial test, so 0.027 does not reproduce, and no script that produces it exists.
   - id: hyperbolic-blood-plasma.c19-pvalue#t5
     text_en: Blinding labels are in fixed order (A control / B ch19 / C ch21), with no shuffle.
 - statement: hyperbolic-blood-plasma.s-blp-1
@@ -83,7 +83,7 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-4#t2
     text_en: Exactly 1 of 101 photos shows lysis (ch19), an n=1 observation.
 - statement: hyperbolic-blood-plasma.s-blp-5
-  revision: 12f8c401f46ff64ffe8c60f2429f64ecd682c2ec63beabd20d0173e8546eb626
+  revision: 489902f86fff3005ba8d73f3c099d4779fa09eec7623a8e5021535f6dde536e6
   theses:
   - id: hyperbolic-blood-plasma.s-blp-5#t1
     text_en: 'Issue 1 states ''Hypothesis Supported''.'
@@ -94,7 +94,7 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-5#t4
     text_en: 'Behind p=0.027 is one blinded run.'
   - id: hyperbolic-blood-plasma.s-blp-5#t5
-    text_en: 'The one-sided binomial test named in the reports gives 0.024 for 11/19 at 1/3; no stats script exists.'
+    text_en: 'The one-sided binomial test named in the 2026-03-14 report gives 0.024 for 11/19 at 1/3; no script produces 0.027.'
   - id: hyperbolic-blood-plasma.s-blp-5#t6
     text_en: 'The -37 %/-42 % figures have no test.'
 - statement: hyperbolic-blood-plasma.s-blp-6
@@ -159,7 +159,7 @@ statements:
   - id: hyperbolic-blood-plasma.oq-blp-2#t5
     text_en: The OSF date 25.01.2026 is contrasted with an earlier donor log.
 - statement: hyperbolic-blood-plasma.oq-blp-3
-  revision: 528d97792387a2fa2a45bee4359c54c24687a04090ccd5365144deff63b1dcf6
+  revision: 513f7f9986225cd396dff7496104bba4a56ae91d93069ac7095f4f4c933c9dad
   theses:
   - id: hyperbolic-blood-plasma.oq-blp-3#t1
     text_en: 'Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 ''samples''.'
@@ -246,7 +246,7 @@ statements:
   - id: hyperbolic-blood-plasma.c19-data-unlocated#t3
     text_en: A CV/ML report refers to '19 sets' only.
 - statement: hyperbolic-blood-plasma.comparative-llm-p-exact
-  revision: daeec8e6a6b392116fecd67a69e07074e73962c5eef06aae348d96db18200dbd
+  revision: 009b316597483effd105680751bd11619b1d5e02031063dbd258b1e1fea44ac5
   theses:
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t1
     text_en: 'The exact one-sided binomial p for 11 of 19 at 1/3 is 0.024.'
@@ -255,7 +255,7 @@ statements:
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t3
     text_en: 'The four other p-values in the 2026-03-14 report reproduce exactly.'
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t4
-    text_en: 'No statistics script exists in the study repository.'
+    text_en: 'No script in the study repository produces 0.027.'
 - statement: hyperbolic-blood-plasma.file-inventory-2026-11-19
   revision: 1ae8ea0d06bc96ec2c6f4178eaed8d6e991ec7512133f52567f02760332b294e
   theses:
@@ -423,7 +423,7 @@ statements:
   - id: hyperbolic-blood-plasma.donor-files-under-review#t2
     text_en: The study's showcase pages carry aggregates only.
 - statement: hyperbolic-blood-plasma.reanalysis-tail
-  revision: 1edbb54ec958028c39b8013a497463be844007dcd567f772d780dca5ef9b19f1
+  revision: d7e864e9694235c1eca0764cc8e03abbe6d70dacdd4c83d221b2ab332128d50f
   theses:
   - id: hyperbolic-blood-plasma.reanalysis-tail#t1
     text_en: 'The published 0.027 does not match the test the authors name, a one-sided binomial test for 11 of 19 at 1/3 (0.024072).'

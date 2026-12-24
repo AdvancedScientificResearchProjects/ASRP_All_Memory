@@ -887,7 +887,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: crystals-chakras-article-2025.lai-2012-checked-against-primary
-  revision: a88dede7ca9b23a929ea683565e88d1ec2307d26b056eb82a39d16b03d10f846
+  revision: 940327239c2f91902d6cbd872e4f751d2a1426fca61d7e8ef8b0aa15de285fcc
   order:
   - id
   - claim
@@ -908,14 +908,15 @@ statements:
       the crystal.
     status: refuted
     external: caveat
-    say_en: The article turns "18 of 20 affected" into "18 of 20 increased". The paper (Lai et al. 2012, pp. 143-144) reports
-      energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes
-      in either direction. It is a conference paper that compares with a recording without touch and describes no control
-      object, sham, blinding or statistical test.
-    say_ru: 'Статья превратила «18 из 20 с изменением» в «18 из 20 с ростом». В самой работе (Lai и др., 2012, с. 143-144)
+    say_en: The article turns 18 of 20 people affected into 18 of 20 with an increase. The paper (Lai et al. 2012, pp. 143-144)
+      reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts
+      changes in either direction. It is a conference paper that compares with a recording without touch and describes no
+      control object, sham, blinding or statistical test. Its authors conclude that the crystal is effective; a study of this
+      design does not show that.
+    say_ru: 'Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом. В самой работе (Lai и др., 2012, с. 143-144)
       после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения
       в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и
-      статистический тест не описаны.'
+      статистический тест не описаны. Её авторы делают вывод, что кристалл действует; такая постановка опыта этого не показывает.'
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -1058,4 +1059,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 3178e5571d2089b0ae7500c7e52f35c9a8c413def06d8b647221f657abe70008
+checksum: ba00d0f36426071719e33d740d6a9c5c5788f6bd32d7c5992f6ad3915c5d9166

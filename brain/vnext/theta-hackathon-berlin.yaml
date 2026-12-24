@@ -13,7 +13,7 @@ sources:
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: theta-hackathon-berlin.c12-win
-  revision: 1889708f9c1128ed9cf5c56e0fb356e67721846fc235be68a8f8a132f0465a7d
+  revision: 28a34a06de2937b7a7e60b848ef79abfbd148f10b3baa9b33b0bab85f8dab5a8
   order:
   - id
   - claim
@@ -28,9 +28,9 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
-      shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
-      was 7-11 September); the GFS study never claimed a win.'
+    claim: 'Not confirmed. Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof).
+      The Devpost page shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated
+      2025-10-19 (EuroCon was 7-11 September); the GFS study never claimed a win.'
     status: open
     external: 'no'
     say_en: No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither
@@ -48,7 +48,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -114,4 +114,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: 895ba6793f81d882fe8ec6f255e74eb8557b3baabb6a2fb7fdc26ca0373d1282
+checksum: 35f323f07d40de09bf588dbb1161d67e12cbaf95f5f4dc170af01536c965fda7

@@ -33,6 +33,7 @@ sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
   s-b3a00afdcfb4387c124e1bc98e869c5e83301a4d24d315a1ceac3adf1308db40: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
+  s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
   s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
@@ -971,7 +972,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  revision: 5acbf0929b107aee6a963aec42c939c1e76bb6db993d5b273f71add8d2bafe02
+  revision: 10140cff0f4ec0c733a547d4998ac7728a09c5b19145d9f1fbcf458a7d158f2d
   order:
   - id
   - claim
@@ -991,20 +992,20 @@ statements:
   - refs
   - note
   assertion:
-    claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
-      hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
-      AI model "demonstrated a statistically significant increase in accuracy". Not confirmed: ASRP''s own paper reports no
-      increase in lucid dreams, has no comparison group and gives no significance test for the model.'
+    claim: 'Not confirmed. Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The
+      first non-directional hypothesis was confirmed - dreams were indeed synchronized between participants, including cases
+      of lucid dreams"; the AI model "demonstrated a statistically significant increase in accuracy". ASRP''s own paper reports
+      no increase in lucid dreams, has no comparison group and gives no significance test for the model.'
     status: open
     external: 'no'
     say_en: 'NOT CONFIRMED: ASRP''s own paper (eight participants, no comparison group) reports that shared daytime topics
       showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not
-      increase (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no accuracy figure or significance
-      test for the AI model.'
+      increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives
+      no accuracy figure or significance test for it.'
     say_ru: 'НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные
       темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника.
-      Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза, показателя точности и проверки значимости для
-      ИИ-модели в статье нет.'
+      Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья называет ИИ-модель эффективной, но не
+      приводит ни показателя точности, ни проверки значимости.'
   qualifiers:
     as_of: '2023-09-05'
     checked: '2026-12-24'
@@ -1021,6 +1022,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da
       relation: cited
       support: unknown
@@ -1559,7 +1566,7 @@ statements:
     refs:
     - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  revision: 976cfe99bf55d3ace0d7a51d4cc0b28ca2f6e0794138de1a7a28b5e2adb8dd17
+  revision: 18fd384c8fe54f01130e492237f3895c0fe99ffcfe9708bcd0dc737d8809acc2
   order:
   - id
   - claim
@@ -1584,9 +1591,9 @@ statements:
     status: open
     external: 'no'
     say_en: 'NOT FOUND: no document in memory shows an award. ASRP''s events page and the team''s own report describe a presentation;
-      the organiser''s page announces three winners but names none. Do not state a win, and do not state that there was none.'
+      the organiser''s page lists prizes but names no winners. Do not state a win, and do not state that there was none.'
     say_ru: 'НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление;
-      страница организатора сообщает о трёх победителях, но не называет их. Не утверждать ни победу, ни её отсутствие.'
+      на странице организатора перечислены призы, но победители не названы. Не утверждать ни победу, ни её отсутствие.'
   qualifiers:
     as_of: 2025-09
     checked: '2026-12-24'
@@ -1700,7 +1707,7 @@ statements:
     - asrp-media.giza-risky
     - asrp-media.giza-theory-unfinished
 - id: public-claims.chrono-reproducible-signal-2026
-  revision: c53a49ef501b097598be55a4d2f6951f909cb3d43a494a7c58991184ffa80e67
+  revision: f43f7e79e667763210f66e2372f94f5dbbced4c3b1d967fa5a4fd59027871efb
   order:
   - id
   - claim
@@ -1727,7 +1734,8 @@ statements:
     external: caveat
     say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated
       as 0.024, that does not survive multiplicity; plant RCT not run).'
-    say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
+    say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное
+      p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён).'
   qualifiers:
     as_of: '2026-07-19'
     checked: '2026-12-24'
@@ -3028,4 +3036,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 318aae38e5d2591027d1f6991c3826f6a30b5325aa3a360133af056869394fea
+checksum: e206d554b29c0aa4a0492ade2b27d713c4b055849c55c51ad7cc3c0cf7d3f1c4

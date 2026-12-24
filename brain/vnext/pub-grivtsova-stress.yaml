@@ -105,7 +105,7 @@ statements:
       follows the five-author byline on PDF page 1. The suggested citation lists only the first author. The Research Hub summary
       at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
 - id: pub-grivtsova-stress.osf-trbq5-dead
-  revision: 0f33cfd9e2d5a4b1b00ba2e79106a3671a09bf98461875685d7ab1693a2fb74f
+  revision: c82d2c0ec29a63e5a1e1983d4c319d5bd28a3e9e0a7ffef085af6428e4d84bab
   order:
   - id
   - claim
@@ -123,12 +123,12 @@ statements:
     claim: The DOI of the OSF preprint of the Grivtsova paper is 10.31219/osf.io/trbq5, without a version number.
     status: refuted
     external: 'no'
-    say_en: 'The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref,
-      posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered: doi.org answered HTTP
-      404 on 2026-12-24.'
-    say_ru: 'Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref,
-      размещён 2024-07-27). Не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5: 2026-12-24 doi.org ответил
-      HTTP 404.'
+    say_en: The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted
+      2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers
+      HTTP 404); its earlier state is not known.
+    say_ru: Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref,
+      размещён 2024-07-27). На 2026-12-24 не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5 (doi.org отвечает
+      HTTP 404); её прежнее состояние неизвестно.
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -451,4 +451,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: f27c729366421b3d382bdb9d0e7dde424d79f779513ada2589ca7cc6dd9c0174
+checksum: 419e709c34672de5523b5c464f6160b269deb26fd9ac96703c60d97b7aa47944

@@ -30,7 +30,7 @@ statements:
   - id: asrp-science.s-jrn-3#t5
     text_en: 5 of 12 percentages in article 001 do not recompute from their own before/after.
 - statement: asrp-science.s-jrn-4
-  revision: 70feae6b3941d36c5909eb1fc748aaa7eab5e8bec2b7d42a2f295feca33162f4
+  revision: 5baf754764754d61c91b7a8a2bccb916dc29ef56743d3ab95c1e533dffbf2a73
   theses:
   - id: asrp-science.s-jrn-4#t1
     text_en: 'The claim for article 003 (hyperbolic field) reads: ''confirmed, though preliminary, empirical line''; patent.'

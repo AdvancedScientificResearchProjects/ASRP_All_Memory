@@ -42,14 +42,14 @@ statements:
   - id: era-2020-school.covid-article-published-2020-10-09#t3
     text_en: The article is dated 2020-10-09 in the media archive metadata.
 - statement: era-2020-school.press-mentions-2021-2024
-  revision: 1d1fa889085522286fb0f346d91ae3cd2959481510b231fc9aa42129d3a2b207
+  revision: 632b2abfca7929d52bbdfa5654c51c1f85f599e2f251faff0229b13121495ce4
   theses:
   - id: era-2020-school.press-mentions-2021-2024#t1
     text_en: 'The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10.'
   - id: era-2020-school.press-mentions-2021-2024#t2
     text_en: 'The archive''s index called the 29 items third-party coverage.'
   - id: era-2020-school.press-mentions-2021-2024#t3
-    text_en: 'Eight of the 28 opened items are written or co-written by ASRP people.'
+    text_en: 'Eight of the 28 items that were read are written or co-written by ASRP people.'
 - statement: era-2020-school.channels-17-15-daat-artifact
   revision: 3c1510b4048f1a1646f9435f69e830f44a965ab625d174937ab01b7b34edd992
   theses:

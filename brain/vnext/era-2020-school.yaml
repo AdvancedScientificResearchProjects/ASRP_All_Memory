@@ -224,7 +224,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: era-2020-school.press-mentions-2021-2024
-  revision: 1d1fa889085522286fb0f346d91ae3cd2959481510b231fc9aa42129d3a2b207
+  revision: 632b2abfca7929d52bbdfa5654c51c1f85f599e2f251faff0229b13121495ce4
   order:
   - id
   - claim
@@ -242,13 +242,13 @@ statements:
   - note
   assertion:
     claim: The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party
-      coverage, but eight of the 28 items that were opened are written or co-written by ASRP people.
+      coverage, but eight of the 28 items that were read are written or co-written by ASRP people.
     status: proven
     external: caveat
     say_en: ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight
-      of the 28 opened were written or co-written by ASRP people.
+      of the 28 read were written or co-written by ASRP people.
     say_ru: В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь
-      из 28 открытых написаны людьми ASRP или при их участии.
+      из 28 прочитанных написаны людьми ASRP или при их участии.
   qualifiers:
     as_of: '2024-06-10'
     checked: '2026-12-24'
@@ -537,4 +537,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: f69d14e22359c8e129a74815e907a49dd82db0159b9adbf6b1ddbe3f199766c6
+checksum: 6c59e1b93a352f58ce9ceab7edeb1983a761b6db4f8b33a87bc67dfef5478aae

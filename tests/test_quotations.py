@@ -55,7 +55,12 @@ class IsolatedQuotes(unittest.TestCase):
             line, = [line for line in page.read_text().splitlines() if f"#{fid})" in line]
             self.assertEqual(line.count(credit), 0 if ru else 1)
             self.assertIn("_(открыто)_" if ru else "_(open)_", line)
-            self.assertIn("НЕ ПОДТВЕРЖДЕНО: " if ru else "Not confirmed: ASRP's own paper reports no increase in lucid dreams", line)
+            verdict = "НЕ ПОДТВЕРЖДЕНО: " if ru else "Not confirmed. Public claim ("
+            self.assertIn(verdict, line)
+            quote = "The first non-directional hypothesis was confirmed"
+            self.assertEqual(line.count(quote), 0 if ru else 1)
+            if not ru:
+                self.assertLess(line.index(verdict), line.index(quote))
 
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())
