@@ -239,7 +239,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: gfs.publication-chain-cites
-  revision: 2aa689c7b62c29d9a16fcd4b7a24e0c956100ecd8b4aa0a0b259ab5a232cc5c9
+  revision: 1d1320ee59706b27174c13e486b0f9e23df93f285a6dd5b1843f05f74929a63a
   order:
   - id
   - claim
@@ -262,14 +262,16 @@ statements:
       calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
     status: proven
     external: ok
-    say_en: Each later ASRP paper in the forecasting line cites the earlier ones.
-    say_ru: Каждая следующая статья линии прогнозирования цитирует предыдущие.
+    say_en: The 2024 forecasting paper cites three earlier ASRP works (lucid-dream induction, dream synchronisation, Banchenko-Market);
+      the 2025 white paper cites the 2023 Banchenko-Market paper.
+    say_ru: Статья 2024 года о прогнозировании ссылается на три ранние работы ASRP (индукция осознанных снов, синхронизация
+      снов, Banchenko-Market), а whitepaper 2025 года — на статью Banchenko-Market 2023 года.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: gfs.publication-chain-cites@2026-11-20
     derived_from:
     - pub-forecasting-banchenko-technology.doi
     - pub-dream-synchronisation.doi
@@ -303,7 +305,7 @@ statements:
   extensions:
     note: page numbers are PDF pages; verified by text extraction 2026-11-20
 - id: gfs.paper-2024-dream-count-breakdown
-  revision: 355e15f4ddff08a07d44288ba2d4e6c36989c0debf68a83c9fb49fb752853006
+  revision: 1aeea436b73f255d1cb5a1efe93f4c26db545c422835ab8b98ec303f8370dbd9
   order:
   - id
   - claim
@@ -324,14 +326,16 @@ statements:
       22. The dream-activity observations it describes run over three years from late 2017.
     status: proven
     external: caveat
-    say_en: The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
-    say_ru: В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
+    say_en: The 2024 paper assigns 16 of 158 dreams to the supposed near future. Its three categories account for 136 dreams,
+      leaving 22 unclassified.
+    say_ru: По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему. Три категории охватывают 136
+      снов, ещё 22 не классифицированы.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: gfs.paper-2024-dream-count-breakdown@2024-07-04
   measurement: {}
   evidence:
     source:
@@ -422,4 +426,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 76868bafdb1475c52efdddfcce4198b862ebc9c33dc434b4630ef4d166794cc7
+checksum: af0c7956c5e950b05d5e2b842aa2a2f8dd1ab30458ebefaae2c6f7bc07d902e3

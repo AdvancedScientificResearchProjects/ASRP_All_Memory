@@ -239,7 +239,7 @@ statements:
       archive: unknown
     ledger: S-JRN-4
 - id: asrp-science.s-jrn-5
-  revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
+  revision: 0902bd7d1faf982f6686996eaa7cbdee32b14399cfb4fa045382f436d9701cd8
   order:
   - id
   - claim
@@ -258,15 +258,15 @@ statements:
       proof''; the fifth aspect is self-declared speculative; no experiment; no full English text.'
     status: stated
     external: caveat
-    say_en: Article 002 on reincarnation admits there is no unambiguous empirical proof; its authors call its fifth aspect
-      speculative.
-    say_ru: Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента
-      нет; нет английского полного текста
+    say_en: Article 002 acknowledges that there is no unambiguous empirical proof and calls its fifth aspect speculative.
+      There is no experiment or full English text.
+    say_ru: Статья 002 признаёт отсутствие однозначного эмпирического доказательства и называет пятый аспект спекулятивным.
+      Нет эксперимента и полного английского текста.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-science.s-jrn-5@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -287,7 +287,7 @@ statements:
       archive: unknown
     ledger: S-JRN-5
 - id: asrp-science.oq-jrn-1
-  revision: 8ebba7bb90358740cb104e1b733159c73327a0932972e379ba70fecae7dc34e0
+  revision: ae66b34e00ee2f825d457cc09fcf89ae4167a7f1ffd4d746d628969a0031f388
   order:
   - id
   - claim
@@ -307,16 +307,17 @@ statements:
       statement for a sample including children and older adults; date 13 September 2025 vs DOI year 2026 and DB date 2026-04-11.'
     status: open
     external: 'no'
-    say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-    say_ru: 'Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11
-      % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится
-      с табл. 1–2; сравнительные «arms» без описания; в статье не описан статистический метод и нет заявления об этике исследования
-      с участием детей и пожилых людей; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11'
+    say_en: 'Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from
+      tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data
+      only with this caveat.'
+    say_ru: 'Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2,
+      статистический метод не описан, заявления об этике нет, даты расходятся. Не устранено; эти данные приводить только с
+      оговоркой.'
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-science.oq-jrn-1@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -332,7 +333,7 @@ statements:
   extensions:
     ledger: JRN-1
 - id: asrp-science.oq-jrn-3
-  revision: aedf62d6baff1a5f31cd00c3adb8c06fc3a3ccba6bb100a5777e57f87062aeb8
+  revision: 2f455a492192f2cbe79a93e10f793f524ca9cbb6dd8465e7f2e9154198ab0923
   order:
   - id
   - claim
@@ -353,17 +354,18 @@ statements:
       carry no evidential force.'
     status: open
     external: 'no'
-    say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-    say_ru: 'Статья 003: «confirmed» (§6) против потери значимости после поправки (§3); «preregistered prior to data collection»
-      против ссылки [1] — общая рамочная регистрация и [2] (дрожжи) недоступна; Figure 1 показывает детектор Groq 33.3 %,
-      не упомянутый в тексте; даты (обложка июнь, Crossref 2026-07-18, БД 2026-07-19); 002 «Issue №2» против «Issue 1 · Article
-      2»; 002 (май) ссылается на эмпирические корреляты в растениях/плазме, а 003 (июнь) говорит, что фото растений не несут
-      доказательной силы'
+    say_en: Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead
+      to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the
+      text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this
+      caveat.
+    say_ru: Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей
+      рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся,
+      а у статьи 002 противоречивые номера выпуска. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-science.oq-jrn-3@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -379,7 +381,7 @@ statements:
   extensions:
     ledger: JRN-3
 - id: asrp-science.site-no-editorial-pages
-  revision: cbbd0f77bcf1e5d6d3553fd5641b188762d4970d688f1130b3325dc277be037c
+  revision: 6604edb50fbe543589c326158d4bdfc0e969935c50dfbe686c6979b98e66f007
   order:
   - id
   - claim
@@ -398,14 +400,14 @@ statements:
       archive or contacts page.
     status: proven
     external: caveat
-    say_en: The journal site shows no editorial board or issue archive.
-    say_ru: На сайте журнала нет редколлегии и архива выпусков.
+    say_en: On 9 July 2026 the crawl found no editorial board listing or issue archive on the journal site.
+    say_ru: 09.07.2026 на сайте журнала не нашли сведений о редколлегии и архива выпусков.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-science.site-no-editorial-pages@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -421,7 +423,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: asrp-science.003-uses-school-cohort
-  revision: 55938adecf9fe023bca83cd7a1d1629ee39fc7f5b4d9fba470ee5482850e5b9f
+  revision: 9e90ca5468de0ee1c8b9309b90bbb64660a4af16646df92d96e1895122c8de28
   order:
   - id
   - claim
@@ -442,14 +444,15 @@ statements:
     claim: Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12th.education, the April 2026 cohort'.
     status: stated
     external: caveat
-    say_en: The yeast data were collected by a school-affiliated group; no external lab.
-    say_ru: Данные по дрожжам собрала группа при школе; внешней лаборатории нет.
+    say_en: Article 003 describes the yeast arm as a laboratory study at arcanum12th.education with the April 2026 cohort.
+    say_ru: В методах статьи 003 дрожжевой опыт описан как лабораторное исследование на базе arcanum12th.education, группа
+      апреля 2026 года.
   qualifiers:
     as_of: '2026-04-30'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-science.003-uses-school-cohort@2026-04-30
   measurement: {}
   evidence:
     source:
@@ -651,7 +654,7 @@ statements:
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490; sources/research-hub/metadata.yaml:588
       -> 600; sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.crossref-records-typed-dataset
-  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  revision: 51cc777f3cc55cfb6b62966e96357126e84add7824f303acf144656a08ca6ae5
   order:
   - id
   - claim
@@ -673,14 +676,16 @@ statements:
       0. Crossref registration is a paid membership service and is not a review or indexing of content.'
     status: proven
     external: caveat
-    say_en: ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed.
-    say_ru: ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.
+    say_en: 'On 20 November 2026 the three ASRP DOIs were listed as datasets in Crossref. The texts are self-published: DOI
+      registration is not peer review, and no peer review is documented.'
+    say_ru: '20.11.2026 три DOI ASRP в Crossref имели тип dataset. Это самостоятельные публикации: регистрация DOI не означает
+      рецензирования, и рецензирование не задокументировано.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-science.crossref-records-typed-dataset@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -721,7 +726,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-science.external-venues-summary-2026-11-20
-  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  revision: 1807b630e1fe5693dc5d35bb0251a3cc519920b687e806a103cf536b074955bd
   order:
   - id
   - claim
@@ -745,16 +750,16 @@ statements:
       9 to 33 days (11, 20, 9, 10 and 33). Only the Moscow Economic Journal has a national listing (VAK K3, RINC).'
     status: proven
     external: caveat
-    say_en: ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published',
-      never 'peer-reviewed in a leading journal'.
-    say_ru: Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано»,
-      но не «рецензировано в ведущем журнале».
+    say_en: On 20 November 2026 the DOIs of all six ASRP papers published outside ASRP.science resolved in Crossref. None
+      of the six journals was found in DOAJ or the NLM Catalog. Say 'published', never 'peer-reviewed in a leading journal'.
+    say_ru: 20.11.2026 DOI всех шести статей ASRP, вышедших вне ASRP.science, открывались в Crossref. Ни один из шести журналов
+      не нашли в DOAJ и NLM Catalog. Говорить «опубликовано», но не «рецензировано в ведущем журнале».
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-science.external-venues-summary-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -834,4 +839,4 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: cd6f7681128f46d09bf4e650a6ec96c0eff16470f1890e3aad502a86b346fbb6
+checksum: 1552acbc3b248973dd4ae0191e2a69a9ac2110f7b6a2c594c39efddd2ecec64b

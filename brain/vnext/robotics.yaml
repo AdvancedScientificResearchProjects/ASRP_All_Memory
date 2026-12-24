@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: robotics.public-catalog-entry-2026-12-21
-  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  revision: cddfcbaad2949b9c0ecdbda3cfbc4fe7ac44ecbb86534272866d9e9d05f616cf
   order:
   - id
   - claim
@@ -91,15 +91,16 @@ statements:
       listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on
-      the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the
+      page); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности
+      и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: robotics.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -145,4 +146,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 0f2e90e479059d8d1b314addf0d43203f8d2915ec1c339b8de70078bc345f243
+checksum: 20de72fc885e995c6fe8ac38ff53f8a312ade0fef699320209ea49d975c4292a

@@ -158,12 +158,13 @@ The repository front page counts: 101 photographs, 11 scanned protocol PDFs, 47 
 
 ### `hyperbolic-blood-plasma.first-concept-text`
 
-Not for outside use (status: documented): A "temporal medicine" text on plasma was written in January 2026.
+Not for outside use (status: documented): The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January 2026. No publication date is given.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-01-26 · checked 2026-11-20 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-01-26 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml#L9
-- **Say (EN):** Not for outside use (status: documented): A "temporal medicine" text on plasma was written in January 2026.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Текст о «временной медицине» с плазмой написан в январе 2026 года.
+- **Say (EN):** Not for outside use (status: documented): The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January 2026. No publication date is given.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Запись о тексте «Время как лекарство», где описана обработка плазмы крови, создана 26 января 2026 года. Дата публикации не указана.
+- **Replaces:** `hyperbolic-blood-plasma.first-concept-text@2026-01-26`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.gwa9e-timing-field"></a>
@@ -363,12 +364,13 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 ### `hyperbolic-blood-plasma.oq-blp-1`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): The plasma protocols disagree on exposure time (from 30 to 94 minutes), tubes and centrifuge settings; the anticoagulant type is not verified. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/experiment_protocol_en.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Протоколы расходятся: время экспозиции (≈1 ч 12 мин / 35–40 / 30 мин / окна 68–94 мин в логах); пробирки и центрифуга (EDTA, 3000 об/мин, 10 мин в issue 3 против без антикоагулянта в issue 1 и 2000 об/мин, 5 мин в логах); **тип антикоагулянта NOT VERIFIED**
+- **Say (EN):** Not for outside use (status: open): The plasma protocols disagree on exposure time (from 30 to 94 minutes), tubes and centrifuge settings; the anticoagulant type is not verified. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Протоколы по плазме расходятся во времени экспозиции (от 30 до 94 минут), пробирках и режиме центрифуги; тип антикоагулянта не проверен. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-blood-plasma.oq-blp-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.oq-blp-2"></a>
@@ -403,12 +405,13 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-blood-plasma.oq-blp-4`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): The plasma reports contradict themselves: the 25 February one gives channel 19 the highest lysis while its table has channel 21 higher (0.626 against 0.595); fibrinogen is 'In Progress' yet has r = 0.72. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21 > контроль, при том что в строке Gemini контроль 26.3 % выше ch21 15.8 %; issue 5: фибриноген «In Progress», но r=0.72; PT/APTT «Complete» при папках «planned»; «8 LLM+CV моделей» против 4 семейств провайдеров
+- **Say (EN):** Not for outside use (status: open): The plasma reports contradict themselves: the 25 February one gives channel 19 the highest lysis while its table has channel 21 higher (0.626 against 0.595); fibrinogen is 'In Progress' yet has r = 0.72. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Отчёты по плазме противоречат себе: 25 февраля высший лизис приписан каналу 19, а в таблице он у канала 21 (0,626 против 0,595); фибриноген помечен «In Progress», но для него дан r = 0,72. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-blood-plasma.oq-blp-4@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.oq-blp-7"></a>
@@ -416,12 +419,13 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-blood-plasma.oq-blp-7`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): In the plasma study the mirror README (423 lines) differs from the root one (504 in the earlier version); issues 4, 7 and 9 exist only as table rows. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not found in the part that was read · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** not found in the part that was read · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Зеркальный README (423 строки) расходится с корневым (504 в прежней версии); issues 4, 7, 9 существуют только строками таблицы
+- **Say (EN):** Not for outside use (status: open): In the plasma study the mirror README (423 lines) differs from the root one (504 in the earlier version); issues 4, 7 and 9 exist only as table rows. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В исследовании плазмы зеркальный README (423 строки) расходится с корневым (504 в прежней версии); задачи (issues) 4, 7 и 9 есть только как строки таблицы. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-blood-plasma.oq-blp-7@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.osf-prereg-8q42f"></a>
@@ -504,10 +508,11 @@ The dataset exists as described: 7 patients, 101 photos; photos match logs.
 
 One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3); not separable from position preference because labels are fixed order A control / B ch19 / C ch21 with no shuffle.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
-- **Say (EN):** The 11-of-19 result is one model run and cannot be separated from position preference.
-- **Говорить (RU):** Один слепой прогон Gemini выбрал канал 19 в 11 из 19 триплетов (B=11, A=5, C=3) - Не отделим от предпочтения позиции: метки фиксированного порядка A контроль / B ch19 / C ch21, shuffle нет
+- **Say (EN):** In one blind run Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded.
+- **Говорить (RU):** В одном слепом прогоне Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено.
+- **Replaces:** `hyperbolic-blood-plasma.s-blp-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.s-blp-3"></a>
@@ -517,10 +522,11 @@ One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3); not
 
 CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when cropped to plasma (47.8 % to 34.3 %), so it is tube context; best CV verdict by the authors is 'suggestive but inconclusive' (p=0.1462).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
-- **Say (EN):** Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict.
-- **Говорить (RU):** CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462)
+- **Say (EN):** No CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops.
+- **Говорить (RU):** На 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез.
+- **Replaces:** `hyperbolic-blood-plasma.s-blp-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.s-blp-4"></a>

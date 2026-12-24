@@ -14,7 +14,7 @@ sources:
   s-15d6fb0179821ec217a1c525f8a42f4accd608d879de27e873c864b1347ee88f: sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:15
 statements:
 - id: press-2022-02-22-future-belongs-to-dreams.what
-  revision: 549f2928516bf857b81f3c74e89d24c577be42f4ebf6e3f12fc77e0809061155
+  revision: 9e73741ae3cb56d001332ab46648c7686f197261dd02b03b4aa6d94911ebfe85
   order:
   - id
   - claim
@@ -31,17 +31,19 @@ statements:
   assertion:
     claim: 'AiF Samara article "The Future Belongs to Dreams: Why the World''s Intelligence Services Study Lucid Dreaming",
       2022-02-22, co-bylined by Denis Banchenko; the archive holds metadata only (no full text) and marks it live on 2026-07-10;
-      the note says it references the RAS institute and NeuroIDSS.'
+      the note mentions its statements about a joint project with a RAS institute.'
     status: proven
     external: caveat
-    say_en: AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko.
-    say_ru: В феврале 2022 года «АиФ-Самара» опубликовала статью об исследованиях осознанных снов, соавтор — Денис Банченко.
+    say_en: Archive metadata lists a 22 February 2022 AiF Samara article on dreams co-authored by Denis Banchenko. The archive
+      lacks the full text.
+    say_ru: По метаданным архива, 22.02.2022 в «АиФ-Самара» вышла статья о снах в соавторстве с Денисом Банченко. Полного
+      текста в архиве нет.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-02-22-future-belongs-to-dreams.what@2026-07-10
   measurement: {}
   evidence:
     source:
@@ -57,7 +59,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18
-  revision: 67238604ad71d7558990d085568a13db288c601a13f1969a3309cefafc098025
+  revision: fe1d021866fe637afe13cc3ce9706e1d98d2c05c8dea67c26ff3faf33877c93d
   order:
   - id
   - claim
@@ -81,17 +83,16 @@ statements:
       to the same AiF URL only as a PROBABLE match needing manual check.
     status: stated
     external: 'no'
-    say_en: A January 2022 item reports that a RAS laboratory head and Banchenko "agreed" on a joint experiment funded by
-      Banchenko; this is the item's statement only, the outcome is not documented and the original URL is only a probable
-      match.
-    say_ru: Заметка января 2022 года сообщает, что руководитель лаборатории РАН и Банченко «договорились» о совместном эксперименте
-      на средства Банченко; это только утверждение заметки, результат не задокументирован, исходный URL - лишь вероятное совпадение.
+    say_en: An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and
+      that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match.
+    say_ru: В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном
+      эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение.
   qualifiers:
     as_of: '2022-01-18'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2026-11-21
+    supersedes: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18
   measurement: {}
   evidence:
     source:
@@ -125,4 +126,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13 New version 2026-12-21 (round
       4 narrowing): say marked as the item''s own statement.'
-checksum: 04ce7fc04ac42b5163a7a8347cd7bb1a9612c391234c57b6b268013f8b442e21
+checksum: 4ab9f9c6254357e650851f6421f53333c948b21848560bfe99e13f4207f35cf3

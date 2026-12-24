@@ -9,16 +9,16 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18`
 
-Not for outside use (status: stated): A January 2022 item reports that a RAS laboratory head and Banchenko "agreed" on a joint experiment funded by Banchenko; this is the item's statement only, the outcome is not documented and the original URL is only a probable match.
+Not for outside use (status: stated): An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L9-L13
-- **Say (EN):** Not for outside use (status: stated): A January 2022 item reports that a RAS laboratory head and Banchenko "agreed" on a joint experiment funded by Banchenko; this is the item's statement only, the outcome is not documented and the original URL is only a probable match.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Заметка января 2022 года сообщает, что руководитель лаборатории РАН и Банченко «договорились» о совместном эксперименте на средства Банченко; это только утверждение заметки, результат не задокументирован, исходный URL - лишь вероятное совпадение.
-- **Replaces:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2026-11-21`
+- **Say (EN):** Not for outside use (status: stated): An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение.
+- **Replaces:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-02-22-future-belongs-to-dreams.what"></a>
@@ -26,10 +26,11 @@ Not for outside use (status: stated): A January 2022 item reports that a RAS lab
 
 ### `press-2022-02-22-future-belongs-to-dreams.what`
 
-AiF Samara article "The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming", 2022-02-22, co-bylined by Denis Banchenko; the archive holds metadata only (no full text) and marks it live on 2026-07-10; the note says it references the RAS institute and NeuroIDSS.
+AiF Samara article "The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming", 2022-02-22, co-bylined by Denis Banchenko; the archive holds metadata only (no full text) and marks it live on 2026-07-10; the note mentions its statements about a joint project with a RAS institute.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L11
-- **Say (EN):** AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko.
-- **Говорить (RU):** В феврале 2022 года «АиФ-Самара» опубликовала статью об исследованиях осознанных снов, соавтор — Денис Банченко.
+- **Say (EN):** Archive metadata lists a 22 February 2022 AiF Samara article on dreams co-authored by Denis Banchenko. The archive lacks the full text.
+- **Говорить (RU):** По метаданным архива, 22.02.2022 в «АиФ-Самара» вышла статья о снах в соавторстве с Денисом Банченко. Полного текста в архиве нет.
+- **Replaces:** `press-2022-02-22-future-belongs-to-dreams.what@2026-07-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

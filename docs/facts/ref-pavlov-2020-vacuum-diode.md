@@ -11,12 +11,13 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The publisher page abstract says the article describes experiments on the high-current pulsed electron accelerator Terek-2 which "in their main features, reproduce the results obtained earlier in the Proton-21 laboratory", motivated by an attempt to test the hyperbolic-lens idea of the same authors. The paper reports observations (anode destruction, elements not in the listed electrode composition), calls them preliminary and leaves the mechanism open. It does not report a detected hyperbolic field. The standing of the Proton-21 results it reproduces was not checked in this pass.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **State of the source** https://journals.rudn.ru/metaphysics/article/view/26242: not checked automatically (last visit 2026-12-24)
-- **Say (EN):** The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it.
-- **Говорить (RU):** Авторы идеи гиперболического поля опубликовали в 2020 году один поисковый эксперимент на ускорителе; результаты названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The authors call the Terek-2 results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results were not independently checked in this review.
+- **Говорить (RU):** Авторы называют результаты опытов на Терек-2 предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21» в этом обзоре независимо не проверяли.
+- **Replaces:** `ref-pavlov-2020-vacuum-diode.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-pavlov-2020-vacuum-diode.reading"></a>
 <a id="ref-pavlov-2020-vacuum-diode.reading"></a>

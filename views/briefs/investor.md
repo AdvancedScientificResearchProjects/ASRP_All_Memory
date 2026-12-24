@@ -16,7 +16,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>US copyright registrations</b> (3)</summary>
 
 - Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>[us-copyrights.four-registrations](../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
-- 3 related US copyright registrations - records of works, not patents. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 - TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>[us-copyrights.not-a-patent](../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>
@@ -32,7 +32,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. (fact dated 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+- The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified. (fact dated 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
@@ -168,7 +168,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
 - The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
-- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 

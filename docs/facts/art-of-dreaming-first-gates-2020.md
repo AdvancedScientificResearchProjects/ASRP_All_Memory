@@ -22,15 +22,16 @@ Not for outside use (status: documented): One 2020 lecture on the school hub rep
 
 ### `art-of-dreaming-first-gates-2020.adrenochrome-lecture`
 
-Not for outside use (status: stated): The course taught four states - waking, sleep, lucid dream and a fourth "magical" state; its adrenochrome biochemistry is unsupported and not used.
+Not for outside use (status: stated): The lecture names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-09-25 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2020-09-25 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md#L107
-- **Say (EN):** Not for outside use (status: stated): The course taught four states - waking, sleep, lucid dream and a fourth "magical" state; its adrenochrome biochemistry is unsupported and not used.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Курс учил о четырёх состояниях - бодрствование, сон, осознанный сон и четвёртое «магическое»; его биохимия адренохрома не подтверждена и не используется.
+- **Say (EN):** Not for outside use (status: stated): The lecture names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять.
+- **Replaces:** `art-of-dreaming-first-gates-2020.adrenochrome-lecture@2020-09-25`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-castaneda"></a>
@@ -69,10 +70,11 @@ The lecture distinguishes degrees of shift: a slight shift changes opinions and 
 
 The lecture names "fragmentarity": after a strong shift the previous world and perception become unavailable and only a memory remains "or not even memories, if memory is not trained enough"; in sleep, lucid dreaming, deep meditation or under psychotropic substances a person "may lose full self-identification together with memories" because of breaks in awareness, memory and perception.
 
-- **Status:** documented · **source support:** supports · **as of** 2020-11-07 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-11-07 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L219
-- **Say (EN):** The 2020 lecture already says dream memory is lost unless memory is trained - the reason a dream journal has to be written at once.
-- **Говорить (RU):** Уже лекция 2020 года говорит, что память о сне теряется, если память не тренирована, - поэтому дневник снов пишут сразу.
+- **Say (EN):** A 2020 lecture says that after a strong "assembly point" shift even memories of the previous world may be gone if memory is not trained enough.
+- **Говорить (RU):** По лекции 2020 года, после сильного сдвига «точки сборки» от прежнего мира может не остаться даже воспоминаний, если память недостаточно тренирована.
+- **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-fragmentarity@2020-11-07`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-physics-analogy"></a>
@@ -185,8 +187,8 @@ The course "The Art of Dreaming - The First Gates" is described in its lecture f
 
 - **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135
-- **Say (EN):** The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
-- **Говорить (RU):** Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
+- **Say (EN):** Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice, in four cycles.
+- **Говорить (RU):** Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой, в четыре цикла.
 - **Replaces:** `art-of-dreaming-first-gates-2020.course-shape@2020-11-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -197,13 +199,14 @@ The course "The Art of Dreaming - The First Gates" is described in its lecture f
 
 The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres and subcortex of all sleeping people "are joined by means of biological communication systems into a single network", forming "a kind of biological mainframe". This is the author's thesis; the lecture offers no measurement of it in humans.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L9
-- **Say (EN):** In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether any trace of that can be measured.
-- **Говорить (RU):** В 2020 году основатель школы учил, что спящие умы, возможно, образуют единую сеть; исследования снов ASRP проверяют, можно ли измерить хоть какой-то её след.
+- **Say (EN):** In a 2020 lecture the author claims that sleepers in REM sleep join one network; the lecture offers no measurement of it in humans.
+- **Говорить (RU):** В лекции 2020 года автор утверждает, что люди в фазе REM объединяются в единую сеть; измерений такой сети у людей в лекции нет.
+- **Replaces:** `art-of-dreaming-first-gates-2020.dreams-lecture-network-claim@2020-11-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits"></a>
@@ -269,15 +272,16 @@ Not for outside use (status: documented): ASRP materials state this; it is not s
 
 ### `art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology`
 
-The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion at puberty and decline with age. These parts are ordinary physiology retold without references.
+The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion at puberty and decline with age. These parts are ordinary physiology retold with links mostly to encyclopedia pages.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-09-28 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2020-09-28 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L375
-- **Say (EN):** The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom dark.
-- **Говорить (RU):** Лекция учит, что свет ночью прерывает выработку мелатонина - простая физиология, стоящая за требованием тёмной спальни.
+- **Say (EN):** The lecture says a brief light pulse is enough to interrupt melatonin production.
+- **Говорить (RU):** Лекция утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина.
+- **Replaces:** `art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.eleven-dimensions-thesis"></a>

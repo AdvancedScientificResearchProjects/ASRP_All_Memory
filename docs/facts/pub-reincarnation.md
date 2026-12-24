@@ -66,14 +66,15 @@ Not for outside use (status: documented): The article proposes experiments that 
 
 Publication #9 'Reincarnation...' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-05-17 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-05-17 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, not independently peer-reviewed).
-- **Говорить (RU):** Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самиздат, без независимого рецензирования).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, no peer review documented).
+- **Говорить (RU):** Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание, рецензирование не задокументировано).
+- **Replaces:** `pub-reincarnation.published-2026-05-17@2026-05-17`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-reincarnation.speculative-disclaimer"></a>
 <a id="pub-reincarnation.speculative-disclaimer"></a>

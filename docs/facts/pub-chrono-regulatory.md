@@ -66,11 +66,12 @@ The planned plant RCT was not run — all 13 cells are empty.
 
 Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The yeast effect appears in two of three cycles; the first cycle reverses it.
-- **Говорить (RU):** Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** The yeast CH17 figure of +83% applies to two of three cycles. Cycle 1 reverses the order.
+- **Говорить (RU):** Для дрожжей показатель CH17 +83% относится к двум из трёх циклов. В первом порядок обратный.
+- **Replaces:** `pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
 <a id="pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
@@ -79,14 +80,15 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (combined report on three experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003; on the website since 2026-07-19, Crossref deposit date 2026-07-18.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
-- **Говорить (RU):** Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
+- **Говорить (RU):** Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано.
+- **Replaces:** `pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-chrono-regulatory.nine-limitations"></a>
 <a id="pub-chrono-regulatory.nine-limitations"></a>

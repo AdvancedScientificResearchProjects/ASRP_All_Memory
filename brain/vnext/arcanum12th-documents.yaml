@@ -189,7 +189,7 @@ statements:
     note: 'New version: the documents hub removed the machine-translation refusal line on 2026-12-19 (commit 4ee67e3) and
       added the incompleteness note (old: the file had 50 lines and ended with a translation-tool refusal sentence).'
 - id: arcanum12th-documents.gaia-proven-vs-cited-page
-  revision: bb53c327203cfaf4823f2a21e23b21ef57eeec91ed683d793fc3d971b3aed452
+  revision: e8e331afb38600c0bef5338870b9ee013b3db11434806eb627b0c9bb2fe49b8a
   order:
   - id
   - claim
@@ -210,14 +210,14 @@ statements:
       find weakly supported and does not say it is proven.
     status: stated
     external: 'no'
-    say_en: The Gaia hypothesis is not proven; the school text overstates it.
-    say_ru: Гипотеза Геи не доказана; текст школы преувеличивает.
+    say_en: The school calls the Gaia hypothesis proven. The cited page does not.
+    say_ru: Школа назвала гипотезу Геи доказанной. Цитируемая страница этого не утверждает.
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-12
-    supersedes: null
+    supersedes: arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12
   measurement: {}
   evidence:
     source:
@@ -1905,4 +1905,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 3ffd4fe7f3475e9017dc92747f634c28000208f41761778669db3243b963fee7
+checksum: 81c1849a291b2f205d464cd21db575cf62869d87ec993700a9895ef41c8e3144

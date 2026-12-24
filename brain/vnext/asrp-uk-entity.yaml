@@ -12,7 +12,7 @@ sources:
   s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed: https://find-and-update.company-information.service.gov.uk/company/11022831
 statements:
 - id: asrp-uk-entity.mf15-uk
-  revision: 6acb915f5825f39e6ec4725944079b285d914a24f113f99c512b4e7d14b25a56
+  revision: 72202e435bdb2773e14ee66d885e7ecb4a47956941b75c24b443fcd31c01ce39
   order:
   - id
   - claim
@@ -33,13 +33,14 @@ statements:
       and the reinstatement claim was refuted on 2026-07-14.
     status: refuted
     external: 'no'
-    say_en: The UK entity was dissolved in 2019; it is not being reinstated.
-    say_ru: Британская компания ликвидирована в 2019 году; восстановление не идёт.
+    say_en: The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on
+      14 July 2026.
+    say_ru: По канону британская компания ликвидирована в 2019 году. Заявление о её восстановлении опровергнуто 14.07.2026.
   qualifiers:
     as_of: 2026-07-14
     checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-uk-entity.mf15-uk@2026-07-14
   measurement: {}
   evidence:
     source:
@@ -63,4 +64,4 @@ statements:
     verified_by: provenance-auditor
     note: 'Line fixed 15->23. Companies House, company 11022831: dissolved on 26 March 2019 (read 2026-12-24).'
     ledger: MF-stale
-checksum: cf57abe069e91792d239bbca316c7517fe7fc7f6151dbbe2201ed2be9ab27309
+checksum: 05e516359dcfa671799750590ab0210ad38b134e2c91d83ca23e51035ce0c293

@@ -63,7 +63,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-kaptchuk-2010-open-label-placebo.finding
-  revision: 9d07f4e87a9441b17d02bbaef725754320707d3c3951ebbec192029785826c48
+  revision: 6b97f28b31a662855b6926f0434592a26f0d767137b42fe083c71234db3f5a6c
   order:
   - id
   - claim
@@ -84,16 +84,16 @@ statements:
       ± 1.3 at day 21, p = .002).'
     status: proven
     external: caveat
-    say_en: In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment
-      (Kaptchuk et al., 2010).
-    say_ru: В исследовании с 80 пациентами таблетки, открыто названные плацебо, всё равно улучшали симптомы по сравнению с
-      отсутствием лечения (Kaptchuk и др., 2010).
+    say_en: The abstract reports that among 80 patients with irritable bowel syndrome, mean global improvement scores at day
+      21 were 5.0 with open-label placebo and 3.9 without treatment.
+    say_ru: По аннотации исследования 80 пациентов с синдромом раздражённого кишечника, на 21-й день средняя оценка общего
+      улучшения была 5,0 при открытом плацебо и 3,9 без лечения.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-kaptchuk-2010-open-label-placebo.finding@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -165,4 +165,4 @@ statements:
       publisher: Public Library of Science (PLoS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 48c32d0fcf49c3348994748a4e98071676e9a1f0cf9bd35dbffd687e7f024599
+checksum: 344b8731bbce08f8186c67f007c9cc521763860af59956906448fd1cc92875ca

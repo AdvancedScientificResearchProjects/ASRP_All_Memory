@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 As described by the first author: 80 volunteers per study held a crystal for five minutes; half were primed with a text naming the sensations to expect; the crystal was either genuine quartz or a glass fake identical in appearance; the 2001 follow-up was double-blind and added a hypnotic-susceptibility measure. The vast majority reported at least one sensation; scores did not differ between real and fake crystals; they correlated with paranormal belief and with hypnotic susceptibility. Priming raised scores in the 1999 study but not in the 2001 one. Exact percentages are not given in the account.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **State of the source** https://www.skeptic.org.uk/?p=40532: moved to https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/ (checked 2026-12-24)
-- **Say (EN):** In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper).
-- **Говорить (RU):** В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).
+- **Say (EN):** According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility.
+- **Говорить (RU):** По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью.
+- **Replaces:** `ref-french-2001-crystal-power.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-ref-french-2001-crystal-power.record"></a>

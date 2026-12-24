@@ -35,13 +35,13 @@ Numbers, stages and dates below come only from facts sourced to the Patents Hub 
 - The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (as of 2026-06-06, Patents Hub; stated) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
 - The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (as of 2026-07-14, Patents Hub) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - No grant is documented for any of them; all are applications, not patents. (as of 2026-07-14, Patents Hub) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
-- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (as of 2026-05-12, Patents Hub) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (as of 2026-05-12, Patents Hub) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 
 <details><summary><b>US copyright registrations</b> (1)</summary>
 
-- 3 related US copyright registrations - records of works, not patents. (as of 2026-12-21, Patents Hub) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications. (as of 2026-12-21, Patents Hub) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 
 </details>
 

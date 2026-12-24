@@ -201,7 +201,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: pub-dream-synchronisation.tag-meme-table
-  revision: 34ca59d62b6f6c17cce1b40b9bd293cbe8a5065867ce6c2505a466d4d6c95265
+  revision: 2a415cac5ca16a94c70946d1533fb2db01f54ffc1a243bae954100db351f1462
   order:
   - id
   - claim
@@ -225,16 +225,16 @@ statements:
       6 to 3, bed 12 to 6).'
     status: proven
     external: caveat
-    say_en: 'After sixteen evenings of watching the same series, images from it turned up in more of the group''s dreams:
-      doors in 10 dreams instead of 5, trees in 8 instead of 4.'
-    say_ru: 'После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери
-      в 10 снах вместо 5, деревья в 8 вместо 4.'
+    say_en: In Table 1 of the dream-synchronisation paper, doors appeared in 5 dreams before shared viewing and 10 after,
+      trees in 4 and 8.
+    say_ru: В таблице 1 статьи о синхронизации снов двери до и после совместного просмотра встречались в 5 и 10 снах, деревья
+      в 4 и 8.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.tag-meme-table@2026-11-20
     derived_from:
     - series:dreams
     independent_sources: 1
@@ -369,7 +369,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-dream-synchronisation.lucid-dreams-did-not-rise
-  revision: 0eca48af57db813ac07eff48ffe26fc5982ebf8295dac238819b382676c9b7d9
+  revision: cfa0db0e785a11ec8ac95ce762411ea1fbb887a09f60787159d8b85b36ad784f
   order:
   - id
   - claim
@@ -393,14 +393,15 @@ statements:
       of 21 to 10 of 55.'
     status: proven
     external: caveat
-    say_en: 'Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.'
-    say_ru: 'Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо.'
+    say_en: 'Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper''s abstract describes the frequency
+      as stable.'
+    say_ru: 'Совместный просмотр не увеличил число осознанных снов: 62 до и 48 после. В аннотации статьи частота названа стабильной.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.lucid-dreams-did-not-rise@2026-11-20
     derived_from:
     - series:dreams
     independent_sources: 1
@@ -729,7 +730,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-dream-synchronisation.venue-status-2026-11-20
-  revision: 96f790c4a41cfcb74a9531476fd4944c06acb99dfa964c52dbe01ab91c3c0347
+  revision: e9cbfe0b235bc9b9d8a1819e2c47a08a3ee954c6cc11aabcf3f7f9696c01d630
   order:
   - id
   - claim
@@ -752,16 +753,16 @@ statements:
       dated 2024-01-18.'
     status: proven
     external: caveat
-    say_en: Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed
-      in PubMed or DOAJ; a preprint is on OSF.
-    say_ru: Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом
-      в PubMed и DOAJ; препринт размещён на OSF.
+    say_en: Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November
+      2026 the journal was not found in DOAJ or the NLM Catalog.
+    say_ru: Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast); препринт размещён на OSF. При проверке
+      20.11.2026 журнал не найден в DOAJ и NLM Catalog.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.venue-status-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -795,4 +796,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 9c3ba0f13ca9d846ad52d41265b79478ff9d0e7e4c7b37d2db19a2b86e78e5ff
+checksum: 212f83883d1562443a531202924d4f5389d8a55256f0a64def1ea6b3451c471b

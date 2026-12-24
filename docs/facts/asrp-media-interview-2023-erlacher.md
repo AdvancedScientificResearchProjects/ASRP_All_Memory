@@ -91,13 +91,14 @@ Erlacher: cue devices face the threshold problem (strong enough to enter the dre
 
 Erlacher on his own experience: with regular reality checks "you get more lucid dreams. But if you stop practicing, then you also decrease the frequency of your lucid dreams."
 
-- **Status:** stated · **source support:** supports · **as of** 2023-11-06 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-11-06 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L65
-- **Say (EN):** Erlacher: lucid-dream frequency rises with daily practice and falls when practice stops (his own experience). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
-- **Говорить (RU):** Эрлахер: частота осознанных снов растёт при ежедневной практике и падает, когда практику бросают (его опыт). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+- **Say (EN):** Erlacher reports more lucid dreams with regular reality checks and fewer after stopping. Campaign quotations require permission. The interview implies no endorsement.
+- **Говорить (RU):** По опыту Эрлахера, при регулярных проверках реальности осознанные сны учащаются, после прекращения практики становятся реже. Для цитирования в кампании нужно разрешение, интервью не означает поддержки.
+- **Replaces:** `asrp-media-interview-2023-erlacher.practice-drops@2023-11-06`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.uses-80-fun"></a>

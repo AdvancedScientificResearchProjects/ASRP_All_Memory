@@ -77,7 +77,7 @@ sources:
   s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6: ext/ASRP_Courses_Catalog/metadata.yaml:27
 statements:
 - id: arcanum12th-education.catalogue-14-courses
-  revision: 483344932c73b5ae5526471db52a9cb76e2f63834bcf94d9a9f6e3112aeb5607
+  revision: c5c0d6b4c534840fb04466d6a9678c85f70e3a12362755a5746305622358be8e
   order:
   - id
   - claim
@@ -95,14 +95,14 @@ statements:
     claim: The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
     status: proven
     external: ok
-    say_en: The platform catalogue has 14 courses.
-    say_ru: В каталоге платформы 14 курсов.
+    say_en: The catalogue showed 14 courses on 9 July 2026.
+    say_ru: 09.07.2026 каталог показывал 14 курсов.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: arcanum12th-education.catalogue-14-courses@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -118,7 +118,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.lessons-zero-8-of-14
-  revision: 56f5128edfce7f5464ee772faa43c91e84dbf2525cb8128f453a78bffc91fd1a
+  revision: 8a78550d1c07eb793b63425911692941cd9a3a1dde8f4018baf49a51827a3654
   order:
   - id
   - claim
@@ -136,14 +136,14 @@ statements:
     claim: 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
     status: proven
     external: caveat
-    say_en: Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction.
-    say_ru: У половины курсов каталога на 2026-07-09 не было видимых уроков.
+    say_en: In the 9 July 2026 extract, 8 of 14 courses showed zero lessons.
+    say_ru: В выгрузке от 09.07.2026 у 8 из 14 курсов было видно 0 уроков.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: arcanum12th-education.lessons-zero-8-of-14@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -356,7 +356,7 @@ statements:
     note: 'Verifier 2026-11-21: the writer''s layer counts (14+21+11+2+21) summed to 69, not 68; approximate counts marked
       "about"; the topic index rows sum to 65.'
 - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts
-  revision: d28c3c4e166b421422f97f17aad9a394d15c1337d6711dd3d786d00b5d56c3e4
+  revision: 818e5bc37775bef9cc29939a529078171ee8f4fdf873c1ed00cccb22394b2a59
   order:
   - id
   - claim
@@ -379,14 +379,14 @@ statements:
       Student counters shown beside them are site-reported and unverified.
     status: proven
     external: caveat
-    say_en: The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course.
-    say_ru: На сайте школы есть курс осознанных сновидений из 33 уроков и курс таро из 25 уроков.
+    say_en: On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons.
+    say_ru: 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -478,7 +478,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: arcanum12th-education.catalogue-lessons-62-of-14
-  revision: 4e548eb0e3f04a7cc7559af9f839f8e60806ff6cf2fc926eaea0a4297d814003
+  revision: 5255a0c0d1c5e1fac31bfc806c3ec141ba8f0b7c2a9f8cf961f23ac3bef1ba25
   order:
   - id
   - claim
@@ -499,14 +499,14 @@ statements:
       no card.'
     status: proven
     external: caveat
-    say_en: On the live platform two courses (lucid dreams, tarot) carry most of the lessons.
-    say_ru: На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро).
+    say_en: On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons.
+    say_ru: 09.07.2026 на курсы по осознанным снам и таро приходилось 58 из 62 видимых уроков.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -1190,4 +1190,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: c7b39141682ef10b2928321df79b8433b0ae84b472f0f3afe78e4530cff99c7f
+checksum: 2d74bbc9bc165486ec05ee1ccec2402126f4cdacab90545377c5ecec0b29a033

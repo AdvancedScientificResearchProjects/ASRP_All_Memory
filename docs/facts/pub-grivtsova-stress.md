@@ -100,8 +100,9 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 Web check 2026-11-20: the DOI is registered in Crossref with the journal itself as publisher ('American Journal of Medical and Clinical Research & Reviews', ISSN 2835-6276, first volume October 2022), cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed); its site names no separate publisher. The fee charged was not found.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.58372/2835-6276.1206
-- **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ.
-- **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
+- **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews'. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
+- **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog.
+- **Replaces:** `pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

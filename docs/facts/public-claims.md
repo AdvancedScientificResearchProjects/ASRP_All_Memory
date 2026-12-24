@@ -39,12 +39,13 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 
 ### `public-claims.all-dreams-prophetic-2021`
 
-Not for outside use (status: open): NOT FOUND: ASRP has no forecast track record; the 2024 forecasting paper has ten rows and no significant coefficient.
+Not for outside use (status: open): In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that claim.
 
-- **Status:** open · **source support:** supports in part · **as of** 2021-11-17 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L37
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: ASRP has no forecast track record; the 2024 forecasting paper has ten rows and no significant coefficient.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: у ASRP нет истории проверенных прогнозов.
+- **Status:** open · **source support:** not checked · **as of** 2021-11-17 · checked 2026-12-24 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L41
+- **Say (EN):** Not for outside use (status: open): In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that claim.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено.
+- **Replaces:** `public-claims.all-dreams-prophetic-2021@2021-11-17`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.asrpart-canvas-valuations-2024"></a>
@@ -52,12 +53,13 @@ Not for outside use (status: open): NOT FOUND: ASRP has no forecast track record
 
 ### `public-claims.asrpart-canvas-valuations-2024`
 
-Not for outside use (status: open): NOT FOUND: no valuation basis and no EEG pricing study.
+Not for outside use (status: open): The 2024 ASRPART interview proposes a pricing principle for dream paintings. No valuation basis was found.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2024-12-18 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L85
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no valuation basis and no EEG pricing study.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: основания оценки нет.
+- **Say (EN):** Not for outside use (status: open): The 2024 ASRPART interview proposes a pricing principle for dream paintings. No valuation basis was found.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью ASRPART 2024 года предложен принцип оценки картин по снам. Основания оценки не найдены.
+- **Replaces:** `public-claims.asrpart-canvas-valuations-2024@2024-12-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.atlantis-neurointerface-2021"></a>
@@ -110,13 +112,14 @@ Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share
 
 Not for outside use (status: stated): Stated only: DARPA is proposal-portal registration, not an award; the Tesla accreditation is stated, not documented here.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
 - **Say (EN):** Not for outside use (status: stated): Stated only: DARPA is proposal-portal registration, not an award; the Tesla accreditation is stated, not documented here.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: DARPA — регистрация в портале заявок, не награда.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: DARPA — регистрация в портале заявок, не награда; аккредитация Tesla заявлена, документа здесь нет.
+- **Replaces:** `public-claims.darpa-tesla-accreditations@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.dream-matching-database-2023"></a>
@@ -194,12 +197,13 @@ Original claim refuted. Correction — Contradicted by the public record: first 
 
 ### `public-claims.dubna-psycholinguistic-note-2025`
 
-Not for outside use (status: open): NOT FOUND: no examination report; statement about a named institution. Editorial review recommended.
+Not for outside use (status: open): The editorial note interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L99-L109
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no examination report; statement about a named institution. Editorial review recommended.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: заключения экспертизы нет.
+- **Say (EN):** Not for outside use (status: open): The editorial note interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Редакция истолковала паузу в интервью как подтверждение секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка.
+- **Replaces:** `public-claims.dubna-psycholinguistic-note-2025@2025-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.employee-dream-prediction-2024"></a>
@@ -220,12 +224,13 @@ Not for outside use (status: open): A researcher quoted by ASRP.media suggests t
 
 ### `public-claims.et-civilisations-fact-2025`
 
-Not for outside use (status: open): NOT FOUND: no evidence; ASRP's own UAP study separates testimony from measurement and has no such finding.
+Not for outside use (status: open): The register found no support for the founder's 10 August 2025 claims about extraterrestrial civilisations.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190-L331
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no evidence; ASRP's own UAP study separates testimony from measurement and has no such finding.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: доказательств нет.
+- **Say (EN):** Not for outside use (status: open): The register found no support for the founder's 10 August 2025 claims about extraterrestrial civilisations.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Реестр не нашёл подтверждений заявлениям основателя от 10.08.2025 о внеземных цивилизациях.
+- **Replaces:** `public-claims.et-civilisations-fact-2025@2025-08-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.first-media-interviews-2023"></a>
@@ -289,12 +294,13 @@ ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin o
 
 ### `public-claims.group-baikonur-kennedy-2025`
 
-Not for outside use (status: open): NOT FOUND: no document in memory places an ASRP entity or project at either site.
+Not for outside use (status: open): A 2025 Habr article claims an ASRP footprint from Baikonur to Kennedy Space Center. No supporting documents were found in memory.
 
-- **Status:** open · **source support:** supports · **as of** 2025-09-17 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2025-09-17 · checked 2026-12-24 · external: no
 - **Source:** https://habr.com/ru/articles/947040/
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no document in memory places an ASRP entity or project at either site.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документов о присутствии ASRP на Байконуре или в Космическом центре Кеннеди нет.
+- **Say (EN):** Not for outside use (status: open): A 2025 Habr article claims an ASRP footprint from Baikonur to Kennedy Space Center. No supporting documents were found in memory.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В статье на Habr 2025 года заявлено присутствие ASRP от Байконура до Космического центра Кеннеди. Подтверждающих документов в памяти не нашли.
+- **Replaces:** `public-claims.group-baikonur-kennedy-2025@2025-09-17`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.hr-systems-used-2024"></a>
@@ -397,12 +403,13 @@ Not for outside use (status: open): NOT FOUND: the article prints no test, p-val
 
 ### `public-claims.ions-conference-2024`
 
-Not for outside use (status: open): NOT FOUND: no date or document; the tooltip misdescribes the institute.
+Not for outside use (status: open): The ASRP.media conversation of 6 October 2024 mentions a conference with the Institute of Noetic Sciences. No conference date or supporting document was found.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/you-have-match/content.en.md#L91-L97
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no date or document; the tooltip misdescribes the institute.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: ни даты, ни документа.
+- **Say (EN):** Not for outside use (status: open): The ASRP.media conversation of 6 October 2024 mentions a conference with the Institute of Noetic Sciences. No conference date or supporting document was found.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В беседе ASRP.media от 06.10.2024 упомянута конференция с Institute of Noetic Sciences. Дата конференции и подтверждающий документ не найдены.
+- **Replaces:** `public-claims.ions-conference-2024@2024-10-06`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.journal-peer-reviewed"></a>
@@ -450,12 +457,13 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.lucid-rejuvenation-2021`
 
-Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measured rejuvenation or memory recovery; the two independent experts in the same article are cautious. Never repeat.
+Not for outside use (status: open): ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Never repeat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2021-11-17 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L13
-- **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measured rejuvenation or memory recovery; the two independent experts in the same article are cautious. Never repeat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни одно исследование ASRP не измеряло омоложение или восстановление памяти. Не повторять.
+- **Status:** open · **source support:** not checked · **as of** 2021-11-17 · checked 2026-12-24 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L17
+- **Say (EN):** Not for outside use (status: open): ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Never repeat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Материалы ASRP утверждают, что осознанный сон может омолодить тело или вернуть утраченную память; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Не повторять.
+- **Replaces:** `public-claims.lucid-rejuvenation-2021@2021-11-17`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.media-13-languages-100-articles"></a>
@@ -502,12 +510,13 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.named-companies-uap-2025`
 
-Not for outside use (status: open): NOT FOUND: only the corporate lineage is public record. Statement about named organisations; editorial review recommended.
+Not for outside use (status: open): A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate lineage is public record; no support for that activity was found. Editorial review is recommended.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: only the corporate lineage is public record. Statement about named organisations; editorial review recommended.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: публична только корпоративная история.
+- **Say (EN):** Not for outside use (status: open): A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate lineage is public record; no support for that activity was found. Editorial review is recommended.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью ASRP.media 2025 года сказано, что названные компании продолжают обратную разработку технологий UAP. Публична только корпоративная история; подтверждения этой деятельности не найдено. Рекомендуется редакционная проверка.
+- **Replaces:** `public-claims.named-companies-uap-2025@2025-08-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.neurointerface-partner-logo-2024"></a>
@@ -528,15 +537,16 @@ Not for outside use (status: open): NOT FOUND: no partnership document in memory
 
 ### `public-claims.nft-price-increase-2022`
 
-Not for outside use (status: stated): Stated only: a promise of financial return; no token price history in memory. Never repeat.
+Not for outside use (status: stated): A 2022 essay promised NFT buyers a rise in the token's price. No token price history was found in memory. Do not repeat the promise.
 
-- **Status:** stated · **source support:** supports · **as of** 2022-01-25 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L17
-- **Say (EN):** Not for outside use (status: stated): Stated only: a promise of financial return; no token price history in memory. Never repeat.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: обещание финансового дохода. Не повторять.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21
+- **Say (EN):** Not for outside use (status: stated): A 2022 essay promised NFT buyers a rise in the token's price. No token price history was found in memory. Do not repeat the promise.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В эссе 2022 года покупателям NFT обещан рост цены токена. История цены в памяти не найдена. Не повторять обещание.
+- **Replaces:** `public-claims.nft-price-increase-2022@2022-01-25`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.obe-room-accuracy-2022"></a>
@@ -557,13 +567,13 @@ Not for outside use (status: open): NOT FOUND: no reference given.
 
 ### `public-claims.padova-conference-2024`
 
-Not for outside use (status: open): NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement, programme or joint output is in memory.
+Not for outside use (status: open): Only ASRP reports a conference with University of Padova colleagues and a plan to combine research. No agreement or joint output was found in memory.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-21 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L119
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement, programme or joint output is in memory.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: конференция в Падуе и план объединить исследования заявлены только стороной ASRP; ни соглашения, ни программы, ни совместного результата в памяти нет.
-- **Replaces:** `public-claims.padova-conference-2024@2026-11-21`
+- **Say (EN):** Not for outside use (status: open): Only ASRP reports a conference with University of Padova colleagues and a plan to combine research. No agreement or joint output was found in memory.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Только сторона ASRP сообщает о конференции с коллегами из Университета Падуи и плане объединить исследования. В памяти не найдено соглашения или совместного результата.
+- **Replaces:** `public-claims.padova-conference-2024@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.pineal-calcification-insomnia-2024"></a>
@@ -571,12 +581,13 @@ Not for outside use (status: open): NOT FOUND: the Padova conference and the pla
 
 ### `public-claims.pineal-calcification-insomnia-2024`
 
-Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory; the 153-volunteer cold study quoted is a third-party study.
+Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-01-10 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L27
-- **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory; the 153-volunteer cold study quoted is a third-party study.
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2024-01-10 · checked 2026-12-24 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L31
+- **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет.
+- **Replaces:** `public-claims.pineal-calcification-insomnia-2024@2024-01-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.press-third-party-mentions"></a>

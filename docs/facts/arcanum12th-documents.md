@@ -41,15 +41,16 @@ Not for outside use (status: stated): The 2014 study the text relies on was done
 
 ### `arcanum12th-documents.gaia-proven-vs-cited-page`
 
-Not for outside use (status: stated): The Gaia hypothesis is not proven; the school text overstates it.
+Not for outside use (status: stated): The school calls the Gaia hypothesis proven. The cited page does not.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md#L9
-- **Say (EN):** Not for outside use (status: stated): The Gaia hypothesis is not proven; the school text overstates it.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гипотеза Геи не доказана; текст школы преувеличивает.
+- **Say (EN):** Not for outside use (status: stated): The school calls the Gaia hypothesis proven. The cited page does not.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Школа назвала гипотезу Геи доказанной. Цитируемая страница этого не утверждает.
+- **Replaces:** `arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-bridges"></a>

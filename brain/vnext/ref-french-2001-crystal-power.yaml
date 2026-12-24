@@ -66,7 +66,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-french-2001-crystal-power.finding
-  revision: 519ba24aa7557633e53c9f024a6f6e536c6807943e91a3d17e3b79ae01ef55e3
+  revision: 4e75e51431523a0d97da21dfd4b2c5a209016cb9d1338e6187283f3385900c82
   order:
   - id
   - claim
@@ -90,16 +90,16 @@ statements:
       given in the account.'
     status: proven
     external: caveat
-    say_en: In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and
-      from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper).
-    say_ru: В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались;
-      их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).
+    say_en: According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did
+      not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility.
+    say_ru: По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца
+      и стекла не различались и коррелировали с верой в паранормальное и внушаемостью.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-french-2001-crystal-power.finding@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -121,4 +121,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: a9717a20f226bf57a7009f6d24d75faff418c929d780a0cc8760eadd8bd5a2c0
+checksum: 247e4a02eb1753d57971555e79f77ce29db5a9500b73f910511ee99df59252f9

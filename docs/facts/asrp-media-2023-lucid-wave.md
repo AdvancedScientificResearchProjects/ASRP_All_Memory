@@ -40,10 +40,11 @@ Not for outside use (status: open): Safe to say: Aristotle noted that a sleeper 
 
 Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko (co-author of the Blokhin interview); 18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview "Mikhail Kapustin", and the dream-dictionary explainer carries no translator line.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L89-L91
-- **Say (EN):** The 2023 articles carry named author bylines and a named translator-editor.
-- **Говорить (RU):** Статьи 2023 года подписаны авторами и переводчиком-редактором.
+- **Say (EN):** Of 20 pieces in 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview credits Mikhail Kapustin and the dream dictionary has no translator credit.
+- **Говорить (RU):** В 18 из 20 текстов 2023 года перевод и редактура подписаны Mykhailo Kapustin, в интервью Радуги — Mikhail Kapustin, в статье о соннике подписи переводчика нет.
+- **Replaces:** `asrp-media-2023-lucid-wave.bylines@2023-11-06`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.composition"></a>
@@ -67,13 +68,14 @@ Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interv
 
 The dream-dictionary explainer presents the Arcanum12th Telegram bot as an electronic dream diary that stores dreams, keeps statistics, compares a user's dreams with those of other users and shows shared symbols; it says the bot "can also draw your attention to suppressed emotional state or stress". The gadgets explainer (2023-09-20) dates the bot's release to 2023 and lists it ninth after masks, EEG headbands, audio devices, apps, trackers, smart masks, VR and "dream manipulation devices".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-09-20 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L6-L25
-- **Say (EN):** In 2023 ASRP released a Telegram dream-diary bot that stores dreams, keeps statistics and finds matches between users' dreams.
-- **Говорить (RU):** В 2023 году ASRP выпустило Telegram-бота — дневник снов, который хранит сны, ведёт статистику и ищет совпадения между снами пользователей.
+- **Say (EN):** According to the explainers, the 2023 Telegram bot stores dreams and shows symbols shared across users.
+- **Говорить (RU):** По материалам медиа, Telegram-бот 2023 года хранит сны и показывает общие символы у разных пользователей.
+- **Replaces:** `asrp-media-2023-lucid-wave.dream-dictionary-bot@2023-09-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.fan-tan-contamination"></a>
@@ -126,12 +128,13 @@ Four history explainers of September 2023: Freud and LaBerge ("The history of lu
 
 ### `asrp-media-2023-lucid-wave.ibn-al-haytham-unverified`
 
-Not for outside use (status: open): Do not reuse: the claim that Ibn al-Haytham described lucid dreams in the Book of Optics has no source.
+Not for outside use (status: open): Do not reuse the claim that Ibn al-Haytham described lucid dreams: the explainer gives no reference, and no such section of the Book of Optics is known in the scholarly literature.
 
-- **Status:** open · **source support:** supports in part · **as of** 2023-09-21 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2023-09-21 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md#L8-L23
-- **Say (EN):** Not for outside use (status: open): Do not reuse: the claim that Ibn al-Haytham described lucid dreams in the Book of Optics has no source.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не использовать: утверждение, что Ибн аль-Хайсам описал осознанные сны в «Книге оптики», не имеет источника.
+- **Say (EN):** Not for outside use (status: open): Do not reuse the claim that Ibn al-Haytham described lucid dreams: the explainer gives no reference, and no such section of the Book of Optics is known in the scholarly literature.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не использовать утверждение, что Ибн аль-Хайсам описал осознанные сны: статья не даёт ссылки, а такой раздел «Книги оптики» в научной литературе не известен.
+- **Replaces:** `asrp-media-2023-lucid-wave.ibn-al-haytham-unverified@2023-09-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.market-explainer"></a>

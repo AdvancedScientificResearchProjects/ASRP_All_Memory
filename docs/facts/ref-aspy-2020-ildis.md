@@ -24,11 +24,12 @@ Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:75 a
 
 The paper reports 355 participants with an interest in lucid dreaming who kept a baseline logbook for one week and practised one of five technique combinations for a second week. All groups set an alarm 5 hours after going to bed. The weighted average lucid-dreaming rate for the four MILD groups was 16.5 % of nights (the earlier NALDIS study: 17.4 % in week 2 against 9.4 % at baseline); SSILD gave 16.9 %; reality testing added nothing; successful induction "had no adverse effect on sleep quality". Self-selected volunteers, self-report, no polysomnography, no untreated control group.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01746
-- **Say (EN):** In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group.
-- **Говорить (RU):** В исследовании с 355 добровольцами практика MILD после будильника через пять часов сна давала осознанный сон примерно в одну ночь из шести (Aspy, 2020); данные основаны на самоотчётах, контрольной группы не было.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In a study of 355 volunteers, the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control.
+- **Говорить (RU):** В работе с 355 добровольцами в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Самоотчёты, группы без вмешательства не было.
+- **Replaces:** `ref-aspy-2020-ildis.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-aspy-2020-ildis.record"></a>
 <a id="ref-aspy-2020-ildis.record"></a>

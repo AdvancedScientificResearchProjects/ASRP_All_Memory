@@ -219,7 +219,7 @@ statements:
     verified_by: provenance-auditor
     note: absence in corpus
 - id: qtdsa.s-qtd-2
-  revision: b39b3a1947df00ba568b0bba901545bc32e08487938bf77a64c1178ecd51eb77
+  revision: aed65cc43fa18e64e901313459fb2e608b130512d38c669c723078b3cb6aed53
   order:
   - id
   - claim
@@ -239,13 +239,14 @@ statements:
       last. Design targets without hardware or measurements; formula not validated; no phase started.'
     status: stated
     external: caveat
-    say_en: QTDSA specifications are design targets with no hardware or measurements.
-    say_ru: Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
+    say_en: QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase
+      has started.
+    say_ru: В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.s-qtd-2@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -266,7 +267,7 @@ statements:
     ledger: S-QTD-2
     verified_by: provenance-auditor
 - id: qtdsa.s-qtd-3
-  revision: bc6e3ba01a55d7981d2d3d363151eda9202914830cce87502cf5004409992a80
+  revision: 8e33c5fb27d089fe58c7c357013a8e4e247ca5162100fc27e393ba483f0d6a09
   order:
   - id
   - claim
@@ -285,13 +286,13 @@ statements:
     claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
     status: stated
     external: caveat
-    say_en: '''Quantum-Grade'' in the QTDSA name is not defined in the document.'
-    say_ru: В тексте не определён
+    say_en: The QTDSA document does not define Quantum-Grade.
+    say_ru: В документе QTDSA не определён термин Quantum-Grade.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.s-qtd-3@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -374,7 +375,7 @@ statements:
       now state the claim.'
     verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-1
-  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  revision: cb71f9ceaf7372a2f652d5dc39bfbe53e1075f3f8920429dca09c2af6a15537a
   order:
   - id
   - claim
@@ -394,14 +395,15 @@ statements:
       ''<=10-50 ps'' vs ''<=50 ps''; Phase 4 atomic clocks vs GPSDO/rubidium/OCXO references.'
     status: open
     external: 'no'
-    say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-    say_ru: 'Минимум каналов: ТЗ — 8, Фаза 1 — 4–8, issue-шаблон — не менее 8 (какой — ворота Фазы 1?); разрешение «≤10–50
-      пс» против «≤50 пс»; атомные часы Фазы 4 против эталонов GPSDO/рубидий/OCXO'
+    say_en: QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and
+      ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat.
+    say_ru: В QTDSA расходятся минимум каналов (8 в ТЗ, 4–8 в Фазе 1), разрешение (≤10–50 пс и ≤50 пс) и эталоны времени Фазы
+      4. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.oq-qtd-1@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -431,7 +433,7 @@ statements:
     ledger: QTD-1
     verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-2
-  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  revision: abd63d3ff2b21eb3edffc1e66654da2132e4fe362b7025c485e9597080f7c9a3
   order:
   - id
   - claim
@@ -451,14 +453,15 @@ statements:
       and when; investment contact ('pending', no URL).
     status: open
     external: 'no'
-    say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-    say_ru: Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет
-      состав команды («TBD»); контакт для инвестиций («pending», без URL)
+    say_en: In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment
+      contact is 'pending'. Unresolved; cite these data only with this caveat.
+    say_ru: В QTDSA не присвоен уровень безопасности публичного репозитория, состав команды помечен «TBD», контакт для инвестиций
+      — «pending». Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.oq-qtd-2@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -488,7 +491,7 @@ statements:
     ledger: QTD-2
     verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-3
-  revision: 0c3efb713aac4cf34a83538a2bc6f198094835f538bfbf145d7d96a936a23fed
+  revision: 38440f872a6e4007e830109b07f587d9c7ed7eaff8feca10da15f5eb089245fd
   order:
   - id
   - claim
@@ -507,14 +510,15 @@ statements:
       the repo has no OPEN/FIGURES pages (only EVIDENCE).
     status: open
     external: 'no'
-    say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-    say_ru: Планируемые файлы (`metadata.yaml`, три `docs/`) не созданы, дата создания не указана; «Last Updated» июль 2026.
-      OPEN/FIGURES-страниц в репо нет (есть только EVIDENCE)
+    say_en: The planned QTDSA files (`metadata.yaml` and three in `docs/`) are not created and no date is given; the repository
+      has no OPEN or FIGURES pages. Unresolved; cite these data only with this caveat.
+    say_ru: Планируемые файлы QTDSA (`metadata.yaml` и три в `docs/`) не созданы, срок не указан; страниц OPEN и FIGURES в
+      репозитории нет. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.oq-qtd-3@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -822,7 +826,7 @@ statements:
     note: Lines read at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. Concept stage only, no hardware
       (see qtdsa facts).
 - id: qtdsa.seven-inconsistencies-self-listed
-  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  revision: a8bf5b16e1712893afa66eb749cd9ca2f2453ddf725ab2f96cdb8b45f7707522
   order:
   - id
   - claim
@@ -843,14 +847,14 @@ statements:
       team roster TBD; investment contact pending) and says they are recorded and not fixed in the source.
     status: proven
     external: 'no'
-    say_en: The QTDSA specification publishes its own seven inconsistencies instead of hiding them.
-    say_ru: Спецификация QTDSA сама публикует свои семь несоответствий.
+    say_en: The QTDSA guide lists seven repository inconsistencies and says they remain unresolved in the source.
+    say_ru: Руководство QTDSA перечисляет семь расхождений в репозитории и сообщает, что в источнике они не устранены.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-13'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-13
-    supersedes: null
+    supersedes: qtdsa.seven-inconsistencies-self-listed@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1417,4 +1421,4 @@ statements:
       code: tools/reproductions/qtdsa/reproduce.py
       result: results.tsv:20
       metric: resolution_observed
-checksum: 369f8264f5e7f88a4d63e5449491729e23bf0691a1f91c430091cda83dcc6117
+checksum: b832294d7b16a35962d358789952de3b935b82c1a12aeb116bb1d9f8cb91267e

@@ -70,7 +70,7 @@ statements:
       (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin
       2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.published-2026-05-17
-  revision: aa3f0818ea2f1fb3071c093886e393282934874055d7171c388bca39d8836db4
+  revision: c24ae087072bd78764e37e4d7485c947f2a27779c55c49e554b2c1ad040d9c86
   order:
   - id
   - claim
@@ -87,15 +87,15 @@ statements:
     claim: 'Publication #9 ''Reincarnation...'' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.'
     status: stated
     external: caveat
-    say_en: A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, not independently
-      peer-reviewed).
-    say_ru: Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самиздат, без независимого
-      рецензирования).
+    say_en: A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, no peer
+      review documented).
+    say_ru: Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание, рецензирование
+      не задокументировано).
   qualifiers:
     as_of: '2026-05-17'
-    checked: '2026-12-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-reincarnation.published-2026-05-17@2026-05-17
   measurement: {}
   evidence:
     source:
@@ -445,4 +445,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
-checksum: b26b852ba6be2f4af48f0c744ef2c12ea7fa86e1d0fb2e7aeba0f9301f3c4f5a
+checksum: f0138e1da8e51fe140b284c2e7797fef82c8e506125c6ac588d7c11fcb98b2b4

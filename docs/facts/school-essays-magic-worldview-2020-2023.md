@@ -74,10 +74,11 @@ Not for outside use (status: stated): Two 2020-2021 essays survey fringe "techno
 
 Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation of Castaneda's "The Art of Dreaming" changed the author's understanding and started group experiments; "Hard in learning, easy in space" (2023-06-30, RU, 3 long lines) is an unfinished memoir of moving to Baikonur; "The path to the spirit, or the warrior's way" (2022-08-07) mentions work on a comic script from the author's life; "Why am I so complicated" (2020-09-18) defends long, dense writing.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-06-30 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-06-30 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/when-everything-fell-into-place/content.ru.md#L13
-- **Say (EN):** The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself.
-- **Говорить (RU):** Интерес основателя к сновидениям начался с книги Кастанеды «Искусство сновидения», как он сам рассказывает.
+- **Say (EN):** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding and started group experiments.
+- **Говорить (RU):** Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание и положила начало групповым опытам.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.psychokinesis-2021"></a>

@@ -79,10 +79,11 @@ OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (2026-04-1
 
 Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94, CH21 64; cycle 3 CH0 128, CH17 191, CH19 137, CH21 109 (cycle 1 has no 100x fields). Recomputed on 2026-11-20 from results/cv_analysis/white_counts.csv joined to data/photos/journal-mapping.csv: 94.7/225.6/94.3/64.4 and 127.9/191.1/137.0/109.5.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L106
-- **Say (EN):** In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128.
-- **Говорить (RU):** Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128.
+- **Say (EN):** In the yeast study at 100×, mean cell counts per field for CH17 and control were 226 and 95 in cycle 2, and 191 and 128 in cycle 3. Cycle 1 had no 100× fields.
+- **Говорить (RU):** В опыте с дрожжами при 100× среднее число клеток на поле для CH17 и контроля составило 226 и 95 во втором цикле, 191 и 128 в третьем. В первом цикле полей 100× нет.
+- **Replaces:** `hyperbolic-saccharomyces.counts-per-cycle@2026-06-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.cycle1-occupancy-recomputed"></a>
@@ -92,13 +93,14 @@ Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94
 
 Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupancy_full.csv and the journal mapping: CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21 values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183
-- **Say (EN):** In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.
-- **Говорить (RU):** В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.
+- **Say (EN):** In cycle 1 CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral medium. This reverses the order of cycles 2 and 3.
+- **Говорить (RU):** В цикле 1 по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3.
+- **Replaces:** `hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.density-analysis-2026-06-09"></a>
@@ -121,13 +123,14 @@ Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupan
 
 The journal mapping (81 data rows) resolves to 48 distinct dishes: 3 cycles x 4 conditions x 2 media x 2 replicates, i.e. 4 dishes per condition per cycle; one of them (cycle 2, control, nutrient, replicate 1) is the spilled sample. Counted by the agent on 2026-11-20 from the set/channel/exposure/replicate columns.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L1
-- **Say (EN):** The pilot had 48 dishes: four per condition in each of three cycles.
-- **Говорить (RU):** В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов.
+- **Say (EN):** The yeast study log identifies 48 dishes, including one spilled control sample in cycle 2.
+- **Говорить (RU):** В журнале опыта с дрожжами 48 разных чашек, включая один пролитый контрольный образец во втором цикле.
+- **Replaces:** `hyperbolic-saccharomyces.dishes-48@2026-06-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.field-counts-by-measure"></a>
@@ -355,10 +358,11 @@ At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead
 
 Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 %), CH19 290 (n=250), CH21 200 (n=221, -35 %); per-field Spearman agreement at 100x: count vs occupancy 0.88, occupancy vs LLM 0.89, count vs LLM 0.81; at 10x occupancy vs LLM 0.62. The report notes the methods share the same images, so agreement does not exclude an imaging confound.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L123
-- **Say (EN):** A blind AI scoring gave the same order as the cell counter, but both looked at the same photos.
-- **Говорить (RU):** Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки.
+- **Say (EN):** At 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias.
+- **Говорить (RU):** При 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки.
+- **Replaces:** `hyperbolic-saccharomyces.llm-median-crosscheck@2026-06-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.medium-split-recomputed"></a>
@@ -396,12 +400,13 @@ Per-cell morphometry at 100x: mean cell area is smaller than control in every ex
 
 ### `hyperbolic-saccharomyces.oq-sac-1`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): The yeast preregistration file already contains the result and was first committed on 10 June 2026, after the data and the report; its primary outcome differs from the early README. The frozen April OSF text is needed. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Файл пререгистрации содержит уже полученный результат («found: raises cell count ×1.6–1.8») и впервые закоммичен 2026-06-10, после данных и отчёта; ранний README первичными ставил ферментацию, файл — счёт клеток, окклюзию и LLM-оценку; нужен замороженный апрельский текст OSF
+- **Say (EN):** Not for outside use (status: open): The yeast preregistration file already contains the result and was first committed on 10 June 2026, after the data and the report; its primary outcome differs from the early README. The frozen April OSF text is needed. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Файл пререгистрации по дрожжам уже содержит результат и впервые внесён 10.06.2026, после данных и отчёта; первичный показатель в нём другой, чем в раннем README. Нужен замороженный апрельский текст OSF. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-saccharomyces.oq-sac-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.oq-sac-2"></a>
@@ -409,12 +414,13 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-saccharomyces.oq-sac-2`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): The yeast README says 'reproducible' while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): README «reproducible» против отчёта «not yet a reproducible effect» (строже отчёт); крепость окраски «0.1 % MB + 0.01 % цитрата» против «0.1 мг/мл в 2 % цитрата»; журнал «ускорение 19-й частоты» против «номера каналов — идентификаторы ПО, не частоты»
+- **Say (EN):** Not for outside use (status: open): The yeast README says 'reproducible' while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): README по дрожжам пишет «reproducible», а отчёт — «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-saccharomyces.oq-sac-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.oq-sac-3"></a>
@@ -422,12 +428,13 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-saccharomyces.oq-sac-3`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): In the yeast study the CH17+CH19 group is in the README but not in the data (four groups, not five); photo counts differ (198 and 990); 'randomized double-blind' has no randomization record. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Группа CH17+CH19 в README/гипотезах H9–H11, но не в условиях OSF, не в маппинге журнала, не в данных (N=25–50 под пять групп, в данных четыре); `data/README.md` — 198 фото/180 HEIC и «NOT attribute photos», против 990 изображений и маппинга; пилотные слепые прогоны предполагают окраску, которой не было; заголовок OSF («…Cell Dynamics and Morphology») против подзаголовка README («…Fermentation Dynamics»); «randomized double-blind» без записи рандомизации
+- **Say (EN):** Not for outside use (status: open): In the yeast study the CH17+CH19 group is in the README but not in the data (four groups, not five); photo counts differ (198 and 990); 'randomized double-blind' has no randomization record. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В опыте с дрожжами группа CH17+CH19 есть в README, но не в данных (четыре группы вместо пяти); число фото расходится (198 и 990); «randomized double-blind» не подкреплено записью рандомизации. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-saccharomyces.oq-sac-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.oq-sac-5"></a>
@@ -435,13 +442,14 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-saccharomyces.oq-sac-5`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): Checking the yeast study needs material outside the repository: the OSF page, the handwritten journal, the staining recipe, the randomization log and a statement on the channels. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Нужен доступ вне репо: страница OSF (что зарегистрировано 2026-04-04, DOI «TBD - pending»), рукописный лабораторный журнал (3 страницы, в репо только транскрипция), оригиналы HEIC; заявление аппаратного руководителя о каналах; рецепт окраски; лог рандомизации; цитата «синие киты»
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-18
+- **Say (EN):** Not for outside use (status: open): Checking the yeast study needs material outside the repository: the OSF page, the handwritten journal, the staining recipe, the randomization log and a statement on the channels. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Для проверки опыта с дрожжами нужны материалы вне репозитория: страница OSF, рукописный журнал, рецепт окраски, лог рандомизации и пояснение о каналах. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `hyperbolic-saccharomyces.oq-sac-5@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10"></a>
 <a id="hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10"></a>
@@ -624,10 +632,11 @@ Cell density at 100x field, cycles 2-3: CH0 112, CH17 205 (+83 %), CH19 118, CH2
 
 Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report records the flip; at least 5 cycles in one imaging protocol are needed.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
-- **Say (EN):** Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established.
-- **Говорить (RU):** Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно ≥5 циклов в одном протоколе съёмки
+- **Say (EN):** In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least five cycles under one imaging protocol are needed.
+- **Говорить (RU):** В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Нужно минимум пять циклов с единым протоколом съёмки.
+- **Replaces:** `hyperbolic-saccharomyces.s-sac-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.s-sac-3"></a>
@@ -637,13 +646,14 @@ Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report
 
 Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No fermentation, gas, OD600 or kinetics are in the repo; LME was not run.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md
-- **Say (EN):** Fermentation kinetics were not measured; the study contains only cell-density data.
-- **Говорить (RU):** Ни ферментации, ни газа, ни OD600, ни кинетики в репо нет; LME не запускался
+- **Say (EN):** The repository contains no fermentation, gas, OD600 or kinetics data. LME was not run.
+- **Говорить (RU):** В репозитории нет данных о ферментации, газе, OD600 и кинетике. LME не запускали.
+- **Replaces:** `hyperbolic-saccharomyces.s-sac-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.s-sac-4"></a>
@@ -669,14 +679,15 @@ Claim: 'reproducible directional effect'; CH19 accelerates division; 'CH17 in bl
 
 Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. OSF_PREREGISTRATION.md was first committed 2026-06-10 after the data (2026-04-19..22) and report of 06-09 and contains the result; registration DOI 'TBD - pending'; blinding only at assessment; the CH17+CH19 group is absent from data.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
-- **Say (EN):** The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the report (9 June 2026). It includes the result and is not a pre-data registration.
-- **Говорить (RU):** Файл `OSF_PREREGISTRATION.md` впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-18
+- **Say (EN):** The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the report (9 June 2026). It includes the result and is not a pre-data registration; its registration DOI is "TBD - pending". Only scoring was blind, and the data lack the CH17+CH19 group.
+- **Говорить (RU):** Файл `OSF_PREREGISTRATION.md` впервые внесён 10.06.2026, после данных (19–22 апреля) и отчёта (9 июня), и содержит результат: это не регистрация до сбора данных. DOI регистрации — «TBD - pending». Ослепление было только при оценке, группы CH17+CH19 в данных нет.
+- **Replaces:** `hyperbolic-saccharomyces.s-sac-5@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-hyperbolic-saccharomyces.s-sac-6"></a>
 <a id="hyperbolic-saccharomyces.s-sac-6"></a>

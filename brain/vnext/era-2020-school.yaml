@@ -30,7 +30,7 @@ sources:
   s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
 statements:
 - id: era-2020-school.first-gates-course-2020
-  revision: 00b4031df7457d4451b45e40bd4a88e6b501b207ec69cba1f74b9aaeb0eeeb31
+  revision: 9c5536725e864460406de6d60879718dbc227e944d259fa7800b1e295b9938ad
   order:
   - id
   - claim
@@ -49,14 +49,14 @@ statements:
       in later articles).
     status: proven
     external: caveat
-    say_en: Banchenko ran his first dreaming course in summer 2020.
-    say_ru: Банченко провёл первый курс по сновидениям летом 2020 года.
+    say_en: Later articles date The Art of Dreaming course to 27 June–8 August 2020.
+    say_ru: По позднейшим статьям, курс «Искусство сновидения» проходил с 27 июня по 8 августа 2020 года.
   qualifiers:
     as_of: '2020-08-08'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: era-2020-school.first-gates-course-2020@2020-08-08
   measurement: {}
   evidence:
     source:
@@ -397,7 +397,7 @@ statements:
   disputes: []
   extensions: {}
 - id: era-2020-school.first-published-on-medium-facebook
-  revision: b416fb4b89455f3d6642a10dbfa5afcb3231cc2f732ab4d94b38ba05403b94de
+  revision: 7a543b81e572bc4d9f9f3fe68d84a9b74455dc7a76bcba7e65ba5eb1faada1b6
   order:
   - id
   - claim
@@ -413,19 +413,22 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles (for example
-      "first publication of this material was on Medium on 14 November 2020"); the hub publish dates of that layer share an
-      identical time of day, a sign of bulk import, so day-level dates are only approximate.
+    claim: 'One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is
+      also its hub publish date; other lessons of that layer only name Medium or the author''s Facebook profile as a source
+      to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is
+      not informative.'
     status: proven
     external: caveat
-    say_en: The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site.
-    say_ru: Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы.
+    say_en: One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Other
+      lessons only name Medium or Facebook as a source.
+    say_ru: Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Другие
+      уроки только называют Medium или Facebook источником.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: era-2020-school.first-published-on-medium-facebook@2020-11-14
   measurement: {}
   evidence:
     source:
@@ -527,4 +530,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: fb1a1349f307da6d6b2860fb0a5c248181ac235faa2fbb3ea47df0b2e2e68bbf
+checksum: 3c2d21b720eb670612d3af8b15e570fe7529946f38ad66216c20ca131dab698c

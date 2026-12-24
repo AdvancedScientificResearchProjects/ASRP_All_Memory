@@ -11,8 +11,9 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Chernobrov RU patent application 2003110067 was discontinued (2005) and not granted; this is an archive statement.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/README.md#L224
-- **Say (EN):** Chernobrov's RU application 2003110067 was discontinued and never granted.
-- **Говорить (RU):** Заявка Черноброва RU 2003110067 прекращена и не выдана.
+- **Say (EN):** According to the archive, proceedings on Chernobrov's RU application 2003110067 ended in 2005 without a grant.
+- **Говорить (RU):** По архиву, делопроизводство по заявке Черноброва RU 2003110067 прекращено в 2005 году, патент не выдан.
+- **Replaces:** `vadim-chernobrov.ru-patent-2003110067@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

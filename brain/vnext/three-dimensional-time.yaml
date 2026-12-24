@@ -139,7 +139,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: three-dimensional-time.kletetschka-reception
-  revision: a00874ff14c6c7bb8c7d4476422e63848e3944b57ff5271af16576cde877612c
+  revision: 684bbec69d6bb12365fa2f482564fb11d19493cd0cb5db0979f2c585919551fc
   order:
   - id
   - claim
@@ -162,14 +162,16 @@ statements:
       only the name.
     status: open
     external: caveat
-    say_en: Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it.
-    say_ru: Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил.
+    say_en: A search on 20 November 2026 found no published replication or independent confirmation of the particle-mass claims
+      of the single-author "three-dimensional time" proposal.
+    say_ru: Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели
+      «трёхмерного времени» одного автора.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: three-dimensional-time.kletetschka-reception@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -191,4 +193,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 269db8ae6dea296a330e113ddd81f3cd0437b55ab0508a56b96701d9f8daa386
+checksum: 0946ac511f856e24cfdd1744de1680fff3c9c6fef6ba16680d705df265741144

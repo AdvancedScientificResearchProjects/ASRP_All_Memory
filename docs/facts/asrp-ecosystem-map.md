@@ -57,14 +57,15 @@ The ecosystem README lists 12 components as 'active development' - its own label
 
 The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 4 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L93
-- **Say (EN):** 4 ASRP services are live online (the project's own list).
-- **Говорить (RU):** 4 сервиса ASRP работают онлайн (по собственному списку проекта).
+- **Say (EN):** In Q2 2026 the project listed four public services as live.
+- **Говорить (RU):** Во II квартале 2026 года проект перечислял четыре работающих публичных сервиса.
+- **Replaces:** `asrp-ecosystem-map.components-live-4@2026-06-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.components-planned-3"></a>
@@ -673,15 +674,16 @@ Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.sc
 
 ### `asrp-ecosystem-map.one-account-claim`
 
-Not for outside use (status: stated): A single account for all services is a claim with no evidence.
+Not for outside use (status: stated): The map marks single sign-on across all services as unverified.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ECOSYSTEM.md#L19
-- **Say (EN):** Not for outside use (status: stated): A single account for all services is a claim with no evidence.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Единая учётная запись для всех сервисов — заявление без доказательств.
+- **Say (EN):** Not for outside use (status: stated): The map marks single sign-on across all services as unverified.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На карте единый вход во все сервисы помечен как непроверенное утверждение.
+- **Replaces:** `asrp-ecosystem-map.one-account-claim@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.patron-figure"></a>

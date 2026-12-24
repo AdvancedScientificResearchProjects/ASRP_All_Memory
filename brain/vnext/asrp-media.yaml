@@ -62,6 +62,7 @@ sources:
   s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71: https://asrp.media/
   s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22: https://asrp.media/en/researches
   s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2: sources/press/press-mentions/README.md:5
+  s-a55ab7d39f7e851bc3bda8391eeca7fe93f18ef7cbeec1d5e79cfda800118bc9: sources/press/README.md:20
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
   s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
   s-495c5719a0f2678683c3eef43943a3f1c75eb6b86afc050d476b304668c57248: sources/press/README.md:11
@@ -117,7 +118,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: asrp-media.articles-2023-cluster
-  revision: 6c300e3fbfdae66ef111b4bae28d081f7e536028bcfdd888cec86f389aa2a220
+  revision: 78365070aabf9cd4e1a3618cdd1708c2f761e913601ba73003f1e2c269e10778
   order:
   - id
   - claim
@@ -133,18 +134,18 @@ statements:
   - origin
   - verified_by
   assertion:
-    claim: 20 of 29 article folders carry publication_date in 2023 (lucid-dreams-only content); 3 are dated 2024 and 6 in
-      2025.
+    claim: 20 of 29 article folders carry publication_date in 2023 (mostly on sleep and lucid dreams); 3 are dated 2024 and
+      6 in 2025.
     status: stated
     external: caveat
-    say_en: ASRP.media lists 15 September 2023 as the publication date of its article on the Banchenko Algorithm.
-    say_ru: В метаданных ASRP.media указана дата публикации статьи об алгоритме Банченко — 15 сентября 2023 года.
+    say_en: Of 29 ASRP.media folders, 20 carry publication dates in 2023, three in 2024 and six in 2025.
+    say_ru: Из 29 папок статей ASRP.media у 20 дата публикации в 2023 году, у трёх в 2024-м, у шести в 2025-м.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.articles-2023-cluster@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -291,7 +292,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.hyperbolic-fields-2025-03-12
-  revision: 3e9b816eab5aa86502c4c59d780cf8b044ccb77e5bdf3f58fe83af9893865149
+  revision: 71299ce350c6d303a11643c18aacaf024e5d54ec80ac1f2ea614b622e883b77c
   order:
   - id
   - claim
@@ -311,14 +312,14 @@ statements:
       source on the hyperbolic field.
     status: stated
     external: caveat
-    say_en: The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies.
-    say_ru: Гиперболическое поле попало в медиа в 2025-03 как интервью, до исследований 2026.
+    say_en: Pavlov's interview on the hyperbolic field is dated 12 March 2025.
+    say_ru: Интервью Павлова о гиперболическом поле датировано 12 марта 2025 года.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.hyperbolic-fields-2025-03-12@2025-03-12
   measurement: {}
   evidence:
     source:
@@ -488,7 +489,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.media-dates-pattern
-  revision: 488897bbe43e76252b6cbd35b4c82204936e9ec1e72732eb92604db999032a7a
+  revision: 254d228d08302b021e2c5fbbecb3a0e2c2f4518c440f3455b5ebf4067095ad41
   order:
   - id
   - claim
@@ -505,18 +506,20 @@ statements:
   - origin
   - verified_by
   assertion:
-    claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; only ot-temnoj, dubna and blockjam show
-      real-looking times, so month-level chronology is approximate.
+    claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; the other five (ot-temnoj, dubna, path-of-knowledge
+      and the two BlockJam interviews) show other times; the owner confirmed on 2026-11-20 that the dates themselves are real.
     status: stated
     external: 'no'
-    say_en: Media dates are real publication dates (owner); the shared time of day is a migration artefact.
-    say_ru: Даты медиа настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
+    say_en: The publication dates are real (confirmed by the owner). 24 of 29 timestamps share the same time tail, so the
+      time of day means nothing.
+    say_ru: Даты публикаций настоящие (подтвердил владелец). У 24 из 29 отметок одинаковое окончание времени, поэтому время
+      суток не показательно.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.media-dates-pattern@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -742,7 +745,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.first-articles-2023-03-10
-  revision: 75cbd9cacf27422699950c8026ee620c806571bf48706df847571bc2272222bf
+  revision: 7177e05ecce5fc8e73e9f06e6f4a4270d22974885a15610d5dfc1a57b5ecd76d
   order:
   - id
   - claim
@@ -762,8 +765,10 @@ statements:
       2023; the forecasting paper cites ten ASRP.media pieces of 2023 (refs 20-29), nine of them interviews.
     status: proven
     external: caveat
-    say_en: ASRP.media began on 10 March 2023; its early articles are cited in later papers.
-    say_ru: ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
+    say_en: The earliest dated ASRP.media pieces are the Raduga and Schredl interviews of 10 March 2023. Later papers cite
+      ASRP.media interviews.
+    say_ru: Самые ранние датированные тексты ASRP.media — интервью Радуги и Шредля от 10 марта 2023 года. Интервью ASRP.media
+      позже цитировались в статьях.
   qualifiers:
     as_of: '2023-03-10'
     checked: '2026-12-24'
@@ -852,7 +857,7 @@ statements:
   disputes: []
   extensions: {}
 - id: asrp-media.landing-shell-no-100-articles-claim
-  revision: fc81cbec9362cbe1343e56abc96337945421ddc13b89dd75a85d65565d53d510
+  revision: 03e3ec77dbbbbe172c4940268e8fda3f4909d439b64a75fd5d690a64c3430aa1
   order:
   - id
   - claim
@@ -871,14 +876,16 @@ statements:
       appears only in the school landing's cross-promo block.
     status: proven
     external: caveat
-    say_en: The asrp.media site itself does not carry the 100+ articles / 13 languages counter.
-    say_ru: На самом сайте asrp.media нет счётчика «100+ статей / 13 языков».
+    say_en: On 9 July 2026 the school landing page advertised "100+ articles / 13 languages". The ASRP.media landing and about
+      pages did not.
+    say_ru: 09.07.2026 фраза «100+ статей / 13 языков» найдена на лендинге школы, на главной и странице о проекте ASRP.media
+      её не нашли.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:whole-2026-11-20
-    supersedes: null
+    supersedes: asrp-media.landing-shell-no-100-articles-claim@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -1234,7 +1241,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.asrpart-three-paintings
-  revision: b64c79c0ce1a4e1d22df5bf4b35b635ca52e5b5f9af0369289da2c3b9da8441d
+  revision: 0b09ba33573cc8f3f742b92818bf207e3f1ab95791e5fea5788589d12fada6d0
   order:
   - id
   - claim
@@ -1257,16 +1264,14 @@ statements:
       that remained in memory".'
     status: stated
     external: caveat
-    say_en: ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream
-      and the state she tried to carry into the canvas.
-    say_ru: ASRP.art начался с трёх картин, которые художница-инженер написала по собственным снам; каждая опубликована вместе
-      со сном и состоянием, которое она старалась перенести на холст.
+    say_en: The interview presents three paintings based on the artist's dreams with descriptions of the states she experienced.
+    say_ru: В интервью представлены три картины художницы по её снам с описаниями пережитых состояний.
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.asrpart-three-paintings@2024-12-18
   measurement: {}
   evidence:
     source:
@@ -1945,7 +1950,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.outside-voices-register
-  revision: f9c1077a6c703af4c0ee51ed90fe6de8be09da2b4279990310fd22df7b52f715
+  revision: 576dd9a3ba89c71d414932d364ed83d4cf0c0e1ee93f06d563314bb187d01ef0
   order:
   - id
   - claim
@@ -1970,16 +1975,14 @@ statements:
       outside researcher.'
     status: stated
     external: caveat
-    say_en: ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none
-      of the interviews is an endorsement of ASRP's methods.
-    say_ru: С 2023 года ASRP.media взяло интервью примерно у десятка сторонних исследователей; они говорили о своих областях,
-      и ни одно интервью не является одобрением методов ASRP.
+    say_en: No endorsement of ASRP's methods by outside researchers was found in the 29 documents.
+    say_ru: В 29 материалах не найдено заявлений внешних исследователей в поддержку методов ASRP.
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.outside-voices-register@2025-12-09
   measurement: {}
   evidence:
     source:
@@ -2077,13 +2080,14 @@ statements:
       archive: unknown
     basis: web page (fetched 2026-11-21)
 - id: asrp-media.activity-by-year-2026-11-21
-  revision: e7fb99d359ac6b2d6562d209f35181ec49f9334d05133f5d805b7cd36e360473
+  revision: fe167bb53651d49ad5267c0dd81697322ca8b8cd34a11da8ea3ce11fb3ea2de3
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -2100,18 +2104,27 @@ statements:
       Russian-language outlets; ASRP.media is EN/RU. No outside item after 2025-09-17 was found.'
     status: stated
     external: caveat
-    say_en: ASRP's outside media activity peaked in 2023 and has been almost silent since 2025.
-    say_ru: Внешняя медиаактивность ASRP была максимальной в 2023 году и почти прекратилась с 2025.
+    say_en: In the 21 November 2026 sample, outside items peaked in 2023 (12), with one in 2025 and none found for 2026. A
+      later archive index gives different counts.
+    say_ru: В подборке на 21.11.2026 больше всего внешних материалов датировано 2023 годом (12), один датирован 2025 годом,
+      за 2026 год не найдено. Позднейший индекс архива даёт другие числа.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.activity-by-year-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
       source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a55ab7d39f7e851bc3bda8391eeca7fe93f18ef7cbeec1d5e79cfda800118bc9
       relation: cited
       support: unknown
       availability: unknown
@@ -2178,7 +2191,7 @@ statements:
       archive: unknown
     basis: web search (agent, 2026-11-21)
 - id: asrp-media.repetition-pattern-2026-11-21
-  revision: beeaacee57c1af68817e8bed49a6c0984e35b73ca5301261ed0fcdc7b650eaae
+  revision: 94cc162d671329859a02b9a54e6e7690e704d14a340f77a686b453ff1c1cc0a8
   order:
   - id
   - claim
@@ -2202,14 +2215,14 @@ statements:
       the 2024-06-10 AiF interview restates the 2023 market paper and the shared-dream preprint.'
     status: stated
     external: caveat
-    say_en: Much of ASRP's outside media is its own material re-told in new outlets.
-    say_ru: Значительная часть внешних публикаций ASRP — пересказ собственных материалов в новых изданиях.
+    say_en: Reviewed items include repetitions and retellings, including tproger's account of the Erlacher interview.
+    say_ru: Среди просмотренных материалов есть повторы и пересказы, включая пересказ интервью Эрлахера в tproger.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.repetition-pattern-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -2236,7 +2249,7 @@ statements:
       archive: unknown
     basis: agent reading of press and web items
 - id: asrp-media.outlets-tally-2026-11-21
-  revision: 9ea928c1d655ae40420ed22d455ce5f77768a303e64d16d84fc3b2f606005f34
+  revision: 2df8a29ebec6eb602be22d54a61a766342ec94d6d391ff453fa2edd95130da49
   order:
   - id
   - claim
@@ -2262,15 +2275,16 @@ statements:
       and one unidentified podcast embed on asrp.tech.'
     status: stated
     external: caveat
-    say_en: ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF
-      Samara and tproger.ru.
-    say_ru: Внешние публикации ASRP — в основном региональные и IT-издания на русском; чаще всего АиФ-Самара и tproger.ru.
+    say_en: The 2021–2025 sample most often features AiF Samara (7, one probable match) and tproger (6, all written by ASRP's
+      CTO).
+    say_ru: В подборке за 2021–2025 годы чаще всего встречаются АиФ Самара (7, одно совпадение вероятное) и tproger (6, все
+      — тексты технического директора ASRP).
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.outlets-tally-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -2297,7 +2311,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     basis: agent count over ASRP archives and web search
 - id: asrp-media.coverage-gaps-2026-11-21
-  revision: d4c8eb578c04cc3b630b49113e628b1f47a7a51f6ac301b26a5806275a538b69
+  revision: 7515470dec062a17ab5029dea8bdd48edf295c7031dd15ba97e5e2acdc099a54
   order:
   - id
   - claim
@@ -2321,16 +2335,16 @@ statements:
       Covered and researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.'
     status: stated
     external: caveat
-    say_en: Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research
-      has been covered by others.
-    say_ru: Внешние публикации закончились до исследований 2026 года; ни гиперболическое поле, ни DAAT, ни Inspira-X, ни UAP
-      никто не освещал.
+    say_en: As of 21 November 2026 the review found no outside coverage of the hyperbolic-field, DAAT, Inspira-X or UAP research
+      in the material examined.
+    say_ru: На 21.11.2026 в просмотренных материалах не нашли внешнего освещения исследований гиперболического поля, DAAT,
+      Inspira-X и UAP.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.coverage-gaps-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -2452,4 +2466,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: b3aec34b3cd8c4e9651a33cfe0c5718489341d6cdc5acd6df98cd51bc99828a1
+checksum: 50532a81dbcc166576a5b8e40e3138a2658f6a04a633c3e4a4b2526e071245ee

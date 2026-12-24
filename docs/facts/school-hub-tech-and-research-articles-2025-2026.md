@@ -25,10 +25,11 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 The Docling article says the tool was explored while "automating academic submission workflows" for "a new-generation academic journal named ASRP.science".
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L5
-- **Say (EN):** ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science.
-- **Говорить (RU):** ASRP делала инструменты для превращения поданных статей в структурированные данные для журнала ASRP.science.
+- **Say (EN):** The article says Docling was explored while automating manuscript submissions for ASRP.science.
+- **Говорить (RU):** По статье, Docling изучали при автоматизации подачи рукописей в ASRP.science.
+- **Replaces:** `school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph"></a>
@@ -109,13 +110,14 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 
 "Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids" (no publish date in metadata, no author) is a literature review: implanted electrodes (Utah array, Neuropixels, Neuralink) provoke glial scarring, the Utah array is said to record stably for 1-2 years with channels declining, and the article proposes biohybrid interfaces based on autologous neural organoids as a future direction. It reports no ASRP experiment.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L35
-- **Say (EN):** A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal.
-- **Говорить (RU):** Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека, а не вживлять металл.
+- **Say (EN):** The review proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment.
+- **Говорить (RU):** Обзор предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет.
+- **Replaces:** `school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims"></a>

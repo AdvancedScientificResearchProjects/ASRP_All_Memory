@@ -71,7 +71,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: breathing-practices.public-catalog-entry-2026-12-21
-  revision: d1e23ea4d9909b00dc4b72a0ae6d2d9edce054a2871988cd141a0faba7eafff5
+  revision: 2dbe1b4f90bebeb4148fcb84f071cf98fde41706a357dcf955ae18a55a7f3daa
   order:
   - id
   - claim
@@ -93,16 +93,16 @@ statements:
       removed from the catalog in 1.1.1 (owner decision 2026-12-21).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on
-      the school site. Educational content, not medical advice.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Образовательный
-      материал, не медицинская рекомендация.
+    say_en: 'As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module,
+      1 lesson; programme in development); details and purchase on the school site. Educational content, not medical advice.'
+    say_ru: 'На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке);
+      подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: breathing-practices.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -160,4 +160,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 6b60025479f1b62d0262c8a9e10efee40457ba9895c5836484d292ad712bbbd8
+checksum: 6d7bf975b7f40bb5361585dd207c0f475d950810f6a9ac5ce1cf20a6516e35e9

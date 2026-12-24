@@ -145,7 +145,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: artifacts.artifact-definition-2020
-  revision: 1c6a4d751147871018735282ed8cdb493dc9e3ff23bfcd2d271639e19a3e92e6
+  revision: a33c2f03b052c216d8b8c7bfe5d17f8afbb33921dd219685c072e13088c00e52
   order:
   - id
   - claim
@@ -167,16 +167,16 @@ statements:
       technology and deep understanding of processes in the biosphere and noosphere".
     status: proven
     external: caveat
-    say_en: In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the
-      word "registrable" is what the 2026 study takes literally.
-    say_ru: В 2020 году основатель определил артефакт как изготовленное устройство, которое должно оказывать регистрируемое
-      влияние на человека; слово «регистрируемое» исследование 2026 года понимает буквально.
+    say_en: The first lecture (2020) defines an artifact as a made device that, the lecturer says, can have a registrable
+      effect on a person.
+    say_ru: В первой лекции (2020) артефакт определён как изготовленное устройство, способное, по словам лектора, оказывать
+      регистрируемое влияние на человека.
   qualifiers:
     as_of: '2020-09-30'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: artifacts.artifact-definition-2020@2020-09-30
   measurement: {}
   evidence:
     source:
@@ -1177,7 +1177,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: artifacts.public-catalog-entry-2026-12-21
-  revision: 0acef714e26f37957e0bc61c63327ff1543f78538ce88d94ea1afa00c8e54c82
+  revision: af3cc65e131fa99b3bbfb70ff0e7374d73c07c9cf0da4d6bd4b5dc64ec3b72f2
   order:
   - id
   - claim
@@ -1199,16 +1199,18 @@ statements:
       module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on
-      the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс
-      подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+    say_en: 'As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module,
+      1 lesson; programme in development); details and purchase on the school site. It is presented as practice and the school''s
+      author''s approach, not a scientifically confirmed method.'
+    say_ru: 'На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке);
+      подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый
+      метод.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: artifacts.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -1266,4 +1268,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 4ce22af7c8af895665949ddf8fa50e45da25456d8af95acbe15690556144e7f1
+checksum: 858264789533940c3e8fa2db4274f3972ee202253cd9bf5bf68e2a84ac117c7a

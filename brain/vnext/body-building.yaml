@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: body-building.public-catalog-entry-2026-12-21
-  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  revision: b3d2d6c90d1ce33f2456256260b37d85ad0b0fbe7820a7375b553e23c70bcb5d
   order:
   - id
   - claim
@@ -91,16 +91,16 @@ statements:
       programme (6 modules, no lessons listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on
-      the school site. Educational content, not medical advice.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Образовательный
-      материал, не медицинская рекомендация.
+    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules, no lessons listed on the
+      page); details and purchase on the school site. Educational content, not medical advice.
+    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей, уроки на странице не перечислены); подробности
+      и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: body-building.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -146,4 +146,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 71203b1f44533a88a4f404915d6ea17e412117c9a2e924e413cf207aa30de68c
+checksum: 3d3341b06632cdc5433d6f1f230f8e11d42fc2d60fb4cb0ed93594b81e676734

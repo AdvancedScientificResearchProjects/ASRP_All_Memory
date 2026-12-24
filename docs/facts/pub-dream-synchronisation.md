@@ -63,11 +63,12 @@ The article is open access under the Creative Commons Attribution License, copyr
 
 The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams 0.378 to 0.238, and the sentence 'Synchronization does not increase the number of lucid dreams' is printed three times; the abstract says the frequency 'remained stable'. Lucid dreams among the dreams featuring the group fell from 20 of 21 to 10 of 55.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
-- **Say (EN):** Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.
-- **Говорить (RU):** Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper's abstract describes the frequency as stable.
+- **Говорить (RU):** Совместный просмотр не увеличил число осознанных снов: 62 до и 48 после. В аннотации статьи частота названа стабильной.
+- **Replaces:** `pub-dream-synchronisation.lucid-dreams-did-not-rise@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-dream-synchronisation.mechanism-is-hypothesis-only"></a>
 <a id="pub-dream-synchronisation.mechanism-is-hypothesis-only"></a>
@@ -147,11 +148,12 @@ Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; Interna
 
 Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows 9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2), train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen 6 to 3, bed 12 to 6).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
-- **Say (EN):** After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4.
-- **Говорить (RU):** После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в 10 снах вместо 5, деревья в 8 вместо 4.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In Table 1 of the dream-synchronisation paper, doors appeared in 5 dreams before shared viewing and 10 after, trees in 4 and 8.
+- **Говорить (RU):** В таблице 1 статьи о синхронизации снов двери до и после совместного просмотра встречались в 5 и 10 снах, деревья в 4 и 8.
+- **Replaces:** `pub-dream-synchronisation.tag-meme-table@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-dream-synchronisation.train-example"></a>
 <a id="pub-dream-synchronisation.train-example"></a>
@@ -173,11 +175,12 @@ The paper notes that trains were neither in the series nor in the participants' 
 
 Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('International Internal Medicine Journal', ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). The fee charged was not found on the publisher's site. A dream study in an internal-medicine journal is out of the journal's stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.33140/IIMJ.02.01.06
-- **Say (EN):** Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF.
-- **Говорить (RU):** Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом в PubMed и DOAJ; препринт размещён на OSF.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
+- **Say (EN):** Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
+- **Говорить (RU):** Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast); препринт размещён на OSF. При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog.
+- **Replaces:** `pub-dream-synchronisation.venue-status-2026-11-20@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-pub-dream-synchronisation.voss-abstract-first-person"></a>
 <a id="pub-dream-synchronisation.voss-abstract-first-person"></a>

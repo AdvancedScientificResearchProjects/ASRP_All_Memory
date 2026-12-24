@@ -24,8 +24,9 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 ASRP_Courses_Catalog lists the course "Bodybuilding for Women: A Comprehensive Approach" as on sale on the Arcanum12th school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is a multi-module programme (6 modules, no lessons listed (0)).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/body-building.yaml#L6
-- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. Educational content, not medical advice.
-- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.
+- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules, no lessons listed on the page); details and purchase on the school site. Educational content, not medical advice.
+- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей, уроки на странице не перечислены); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.
+- **Replaces:** `body-building.public-catalog-entry-2026-12-21@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -43,8 +43,9 @@ Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn
 
 Web check 2026-11-20: DOI 10.31219/osf.io/3k7tn is registered in Crossref by the Center for Open Science as posted content (a preprint, not a journal article), dated 2024-06-27, title beginning 'The "Banchenko Business Model": Funding of fundamental academic research based on NFTs'. A preprint server does not review submissions.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
-- **Say (EN):** A 2024 preprint on OSF; it has not been through peer review.
-- **Говорить (RU):** Препринт 2024 года на OSF; рецензирования не проходил.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** Crossref lists the work as an OSF preprint dated 27 June 2024. The server itself does not conduct peer review.
+- **Говорить (RU):** В Crossref работа зарегистрирована как препринт OSF от 27.06.2024. Сам сервер рецензирования не проводит.
+- **Replaces:** `pub-banchenko-business-model.osf-preprint-registered-2024-06-27@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24

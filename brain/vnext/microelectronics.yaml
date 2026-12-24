@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: microelectronics.public-catalog-entry-2026-12-21
-  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  revision: 87e455ff92525468e0e63d48e8b0c83a353ba7e37e6d4556f8e40bd88902201e
   order:
   - id
   - claim
@@ -92,15 +92,16 @@ statements:
       showed 1 lesson; the site now lists none.'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on
-      the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the
+      page; the 9 July 2026 card showed 1 lesson); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены; в карточке
+      09.07.2026 был 1 урок); подробности и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: microelectronics.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -146,4 +147,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 7b533269fa501fed93961634803ed03ca443e05eb55ff8e43d618c74d40d7cb7
+checksum: 65b42570a4cfba3b127d8cf8b54b8aa97d4b36fde8498ac6f3c89d3fe90de83b

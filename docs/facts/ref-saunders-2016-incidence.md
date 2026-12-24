@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract reports a quality-effects meta-analysis of studies from 1966 to 2016: 34 studies give a mean estimate of 55 % (95 % CI 49-62 %) of people having had at least one lucid dream in their life; 25 studies give 23 % (95 % CI 20-25 %) having one or more a month. Both data sets are described as heterogeneous.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
-- **Say (EN):** About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or more (Saunders et al., 2016, a meta-analysis of 50 years of surveys).
-- **Говорить (RU):** Около половины людей сообщают хотя бы об одном осознанном сне за жизнь, примерно четверть — об одном в месяц и чаще (Saunders и др., 2016, метаанализ опросов за 50 лет).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The meta-analysis estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous.
+- **Говорить (RU):** По метаанализу, хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны.
+- **Replaces:** `ref-saunders-2016-incidence.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-saunders-2016-incidence.reading"></a>
 <a id="ref-saunders-2016-incidence.reading"></a>

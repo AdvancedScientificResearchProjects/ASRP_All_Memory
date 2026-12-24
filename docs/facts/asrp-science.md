@@ -27,13 +27,14 @@ Not for outside use (status: stated): Say 'patent application filed by the inven
 
 Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12th.education, the April 2026 cohort'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-04-30 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-04-30 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The yeast data were collected by a school-affiliated group; no external lab.
-- **Говорить (RU):** Данные по дрожжам собрала группа при школе; внешней лаборатории нет.
+- **Say (EN):** Article 003 describes the yeast arm as a laboratory study at arcanum12th.education with the April 2026 cohort.
+- **Говорить (RU):** В методах статьи 003 дрожжевой опыт описан как лабораторное исследование на базе arcanum12th.education, группа апреля 2026 года.
+- **Replaces:** `asrp-science.003-uses-school-cohort@2026-04-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.crossref-records-typed-dataset"></a>
@@ -43,10 +44,11 @@ Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12t
 
 Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scientific Research Projects LLC' (member id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title 'ASRP Science', record type 'dataset' (not 'journal-article'), no ISSN, no issue date, 0 deposited references and cited-by 0. Crossref registration is a paid membership service and is not a review or indexing of content.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed.
-- **Говорить (RU):** ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.
+- **Say (EN):** On 20 November 2026 the three ASRP DOIs were listed as datasets in Crossref. The texts are self-published: DOI registration is not peer review, and no peer review is documented.
+- **Говорить (RU):** 20.11.2026 три DOI ASRP в Crossref имели тип dataset. Это самостоятельные публикации: регистрация DOI не означает рецензирования, и рецензирование не задокументировано.
+- **Replaces:** `asrp-science.crossref-records-typed-dataset@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.external-venues-summary-2026-11-20"></a>
@@ -56,10 +58,11 @@ Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scien
 
 Web check 2026-11-20 of the venues of the six ASRP-authored papers published outside ASRP.science (Brain and Nerves / OAText 2023; Moscow Economic Journal 2023; International Internal Medicine Journal / Opast 2024; Japan Journal of Research / SciVision 2024; American Journal of Medical and Clinical Research & Reviews 2024; Journal of Investment, Banking and Finance / Opast 2025): all six DOIs resolve in Crossref; none of the six journals is in DOAJ or has an NLM Catalog record; Crossref shows cited-by 0 for all six; the five with printed dates went from receipt to acceptance in 9 to 33 days (11, 20, 9, 10 and 33). Only the Moscow Economic Journal has a national listing (VAK K3, RINC).
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
-- **Say (EN):** ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'.
-- **Говорить (RU):** Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале».
+- **Say (EN):** On 20 November 2026 the DOIs of all six ASRP papers published outside ASRP.science resolved in Crossref. None of the six journals was found in DOAJ or the NLM Catalog. Say 'published', never 'peer-reviewed in a leading journal'.
+- **Говорить (RU):** 20.11.2026 DOI всех шести статей ASRP, вышедших вне ASRP.science, открывались в Crossref. Ни один из шести журналов не нашли в DOAJ и NLM Catalog. Говорить «опубликовано», но не «рецензировано в ведущем журнале».
+- **Replaces:** `asrp-science.external-venues-summary-2026-11-20@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.header-date-2025-09-13"></a>
@@ -80,12 +83,13 @@ The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue N
 
 ### `asrp-science.oq-jrn-1`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11 % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится с табл. 1–2; сравнительные «arms» без описания; в статье не описан статистический метод и нет заявления об этике исследования с участием детей и пожилых людей; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11
+- **Say (EN):** Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, даты расходятся. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `asrp-science.oq-jrn-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.oq-jrn-3"></a>
@@ -93,12 +97,13 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `asrp-science.oq-jrn-3`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 003: «confirmed» (§6) против потери значимости после поправки (§3); «preregistered prior to data collection» против ссылки [1] — общая рамочная регистрация и [2] (дрожжи) недоступна; Figure 1 показывает детектор Groq 33.3 %, не упомянутый в тексте; даты (обложка июнь, Crossref 2026-07-18, БД 2026-07-19); 002 «Issue №2» против «Issue 1 · Article 2»; 002 (май) ссылается на эмпирические корреляты в растениях/плазме, а 003 (июнь) говорит, что фото растений не несут доказательной силы
+- **Say (EN):** Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `asrp-science.oq-jrn-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.s-jrn-3"></a>
@@ -141,13 +146,14 @@ Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical
 
 Claim: article 002 (reincarnation): a scientific paradigm. The article admits 'absence of unambiguous empirical proof'; the fifth aspect is self-declared speculative; no experiment; no full English text.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** Article 002 on reincarnation admits there is no unambiguous empirical proof; its authors call its fifth aspect speculative.
-- **Говорить (RU):** Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста
+- **Say (EN):** Article 002 acknowledges that there is no unambiguous empirical proof and calls its fifth aspect speculative. There is no experiment or full English text.
+- **Говорить (RU):** Статья 002 признаёт отсутствие однозначного эмпирического доказательства и называет пятый аспект спекулятивным. Нет эксперимента и полного английского текста.
+- **Replaces:** `asrp-science.s-jrn-5@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.self-published-journal"></a>
@@ -186,10 +192,11 @@ Not for outside use (status: open): Do not quote the journal's view counters unt
 
 The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial board, author instructions, issue archive or contacts page.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The journal site shows no editorial board or issue archive.
-- **Говорить (RU):** На сайте журнала нет редколлегии и архива выпусков.
+- **Say (EN):** On 9 July 2026 the crawl found no editorial board listing or issue archive on the journal site.
+- **Говорить (RU):** 09.07.2026 на сайте журнала не нашли сведений о редколлегии и архива выпусков.
+- **Replaces:** `asrp-science.site-no-editorial-pages@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.three-doi-articles"></a>

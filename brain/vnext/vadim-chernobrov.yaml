@@ -11,7 +11,7 @@ sources:
   s-b581c1236063ed77288f7d724fb36cc1555e491a6516c93ac6008818d2c7dd67: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224
 statements:
 - id: vadim-chernobrov.ru-patent-2003110067
-  revision: 3b0e827a5865fd4fc79495508e80280b1681181cccfac268becf5b329c9d4075
+  revision: 4dbf891ee3fe02b341fccb712f8d3a84bd34cbbbc4df3293a7134d566cd52a53
   order:
   - id
   - claim
@@ -27,13 +27,13 @@ statements:
     claim: Chernobrov RU patent application 2003110067 was discontinued (2005) and not granted; this is an archive statement.
     status: proven
     external: caveat
-    say_en: Chernobrov's RU application 2003110067 was discontinued and never granted.
-    say_ru: Заявка Черноброва RU 2003110067 прекращена и не выдана.
+    say_en: According to the archive, proceedings on Chernobrov's RU application 2003110067 ended in 2005 without a grant.
+    say_ru: По архиву, делопроизводство по заявке Черноброва RU 2003110067 прекращено в 2005 году, патент не выдан.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: vadim-chernobrov.ru-patent-2003110067@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -47,4 +47,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: af29a2af4eee3ec2ea23852f9cd68300d84f51b4891193b1008c4bf78e62f7e4
+checksum: ca940829781460d9eab07b1c4359491a44afdd8e11a0da456e071f3ac45ae60a

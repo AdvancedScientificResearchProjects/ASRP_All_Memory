@@ -27,11 +27,12 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 
 The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work, not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not link to a family.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
 - **Value:** 3 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11
-- **Say (EN):** 3 related US copyright registrations - records of works, not patents.
-- **Говорить (RU):** 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
+- **Say (EN):** The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications.
+- **Говорить (RU):** Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
+- **Replaces:** `us-copyrights.hub-three-related@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-us-copyrights.not-a-patent"></a>

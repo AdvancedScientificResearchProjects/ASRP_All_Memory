@@ -27,10 +27,11 @@ Mental Object: a stable neural pattern extracted from a state of consciousness, 
 
 Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere), so their order is open. Earlier 2023 texts are not in the pinned sources.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L25
-- **Say (EN):** The Mental Object idea is first met in a December 2024 interview about ASRP.art.
-- **Говорить (RU):** Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024.
+- **Say (EN):** The earliest located use of Mental Object is in the interview dated 18 December 2024. Its order relative to the cited white paper is unresolved. Earlier 2023 texts are outside the sample.
+- **Говорить (RU):** Самое раннее найденное употребление Mental Object — в интервью от 18.12.2024. Порядок относительно цитируемого whitepaper не установлен, ранние тексты 2023 года в выборке отсутствуют.
+- **Replaces:** `mental-object.first-appearance@2024-12-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-mental-object.first-in-papers"></a>

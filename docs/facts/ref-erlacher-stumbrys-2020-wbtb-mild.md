@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract reports a sleep-laboratory experiment: participants were woken after 6 h of sleep, kept awake 30 or 60 minutes practising MILD or a control task, then slept again. Lucid dreams were reported by 6 of 11 (54 %), 8 of 15 (53 %) and 5 of 14 (36 %) participants in the three MILD conditions, with eye-signal verification in 27 %, 27 % and 14 %; in the reading control 1 of 11 (9 %) reported one and none was verified; none in the video-game control.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01383
-- **Say (EN):** In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020).
-- **Говорить (RU):** В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении, около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In a sleep laboratory, after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified.
+- **Говорить (RU):** В лаборатории сна после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил.
+- **Replaces:** `ref-erlacher-stumbrys-2020-wbtb-mild.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-erlacher-stumbrys-2020-wbtb-mild.reading"></a>
 <a id="ref-erlacher-stumbrys-2020-wbtb-mild.reading"></a>

@@ -548,7 +548,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-ecosystem-map.one-account-claim
-  revision: 19ca641e605d28b3c3c633c91986931f6cf6874e8ec45f84eba695d25a1212e4
+  revision: a4e41dfa901e052e30a678a056bd82d8a0e926629cca2bf27c0642f152d25ba9
   order:
   - id
   - claim
@@ -569,14 +569,14 @@ statements:
       evidence table marks this NOT VERIFIED.
     status: stated
     external: 'no'
-    say_en: A single account for all services is a claim with no evidence.
-    say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.
+    say_en: The map marks single sign-on across all services as unverified.
+    say_ru: На карте единый вход во все сервисы помечен как непроверенное утверждение.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-ecosystem-map.one-account-claim@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -2186,7 +2186,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.components-live-4
-  revision: 03703e87ddd0ed0983cd361562b9b648b6f81dc1cea0531136aa754d4f86cf12
+  revision: 69e34c9b6ca943665571f4bf0ec20e805cc09cb84b7bae7fbb21593714ba5e1d
   order:
   - id
   - claim
@@ -2207,14 +2207,14 @@ statements:
       lists are the project's own, dated 2026-Q2.
     status: stated
     external: caveat
-    say_en: 4 ASRP services are live online (the project's own list).
-    say_ru: 4 сервиса ASRP работают онлайн (по собственному списку проекта).
+    say_en: In Q2 2026 the project listed four public services as live.
+    say_ru: Во II квартале 2026 года проект перечислял четыре работающих публичных сервиса.
   qualifiers:
     as_of: '2026-06-30'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: asrp-ecosystem-map.components-live-4@2026-06-30
   measurement:
     value: 4
     unit: count
@@ -2778,4 +2778,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: b58a87f765a9db04f18373be755b35fe0bc70142f1950278f9f8823742e85496
+checksum: 8ae0ad7b84b366097cc7abfad7167d1ac5f90bf2869df4a29756b3ce4108fed0

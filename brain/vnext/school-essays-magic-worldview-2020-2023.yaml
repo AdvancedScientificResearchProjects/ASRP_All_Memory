@@ -853,7 +853,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: school-essays-magic-worldview-2020-2023.memoir-pieces
-  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  revision: 9d41f1ef325d5d61c9fff654a9f4cbc1366365dcbfc43471a00c857f923cf153
   order:
   - id
   - claim
@@ -876,14 +876,16 @@ statements:
       (2020-09-18) defends long, dense writing.'
     status: proven
     external: caveat
-    say_en: The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself.
-    say_ru: Интерес основателя к сновидениям начался с книги Кастанеды «Искусство сновидения», как он сам рассказывает.
+    say_en: The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding and
+      started group experiments.
+    say_ru: Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание и положила начало
+      групповым опытам.
   qualifiers:
     as_of: '2023-06-30'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30
   measurement: {}
   evidence:
     source:
@@ -981,4 +983,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: fadce4052cdf312a50f41e7e7e8006ccb2b0499b7bed8c44aa4904bfc973ef50
+checksum: 92de82e22b54fbfac2ec9d06068440c565ec019ba504dea25d429ece49a40bfd

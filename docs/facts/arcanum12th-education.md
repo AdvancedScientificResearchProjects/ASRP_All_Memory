@@ -24,10 +24,11 @@ The About page describes Arcanum12th as integrating "cutting-edge scientific res
 
 The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: ok
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The platform catalogue has 14 courses.
-- **Говорить (RU):** В каталоге платформы 14 курсов.
+- **Say (EN):** The catalogue showed 14 courses on 9 July 2026.
+- **Говорить (RU):** 09.07.2026 каталог показывал 14 курсов.
+- **Replaces:** `arcanum12th-education.catalogue-14-courses@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.catalogue-lessons-62-of-14"></a>
@@ -37,10 +38,11 @@ The live catalogue of arcanum12th.education returned exactly 14 courses at the 2
 
 The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: lucid-dreams 33, tarot 25, and 1 each for artifacts, breathing-practices, extrasensory and microelectronics; the other 8 showed 0. The UAP course has no card.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** On the live platform two courses (lucid dreams, tarot) carry most of the lessons.
-- **Говорить (RU):** На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро).
+- **Say (EN):** On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons.
+- **Говорить (RU):** 09.07.2026 на курсы по осознанным снам и таро приходилось 58 из 62 видимых уроков.
+- **Replaces:** `arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-15-courses-2026-12-21"></a>
@@ -199,10 +201,11 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 
 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction.
-- **Говорить (RU):** У половины курсов каталога на 2026-07-09 не было видимых уроков.
+- **Say (EN):** In the 9 July 2026 extract, 8 of 14 courses showed zero lessons.
+- **Говорить (RU):** В выгрузке от 09.07.2026 у 8 из 14 курсов было видно 0 уроков.
+- **Replaces:** `arcanum12th-education.lessons-zero-8-of-14@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.site-course-cards-dream-tarot-artifacts"></a>
@@ -212,8 +215,9 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 
 At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons, for the tarot course 25 lessons, and for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical sleep and neurotraining including virtual reality; the tarot card describes "semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines". Student counters shown beside them are site-reported and unverified.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course.
-- **Говорить (RU):** На сайте школы есть курс осознанных сновидений из 33 уроков и курс таро из 25 уроков.
+- **Say (EN):** On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons.
+- **Говорить (RU):** 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро.
+- **Replaces:** `arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
