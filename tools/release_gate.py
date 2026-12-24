@@ -5,7 +5,7 @@
 
   python3 tools/release_gate.py                                  # results of the releases in changelog.yaml
   python3 tools/release_gate.py --into release/V --base COMMIT   # the same as a PR into that branch, before pushing
-  python3 tools/release_gate.py --head COMMIT --version V        # before publishing: COMMIT is the tested candidate plus result
+  python3 tools/release_gate.py --head COMMIT --version V        # before publishing: the checked-out COMMIT is the tested candidate plus result
 
 A result is brain/eval/<version>.yaml: version, candidate (commit), question_set (sha256), models, counts, verdict
 (passed | failed), roles, and for an urgent correction `exception: {approved_by: owner, reason, scope: corrections}`.
@@ -128,23 +128,34 @@ def notice_errors(root):
     return [] if path.exists() and path.read_text(encoding="utf-8") == want else ["docs/data/feed.json is out of date: run tools/build_public.py"]
 
 
-def check_head(root, version, head):
-    """The commit to publish is the tested candidate plus the result, and nothing else."""
+def built_errors(root):
+    r = subprocess.run([sys.executable, "tools/build_public.py", "--check"], cwd=root, capture_output=True, text=True)
+    return [] if r.returncode == 0 else ["generated files are out of date: run tools/build_public.py"]
+
+
+def check_head(root, version, head, built=built_errors):
+    """The commit to publish is checked out, has a valid result and is the tested candidate plus that result, nothing else."""
     path = f"{EVAL}/{version}.yaml"
-    try:
-        doc = yaml.safe_load(git(root, "show", f"{head}:{path}") or "")
-    except yaml.YAMLError:
-        doc = None
-    if not isinstance(doc, dict):
+    sha = (git(root, "rev-parse", "--verify", "--quiet", "--end-of-options", head + "^{commit}") or "").strip()
+    if not sha or sha != (git(root, "rev-parse", "HEAD") or "").strip() or git(root, "status", "--porcelain") != "":
+        return [f"check out {head} in a clean working tree first"]
+    if not (Path(root) / path).exists():
         return [f"{path} is missing at {head}"]
-    changed = diff(root, str(doc.get("candidate")), head)
+    errs = check_results(root) + release_diff.check(root)[0]
+    if errs:
+        return errs  # from here on the result is well-formed and its candidate is a full commit
+    doc = results(root)[version]
+    fetch(root, doc["candidate"])
+    changed = diff(root, doc["candidate"], sha)
     if changed is None:
-        return [f"{path}: candidate {doc.get('candidate')} is not a commit of this repository"]
-    return ([] if ("A", path) in changed else [f"{path} is part of the candidate"]) + extra_files(doc, path, changed, "the commit after the test")
+        return [f"{path}: candidate {doc['candidate']} is not a commit of this repository"]
+    errs = [] if ("A", path) in changed else [f"{path} is part of the candidate"]
+    errs += extra_files(doc, path, changed, "the commit after the test") + check_list(root, version)
+    return errs + (built(root) if doc.get("exception") else [])
 
 
 def check_origin(root, version):
-    """On the way into main: the candidate exists and holds this list of changes."""
+    """On the way into main: the candidate exists and holds this list of changes, or the list before --redact."""
     path, doc = f"{release_diff.CHANGES}/{version}.yaml", results(root).get(version)
     sha = str(doc.get("candidate")) if isinstance(doc, dict) else ""
     if not re.fullmatch("[0-9a-f]{40}", sha):
@@ -152,8 +163,15 @@ def check_origin(root, version):
     tested = blob(root, sha, path)
     if tested is None:
         return [f"{EVAL}/{version}.yaml: candidate {sha} is not available or has no {path}; push release/{version} first"]
-    mine = Path(root) / path
-    return [] if mine.exists() and mine.read_text(encoding="utf-8") == tested else [f"{path} differs from the tested candidate {sha}"]
+    try:
+        tested = release_diff.plain(yaml.safe_load(tested))
+    except yaml.YAMLError:
+        tested = None
+    mine = release_diff.load(root).get(version)
+    if release_diff.document_errors(version, tested, True) or release_diff.document_errors(version, mine, True):
+        return [f"{path} is not valid here or at the tested candidate {sha}"]
+    errs = release_diff.only_redacted(tested, mine, release_diff.tree_facts(root), release_diff.load_aliases(root))
+    return [f"{path} differs from the tested candidate {sha}: {e}" for e in errs]
 
 
 def fetch(root, sha):

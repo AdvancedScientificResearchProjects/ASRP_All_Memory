@@ -7,6 +7,7 @@
   python3 tools/release_diff.py --verify V                    # is the list complete and current? needs OLD in the clone
   python3 tools/release_diff.py --verify V --only-listed      # urgent corrections: no other fact may differ at all
   python3 tools/release_diff.py --redact                      # after closing or removing a fact: clean the published lists
+  python3 tools/release_diff.py --redact ID [ID ...]          # drop the old wording and reasons of these facts from every list
 
 The script finds the facts and sets the class where it can. The editor sets `class: ... by: editor` for the rest, with a
 reason. A refreshed draft keeps the editor's work while both wordings are unchanged. Facts that left the public tree are
@@ -39,7 +40,7 @@ OTHERS = {"retracted": ("retracted", "отозвано"), "not_confirmed": ("not
 BANNED = re.compile(r"\b(false|fake\w*|fraud\w*|plagiar\w*)\b|\bлож(ь|н)\w*|поддел\w*|мошенн\w*|плагиат\w*", re.I)
 TOP = {"version", "previous", "from", "to", "scope", "counted", "entries"}
 ENTRY = {"id", "class", "by", "external", "status", "key", "old_en", "old_ru", "new_en", "new_ru", "reason_en", "reason_ru",
-         "source", "successor", "others"}
+         "source", "successor", "others", "redacted"}
 RESTRICTED_EXTRA = ("old_en", "old_ru", "reason_en", "reason_ru")
 ABOUT_OTHERS = "about_others"  # public class of an entry about someone else's work: "refuted" is a word for ASRP's own
 PUBLIC_ORDER = (ORDER[0], ABOUT_OTHERS, *ORDER[1:])
@@ -140,7 +141,7 @@ def merge(entries, earlier, new):
     before = {e["id"]: e for e in earlier}
     for e in entries:
         last = before.get(e["id"])
-        if not last or last.get("key") != e.get("key"):
+        if not last or e["class"] == "retired" or last.get("key") != e.get("key"):
             continue
         for k in ("reason_en", "reason_ru", "others"):
             if k in last:
@@ -150,6 +151,9 @@ def merge(entries, earlier, new):
         if isinstance(e.get("others"), dict) and e["others"].get("word") in tuple(OTHERS):
             e.pop("old_en", None), e.pop("old_ru", None)  # a wrong old wording of ASRP about someone else is not repeated
             e.update(wording(new[e["id"]], e["others"]["word"]))
+        if last.get("redacted"):
+            clean = redacted(e, new[e["id"]])
+            e.clear(), e.update(clean)
     return entries
 
 
@@ -206,32 +210,55 @@ def outdated(e, facts, aliases):
     return None
 
 
-def redact(doc, facts, aliases):
-    """Drop entries of facts that are not public any more; restrict those that are closed to outside use."""
+def redacted(e, now):
+    """The entry without its old wording and reasons, with the wording the fact has now."""
+    others = (e.get("others") or {}).get("word")
+    e = {k: v for k, v in e.items() if k not in RESTRICTED_EXTRA} | wording(now, others) | {"redacted": True}
+    if now["external"] == "no":
+        e["external"] = "no"
+    elif e["external"] == "no":  # opened again: the entry stays closed, so does its wording
+        e |= wording(now | {"external": "no"}, others)
+    return e | ({"others": {"word": others}} if others else {})
+
+
+def redact(doc, facts, aliases, ids=()):
+    """Drop entries of facts that are not public any more; clean those that are closed to outside use or named in `ids`."""
     kept = []
     for e in doc["entries"]:
         why = outdated(e, facts, aliases)
         if why == "the fact is not public":
             continue
-        if why:
-            others = (e.get("others") or {}).get("word")
-            e = {k: v for k, v in e.items() if k not in RESTRICTED_EXTRA} | {"external": "no"}
-            e |= wording(facts[resolve(e["id"], aliases)], others) | ({"others": {"word": others}} if others else {})
+        if why or e.get("redacted") or (e["id"] in ids and e.get("class") != "retired"):
+            e = redacted(e, facts[resolve(e["id"], aliases)])
         kept.append(e)
     return doc | {"entries": kept}
+
+
+def only_redacted(tested, mine, facts, aliases):
+    """Errors, unless `mine` is the list `tested` or that list after --redact."""
+    if {k: v for k, v in tested.items() if k != "entries"} != {k: v for k, v in mine.items() if k != "entries"}:
+        return ["top level"]
+    have, out = {e["id"]: e for e in mine["entries"]}, []
+    for e in tested["entries"]:
+        m, now = have.pop(e["id"], None), facts.get(resolve(e["id"], aliases))
+        if m is None:
+            out += [f"{e['id']}: missing"] if now else []
+        elif m != e and not (now and e.get("class") != "retired" and m == redacted(e, now)):
+            out.append(f"{e['id']}: edited")
+    return out + [f"{i}: not in the tested list" for i in have]
 
 
 def others_errors(o, restricted):
     if not isinstance(o, dict) or not set(o) <= {"word", "source", "date", "sides"} or not isinstance(o.get("word"), str) or o["word"] not in OTHERS:
         return ["others: word (" + ", ".join(OTHERS) + "), source, date, sides"]
     if restricted:
-        return [] if set(o) == {"word"} else ["external: no allows only the word in others"]
+        return [] if set(o) == {"word"} else ["external: no and redacted allow only the word in others"]
     out = [f"others: {k} must be one line of text" for k in o if not text(o[k])]
     if o["word"] != "not_verified" and not ("source" in o and "date" in o):
         out.append(f"others: {o['word']} needs its source and date")
     if o["word"] == "disputed" and "sides" not in o:
         out.append("others: disputed names both sides")
-    if any(BANNED.search(str(o.get(k) or "")) for k in ("sides", "source") if not str(o.get(k)).startswith("https://")):
+    if any(BANNED.search(re.sub(r"https://\S+", " ", str(o.get(k) or ""))) for k in ("sides", "source", "date")):
         out.append("others: word not allowed in a list of changes")
     return out
 
@@ -262,15 +289,17 @@ def entry_errors(e, ready):
         out.append("class refuted belongs to a status that became refuted")
     if not all(text(e.get(k)) for k in ("new_en", "new_ru", "source")):
         out.append("new_en, new_ru and source are required")
+    if "redacted" in e and (e["redacted"] is not True or any(k in e for k in RESTRICTED_EXTRA)):
+        out.append("redacted: true allows neither an old wording nor a reason")
     if e.get("external") == "no":
         if any(k in e for k in RESTRICTED_EXTRA):
             out.append("external: no allows neither an old wording nor a reason")
         if not is_restricted(e.get("new_en")):
             out.append("external: no needs the restricted wording")
-    elif ready and kind in NEED_REASON and not all(text(e.get(k)) for k in ("reason_en", "reason_ru")):
+    elif ready and kind in NEED_REASON and "redacted" not in e and not all(text(e.get(k)) for k in ("reason_en", "reason_ru")):
         out.append(f"{kind} needs reason_en and reason_ru")
     if "others" in e:
-        out += others_errors(e["others"], e.get("external") == "no")
+        out += others_errors(e["others"], e.get("external") == "no" or "redacted" in e)
         if "old_en" in e or "old_ru" in e:
             out.append("an old wording about someone else is not repeated")
         if str(e.get("new_en")).startswith(quotations.verdict({"status": "refuted"})):
@@ -478,12 +507,17 @@ def main(argv):
     p.add_argument("--scope", choices=("full", "corrections"), help="kept from the draft, else full")
     p.add_argument("--verify", metavar="V")
     p.add_argument("--only-listed", action="store_true")
-    p.add_argument("--redact", action="store_true")
+    p.add_argument("--redact", nargs="*", metavar="ID")
     a = p.parse_args(argv)
-    if a.redact:
-        facts, aliases = tree_facts(ROOT), load_aliases(ROOT)
-        for version, doc in load(ROOT).items():
-            clean = redact(doc, facts, aliases)
+    if a.redact is not None:
+        facts, aliases, docs = tree_facts(ROOT), load_aliases(ROOT), load(ROOT)
+        bad = [f"{CHANGES}/{v}.yaml: {m}" for v, d in docs.items() for m in document_errors(v, d, ready=False)]
+        bad += [f"{i}: in no list" for i in a.redact if not bad and not any(e["id"] == i for d in docs.values() for e in d["entries"])]
+        if bad:
+            print("\n".join(["release_diff: nothing changed", *bad]), file=sys.stderr)
+            return 2
+        for version, doc in docs.items():
+            clean = redact(doc, facts, aliases, a.redact)
             if clean != doc:
                 save(ROOT / CHANGES / f"{version}.yaml", clean)
                 print(f"redacted {version}: {len(doc['entries'])} -> {len(clean['entries'])} entries")
