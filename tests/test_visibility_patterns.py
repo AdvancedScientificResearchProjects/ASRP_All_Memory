@@ -90,7 +90,7 @@ class JournalNote(unittest.TestCase):
         return bool(cv.JOURNAL_NOTE.search(note))
 
     def test_strict_note_rule(self):
-        for n in ("name" + " @ " + "host.com", "x at host.com", "1 5" + "00 usd", "usd " + "5", "2" + " million " + "eur", "3 dollars",
+        for n in ("name" + " @ " + "host.com", "x at host.com", "1 5" + "00 u" + "sd", "usd " + "5", "2" + " million " + "eur", "3 dollars",
                   "8701" + "1234567", "call 12345" + "6789", "name" + "@x"):
             self.assertTrue(self.hit(n), n)
         for n in ("brain/vnext-support/a.yaml:12", "Checked against the page.", "section 3.2, p. 14", "see doc at the site", "2026-12-22"):
