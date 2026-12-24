@@ -82,15 +82,19 @@ facts:
 - id: asrp-science.oq-jrn-1
   claim: 'Article 001: 5 of 12 percentages do not recompute from their own before/after (RR 32.00 % vs 27.6 %; QoL table 2
     19.11 % vs 27.6 %; QoL table 3 28.48 % vs 33.2 % etc.); text ''>25 %'' vs -24.70 %; Inspira-X row of table 4 differs from
-    tables 1-2; comparison ''arms'' undescribed; the article describes no statistical method and includes no ethics statement for a sample including children and older adults;
-    date 13 September 2025 vs DOI year 2026 and DB date 2026-04-11.'
+    tables 1-2; comparison ''arms'' undescribed; the article describes no statistical method and includes no ethics statement
+    for a sample including children and older adults; date 13 September 2025 vs DOI year 2026 and DB date 2026-04-11.'
   status: open
   source: https://doi.org/10.66082/asrp-2026-001
-  as_of: 2026-11-19
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: 'no'
-  say_en: "Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data only with this caveat."
-  say_ru: "Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, даты расходятся. Не устранено; эти данные приводить только с оговоркой."
+  say_en: 'Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from
+    tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older
+    adults, and the dates disagree. Unresolved; cite these data only with this caveat.'
+  say_ru: 'Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2,
+    статистический метод не описан, заявления об этике нет, хотя в выборке есть дети и пожилые, даты расходятся. Не устранено;
+    эти данные приводить только с оговоркой.'
   ledger: JRN-1
   supersedes: asrp-science.oq-jrn-1@2026-11-19
 - id: asrp-science.oq-jrn-3
@@ -101,11 +105,18 @@ facts:
     force.'
   status: open
   source: https://doi.org/10.66082/asrp-2026-003
-  as_of: 2026-11-19
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: 'no'
-  say_en: "Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this caveat."
-  say_ru: "Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Не устранено; эти данные приводить только с оговоркой."
+  say_en: Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead
+    to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the
+    text; its dates disagree, and article 002 carries conflicting issue numbers. Article 002 cites empirical correlates in
+    plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved; cite these data only with
+    this caveat.
+  say_ru: Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей рамочной
+    записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся, а
+    у статьи 002 противоречивые номера выпуска. Статья 002 ссылается на эмпирические корреляты в растениях и плазме, а статья
+    003 говорит, что фото растений не несут доказательной силы. Не устранено; эти данные приводить только с оговоркой.
   ledger: JRN-3
   supersedes: asrp-science.oq-jrn-3@2026-11-19
 - id: asrp-science.site-no-editorial-pages
