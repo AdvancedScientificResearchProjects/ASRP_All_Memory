@@ -739,10 +739,10 @@ SHA публичного снимка и номер строки, отражён
 | `studies`, `publications` | id фактов, серии, адреса графа; DOI |
 | `health` | true — исход одобряет владелец |
 
-- Событие `predicted` закрепляет запись: `revision` = H([prediction_sha, about, posed, criterion, resolves_when]). Обе суммы печатает
+- Событие `predicted` закрепляет запись: `revision` = H([prediction_sha, about, posed, criterion, resolves_when, registration, health]). Обе суммы печатает
   `python3 tools/hypotheses.py --sha КАРТОЧКА.N`. Правка после этого — ошибка: нужна новая запись с номером n+1, а прежняя
   получает `superseded`.
 - Исход ставит роль, которая не писала гипотезу и не проводила исследование. Он не меняет статус фактов и силу доказательства.
-- Доля сбывшихся считается только для `about: world` вместе с `posed: before_data`, всегда со всеми числами; процент — с десяти
+  `by` события resolved не совпадает с `by` события predicted; при `health` нужно `approved_by: owner`.
+- Доля сбывшихся считается только для `about: world` вместе с `posed: before_data`, всегда со всеми числами, в том числе заменённых; процент — с десяти
   исходов, undetermined остаётся в знаменателе. Страница — `views/hypotheses.md` (EN, RU).
-feat/release-changes

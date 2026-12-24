@@ -21,11 +21,11 @@ REG = {"url": "https://osf.io/abcde", "date": "2026-01-01", "data_collection_sta
 
 def predicted(key, r):
     return {"id": key + "p", "claim": "hypothesis." + key, "event": "predicted", "recorded": "2026-01-01", "date": "2026-01-01",
-            "revision": hy.revision(r), "prediction_sha": r["prediction_sha"]}
+            "by": "author", "revision": hy.revision(r), "prediction_sha": r["prediction_sha"]}
 
 
 def event(key, kind, **extra):
-    return {"id": key + kind, "claim": "hypothesis." + key, "event": kind, "recorded": "2026-01-02", "date": "2026-01-02"} | extra
+    return {"id": key + kind, "claim": "hypothesis." + key, "event": kind, "recorded": "2026-01-02", "date": "2026-01-02", "by": "checker"} | extra
 
 
 class Registry(unittest.TestCase):
@@ -46,7 +46,7 @@ class Registry(unittest.TestCase):
 
     def test_before_data_needs_an_outside_registration(self):
         self.assertEqual(self.errors(row(posed="before_data", registration=REG)), "[]")
-        for bad in (None, REG | {"date": "2026-02-01"}, REG | {"url": "https://github.com/x/y/commit/1"}, REG | {"date": "soon"}):
+        for bad in (None, REG | {"date": "2026-02-01"}, *(REG | {"url": u} for u in ("https://github.com/x/y/commit/1", "https://www.GitHub.com/x", "https://gist.github.com/x", "https://x.github.io/y", "http://osf.io/x")), REG | {"date": "soon"}):
             self.assertIn("before_data needs", self.errors(row(posed="before_data", registration=bad)), bad)
         self.assertIn("belongs to before_data", self.errors(row(registration=REG)))
 
@@ -66,6 +66,18 @@ class Registry(unittest.TestCase):
     def test_unknown_card_and_missing_card(self):
         self.assertIn("agenda card", str(hy.check_rows({"other.1": row()}, CARDS, [], set())))
         self.assertIn("no hypothesis", str(hy.check_rows({}, CARDS, [], set())))
+
+    def test_registration_and_health_are_frozen(self):
+        r = row(posed="before_data", registration=REG, health=True)
+        for change in (dict(registration=REG | {"url": "https://osf.io/other"}), dict(health=False)):
+            self.assertIn("after it was frozen", self.errors(r | change, [predicted("plasma.1", r)]))
+
+    def test_who_decides(self):
+        r = row(health=True)
+        done = lambda **x: [predicted("plasma.1", r), event("plasma.1", "resolved", outcome="failed", **x)]
+        self.assertIn("needs approved_by", self.errors(r, done()))
+        self.assertIn("did not write", self.errors(r, done(by="Author", approved_by="owner")))
+        self.assertEqual(self.errors(r, done(approved_by="owner")), "[]")
 
     def test_corrected_outcome_opens_again(self):
         r = row()
@@ -87,7 +99,7 @@ class Share(unittest.TestCase):
 
     def test_checks_of_records_and_replaced_ones_are_out(self):
         self.assertEqual(self.count("failed", about="record")["total"], 0)
-        self.assertEqual(self.count("replaced")["total"], 0)
+        self.assertEqual((self.count("replaced", "open")["replaced"], self.count("replaced")["percent"]), (1, None))
         registry = {"plasma.1": row()}
         self.assertEqual(hy.share(registry, {"plasma.1": {"state": "came_true"}})["total"], 0)
 

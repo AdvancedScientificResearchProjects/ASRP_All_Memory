@@ -7,7 +7,7 @@
 
 # Hypothesis registry
 
-Each row is one prediction with rules written in advance for every result. A prediction that came true does not make any fact documented and does not raise the strength of evidence: it can have another cause.
+Each entry is one prediction with a rule for every result. Whether the rules were written before the data is stated for each group below. A prediction that came true does not make any fact documented and does not raise the strength of evidence: it can have another cause.
 
 [Research agenda](../pages/research-agenda.md)
 

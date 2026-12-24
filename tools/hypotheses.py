@@ -14,6 +14,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 
@@ -39,8 +40,19 @@ def prediction_sha(card):
 
 
 def revision(row):
-    """Hash of the prediction together with everything that decides it."""
-    return digest([row["prediction_sha"], row["about"], row["posed"], row["criterion"], row["resolves_when"]])
+    """Hash of the prediction together with everything that decides it, or says who decides."""
+    return digest([row["prediction_sha"], row["about"], row["posed"], row["criterion"], row["resolves_when"],
+                   {k: str(v) for k, v in (row.get("registration") or {}).items()}, bool(row.get("health"))])
+
+
+def outside(url):
+    """An https address whose service is not GitHub: there the author can set the date of a commit."""
+    try:
+        parts = urlsplit(str(url))
+        host = (parts.hostname or "").rstrip(".")
+    except ValueError:
+        return False
+    return parts.scheme == "https" and "." in host and not re.search(r"\s", str(url)) and not re.search(r"(^|\.)(github|githubusercontent)\.(com|io)$", host)
 
 
 def bilingual(value):
@@ -86,7 +98,7 @@ def row_errors(row, facts):
     if row["posed"] == "before_data":
         ok = isinstance(reg, dict) and set(reg) == {"url", "date", "data_collection_start"}
         dates = ok and (iso(reg["date"]), iso(reg["data_collection_start"]))
-        if not (ok and re.match(r"https://(?!github\.com|raw\.githubusercontent\.com)\S+$", str(reg["url"])) and all(dates) and dates[0] < dates[1]):
+        if not (ok and outside(reg["url"]) and all(dates) and dates[0] < dates[1]):
             out.append("before_data needs an outside registration (not GitHub) dated before the start of data collection")
     elif reg is not None:
         out.append("registration belongs to before_data")
@@ -101,13 +113,13 @@ def states(rows):
             continue
         key, state = e["claim"][len("hypothesis."):], out.get(e["claim"][len("hypothesis."):], {})
         if e["event"] == "predicted":
-            state = {"state": "open", "revision": e["revision"], "prediction_sha": e["prediction_sha"], "since": e["recorded"]}
+            state = {"state": "open", "revision": e["revision"], "prediction_sha": e["prediction_sha"], "since": e["recorded"], "by": e["by"]}
         elif e["event"] == "resolved":
-            state = state | {"state": e["outcome"], "resolved": e["date"], "event": e["id"]}
+            state = state | {"state": e["outcome"], "resolved": e["date"], "event": e["id"], "resolved_by": e["by"], "approved_by": e.get("approved_by")}
         elif e["event"] == "superseded":
             state = state | {"state": "replaced"}
         elif e["event"] == "corrected" and state.get("event") == e["target"]:
-            state = {k: v for k, v in state.items() if k not in ("resolved", "event")} | {"state": "open"}
+            state = {k: v for k, v in state.items() if k not in ("resolved", "event", "resolved_by", "approved_by")} | {"state": "open"}
         out[key] = state
     return out
 
@@ -131,6 +143,11 @@ def check_rows(registry, cards, rows, facts):
             errs.append(f"{key}: no event `predicted` in the journal")
         elif state["revision"] != revision(row) or state["prediction_sha"] != row["prediction_sha"]:
             errs.append(f"{key}: changed after it was frozen; a changed prediction is a new hypothesis")
+        elif state["state"] in OUTCOMES:
+            if state["resolved_by"].strip().casefold() == state["by"].strip().casefold():
+                errs.append(f"{key}: the outcome is set by a role that did not write the hypothesis")
+            if row.get("health") and state["approved_by"] != "owner":
+                errs.append(f"{key}: the outcome of a health topic needs approved_by: owner")
     errs += [f"journal: hypothesis.{key} is not in the registry" for key in journal if key not in registry]
     for card, found in numbers.items():
         if sorted(found) != list(range(1, len(found) + 1)):
@@ -147,8 +164,8 @@ def check_rows(registry, cards, rows, facts):
 
 def share(registry, journal):
     """Counts for `world` and `before_data` only. The percentage is None until PERCENT_FROM have an outcome."""
-    keys = [k for k, r in registry.items() if r["about"] == "world" and r["posed"] == "before_data" and journal[k]["state"] != "replaced"]
-    n = {s: sum(journal[k]["state"] == s for k in keys) for s in (*OUTCOMES, "open")}
+    keys = [k for k, r in registry.items() if r["about"] == "world" and r["posed"] == "before_data" and k in journal]
+    n = {s: sum(journal[k]["state"] == s for k in keys) for s in (*OUTCOMES, "open", "replaced")}
     decided = sum(n[o] for o in OUTCOMES)
     return n | {"total": len(keys), "percent": round(100 * n["came_true"] / decided) if decided >= PERCENT_FROM else None}
 
@@ -183,17 +200,17 @@ def page(registry, cards, rows, releases, tr, prefix):
     esc = lambda s: " ".join(str(s).split()).replace("|", "\\|")
     n = share(registry, journal)
     lines = ["# " + tr("Hypothesis registry", "Реестр гипотез"), "",
-             tr("Each row is one prediction with rules written in advance for every result. A prediction that came true does not "
-                "make any fact documented and does not raise the strength of evidence: it can have another cause.",
-                "Каждая строка — одно предсказание с заранее записанными правилами для любого результата. Сбывшееся предсказание не делает "
-                "факт задокументированным и не повышает силу доказательства: у него может быть другая причина."), "",
+             tr("Each entry is one prediction with a rule for every result. Whether the rules were written before the data is stated "
+                "for each group below. A prediction that came true does not make any fact documented and does not raise the strength of evidence: it can have another cause.",
+                "Каждая запись — одно предсказание с правилом для любого результата. Записаны ли правила до данных, сказано в каждой "
+                "группе ниже. Сбывшееся предсказание не делает факт задокументированным и не повышает силу доказательства: у него может быть другая причина."), "",
              f"[{tr('Research agenda', 'Исследовательская повестка')}]({prefix}pages/research-agenda{tr('.md', '.ru.md')})", "",
              "## " + tr("Share that came true", "Доля сбывшихся"), ""]
     if not n["total"]:
         lines.append(tr("No prediction was fixed before the data. The share is not calculated.",
                         "Ни одно предсказание не зафиксировано до получения данных. Доля не считается."))
     else:
-        line = " · ".join(f"{tr(*WORDS[s])} {n[s]}" for s in (*OUTCOMES, "open"))
+        line = " · ".join(f"{tr(*WORDS[s])} {n[s]}" for s in (*OUTCOMES, "open", "replaced"))
         lines.append(line + (f" · {n['percent']} %" if n["percent"] is not None else ""))
         if n["percent"] is None:
             lines += ["", tr(f"A percentage appears once {PERCENT_FROM} hypotheses have an outcome.",
@@ -202,7 +219,7 @@ def page(registry, cards, rows, releases, tr, prefix):
               (tr("Written after the data were seen", "Записано после знакомства с данными"), lambda r: r["posed"] == "after_data" and r["about"] == "world"),
               (tr("Checks of a document or table", "Проверки документа или таблицы"), lambda r: r["about"] == "record")]
     for title, wanted in groups:
-        keys = [k for k, r in registry.items() if wanted(r)]
+        keys = [k for k, r in registry.items() if wanted(r) and k in journal]
         if not keys:
             continue
         lines += ["", "## " + title, ""]
