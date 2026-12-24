@@ -217,8 +217,53 @@ class Theses(Base):
         c = self.conv()
         self.assertEqual([f[-1] for f in c["failures"]], ["thesis text changed after the verdict (re-judge)"])
         self.assertEqual(c["events"], [])
-        put(self.root, "e", [stmt(rev="r1")], [row(thesis="e.one#t1", note="re-judged")])  # a new commit on the row
+        put(self.root, "e", [stmt(rev="r1")], [row(thesis="e.one#t1", support="partial")])  # a new verdict commit on the row
         self.commit("rejudge")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual(c["events"][0]["thesis_sha"], digest("One, edited."))
+
+    def test_note_only_edit_does_not_hide_a_text_change(self):
+        put(self.root, "e", [stmt(rev="r1")], [row(thesis="e.one#t1", note="first note")])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two.")])
+        self.commit("verdict")
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One, edited."), (2, "Two.")])
+        self.commit("edit")
+        put(self.root, "e", [stmt(rev="r1")], [row(thesis="e.one#t1", note="a long reworded note " * 10)])  # note-only, multi-line
+        self.commit("note")
+        self.assertEqual([f[-1] for f in self.conv()["failures"]], ["thesis text changed after the verdict (re-judge)"])
+
+    def test_verdict_lines_exclude_the_note(self):
+        text = sw.dump_sidecar("e", [row(note="x " * 100), row("e.two", note="short")])
+        lines = text.split("\n")
+        for rows in sw.verdict_lines(text):
+            self.assertTrue(rows)
+            self.assertFalse(any(lines[n - 1].lstrip().startswith("note") or lines[n - 1].startswith("    ") for n in rows))
+            self.assertIn("thesis:", " ".join(lines[n - 1] for n in rows))
+
+    def test_branch_and_merge_path_and_same_second_commits(self):
+        env = {"GIT_AUTHOR_DATE": "2026-12-20T10:00:00", "GIT_COMMITTER_DATE": "2026-12-20T10:00:00"}
+        import os
+        old = {k: os.environ.get(k) for k in env}
+        os.environ.update(env)
+        self.addCleanup(lambda: [os.environ.pop(k) if v is None else os.environ.__setitem__(k, v) for k, v in old.items()])
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two.")])
+        self.commit("base")
+        git(self.root, "checkout", "-q", "-b", "side")
+        put(self.root, "e", [stmt(rev="r1")], [row(thesis="e.one#t1")])
+        self.commit("verdict on a branch")
+        git(self.root, "checkout", "-q", "-")
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two."), (3, "Three.")])
+        self.commit("main side, same second")
+        git(self.root, "merge", "-q", "--no-ff", "-m", "merge", "side")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual(c["events"][0]["thesis_sha"], digest("One."))
+        # same second as the verdict: a later edit of the verdict fields must still win the tie
+        put(self.root, "e", [stmt(rev="r1")], [row(thesis="e.one#t1", support="partial")])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One, edited."), (2, "Two."), (3, "Three.")])
+        self.commit("rejudge with a new text, same second")
         c = self.conv()
         self.assertEqual(c["failures"], [])
         self.assertEqual(c["events"][0]["thesis_sha"], digest("One, edited."))

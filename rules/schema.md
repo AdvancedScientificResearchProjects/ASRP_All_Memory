@@ -517,9 +517,9 @@ append-only). Связь может покрывать не все тезисы.
 Журнал append-only. Обычные вердикты не требуют правки кода: `check.py --schema` проверяет, что журнал на
 merge-base с `origin/main` (`git merge-base HEAD origin/main`, как история в `page_drift`/`conflicts_index`) является
 байтовым префиксом журнала PR (`vnext_events.check_base`). В CI (`GITHUB_ACTIONS`) без правки workflow: одна выборка
-`git fetch --depth=1 origin $GITHUB_BASE_REF` (pull request; чекаут — merge-ref, рабочий журнал уже содержит строки main)
+`git fetch --depth=1 origin <первый родитель merge-ref>` (pull request; чекаут — merge-ref, рабочий журнал уже содержит строки main)
 или SHA `before` из `$GITHUB_EVENT_PATH` (push; нулевой SHA пропускается) и тест префикса с `FETCH_HEAD`; неудачная
-выборка в CI — предупреждение, не ошибка. Локально сети нет: берётся merge-base с локальным `origin/main`, в сообщении
+выборка в CI и непригодный `before` — ошибка («rerun the job»), нулевой `before` пропускается. Для pull request берётся первый родитель merge-ref (`git cat-file -p HEAD`), а не движущийся конец `main`. Локально сети нет: берётся merge-base с локальным `origin/main`, в сообщении
 показан его SHA и подсказка `git fetch origin` (устаревшая ссылка пропустит правку более новой строки). Нет истории
 git или `origin/main` — проверка пропускается с предупреждением. Список CHECKPOINTS в `tools/vnext_events.py` (пары «длина в байтах, SHA-256») остаётся
 только для вех (например, импорт при переключении): каждый записанный префикс обязан сохранять хеш, байты после
@@ -546,7 +546,7 @@ git или `origin/main` — проверка пропускается с пре
 `brain/facts/<e>.yaml` через `migrate_vnext.forward`. Для слота `source` это (1, 1). Строка, чью редакцию найти не удалось
 или чьё ребро в той редакции другое, попадает в отчёт и события не получает (значения не выдумываются). Строка с `thesis`
 (формат `vnext-support-2`) даёт событие с `thesis` и `thesis_sha` = H(`text_en`); `text_en` берётся из `brain/vnext-theses/<e>.yaml` **на коммите строки**: коммит, в котором задано текущее содержимое
-строки (`git blame` строк строки приложения, самый новый коммит среди них; один blame на файл). Запись тезиса на этом коммите принимается,
+строки (`git blame -M` строк с полями вердикта, без `note`, самый новый коммит в топологическом порядке `rev-list`, поэтому коммиты одной секунды упорядочены; один blame на файл; правка одной `note` вердикт не переоформляет). Запись тезиса на этом коммите принимается,
 если её `revision` равна `revision` строки или если утверждение копии на `revision` записи имеет тот же `claim_sha`, что на `revision`
 строки (расхождение `revision` — только предупреждение валидатора). Неудачи (события нет, значение не выдумывается):
 «row not committed (no blame commit)», «thesis not in theses file at verdict commit», «split made for a different claim text»,
