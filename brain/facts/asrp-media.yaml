@@ -82,7 +82,7 @@ facts:
   origin: fill:G4
   verified_by: provenance-auditor
 - id: asrp-media.ot-temnoj-2025-08-10
-  claim: "Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10). The topic label 'UAP and Cosmology' is already on the Pavlov interview of 2025-03-12, which mentions UFO reports."
+  claim: "Banchenko interview 'From the dark side of force to the light', which discusses UAP among other topics (publication_date 2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on the Pavlov interview of 2025-03-12, which mentions UFO reports."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
@@ -91,8 +91,8 @@ facts:
   as_of: '2025-08-10'
   checked: '2026-12-24'
   external: caveat
-  say_en: "The Banchenko interview about UAP on ASRP.media is dated 10 August 2025. The topic label \"UAP and Cosmology\" appears earlier, on the Pavlov interview of 12 March 2025."
-  say_ru: "Интервью Банченко об UAP на ASRP.media датировано 10 августа 2025 года. Рубрика «UAP and Cosmology» появилась раньше — у интервью с Павловым от 12 марта 2025 года."
+  say_en: "The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under \"Lucid Dreaming\". The label \"UAP and Cosmology\" is on the Pavlov interview of 12 March 2025."
+  say_ru: "Интервью Банченко, где речь идёт и об UAP, датировано 10 августа 2025 года и стоит в рубрике «Lucid Dreaming». Рубрика «UAP and Cosmology» — у интервью с Павловым от 12 марта 2025 года."
   supersedes: asrp-media.ot-temnoj-2025-08-10@2025-08-10
   origin: fill:G4
   verified_by: provenance-auditor
@@ -217,7 +217,6 @@ facts:
   status: proven
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   also:
-  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   - closed ASRP materials
   as_of: '2024-07-04'
   checked: '2026-12-24'
