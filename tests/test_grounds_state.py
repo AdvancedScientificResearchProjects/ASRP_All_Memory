@@ -164,6 +164,14 @@ class Snapshot(Case):
         self.assertEqual(n["address"], "asrp:Study/knowledge/findings.yaml#f-data")
         self.assertIn("f-data", (self.w.t / "Study" / n["path"]).read_text().splitlines()[n["line"] - 1])
 
+    def test_a_series_behind_a_fact_is_its_root(self):
+        self.w.files[MEM]["brain/facts/a.yaml"]["facts"].append({"id": "a.s", "claim": "Series.", "status": "stated", "source": "sources/journal/x.md:1", "derived_from": ["series:one"]})
+        self.w.commit(MEM)
+        self.w.hub(self.w.field(self.w.rel("memory:a.s")))
+        self.w.refresh()
+        self.assertEqual(self.w.edge("hub:s-n")["roots"], ["series:one"])
+        self.verified()
+
     def test_coverage_missing_and_unverified(self):
         r = self.w.rel("study:f-data")
         r["checked"]["verdict"] = "proposed"

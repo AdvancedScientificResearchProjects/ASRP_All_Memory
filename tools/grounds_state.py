@@ -390,7 +390,7 @@ def raw_state(cfg, frags, inputs, g=None, pins=None):
     out = {}
     for k in keep:
         n = dict(nodes[k])
-        n["parents"] = [p for p in n.get("parents") or [] if p in keep]     # an id that is not public is not named
+        n["parents"] = [p for p in n.get("parents") or [] if p in keep or p in cfg.series]     # an id that is not public is not named
         out[k] = {a: b for a, b in n.items() if b not in (None, [])}
     named = {e["target"] for e in edges} - set(out) - {None, "closed"}
     reg = (frags.get("memory") or {}).get("registry") or {}
@@ -832,7 +832,7 @@ def read_all(cfg, inputs, old=None, only=None):
             tree = g.trees[c]
             frags[c] = fragment(cfg, g, c, tree)
             dois = {str(s["ids"]["doi"]).lower() for p in tree.under("knowledge/sources") for s in G.load_yaml(tree.read(p)).get("sources") or []
-                    if s.get("publisher_affiliation") == "asrp-affiliated" and (s.get("ids") or {}).get("doi")}
+                    if s.get("publisher_affiliation") in ("asrp-affiliated", "author-affiliated") and (s.get("ids") or {}).get("doi")}
             full = marked_up(tree, frags[c]["nodes"])
             state[c] = {"commit": tree.commit, "date": _commit(tree.dir, tree.commit)[1], "read": True,
                         "materials": sum(n["kind"] == "material" for n in frags[c]["nodes"].values()),
@@ -1042,7 +1042,7 @@ def _verify(root):
             lost += 1
             continue
         m = {**now[k], "path": n["path"], "line": n["line"]}        # a moved line is not a change
-        m["parents"] = [p for p in m.get("parents") or [] if p in s["nodes"]]
+        m["parents"] = [p for p in m.get("parents") or [] if p in s["nodes"] or p in cfg.series]
         raw["nodes"][k] = {a: b for a, b in m.items() if b not in (None, [])}
     fix = "commit the change, then run: python3 tools/grounds_state.py refresh --only memory"
     known = lambda k: corner_of(k) != "memory" or k in now or k in s["nodes"] or k in s["retired"]
