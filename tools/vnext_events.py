@@ -214,26 +214,32 @@ def _prefix_errors(root, old, label):
 
 
 def _ci_base(root, env):
-    """In GitHub Actions: one cheap fetch of the base tip. -> (journal bytes at the base, label) or (None, warning).
-    Pull request: the checkout is the merge ref, so the working journal already holds main's lines; compare with the base tip.
-    Push: the `before` SHA of the event (all zeros: a new branch, nothing to compare)."""
+    """In GitHub Actions: one cheap fetch of the base. -> (journal bytes at the base, label, None), (None, note, None) for a
+    deliberate skip, or (None, error, True) when the guard cannot run (a failed fetch or an unusable `before`: rerun the job).
+    Pull request: the checkout is the merge ref, so the working journal already holds main's lines; compare with the merge
+    ref's first parent (`git cat-file -p HEAD`), not the moving base tip. Push: the `before` SHA of the event (all zeros: a new
+    branch, nothing to compare)."""
     ref = env.get("GITHUB_BASE_REF")
     if ref:
         what = f"origin/{ref}"
+        head = (_git(root, "cat-file", "-p", "HEAD") or b"").decode("utf-8", "replace")
+        parents = [ln.split()[1] for ln in head.split("\n\n")[0].split("\n") if ln.startswith("parent ") and len(ln.split()) == 2]
+        if len(parents) >= 2 and re.fullmatch(r"[0-9a-f]{40}", parents[0]):
+            ref = what = parents[0]
     else:
         try:
             before = json.loads(Path(env["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8")).get("before")
         except (KeyError, OSError, ValueError, AttributeError):
             before = None
         if not isinstance(before, str) or not re.fullmatch(r"[0-9a-f]{40}", before):
-            return None, "vnext-edge-events: append-only check skipped (CI event has no base ref and no usable `before` SHA)"
+            return None, "vnext-edge-events: the CI event has no base ref and no usable `before` SHA, so append-only cannot be checked; rerun the job", True
         if set(before) == {"0"}:
-            return None, "vnext-edge-events: append-only check skipped (new branch, `before` is all zeros)"
+            return None, "vnext-edge-events: append-only check skipped (new branch, `before` is all zeros)", None
         ref = what = before
     if _git(root, "fetch", "--quiet", "--depth=1", "origin", ref) is None:
-        return None, f"vnext-edge-events: append-only check skipped (could not fetch {what} in CI)"
+        return None, f"vnext-edge-events: could not fetch {what} in CI, so append-only cannot be checked; rerun the job", True
     sha = (_git(root, "rev-parse", "FETCH_HEAD") or b"").decode().strip()
-    return _git(root, "show", f"FETCH_HEAD:{JOURNAL}") or b"", f"{what} {sha[:8]}"
+    return _git(root, "show", f"FETCH_HEAD:{JOURNAL}") or b"", f"{what} {sha[:8]}", None
 
 
 def check_base(root, ref="origin/main", env=None):
@@ -243,9 +249,9 @@ def check_base(root, ref="origin/main", env=None):
     is used, with no network: run `git fetch origin` first, or a stale ref lets an edit of a newer line pass."""
     env = os.environ if env is None else env
     if env.get("GITHUB_ACTIONS"):
-        old, label = _ci_base(root, env)
+        old, label, fatal = _ci_base(root, env)
         if old is None:
-            return [], label
+            return ([label], None) if fatal else ([], label)
         errs = _prefix_errors(root, old, label)
         return errs, (None if errs else f"vnext-edge-events: append-only verified against {label} (CI fetch)")
     base = (_git(root, "merge-base", "HEAD", ref) or b"").decode().strip()
