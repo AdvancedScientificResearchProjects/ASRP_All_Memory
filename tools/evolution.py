@@ -30,6 +30,8 @@ SUBJECTS = {
 OWN_FIELDS = {"rated": {"strength", "raters"}, "predicted": {"prediction_sha"}, "resolved": {"outcome"}}
 OPTIONAL_FIELDS = {"resolved": {"approved_by"}}  # required for health topics, see tools/hypotheses.py
 GRADES = ("very_low", "low", "moderate", "high")  # ascending
+DOWN = ("risk_of_bias", "inconsistency", "indirectness", "imprecision", "publication_bias")
+UP = ("large_effect", "dose_response", "opposing_confounding")
 STRENGTH = {*GRADES, "not_rated", "not_applicable"}
 OUTCOMES = {"came_true", "failed", "undetermined"}
 # Events on these subjects carry no axis of a fact: no support, access review, period or preference.
@@ -56,6 +58,15 @@ def day(value):
     return result
 
 
+def steps_ok(steps):
+    """Reasons of a grade, after GRADE: down one or two for a doubt, up only if nothing was lowered (ADR-0019 D2)."""
+    return isinstance(steps, list) and all(
+        isinstance(s, dict) and set(s) == {"domain", "change", "reason", "source"} and type(s["change"]) is int
+        and (s["domain"] in DOWN and s["change"] in (-1, -2) or s["domain"] in UP and s["change"] in (1, 2))
+        and all(isinstance(s[k], str) and s[k].strip() for k in ("reason", "source")) for s in steps
+    ) and len({s["domain"] for s in steps}) == len(steps) and len({s["change"] > 0 for s in steps}) <= 1
+
+
 def validate_subject(e, prior):
     """ADR-0019 D2, D4: subject, own fields and order of `rated`, `predicted`, `resolved`. `prior`: earlier events of the claim."""
     kind = e["event"]
@@ -77,9 +88,10 @@ def validate_subject(e, prior):
     if kind == "rated":
         raters = e["raters"]
         require(isinstance(raters, list) and len(raters) >= 2 and all(
-            isinstance(x, dict) and set(x) == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
+            isinstance(x, dict) and set(x) - {"steps"} == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
             and isinstance(x["strength"], str) and x["strength"] in STRENGTH for x in raters), "raters")
         require(len({x["by"].strip().casefold() for x in raters}) == len(raters), "raters must differ")
+        require(all(steps_ok(x.get("steps", [])) for x in raters), "steps: domain, change, reason, source")
         given = {x["strength"] for x in raters}
         # The lower grade stands. "not_rated" and "not_applicable" are not grades: they need agreement.
         lowest = min(given, key=GRADES.index) if given <= set(GRADES) else given.pop() if len(given) == 1 else None
@@ -334,7 +346,7 @@ def known(repo, ref, events, fact_id, at, about=None):
             for lang, ru in (("say_en", False), ("say_ru", True)):
                 part[lang] = check_quotations.verdict(fact, ru) + (check_quotations.say_text(fact, ru) or "")
         else:
-            part["wording"] = "not repeated: closed to outside use or not public since then, or wrong about someone else's work"
+            part["wording"] = "not repeated: closed to outside use or not public since then, wrong about someone else's work, or withheld by the editor of a list of changes"
         return part | period(events, cutoff, about, fact["external"])
 
     latest = max([at, *(e["recorded"] for e in events)])
@@ -344,10 +356,10 @@ def known(repo, ref, events, fact_id, at, about=None):
         # The wording that still stands is shown as it may be shown today. An older one is not repeated if the fact was
         # closed to outside use or left the public tree at any time since (ADR-0019 D5).
         same = row is rows[-1]
-        # Nor is an old wording that a list of changes marks as wrong about someone else's work.
-        others = any(isinstance(e, dict) and e.get("id") == fact_id and "others" in e
+        # Nor is an old wording that a list of changes marks as wrong about someone else's work, withholds or has cleaned.
+        kept_out = any(isinstance(e, dict) and e.get("id") == fact_id and ("others" in e or e.get("withheld") or e.get("redacted"))
                      for doc in release_diff.load(repo.root).values() if isinstance(doc, dict) for e in doc.get("entries") or [])
-        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or others))
+        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or kept_out))
     return out
 
 
@@ -438,8 +450,9 @@ CHECKPOINTS = [
     (38319, "cf9d0b1289fa0edba52fac5338335957ef00cc81b3ebee673bc53519f43d18d0"),
     (38803, "c7614d4964b5aaf37148be937f3be8d49bab3cef271172eefd6cf969120a74e2"),
     (39287, "847009bd5a3934c4bcd845b2cd9cd9d20b4d190700ce6e2ce11effde502e7083"),
-    (53343, "fa85ef10c2833a7d005735f21bc0880114edbd86015958f51d06efbecc3339ba"),
-    (55965, "a1110074f0a3b6d289d7fbcffd9fc50b3204fd7fb86f1452b70707c687ff983e"),
+    (39761, "302cb4a3dd61df98c54e2159d110f10ca89c636c0a3ea8bdf9642f23d1dcd5a0"),
+    (53817, "76cc9f718680756928eadff03d93a7356c17bee15a339ce8e2daba596b85e144"),
+    (56439, "02cf7836fca2b8ddae9da7b9a5a45fff075fbe3671d2eb6b405981c319611714"),
 ]
 
 

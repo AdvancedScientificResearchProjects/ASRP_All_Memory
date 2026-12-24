@@ -43,15 +43,15 @@ statements:
     source:
       source_id: s-d4134da16d801a4dc6db4d4d9d3f1f84607ca4591a4df629578e370abf98082c
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -63,4 +63,4 @@ statements:
       metadata:29 records crossref_verified. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository
       that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:76
       -> 88'
-checksum: 5432b53de51ccdd0bfce002f464bb411a660edc71aed8c572a48cbe78905d25d
+checksum: fa8fb0afcf3e211df00e66de994d733eaab4100cb08f2d5eba808d409f729537

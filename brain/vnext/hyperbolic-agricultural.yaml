@@ -799,7 +799,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1976,8 +1976,8 @@ statements:
     source:
       source_id: s-9e3116f93006f6d6a4f40eacc62b779f2a8640796c37b445078c1398c46d3492
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1993,4 +1993,4 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: c4f9dd04f8b2e5adefabbc2303733f151858ff570801eee392c7d3fa8e18eff5
+checksum: aa9d8d17b42a9135d114cfc28ef6830c21c4b5e5fa8633619c25b02649384197

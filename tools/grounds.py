@@ -961,7 +961,8 @@ def build(cfg, inputs, under_check=None, worktree=False, corners=None):
             for p in t.under("knowledge/sources"):
                 try:
                     rows = load_yaml(t.read(p)).get("sources") or []
-                except yaml.YAMLError:
+                    rows = [s for s in rows if isinstance(s, dict)]
+                except (yaml.YAMLError, AttributeError, TypeError):
                     continue                    # add_corner reports the corner as not checked
                 for s in rows:
                     if s.get("publisher_affiliation") in ("asrp-affiliated", "author-affiliated") and (s.get("ids") or {}).get("doi"):
@@ -985,8 +986,11 @@ def build(cfg, inputs, under_check=None, worktree=False, corners=None):
             if not isinstance(t, Tree):
                 raise NotChecked(str(t))
             add_corner(g, k, t, full=bool(under_check) and k == under_check[0])
-        except NotChecked as e:
-            g.unread[k] = str(e)
+        except (NotChecked, AttributeError, TypeError, KeyError, ValueError) as e:   # a list instead of a mapping, a record without an id
+            g.unread[k] = str(e) if isinstance(e, NotChecked) else "a record file has a wrong form"
+            g.nodes = {n: v for n, v in g.nodes.items() if not n.startswith(k + ":")}       # no half-read corner
+            g.edges = [x for x in g.edges if not x.src.startswith(k + ":")]
+            g._standing = g._n = None
     g.trees = {k: t for k, t in trees.items() if isinstance(t, Tree)}
     return g
 
@@ -1264,7 +1268,7 @@ def memory_part(root=HERE):
     if raw.get("closed_ids", "warn") not in ("warn", "error"):
         err.append("grounds: closed_ids is warn or error")
     for c in raw.get("corners") or []:
-        if set(c) - {"key", "repo", "former", "kind", "mounts"} or not {"key", "repo", "kind"} <= set(c):
+        if set(c) - {"key", "repo", "former", "kind", "mounts", "human"} or not {"key", "repo", "kind"} <= set(c) or c.get("human", True) is not True:
             err.append(f"grounds: rules/repos.yaml: fields of {c.get('key')}")
         elif c["kind"] not in ("study", "hub", "journal", "channel"):
             err.append(f"grounds: rules/repos.yaml: kind of {c['key']}")

@@ -5,12 +5,18 @@
 (brain/vnext-edge-events.jsonl). rules/schema.md § 10 "Конвертер (vnext_switch)".
 
     python3 tools/vnext_switch.py [--dry-run] [--recorded DATE] [--link-sha SHA]   # report only (default)
-    python3 tools/vnext_switch.py --write PATH                                      # also write the events as JSONL
+    python3 tools/vnext_switch.py --write [PATH] --recorded DATE --link-sha SHA     # also write the events as JSONL
     python3 tools/vnext_switch.py --to-sidecars JOURNAL [--out DIR]                 # rollback: events -> sidecar rows
+    python3 tools/vnext_switch.py --import-sidecar FILE [--recorded DATE] [--link-sha SHA]   # after the switch: late sidecar -> journal
 
 Dry-run converts every sidecar row to a `reviewed` event, validates the events with tools/vnext_events.py,
 replays them against the current copy and prints counts. Nothing is written without --write or --out.
---write refuses paths inside brain/; the real switch (--switch) is not implemented here (step P8).
+--write without PATH writes the journal brain/vnext-edge-events.jsonl (the switch, step P8) and refuses when it already holds events;
+any other path inside brain/ is refused.
+--import-sidecar (flag `canonical: vnext` only): FILE is a verdict sidecar of a PR that was open at the switch. Its rows are converted with the
+same rules (rows of a thesis take the text at the commit --link-sha, default HEAD), the events are appended to the journal (never rewritten),
+and the copy is rebuilt. FILE must equal brain/vnext-support/<entity>.yaml at --link-sha (the link pins that commit). Any failed row, an invalid
+sidecar or an invalid result refuses the whole import and nothing is written. An event id that is already taken gets a numeric suffix.
 The occurrence of the row's source_id in its slot and claim_sha are computed on the copy statement AT THE ROW'S
 revision (current copy first, then git history of brain/vnext/<entity>.yaml, then brain/facts/<entity>.yaml
 projected with migrate_vnext.forward). A row whose revision cannot be found is reported, never invented.
@@ -283,13 +289,17 @@ def event_id(statement, slot, position, thesis=None):
     return i if ve.ID.fullmatch(i) else "vs." + m.digest([statement, slot, position, thesis])[:32]
 
 
-def convert(root, link_sha, recorded, today=None):
-    """-> {'rows', 'events': [event], 'failures': [(entity, statement, slot, position, thesis, reason)]}."""
+def convert(root, link_sha, recorded, today=None, files=None, commit=None):
+    """-> {'rows', 'events': [event], 'failures': [(entity, statement, slot, position, thesis, reason)]}.
+    files: sidecar files to convert instead of brain/vnext-support/*.yaml (their names are kept in `source` and `link`);
+    commit: the commit that set every row (for the thesis text), instead of git blame of the working file."""
     root = Path(root)
     hist = History(root)
     out = {"rows": 0, "events": [], "failures": [], "thesis_rows": 0, "thesis_by_claim_sha": 0, "thesis_text_corrected_before": 0, "where": collections.Counter()}
     d = root / vs.DIR
-    for f in sorted(d.glob("*.yaml")) if d.is_dir() else []:
+    todo = [Path(x) for x in files] if files is not None else sorted(d.glob("*.yaml")) if d.is_dir() else []
+    out["files"] = todo
+    for f in todo:
         entity = f.stem
         text = f.read_text(encoding="utf-8")
         data = yaml.safe_load(text)
@@ -320,8 +330,8 @@ def convert(root, link_sha, recorded, today=None):
                 total = sum(1 for p, s in st["edges"]["also"] if s == sid)
             tsha = None
             if th is not None:
-                commit = hist.row_commit(rel, vlines[n])
-                text, twhere = hist.thesis_text(entity, r["statement"], r["revision"], th, st["sha"], commit)
+                rc = commit or hist.row_commit(rel, vlines[n])
+                text, twhere = hist.thesis_text(entity, r["statement"], r["revision"], th, st["sha"], rc)
                 if text is None:
                     out["failures"].append(tag + (twhere,))
                     continue
@@ -370,7 +380,7 @@ def expected_rows(root, conv):
     """Original sidecar rows that produced an event (not failed), per entity."""
     skip = {f[:5] for f in conv["failures"]}
     out = {}
-    for f in sorted((Path(root) / vs.DIR).glob("*.yaml")):
+    for f in conv.get("files", sorted((Path(root) / vs.DIR).glob("*.yaml"))):
         rows = [_norm(r) for r in yaml.safe_load(f.read_text(encoding="utf-8")).get("rows") or []
                 if (f.stem, r["statement"], r["slot"], r["position"], r.get("thesis")) not in skip]
         if rows:
@@ -428,6 +438,80 @@ def inside_brain(root, path):
         return True
 
 
+def shallow(root):
+    """True when the git history is incomplete (blame and thesis-text lookups would be wrong)."""
+    r = subprocess.run(["git", "-C", str(root), "rev-parse", "--is-shallow-repository"], capture_output=True, text=True)
+    return r.stdout.strip() == "true"
+
+
+SHALLOW_MSG = "the repository is shallow: history lookups (blame, thesis text at the verdict commit) are unreliable; run `git fetch --unshallow` first"
+
+
+def import_sidecar(root, file, link_sha, recorded, today):
+    """Late sidecar -> events appended to the journal. -> (events, journal bytes to write, info lines, errors); nothing is written here."""
+    import vnext_corpus as vc
+    root = Path(root)
+    file = Path(file)
+    if shallow(root):
+        return [], b"", [], [SHALLOW_MSG]
+    if vc.switch(root)[0] != "vnext":
+        return [], b"", [], [f"{vc.SWITCH} says canonical: v2; until the switch write verdicts to brain/vnext-support/"]
+    if not file.is_file() or file.suffix != ".yaml":
+        return [], b"", [], [f"{file}: not a sidecar *.yaml file"]
+    rel = f"{vs.DIR}/{file.name}"
+    r = subprocess.run(["git", "-C", str(root), "show", f"{link_sha}:{rel}"], capture_output=True)
+    if r.returncode != 0 or r.stdout != file.read_bytes():
+        return [], b"", [], [f"{file} must equal {rel} at {link_sha[:8]} (the event link pins that commit): commit the sidecar and pass --link-sha"]
+    errs, _ = vs.check_file(root, file.resolve(), today)
+    if errs:
+        return [], b"", [], errs
+    conv = convert(root, link_sha, recorded, today, files=[file], commit=link_sha)
+    if conv["failures"]:
+        return [], b"", [], [f"row failed: {' '.join(map(str, f))}" for f in conv["failures"]]
+    jp = root / ve.JOURNAL
+    raw = jp.read_bytes() if jp.is_file() else b""
+    old, errs = ve.parse(raw)
+    errs = errs + ve.validate(old, today)
+    if errs:
+        return [], b"", [], [f"{ve.JOURNAL} is invalid: {errs[0]}"]
+    key = lambda e: (e["claim"], e["slot"], e["position"], e.get("thesis"))
+    edge = lambda e: (e["claim"], e["slot"], e["position"])
+    body = lambda e: tuple(e.get(k) for k in ("support", "availability", "inferred", "by", "date", "note"))
+    seen, judged = collections.defaultdict(list), collections.defaultdict(list)
+    for _, e in old:
+        seen[key(e)].append(e)
+        judged[edge(e)].append(e)
+    taken = {e["id"] for _, e in old}
+    events, dups, conflicts = [], 0, []
+    for e in conv["events"]:
+        if any(body(p) == body(e) for p in seen.get(key(e), [])):
+            dups += 1   # already in the journal (the switch imported the whole file)
+            continue
+        if judged.get(edge(e)):
+            conflicts.append((e, judged[edge(e)][-1]))   # the edge has events already: no date logic, use the judge
+            continue
+        base, n = e["id"], 1
+        while e["id"] in taken:
+            n += 1
+            e["id"] = f"{base}.{n}"
+        taken.add(e["id"])
+        events.append(e)
+    if conflicts:
+        return [], b"", [f"new {len(events)}", f"duplicate skipped {dups}", f"conflict {len(conflicts)}"], [
+            f"conflict {e['source']} {e['claim']} {e['slot']}{e['position']} thesis {e.get('thesis')}: "
+            f"edge already judged ({p['id']}): use tools/vnext_judge.py" for e, p in conflicts]
+    rows = old + [(len(old) + i, e) for i, e in enumerate(events, 1)]
+    errs = ve.validate(rows, today) + round_trip_errors(root, conv)
+    if errs:
+        return [], b"", [], errs
+    state, orphans = ve.replay([e for _, e in rows], ve.load_index(root), ve.load_aliases(root))
+    mine = {e["id"] for e in events}
+    new_orphans = [(e, w) for e, w in orphans if e["id"] in mine]
+    info = [f"rows {conv['rows']}", f"new {len(events)}", f"duplicate skipped {dups}", f"conflict 0", f"events appended {len(events)}", f"applicable {len(events) - len(new_orphans)}",
+            f"orphans {len(new_orphans)}"] + [f"ORPHAN {e['id']}: {w}" for e, w in new_orphans]
+    return events, raw + "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in events).encode("utf-8"), info, []
+
+
 def report(root, conv, recorded, today, verbose=False):
     """-> (lines, errors)."""
     rows = [(i + 1, e) for i, e in enumerate(conv["events"])]
@@ -452,8 +536,9 @@ def report(root, conv, recorded, today, verbose=False):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--dry-run", action="store_true", help="report only (the default)")
-    ap.add_argument("--write", metavar="PATH", help="write the events as JSONL (not inside brain/)")
-    ap.add_argument("--switch", action="store_true", help="not implemented (step P8)")
+    ap.add_argument("--write", metavar="PATH", nargs="?", const=ve.JOURNAL,
+                    help=f"write the events as JSONL; without PATH: the journal {ve.JOURNAL} (must not hold events yet); other paths inside brain/ are refused")
+    ap.add_argument("--import-sidecar", metavar="FILE", help="after the switch: append the events of a late sidecar file to the journal")
     ap.add_argument("--recorded", help="recorded date for every event, default today (--write needs it explicit)")
     ap.add_argument("--link-sha", help="40-hex commit pinned in link, default HEAD; explicit values are verified against the "
                     "working tree and origin/main (--write needs it explicit)")
@@ -463,9 +548,29 @@ def main(argv=None):
     ap.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args(argv)
     root = Path(a.root).resolve()
-    if a.switch:
-        print("ERROR --switch is not implemented here; the switch is step P8")
-        return 2
+    if a.import_sidecar:
+        sha = a.link_sha
+        if not sha:
+            sha = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        if not SHA40.fullmatch(sha or ""):
+            print("ERROR --link-sha must be 40 hex characters")
+            return 2
+        today = datetime.date.today()
+        events, data, info, errs = import_sidecar(root, a.import_sidecar, sha, a.recorded or today.isoformat(), today)
+        for ln in info:
+            print(ln)
+        for e in errs[:50]:
+            print("ERROR", e)
+        if errs:
+            print(f"import refused, nothing written ({len(errs)} errors)")
+            return 1
+        (root / ve.JOURNAL).write_bytes(data)
+        import vnext_corpus as vc
+        cerrs = vc.write(root)
+        for e in cerrs:
+            print("ERROR", e)
+        print(f"appended {len(events)} events to {ve.JOURNAL}; copy rebuilt")
+        return 1 if cerrs else 0
     if a.to_sidecars:
         raw = Path(a.to_sidecars).read_bytes()
         rows, errs = ve.parse(raw)
@@ -496,9 +601,18 @@ def main(argv=None):
     if not SHA40.fullmatch(sha or ""):
         print("ERROR --link-sha must be 40 hex characters")
         return 2
-    if a.write and inside_brain(root, a.write):
-        print("ERROR --write inside brain/ is refused (the switch is step P8)")
+    if a.write and shallow(root):
+        print("ERROR --write refused:", SHALLOW_MSG)
         return 2
+    wpath = (root / ve.JOURNAL if a.write == ve.JOURNAL else Path(a.write)) if a.write else None
+    if wpath and inside_brain(root, wpath):
+        jp = root / ve.JOURNAL
+        if wpath.resolve() != jp.resolve():
+            print(f"ERROR --write inside brain/ is refused except for {ve.JOURNAL}")
+            return 2
+        if jp.is_file() and jp.stat().st_size:
+            print(f"ERROR {ve.JOURNAL} already holds events: it is append-only, use --import-sidecar FILE")
+            return 2
     t0 = time.time()
     if a.link_sha:
         bad = verify_sha(root, sha)
@@ -517,7 +631,7 @@ def main(argv=None):
         print(f"ERROR --write refused: {len(conv['failures'])} failures (events must equal rows)")
         return 1
     if a.write and not errs:
-        Path(a.write).write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in conv["events"]),
+        wpath.write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in conv["events"]),
                                  encoding="utf-8")
         print(f"wrote {len(conv['events'])} events to {a.write}")
     return 1 if errs else 0

@@ -90,8 +90,8 @@ Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisa
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity.
-- **Говорить (RU):** Трек 2 синхронизации снов (366 снов) даёт больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность.
+- **Say (EN):** Dream-synchronisation Track 2 (366 dreams) recorded more dreams but fewer lucid ones after synchronisation began; the paper says it does not raise lucidity, and its authors note the small sample.
+- **Говорить (RU):** В треке 2 синхронизации снов (366 снов) после начала синхронизации записано больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность, а авторы отмечают малую выборку.
 - **Replaces:** `banchenko-dream-research.s-drm-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

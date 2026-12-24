@@ -1847,7 +1847,7 @@
    "as_of": "2020-11-07",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-art-of-dreaming-first-gates-2020.assembly-point-substances",
    "checked": "2026-11-21",
-   "claim": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.",
+   "claim": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns.",
    "external": "no",
    "id": "art-of-dreaming-first-gates-2020.assembly-point-substances",
    "last_verified_at": "2026-11-21",
@@ -1859,13 +1859,13 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.",
-   "say_ru": "Не для внешнего использования (статус: заявлено): В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях.",
+   "say_en": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns.",
+   "say_ru": "Не для внешнего использования (статус: заявлено): В лекции психоактивные вещества связываются со смещением «точки сборки». Это утверждения лекции без ссылок на источники, а не медицинская рекомендация. Эти фрагменты нельзя использовать в кампаниях.",
    "short_id": "asrp:fact/art-of-dreaming-first-gates-2020.assembly-point-substances",
    "source": "sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:107",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L107",
    "status": "stated",
-   "supersedes": null,
+   "supersedes": "art-of-dreaming-first-gates-2020.assembly-point-substances@2020-11-07",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-substances",
    "value": null
@@ -2262,13 +2262,13 @@
    "neuron": "artifacts",
    "next_review_at": null,
    "review_status": "unverifiable",
-   "say_en": "The 2020 market lecture says artifacts and magical machines allow the \"assembly point\" to be fixed at a higher position; the passage says nothing of attention or of a remedy.",
-   "say_ru": "В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится.",
+   "say_en": "The 2020 market lecture says artifacts and magical machines allow the \"assembly point\" to be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.",
+   "say_ru": "В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.",
    "short_id": "asrp:fact/artifacts.assembly-point-fixed-by-artifacts",
    "source": "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:85",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85",
    "status": "proven",
-   "supersedes": "artifacts.assembly-point-fixed-by-artifacts@2026-11-21",
+   "supersedes": "artifacts.assembly-point-fixed-by-artifacts@2020-10-21",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts",
    "value": null
@@ -3249,7 +3249,7 @@
    "as_of": "2026-12-09",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy",
    "checked": "2026-12-09",
-   "claim": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.",
+   "claim": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS.",
    "external": "no",
    "id": "asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy",
    "last_verified_at": "2026-12-09",
@@ -3261,8 +3261,8 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.",
-   "say_ru": "Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие», а проверенный отчёт по коду не находит измерения точности на пути обработки снов.",
+   "say_en": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS.",
+   "say_ru": "Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие».",
    "short_id": "asrp:fact/asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy",
    "source": "sources/ecosystem-map/knowledge/claims.yaml:692",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/knowledge/claims.yaml#L692",
@@ -3277,7 +3277,7 @@
    "as_of": "2026-12-09",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only",
    "checked": "2026-12-09",
-   "claim": "Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code reports find no GMS or exchange code.",
+   "claim": "Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only.",
    "external": "no",
    "id": "asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only",
    "last_verified_at": "2026-12-09",
@@ -3289,8 +3289,8 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code reports find no GMS or exchange code.",
-   "say_ru": "Не для внешнего использования (статус: заявлено): Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы, защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object; исследовательский хаб фиксирует GMS и биржу как проект на бумаге, а рейтинг Kapusta — как только описанный, и проверенные отчёты по коду не находят кода GMS или биржи.",
+   "say_en": "Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only.",
+   "say_ru": "Не для внешнего использования (статус: заявлено): Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы, защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object; исследовательский хаб фиксирует GMS и биржу как проект на бумаге.",
    "short_id": "asrp:fact/asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only",
    "source": "sources/ecosystem-map/knowledge/claims.yaml:443",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/knowledge/claims.yaml#L443",
@@ -3557,7 +3557,7 @@
    "as_of": "2026-12-09",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.kc-science-journal-framing-beyond-record",
    "checked": "2026-12-09",
-   "claim": "Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.",
+   "claim": "Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation.",
    "external": "no",
    "id": "asrp-ecosystem-map.kc-science-journal-framing-beyond-record",
    "last_verified_at": "2026-12-09",
@@ -3569,8 +3569,8 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.",
-   "say_ru": "Не для внешнего использования (статус: заявлено): Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»; исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой проверкой, а проверенный отчёт по коду находит процесс внутренней проверки сотрудниками без внешних рецензентов.",
+   "say_en": "Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation.",
+   "say_ru": "Не для внешнего использования (статус: заявлено): Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»; исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой проверкой.",
    "short_id": "asrp:fact/asrp-ecosystem-map.kc-science-journal-framing-beyond-record",
    "source": "sources/ecosystem-map/knowledge/claims.yaml:531",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/knowledge/claims.yaml#L531",
@@ -4067,6 +4067,13 @@
    "say_ru": "DOI с префиксом 10.66082 — самоиздание ASRP.",
    "short_id": "asrp:fact/asrp-llc-florida.crossref-prefix",
    "source": "sources/research-hub/metadata.yaml:88",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/prefixes/10.66082"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L88",
    "status": "proven",
    "supersedes": null,
@@ -7256,6 +7263,13 @@
    "say_ru": "Независимых публикаций об ASRP с 2024 года не найдено; говорить «сотрудники ASRP писали для», а не «о нас писали».",
    "short_id": "asrp:fact/asrp-media.no-independent-coverage-2026-11-21",
    "source": "https://habr.com/ru/articles/947040/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://habr.com/ru/articles/947040/",
    "status": "stated",
    "supersedes": null,
@@ -7335,6 +7349,13 @@
    "say_ru": "Внешние публикации ASRP — в основном региональные и IT-издания на русском; чаще всего АиФ-Самара и tproger.ru.",
    "short_id": "asrp:fact/asrp-media.outlets-tally-2026-11-21",
    "source": "sources/press/press-mentions/README.md:5",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5",
    "status": "stated",
    "supersedes": null,
@@ -7447,6 +7468,13 @@
    "say_ru": "Значительная часть внешних публикаций ASRP — пересказ собственных материалов в новых изданиях.",
    "short_id": "asrp:fact/asrp-media.repetition-pattern-2026-11-21",
    "source": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne"
+    }
+   ],
    "source_url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
    "status": "stated",
    "supersedes": null,
@@ -8496,6 +8524,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): «Заявка на патент подана изобретателями как физлицами».",
    "short_id": "asrp:fact/asrp-science.003-patent-holder-wording",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -8524,6 +8559,13 @@
    "say_ru": "Данные по дрожжам собрала группа при школе; внешней лаборатории нет.",
    "short_id": "asrp:fact/asrp-science.003-uses-school-cohort",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -8547,6 +8589,33 @@
    "say_ru": "ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.",
    "short_id": "asrp:fact/asrp-science.crossref-records-typed-dataset",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.66082/asrp-2026-003"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/prefixes/10.66082"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.66082/asrp-2026-001"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -8570,6 +8639,28 @@
    "say_ru": "Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале».",
    "short_id": "asrp:fact/asrp-science.external-venues-summary-2026-11-20",
    "source": "https://doi.org/10.33140/JIBF.03.01.03",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/JIBF.03.01.03"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.33140/JIBF.03.01.03"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.openalex.org/sources/issn:2997-2256"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://qje.su/"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/JIBF.03.01.03",
    "status": "proven",
    "supersedes": null,
@@ -8593,6 +8684,13 @@
    "say_ru": "В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.",
    "short_id": "asrp:fact/asrp-science.header-date-2025-09-13",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -8616,6 +8714,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11 % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится с табл. 1–2; сравнительные «arms» без описания; в статье не описан статистический метод и нет заявления об этике исследования с участием детей и пожилых людей; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11",
    "short_id": "asrp:fact/asrp-science.oq-jrn-1",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "open",
    "supersedes": null,
@@ -8639,6 +8744,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): Статья 003: «confirmed» (§6) против потери значимости после поправки (§3); «preregistered prior to data collection» против ссылки [1] — общая рамочная регистрация и [2] (дрожжи) недоступна; Figure 1 показывает детектор Groq 33.3 %, не упомянутый в тексте; даты (обложка июнь, Crossref 2026-07-18, БД 2026-07-19); 002 «Issue №2» против «Issue 1 · Article 2»; 002 (май) ссылается на эмпирические корреляты в растениях/плазме, а 003 (июнь) говорит, что фото растений не несут доказательной силы",
    "short_id": "asrp:fact/asrp-science.oq-jrn-3",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "open",
    "supersedes": null,
@@ -8667,6 +8779,13 @@
    "say_ru": "В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей.",
    "short_id": "asrp:fact/asrp-science.s-jrn-3",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "stated",
    "supersedes": "asrp-science.s-jrn-3@2026-11-19",
@@ -8695,6 +8814,13 @@
    "say_ru": "Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)",
    "short_id": "asrp:fact/asrp-science.s-jrn-4",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -8723,6 +8849,13 @@
    "say_ru": "Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста",
    "short_id": "asrp:fact/asrp-science.s-jrn-5",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "stated",
    "supersedes": null,
@@ -8751,6 +8884,13 @@
    "say_ru": "Журнал ASRP — самиздат; не называть его рецензируемым.",
    "short_id": "asrp:fact/asrp-science.self-published-journal",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "stated",
    "supersedes": null,
@@ -9088,6 +9228,18 @@
    "say_ru": "Запись ROR 03v7hjb52 создана 15 декабря 2025 года. В ней для ASRP указан Байконур, Казахстан. Запись не устанавливает тождество юридических лиц.",
    "short_id": "asrp:fact/asrp.ror-id",
    "source": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.ror.org/v2/organizations/03v7hjb52"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://ror.org/03v7hjb52"
+    }
+   ],
    "source_url": "https://api.ror.org/v2/organizations/03v7hjb52",
    "status": "stated",
    "supersedes": null,
@@ -9111,6 +9263,13 @@
    "say_ru": "В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец.",
    "short_id": "asrp:fact/asrp.ror-location-review",
    "source": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.ror.org/v2/organizations/03v7hjb52"
+    }
+   ],
    "source_url": "https://api.ror.org/v2/organizations/03v7hjb52",
    "status": "open",
    "supersedes": null,
@@ -9246,6 +9405,18 @@
    "say_ru": "ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены.",
    "short_id": "asrp:fact/astanahub-asrp-blog-posts.what",
    "source": "https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii"
+    }
+   ],
    "source_url": "https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir",
    "status": "open",
    "supersedes": null,
@@ -9292,6 +9463,13 @@
    "say_ru": "В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.",
    "short_id": "asrp:fact/banchenko-dream-research.dream-sync-experiment-2023",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "proven",
    "supersedes": null,
@@ -9315,6 +9493,13 @@
    "say_ru": "В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов.",
    "short_id": "asrp:fact/banchenko-dream-research.induction-paper-consent-line",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "proven",
    "supersedes": null,
@@ -9343,6 +9528,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55, а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.",
    "short_id": "asrp:fact/banchenko-dream-research.k-content-change",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "stated",
    "supersedes": "banchenko-dream-research.k-content-change@2026-12-07",
@@ -9371,6 +9563,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): По отчёту о пилотном исследовании синхронизации сновидений, при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные сновидения.",
    "short_id": "asrp:fact/banchenko-dream-research.k-lucid-not-raised",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "stated",
    "supersedes": "banchenko-dream-research.k-lucid-not-raised@2026-12-07",
@@ -9399,6 +9598,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации нельзя.",
    "short_id": "asrp:fact/banchenko-dream-research.k-pilot-small-uncontrolled",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "stated",
    "supersedes": "banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07",
@@ -9418,10 +9624,17 @@
    "neuron": "banchenko-dream-research",
    "next_review_at": null,
    "review_status": "unverifiable",
-   "say_en": "Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity.",
-   "say_ru": "Трек 2 синхронизации снов (366 снов) даёт больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность.",
+   "say_en": "Dream-synchronisation Track 2 (366 dreams) recorded more dreams but fewer lucid ones after synchronisation began; the paper says it does not raise lucidity, and its authors note the small sample.",
+   "say_ru": "В треке 2 синхронизации снов (366 снов) после начала синхронизации записано больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность, а авторы отмечают малую выборку.",
    "short_id": "asrp:fact/banchenko-dream-research.s-drm-1",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "proven",
    "supersedes": "banchenko-dream-research.s-drm-1@2026-11-19",
@@ -9445,6 +9658,13 @@
    "say_ru": "Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель.",
    "short_id": "asrp:fact/banchenko-dream-research.s-drm-2",
    "source": "sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf",
    "status": "proven",
    "supersedes": "banchenko-dream-research.s-drm-2@2026-11-19",
@@ -9468,6 +9688,13 @@
    "say_ru": "Пилот 2023 года связал участников из шести стран в разных часовых поясах.",
    "short_id": "asrp:fact/banchenko-dream-research.sync-map-figure",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "proven",
    "supersedes": null,
@@ -9491,6 +9718,13 @@
    "say_ru": "В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55.",
    "short_id": "asrp:fact/banchenko-dream-research.sync-pilot-adherence",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "proven",
    "supersedes": null,
@@ -9514,6 +9748,13 @@
    "say_ru": "Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.",
    "short_id": "asrp:fact/banchenko-dream-research.sync-viewing-dates-2023",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "proven",
    "supersedes": null,
@@ -9542,6 +9783,13 @@
    "say_ru": "Banchenko-Market — концепция ASRP рынка осознанных сновидений и других трансцендентных состояний сознания (концепция, не работающий рынок).",
    "short_id": "asrp:fact/banchenko-market.definition",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "stated",
    "supersedes": "banchenko-market.definition@2026-12-20",
@@ -9588,6 +9836,13 @@
    "say_ru": "Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент.",
    "short_id": "asrp:fact/banchenko-tarot-copyright.registration",
    "source": "sources/knowledge/arcanum12th-documents/documents/you-have-the-right/index.md:39",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30533452"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39",
    "status": "proven",
    "supersedes": null,
@@ -9963,6 +10218,13 @@
    "say_ru": "«Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент.",
    "short_id": "asrp:fact/copyright-txu002114560.registration",
    "source": "https://publicrecords.copyright.gov/detailed-record/30414706",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30414706"
+    }
+   ],
    "source_url": "https://publicrecords.copyright.gov/detailed-record/30414706",
    "status": "stated",
    "supersedes": null,
@@ -9991,6 +10253,13 @@
    "say_ru": "У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент.",
    "short_id": "asrp:fact/copyright-txu002116250.public-record",
    "source": "https://publicrecords.copyright.gov/detailed-record/30445851",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30445851"
+    }
+   ],
    "source_url": "https://publicrecords.copyright.gov/detailed-record/30445851",
    "status": "stated",
    "supersedes": null,
@@ -10019,6 +10288,13 @@
    "say_ru": "Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04).",
    "short_id": "asrp:fact/copyright-vau001586295.registration",
    "source": "https://publicrecords.copyright.gov/detailed-record/VAu001586295",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/VAu001586295"
+    }
+   ],
    "source_url": "https://publicrecords.copyright.gov/detailed-record/VAu001586295",
    "status": "stated",
    "supersedes": null,
@@ -10132,20 +10408,20 @@
    "as_of": "2026-11-20",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-crystals-chakras-article-2025.lai-2012-checked-against-primary",
    "checked": "2026-11-21",
-   "claim": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
+   "claim": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or blinding: of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
    "external": "caveat",
    "id": "crystals-chakras-article-2025.lai-2012-checked-against-primary",
    "last_verified_at": "2026-11-21",
    "neuron": "crystals-chakras-article-2025",
    "next_review_at": null,
    "review_status": "unverifiable",
-   "say_en": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
-   "say_ru": "Исходное утверждение опровергнуто. Поправка — Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет.",
+   "say_en": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or blinding: of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
+   "say_ru": "Исходное утверждение опровергнуто. Поправка — Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контрольного предмета, имитации и ослепления: из 20 мужчин энергия волн после касания кристалла стала больше у 11, меньше у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет.",
    "short_id": "asrp:fact/crystals-chakras-article-2025.lai-2012-checked-against-primary",
    "source": "sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:123",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L123",
    "status": "refuted",
-   "supersedes": null,
+   "supersedes": "crystals-chakras-article-2025.lai-2012-checked-against-primary@2026-11-20",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary",
    "value": null
@@ -10167,13 +10443,13 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow and alpha activity; no control condition is described.",
-   "say_ru": "Статья ссылается на одно небольшое стороннее ЭЭГ-исследование (20 человек, 2012), где касание кристалла сопровождалось ростом медленных и альфа-волн; контрольное условие не описано.",
+   "say_en": "The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, against a recording without touch and with no control object, sham or blinding.",
+   "say_ru": "По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось ростом медленных и альфа-волн у 18 из 20; в самой работе энергия больше у 11, меньше у 7, без изменений у 2; сравнивали с записью без касания, без контрольного предмета, имитации и ослепления.",
    "short_id": "asrp:fact/crystals-chakras-article-2025.lai-2012-eeg-as-reported",
    "source": "sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:121",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L121",
    "status": "stated",
-   "supersedes": null,
+   "supersedes": "crystals-chakras-article-2025.lai-2012-eeg-as-reported@2025-09-29",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported",
    "value": null
@@ -10685,6 +10961,13 @@
    "say_ru": "ORCID: 0000-0002-1286-2981.",
    "short_id": "asrp:fact/denis-banchenko.orcid",
    "source": "https://pub.orcid.org/v3.0/0000-0002-1286-2981",
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://pub.orcid.org/v3.0/0000-0002-1286-2981"
+    }
+   ],
    "source_url": "https://pub.orcid.org/v3.0/0000-0002-1286-2981",
    "status": "proven",
    "supersedes": null,
@@ -10955,6 +11238,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Внутреннее: метка используется непоследовательно.",
    "short_id": "asrp:fact/ecp-2026-04-04-session.definition",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -11952,6 +12242,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): В статье приведены две регрессии и таблица из десяти строк. Размер выборки первой регрессии не указан. Для её предикторов ни одно приведённое p-значение не достигает порога значимости 5%. Прогностическая способность не установлена.",
    "short_id": "asrp:fact/global-forecasting-system.k-only-test-null",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": "global-forecasting-system.k-only-test-null@2026-12-07",
@@ -12008,6 +12305,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Белая книга (white paper) GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют ценообразование или юридическую силу токенов.",
    "short_id": "asrp:fact/gms.k-3-whitepaper-mechanism",
    "source": "https://doi.org/10.33140/JIBF.03.01.03",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/JIBF.03.01.03"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/JIBF.03.01.03",
    "status": "stated",
    "supersedes": "gms.k-3-whitepaper-mechanism@2026-12-07",
@@ -12036,6 +12340,13 @@
    "say_ru": "Методика диагностики и управления стрессом И. Гривцовой (публикация #4).",
    "short_id": "asrp:fact/grivtsova-method.definition",
    "source": "https://doi.org/10.58372/2835-6276.1206",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.58372/2835-6276.1206"
+    }
+   ],
    "source_url": "https://doi.org/10.58372/2835-6276.1206",
    "status": "stated",
    "supersedes": null,
@@ -13174,6 +13485,13 @@
    "say_ru": "Авторы сами пишут, что значимость не выдерживает поправки на множественность.",
    "short_id": "asrp:fact/hyperbolic-blood-plasma.c19-multiplicity",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -13375,6 +13693,23 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Рамочная регистрация OSF по плазме (2026-01-25) и начало периода сбора данных по README исследования (2026-01-24) разнесены на один день; это не предрегистрация позднее описанных результатов.",
    "short_id": "asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field",
    "source": "https://doi.org/10.17605/OSF.IO/GWA9E",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.17605/OSF.IO/GWA9E"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/registrations/gwa9e/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.datacite.org/dois/10.17605/osf.io/gwa9e"
+    }
+   ],
    "source_url": "https://doi.org/10.17605/OSF.IO/GWA9E",
    "status": "proven",
    "supersedes": "hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21",
@@ -14156,6 +14491,13 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола.",
    "short_id": "asrp:fact/hyperbolic-daat-crystal.osf-m9h6g",
    "source": "https://api.osf.io/v2/guids/m9h6g/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/guids/m9h6g/"
+    }
+   ],
    "source_url": "https://api.osf.io/v2/guids/m9h6g/",
    "status": "refuted",
    "supersedes": "hyperbolic-daat-crystal.osf-m9h6g@2026-12-20",
@@ -14253,6 +14595,23 @@
    "say_ru": "Не для внешнего использования (статус: открыто): JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.",
    "short_id": "asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20",
    "source": "https://api.osf.io/v2/nodes/jgt3h/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/nodes/jgt3h/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://api.osf.io/v2/guids/vxkum/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/guids/m9h6g/"
+    }
+   ],
    "source_url": "https://api.osf.io/v2/nodes/jgt3h/",
    "status": "open",
    "supersedes": null,
@@ -14304,6 +14663,23 @@
    "say_ru": "Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP.",
    "short_id": "asrp:fact/hyperbolic-field.zafar-doi-not-asrp",
    "source": "https://doi.org/10.3390/bios13060595",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3390/bios13060595"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.3390/bios13060595"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37366960/"
+    }
+   ],
    "source_url": "https://doi.org/10.3390/bios13060595",
    "status": "stated",
    "supersedes": "hyperbolic-field.zafar-doi-not-asrp@2026-12-20",
@@ -14350,6 +14726,18 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован.",
    "short_id": "asrp:fact/hyperbolic-fish-caviar.osf-prereg-jgt3h",
    "source": "https://api.osf.io/v2/nodes/jgt3h/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/nodes/jgt3h/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.17605/OSF.IO/JGT3H"
+    }
+   ],
    "source_url": "https://api.osf.io/v2/nodes/jgt3h/",
    "status": "refuted",
    "supersedes": "hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-07-14",
@@ -14373,6 +14761,18 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован.",
    "short_id": "asrp:fact/hyperbolic-plants.osf-prereg-jgt3h",
    "source": "https://api.osf.io/v2/nodes/jgt3h/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/nodes/jgt3h/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.17605/OSF.IO/JGT3H"
+    }
+   ],
    "source_url": "https://api.osf.io/v2/nodes/jgt3h/",
    "status": "refuted",
    "supersedes": "hyperbolic-plants.osf-prereg-jgt3h@2026-07-14",
@@ -15240,13 +15640,20 @@
     "publisher": "osf.io"
    },
    "review_status": "unverifiable",
-   "say_en": "The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.",
-   "say_ru": "Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.",
+   "say_en": "The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does not show that the study was preregistered before all data were collected.",
+   "say_ru": "По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает, что исследование зарегистрировали до сбора всех данных.",
    "short_id": "asrp:fact/hyperbolic-saccharomyces.osf-registration-2026-04-04",
    "source": "https://osf.io/vxkum",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://osf.io/vxkum"
+    }
+   ],
    "source_url": "https://osf.io/vxkum",
    "status": "stated",
-   "supersedes": null,
+   "supersedes": "hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-registration-2026-04-04",
    "value": null
@@ -15290,6 +15697,23 @@
    "say_ru": "Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.",
    "short_id": "asrp:fact/hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e",
    "source": "https://doi.org/10.17605/OSF.IO/GWA9E",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.17605/OSF.IO/GWA9E"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/registrations/gwa9e/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.datacite.org/dois/10.17605/osf.io/gwa9e"
+    }
+   ],
    "source_url": "https://doi.org/10.17605/OSF.IO/GWA9E",
    "status": "proven",
    "supersedes": "hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21",
@@ -15694,6 +16118,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).",
    "short_id": "asrp:fact/inspira-x.k-2",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "stated",
    "supersedes": "inspira-x.k-2@2026-12-07",
@@ -15722,6 +16153,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.",
    "short_id": "asrp:fact/inspira-x.k-3",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "stated",
    "supersedes": "inspira-x.k-3@2026-12-07",
@@ -16053,6 +16491,13 @@
    "say_ru": "В статье 2024 года алгоритм сопоставления сравнивает сущности из снов с реальными событиями и вычисляет индекс сходства.",
    "short_id": "asrp:fact/kapustin-dream-match-search.stage4-in-2024-paper",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": null,
@@ -17181,6 +17626,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Неактивное зеркало интервью на Medium.",
    "short_id": "asrp:fact/medium-lorddenisbanchenko.profile",
    "source": "https://medium.com/@lorddenisbanchenko",
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://medium.com/@lorddenisbanchenko"
+    }
+   ],
    "source_url": "https://medium.com/@lorddenisbanchenko",
    "status": "stated",
    "supersedes": null,
@@ -17329,6 +17781,13 @@
    "say_ru": "Мнемонический метод синхронизации снов между участниками, описан в публикации #6.",
    "short_id": "asrp:fact/mnemonic-dream-synchronization.definition",
    "source": "https://osf.io/mgpxn",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://osf.io/mgpxn"
+    }
+   ],
    "source_url": "https://osf.io/mgpxn",
    "status": "stated",
    "supersedes": null,
@@ -17352,6 +17811,13 @@
    "say_ru": "ORCID: 0009-0004-6680-7349.",
    "short_id": "asrp:fact/mykhailo-kapustin.orcid",
    "source": "https://pub.orcid.org/v3.0/0009-0004-6680-7349",
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://pub.orcid.org/v3.0/0009-0004-6680-7349"
+    }
+   ],
    "source_url": "https://pub.orcid.org/v3.0/0009-0004-6680-7349",
    "status": "proven",
    "supersedes": null,
@@ -17487,6 +17953,18 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей.",
    "short_id": "asrp:fact/osf.prereg-jgt3h-2026-04-22",
    "source": "https://api.osf.io/v2/nodes/jgt3h/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/nodes/jgt3h/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://osf.io/jgt3h"
+    }
+   ],
    "source_url": "https://api.osf.io/v2/nodes/jgt3h/",
    "status": "refuted",
    "supersedes": "osf.prereg-jgt3h-2026-04-22@2026-12-20",
@@ -18222,11 +18700,11 @@
    "amount_public": false,
    "as_of": "2022-12-21",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-press-2022-12-21-mospravda-insomnia.daylight-advice",
-   "checked": "2026-12-21",
-   "claim": "Banchenko's advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time outside in daylight as possible in autumn and winter; \"the earlier a person falls asleep - the better\"; see a therapist first for chronic sleep problems.",
+   "checked": "2026-12-24",
+   "claim": "Banchenko's advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time outside in daylight as possible in autumn and winter; \"the earlier a person falls asleep - the better\"; see a general practitioner first (Russian \"терапевт\", a doctor; the English copy says \"therapist\") for chronic sleep problems.",
    "external": "caveat",
    "id": "press-2022-12-21-mospravda-insomnia.daylight-advice",
-   "last_verified_at": "2026-12-21",
+   "last_verified_at": "2026-12-24",
    "neuron": "press-2022-12-21-mospravda-insomnia",
    "next_review_at": null,
    "provenance": {
@@ -18235,13 +18713,13 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, see a therapist for chronic problems); it is his own statement, not treatment or medical advice.",
-   "say_ru": "В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - к терапевту); это его собственное высказывание, не лечение и не медицинская рекомендация.",
+   "say_en": "The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, seeing a general practitioner (a doctor) first for chronic problems); it is his own statement, not treatment or medical advice.",
+   "say_ru": "В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - сначала к терапевту, то есть к врачу); это его собственное высказывание, не лечение и не медицинская рекомендация.",
    "short_id": "asrp:fact/press-2022-12-21-mospravda-insomnia.daylight-advice",
    "source": "sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:17",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L17",
    "status": "stated",
-   "supersedes": "press-2022-12-21-mospravda-insomnia.daylight-advice@2026-11-21",
+   "supersedes": "press-2022-12-21-mospravda-insomnia.daylight-advice@2022-12-21",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice",
    "value": null
@@ -18732,6 +19210,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Не цитировать: непроверенные заявления о подборе персонала и переносе состояний.",
    "short_id": "asrp:fact/press-2024-12-05-tproger-hr-neurointerfaces.claims",
    "source": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij"
+    }
+   ],
    "source_url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
    "status": "stated",
    "supersedes": null,
@@ -18760,6 +19245,13 @@
    "say_ru": "Статья на tproger.ru (декабрь 2024) CTO ASRP с внешним соавтором о нейроинтерфейсах в найме.",
    "short_id": "asrp:fact/press-2024-12-05-tproger-hr-neurointerfaces.what",
    "source": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij"
+    }
+   ],
    "source_url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
    "status": "stated",
    "supersedes": null,
@@ -18788,6 +19280,13 @@
    "say_ru": "Статья на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным учёным.",
    "short_id": "asrp:fact/press-2024-12-09-tproger-vr-lucid-athletes.what",
    "source": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne"
+    }
+   ],
    "source_url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne",
    "status": "stated",
    "supersedes": null,
@@ -18820,6 +19319,13 @@
    "say_ru": "CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не победа).",
    "short_id": "asrp:fact/press-2025-09-17-habr-gfs-hackathon.what",
    "source": "https://habr.com/ru/articles/947040/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://habr.com/ru/articles/947040/",
    "status": "stated",
    "supersedes": null,
@@ -19536,6 +20042,13 @@
    "say_ru": "Banchenko Business Model — препринт на OSF, не журнальная статья.",
    "short_id": "asrp:fact/pub-banchenko-business-model.osf-2024",
    "source": "https://osf.io/3k7tn",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://osf.io/3k7tn"
+    }
+   ],
    "source_url": "https://osf.io/3k7tn",
    "status": "stated",
    "supersedes": null,
@@ -19564,6 +20077,13 @@
    "say_ru": "Препринт на OSF (10.31219/osf.io/3k7tn).",
    "short_id": "asrp:fact/pub-banchenko-business-model.osf-doi",
    "source": "https://doi.org/10.31219/osf.io/3k7tn",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.31219/osf.io/3k7tn"
+    }
+   ],
    "source_url": "https://doi.org/10.31219/osf.io/3k7tn",
    "status": "stated",
    "supersedes": null,
@@ -19587,6 +20107,18 @@
    "say_ru": "Препринт 2024 года на OSF; рецензирования не проходил.",
    "short_id": "asrp:fact/pub-banchenko-business-model.osf-preprint-registered-2024-06-27",
    "source": "https://doi.org/10.31219/osf.io/3k7tn",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.31219/osf.io/3k7tn"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.31219/osf.io/3k7tn"
+    }
+   ],
    "source_url": "https://doi.org/10.31219/osf.io/3k7tn",
    "status": "proven",
    "supersedes": null,
@@ -19610,6 +20142,13 @@
    "say_ru": "В статье 2023 года перечислены тринадцать потребительских устройств для индукции осознанных сновидений ценой примерно от 95 до более чем 1000 долларов.",
    "short_id": "asrp:fact/pub-banchenko-market.device-comparison-table",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19633,6 +20172,13 @@
    "say_ru": "DOI 10.55186/2413046X_2023_8_8_414.",
    "short_id": "asrp:fact/pub-banchenko-market.doi",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19656,6 +20202,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений.",
    "short_id": "asrp:fact/pub-banchenko-market.drug-market-section",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19702,6 +20255,13 @@
    "say_ru": "По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем 38 рабочих дней.",
    "short_id": "asrp:fact/pub-banchenko-market.grant-time-statistic",
    "source": "closed ASRP materials",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://bmjopen.bmj.com/content/3/5/e002800"
+    }
+   ],
    "source_url": "source held in a closed ASRP repository",
    "status": "proven",
    "supersedes": null,
@@ -19725,6 +20285,13 @@
    "say_ru": "В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз.",
    "short_id": "asrp:fact/pub-banchenko-market.induction-result-as-restated",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19748,6 +20315,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.",
    "short_id": "asrp:fact/pub-banchenko-market.investment-and-military-wording",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19776,6 +20350,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.",
    "short_id": "asrp:fact/pub-banchenko-market.nft-partial-funding-claim",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "stated",
    "supersedes": null,
@@ -19804,6 +20385,13 @@
    "say_ru": "Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г.",
    "short_id": "asrp:fact/pub-banchenko-market.published-2023-08",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "stated",
    "supersedes": null,
@@ -19827,6 +20415,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям.",
    "short_id": "asrp:fact/pub-banchenko-market.school-named-as-market-player",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19850,6 +20445,28 @@
    "say_ru": "Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня ВАК (категория К3), индексируемом в РИНЦ.",
    "short_id": "asrp:fact/pub-banchenko-market.venue-status-2026-11-20",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://qje.su/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.openalex.org/sources/issn:2413-046X"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19873,6 +20490,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не подтверждают.",
    "short_id": "asrp:fact/pub-banchenko-market.weak-citations-herbs-foods",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19896,6 +20520,13 @@
    "say_ru": "Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат.",
    "short_id": "asrp:fact/pub-banchenko-market.what-it-is",
    "source": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.55186/2413046X_2023_8_8_414"
+    }
+   ],
    "source_url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "status": "proven",
    "supersedes": null,
@@ -19952,6 +20583,13 @@
    "say_ru": "Технический отчёт без DOI.",
    "short_id": "asrp:fact/pub-bci-neural-review.no-doi",
    "source": "https://www.researchgate.net/publication/396126506",
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://www.researchgate.net/publication/396126506"
+    }
+   ],
    "source_url": "https://www.researchgate.net/publication/396126506",
    "status": "stated",
    "supersedes": null,
@@ -20021,6 +20659,13 @@
    "say_ru": "Авторы аффилированы с заявителями; независимое воспроизведение невозможно.",
    "short_id": "asrp:fact/pub-chrono-regulatory.caveat-affiliation-proprietary",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20049,6 +20694,13 @@
    "say_ru": "В самой статье 003 сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет.",
    "short_id": "asrp:fact/pub-chrono-regulatory.caveat-no-ethics",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -20076,6 +20728,13 @@
    "say_ru": "Результат по плазме — предварительный, без поправки на множественные сравнения.",
    "short_id": "asrp:fact/pub-chrono-regulatory.caveat-p-0.027-multiplicity",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20103,6 +20762,13 @@
    "say_ru": "В аннотации статьи есть измерения на растениях (предварительный самоотчётный замер биомассы и сравнение по микроскопии, которое статья называет предварительным, не подтверждающим сигналом); результата рандомизированного сравнения на растениях в ней нет.",
    "short_id": "asrp:fact/pub-chrono-regulatory.caveat-plants-rct-empty",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20130,6 +20796,13 @@
    "say_ru": "Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.",
    "short_id": "asrp:fact/pub-chrono-regulatory.caveat-yeast-ch17",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20162,6 +20835,13 @@
    "say_ru": "Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.",
    "short_id": "asrp:fact/pub-chrono-regulatory.doi-first-hyperbolic-pub",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -20185,6 +20865,13 @@
    "say_ru": "Статья перечисляет девять ограничений собственной работы; главное — посторонние пока не могут её воспроизвести, потому что устройство не раскрыто.",
    "short_id": "asrp:fact/pub-chrono-regulatory.nine-limitations",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20208,6 +20895,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает.",
    "short_id": "asrp:fact/pub-chrono-regulatory.percipient-at-chance",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20231,6 +20925,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей.",
    "short_id": "asrp:fact/pub-chrono-regulatory.plants-biomass-and-microscopy",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20254,6 +20955,13 @@
    "say_ru": "В пилоте с плазмой фотографии пробирок оценивали модели ИИ, читающие изображения, которые не знали, какая пробирка какая.",
    "short_id": "asrp:fact/pub-chrono-regulatory.plasma-method-as-stated",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20281,6 +20989,13 @@
    "say_ru": "Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка.",
    "short_id": "asrp:fact/pub-chrono-regulatory.priming-finding",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20309,6 +21024,13 @@
    "say_ru": "Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).",
    "short_id": "asrp:fact/pub-chrono-regulatory.published-2026-07-19",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -20332,6 +21054,13 @@
    "say_ru": "Статья прямо говорит, что «память воды» и «морфический резонанс» не имеют научного подтверждения и в её доводы не входят.",
    "short_id": "asrp:fact/pub-chrono-regulatory.rejects-water-memory-morphic",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20355,6 +21084,13 @@
    "say_ru": "Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности.",
    "short_id": "asrp:fact/pub-chrono-regulatory.scale-gap-radical-pair",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20384,6 +21120,13 @@
    "say_ru": "Сами авторы называют результат «сигналом, а не доказательством».",
    "short_id": "asrp:fact/pub-chrono-regulatory.self-verdict-not-proof",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20411,6 +21154,13 @@
    "say_ru": "В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий прогон дал обратный результат, и одно предсказание не подтвердилось.",
    "short_id": "asrp:fact/pub-chrono-regulatory.yeast-numbers-and-negative",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "proven",
    "supersedes": null,
@@ -20438,6 +21188,23 @@
    "say_ru": "Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF 10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено.",
    "short_id": "asrp:fact/pub-dream-synchronisation.doi",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/preprints/mgpxn/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.31219/osf.io/mgpxn"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "proven",
    "supersedes": null,
@@ -20647,6 +21414,13 @@
    "say_ru": "Статья о синхронизации снов опубликована в 2024 г.",
    "short_id": "asrp:fact/pub-dream-synchronisation.published-2024",
    "source": "https://osf.io/mgpxn",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://osf.io/mgpxn"
+    }
+   ],
    "source_url": "https://osf.io/mgpxn",
    "status": "stated",
    "supersedes": null,
@@ -20675,6 +21449,13 @@
    "say_ru": "Статья о синхронизации снов подана 20 декабря 2023 и опубликована 29 января 2024.",
    "short_id": "asrp:fact/pub-dream-synchronisation.submit-accept-publish-2024",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/iimj.02.01.06"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
    "status": "stated",
    "supersedes": null,
@@ -20748,6 +21529,28 @@
    "say_ru": "Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом в PubMed и DOAJ; препринт размещён на OSF.",
    "short_id": "asrp:fact/pub-dream-synchronisation.venue-status-2026-11-20",
    "source": "https://doi.org/10.33140/IIMJ.02.01.06",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/IIMJ.02.01.06"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.33140/IIMJ.02.01.06"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.openalex.org/sources/issn:2837-4835"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.31219/osf.io/mgpxn"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/IIMJ.02.01.06",
    "status": "proven",
    "supersedes": null,
@@ -20799,6 +21602,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): DOI работы о синхронизации сновидений — 10.33140/IIMJ.02.01.06.",
    "short_id": "asrp:fact/pub-forecasting-banchenko-technology.bkfhx-citation-error",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": null,
@@ -20909,6 +21719,13 @@
    "say_ru": "DOI 10.33425/2690-8077.1119.",
    "short_id": "asrp:fact/pub-forecasting-banchenko-technology.doi",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": null,
@@ -20960,6 +21777,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): R2 = 0,111 из статьи не воспроизводится по напечатанной таблице (по десяти строкам 0,187); в любом случае связь незначима.",
    "short_id": "asrp:fact/pub-forecasting-banchenko-technology.figure7-r2-not-reproduced",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": null,
@@ -21080,6 +21904,13 @@
    "say_ru": "Статья Forecasting / Banchenko-Technology опубликована в 2024 г. (DOI 10.33425/2690-8077.1119).",
    "short_id": "asrp:fact/pub-forecasting-banchenko-technology.published-2024",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": null,
@@ -21135,6 +21966,13 @@
    "say_ru": "Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.",
    "short_id": "asrp:fact/pub-forecasting-banchenko-technology.submit-accept-publish-2024",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "stated",
    "supersedes": null,
@@ -21158,6 +21996,28 @@
    "say_ru": "Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом в PubMed и DOAJ.",
    "short_id": "asrp:fact/pub-forecasting-banchenko-technology.venue-status-2026-11-20",
    "source": "https://doi.org/10.33425/2690-8077.1119",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33425/2690-8077.1119"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.33425/2690-8077.1119"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://portal.issn.org/resource/ISSN/2690-8077"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.openalex.org/sources/issn:2690-8077"
+    }
+   ],
    "source_url": "https://doi.org/10.33425/2690-8077.1119",
    "status": "proven",
    "supersedes": null,
@@ -21190,6 +22050,23 @@
    "say_ru": "DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.doi",
    "source": "https://doi.org/10.33140/JIBF.03.01.03",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/JIBF.03.01.03"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.31219/osf.io/yq5wt"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/preprints/yq5wt/"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/JIBF.03.01.03",
    "status": "stated",
    "supersedes": null,
@@ -21218,6 +22095,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.marketing-date-oct-2024",
    "source": "sources/ecosystem-map/README.md:475",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/JIBF.03.01.03"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475",
    "status": "stated",
    "supersedes": null,
@@ -21241,6 +22125,23 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.p9khu-not-article-doi",
    "source": "https://api.osf.io/v2/guids/p9khu/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/guids/p9khu/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.datacite.org/dois/10.17605/osf.io/p9khu"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.33140/JIBF.03.01.03"
+    }
+   ],
    "source_url": "https://api.osf.io/v2/guids/p9khu/",
    "status": "refuted",
    "supersedes": "pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19",
@@ -21273,6 +22174,13 @@
    "say_ru": "Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.published-2025-01",
    "source": "https://doi.org/10.33140/JIBF.03.01.03",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/JIBF.03.01.03"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/JIBF.03.01.03",
    "status": "stated",
    "supersedes": "pub-gms-gfs-whitepaper.published-2025-01@2025-01",
@@ -21301,6 +22209,13 @@
    "say_ru": "Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.submit-accept-2024-12",
    "source": "https://doi.org/10.33140/JIBF.03.01.03",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.33140/JIBF.03.01.03"
+    }
+   ],
    "source_url": "https://doi.org/10.33140/JIBF.03.01.03",
    "status": "stated",
    "supersedes": null,
@@ -21352,6 +22267,23 @@
    "say_ru": "Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.",
    "short_id": "asrp:fact/pub-grivtsova-stress.doi",
    "source": "https://doi.org/10.58372/2835-6276.1206",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.58372/2835-6276.1206"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/registrations/jgubd/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.datacite.org/dois/10.17605/osf.io/jgubd"
+    }
+   ],
    "source_url": "https://doi.org/10.58372/2835-6276.1206",
    "status": "stated",
    "supersedes": "pub-grivtsova-stress.doi@2026-07-14",
@@ -21398,6 +22330,23 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — 2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был ошибочным во все даты.",
    "short_id": "asrp:fact/pub-grivtsova-stress.osf-trbq5-dead",
    "source": "https://doi.org/10.31219/osf.io/trbq5",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "gone",
+     "url": "https://doi.org/10.31219/osf.io/trbq5"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "gone",
+     "url": "https://api.datacite.org/dois/10.31219/osf.io/trbq5"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.osf.io/v2/registrations/jgubd/"
+    }
+   ],
    "source_url": "https://doi.org/10.31219/osf.io/trbq5",
    "status": "refuted",
    "supersedes": "pub-grivtsova-stress.osf-trbq5-dead@2026-12-20",
@@ -21426,6 +22375,13 @@
    "say_ru": "Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).",
    "short_id": "asrp:fact/pub-grivtsova-stress.published-2024",
    "source": "https://doi.org/10.58372/2835-6276.1206",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.58372/2835-6276.1206"
+    }
+   ],
    "source_url": "https://doi.org/10.58372/2835-6276.1206",
    "status": "stated",
    "supersedes": "pub-grivtsova-stress.published-2024@2024",
@@ -21472,6 +22428,33 @@
    "say_ru": "Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ.",
    "short_id": "asrp:fact/pub-grivtsova-stress.venue-status-2026-11-20",
    "source": "https://doi.org/10.58372/2835-6276.1206",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.58372/2835-6276.1206"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.58372/2835-6276.1206"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://ajmcrr.com/"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://portal.issn.org/resource/ISSN/2835-6276"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.openalex.org/sources/issn:2835-6276"
+    }
+   ],
    "source_url": "https://doi.org/10.58372/2835-6276.1206",
    "status": "proven",
    "supersedes": null,
@@ -21499,6 +22482,13 @@
    "say_ru": "В статье об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) приведены результаты до и после четырёхнедельного пилотного исследования с 77 участниками. Группа сравнения и статистический тест не описаны.",
    "short_id": "asrp:fact/pub-inspira-x-validation.c18-design",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21526,6 +22516,13 @@
    "say_ru": "Часть процентов в статье об Inspira-X не сходится с её собственными таблицами.",
    "short_id": "asrp:fact/pub-inspira-x-validation.c18-percent",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21549,6 +22546,18 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства.",
    "short_id": "asrp:fact/pub-inspira-x-validation.c18-validated",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "refuted",
    "supersedes": "pub-inspira-x-validation.c18-validated@2026-11-20",
@@ -21581,6 +22590,13 @@
    "say_ru": "Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация.",
    "short_id": "asrp:fact/pub-inspira-x-validation.doi",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "stated",
    "supersedes": null,
@@ -21613,6 +22629,13 @@
    "say_ru": "Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.",
    "short_id": "asrp:fact/pub-inspira-x-validation.journal-record-2026-04-11",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "stated",
    "supersedes": null,
@@ -21640,6 +22663,13 @@
    "say_ru": "В статье о пилоте нет ни одной записи с самого устройства; результаты получены другими, неназванными приборами.",
    "short_id": "asrp:fact/pub-inspira-x-validation.no-device-signal-in-article",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21663,6 +22693,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): В статье проценты изменений в двух таблицах посчитаны двумя разными способами.",
    "short_id": "asrp:fact/pub-inspira-x-validation.percent-columns-two-formulas",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21691,6 +22728,13 @@
    "say_ru": "ResearchGate id 404163473.",
    "short_id": "asrp:fact/pub-inspira-x-validation.rg-id",
    "source": "https://www.researchgate.net/publication/404163473",
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://www.researchgate.net/publication/404163473"
+    }
+   ],
    "source_url": "https://www.researchgate.net/publication/404163473",
    "status": "stated",
    "supersedes": null,
@@ -21714,6 +22758,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.",
    "short_id": "asrp:fact/pub-inspira-x-validation.sample-composition",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21737,6 +22788,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.",
    "short_id": "asrp:fact/pub-inspira-x-validation.text-table-mismatches",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21760,6 +22818,13 @@
    "say_ru": "Пилот длился 4 недели, 6–7 коротких занятий в неделю в трёх режимах дыхания, с измерениями до и после.",
    "short_id": "asrp:fact/pub-inspira-x-validation.training-protocol",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "proven",
    "supersedes": null,
@@ -21806,6 +22871,23 @@
    "say_ru": "Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено.",
    "short_id": "asrp:fact/pub-lucid-dreaming-induction.date-2023-vs-2022",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.15761/JBN.1000134"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://oatext.com/pdf/JBN-8-134.pdf"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "open",
    "supersedes": "pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19",
@@ -21829,6 +22911,13 @@
    "say_ru": "DOI 10.15761/JBN.1000134.",
    "short_id": "asrp:fact/pub-lucid-dreaming-induction.doi",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "proven",
    "supersedes": null,
@@ -21990,6 +23079,18 @@
    "say_ru": "Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref.",
    "short_id": "asrp:fact/pub-lucid-dreaming-induction.published-2023",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "open",
    "supersedes": "pub-lucid-dreaming-induction.published-2023@2026-11-20",
@@ -22110,6 +23211,13 @@
    "say_ru": "Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.",
    "short_id": "asrp:fact/pub-lucid-dreaming-induction.submit-accept-publish-2023",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "stated",
    "supersedes": null,
@@ -22156,6 +23264,28 @@
    "say_ru": "Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию, не индексируемом в PubMed и DOAJ.",
    "short_id": "asrp:fact/pub-lucid-dreaming-induction.venue-status-2026-11-20",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.15761/JBN.1000134"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://oatext.com/Brain-and-Nerves-JBN.php"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.openalex.org/sources/issn:2515-012X"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "proven",
    "supersedes": null,
@@ -22179,6 +23309,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение.",
    "short_id": "asrp:fact/pub-lucid-dreaming-induction.volume-and-year-records-differ",
    "source": "closed ASRP materials",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "source held in a closed ASRP repository",
    "status": "proven",
    "supersedes": "pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19",
@@ -22202,6 +23339,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Статья отделяет задокументированное от спекулятивного и указывает, какие утверждения не имеют академической поддержки.",
    "short_id": "asrp:fact/pub-reincarnation.boundary-statement-uap",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "proven",
    "supersedes": null,
@@ -22225,6 +23369,13 @@
    "say_ru": "Теоретическая статья 2026 года опирается на три более ранние статьи ASRP о сновидениях.",
    "short_id": "asrp:fact/pub-reincarnation.cites-own-papers",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "proven",
    "supersedes": null,
@@ -22253,6 +23404,13 @@
    "say_ru": "Теоретическая статья, опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-002).",
    "short_id": "asrp:fact/pub-reincarnation.doi",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "stated",
    "supersedes": null,
@@ -22276,6 +23434,13 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): Статья предлагает эксперименты, которые могли бы проверить части её доводов; ни один не проведён.",
    "short_id": "asrp:fact/pub-reincarnation.predictions-p1-p4",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "proven",
    "supersedes": null,
@@ -22304,6 +23469,13 @@
    "say_ru": "Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самиздат, без независимого рецензирования).",
    "short_id": "asrp:fact/pub-reincarnation.published-2026-05-17",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "stated",
    "supersedes": null,
@@ -22327,6 +23499,13 @@
    "say_ru": "Статья помечает свою метафизическую модель как спекулятивную и не имеющую экспериментальной проверки.",
    "short_id": "asrp:fact/pub-reincarnation.speculative-disclaimer",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "proven",
    "supersedes": null,
@@ -22350,6 +23529,13 @@
    "say_ru": "Теоретический обзор на 34 страницах о том, как разные дисциплины обсуждают реинкарнацию; экспериментов в нём нет.",
    "short_id": "asrp:fact/pub-reincarnation.structure-five-aspects",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "proven",
    "supersedes": null,
@@ -22373,6 +23559,13 @@
    "say_ru": "В теоретической статье 2026 года ASRP рассматривает Таро как символическую систему для размышления и прямо пишет, что не утверждает его предсказательной силы.",
    "short_id": "asrp:fact/pub-reincarnation.tarot-section-no-predictive-claim",
    "source": "https://doi.org/10.66082/asrp-2026-002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-002"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-002",
    "status": "proven",
    "supersedes": null,
@@ -22396,6 +23589,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в статье 2023 года сказано, что модель может быть полезна в терапии; ни клинических доказательств, ни терапевтической проверки модели в памяти нет; это не медицинская рекомендация. Страница ещё была доступна 2026-11-21.",
    "short_id": "asrp:fact/public-claims.ai-model-therapy-2023",
    "source": "sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49",
    "status": "open",
    "supersedes": "public-claims.ai-model-therapy-2023@2026-11-21",
@@ -22521,6 +23721,13 @@
    "say_ru": "Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.",
    "short_id": "asrp:fact/public-claims.chrono-reproducible-signal-2026",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -22646,6 +23853,13 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.",
    "short_id": "asrp:fact/public-claims.dream-sync-confirmed-2023",
    "source": "sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41",
    "status": "refuted",
    "supersedes": null,
@@ -22807,6 +24021,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): Не подтверждено: собственная статья 2024 года (десять строк данных) не показывает ни одного значимого коэффициента; сравнение не имеет доказательств.",
    "short_id": "asrp:fact/public-claims.gfs-beats-aladdin-2025",
    "source": "https://habr.com/ru/articles/947040/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://habr.com/ru/articles/947040/",
    "status": "open",
    "supersedes": null,
@@ -22830,6 +24051,13 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — В доступном отчёте описано выступление; сведений о награде этот источник не содержит.",
    "short_id": "asrp:fact/public-claims.gfs-hackathon-win",
    "source": "closed ASRP materials",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "source held in a closed ASRP repository",
    "status": "refuted",
    "supersedes": null,
@@ -22858,6 +24086,13 @@
    "say_ru": "По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.",
    "short_id": "asrp:fact/public-claims.gfs-presented-hackathon-2025",
    "source": "https://habr.com/ru/articles/947040/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://habr.com/ru/articles/947040/",
    "status": "stated",
    "supersedes": "public-claims.gfs-presented-hackathon-2025@2025-09-11",
@@ -22881,6 +24116,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документов о присутствии ASRP на Байконуре или в Космическом центре Кеннеди нет.",
    "short_id": "asrp:fact/public-claims.group-baikonur-kennedy-2025",
    "source": "https://habr.com/ru/articles/947040/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://habr.com/ru/articles/947040/",
    "status": "open",
    "supersedes": null,
@@ -22904,6 +24146,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: записей о применении в HR или армии в памяти нет.",
    "short_id": "asrp:fact/public-claims.hr-systems-used-2024",
    "source": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij"
+    }
+   ],
    "source_url": "https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij",
    "status": "open",
    "supersedes": null,
@@ -22939,7 +24188,7 @@
    "as_of": "2024-12-18",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-public-claims.induction-leading-method-2024",
    "checked": "2026-11-21",
-   "claim": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.",
+   "claim": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment. The paper on the method rests on self-reports, its control group is the participants who dropped out, and it reports no trial against another method.",
    "external": "no",
    "id": "public-claims.induction-leading-method-2024",
    "last_verified_at": "2026-11-21",
@@ -22951,13 +24200,20 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.",
-   "say_ru": "Не для внешнего использования (статус: заявлено): В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью.",
+   "say_en": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment. The paper on the method rests on self-reports, its control group is the participants who dropped out, and it reports no trial against another method.",
+   "say_ru": "Не для внешнего использования (статус: заявлено): В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью. Статья о методе опирается на самоотчёты, контрольная группа в ней — выбывшие участники, сравнительного испытания с другим методом в ней нет.",
    "short_id": "asrp:fact/public-claims.induction-leading-method-2024",
    "source": "sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-123",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L123",
    "status": "stated",
-   "supersedes": null,
+   "supersedes": "public-claims.induction-leading-method-2024@2024-12-18",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.induction-leading-method-2024",
    "value": null
@@ -22978,6 +24234,13 @@
    "say_ru": "Факт публикации подтверждён. В Crossref указан 2022 год, в PDF — 2023 год. Расхождение не разрешено.",
    "short_id": "asrp:fact/public-claims.induction-paper-doi",
    "source": "https://doi.org/10.15761/JBN.1000134",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.15761/JBN.1000134"
+    }
+   ],
    "source_url": "https://doi.org/10.15761/JBN.1000134",
    "status": "proven",
    "supersedes": null,
@@ -23024,6 +24287,13 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности.",
    "short_id": "asrp:fact/public-claims.inspira-x-rr-25-percent-2026",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "refuted",
    "supersedes": null,
@@ -23047,6 +24317,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в статье нет ни теста, ни p-значения.",
    "short_id": "asrp:fact/public-claims.inspira-x-statistically-significant-2026",
    "source": "https://doi.org/10.66082/asrp-2026-001",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-001"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-001",
    "status": "open",
    "supersedes": null,
@@ -23453,6 +24730,13 @@
    "say_ru": "Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: разбивки по профессиям в статье не найдено.",
    "short_id": "asrp:fact/public-claims.programmers-led-induction-2023",
    "source": "sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:15",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15",
    "status": "open",
    "supersedes": null,
@@ -24280,6 +25564,18 @@
    "say_ru": "Число из Aspy всегда приводить вместе с условием будильника.",
    "short_id": "asrp:fact/ref-aspy-2020-ildis.asrp-use",
    "source": "https://doi.org/10.3389/fpsyg.2020.01746",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3389/fpsyg.2020.01746"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/"
+    }
+   ],
    "source_url": "https://doi.org/10.3389/fpsyg.2020.01746",
    "status": "proven",
    "supersedes": null,
@@ -24303,6 +25599,18 @@
    "say_ru": "В исследовании с 355 добровольцами практика MILD после будильника через пять часов сна давала осознанный сон примерно в одну ночь из шести (Aspy, 2020); данные основаны на самоотчётах, контрольной группы не было.",
    "short_id": "asrp:fact/ref-aspy-2020-ildis.finding",
    "source": "https://doi.org/10.3389/fpsyg.2020.01746",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3389/fpsyg.2020.01746"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/"
+    }
+   ],
    "source_url": "https://doi.org/10.3389/fpsyg.2020.01746",
    "status": "proven",
    "supersedes": null,
@@ -24326,6 +25634,13 @@
    "say_ru": "Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746.",
    "short_id": "asrp:fact/ref-aspy-2020-ildis.record",
    "source": "https://doi.org/10.3389/fpsyg.2020.01746",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3389/fpsyg.2020.01746"
+    }
+   ],
    "source_url": "https://doi.org/10.3389/fpsyg.2020.01746",
    "status": "proven",
    "supersedes": null,
@@ -24349,6 +25664,18 @@
    "say_ru": "Эксперимент 2024 года обнаружил коллективный квантово-оптический эффект в белковых сетях при обычных температурах (Babcock и др.); это не говорит ничего о сознании или кристаллах.",
    "short_id": "asrp:fact/ref-babcock-2024-superradiance.finding",
    "source": "https://doi.org/10.1021/acs.jpcb.3c07936",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1021/acs.jpcb.3c07936"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38641327/"
+    }
+   ],
    "source_url": "https://doi.org/10.1021/acs.jpcb.3c07936",
    "status": "proven",
    "supersedes": null,
@@ -24377,6 +25704,13 @@
    "say_ru": "Babcock и др., 2024 — о коллективной оптике сетей триптофана, а не о сознании.",
    "short_id": "asrp:fact/ref-babcock-2024-superradiance.reading",
    "source": "https://doi.org/10.1021/acs.jpcb.3c07936",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1021/acs.jpcb.3c07936"
+    }
+   ],
    "source_url": "https://doi.org/10.1021/acs.jpcb.3c07936",
    "status": "stated",
    "supersedes": null,
@@ -24400,6 +25734,13 @@
    "say_ru": "Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B.",
    "short_id": "asrp:fact/ref-babcock-2024-superradiance.record",
    "source": "https://doi.org/10.1021/acs.jpcb.3c07936",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1021/acs.jpcb.3c07936"
+    }
+   ],
    "source_url": "https://doi.org/10.1021/acs.jpcb.3c07936",
    "status": "proven",
    "supersedes": null,
@@ -24428,6 +25769,18 @@
    "say_ru": "Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезо- и пироэффекта.",
    "short_id": "asrp:fact/ref-beevers-lipson-1934-cuso4.reading",
    "source": "https://doi.org/10.1098/rspa.1934.0173",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1098/rspa.1934.0173"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.handbookofmineralogy.org/pdfs/chalcanthite.pdf"
+    }
+   ],
    "source_url": "https://doi.org/10.1098/rspa.1934.0173",
    "status": "stated",
    "supersedes": "ref-beevers-lipson-1934-cuso4.reading@2026-12-20",
@@ -24451,6 +25804,13 @@
    "say_ru": "Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.",
    "short_id": "asrp:fact/ref-beevers-lipson-1934-cuso4.record",
    "source": "https://doi.org/10.1098/rspa.1934.0173",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1098/rspa.1934.0173"
+    }
+   ],
    "source_url": "https://doi.org/10.1098/rspa.1934.0173",
    "status": "proven",
    "supersedes": null,
@@ -24479,6 +25839,13 @@
    "say_ru": "Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки.",
    "short_id": "asrp:fact/ref-button-2013-power-failure.reading",
    "source": "https://doi.org/10.1038/nrn3475",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1038/nrn3475"
+    }
+   ],
    "source_url": "https://doi.org/10.1038/nrn3475",
    "status": "stated",
    "supersedes": null,
@@ -24502,6 +25869,13 @@
    "say_ru": "Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.",
    "short_id": "asrp:fact/ref-button-2013-power-failure.record",
    "source": "https://doi.org/10.1038/nrn3475",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1038/nrn3475"
+    }
+   ],
    "source_url": "https://doi.org/10.1038/nrn3475",
    "status": "proven",
    "supersedes": null,
@@ -24525,6 +25899,18 @@
    "say_ru": "Экспериментальный поиск излучения коллапса признал простейшую версию модели Пенроуза-Хамероффа «крайне неправдоподобной» (Derakhshani и др., 2022); другие версии не проверены.",
    "short_id": "asrp:fact/ref-derakhshani-2022-orch-or-bounds.finding",
    "source": "https://doi.org/10.1016/j.plrev.2022.05.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.plrev.2022.05.004"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35617922/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.plrev.2022.05.004",
    "status": "proven",
    "supersedes": null,
@@ -24548,6 +25934,13 @@
    "say_ru": "Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev.",
    "short_id": "asrp:fact/ref-derakhshani-2022-orch-or-bounds.record",
    "source": "https://doi.org/10.1016/j.plrev.2022.05.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.plrev.2022.05.004"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.plrev.2022.05.004",
    "status": "proven",
    "supersedes": null,
@@ -24571,6 +25964,18 @@
    "say_ru": "В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении, около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).",
    "short_id": "asrp:fact/ref-erlacher-stumbrys-2020-wbtb-mild.finding",
    "source": "https://doi.org/10.3389/fpsyg.2020.01383",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3389/fpsyg.2020.01383"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32670163/"
+    }
+   ],
    "source_url": "https://doi.org/10.3389/fpsyg.2020.01383",
    "status": "proven",
    "supersedes": null,
@@ -24599,6 +26004,18 @@
    "say_ru": "Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой.",
    "short_id": "asrp:fact/ref-erlacher-stumbrys-2020-wbtb-mild.reading",
    "source": "https://doi.org/10.3389/fpsyg.2020.01383",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3389/fpsyg.2020.01383"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full"
+    }
+   ],
    "source_url": "https://doi.org/10.3389/fpsyg.2020.01383",
    "status": "stated",
    "supersedes": "ref-erlacher-stumbrys-2020-wbtb-mild.reading@2026-12-20",
@@ -24622,6 +26039,13 @@
    "say_ru": "Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383.",
    "short_id": "asrp:fact/ref-erlacher-stumbrys-2020-wbtb-mild.record",
    "source": "https://doi.org/10.3389/fpsyg.2020.01383",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.3389/fpsyg.2020.01383"
+    }
+   ],
    "source_url": "https://doi.org/10.3389/fpsyg.2020.01383",
    "status": "proven",
    "supersedes": null,
@@ -24645,6 +26069,18 @@
    "say_ru": "В рандомизированном 14-дневном исследовании (138 взрослых) тревога снижалась только у верящих в кристаллы и одинаково с розовым кварцем и с плацебо-кристаллом (Escolà-Gascón и др., 2025).",
    "short_id": "asrp:fact/ref-escola-gascon-2025-crystal-placebo.finding",
    "source": "https://doi.org/10.1017/S1092852925100515",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1017/S1092852925100515"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40855750/"
+    }
+   ],
    "source_url": "https://doi.org/10.1017/S1092852925100515",
    "status": "proven",
    "supersedes": null,
@@ -24668,6 +26104,13 @@
    "say_ru": "Рандомизированное исследование 2025 года, 138 взрослых: тревога снизилась только у веривших в кристаллы, одинаково с настоящим и поддельным камнем.",
    "short_id": "asrp:fact/ref-escola-gascon-2025-crystal-placebo.not-described-blinded",
    "source": "https://doi.org/10.1017/S1092852925100515",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1017/S1092852925100515"
+    }
+   ],
    "source_url": "https://doi.org/10.1017/S1092852925100515",
    "status": "proven",
    "supersedes": null,
@@ -24691,6 +26134,13 @@
    "say_ru": "Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70.",
    "short_id": "asrp:fact/ref-escola-gascon-2025-crystal-placebo.record",
    "source": "https://doi.org/10.1017/S1092852925100515",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1017/S1092852925100515"
+    }
+   ],
    "source_url": "https://doi.org/10.1017/S1092852925100515",
    "status": "proven",
    "supersedes": null,
@@ -24714,6 +26164,13 @@
    "say_ru": "Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения.",
    "short_id": "asrp:fact/ref-escola-gascon-2025-crystal-placebo.status",
    "source": "https://api.crossref.org/works/10.1017/S1092852925100515",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.1017/S1092852925100515"
+    }
+   ],
    "source_url": "https://api.crossref.org/works/10.1017/S1092852925100515",
    "status": "open",
    "supersedes": null,
@@ -24737,6 +26194,13 @@
    "say_ru": "В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).",
    "short_id": "asrp:fact/ref-french-2001-crystal-power.finding",
    "source": "closed ASRP materials",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "moved",
+     "url": "https://www.skeptic.org.uk/?p=40532"
+    }
+   ],
    "source_url": "source held in a closed ASRP repository",
    "status": "proven",
    "supersedes": null,
@@ -24760,6 +26224,13 @@
    "say_ru": "Работа French и коллег доложена на конференции Британского психологического общества в 2001 году; журнальной статьи нет.",
    "short_id": "asrp:fact/ref-french-2001-crystal-power.record",
    "source": "closed ASRP materials",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "moved",
+     "url": "https://www.skeptic.org.uk/?p=40532"
+    }
+   ],
    "source_url": "source held in a closed ASRP repository",
    "status": "proven",
    "supersedes": null,
@@ -24788,6 +26259,13 @@
    "say_ru": "Ощущение — это самоотчёт; Garfinkel и др. (2015) отличают его от измеренной интероцептивной точности.",
    "short_id": "asrp:fact/ref-garfinkel-2015-interoception.reading",
    "source": "https://doi.org/10.1016/j.biopsycho.2014.11.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.biopsycho.2014.11.004"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.biopsycho.2014.11.004",
    "status": "stated",
    "supersedes": null,
@@ -24811,6 +26289,13 @@
    "say_ru": "Внешняя работа: Garfinkel и др., 2015, Biol. Psychol.",
    "short_id": "asrp:fact/ref-garfinkel-2015-interoception.record",
    "source": "https://doi.org/10.1016/j.biopsycho.2014.11.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.biopsycho.2014.11.004"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.biopsycho.2014.11.004",
    "status": "proven",
    "supersedes": null,
@@ -24834,6 +26319,18 @@
    "say_ru": "Orch OR — опубликованная, но оспариваемая теория сознания; несколько работ физиков возражают против неё.",
    "short_id": "asrp:fact/ref-hameroff-penrose-2014-orch-or.criticism",
    "source": "https://doi.org/10.1016/j.plrev.2022.05.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.plrev.2022.05.004"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35617922/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.plrev.2022.05.004",
    "status": "proven",
    "supersedes": null,
@@ -24857,6 +26354,13 @@
    "say_ru": "Внешняя работа: Hameroff & Penrose, \"Consciousness in the universe\" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002.",
    "short_id": "asrp:fact/ref-hameroff-penrose-2014-orch-or.doi",
    "source": "https://doi.org/10.1016/j.plrev.2013.08.002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.plrev.2013.08.002"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.plrev.2013.08.002",
    "status": "proven",
    "supersedes": null,
@@ -24880,6 +26384,18 @@
    "say_ru": null,
    "short_id": "asrp:fact/ref-jain-mills-2010-biofield.finding",
    "source": "https://doi.org/10.1007/s12529-009-9062-4",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1007/s12529-009-9062-4"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19856109/"
+    }
+   ],
    "source_url": "https://doi.org/10.1007/s12529-009-9062-4",
    "status": "proven",
    "supersedes": null,
@@ -24908,6 +26424,13 @@
    "say_ru": "Обзор Jain, Mills — о практиках целителей, а не о кристаллах или устройствах.",
    "short_id": "asrp:fact/ref-jain-mills-2010-biofield.reading",
    "source": "https://doi.org/10.1007/s12529-009-9062-4",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1007/s12529-009-9062-4"
+    }
+   ],
    "source_url": "https://doi.org/10.1007/s12529-009-9062-4",
    "status": "stated",
    "supersedes": null,
@@ -24931,6 +26454,13 @@
    "say_ru": "Внешняя работа: Jain & Mills, 2010.",
    "short_id": "asrp:fact/ref-jain-mills-2010-biofield.record",
    "source": "https://doi.org/10.1007/s12529-009-9062-4",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1007/s12529-009-9062-4"
+    }
+   ],
    "source_url": "https://doi.org/10.1007/s12529-009-9062-4",
    "status": "proven",
    "supersedes": null,
@@ -24977,6 +26507,13 @@
    "say_ru": "Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.",
    "short_id": "asrp:fact/ref-jorgensen-tyers-2004-growth-division.record",
    "source": "https://doi.org/10.1016/j.cub.2004.11.027",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.cub.2004.11.027"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.cub.2004.11.027",
    "status": "proven",
    "supersedes": null,
@@ -25000,6 +26537,18 @@
    "say_ru": "В исследовании с 80 пациентами таблетки, открыто названные плацебо, всё равно улучшали симптомы по сравнению с отсутствием лечения (Kaptchuk и др., 2010).",
    "short_id": "asrp:fact/ref-kaptchuk-2010-open-label-placebo.finding",
    "source": "https://doi.org/10.1371/journal.pone.0015591",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1371/journal.pone.0015591"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21203519/"
+    }
+   ],
    "source_url": "https://doi.org/10.1371/journal.pone.0015591",
    "status": "proven",
    "supersedes": null,
@@ -25028,6 +26577,13 @@
    "say_ru": "Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание для обещаний здоровья.",
    "short_id": "asrp:fact/ref-kaptchuk-2010-open-label-placebo.reading",
    "source": "https://doi.org/10.1371/journal.pone.0015591",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1371/journal.pone.0015591"
+    }
+   ],
    "source_url": "https://doi.org/10.1371/journal.pone.0015591",
    "status": "stated",
    "supersedes": null,
@@ -25051,6 +26607,13 @@
    "say_ru": "Внешняя работа: Kaptchuk и др., 2010, PLoS ONE.",
    "short_id": "asrp:fact/ref-kaptchuk-2010-open-label-placebo.record",
    "source": "https://doi.org/10.1371/journal.pone.0015591",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1371/journal.pone.0015591"
+    }
+   ],
    "source_url": "https://doi.org/10.1371/journal.pone.0015591",
    "status": "proven",
    "supersedes": null,
@@ -25079,6 +26642,18 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Крупная зарегистрированная репликация 2023 года показала угадывание на уровне случайности (49,89% против 50%).",
    "short_id": "asrp:fact/ref-kekecs-2023-transparent-psi.result",
    "source": "https://doi.org/10.1098/rsos.191375",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1098/rsos.191375"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/"
+    }
+   ],
    "source_url": "https://doi.org/10.1098/rsos.191375",
    "status": "stated",
    "supersedes": null,
@@ -25107,6 +26682,13 @@
    "say_ru": "Показана связь спящего с экспериментатором, а не двух спящих между собой.",
    "short_id": "asrp:fact/ref-konkoly-2021-dream-dialogue.asrp-use",
    "source": "https://pubmed.ncbi.nlm.nih.gov/33607035/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33607035/"
+    }
+   ],
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33607035/",
    "status": "stated",
    "supersedes": null,
@@ -25130,6 +26712,18 @@
    "say_ru": "Четыре лаборатории показали, что человек в подтверждённом осознанном сне может услышать вопрос и ответить условными сигналами глаз (Konkoly и др., 2021, 36 участников).",
    "short_id": "asrp:fact/ref-konkoly-2021-dream-dialogue.finding",
    "source": "https://doi.org/10.1016/j.cub.2021.01.026",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.cub.2021.01.026"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33607035/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.cub.2021.01.026",
    "status": "proven",
    "supersedes": null,
@@ -25153,6 +26747,13 @@
    "say_ru": "Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417.",
    "short_id": "asrp:fact/ref-konkoly-2021-dream-dialogue.record",
    "source": "https://doi.org/10.1016/j.cub.2021.01.026",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.cub.2021.01.026"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.cub.2021.01.026",
    "status": "proven",
    "supersedes": null,
@@ -25181,6 +26782,13 @@
    "say_ru": "Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.",
    "short_id": "asrp:fact/ref-laberge-1981-volitional-communication.asrp-use",
    "source": "https://doi.org/10.2466/pms.1981.52.3.727",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.2466/pms.1981.52.3.727"
+    }
+   ],
    "source_url": "https://doi.org/10.2466/pms.1981.52.3.727",
    "status": "stated",
    "supersedes": null,
@@ -25204,6 +26812,13 @@
    "say_ru": "Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.",
    "short_id": "asrp:fact/ref-laberge-1981-volitional-communication.record",
    "source": "https://doi.org/10.2466/pms.1981.52.3.727",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.2466/pms.1981.52.3.727"
+    }
+   ],
    "source_url": "https://doi.org/10.2466/pms.1981.52.3.727",
    "status": "proven",
    "supersedes": null,
@@ -25227,6 +26842,18 @@
    "say_ru": "Внешняя работа: LaBerge, \"Lucid dreaming: Evidence and methodology\", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020.",
    "short_id": "asrp:fact/ref-laberge-2000-lucid-dreaming.doi",
    "source": "https://doi.org/10.1017/S0140525X00574020",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1017/S0140525X00574020"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://api.crossref.org/works/10.1017/S0140525X00574020"
+    }
+   ],
    "source_url": "https://doi.org/10.1017/S0140525X00574020",
    "status": "proven",
    "supersedes": "ref-laberge-2000-lucid-dreaming.doi@2026-11-20",
@@ -25255,6 +26882,23 @@
    "say_ru": "Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981.",
    "short_id": "asrp:fact/ref-laberge-2000-lucid-dreaming.what-it-is",
    "source": "https://doi.org/10.1017/S0140525X00574020",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1017/S0140525X00574020"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.2466/pms.1981.52.3.727"
+    }
+   ],
    "source_url": "https://doi.org/10.1017/S0140525X00574020",
    "status": "stated",
    "supersedes": "ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21",
@@ -25278,6 +26922,13 @@
    "say_ru": "Внешняя работа: Lai и др., 2012, доклад конференции IEEE ICSAI.",
    "short_id": "asrp:fact/ref-lai-2012-crystal-eeg.record",
    "source": "https://doi.org/10.1109/ICSAI.2012.6223314",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1109/ICSAI.2012.6223314"
+    }
+   ],
    "source_url": "https://doi.org/10.1109/ICSAI.2012.6223314",
    "status": "proven",
    "supersedes": null,
@@ -25306,6 +26957,13 @@
    "say_ru": "Тесты эквивалентности (Lakens, 2017) позволяют сформулировать нулевой результат как вывод.",
    "short_id": "asrp:fact/ref-lakens-2017-equivalence-tests.reading",
    "source": "https://doi.org/10.1177/1948550617697177",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1177/1948550617697177"
+    }
+   ],
    "source_url": "https://doi.org/10.1177/1948550617697177",
    "status": "stated",
    "supersedes": null,
@@ -25329,6 +26987,13 @@
    "say_ru": "Внешняя работа: Lakens, 2017.",
    "short_id": "asrp:fact/ref-lakens-2017-equivalence-tests.record",
    "source": "https://doi.org/10.1177/1948550617697177",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1177/1948550617697177"
+    }
+   ],
    "source_url": "https://doi.org/10.1177/1948550617697177",
    "status": "proven",
    "supersedes": null,
@@ -25352,6 +27017,13 @@
    "say_ru": "Внешняя работа: Montagnier и др., 2009.",
    "short_id": "asrp:fact/ref-montagnier-2009-dna-em.record",
    "source": "https://doi.org/10.1007/s12539-009-0036-7",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1007/s12539-009-0036-7"
+    }
+   ],
    "source_url": "https://doi.org/10.1007/s12539-009-0036-7",
    "status": "proven",
    "supersedes": null,
@@ -25375,6 +27047,18 @@
    "say_ru": "Авторы идеи гиперболического поля опубликовали в 2020 году один поисковый эксперимент на ускорителе; результаты названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.",
    "short_id": "asrp:fact/ref-pavlov-2020-vacuum-diode.finding",
    "source": "https://doi.org/10.22363/2224-7580-2020-4-115-125",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.22363/2224-7580-2020-4-115-125"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "refused",
+     "url": "https://journals.rudn.ru/metaphysics/article/view/26242"
+    }
+   ],
    "source_url": "https://doi.org/10.22363/2224-7580-2020-4-115-125",
    "status": "proven",
    "supersedes": null,
@@ -25403,6 +27087,13 @@
    "say_ru": "Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля.",
    "short_id": "asrp:fact/ref-pavlov-2020-vacuum-diode.reading",
    "source": "https://doi.org/10.22363/2224-7580-2020-4-115-125",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.22363/2224-7580-2020-4-115-125"
+    }
+   ],
    "source_url": "https://doi.org/10.22363/2224-7580-2020-4-115-125",
    "status": "stated",
    "supersedes": null,
@@ -25426,6 +27117,13 @@
    "say_ru": "Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125.",
    "short_id": "asrp:fact/ref-pavlov-2020-vacuum-diode.record",
    "source": "https://doi.org/10.22363/2224-7580-2020-4-115-125",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.22363/2224-7580-2020-4-115-125"
+    }
+   ],
    "source_url": "https://doi.org/10.22363/2224-7580-2020-4-115-125",
    "status": "proven",
    "supersedes": null,
@@ -25449,6 +27147,18 @@
    "say_ru": null,
    "short_id": "asrp:fact/ref-radin-2006-water-crystals.finding",
    "source": "https://doi.org/10.1016/j.explore.2006.06.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.explore.2006.06.004"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16979104/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.explore.2006.06.004",
    "status": "proven",
    "supersedes": null,
@@ -25477,6 +27187,13 @@
    "say_ru": "Пилот Radin 2006 с кристаллами воды не является доказательством для утверждений о воде или кристаллах.",
    "short_id": "asrp:fact/ref-radin-2006-water-crystals.reading",
    "source": "https://doi.org/10.1016/j.explore.2006.06.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.explore.2006.06.004"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.explore.2006.06.004",
    "status": "stated",
    "supersedes": null,
@@ -25500,6 +27217,13 @@
    "say_ru": "Внешняя работа: Radin и др., 2006, Explore.",
    "short_id": "asrp:fact/ref-radin-2006-water-crystals.record",
    "source": "https://doi.org/10.1016/j.explore.2006.06.004",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.explore.2006.06.004"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.explore.2006.06.004",
    "status": "proven",
    "supersedes": null,
@@ -25528,6 +27252,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Три предрегистрированные репликации 2012 года эксперимента о предвидении эффекта не нашли.",
    "short_id": "asrp:fact/ref-ritchie-2012-failing-the-future.result",
    "source": "https://doi.org/10.1371/journal.pone.0033423",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1371/journal.pone.0033423"
+    }
+   ],
    "source_url": "https://doi.org/10.1371/journal.pone.0033423",
    "status": "stated",
    "supersedes": null,
@@ -25551,6 +27282,18 @@
    "say_ru": "В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле», определил положение скрытой руки в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).",
    "short_id": "asrp:fact/ref-rosa-1998-therapeutic-touch.finding",
    "source": "https://doi.org/10.1001/jama.279.13.1005",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1001/jama.279.13.1005"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9533499/"
+    }
+   ],
    "source_url": "https://doi.org/10.1001/jama.279.13.1005",
    "status": "proven",
    "supersedes": null,
@@ -25579,6 +27322,13 @@
    "say_ru": "Rosa и др. (1998) — классический слепой тест обнаружения; практики не превзошли случайность.",
    "short_id": "asrp:fact/ref-rosa-1998-therapeutic-touch.reading",
    "source": "https://doi.org/10.1001/jama.279.13.1005",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1001/jama.279.13.1005"
+    }
+   ],
    "source_url": "https://doi.org/10.1001/jama.279.13.1005",
    "status": "stated",
    "supersedes": null,
@@ -25602,6 +27352,13 @@
    "say_ru": "Внешняя работа: Rosa и др., 1998, JAMA.",
    "short_id": "asrp:fact/ref-rosa-1998-therapeutic-touch.record",
    "source": "https://doi.org/10.1001/jama.279.13.1005",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1001/jama.279.13.1005"
+    }
+   ],
    "source_url": "https://doi.org/10.1001/jama.279.13.1005",
    "status": "proven",
    "supersedes": null,
@@ -25625,6 +27382,18 @@
    "say_ru": "Около половины людей сообщают хотя бы об одном осознанном сне за жизнь, примерно четверть — об одном в месяц и чаще (Saunders и др., 2016, метаанализ опросов за 50 лет).",
    "short_id": "asrp:fact/ref-saunders-2016-incidence.finding",
    "source": "https://doi.org/10.1016/j.concog.2016.06.002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.concog.2016.06.002"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27337287/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.concog.2016.06.002",
    "status": "proven",
    "supersedes": null,
@@ -25653,6 +27422,13 @@
    "say_ru": "Около половины опрошенных сообщают хотя бы об одном осознанном сне (Saunders и др., 2016).",
    "short_id": "asrp:fact/ref-saunders-2016-incidence.reading",
    "source": "https://doi.org/10.1016/j.concog.2016.06.002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.concog.2016.06.002"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.concog.2016.06.002",
    "status": "stated",
    "supersedes": null,
@@ -25676,6 +27452,13 @@
    "say_ru": "Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197.",
    "short_id": "asrp:fact/ref-saunders-2016-incidence.record",
    "source": "https://doi.org/10.1016/j.concog.2016.06.002",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.concog.2016.06.002"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.concog.2016.06.002",
    "status": "proven",
    "supersedes": null,
@@ -25704,6 +27487,13 @@
    "say_ru": "Не для внешнего использования (статус: заявлено): Метаанализ 2017 года лабораторных исследований «телепатии во сне» сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов по снам.",
    "short_id": "asrp:fact/ref-storm-2017-dream-esp-meta.pooled-effect",
    "source": "https://doi.org/10.11588/ijodr.2017.2.34888",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.11588/ijodr.2017.2.34888"
+    }
+   ],
    "source_url": "https://doi.org/10.11588/ijodr.2017.2.34888",
    "status": "stated",
    "supersedes": null,
@@ -25727,6 +27517,18 @@
    "say_ru": "Писать «обзор 2012 года» и сохранять «хотя некоторые выглядят перспективно».",
    "short_id": "asrp:fact/ref-stumbrys-2012-induction-review.asrp-use",
    "source": "https://doi.org/10.1016/j.concog.2012.07.003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.concog.2012.07.003"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22841958/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.concog.2012.07.003",
    "status": "proven",
    "supersedes": null,
@@ -25750,6 +27552,18 @@
    "say_ru": "Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).",
    "short_id": "asrp:fact/ref-stumbrys-2012-induction-review.finding",
    "source": "https://doi.org/10.1016/j.concog.2012.07.003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.concog.2012.07.003"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22841958/"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.concog.2012.07.003",
    "status": "proven",
    "supersedes": null,
@@ -25773,6 +27587,13 @@
    "say_ru": "Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456.",
    "short_id": "asrp:fact/ref-stumbrys-2012-induction-review.record",
    "source": "https://doi.org/10.1016/j.concog.2012.07.003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1016/j.concog.2012.07.003"
+    }
+   ],
    "source_url": "https://doi.org/10.1016/j.concog.2012.07.003",
    "status": "proven",
    "supersedes": null,
@@ -25801,6 +27622,13 @@
    "say_ru": "Стандарт Task Force 1996 — методика измерения ВСР, а не доказательство эффекта.",
    "short_id": "asrp:fact/ref-task-force-1996-hrv.reading",
    "source": "https://doi.org/10.1161/01.CIR.93.5.1043",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1161/01.CIR.93.5.1043"
+    }
+   ],
    "source_url": "https://doi.org/10.1161/01.CIR.93.5.1043",
    "status": "stated",
    "supersedes": null,
@@ -25824,6 +27652,13 @@
    "say_ru": "Внешняя работа: Task Force, 1996, Circulation, стандарт измерения вариабельности сердечного ритма.",
    "short_id": "asrp:fact/ref-task-force-1996-hrv.record",
    "source": "https://doi.org/10.1161/01.CIR.93.5.1043",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1161/01.CIR.93.5.1043"
+    }
+   ],
    "source_url": "https://doi.org/10.1161/01.CIR.93.5.1043",
    "status": "proven",
    "supersedes": null,
@@ -25847,6 +27682,18 @@
    "say_ru": "Расчёт физика показал, что квантовые состояния в мозге распадаются примерно в десять миллиардов раз быстрее, чем нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.",
    "short_id": "asrp:fact/ref-tegmark-2000-decoherence.finding",
    "source": "https://doi.org/10.1103/PhysRevE.61.4194",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1103/PhysRevE.61.4194"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11088215/"
+    }
+   ],
    "source_url": "https://doi.org/10.1103/PhysRevE.61.4194",
    "status": "proven",
    "supersedes": null,
@@ -25875,6 +27722,18 @@
    "say_ru": "Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.",
    "short_id": "asrp:fact/ref-tegmark-2000-decoherence.reading",
    "source": "https://doi.org/10.1103/PhysRevE.61.4194",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1103/PhysRevE.61.4194"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1103/PhysRevE.65.061901"
+    }
+   ],
    "source_url": "https://doi.org/10.1103/PhysRevE.61.4194",
    "status": "stated",
    "supersedes": null,
@@ -25898,6 +27757,13 @@
    "say_ru": "Внешняя работа: Tegmark, 2000, Phys. Rev. E.",
    "short_id": "asrp:fact/ref-tegmark-2000-decoherence.record",
    "source": "https://doi.org/10.1103/PhysRevE.61.4194",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1103/PhysRevE.61.4194"
+    }
+   ],
    "source_url": "https://doi.org/10.1103/PhysRevE.61.4194",
    "status": "proven",
    "supersedes": null,
@@ -25921,6 +27787,13 @@
    "say_ru": "Внешняя работа: Tononi, \"Consciousness as Integrated Information: a Provisional Manifesto\", Biol. Bull., 2008, DOI 10.2307/25470707.",
    "short_id": "asrp:fact/ref-tononi-2008-iit.doi",
    "source": "https://doi.org/10.2307/25470707",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.2307/25470707"
+    }
+   ],
    "source_url": "https://doi.org/10.2307/25470707",
    "status": "proven",
    "supersedes": null,
@@ -25944,6 +27817,13 @@
    "say_ru": "Теория интегрированной информации (Tononi, 2008) — теория, и спорная.",
    "short_id": "asrp:fact/ref-tononi-2008-iit.record-2026-11-20",
    "source": "https://doi.org/10.2307/25470707",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.2307/25470707"
+    }
+   ],
    "source_url": "https://doi.org/10.2307/25470707",
    "status": "proven",
    "supersedes": null,
@@ -25967,6 +27847,13 @@
    "say_ru": "Внешняя работа: Voss et al., \"Lucid Dreaming: a State of Consciousness...\", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191.",
    "short_id": "asrp:fact/ref-voss-2009-lucid-dreaming.doi",
    "source": "https://doi.org/10.1093/sleep/32.9.1191",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1093/sleep/32.9.1191"
+    }
+   ],
    "source_url": "https://doi.org/10.1093/sleep/32.9.1191",
    "status": "proven",
    "supersedes": null,
@@ -25995,6 +27882,13 @@
    "say_ru": "Ожидания меняют вегетативные и мозговые показатели (Wager, Atlas, 2015); исследования должны это контролировать.",
    "short_id": "asrp:fact/ref-wager-atlas-2015-placebo.reading",
    "source": "https://doi.org/10.1038/nrn3976",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1038/nrn3976"
+    }
+   ],
    "source_url": "https://doi.org/10.1038/nrn3976",
    "status": "stated",
    "supersedes": null,
@@ -26018,6 +27912,13 @@
    "say_ru": "Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.",
    "short_id": "asrp:fact/ref-wager-atlas-2015-placebo.record",
    "source": "https://doi.org/10.1038/nrn3976",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1038/nrn3976"
+    }
+   ],
    "source_url": "https://doi.org/10.1038/nrn3976",
    "status": "proven",
    "supersedes": null,
@@ -27341,6 +29242,13 @@
    "say_ru": "Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026).",
    "short_id": "asrp:fact/school-to-research-participants.yeast-cohort-at-school",
    "source": "https://doi.org/10.66082/asrp-2026-003",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ],
    "source_url": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated",
    "supersedes": null,
@@ -28386,6 +30294,13 @@
    "say_ru": "По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.",
    "short_id": "asrp:fact/theta-hackathon-berlin.gfs-presented-2025-09-11",
    "source": "https://habr.com/ru/articles/947040/",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://habr.com/ru/articles/947040/"
+    }
+   ],
    "source_url": "https://habr.com/ru/articles/947040/",
    "status": "stated",
    "supersedes": "theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11",
@@ -28414,6 +30329,13 @@
    "say_ru": "Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.",
    "short_id": "asrp:fact/three-dimensional-time.definition",
    "source": "https://doi.org/10.1142/S2424942425500045",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1142/S2424942425500045"
+    }
+   ],
    "source_url": "https://doi.org/10.1142/S2424942425500045",
    "status": "stated",
    "supersedes": null,
@@ -28437,6 +30359,13 @@
    "say_ru": "Внешняя работа: Kletetschka 2025, DOI 10.1142/S2424942425500045.",
    "short_id": "asrp:fact/three-dimensional-time.kletetschka-doi",
    "source": "https://doi.org/10.1142/S2424942425500045",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1142/S2424942425500045"
+    }
+   ],
    "source_url": "https://doi.org/10.1142/S2424942425500045",
    "status": "proven",
    "supersedes": null,
@@ -28460,6 +30389,13 @@
    "say_ru": "Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил.",
    "short_id": "asrp:fact/three-dimensional-time.kletetschka-reception",
    "source": "https://www.eurekalert.org/news-releases/1088239",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.eurekalert.org/news-releases/1088239"
+    }
+   ],
    "source_url": "https://www.eurekalert.org/news-releases/1088239",
    "status": "open",
    "supersedes": null,
@@ -28483,6 +30419,13 @@
    "say_ru": "Внешняя работа: Kletetschka, 2025, Rep. Adv. Phys. Sci. 9:2550004.",
    "short_id": "asrp:fact/three-dimensional-time.kletetschka-record-2026-11-20",
    "source": "https://doi.org/10.1142/S2424942425500045",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1142/S2424942425500045"
+    }
+   ],
    "source_url": "https://doi.org/10.1142/S2424942425500045",
    "status": "proven",
    "supersedes": null,
@@ -28649,6 +30592,13 @@
    "say_ru": "Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории.",
    "short_id": "asrp:fact/uap-literature-base.iupac-credit-sentence",
    "source": "ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/MASTER_claims.md:44",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L44",
    "status": "refuted",
    "supersedes": null,
@@ -28672,6 +30622,13 @@
    "say_ru": "Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался.",
    "short_id": "asrp:fact/uap-literature-base.moscovium-half-lives",
    "source": "ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:54",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.1088/1674-1137/abddae"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L54",
    "status": "proven",
    "supersedes": null,
@@ -28695,6 +30652,13 @@
    "say_ru": "NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).",
    "short_id": "asrp:fact/uap-literature-base.nasa-2023-no-et-source",
    "source": "ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nasa2023.md:16",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L16",
    "status": "proven",
    "supersedes": null,
@@ -28787,6 +30751,13 @@
    "say_ru": "Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две профильные лаборатории.",
    "short_id": "asrp:fact/uap-literature-base.ubatuba-precedent",
    "source": "ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:15",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://doi.org/10.31275/20222415"
+    }
+   ],
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L15",
    "status": "proven",
    "supersedes": null,
@@ -29755,6 +31726,13 @@
    "say_ru": "У Банченко два курса на Udemy (самоотчёт).",
    "short_id": "asrp:fact/udemy-denis-banchenko.profile",
    "source": "https://www.udemy.com/user/denis-banchenko/",
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://www.udemy.com/user/denis-banchenko/"
+    }
+   ],
    "source_url": "https://www.udemy.com/user/denis-banchenko/",
    "status": "stated",
    "supersedes": null,
@@ -29783,6 +31761,28 @@
    "say_ru": "Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты.",
    "short_id": "asrp:fact/us-copyrights.four-registrations",
    "source": "https://publicrecords.copyright.gov/detailed-record/30414706",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30414706"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30445851"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30533452"
+    },
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/VAu001586295"
+    }
+   ],
    "source_url": "https://publicrecords.copyright.gov/detailed-record/30414706",
    "status": "stated",
    "supersedes": null,
@@ -29834,6 +31834,13 @@
    "say_ru": "TXu002116250 — US-копирайт на произведение, не патент.",
    "short_id": "asrp:fact/us-copyrights.not-a-patent",
    "source": "https://publicrecords.copyright.gov/detailed-record/30445851",
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://publicrecords.copyright.gov/detailed-record/30445851"
+    }
+   ],
    "source_url": "https://publicrecords.copyright.gov/detailed-record/30445851",
    "status": "stated",
    "supersedes": null,
@@ -35673,6 +37680,7 @@
    "say_ru": "the same in Russian",
    "short_id": "compact fact identifier",
    "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`",
+   "source_state": "outside addresses of the fact: state at the last check (live, changed, moved, not_checked, refused, gone_with_capture, gone). It says nothing about the status",
    "source_url": "link a reader can open, or the closed label",
    "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
    "supersedes": "predecessor reference (id@as_of or a retired id). The date alone cannot identify a revision or establish edit order.",
@@ -35685,7 +37693,7 @@
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
-  "note": "status `proven` is shown as 'documented': a document says so (path:line), not that the claim is true; hypotheses are weak links, never evidence; patents are applications; facts that only list a private repository are not exported.",
+  "note": "status `proven` is shown as 'documented': a document says so (path:line), not that the claim is true; suggested links (key `hypotheses`) are hints where to look, never evidence; patents are applications; facts that only list a private repository are not exported.",
   "provenance_coverage": {
    "archive": {
     "missing": 0,

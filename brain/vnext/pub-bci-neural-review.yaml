@@ -48,7 +48,7 @@ statements:
       source_id: s-83caa10a5d005a5bc97fcb3d1638011dcafa05bc0a06d2e7874616446384822d
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -90,7 +90,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -140,32 +140,32 @@ statements:
       source_id: s-ce5f48c961b4f519b22f309d722744dfe6d06d8ffbf3458d94af691ea769c59b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-a8534bb85392951af1676426a23bc9b3bb3317b2c00bc5bebf6bd1ad47270026
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-311fc5e4069ec921cd58c678cf9cfb0e0f6e1035f20f2e615d8a50a567b0ee14
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-6bebaaea2962dca5143507b8ef590406033be209531664bcf1c18d3268ca8a87
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-159a20a6f18543dd60f93e4a7779c4013f118ed88834c6c9833e95d776665025
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -208,7 +208,7 @@ statements:
       source_id: s-57af9eec80fb22426b91d6054dde6bc62ab0704a0cda4215927457e55a1525fa
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -216,4 +216,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 8b9f495b10650e723aa350ba933d4d8fa53a50bd317e0a15c25a3367881cc51b
+checksum: 197e2ec63a1845ce7022d81c21dee49777b326be6c953a0dc2e65d388aad07b4

@@ -5,29 +5,50 @@
 
     python3 tools/check_visibility.py              # V1–V5 on the public tree; exit 1 on errors when enforced
     python3 tools/check_visibility.py --selftest   # fixtures in tools/fixtures/visibility must behave
+    python3 tools/check_visibility.py --files F…   # V4 and V7 on files outside the tree (files attached to a release, ADR-0020 D5)
     python3 tools/check_visibility.py --build-deny # private/rules/deny-terms.yaml -> rules/deny.hmac (needs MEMORY_DENY_KEY)
 
 Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, ADR-0009 D7). Before that the
 check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
 exist). VIS_REQUIRE_KEY=1 turns a missing key into an error; no CI template sets it.
 """
-import hashlib, hmac, json, os, re, sys, unicodedata
+import functools, hashlib, hmac, json, os, re, subprocess, sys, unicodedata
 from pathlib import Path
 import yaml
 
+Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the same safe loader, in C where it is built in
 ROOT = Path(__file__).resolve().parent.parent
 CLASSES = ("public", "internal", "closed")
 
 # V4: leak patterns (text). Each: (name, regex). Allow-lists below.
+# One threshold for a number next to a currency sign or an ISO code: 4+ digits, thousand groups, or a k/m/bn scale. Smaller
+# numbers are fees and market sizes quoted from public sources (`USD 500`, `USD 21.61 million`); amount_public covers prices.
+_NUM = r"(?:(?:\d{1,3}(?:[, ]\d{3})+|\d{4,})(?:[.,]\d+)?(?:\s?(?:k|m|bn|bln|млн|тыс\.?))?|\d[\d.]*\s?(?:k|m|bn|bln|billion|млн|тыс\.?)(?!\w))"
 LEAKS = [
     ("bin-iin", re.compile(r"(?i)(\bBIN\b|\bIIN\b|БИН|ИИН|\bINN\b|ИНН)\W{0,6}\d{10,12}\b")),
     ("iban", re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{14,30}\b")),
     ("card", re.compile(r"\b(?:\d{4}[ -]){3}\d{4}\b")),
     ("phone", re.compile(r"(?<![\w/.])(\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d{3}[\s-]?\d{2}[\s-]?\d{2})")),
-    ("email", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
+    # phone forms without brackets: 8 + spaced groups, local dashed groups, dotted international
+    ("phone-spaced", re.compile(r"(?<![\w/.-])(?:8[ -]\d{3}[ -]\d{3}[ -]?\d{2}[ -]?\d{2}|8\d{10}|\d{3}-\d{3}-\d{2}-\d{2}|\+\d{1,3}\.\d{2,4}\.\d{3,4}\.\d{3,4})(?![\w-])")),
+    ("email", re.compile(r"[\w.+-]+(?:[@＠]|\s@\s)[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
+    # obfuscated address: bracketed at word and a dotted host, or plain at + dot words
+    ("email-obf", re.compile(r"(?i)[\w.+-]+(?:\s?[\[({]\s?at\s?[\])}]\s?[\w-]+(?:\.|\s?[\[({]\s?dot\s?[\])}]\s?)[\w-]+(?:(?:\.|\s?[\[({]\s?dot\s?[\])}]\s?)[\w-]+)*|\s+at\s+[\w-]+(?:\s+dot\s+[\w-]+)+)")),
+    ("messenger", re.compile(r"(?i)(?<![\w.-])(?:t\.me|telegram\.me|wa\.me|signal\.me|api\.whatsapp\.com)/[\w+@./?=&%#-]+|(?<![\w.-])(?:tg|viber)://[\w+@./?=&%#-]+")),
+    # a bare IIN: YYMMDD + century/sex digit 1-6 + 5 digits, not inside a longer token, number or DOI
+    ("iin-bare", re.compile(r"(?<![\w.:/#+-])\d{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])[1-6]\d{5}(?![\w-]|[.,]\d)")),
     ("contract-no", re.compile(r"\bASRP-CTR-[\w-]+|\bICA-\d+\b|(?i:договор\w*\s+№\s*\S+)")),
-    ("amount", re.compile(r"(?i)(?:[$€₸£¥]\s?\d[\d,.\s]*(?:k|m|млн|тыс)?\b|\b\d[\d,.\s]*\s?(?:k|m|млн|тыс\.?)?\s?(?:usd|eur|kzt|rub|руб\w*|тенге|₸|€|долл\w*)\b)")),
+    ("amount", re.compile(r"(?i)(?:[$€₸£¥₽]\s?\d[\d,.\s]*(?:k|m|млн|тыс)?\b|\b\d[\d,.\s]*\s?(?:k|m|млн|тыс\.?)?\s?(?:usd|eur|kzt|rub|руб\w*|тенге|₸|€|долл\w*)\b)")),
+    # a currency sign after the number, and an ISO code before a number of 4+ digits or with a k/m scale (smaller
+    # code-first numbers are fees and market sizes quoted from public sources)
+    ("amount-after-sign", re.compile(r"(?i)(?<![\w.])" + _NUM + r"\s?[₸€$£¥₽]")),
+    ("amount-code-first", re.compile(r"(?i)\b(?:USD|EUR|KZT|RUB|GBP|CHF|AED|CNY|UAH|BYN)\s?" + _NUM)),
 ]
+# The edge journal is append-only and pinned (P8): a leaked line stays in history. Its `note` is a short locator remark,
+# so one stricter rule applies there: no at-sign, no currency amount in any scale or word, no 9+ digit run, no spaced "at host.tld".
+_CUR = r"(?:usd|eur|gbp|chf|aed|kzt|rub|uah|cny|jpy|pln|dollars?|euros?|pounds?|francs?|dirhams?|руб\w*|тенге|долл\w*|[$€₸£¥₽])"
+JOURNAL_NOTE = re.compile(r"(?i)[@＠]|\b\d[\d ,.]*\s?(?:k|m|bn|million|thousand|тыс\.?|млн)?\s?" + _CUR + r"(?!\w)|(?<!\w)" + _CUR
+                          + r"\s?\d|\s[\[({<]?(?:at|собака)[\])}>]?\s+[\w-]+\.[a-z]{2,}\b|\b\d{9,}\b")
 EMAIL_OK = re.compile(r"^(info@asrp\.tech|noreply@[\w.]+|[\w.+-]+@users\.noreply\.github\.com)$", re.I)
 PHONE_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
 VIS_OK = re.compile(r"<!--\s*vis:ok\s+([\w.\-:]+)\s*-->")
@@ -40,12 +61,12 @@ from closed_sources import MASK as CLOSED_MASK, Closed  # noqa: E402
 
 
 def ld(p):
-    return yaml.safe_load(p.read_text()) if p.exists() else None
+    return yaml.load(p.read_text(), Loader) if p.exists() else None
 
 
 def front(t):
     m = re.match(r"---\n(.*?)\n---\n", t, re.S)
-    return (yaml.safe_load(m.group(1)) or {}) if m else {}
+    return (yaml.load(m.group(1), Loader) or {}) if m else {}
 
 
 def norm(s):
@@ -75,13 +96,15 @@ def walk_strings(o):
     elif o is not None and not isinstance(o, bool):
         yield str(o)
 
-# vnext public sidecars (ADR-0014): free text of verdicts, theses and the edge journal is public text too.
+# vnext public sidecars (ADR-0014): free text of verdicts, theses, the edge journal and the generated copy brain/vnext is public text too.
+COPY_DIR = "brain/vnext"
 SIDECAR_GLOBS = ("brain/vnext-support/*.yaml", "brain/vnext-theses/*.yaml", "brain/vnext-edge-events*.jsonl")
 SIDECAR_DIRS = ("brain/vnext-support", "brain/vnext-theses")
 _FACT_ID = r"[a-z0-9][a-z0-9._-]{0,200}"
 # An id/enum key is skipped only when its value has the key's shape; anything else is scanned like free text.
 SIDECAR_SHAPES = {
     "revision": re.compile(r"[0-9a-f]{64}"),
+    "checksum": re.compile(r"[0-9a-f]{64}"),
     "source_id": re.compile(r"s-[0-9a-f]{64}"),
     "id": re.compile(_FACT_ID + r"(#t\d{1,4})?"),
     "statement": re.compile(_FACT_ID),
@@ -96,22 +119,64 @@ SIDECAR_SHAPES = {
 }
 
 
+def shape_walk(o, key=None):
+    """(key, text) of every scalar, key names included; a pure identifier/enum of the key's shape (SIDECAR_SHAPES) is skipped."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield "(key name)", str(k)
+            yield from shape_walk(v, str(k))
+    elif isinstance(o, list):
+        for v in o:
+            yield from shape_walk(v, key)
+    elif o is not None and not isinstance(o, bool):
+        sv = str(o)
+        rx = SIDECAR_SHAPES.get(key)
+        # a value of the key's shape is skipped only when it is no leak either (an id can carry money or a contact)
+        if not (rx and rx.fullmatch(sv) and not leaks_in(sv)):
+            yield key, sv
+
+
+def copy_strings(root):
+    """The generated copy brain/vnext/*.yaml (ADR-0014): yield (where, key, text, amount_ok, closed_check).
+    Same value-shape rules as the sidecars. A statement with extensions.amount_public: true may carry amounts, as in brain/facts.
+    The closed-source-tree check applies to the locators in `sources` only (as for brain/facts, claim text may name `private/` in prose).
+    Problems are yielded as (where, None, message, False, False)."""
+    root = Path(root)
+    base = root / COPY_DIR
+    if not base.is_dir():
+        return
+    for f in sorted(base.rglob("*")):
+        if f.is_file() and not (f.parent == base and f.suffix == ".yaml"):
+            yield str(f.relative_to(root)), None, "not a depth-1 *.yaml file (cannot be scanned)", False, False
+    for f in sorted(base.glob("*.yaml")):
+        rel = str(f.relative_to(root))
+        try:
+            d = yaml.load(f.read_text(), Loader)
+        except (ValueError, yaml.YAMLError, UnicodeDecodeError):
+            yield rel, None, "unparseable sidecar (cannot be scanned)", False, False
+            continue
+        if not isinstance(d, dict):
+            yield rel, None, "not a mapping (scanned as text)", False, False
+            d = {"value": d}
+        recs = [("header", {k: v for k, v in d.items() if k not in ("statements", "sources")}, False, False),
+                ("sources", d.get("sources"), False, True)]
+        sts = d.get("statements") or []
+        for n, st in enumerate(sts if isinstance(sts, list) else [sts], 1):
+            ok = isinstance(st, dict) and isinstance(st.get("extensions"), dict) and st["extensions"].get("amount_public") is True
+            recs.append((f"statement {n}", st, ok, False))
+        for n, r, amount_ok, closed in recs:
+            if not isinstance(r, dict):
+                if r is not None:
+                    yield f"{rel}:{n}", None, "not a mapping (scanned as text)", False, False
+                continue
+            for k, sv in shape_walk(r):
+                yield f"{rel}:{n}", k, sv, amount_ok, closed
+
+
 def sidecar_strings(root):
     """Yield (where, key, text) for the text of the sidecar files, including key names and non-string scalars.
     A skipped value is a pure identifier/enum of the right shape. Problems are yielded as (where, None, message)."""
-    def walk(o, key=None):
-        if isinstance(o, dict):
-            for k, v in o.items():
-                yield "(key name)", str(k)
-                yield from walk(v, str(k))
-        elif isinstance(o, list):
-            for v in o:
-                yield from walk(v, key)
-        elif o is not None and not isinstance(o, bool):
-            sv = str(o)
-            rx = SIDECAR_SHAPES.get(key)
-            if not (rx and rx.fullmatch(sv)):
-                yield key, sv
+    walk = shape_walk
     root = Path(root)
     for d in SIDECAR_DIRS:
         base = root / d
@@ -133,7 +198,7 @@ def sidecar_strings(root):
                         except ValueError:
                             yield f"{rel}:{n}", None, "unparseable sidecar line (cannot be scanned)"
                 else:
-                    d = yaml.safe_load(f.read_text()) or {}
+                    d = yaml.load(f.read_text(), Loader) or {}
                     if not isinstance(d, dict):
                         d = {"value": d}
                     recs = [("header", {k: v for k, v in d.items() if k not in ("rows", "theses")})]
@@ -150,11 +215,182 @@ def sidecar_strings(root):
                     yield f"{rel}:{n}", k, sv
 
 
+# Every other file under brain/ (ADR-0020 D5): scanned whole, key names included. Listed here are only the files that have their
+# own reader above or in check(), so a new data file (source-archive.yaml, changes/, eval/, hypotheses.yaml, evidence.yaml,
+# evidence-events.jsonl, ...) is covered from the day it is added.
+OWN_READER = re.compile(r"brain/(facts/[^/]+\.yaml|links/(strong|weak)\.yaml|usage/log\.jsonl|vnext/.+|vnext-support/.+|vnext-theses/.+"
+                        r"|vnext-edge-events[^/]*\.jsonl|entities\.yaml|conflicts\.yaml)")
+CLOSED_SRC = re.compile(r"(^|[\s'\"(\[=`,;:/.])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
+LINE_SUFFIXES = (".md", ".txt", ".tsv", ".csv")
+
+
+def _all_strings(o):
+    """Every scalar and every key name; numbers and dates as text."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield str(k)
+            yield from _all_strings(v)
+    elif isinstance(o, (list, tuple)):
+        for v in o:
+            yield from _all_strings(v)
+    elif o is not None and not isinstance(o, bool):
+        yield str(o)
+
+
+def _node_strings(text):
+    """Every scalar of a YAML text as written, unescaped: also under a key that a later duplicate or an override replaces."""
+    seen, todo = set(), list(yaml.compose_all(text, Loader=Loader))
+    while todo:
+        n = todo.pop()
+        if n is None or id(n) in seen:
+            continue
+        seen.add(id(n))
+        if isinstance(n, yaml.ScalarNode):
+            yield n.value
+        else:
+            todo += [y for x in n.value for y in (x if isinstance(x, tuple) else (x,))]
+
+
+def file_strings(path, name):
+    """Yield (where, text) for a data file; (where, None) when it cannot be scanned, which is an error for the caller.
+    Structured files are read twice: parsed (escapes, folded lines) and as raw lines (comments, duplicate or overridden keys)."""
+    path = Path(path)
+    try:
+        text = path.read_text(encoding="utf-8")
+        lines = [(f"{name}:{n}", line) for n, line in enumerate(text.splitlines(), 1)]
+        if path.suffix in (".yaml", ".yml"):
+            parsed = [(name, s) for x in yaml.load_all(text, Loader) for s in _all_strings(x)]
+            parsed += [(name, s) for s in _node_strings(text)]
+        elif path.suffix == ".json":
+            parsed = [(name, s) for s in _all_strings(json.loads(text, object_pairs_hook=list))]
+        elif path.suffix == ".jsonl":
+            parsed = [(w, s) for w, line in lines if line.strip() for s in _all_strings(json.loads(line, object_pairs_hook=list))]
+        elif path.suffix in LINE_SUFFIXES or path.name == "SHA256SUMS":
+            parsed = []
+        else:
+            lines, parsed = [], [(name, None)]
+    except Exception:  # any parser failure; its message may quote the text, so it is not shown
+        lines, parsed = [], [(name, None)]
+    yield from lines
+    yield from parsed
+
+
+def data_strings(root):
+    base = Path(root) / "brain"
+    for f in sorted(base.rglob("*")) if base.is_dir() else []:
+        rel = f.relative_to(root).as_posix()
+        name = "/".join(mask(x) if leaks_in(x) else x for x in rel.split("/"))
+        if f.is_symlink():  # git publishes the target path
+            yield name, None
+        elif f.is_file() and not OWN_READER.fullmatch(rel) and not (f.name == ".gitkeep" and not f.stat().st_size):
+            yield name, rel
+            yield from file_strings(f, name)
+
+
+SCALE = re.compile(r"(?i)[\s-]{0,2}(?:thousand|million|billion|trillion|mln|bln|bn|[kmb]|тыс\w*|млн|млрд|трлн|миллион\w*|миллиард\w*|триллион\w*)\b")
+
+
+def _amounts(text):
+    """Amounts of a text with their scale, so that the same number in millions and in billions is two amounts."""
+    out = set()
+    for m in (m for name, rx in LEAKS if name.startswith("amount") for m in rx.finditer(text)):
+        scale = SCALE.match(text, m.end()) or SCALE.match(text, m.start() + len(m.group(0).rstrip()))
+        out.add(" ".join(text[m.start():scale.end() if scale else m.end()].lower().replace("-", " ").split()).strip(" .,"))
+    return out
+
+
+def _facts_at(root, commit):
+    """Facts of an earlier commit of this branch, or None. A shallow clone (CI) asks origin for that one commit and cannot see the ancestry."""
+    git = lambda *a: subprocess.run(["git", *a], cwd=root, capture_output=True, text=True)
+    if not re.fullmatch(r"[0-9a-f]{40}", str(commit)):
+        return None
+    shallow = git("rev-parse", "--is-shallow-repository").stdout.strip() == "true"
+    if git("cat-file", "-e", commit + "^{commit}").returncode:
+        if not shallow or git("fetch", "-q", "--depth", "1", "origin", commit).returncode:
+            return None
+    if not shallow and git("merge-base", "--is-ancestor", commit, "HEAD").returncode:
+        return None
+    out = []
+    for name in git("ls-tree", "--name-only", commit, "brain/facts/").stdout.split("\n"):
+        if name.endswith(".yaml"):
+            out += (yaml.load(git("show", f"{commit}:{name}").stdout, Loader) or {}).get("facts") or []
+    return out
+
+
+class Amounts:
+    """Amounts already published with a fact that has amount_public: `ids` {fact id: amounts}. A list of changes, the pages made from it
+    and release files may repeat them. The list itself allows nothing: an amount that
+    is not in the fact now has to stand in it at the commit `from` or `to` of the list (a later release may have changed it again)."""
+
+    def __init__(self, root):
+        self.root, self.ids, self.errors = Path(root), {}, []
+        for f in sorted((self.root / "brain/facts").glob("*.yaml")):
+            self.add((ld(f) or {}).get("facts") or [])
+        now = set(self.ids)
+        for f in sorted((self.root / "brain/changes").glob("*.yaml")):
+            try:
+                doc = ld(f)
+                entries = [(e.get("id"), set().union(*map(_amounts, _all_strings(e)))) for e in doc["entries"]]
+            except Exception:  # not a list of changes: nothing is allowed, and file_strings reports what cannot be read
+                continue
+            for end in ("from", "to"):
+                if any(i in now and found - self.ids[i] for i, found in entries):
+                    old = _facts_at(self.root, doc.get(end))
+                    if old is None:
+                        self.errors.append(f"V4 {f.relative_to(self.root).as_posix()}: commit `{end}` is not in the history of this clone, its amounts cannot be checked")
+                    self.add([x for x in old or [] if x.get("id") in now])
+            for i, found in entries:
+                self.errors += [f"V4 {f.relative_to(self.root).as_posix()}: amount {mask(a)} is not published with the fact of this entry"
+                                for a in sorted(found - self.ids.get(i, set()))]
+        self.all = set().union(*self.ids.values())
+        self.all |= {SCALE.sub("", a).strip() for a in self.all if SCALE.search(a)}  # a wrapped line may end before the scale
+
+    def add(self, facts):
+        for x in facts:
+            if x.get("amount_public") is True:
+                self.ids.setdefault(x.get("id"), set()).update(_amounts(" ".join(walk_strings({k: v for k, v in x.items() if k not in ("source", "also")}))))
+
+
+def scan_strings(pairs, closed, amounts=frozenset()):  # amounts: Amounts.all
+    """V4 and V7 errors of (where, text) pairs. `amounts`: published ones, allowed in lists of changes and release files."""
+    err = []
+    for where, s in pairs:
+        if s is None:
+            err.append(f"V4 {where}: cannot be scanned (unknown type or unparseable)")
+            continue
+        if CLOSED_SRC.search(s):
+            err.append(f"V4 {where}: cites a closed source tree")
+        may = not where.startswith("brain/") or where.startswith("brain/changes/")
+        err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s, may and _amounts(s) <= amounts)]
+        if closed.configured:
+            err += [f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in closed.refs(s)]
+    return list(dict.fromkeys(err))
+
+
+def check_files(paths, root=ROOT):
+    """V4 and V7 on files that are not in the tree: the files attached to a release (ADR-0020 D5, D8)."""
+    closed = Closed(root)
+    err = [] if closed.configured else ["V7 rules/public-sources.yaml missing: closed references cannot be checked"]
+    amounts = Amounts(root)
+    err += amounts.errors
+    for p in paths:
+        if not Path(p).is_file():
+            err.append(f"V4 {Path(p).name}: no such file")
+            continue
+        err += scan_strings(file_strings(p, Path(p).name), closed, amounts.all)
+    return err
+
+
 def mask(s):
     return f"{s[:2]}…({len(s)} chars)"
 
 
 def leaks_in(text, allowed_amount=False):
+    return [(name, s) for name, s in _leaks(text) if not (allowed_amount and name.startswith("amount"))]
+
+
+@functools.lru_cache(maxsize=1 << 18)  # the same lines stand in several generated files, and tests check many copies of the tree
+def _leaks(text):
     out = []
     for name, rx in LEAKS:
         for m in rx.finditer(text):
@@ -165,10 +401,8 @@ def leaks_in(text, allowed_amount=False):
                 continue
             if name == "card" and re.fullmatch(r"000\d-\d{4}-\d{4}-\d{3}[\dX]", s):  # ORCID iD (0000-000x-…), not a card
                 continue
-            if name == "amount" and allowed_amount:
-                continue
             out.append((name, s))
-    return out
+    return tuple(out)
 
 
 class Tree:
@@ -271,19 +505,28 @@ def check(root, deny=None, key=None):
             extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html")
                             and x.name not in ("deny.hmac",))
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
+    amounts = Amounts(t.root)
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
+        name = rel(p)
+        entry = None  # views/corrections.md: the fact id of the entry a line belongs to
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
             ok = VIS_OK.search(line)
             # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
-            export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
-            texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
-    CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
-    for where, k, sv in sidecar_strings(t.root):
+            export = name.startswith(("docs/data/", "docs/graph/", "docs/facts/"))
+            if name in ("views/corrections.md", "views/ru/corrections.md"):
+                if line.startswith("#"):
+                    entry = (re.match(r"### `([^`]+)` ", line) or [None, None])[1]
+                export = _amounts(line) <= amounts.ids.get(entry, set())
+            texts.append((f"{name}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
+    scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
+    for where, k, sv, amount_ok, closed in scanned:
         if k is None:
             err.append(f"V4 {where}: {sv}")
             continue
-        texts.append((f"{where}:{k}", sv, False))
-        if CLOSED_SRC.search(sv):
+        texts.append((f"{where}:{k}", sv, amount_ok))
+        if k == "note" and where.startswith("brain/vnext-edge-events") and JOURNAL_NOTE.search(sv):
+            err.append(f"V4 {where}:{k}: journal note: {mask(JOURNAL_NOTE.search(sv).group(0))} (strict rule for the append-only journal)")
+        if closed and CLOSED_SRC.search(sv):
             err.append(f"V4 {where}:{k}: cites a closed source tree")
     for name in ("strong", "weak"):
         for n, l in enumerate(ld(t.root / "brain/links" / f"{name}.yaml") or [], 1):
@@ -309,11 +552,14 @@ def check(root, deny=None, key=None):
         recs += [(f"entities:{i}", e) for i, e in t.ents.items() if e.get("visibility", "public") == "public"]
         for name in ("strong", "weak"):
             recs += [(f"brain/links/{name}:{l.get('from')}->{l.get('to')}", l) for l in ld(t.root / "brain/links" / f"{name}.yaml") or []]
-        recs += [(f"{w}:{k}", sv) for w, k, sv in sidecar_strings(t.root) if k is not None]
+        recs += [(f"{w}:{k}", sv) for w, k, sv, _, _ in scanned if k is not None]
         for where, rec in recs:
             for s in (walk_strings(rec) if isinstance(rec, dict) else [rec]):
                 for r in cl.refs(s):
                     err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
+    data = list(data_strings(t.root))
+    err += amounts.errors + scan_strings(data, cl, amounts.all)
+    texts += [(w, sv, False) for w, sv in data if sv is not None]  # V5 below
     # V5 deny-list (HMAC of closed names/terms)
     if key and not deny:
         err.append("V5 rules/deny.hmac is missing or empty: build it with --build-deny (needs private/)")
@@ -386,6 +632,12 @@ def main(a):
         if not key:
             print("MEMORY_DENY_KEY not set"); return 1
         return build_deny(key)
+    if a[:1] == ["--files"]:
+        err = check_files(a[1:]) if a[1:] else ["V4 --files needs at least one path"]
+        print(f"visibility of {len(a) - 1} file(s): {len(err)} errors")
+        for e in err[:60]:
+            print("  ERROR", e)
+        return 1 if err else 0
     cfg = ld(ROOT / "rules/visibility.yaml") or {}
     if os.environ.get("VIS_REQUIRE_KEY") == "1" and not key:
         print("visibility: MEMORY_DENY_KEY is required here (VIS_REQUIRE_KEY=1)"); return 1

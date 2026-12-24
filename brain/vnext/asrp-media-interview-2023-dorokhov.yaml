@@ -53,15 +53,15 @@ statements:
     source:
       source_id: s-c00f0aa4105419bff1af2f14f11a7ff614a1dd42c4a1cd6f5aa34061a7b3be9a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-a1df7af29641df22d9d7d048923a74c7f18011c13291b682aa7641e7d2f5e1b8
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -109,8 +109,8 @@ statements:
     source:
       source_id: s-ce7716e08aae6f9f08994ad96a4558479daf83625aeb8e62bed9cf437a8b358b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -162,8 +162,8 @@ statements:
     source:
       source_id: s-5d98b95c3809292db613e74925a29d86b5cd55f02c2adfc3a1274a1da020cbf3
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -215,8 +215,8 @@ statements:
     source:
       source_id: s-a96931cc2d32a8c680c45c627c723e450b143e546731bd3017a08c308161a547
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -266,8 +266,8 @@ statements:
     source:
       source_id: s-04c87a6b0770330f30dd98018322580f4b4da981f4342944bd522458895b9951
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -332,4 +332,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 7ac9c7cc2d6c6d8eb9cab0b9236520c9aea25a5c5dfb7bcb36438b524de3baa6
+checksum: 7211eb237ab64be6b47b35adeb1230a4dc6b141c30bd5ff48fbbb39d51f60b9d

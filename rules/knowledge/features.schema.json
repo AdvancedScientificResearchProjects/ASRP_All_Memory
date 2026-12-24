@@ -1,0 +1,26 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "asrp-knowledge/1.5/features",
+ "title": "ASRP knowledge — features.yaml (features of the study's own series, ADR-0019 D2; K34)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "standard",
+  "corner",
+  "features"
+ ],
+ "properties": {
+  "standard": {
+   "enum": [
+    "asrp-knowledge/1.5"
+   ]
+  },
+  "corner": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]*$"
+  },
+  "features": {
+   "type": "object"
+  }
+ }
+}

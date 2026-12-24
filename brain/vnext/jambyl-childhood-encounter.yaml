@@ -194,8 +194,8 @@ statements:
     source:
       source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -284,8 +284,8 @@ statements:
     source:
       source_id: s-2d3f09f94d021b96e0c5d3402642f0161d7c3da6054c6717e14dc3f22864b179
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -344,4 +344,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: 'rechecked 2026-12-21 (round 4): the last sentences of line 45 at 8c9d2df say the author tried to find the most
       rational earthly origin and promises the result in the next part; wording unchanged.'
-checksum: 1f95306eb3dab7696f5ef59a61ac853c62aa2efce352ad1fbdc49166387de980
+checksum: 0cf510529fba7c09f2911c3671d5aeb9db0387e66a204823b9efdc3ea60b518a

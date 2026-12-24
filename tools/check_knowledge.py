@@ -53,6 +53,9 @@ Checks (rule ids are quoted in every message):
                       partly check is never proven
   K26–K33 grounds     marks, pins and origin (ADR-0018): `python3 tools/grounds.py check <corner-repo>`; here only the form
                       of knowledge/grounds.yaml (K1)
+  K34 features        knowledge/features.yaml (1.5): closed lists, a source for each value, a unit for `sample`; claims are
+                      findings of the corner
+  K35 prediction      `prediction` on a premise (1.5): all three outcome rules; before_data has an outside registration
   --- K3 also resolves `speaker` (a source id); K15 is a warning in a content hub (ADR-0008 amendment A7) ---
 YAML: only `true`/`false` are booleans (YAML 1.2 style); `yes`/`no` stay strings.
 """
@@ -70,7 +73,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = {n: json.loads((ROOT / "rules" / "knowledge" / f"{n}.schema.json").read_text(encoding="utf-8"))
-           for n in ("sources", "findings", "argument", "run", "claims", "documents", "manifest", "grounds")}
+           for n in ("sources", "findings", "argument", "run", "claims", "documents", "manifest", "grounds", "features")}
 SIGNERS = {"kapustin", "banchenko"}
 KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
@@ -537,6 +540,26 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
             err("K23", f"source {sid}: asrp_ref {s_['asrp_ref']} not found")
     if (kdir / "grounds.yaml").exists():   # ADR-0018: form only; K26–K33 are tools/grounds.py check
         validate(load(kdir / "grounds.yaml") or {}, "grounds", "grounds.yaml")
+    fp = kdir / "features.yaml"   # ADR-0019 D2: features of the study's own series; memory rates them
+    if fp.exists():
+        import strength
+        feats = load(fp) or {}
+        validate(feats, "features", "features.yaml")
+        if feats.get("corner") not in (None, corner):
+            err("K2", f"features.yaml corner {feats.get('corner')!r} differs from {corner!r}")
+        for m in strength.feature_errors(feats.get("features")):
+            err("K34", f"features.yaml {m}")
+        for key, row in (feats.get("features") if isinstance(feats.get("features"), dict) else {}).items():
+            for c in (row.get("claims") if isinstance(row, dict) and isinstance(row.get("claims"), list) else []):
+                if c not in findings:
+                    err("K34", f"features.yaml {key}: claim {c} is not a finding of this corner")
+    for p in (docs.get("argument") or {}).get("premises") or []:
+        if isinstance(p, dict) and "prediction" in p:
+            import hypotheses
+            if (docs["argument"].get("standard") or "") != "asrp-knowledge/1.5":
+                err("K35", f"premise {p.get('id')}: prediction needs standard: asrp-knowledge/1.5")
+            for m in hypotheses.prediction_errors(p["prediction"] if isinstance(p["prediction"], dict) else {}):
+                err("K35", f"premise {p.get('id')}: {m}")
     mp = kdir / "manifest.yaml"   # ADR-0008 amendment A8: summary of the corner, never a second truth
     if mp.exists():
         man = load(mp) or {}

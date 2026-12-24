@@ -93,15 +93,16 @@ About half of the lecture is a Wikipedia-linked tour of the camera obscura in hi
 
 ### `art-of-dreaming-first-gates-2020.assembly-point-substances`
 
-Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.
+Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns.
 
 - **Status:** stated · **as of** 2020-11-07 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L107
-- **Say (EN):** Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях.
+- **Say (EN):** Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В лекции психоактивные вещества связываются со смещением «точки сборки». Это утверждения лекции без ссылок на источники, а не медицинская рекомендация. Эти фрагменты нельзя использовать в кампаниях.
+- **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-substances@2020-11-07`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-thesis"></a>

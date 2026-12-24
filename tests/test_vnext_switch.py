@@ -1,5 +1,8 @@
 """Sidecar -> edge journal converter (tools/vnext_switch.py). Isolated temp git repo; the memory files are not opened."""
+import contextlib
 import datetime
+import io
+import json
 import subprocess
 import sys
 import tempfile
@@ -438,9 +441,190 @@ class RoundTrip(Base):
     def test_write_refused_inside_brain_and_switch(self):
         self.assertTrue(sw.inside_brain(self.root, self.root / "brain" / "x.jsonl"))
         self.assertFalse(sw.inside_brain(self.root, self.root / "out.jsonl"))
-        self.assertEqual(sw.main(["--root", str(self.root), "--switch"]), 2)
-        self.assertEqual(sw.main(["--root", str(self.root), "--link-sha", SHA, "--write",
-                                  str(self.root / "brain/vnext-edge-events.jsonl")]), 2)
+        self.assertEqual(sw.main(["--root", str(self.root), "--link-sha", SHA, "--recorded", REC, "--write",
+                                  str(self.root / "brain/other.jsonl")]), 2)
+
+
+class WriteJournal(Base):
+    def _repo(self):
+        put(self.root, "e", [stmt()], [row()])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        return sha
+
+    def test_write_without_path_creates_the_journal_once(self):
+        sha = self._repo()
+        a = ["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", sha]
+        self.assertEqual(sw.main(a), 0)
+        j = self.root / ve.JOURNAL
+        self.assertEqual(len(j.read_text().splitlines()), 1)
+        before = j.read_bytes()
+        self.assertEqual(sw.main(a), 2)  # append-only: never rewritten
+        self.assertEqual(j.read_bytes(), before)
+
+
+class ImportSidecar(Base):
+    def _repo(self, flag="vnext", late_rows=None, journal=True):
+        put(self.root, "e", [stmt(also=(SB,))], [row()])
+        (self.root / "brain/vnext/e.yaml").write_text(yaml.safe_dump({"metadata": {"entity": "e"}, "statements": [stmt(also=(SB,))]}))
+        (self.root / "rules").mkdir()
+        (self.root / "rules/vnext-switch.yaml").write_text(f"canonical: {flag}\n")
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        c = self.conv()
+        if journal:
+            (self.root / ve.JOURNAL).write_text("".join(json.dumps(e) + "\n" for e in c["events"]))
+        git(self.root, "rm", "-rq", "brain/vnext-support")
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "switch")
+        late = self.root.parent / (self.root.name + "-late")
+        late.mkdir(exist_ok=True)
+        f = late / "e.yaml"
+        f.write_text(sw.dump_sidecar("e", late_rows or [row(slot="also", pos=0, sid=SB, support="partial")]), encoding="utf-8")
+        (self.root / "brain/vnext-support").mkdir()
+        (self.root / "brain/vnext-support/e.yaml").write_bytes(f.read_bytes())
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "late sidecar")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "rm", "-rq", "brain/vnext-support")
+        git(self.root, "commit", "-q", "-m", "drop")
+        return f, sha
+
+    def run_import(self, f, sha, rebuilt):
+        old = sw.__dict__.get("vc")
+        import vnext_corpus as vc
+        orig = vc.write
+        vc.write = lambda root: rebuilt.append(root) or []
+        try:
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                rc = sw.main(["--root", str(self.root), "--import-sidecar", str(f), "--link-sha", sha, "--recorded", REC])
+        finally:
+            vc.write = orig
+        return rc, out.getvalue()
+
+    def test_appends_events_and_rebuilds_copy(self):
+        f, sha = self._repo()
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, len(rebuilt)), (0, 1), out)
+        after = j.read_bytes()
+        self.assertTrue(after.startswith(before))
+        new = [json.loads(x) for x in after[len(before):].decode().splitlines()]
+        self.assertEqual(len(new), 1)
+        e = new[0]
+        self.assertEqual((e["slot"], e["position"], e["support"], e["recorded"]), ("also", 0, "partial", REC))
+        self.assertEqual(e["source"], "brain/vnext-support/e.yaml:4")
+        self.assertTrue(e["link"].endswith(f"/blob/{sha}/brain/vnext-support/e.yaml#L4"))
+        rows, errs = ve.parse(after)
+        self.assertEqual(errs + ve.validate(rows, TODAY), [])
+
+    def test_same_date_different_row_on_a_judged_edge_is_refused(self):
+        f, sha = self._repo(late_rows=[row(support="partial")])   # same edge and date as the imported row, other verdict
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
+        self.assertIn("edge already judged", out)
+        self.assertIn("tools/vnext_judge.py", out)
+
+    def _judge(self, **kw):
+        """A later verdict appended to the journal (what vnext_judge does) on the first event's edge."""
+        j = self.root / ve.JOURNAL
+        e = json.loads(j.read_text().splitlines()[0])
+        e.update(id=e["id"] + ".judge", date="2026-12-10", recorded=REC, **kw)
+        j.write_text(j.read_text() + json.dumps(e) + "\n")
+
+    def test_duplicate_only_import_writes_nothing_and_keeps_a_later_verdict(self):
+        f, sha = self._repo(late_rows=[row()])   # the same row the switch already imported
+        self._judge(support="partial")
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual((rc, j.read_bytes()), (0, before), out)
+        self.assertIn("duplicate skipped 1", out)
+        self.assertIn("new 0", out)
+        rows, errs = ve.parse(j.read_bytes())
+        state, _ = ve.replay([e for _, e in rows], ve.load_index(self.root), ve.load_aliases(self.root))
+        self.assertEqual({v["support"] for v in state.values()}, {"partial"})
+
+    def test_mixed_import_skips_duplicates_and_appends_new(self):
+        f, sha = self._repo(late_rows=[row(), row(slot="also", pos=0, sid=SB, support="partial")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 0, out)
+        self.assertIn("new 1", out)
+        self.assertIn("duplicate skipped 1", out)
+        self.assertEqual(len((self.root / ve.JOURNAL).read_text().splitlines()), 2)
+
+    def test_per_thesis_verdicts_then_an_older_whole_edge_import_is_refused(self):
+        f, sha = self._repo(late_rows=[row(support="not_supported", judged_at="2026-11-01"), row(slot="also", pos=0, sid=SB, support="partial")])
+        self._judge(support="partial", thesis="e.one#t1", thesis_sha="a" * 64)
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
+        self.assertIn("conflict 1", out)
+        self.assertIn("new 1", out)
+        self.assertIn("edge already judged", out)
+
+    def test_new_edge_import_works(self):
+        f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB, support="partial")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 0, out)
+        self.assertIn("new 1", out)
+        self.assertIn("conflict 0", out)
+
+    def test_refused_on_a_shallow_repository(self):
+        f, sha = self._repo()
+        orig = sw.shallow
+        sw.shallow = lambda root: True
+        try:
+            j = self.root / ve.JOURNAL
+            before = j.read_bytes()
+            rc, out = self.run_import(f, sha, [])
+            self.assertEqual((rc, j.read_bytes()), (1, before), out)
+            self.assertIn("shallow", out)
+            with contextlib.redirect_stdout(io.StringIO()) as o2:
+                rc2 = sw.main(["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", sha])
+            self.assertEqual(rc2, 2)
+            self.assertIn("shallow", o2.getvalue())
+        finally:
+            sw.shallow = orig
+
+    def test_refused_failures_write_nothing(self):
+        f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB), row(rev="r-nowhere")])
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
+        self.assertIn("row failed", out)
+
+    def test_refused_when_file_differs_from_the_pinned_commit(self):
+        f, sha = self._repo()
+        f.write_text(f.read_text() + "# edited\n")
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt), (1, []), out)
+        self.assertIn("must equal brain/vnext-support/e.yaml", out)
+
+    def test_refused_before_the_switch(self):
+        f, sha = self._repo(flag="v2")
+        before = (self.root / ve.JOURNAL).read_bytes()
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual((rc, (self.root / ve.JOURNAL).read_bytes()), (1, before), out)
+        self.assertIn("canonical: v2", out)
+
+    def test_refused_invalid_sidecar(self):
+        f, sha = self._repo(late_rows=[row(support="bogus")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 1, out)
+        self.assertIn("ERROR", out)
 
 
 if __name__ == "__main__":

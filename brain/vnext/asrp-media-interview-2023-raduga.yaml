@@ -49,8 +49,8 @@ statements:
     source:
       source_id: s-025ecbb62fc58654f55ae79d29797b4e49324487d6c07d63960e2d9c9563ee5f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -147,8 +147,8 @@ statements:
     source:
       source_id: s-0be551b360fa5c260533cf7c2f890252293f1a52fcecbc6503b3f88775043cb0
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -258,4 +258,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 4fc6d1e6fe87d36d14fcd9c29283f9d8423cb5b6215e2acccf1f1f26fea31d3a
+checksum: cfd64e2a7dc9ae66248d2bfe51aaf29a0db0a3b313a2b3ad477a94bfe723554f

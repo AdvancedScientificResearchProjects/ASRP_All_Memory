@@ -752,7 +752,7 @@ statements:
       narrowing): caption quoted in full ("second level of the institute"); "seed crystals" removed because the lecture says
       only "formed the basis"; lecture date is the hub date. Review fixes (PR #89): EN and RU both say "school hub".'
 - id: artifacts.assembly-point-fixed-by-artifacts
-  revision: f23728e5ce31e2c42a7b869636181a3d0b6fdcb1836618b2023f356b6432f8c2
+  revision: 3361b487e931a32c0bac5cbad0fce58d1e30947735a777ba44c35775f7fb1b04
   order:
   - id
   - claim
@@ -773,15 +773,15 @@ statements:
     status: proven
     external: caveat
     say_en: The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher
-      position; the passage says nothing of attention or of a remedy.
+      position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.
     say_ru: В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более
-      высоком положении; о внимании и о лекарстве в отрывке не говорится.
+      высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
   qualifiers:
     as_of: '2020-10-21'
     checked: '2026-12-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: artifacts.assembly-point-fixed-by-artifacts@2026-11-21
+    supersedes: artifacts.assembly-point-fixed-by-artifacts@2020-10-21
   measurement: {}
   evidence:
     source:
@@ -796,9 +796,10 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-    note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85 New version 2026-12-21 (round 4
-      narrowing): say_en/say_ru keep the lecture wording "assembly point"; the reading through attention and the remedy contrast
-      are not in the cited passage.'
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): the limit "not medical advice" is stated.
+      pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85 New version 2026-12-21 (round 4 narrowing):
+      say_en/say_ru keep the lecture wording "assembly point"; the reading through attention and the remedy contrast are not
+      in the cited passage.'
 - id: artifacts.tarot-as-tuning-glyphs
   revision: 5dadabe4c05b27dba5244d1761eb240d3e8aaf5f0bd6996186c1b7d643fe1c04
   order:
@@ -1158,14 +1159,14 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1264,4 +1265,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 917f86705cf6fa7ec8ace4ef92d1418aa422ea326edbb321f64a1d6f3748d8d7
+checksum: 21874968f37208b3d125215d7d8d149bb99de5ec98dd888499312e198ea48628

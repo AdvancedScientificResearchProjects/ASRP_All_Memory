@@ -427,9 +427,10 @@ class BaseCheck(Base):
 
 
 class Real(unittest.TestCase):
-    def test_real_tree_is_v2_and_has_no_journal(self):
-        self.assertEqual(vc.switch(REPO), ("v2", []))
-        self.assertFalse((REPO / ve.JOURNAL).exists())
+    def test_real_tree_is_vnext_with_a_journal_and_no_sidecars(self):
+        self.assertEqual(vc.switch(REPO), ("vnext", []))
+        self.assertTrue((REPO / ve.JOURNAL).is_file())
+        self.assertEqual(list((REPO / "brain/vnext-support").glob("*")), [])
 
 
 if __name__ == "__main__":
