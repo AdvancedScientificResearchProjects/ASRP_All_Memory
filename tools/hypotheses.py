@@ -54,23 +54,37 @@ def iso(value):
         return None
 
 
-def row_errors(row, facts):
-    if not isinstance(row, dict) or not REQUIRED <= set(row) or set(row) - REQUIRED - OPTIONAL:
-        return ["fields: " + ", ".join(sorted(REQUIRED)) + "; optional: " + ", ".join(sorted(OPTIONAL))]
+def prediction_errors(row):
+    """The part a corner may also declare (standard 1.5, K35): posed, criterion, resolves_when, registration."""
     out = []
-    if row["about"] not in ("world", "record"):
-        out.append("about must be world or record")
-    if row["posed"] not in ("before_data", "after_data"):
+    if row.get("posed") not in ("before_data", "after_data"):
         out.append("posed must be before_data or after_data")
-    rules = row["criterion"]
+    rules = row.get("criterion")
     if not (isinstance(rules, dict) and set(rules) == set(OUTCOMES) and all(map(bilingual, rules.values()))):
         out.append("criterion needs came_true, failed and undetermined, each in en and ru")
     elif any(len({" ".join(rules[o][lang].lower().split()) for o in OUTCOMES}) < 3 for lang in ("en", "ru")):
         out.append("the three rules of the criterion must differ")
-    if not bilingual(row["resolves_when"]):
+    if not bilingual(row.get("resolves_when")):
         out.append("resolves_when needs en and ru")
     elif any(DATE.search(v) for v in row["resolves_when"].values()):
         out.append("resolves_when is a condition, not a date")
+    reg = row.get("registration")
+    if row.get("posed") == "before_data":
+        ok = isinstance(reg, dict) and set(reg) == {"url", "date", "data_collection_start"}
+        dates = ok and (iso(reg["date"]), iso(reg["data_collection_start"]))
+        if not (ok and re.match(r"https://(?!github\.com|raw\.githubusercontent\.com)\S+$", str(reg["url"])) and all(dates) and dates[0] < dates[1]):
+            out.append("before_data needs an outside registration (not GitHub) dated before the start of data collection")
+    elif reg is not None:
+        out.append("registration belongs to before_data")
+    return out
+
+
+def row_errors(row, facts):
+    if not isinstance(row, dict) or not REQUIRED <= set(row) or set(row) - REQUIRED - OPTIONAL:
+        return ["fields: " + ", ".join(sorted(REQUIRED)) + "; optional: " + ", ".join(sorted(OPTIONAL))]
+    out = prediction_errors(row)
+    if row["about"] not in ("world", "record"):
+        out.append("about must be world or record")
     if not re.fullmatch("[0-9a-f]{64}", str(row["prediction_sha"])):
         out.append("prediction_sha")
     for key in ("studies", "publications"):
@@ -82,14 +96,6 @@ def row_errors(row, facts):
             out.append(f"studies: {ref} is not a public fact")
     if type(row.get("health", False)) is not bool:
         out.append("health must be true or false")
-    reg = row.get("registration")
-    if row["posed"] == "before_data":
-        ok = isinstance(reg, dict) and set(reg) == {"url", "date", "data_collection_start"}
-        dates = ok and (iso(reg["date"]), iso(reg["data_collection_start"]))
-        if not (ok and re.match(r"https://(?!github\.com|raw\.githubusercontent\.com)\S+$", str(reg["url"])) and all(dates) and dates[0] < dates[1]):
-            out.append("before_data needs an outside registration (not GitHub) dated before the start of data collection")
-    elif reg is not None:
-        out.append("registration belongs to before_data")
     return out
 
 

@@ -16,7 +16,8 @@
     "asrp-knowledge/1.0",
     "asrp-knowledge/1.1",
     "asrp-knowledge/1.2",
-    "asrp-knowledge/1.4"
+    "asrp-knowledge/1.4",
+    "asrp-knowledge/1.5"
    ]
   },
   "corner": {
@@ -294,6 +295,122 @@
       "type": "array",
       "items": {
        "type": "string"
+      }
+     },
+     "prediction": {
+      "description": "1.5 (ADR-0019 D4): rules written in advance; K35",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "posed",
+       "criterion",
+       "resolves_when"
+      ],
+      "properties": {
+       "posed": {
+        "enum": [
+         "before_data",
+         "after_data"
+        ]
+       },
+       "criterion": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "came_true": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+           "en",
+           "ru"
+          ],
+          "properties": {
+           "en": {
+            "type": "string",
+            "pattern": "\\S"
+           },
+           "ru": {
+            "type": "string",
+            "pattern": "\\S"
+           }
+          }
+         },
+         "failed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+           "en",
+           "ru"
+          ],
+          "properties": {
+           "en": {
+            "type": "string",
+            "pattern": "\\S"
+           },
+           "ru": {
+            "type": "string",
+            "pattern": "\\S"
+           }
+          }
+         },
+         "undetermined": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+           "en",
+           "ru"
+          ],
+          "properties": {
+           "en": {
+            "type": "string",
+            "pattern": "\\S"
+           },
+           "ru": {
+            "type": "string",
+            "pattern": "\\S"
+           }
+          }
+         }
+        }
+       },
+       "resolves_when": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "en",
+         "ru"
+        ],
+        "properties": {
+         "en": {
+          "type": "string",
+          "pattern": "\\S"
+         },
+         "ru": {
+          "type": "string",
+          "pattern": "\\S"
+         }
+        }
+       },
+       "registration": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "url",
+         "date",
+         "data_collection_start"
+        ],
+        "properties": {
+         "url": {
+          "type": "string"
+         },
+         "date": {
+          "type": "string"
+         },
+         "data_collection_start": {
+          "type": "string"
+         }
+        }
+       }
       }
      }
     }

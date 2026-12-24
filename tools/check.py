@@ -432,6 +432,12 @@ def hypotheses_check():
     return hypotheses.check(ROOT)
 
 
+def strength_check():
+    """ADR-0019 D2: features of the series in brain/evidence.yaml and the ceilings of their ratings."""
+    import strength
+    return [f"strength: {e}" for e in strength.check(ROOT)]
+
+
 def vnext_theses_check(warn):
     """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
     import vnext_theses
@@ -668,6 +674,7 @@ def schema():
     err.extend(evidence_events_check(warn))
     err.extend(release_check(warn))
     err.extend(hypotheses_check())
+    err.extend(strength_check())
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
