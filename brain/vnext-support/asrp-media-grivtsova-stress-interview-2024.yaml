@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-media-grivtsova-stress-interview-2024
 rows:
 - statement: asrp-media-grivtsova-stress-interview-2024.what
@@ -30,13 +30,68 @@ rows:
   position: 0
   revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
   source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.method-described#t1
+  note: 'pointer off: line 282'
+- statement: asrp-media-grivtsova-stress-interview-2024.method-described
+  slot: source
+  position: 0
+  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L276
+  thesis: asrp-media-grivtsova-stress-interview-2024.method-described#t2
+- statement: asrp-media-grivtsova-stress-interview-2024.method-described
+  slot: source
+  position: 0
+  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.method-described#t3
+- statement: asrp-media-grivtsova-stress-interview-2024.method-described
+  slot: source
+  position: 0
+  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.method-described#t4
+- statement: asrp-media-grivtsova-stress-interview-2024.method-described
+  slot: source
+  position: 0
+  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.method-described#t5
+- statement: asrp-media-grivtsova-stress-interview-2024.method-described
+  slot: source
+  position: 0
+  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.method-described#t6
 - statement: asrp-media-grivtsova-stress-interview-2024.link-to-induction
   slot: source
   position: 0
@@ -54,13 +109,112 @@ rows:
   position: 0
   revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
   source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t1
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t2
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t3
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L21
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t4
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t5
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t6
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t7
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t8
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: source
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t9
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t1
+  note: 'pointer off: line 204'
 - statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
   slot: also
   position: 0
@@ -69,10 +223,97 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L198
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t2
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t3
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t4
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t5
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t6
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t7
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t8
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 0
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t9
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t1
 - statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
   slot: also
   position: 1
@@ -81,7 +322,84 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L204
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t2
+  note: 'pointer off: line 198'
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t3
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t4
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t5
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t6
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t7
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t8
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  slot: also
+  position: 1
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t9

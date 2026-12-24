@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-press
 rows:
 - statement: asrp-press.k-corpus-2026-12-12
@@ -6,13 +6,202 @@ rows:
   position: 0
   revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
   source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L10
+  thesis: asrp-press.k-corpus-2026-12-12#t1
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t2
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t3
+  note: 'pointer off: line 10'
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t4
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t5
+  note: 'pointer off: line 12'
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t6
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t7
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t8
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t9
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t10
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t11
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t12
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t13
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t14
+- statement: asrp-press.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-12#t15
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t1
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t2
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t3
+  note: 'pointer off: line 14'
 - statement: asrp-press.k-evidence-2026-12-12
   slot: source
   position: 0
@@ -23,8 +212,55 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.k-evidence-2026-12-12#t4
   note: 'pointer off: line 14'
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t5
+  note: 'pointer off: line 14'
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t6
+  note: 'pointer off: line 16'
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t7
+  note: 'pointer off: line 16'
+- statement: asrp-press.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-12#t8
 - statement: asrp-press.k-bridges-2026-12-13
   slot: source
   position: 0
@@ -33,10 +269,130 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: asrp-press.k-bridges-2026-12-13#t1
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t2
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t3
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t4
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t5
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t6
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t7
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t8
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t9
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t10
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t11
+- statement: asrp-press.k-bridges-2026-12-13
+  slot: source
+  position: 0
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  source_id: s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-13#t12
 - statement: asrp-press.k-checks-2026-12-13
   slot: source
   position: 0
@@ -54,13 +410,210 @@ rows:
   position: 0
   revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
   source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t1
+  note: 'pointer off: line 5'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t2
+  note: 'pointer off: line 6'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t3
+  note: 'pointer off: line 10'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L4
+  thesis: asrp-press.k-corpus-2026-12-19#t4
+  note: 'pointer off: line 10'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t5
+  note: 'pointer off: line 12'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t6
+  note: 'pointer off: line 13'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t7
+  note: 'pointer off: line 14'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t8
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t9
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t10
+  note: 'pointer off: line 7'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t11
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t12
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t13
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t14
+  note: 'pointer off: line 8'
+- statement: asrp-press.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus-2026-12-19#t15
+  note: 'pointer off: line 11'
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t1
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t2
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t3
+  note: 'pointer off: line 14'
 - statement: asrp-press.k-evidence-2026-12-19
   slot: source
   position: 0
@@ -71,8 +624,55 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.k-evidence-2026-12-19#t4
   note: 'pointer off: line 14'
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t5
+  note: 'pointer off: line 14'
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t6
+  note: 'pointer off: line 16'
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t7
+  note: 'pointer off: line 16'
+- statement: asrp-press.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence-2026-12-19#t8
 - statement: asrp-press.k-bridges-2026-12-19
   slot: source
   position: 0
@@ -83,8 +683,95 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: asrp-press.k-bridges-2026-12-19#t1
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: source
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-9531a03cfc0d0022d5d592fdf6a9b6efe993366ebacb34841cb6e65ec473694e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t2
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: source
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-9531a03cfc0d0022d5d592fdf6a9b6efe993366ebacb34841cb6e65ec473694e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t3
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: source
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-9531a03cfc0d0022d5d592fdf6a9b6efe993366ebacb34841cb6e65ec473694e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t4
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: source
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-9531a03cfc0d0022d5d592fdf6a9b6efe993366ebacb34841cb6e65ec473694e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t5
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: also
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-46718361cebe7a19d17710106ce84f10fb4fdb75798559c0ad8be247697aba08
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t1
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: also
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-46718361cebe7a19d17710106ce84f10fb4fdb75798559c0ad8be247697aba08
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t2
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: also
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-46718361cebe7a19d17710106ce84f10fb4fdb75798559c0ad8be247697aba08
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t3
+- statement: asrp-press.k-bridges-2026-12-19
+  slot: also
+  position: 0
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  source_id: s-46718361cebe7a19d17710106ce84f10fb4fdb75798559c0ad8be247697aba08
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges-2026-12-19#t4
 - statement: asrp-press.k-bridges-2026-12-19
   slot: also
   position: 0
@@ -95,8 +782,7 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: asrp-press.k-bridges-2026-12-19#t5
 - statement: asrp-press.k-checks-2026-12-19
   slot: source
   position: 0
@@ -114,13 +800,209 @@ rows:
   position: 0
   revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
   source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t1
+  note: 'pointer off: line 5'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t2
+  note: 'pointer off: line 6'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t3
+  note: 'pointer off: line 10'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L5
+  thesis: asrp-press.k-corpus#t4
+  note: 'pointer off: line 10'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t5
+  note: 'pointer off: line 12'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t6
+  note: 'pointer off: line 13'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t7
+  note: 'pointer off: line 14'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t8
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t9
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t10
+  note: 'pointer off: line 7'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t11
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t12
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t13
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t14
+  note: 'pointer off: line 8'
+- statement: asrp-press.k-corpus
+  slot: source
+  position: 0
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-corpus#t15
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t1
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t2
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t3
+  note: 'pointer off: line 14'
 - statement: asrp-press.k-evidence
   slot: source
   position: 0
@@ -131,8 +1013,55 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.k-evidence#t4
   note: 'pointer off: line 14'
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t5
+  note: 'pointer off: line 14'
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t6
+  note: 'pointer off: line 16'
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t7
+  note: 'pointer off: line 16'
+- statement: asrp-press.k-evidence
+  slot: source
+  position: 0
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-evidence#t8
 - statement: asrp-press.k-bridges
   slot: source
   position: 0
@@ -143,8 +1072,293 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: asrp-press.k-bridges#t1
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t2
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t3
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t4
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t5
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t6
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t7
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t8
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t9
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t10
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t11
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t12
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t13
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t14
+- statement: asrp-press.k-bridges
+  slot: source
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t15
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t1
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t2
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t3
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t4
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t5
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t6
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t7
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t8
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t9
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t10
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t11
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t12
 - statement: asrp-press.k-bridges
   slot: also
   position: 0
@@ -155,8 +1369,41 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: asrp-press.k-bridges#t13
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t14
+- statement: asrp-press.k-bridges
+  slot: also
+  position: 0
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-bridges#t15
+- statement: asrp-press.k-checks
+  slot: source
+  position: 0
+  revision: efa5aad2bba03257e482d67962b066d13e9bd4e3940e62bf8d1383826ac930bb
+  source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.k-checks#t1
+  note: 'pointer off: line 7'
 - statement: asrp-press.k-checks
   slot: source
   position: 0
@@ -165,10 +1412,9 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: Source excerpt.
+  thesis: asrp-press.k-checks#t2
 - statement: asrp-press.k-claims
   slot: source
   position: 0
@@ -191,8 +1437,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-retina-light-melatonin-chain#t1
   note: 'pointer off: line 50'
+- statement: asrp-press.kc-retina-light-melatonin-chain
+  slot: source
+  position: 0
+  revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
+  source_id: s-bca0034eec57304b3431a6d00771942d7b1002e3928e88961e90cd58d3787705
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-retina-light-melatonin-chain#t2
+  note: 'pointer off: line 50'
+- statement: asrp-press.kc-retina-light-melatonin-chain
+  slot: source
+  position: 0
+  revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
+  source_id: s-bca0034eec57304b3431a6d00771942d7b1002e3928e88961e90cd58d3787705
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-retina-light-melatonin-chain#t3
+  note: 'pointer off: line 51'
+- statement: asrp-press.kc-retina-light-melatonin-chain
+  slot: source
+  position: 0
+  revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
+  source_id: s-bca0034eec57304b3431a6d00771942d7b1002e3928e88961e90cd58d3787705
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-retina-light-melatonin-chain#t4
+  note: 'pointer off: line 51'
+- statement: asrp-press.kc-retina-light-melatonin-chain
+  slot: source
+  position: 0
+  revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
+  source_id: s-bca0034eec57304b3431a6d00771942d7b1002e3928e88961e90cd58d3787705
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-retina-light-melatonin-chain#t5
+  note: 'pointer off: line 52'
+- statement: asrp-press.kc-retina-light-melatonin-chain
+  slot: source
+  position: 0
+  revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
+  source_id: s-bca0034eec57304b3431a6d00771942d7b1002e3928e88961e90cd58d3787705
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-retina-light-melatonin-chain#t6
+  note: 'pointer off: line 52'
 - statement: asrp-press.kc-red-lamps-for-sleep
   slot: source
   position: 0
@@ -215,8 +1521,32 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 136'
+  thesis: asrp-press.kc-incandescent-lamp-basis-shifts#t1
+  note: 'pointer off: line 137'
+- statement: asrp-press.kc-incandescent-lamp-basis-shifts
+  slot: source
+  position: 0
+  revision: 52bdc8e9f6bbe631356c5fb39fcb555b1e528b89c85e2bd82fc40e75d86f4426
+  source_id: s-a5a58ac0f3850f4955272080b2607195e6546b26f722dd87a75edab47ce7b352
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-incandescent-lamp-basis-shifts#t2
+  note: 'pointer off: line 137'
+- statement: asrp-press.kc-incandescent-lamp-basis-shifts
+  slot: source
+  position: 0
+  revision: 52bdc8e9f6bbe631356c5fb39fcb555b1e528b89c85e2bd82fc40e75d86f4426
+  source_id: s-a5a58ac0f3850f4955272080b2607195e6546b26f722dd87a75edab47ce7b352
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-incandescent-lamp-basis-shifts#t3
+  note: 'pointer off: line 138'
 - statement: asrp-press.kc-sleep-as-health-lever
   slot: source
   position: 0
@@ -227,8 +1557,56 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-sleep-as-health-lever#t1
   note: 'pointer off: line 307'
+- statement: asrp-press.kc-sleep-as-health-lever
+  slot: source
+  position: 0
+  revision: dc5f993ce3a40df0e16ecdf5e371adc6ffb1b4bf8709a57ec57887da0f262f0a
+  source_id: s-cde47ccef38e2d466d1b42d7da665e92e4e9e797568f9688b3ccec6001c8a3d8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-sleep-as-health-lever#t2
+  note: 'pointer off: line 307'
+- statement: asrp-press.kc-sleep-as-health-lever
+  slot: source
+  position: 0
+  revision: dc5f993ce3a40df0e16ecdf5e371adc6ffb1b4bf8709a57ec57887da0f262f0a
+  source_id: s-cde47ccef38e2d466d1b42d7da665e92e4e9e797568f9688b3ccec6001c8a3d8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-sleep-as-health-lever#t3
+  note: 'pointer off: line 308'
+- statement: asrp-press.kc-sleep-as-health-lever
+  slot: source
+  position: 0
+  revision: dc5f993ce3a40df0e16ecdf5e371adc6ffb1b4bf8709a57ec57887da0f262f0a
+  source_id: s-cde47ccef38e2d466d1b42d7da665e92e4e9e797568f9688b3ccec6001c8a3d8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-sleep-as-health-lever#t4
+  note: 'pointer off: line 308'
+- statement: asrp-press.kc-sleep-as-health-lever
+  slot: source
+  position: 0
+  revision: dc5f993ce3a40df0e16ecdf5e371adc6ffb1b4bf8709a57ec57887da0f262f0a
+  source_id: s-cde47ccef38e2d466d1b42d7da665e92e4e9e797568f9688b3ccec6001c8a3d8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-sleep-as-health-lever#t5
+  note: 'pointer off: line 308'
 - statement: asrp-press.kc-own-team-studies-unnamed
   slot: source
   position: 0
@@ -275,8 +1653,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-lucid-dream-body-health-claims#t1
   note: 'pointer off: line 479'
+- statement: asrp-press.kc-lucid-dream-body-health-claims
+  slot: source
+  position: 0
+  revision: 78214ba545d6f3468d85f259c809afbb2903af4efe1ee87b1347e0fbfa044fb5
+  source_id: s-5eb789fea9ecfcc97b8fc4014d6d0da4e00dd1e9a8e5b91a943cdb4385898536
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-lucid-dream-body-health-claims#t2
+  note: 'pointer off: line 480'
+- statement: asrp-press.kc-lucid-dream-body-health-claims
+  slot: source
+  position: 0
+  revision: 78214ba545d6f3468d85f259c809afbb2903af4efe1ee87b1347e0fbfa044fb5
+  source_id: s-5eb789fea9ecfcc97b8fc4014d6d0da4e00dd1e9a8e5b91a943cdb4385898536
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-lucid-dream-body-health-claims#t3
+  note: 'pointer off: line 480'
+- statement: asrp-press.kc-lucid-dream-body-health-claims
+  slot: source
+  position: 0
+  revision: 78214ba545d6f3468d85f259c809afbb2903af4efe1ee87b1347e0fbfa044fb5
+  source_id: s-5eb789fea9ecfcc97b8fc4014d6d0da4e00dd1e9a8e5b91a943cdb4385898536
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-lucid-dream-body-health-claims#t4
+  note: 'pointer off: line 480'
+- statement: asrp-press.kc-lucid-dream-body-health-claims
+  slot: source
+  position: 0
+  revision: 78214ba545d6f3468d85f259c809afbb2903af4efe1ee87b1347e0fbfa044fb5
+  source_id: s-5eb789fea9ecfcc97b8fc4014d6d0da4e00dd1e9a8e5b91a943cdb4385898536
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-lucid-dream-body-health-claims#t5
+  note: 'pointer off: line 481'
+- statement: asrp-press.kc-lucid-dream-body-health-claims
+  slot: source
+  position: 0
+  revision: 78214ba545d6f3468d85f259c809afbb2903af4efe1ee87b1347e0fbfa044fb5
+  source_id: s-5eb789fea9ecfcc97b8fc4014d6d0da4e00dd1e9a8e5b91a943cdb4385898536
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-lucid-dream-body-health-claims#t6
+  note: 'pointer off: line 481'
 - statement: asrp-press.kc-lucid-dream-risk-stances
   slot: source
   position: 0
@@ -299,8 +1737,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-dreams-carry-hidden-information#t1
   note: 'pointer off: line 566'
+- statement: asrp-press.kc-dreams-carry-hidden-information
+  slot: source
+  position: 0
+  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  source_id: s-e56a2388a3ab5edef5f42a56412db686254f6365aac62058de2be056ccde8375
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dreams-carry-hidden-information#t2
+  note: 'pointer off: line 566'
+- statement: asrp-press.kc-dreams-carry-hidden-information
+  slot: source
+  position: 0
+  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  source_id: s-e56a2388a3ab5edef5f42a56412db686254f6365aac62058de2be056ccde8375
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dreams-carry-hidden-information#t3
+  note: 'pointer off: line 567'
+- statement: asrp-press.kc-dreams-carry-hidden-information
+  slot: source
+  position: 0
+  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  source_id: s-e56a2388a3ab5edef5f42a56412db686254f6365aac62058de2be056ccde8375
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dreams-carry-hidden-information#t4
+  note: 'pointer off: line 567'
+- statement: asrp-press.kc-dreams-carry-hidden-information
+  slot: source
+  position: 0
+  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  source_id: s-e56a2388a3ab5edef5f42a56412db686254f6365aac62058de2be056ccde8375
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dreams-carry-hidden-information#t5
+  note: 'pointer off: line 568'
+- statement: asrp-press.kc-dreams-carry-hidden-information
+  slot: source
+  position: 0
+  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  source_id: s-e56a2388a3ab5edef5f42a56412db686254f6365aac62058de2be056ccde8375
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dreams-carry-hidden-information#t6
+  note: 'pointer off: line 569'
 - statement: asrp-press.kc-who-leads-the-field
   slot: source
   position: 0
@@ -311,7 +1809,79 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-who-leads-the-field#t1
+  note: 'pointer off: line 685'
+- statement: asrp-press.kc-who-leads-the-field
+  slot: source
+  position: 0
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-who-leads-the-field#t2
+  note: 'pointer off: line 685'
+- statement: asrp-press.kc-who-leads-the-field
+  slot: source
+  position: 0
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-who-leads-the-field#t3
+  note: 'pointer off: line 685'
+- statement: asrp-press.kc-who-leads-the-field
+  slot: source
+  position: 0
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-who-leads-the-field#t4
+  note: 'pointer off: line 686'
+- statement: asrp-press.kc-who-leads-the-field
+  slot: source
+  position: 0
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-who-leads-the-field#t5
+  note: 'pointer off: line 686'
+- statement: asrp-press.kc-who-leads-the-field
+  slot: source
+  position: 0
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-who-leads-the-field#t6
+  note: 'pointer off: line 687'
+- statement: asrp-press.kc-who-leads-the-field
+  slot: source
+  position: 0
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-who-leads-the-field#t7
   note: 'pointer off: line 684'
 - statement: asrp-press.kc-finland-diet-story-unreferenced
   slot: source
@@ -323,8 +1893,92 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-finland-diet-story-unreferenced#t1
   note: 'pointer off: line 968'
+- statement: asrp-press.kc-finland-diet-story-unreferenced
+  slot: source
+  position: 0
+  revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
+  source_id: s-883c72fbc39e29ff6db9e86976536c746a2b0372ff1dc33f22279bcf1223572e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-finland-diet-story-unreferenced#t2
+  note: 'pointer off: line 970'
+- statement: asrp-press.kc-finland-diet-story-unreferenced
+  slot: source
+  position: 0
+  revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
+  source_id: s-883c72fbc39e29ff6db9e86976536c746a2b0372ff1dc33f22279bcf1223572e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-finland-diet-story-unreferenced#t3
+  note: 'pointer off: line 969'
+- statement: asrp-press.kc-finland-diet-story-unreferenced
+  slot: source
+  position: 0
+  revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
+  source_id: s-883c72fbc39e29ff6db9e86976536c746a2b0372ff1dc33f22279bcf1223572e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-finland-diet-story-unreferenced#t4
+  note: 'pointer off: line 970'
+- statement: asrp-press.kc-finland-diet-story-unreferenced
+  slot: source
+  position: 0
+  revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
+  source_id: s-883c72fbc39e29ff6db9e86976536c746a2b0372ff1dc33f22279bcf1223572e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-finland-diet-story-unreferenced#t5
+  note: 'pointer off: line 970'
+- statement: asrp-press.kc-finland-diet-story-unreferenced
+  slot: source
+  position: 0
+  revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
+  source_id: s-883c72fbc39e29ff6db9e86976536c746a2b0372ff1dc33f22279bcf1223572e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-finland-diet-story-unreferenced#t6
+  note: 'pointer off: line 968'
+- statement: asrp-press.kc-dream-sync-lucid-result-diverges
+  slot: source
+  position: 0
+  revision: 17dcbe524cde5af757860e45a560851141e2e3638ababc42748997489df08e0b
+  source_id: s-df21d2b6f37bec236604847dc88f6ca7ca13d2f6c567bfb3ef945eba5f8b45bf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dream-sync-lucid-result-diverges#t1
+  note: 'pointer off: line 1052'
+- statement: asrp-press.kc-dream-sync-lucid-result-diverges
+  slot: source
+  position: 0
+  revision: 17dcbe524cde5af757860e45a560851141e2e3638ababc42748997489df08e0b
+  source_id: s-df21d2b6f37bec236604847dc88f6ca7ca13d2f6c567bfb3ef945eba5f8b45bf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dream-sync-lucid-result-diverges#t2
+  note: 'pointer off: line 1053'
 - statement: asrp-press.kc-dream-sync-lucid-result-diverges
   slot: source
   position: 0
@@ -333,10 +1987,22 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 1052'
+  thesis: asrp-press.kc-dream-sync-lucid-result-diverges#t3
+  note: 'pointer off: line 1053'
+- statement: asrp-press.kc-dream-sync-lucid-result-diverges
+  slot: source
+  position: 0
+  revision: 17dcbe524cde5af757860e45a560851141e2e3638ababc42748997489df08e0b
+  source_id: s-df21d2b6f37bec236604847dc88f6ca7ca13d2f6c567bfb3ef945eba5f8b45bf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-dream-sync-lucid-result-diverges#t4
+  note: 'pointer off: line 1054'
 - statement: asrp-press.kc-dream-ai-model-accuracy-claimed
   slot: source
   position: 0
@@ -354,13 +2020,118 @@ rows:
   position: 0
   revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
   source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t1
   note: 'pointer off: line 1246'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t2
+  note: 'pointer off: line 1246'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t3
+  note: 'pointer off: line 1247'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t4
+  note: 'pointer off: line 1247'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t5
+  note: 'pointer off: line 1247'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t6
+  note: 'pointer off: line 1248'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t7
+  note: 'pointer off: line 1248'
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t8
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t9
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  slot: source
+  position: 0
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t10
 - statement: asrp-press.kc-soviet-psi-tradition-as-basis
   slot: source
   position: 0
@@ -383,5 +2154,41 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: asrp-press.kc-implicit-science-catch-all#t1
   note: 'pointer off: line 1898'
+- statement: asrp-press.kc-implicit-science-catch-all
+  slot: source
+  position: 0
+  revision: b66c8889722dca8aee989809a52cb9a00b673443f4c164d3170c6ad29f4be54f
+  source_id: s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-implicit-science-catch-all#t2
+  note: 'pointer off: line 1899'
+- statement: asrp-press.kc-implicit-science-catch-all
+  slot: source
+  position: 0
+  revision: b66c8889722dca8aee989809a52cb9a00b673443f4c164d3170c6ad29f4be54f
+  source_id: s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-implicit-science-catch-all#t3
+  note: 'pointer off: line 1898'
+- statement: asrp-press.kc-implicit-science-catch-all
+  slot: source
+  position: 0
+  revision: b66c8889722dca8aee989809a52cb9a00b673443f4c164d3170c6ad29f4be54f
+  source_id: s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-press.kc-implicit-science-catch-all#t4
+  note: 'pointer off: line 1900'

@@ -1,0 +1,53 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-french-2001-crystal-power
+statements:
+- statement: ref-french-2001-crystal-power.record
+  revision: 6909dd0b3bb1b32d0537ebe8447a9aef8456d8baf0849cdd02b01bb1d3b8b9d8
+  theses:
+  - id: ref-french-2001-crystal-power.record#t1
+    text_en: The first author's own 2021 account in The Skeptic says the first study was with L. Williams.
+  - id: ref-french-2001-crystal-power.record#t2
+    text_en: The first author's own 2021 account in The Skeptic says the first study was presented at the Sixth European Congress of Psychology in Rome.
+  - id: ref-french-2001-crystal-power.record#t3
+    text_en: The first author's own 2021 account in The Skeptic dates the first study's presentation at the Sixth European Congress of Psychology to July 1999.
+  - id: ref-french-2001-crystal-power.record#t4
+    text_en: The first author's own 2021 account in The Skeptic says H. O'Donnell collected the follow-up study's data.
+  - id: ref-french-2001-crystal-power.record#t5
+    text_en: The first author's own 2021 account in The Skeptic says the follow-up study was presented at the British Psychological Society Centenary Annual Conference in Glasgow.
+  - id: ref-french-2001-crystal-power.record#t6
+    text_en: The first author's own 2021 account in The Skeptic dates the follow-up study's presentation at the British Psychological Society Centenary Annual Conference to March 2001.
+  - id: ref-french-2001-crystal-power.record#t7
+    text_en: The March 2001 follow-up at the British Psychological Society Centenary Annual Conference is a conference presentation, not a journal paper.
+  - id: ref-french-2001-crystal-power.record#t8
+    text_en: The first author's own 2021 account in The Skeptic says both the first study and the follow-up were among the studies the first author never saw through to journal publication.
+  - id: ref-french-2001-crystal-power.record#t9
+    text_en: The March 2001 conference presentation at the British Psychological Society Centenary Annual Conference has no DOI.
+- statement: ref-french-2001-crystal-power.finding
+  revision: 519ba24aa7557633e53c9f024a6f6e536c6807943e91a3d17e3b79ae01ef55e3
+  theses:
+  - id: ref-french-2001-crystal-power.finding#t1
+    text_en: The first author reports 80 volunteers per crystal study.
+  - id: ref-french-2001-crystal-power.finding#t2
+    text_en: The first author says volunteers in the crystal studies held a crystal for five minutes.
+  - id: ref-french-2001-crystal-power.finding#t3
+    text_en: The first author says half of the volunteers were primed with a text naming the sensations to expect.
+  - id: ref-french-2001-crystal-power.finding#t4
+    text_en: The first author says the crystal used was either genuine quartz or a glass fake identical in appearance.
+  - id: ref-french-2001-crystal-power.finding#t5
+    text_en: The first author describes the 2001 follow-up crystal study as double-blind.
+  - id: ref-french-2001-crystal-power.finding#t6
+    text_en: The first author says the 2001 follow-up crystal study added a hypnotic-susceptibility measure.
+  - id: ref-french-2001-crystal-power.finding#t7
+    text_en: The first author says the vast majority of volunteers reported at least one sensation.
+  - id: ref-french-2001-crystal-power.finding#t8
+    text_en: The first author reports that sensation scores did not differ between real and fake crystals.
+  - id: ref-french-2001-crystal-power.finding#t9
+    text_en: The first author reports that sensation scores correlated with paranormal belief.
+  - id: ref-french-2001-crystal-power.finding#t10
+    text_en: The first author reports that sensation scores correlated with hypnotic susceptibility.
+  - id: ref-french-2001-crystal-power.finding#t11
+    text_en: The first author reports that priming raised sensation scores in the 1999 crystal study.
+  - id: ref-french-2001-crystal-power.finding#t12
+    text_en: The first author reports that priming did not raise sensation scores in the 2001 crystal study.
+  - id: ref-french-2001-crystal-power.finding#t13
+    text_en: The first author's account of the crystal studies does not give exact percentages.

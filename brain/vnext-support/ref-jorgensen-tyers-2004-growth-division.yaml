@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: ref-jorgensen-tyers-2004-growth-division
 rows:
 - statement: ref-jorgensen-tyers-2004-growth-division.record
@@ -18,13 +18,100 @@ rows:
   position: 0
   revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
   source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.record#t1
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: also
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L203
+  thesis: ref-jorgensen-tyers-2004-growth-division.record#t2
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: also
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.record#t3
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: also
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.record#t4
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: also
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.record#t5
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: also
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.record#t6
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t1
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t2
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t3
 - statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
   slot: source
   position: 0
@@ -33,7 +120,39 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L203
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t4
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t5
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t6
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-jorgensen-tyers-2004-growth-division.asrp-use#t7

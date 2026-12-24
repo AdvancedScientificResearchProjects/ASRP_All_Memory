@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: public-claims
 rows:
 - statement: public-claims.lucid-rejuvenation-2021
@@ -119,8 +119,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L1
+  thesis: public-claims.algorithm-health-title-2023#t1
+- statement: public-claims.algorithm-health-title-2023
+  slot: source
+  position: 0
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  source_id: s-16a83a90d2f28b531d80d45b5c1e50c73926b9c87221053aab0f7cb2e2b6a716
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.algorithm-health-title-2023#t2
+- statement: public-claims.algorithm-health-title-2023
+  slot: source
+  position: 0
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  source_id: s-16a83a90d2f28b531d80d45b5c1e50c73926b9c87221053aab0f7cb2e2b6a716
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.algorithm-health-title-2023#t3
+- statement: public-claims.algorithm-health-title-2023
+  slot: source
+  position: 0
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  source_id: s-16a83a90d2f28b531d80d45b5c1e50c73926b9c87221053aab0f7cb2e2b6a716
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.algorithm-health-title-2023#t4
 - statement: public-claims.algorithm-health-title-2023
   slot: also
   position: 0
@@ -138,13 +170,45 @@ rows:
   position: 1
   revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
   source_id: s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.algorithm-health-title-2023#t1
+- statement: public-claims.algorithm-health-title-2023
+  slot: also
+  position: 1
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  source_id: s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.algorithm-health-title-2023#t2
+- statement: public-claims.algorithm-health-title-2023
+  slot: also
+  position: 1
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  source_id: s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: public-claims.algorithm-health-title-2023#t3
+- statement: public-claims.algorithm-health-title-2023
+  slot: also
+  position: 1
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  source_id: s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.algorithm-health-title-2023#t4
 - statement: public-claims.stress-dream-restructuring-2024
   slot: source
   position: 0
@@ -213,10 +277,42 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L121
+  thesis: public-claims.love-state-postpartum-2024#t1
+- statement: public-claims.love-state-postpartum-2024
+  slot: source
+  position: 0
+  revision: 17e007b1bfd389870e5fd549d4e8807dd9a0f46b1b1a7448f3cdffbeda9cdeb9
+  source_id: s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.love-state-postpartum-2024#t2
+- statement: public-claims.love-state-postpartum-2024
+  slot: source
+  position: 0
+  revision: 17e007b1bfd389870e5fd549d4e8807dd9a0f46b1b1a7448f3cdffbeda9cdeb9
+  source_id: s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.love-state-postpartum-2024#t3
+- statement: public-claims.love-state-postpartum-2024
+  slot: source
+  position: 0
+  revision: 17e007b1bfd389870e5fd549d4e8807dd9a0f46b1b1a7448f3cdffbeda9cdeb9
+  source_id: s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.love-state-postpartum-2024#t4
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: source
   position: 0
@@ -251,8 +347,18 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: public-claims.inspira-x-clinical-validation-2026#t1
+- statement: public-claims.inspira-x-clinical-validation-2026
+  slot: also
+  position: 1
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
+  source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.inspira-x-clinical-validation-2026#t2
 - statement: public-claims.inspira-x-statistically-significant-2026
   slot: source
   position: 0
@@ -417,10 +523,42 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: public-claims.induction-leading-method-2024#t1
+- statement: public-claims.induction-leading-method-2024
+  slot: source
+  position: 0
+  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  source_id: s-84a55600febe4c51be89f25b03ce76a0d0f4282de6629309f32f738528f7c22f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.induction-leading-method-2024#t2
+- statement: public-claims.induction-leading-method-2024
+  slot: source
+  position: 0
+  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  source_id: s-84a55600febe4c51be89f25b03ce76a0d0f4282de6629309f32f738528f7c22f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.induction-leading-method-2024#t3
+- statement: public-claims.induction-leading-method-2024
+  slot: also
+  position: 0
+  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  source_id: s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.induction-leading-method-2024#t1
 - statement: public-claims.induction-leading-method-2024
   slot: also
   position: 0
@@ -431,8 +569,18 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: public-claims.induction-leading-method-2024#t2
+- statement: public-claims.induction-leading-method-2024
+  slot: also
+  position: 0
+  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  source_id: s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.induction-leading-method-2024#t3
 - statement: public-claims.induction-leading-method-2024
   slot: also
   position: 1
@@ -561,10 +709,64 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L127
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t1
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  slot: source
+  position: 0
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  source_id: s-555cf9a50a873bcc395ee9b1a04f8cdd6d763396dc707c9d97936d2bde0748c8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t2
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  slot: source
+  position: 0
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  source_id: s-555cf9a50a873bcc395ee9b1a04f8cdd6d763396dc707c9d97936d2bde0748c8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t3
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  slot: source
+  position: 0
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  source_id: s-555cf9a50a873bcc395ee9b1a04f8cdd6d763396dc707c9d97936d2bde0748c8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t4
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  slot: also
+  position: 0
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  source_id: s-e22cb7f875482a7b9e093f80c03968558b4d9a2f1582713eb3275e5835874b77
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t1
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  slot: also
+  position: 0
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  source_id: s-e22cb7f875482a7b9e093f80c03968558b4d9a2f1582713eb3275e5835874b77
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t2
 - statement: public-claims.hyperbolic-no-dark-matter-2025
   slot: also
   position: 0
@@ -573,10 +775,21 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L31
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t3
+  note: 'pointer off: line 21'
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  slot: also
+  position: 0
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  source_id: s-e22cb7f875482a7b9e093f80c03968558b4d9a2f1582713eb3275e5835874b77
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.hyperbolic-no-dark-matter-2025#t4
 - statement: public-claims.chrono-reproducible-signal-2026
   slot: source
   position: 0
@@ -647,8 +860,18 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: public-claims.media-medical-title#t1
+- statement: public-claims.media-medical-title
+  slot: also
+  position: 0
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
+  source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.media-medical-title#t2
 - statement: public-claims.media-13-languages-100-articles
   slot: source
   position: 0
@@ -669,10 +892,31 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: public-claims.media-13-languages-100-articles#t1
+- statement: public-claims.media-13-languages-100-articles
+  slot: also
+  position: 0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
+  source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.media-13-languages-100-articles#t2
+- statement: public-claims.media-13-languages-100-articles
+  slot: also
+  position: 0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
+  source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.media-13-languages-100-articles#t3
 - statement: public-claims.press-third-party-mentions
   slot: source
   position: 0
@@ -765,10 +1009,20 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L35
+  thesis: public-claims.neurointerface-partner-logo-2024#t1
+- statement: public-claims.neurointerface-partner-logo-2024
+  slot: source
+  position: 0
+  revision: 6d80705d1fafa443cf79db872ee639a780cc67e114a7d2f80a1f69d91d13f833
+  source_id: s-a90448c87d652a9c44bb74cf5b67b1fcf003255b0f8a1a8f9d0ac7e5be43b204
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.neurointerface-partner-logo-2024#t2
 - statement: public-claims.darpa-tesla-accreditations
   slot: source
   position: 0
@@ -935,8 +1189,19 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L1
+  thesis: public-claims.first-media-interviews-2023#t1
+  note: 'pointer off: line 11'
+- statement: public-claims.first-media-interviews-2023
+  slot: source
+  position: 0
+  revision: b7e97c51d0b73c265a4e37dd9f15caa321d67b9bbb2796f00312226d73d5a613
+  source_id: s-2070501a0f285c3f080545765e471a1740a91665da605b0646b692d0863ca033
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: public-claims.first-media-interviews-2023#t2
 - statement: public-claims.induction-paper-doi
   slot: source
   position: 0

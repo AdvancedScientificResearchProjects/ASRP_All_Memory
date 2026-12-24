@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-media-interview-2023-karkotis
 rows:
 - statement: asrp-media-interview-2023-karkotis.what
@@ -47,8 +47,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L36-37
+  thesis: asrp-media-interview-2023-karkotis.bad-dream-no-weaving#t1
+- statement: asrp-media-interview-2023-karkotis.bad-dream-no-weaving
+  slot: source
+  position: 0
+  revision: b374b58e8dd89444dc9ba9209ee2e0d2104c2b77cda7878a73088a589f39a1a9
+  source_id: s-6d1ee66a1fac7cbf7aae74b9543c3c43ea579dbcccb6850ac5537cb738cf98e7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.bad-dream-no-weaving#t2
+- statement: asrp-media-interview-2023-karkotis.bad-dream-no-weaving
+  slot: source
+  position: 0
+  revision: b374b58e8dd89444dc9ba9209ee2e0d2104c2b77cda7878a73088a589f39a1a9
+  source_id: s-6d1ee66a1fac7cbf7aae74b9543c3c43ea579dbcccb6850ac5537cb738cf98e7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.bad-dream-no-weaving#t3
 - statement: asrp-media-interview-2023-karkotis.segmented-sleep
   slot: source
   position: 0
@@ -59,8 +80,139 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L45-46
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t1
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t2
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t3
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t4
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t5
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t6
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t7
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  slot: source
+  position: 0
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  source_id: s-815bc0d5ba4a647fb86bb61f805964f219064df71cc280ad397adaa462e19f6c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.segmented-sleep#t8
+- statement: asrp-media-interview-2023-karkotis.population-numbers
+  slot: source
+  position: 0
+  revision: 74419f3e5ce0b9df425d9292969a870b5438e15307e31125314b52a467cf5eb3
+  source_id: s-e4f2e68346a12f289d9c7eb84d41cd10e7e87a9dbdc33ac24cb4173076de25e6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.population-numbers#t1
+- statement: asrp-media-interview-2023-karkotis.population-numbers
+  slot: source
+  position: 0
+  revision: 74419f3e5ce0b9df425d9292969a870b5438e15307e31125314b52a467cf5eb3
+  source_id: s-e4f2e68346a12f289d9c7eb84d41cd10e7e87a9dbdc33ac24cb4173076de25e6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.population-numbers#t2
+- statement: asrp-media-interview-2023-karkotis.population-numbers
+  slot: source
+  position: 0
+  revision: 74419f3e5ce0b9df425d9292969a870b5438e15307e31125314b52a467cf5eb3
+  source_id: s-e4f2e68346a12f289d9c7eb84d41cd10e7e87a9dbdc33ac24cb4173076de25e6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.population-numbers#t3
+- statement: asrp-media-interview-2023-karkotis.population-numbers
+  slot: source
+  position: 0
+  revision: 74419f3e5ce0b9df425d9292969a870b5438e15307e31125314b52a467cf5eb3
+  source_id: s-e4f2e68346a12f289d9c7eb84d41cd10e7e87a9dbdc33ac24cb4173076de25e6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.population-numbers#t4
+- statement: asrp-media-interview-2023-karkotis.population-numbers
+  slot: source
+  position: 0
+  revision: 74419f3e5ce0b9df425d9292969a870b5438e15307e31125314b52a467cf5eb3
+  source_id: s-e4f2e68346a12f289d9c7eb84d41cd10e7e87a9dbdc33ac24cb4173076de25e6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.population-numbers#t5
 - statement: asrp-media-interview-2023-karkotis.population-numbers
   slot: source
   position: 0
@@ -69,10 +221,20 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L18
+  thesis: asrp-media-interview-2023-karkotis.population-numbers#t6
+- statement: asrp-media-interview-2023-karkotis.asrp-self-name
+  slot: source
+  position: 0
+  revision: 44ab6d4d68fa042ae63e89761decd28f1447e556f846d5c0b0bbda1184d958ca
+  source_id: s-7da5f2051259d3af33c71ba7e604fb9daaa687badf50c3b5cdf788007f9ff1fe
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-karkotis.asrp-self-name#t1
 - statement: asrp-media-interview-2023-karkotis.asrp-self-name
   slot: source
   position: 0
@@ -81,7 +243,6 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L31
+  thesis: asrp-media-interview-2023-karkotis.asrp-self-name#t2

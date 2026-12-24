@@ -1,0 +1,74 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-interview-2023-erlacher
+statements:
+- statement: asrp-media-interview-2023-erlacher.motor-learning
+  revision: dda07f0aef15bc0606e07f71d6849299b382c402e245cf2a9754387a5d1954bb
+  theses:
+  - id: asrp-media-interview-2023-erlacher.motor-learning#t1
+    text_en: Erlacher says his team conducted several studies on lucid dreaming and motor learning.
+  - id: asrp-media-interview-2023-erlacher.motor-learning#t2
+    text_en: Erlacher says his team's studies demonstrated that lucid dreaming can enhance motor learning efficiency for simple movements such as finger tapping.
+  - id: asrp-media-interview-2023-erlacher.motor-learning#t3
+    text_en: Erlacher says that at least 20% of the athlete survey population frequently experience lucid dreams.
+  - id: asrp-media-interview-2023-erlacher.motor-learning#t4
+    text_en: Erlacher believes that 20% of the surveyed athletes who frequently experience lucid dreams also used lucid dreams for sport.
+- statement: asrp-media-interview-2023-erlacher.uses-80-fun
+  revision: 60619a4ba3295e486d1366baef71c2141a17cb4a10fcdcf84b8a51c849f51cec
+  theses:
+  - id: asrp-media-interview-2023-erlacher.uses-80-fun#t1
+    text_en: Asked what lucid dreamers use the state for, Erlacher says they use lucid dreaming for entertainment in 80% of cases.
+  - id: asrp-media-interview-2023-erlacher.uses-80-fun#t2
+    text_en: Erlacher lists nightmares, creative inspiration and problem solving after entertainment as uses of lucid dreaming.
+  - id: asrp-media-interview-2023-erlacher.uses-80-fun#t3
+    text_en: Erlacher ranks skill training fourth or fifth among uses of lucid dreaming.
+- statement: asrp-media-interview-2023-erlacher.no-perfect-device
+  revision: 9756b4fb97d1169c2225945bd77d3efe55318161e48e9efc355df8df870d3a2e
+  theses:
+  - id: asrp-media-interview-2023-erlacher.no-perfect-device#t1
+    text_en: Erlacher says cues from devices must be strong enough to enter the dream without waking the dreamer.
+  - id: asrp-media-interview-2023-erlacher.no-perfect-device#t2
+    text_en: Erlacher says none of the stimuli from cue devices provide a 100% guarantee of lucid dreaming.
+  - id: asrp-media-interview-2023-erlacher.no-perfect-device#t3
+    text_en: Erlacher says it will take more time to get the perfect device for cueing lucid dreams.
+  - id: asrp-media-interview-2023-erlacher.no-perfect-device#t4
+    text_en: Erlacher says there is still no easy way to access lucid dreaming.
+  - id: asrp-media-interview-2023-erlacher.no-perfect-device#t5
+    text_en: Erlacher says access to lucid dreaming is much easier in VR.
+- statement: asrp-media-interview-2023-erlacher.practice-drops
+  revision: d995094145a38a1f713f1b83f388d2e8974ad7c728eaac31b3edaef154804a72
+  theses:
+  - id: asrp-media-interview-2023-erlacher.practice-drops#t1
+    text_en: Drawing on his own experience, Erlacher says regular reality checks lead to more lucid dreams.
+  - id: asrp-media-interview-2023-erlacher.practice-drops#t2
+    text_en: Drawing on his own experience, Erlacher says stopping the practice of reality checks decreases the frequency of lucid dreams.
+- statement: asrp-media-interview-2023-erlacher.dreams-common-ground
+  revision: 85d02f2e04f8b39f8ef8bd75b135a40b879fd6681679d4a39182bd9c97abb1a8
+  theses:
+  - id: asrp-media-interview-2023-erlacher.dreams-common-ground#t1
+    text_en: In the Japan comparison, Erlacher says Japanese respondents reported fewer lucid dreams than Europeans, contrary to expectation.
+  - id: asrp-media-interview-2023-erlacher.dreams-common-ground#t2
+    text_en: Erlacher says discussing dreams is a good common ground for communication because everyone dreams.
+  - id: asrp-media-interview-2023-erlacher.dreams-common-ground#t3
+    text_en: Erlacher suggests discussing dreams in the morning during breakfast.
+- statement: asrp-media-interview-2023-erlacher.natural-ability-doubt
+  revision: e5703e09d9d6e7e146528e385b7fb5ef1af93740d3499e848f93be6ef0fa9fd7
+  theses:
+  - id: asrp-media-interview-2023-erlacher.natural-ability-doubt#t1
+    text_en: The interviewer proposes that lucid dreaming is a natural ability lost through industrialisation.
+  - id: asrp-media-interview-2023-erlacher.natural-ability-doubt#t2
+    text_en: Erlacher does not confirm the interviewer’s proposal that lucid dreaming is a natural ability lost through industrialisation, responding “It doesn't seem like it.”
+  - id: asrp-media-interview-2023-erlacher.natural-ability-doubt#t3
+    text_en: Erlacher allows that the possibility that lucid dreaming is a natural ability lost through industrialisation may not have been examined thoroughly enough.
+  - id: asrp-media-interview-2023-erlacher.natural-ability-doubt#t4
+    text_en: A section heading in the article presents the proposal that lucid dreaming is a natural ability lost through industrialisation as if it were Erlacher's finding.
+- statement: asrp-media-interview-2023-erlacher.learning-languages
+  revision: b64a90832570f3b6c8453ea52fa161f1d761ffe3966117784a8cb03222c99326
+  theses:
+  - id: asrp-media-interview-2023-erlacher.learning-languages#t1
+    text_en: Asked about learning languages in lucid dreams, Erlacher says the mechanisms he discusses for lucid-dream practice should in principle work for semantic material.
+  - id: asrp-media-interview-2023-erlacher.learning-languages#t2
+    text_en: Erlacher says language practice in lucid dreams would be limited to rehearsing material first studied while awake, asking “what will you repeat and practice in your dream?”
+  - id: asrp-media-interview-2023-erlacher.learning-languages#t3
+    text_en: Erlacher stresses that he studies athletes.
+  - id: asrp-media-interview-2023-erlacher.learning-languages#t4
+    text_en: Erlacher stresses that he is not a psychologist.

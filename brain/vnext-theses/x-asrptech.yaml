@@ -1,0 +1,10 @@
+format: asrp.memory/vnext-theses-1
+entity: x-asrptech
+statements:
+- statement: x-asrptech.announcements
+  revision: 7c7e408d21f3ad2ef455f6eca970017de2b70e438a2c670464d1e24bca8fa4f4
+  theses:
+  - id: x-asrptech.announcements#t1
+    text_en: The X (Twitter) account @ASRPtech is active.
+  - id: x-asrptech.announcements#t2
+    text_en: The X (Twitter) account @ASRPtech publishes announcements.

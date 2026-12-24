@@ -1,0 +1,25 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-garfinkel-2015-interoception
+statements:
+- statement: ref-garfinkel-2015-interoception.record
+  revision: 768f9e71ab8d0241f3861dfe0e5a8ff014cd50d7207f1cfc0698c626d09a5fee
+  theses:
+  - id: ref-garfinkel-2015-interoception.record#t1
+    text_en: Crossref lists the paper in Biological Psychology 104:65-74.
+  - id: ref-garfinkel-2015-interoception.record#t2
+    text_en: Crossref dates the paper in Biological Psychology 104:65-74 to January 2015.
+  - id: ref-garfinkel-2015-interoception.record#t3
+    text_en: Crossref lists Garfinkel, Seth, Barrett, Suzuki, Critchley as the authors of the paper in Biological Psychology 104:65-74.
+  - id: ref-garfinkel-2015-interoception.record#t4
+    text_en: Crossref lists 1 554 citing works on 2026-11-20 for the paper in Biological Psychology 104:65-74.
+- statement: ref-garfinkel-2015-interoception.reading
+  revision: e8d3df7cefd6ca7a87296100e711bac8333f91c0aac3e7e4a4c244296b720e94
+  theses:
+  - id: ref-garfinkel-2015-interoception.reading#t1
+    text_en: The paper distinguishes interoceptive accuracy (objective performance) from interoceptive sensibility and awareness.
+  - id: ref-garfinkel-2015-interoception.reading#t2
+    text_en: The paper defines interoceptive sensibility as self-reported belief.
+  - id: ref-garfinkel-2015-interoception.reading#t3
+    text_en: The paper defines interoceptive awareness as metacognitive insight.
+  - id: ref-garfinkel-2015-interoception.reading#t4
+    text_en: Under the paper's distinction, a report of 'feeling' something is interoceptive sensibility, not accuracy.

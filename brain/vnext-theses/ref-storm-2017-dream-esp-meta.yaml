@@ -1,0 +1,22 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-storm-2017-dream-esp-meta
+statements:
+- statement: ref-storm-2017-dream-esp-meta.pooled-effect
+  revision: 10a23e21302336a298a13ba1f6ba48311cf14cf8b78028018eca01b6d7d51610
+  theses:
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t1
+    text_en: Storm et al. 2017 (International Journal of Dream Research 10(2), DOI 10.11588/ijodr.2017.2.34888) conducted a meta-analysis of laboratory dream-ESP studies from 1966-2016.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t2
+    text_en: The Storm et al. 2017 meta-analysis describes the analyzed set of laboratory dream-ESP studies as homogeneous.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t3
+    text_en: The homogeneous set in the Storm et al. 2017 meta-analysis comprised 50 laboratory dream-ESP studies.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t4
+    text_en: The homogeneous set in the Storm et al. 2017 meta-analysis included 14 studies from the Maimonides laboratory.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t5
+    text_en: The homogeneous set in the Storm et al. 2017 meta-analysis included 36 other studies.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t6
+    text_en: For the homogeneous set of laboratory dream-ESP studies, the Storm et al. 2017 meta-analysis reports mean z 0.75.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t7
+    text_en: For the homogeneous set of laboratory dream-ESP studies, the Storm et al. 2017 meta-analysis reports effect size .20.
+  - id: ref-storm-2017-dream-esp-meta.pooled-effect#t8
+    text_en: For the homogeneous set of laboratory dream-ESP studies, the Storm et al. 2017 meta-analysis reports SD 0.31.

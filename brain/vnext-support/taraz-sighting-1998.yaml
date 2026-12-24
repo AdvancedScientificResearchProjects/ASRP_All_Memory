@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: taraz-sighting-1998
 rows:
 - statement: taraz-sighting-1998.date-place
@@ -33,10 +33,68 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L11
+  thesis: taraz-sighting-1998.object-behaviour#t1
+- statement: taraz-sighting-1998.object-behaviour
+  slot: source
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t2
+- statement: taraz-sighting-1998.object-behaviour
+  slot: source
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t3
+  note: 'pointer off: line 17'
+- statement: taraz-sighting-1998.object-behaviour
+  slot: source
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t4
+  note: 'pointer off: line 17'
+- statement: taraz-sighting-1998.object-behaviour
+  slot: source
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t5
+  note: 'pointer off: line 17'
+- statement: taraz-sighting-1998.object-behaviour
+  slot: source
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t6
+  note: 'pointer off: line 17'
 - statement: taraz-sighting-1998.object-behaviour
   slot: also
   position: 0
@@ -45,10 +103,66 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: taraz-sighting-1998.object-behaviour#t1
+  note: 'pointer off: line 11'
+- statement: taraz-sighting-1998.object-behaviour
+  slot: also
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-e01d8674b7703b3f81c59528b4be2b8df63150766abff6a48c82b19a1c18dd77
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t2
+  note: 'pointer off: line 11'
+- statement: taraz-sighting-1998.object-behaviour
+  slot: also
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-e01d8674b7703b3f81c59528b4be2b8df63150766abff6a48c82b19a1c18dd77
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t3
+- statement: taraz-sighting-1998.object-behaviour
+  slot: also
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-e01d8674b7703b3f81c59528b4be2b8df63150766abff6a48c82b19a1c18dd77
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t4
+- statement: taraz-sighting-1998.object-behaviour
+  slot: also
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-e01d8674b7703b3f81c59528b4be2b8df63150766abff6a48c82b19a1c18dd77
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t5
+- statement: taraz-sighting-1998.object-behaviour
+  slot: also
+  position: 0
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  source_id: s-e01d8674b7703b3f81c59528b4be2b8df63150766abff6a48c82b19a1c18dd77
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.object-behaviour#t6
 - statement: taraz-sighting-1998.calculation-next-day
   slot: source
   position: 0
@@ -83,8 +197,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L43
+  thesis: taraz-sighting-1998.soviet-discs-claim#t1
+- statement: taraz-sighting-1998.soviet-discs-claim
+  slot: source
+  position: 0
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  source_id: s-9c2ddbb30ba2af6e8c2b8dc787c9fa123b4024bbb0666c04697015c3fa0f57ad
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.soviet-discs-claim#t2
+- statement: taraz-sighting-1998.soviet-discs-claim
+  slot: source
+  position: 0
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  source_id: s-9c2ddbb30ba2af6e8c2b8dc787c9fa123b4024bbb0666c04697015c3fa0f57ad
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.soviet-discs-claim#t3
 - statement: taraz-sighting-1998.soviet-discs-claim
   slot: also
   position: 0
@@ -95,8 +230,32 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L39
+  thesis: taraz-sighting-1998.soviet-discs-claim#t1
+  note: 'pointer off: line 43'
+- statement: taraz-sighting-1998.soviet-discs-claim
+  slot: also
+  position: 0
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  source_id: s-74bdf45faa6bf0662021877f16e71a1b1cc8f14419512af7b8a1d729c66ee112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.soviet-discs-claim#t2
+  note: 'pointer off: line 43'
+- statement: taraz-sighting-1998.soviet-discs-claim
+  slot: also
+  position: 0
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  source_id: s-74bdf45faa6bf0662021877f16e71a1b1cc8f14419512af7b8a1d729c66ee112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.soviet-discs-claim#t3
+  note: 'pointer off: line 43'
 - statement: taraz-sighting-1998.soviet-discs-claim
   slot: also
   position: 1
@@ -107,5 +266,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L49
+  thesis: taraz-sighting-1998.soviet-discs-claim#t1
+  note: 'pointer off: line 43'
+- statement: taraz-sighting-1998.soviet-discs-claim
+  slot: also
+  position: 1
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  source_id: s-323da40b58692c5563b2694a39e2c40d73a75111c8ea5b04938912f286fd1936
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.soviet-discs-claim#t2
+  note: 'pointer off: line 43'
+- statement: taraz-sighting-1998.soviet-discs-claim
+  slot: also
+  position: 1
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  source_id: s-323da40b58692c5563b2694a39e2c40d73a75111c8ea5b04938912f286fd1936
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: taraz-sighting-1998.soviet-discs-claim#t3
+  note: 'pointer off: line 43'

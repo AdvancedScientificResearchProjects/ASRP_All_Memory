@@ -1,0 +1,36 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-radin-2006-water-crystals
+statements:
+- statement: ref-radin-2006-water-crystals.record
+  revision: 56561abaf2f3997929b4a8d225369cb78a322c92085f3d51ca9600e74f22b6ab
+  theses:
+  - id: ref-radin-2006-water-crystals.record#t1
+    text_en: Crossref and PubMed (PMID 16979104) list the article in Explore (NY) 2(5):408-411.
+  - id: ref-radin-2006-water-crystals.record#t2
+    text_en: Crossref and PubMed (PMID 16979104) give Sept 2006 as the article's publication date.
+  - id: ref-radin-2006-water-crystals.record#t3
+    text_en: Crossref and PubMed (PMID 16979104) list M. Emoto as a co-author of the Explore (NY) article.
+- statement: ref-radin-2006-water-crystals.finding
+  revision: 7724786f61cd0ad6be2644253f82207b5f108ea612fc9a5b5aa8f4a03b4897ae
+  theses:
+  - id: ref-radin-2006-water-crystals.finding#t1
+    text_en: The abstract describes the water-sample study as a pilot test.
+  - id: ref-radin-2006-water-crystals.finding#t2
+    text_en: The pilot test abstract reports that about 2 000 people in Tokyo directed intention at water samples in California.
+  - id: ref-radin-2006-water-crystals.finding#t3
+    text_en: The pilot test abstract reports that 100 judges rated ice-crystal photographs for aesthetic appeal.
+  - id: ref-radin-2006-water-crystals.finding#t4
+    text_en: The pilot test abstract reports that treated samples scored higher for aesthetic appeal.
+  - id: ref-radin-2006-water-crystals.finding#t5
+    text_en: The pilot test abstract reports P = .001 (one-tailed) for the comparison of aesthetic appeal scores for the water samples.
+- statement: ref-radin-2006-water-crystals.reading
+  revision: fe440da60eabc120989850c3b97132647318d7260e18ee1273cca41bee36d81f
+  theses:
+  - id: ref-radin-2006-water-crystals.reading#t1
+    text_en: The study is a single pilot.
+  - id: ref-radin-2006-water-crystals.reading#t2
+    text_en: The pilot study used subjective aesthetic ratings.
+  - id: ref-radin-2006-water-crystals.reading#t3
+    text_en: The group that ran the pilot study includes M. Emoto.
+  - id: ref-radin-2006-water-crystals.reading#t4
+    text_en: The pilot study does not support water or crystal claims.

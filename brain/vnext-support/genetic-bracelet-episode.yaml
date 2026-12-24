@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: genetic-bracelet-episode
 rows:
 - statement: genetic-bracelet-episode.origin-circumstances
@@ -21,10 +21,64 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L9
+  thesis: genetic-bracelet-episode.device-description#t1
+- statement: genetic-bracelet-episode.device-description
+  slot: source
+  position: 0
+  revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
+  source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.device-description#t2
+- statement: genetic-bracelet-episode.device-description
+  slot: source
+  position: 0
+  revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
+  source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.device-description#t3
+- statement: genetic-bracelet-episode.device-description
+  slot: source
+  position: 0
+  revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
+  source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.device-description#t4
+- statement: genetic-bracelet-episode.device-description
+  slot: source
+  position: 0
+  revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
+  source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.device-description#t5
+- statement: genetic-bracelet-episode.device-description
+  slot: source
+  position: 0
+  revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
+  source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.device-description#t6
 - statement: genetic-bracelet-episode.zeta-reticuli-sequence
   slot: source
   position: 0
@@ -35,8 +89,30 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L15
+  thesis: genetic-bracelet-episode.zeta-reticuli-sequence#t1
+- statement: genetic-bracelet-episode.zeta-reticuli-sequence
+  slot: source
+  position: 0
+  revision: c0783b4185aa27677cfca1461ce6709e05787d2bf706b90545b18630960b08f0
+  source_id: s-852df27c95389257f34f6128dda947331f8670169d5688315c949674495c739a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.zeta-reticuli-sequence#t2
+- statement: genetic-bracelet-episode.zeta-reticuli-sequence
+  slot: source
+  position: 0
+  revision: c0783b4185aa27677cfca1461ce6709e05787d2bf706b90545b18630960b08f0
+  source_id: s-852df27c95389257f34f6128dda947331f8670169d5688315c949674495c739a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.zeta-reticuli-sequence#t3
+  note: 'pointer off: line 21'
 - statement: genetic-bracelet-episode.zeta-reticuli-sequence
   slot: also
   position: 0
@@ -47,8 +123,31 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L21
+  thesis: genetic-bracelet-episode.zeta-reticuli-sequence#t1
+  note: 'pointer off: line 15'
+- statement: genetic-bracelet-episode.zeta-reticuli-sequence
+  slot: also
+  position: 0
+  revision: c0783b4185aa27677cfca1461ce6709e05787d2bf706b90545b18630960b08f0
+  source_id: s-6e20a5ae03094b3add31d2e7694641e3b8ebbe3d271939822ed341047a8057be
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.zeta-reticuli-sequence#t2
+  note: 'pointer off: line 15'
+- statement: genetic-bracelet-episode.zeta-reticuli-sequence
+  slot: also
+  position: 0
+  revision: c0783b4185aa27677cfca1461ce6709e05787d2bf706b90545b18630960b08f0
+  source_id: s-6e20a5ae03094b3add31d2e7694641e3b8ebbe3d271939822ed341047a8057be
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.zeta-reticuli-sequence#t3
 - statement: genetic-bracelet-episode.purpose-vimana-control
   slot: source
   position: 0
@@ -81,10 +180,20 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L29
+  thesis: genetic-bracelet-episode.worn-one-year#t1
+- statement: genetic-bracelet-episode.worn-one-year
+  slot: source
+  position: 0
+  revision: b5f6fe6d67c587158d88d7e340abcacb4b754c6237eb1fec9cb0488d8d395ad7
+  source_id: s-119094d31af01cbd2e3592760c6ea387ec1f676bbcff4bdf78ade9f817ec6193
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: genetic-bracelet-episode.worn-one-year#t2
 - statement: genetic-bracelet-episode.closed-market-claim
   slot: source
   position: 0

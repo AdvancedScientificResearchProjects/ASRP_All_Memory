@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-kekecs-2023-transparent-psi
+statements:
+- statement: ref-kekecs-2023-transparent-psi.result
+  revision: d2a6adc294d265ccae59205565599056e80439d235b46d84f38f83b0a7fcc07f
+  theses:
+  - id: ref-kekecs-2023-transparent-psi.result#t1
+    text_en: Kekecs et al. 2023, Transparent Psi Project (R. Soc. Open Sci. 10:191375, DOI 10.1098/rsos.191375), reports a registered multi-lab replication of a Bem-type guessing task.
+  - id: ref-kekecs-2023-transparent-psi.result#t2
+    text_en: Kekecs et al. 2023 reports 49.89% successful guesses in the replication of a Bem-type guessing task.
+  - id: ref-kekecs-2023-transparent-psi.result#t3
+    text_en: The replication of a Bem-type guessing task in Kekecs et al. 2023 comprised 37,836 trials.
+  - id: ref-kekecs-2023-transparent-psi.result#t4
+    text_en: The chance level for the guessing task in Kekecs et al. 2023 was 50%.
+  - id: ref-kekecs-2023-transparent-psi.result#t5
+    text_en: The Transparent Psi Project replication in Kekecs et al. 2023 tests a laboratory guessing task, not dreams.

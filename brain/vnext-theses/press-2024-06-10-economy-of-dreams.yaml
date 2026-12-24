@@ -1,0 +1,38 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2024-06-10-economy-of-dreams
+statements:
+- statement: press-2024-06-10-economy-of-dreams.seven-person-sync
+  revision: dc9f97c5d826692ac781fb74d7de94221571d03afa39f23fa90c1791af21945b
+  theses:
+  - id: press-2024-06-10-economy-of-dreams.seven-person-sync#t1
+    text_en: Banchenko claims his group has already learned to partially synchronize dreams.
+  - id: press-2024-06-10-economy-of-dreams.seven-person-sync#t2
+    text_en: 'Public claim by Banchenko: His group managed to combine dream elements in a group of seven people.'
+  - id: press-2024-06-10-economy-of-dreams.seven-person-sync#t3
+    text_en: Banchenko says that using AI his group was able to identify common elements in the dreams of the entire group of seven people.
+- statement: press-2024-06-10-economy-of-dreams.dual-use-and-personal
+  revision: 0a0491ab8404561e321faadaaf79d505f07bcb51130b8076597b722e7dd6a53c
+  theses:
+  - id: press-2024-06-10-economy-of-dreams.dual-use-and-personal#t1
+    text_en: Banchenko says Blokhin’s dream cube "could eventually grow into a dual-use technology".
+  - id: press-2024-06-10-economy-of-dreams.dual-use-and-personal#t2
+    text_en: Banchenko says his group’s synchronization research could likewise eventually grow into a dual-use technology.
+  - id: press-2024-06-10-economy-of-dreams.dual-use-and-personal#t3
+    text_en: Banchenko cites the 2019 "Army Collection" article on combat parapsychology.
+  - id: press-2024-06-10-economy-of-dreams.dual-use-and-personal#t4
+    text_en: Banchenko says he personally experienced a method of the kind discussed in connection with combat parapsychology.
+  - id: press-2024-06-10-economy-of-dreams.dual-use-and-personal#t5
+    text_en: Blokhin himself had answered "More likely no than yes" in 2023 on dual use of his dream cube.
+- statement: press-2024-06-10-economy-of-dreams.prophetic-dreambooks
+  revision: b9b6faffde6af35cdddd1d67f60d94a04485466b6c16b2aa81e6498cc1215a47
+  theses:
+  - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks#t1
+    text_en: Banchenko announces a study that he says "will overturn the understanding of the value of dreams".
+  - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks#t2
+    text_en: Banchenko forecasts that "an entire new generation of dream books will appear".
+  - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks#t3
+    text_en: Banchenko forecasts that the new generation of dream books will have very high accuracy.
+  - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks#t4
+    text_en: Banchenko forecasts that the new generation of dream books will have very high value.
+  - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks#t5
+    text_en: Banchenko forecasts "new treatment methods ... for diseases without medication through sleep correction".

@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: pub-gms-gfs-whitepaper
 rows:
 - statement: pub-gms-gfs-whitepaper.doi
@@ -23,8 +23,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-gms-gfs-whitepaper.doi#t1
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 0
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-8cafd10e3a35f3b92b01e91862269f667fbc1471a0d29c1d24f639562374e9d7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t2
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 0
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-8cafd10e3a35f3b92b01e91862269f667fbc1471a0d29c1d24f639562374e9d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t3
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 0
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-8cafd10e3a35f3b92b01e91862269f667fbc1471a0d29c1d24f639562374e9d7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t4
 - statement: pub-gms-gfs-whitepaper.doi
   slot: also
   position: 1
@@ -35,8 +67,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-gms-gfs-whitepaper.doi#t1
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 1
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-81449946fc11d9afa21f05b42da573d7b47ec15f292730d64fa6276a54356bce
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t2
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 1
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-81449946fc11d9afa21f05b42da573d7b47ec15f292730d64fa6276a54356bce
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t3
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 1
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-81449946fc11d9afa21f05b42da573d7b47ec15f292730d64fa6276a54356bce
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t4
 - statement: pub-gms-gfs-whitepaper.doi
   slot: also
   position: 2
@@ -47,8 +111,54 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L518
+  thesis: pub-gms-gfs-whitepaper.doi#t1
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 2
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t2
+  note: 'pointer off: line 520'
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 2
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t3
+  note: 'pointer off: line 519'
+- statement: pub-gms-gfs-whitepaper.doi
+  slot: also
+  position: 2
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.doi#t4
+  note: 'pointer off: line 519'
+- statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
+  slot: source
+  position: 0
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
+  source_id: s-464d88541d6f916f3452f33e43a8e2168f2536e2fe9aa9d0881e49006fb59bcb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t1
 - statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   slot: source
   position: 0
@@ -59,8 +169,7 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t2
 - statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   slot: also
   position: 0
@@ -71,20 +180,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t1
+- statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
+  slot: also
+  position: 0
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
+  source_id: s-c0f066d694312f661d013fb22977133d091cd58c725aed402c2062a6b29ff8ae
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t2
 - statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   slot: also
   position: 1
   revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
   source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t1
+- statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
+  slot: also
+  position: 1
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t2
 - statement: pub-gms-gfs-whitepaper.published-2025-01
   slot: source
   position: 0
@@ -126,12 +255,34 @@ rows:
   position: 0
   revision: 93a2e17b49cddddd34b6d86878adc8fc10b1990b754f9034ca08e37d97cd2073
   source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: pub-gms-gfs-whitepaper.submit-accept-2024-12#t1
+- statement: pub-gms-gfs-whitepaper.submit-accept-2024-12
+  slot: also
+  position: 0
+  revision: 93a2e17b49cddddd34b6d86878adc8fc10b1990b754f9034ca08e37d97cd2073
+  source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.submit-accept-2024-12#t2
+- statement: pub-gms-gfs-whitepaper.submit-accept-2024-12
+  slot: also
+  position: 0
+  revision: 93a2e17b49cddddd34b6d86878adc8fc10b1990b754f9034ca08e37d97cd2073
+  source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-gms-gfs-whitepaper.submit-accept-2024-12#t3
   note: 'pointer off: line 521'
 - statement: pub-gms-gfs-whitepaper.marketing-date-oct-2024
   slot: source

@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-bci-neural-review
+statements:
+- statement: pub-bci-neural-review.no-doi
+  revision: 5ebffdcca111e89e3580d8db366975f39329a2b274115024a67f8000fcb60621
+  theses:
+  - id: pub-bci-neural-review.no-doi#t1
+    text_en: The BCI / Neural Interfaces review is a technical report.
+  - id: pub-bci-neural-review.no-doi#t2
+    text_en: The BCI / Neural Interfaces review has no DOI.
+  - id: pub-bci-neural-review.no-doi#t3
+    text_en: The BCI / Neural Interfaces review has ResearchGate id 396126506.

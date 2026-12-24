@@ -1,0 +1,480 @@
+format: asrp.memory/vnext-theses-1
+entity: arcanum12th-documents
+statements:
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  theses:
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t1
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 68 document records.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t2
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 2504 findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t3
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 618 core findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t4
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1886 raw findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t5
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 920 findings with record status proven.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t6
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1389 findings with record status stated.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t7
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 195 findings with record status open.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t8
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1449 findings with basis study-text.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t9
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1040 findings with basis own-text.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t10
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 15 findings with basis own-data.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t11
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 799 sources after merging duplicates, compared with 842 before merging duplicates.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t12
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 188 resolved sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t13
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 294 probable sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t14
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 317 unresolved sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-12#t15
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 65 run records.
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  theses:
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t1
+    text_en: arcanum12th-documents records 1331 findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t2
+    text_en: arcanum12th-documents records 1173 findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t3
+    text_en: arcanum12th-documents records 618 core findings.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t4
+    text_en: arcanum12th-documents records 380 core findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t5
+    text_en: arcanum12th-documents records 238 core findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t6
+    text_en: arcanum12th-documents records 308 core findings with basis study-text.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t7
+    text_en: arcanum12th-documents records 307 core findings with basis own-text.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t8
+    text_en: arcanum12th-documents records 3 core findings with basis own-data.
+  - id: arcanum12th-documents.k-evidence-2026-12-12#t9
+    text_en: A content hub's `proven` status on own-text means only that the document makes the statement.
+- statement: arcanum12th-documents.society-of-magi-en-truncated
+  revision: 0be36815de8692211c4cc257b71fc098fbf49d29591ba896c2b0d5f31ba02953
+  theses:
+  - id: arcanum12th-documents.society-of-magi-en-truncated#t1
+    text_en: The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 49 lines.
+  - id: arcanum12th-documents.society-of-magi-en-truncated#t2
+    text_en: The Russian file of the school text 'The society of magi (a fragment of the artifacts course)' has 116 lines.
+  - id: arcanum12th-documents.society-of-magi-en-truncated#t3
+    text_en: The final note in the English file of the school text 'The society of magi (a fragment of the artifacts course)' says the English machine translation is incomplete.
+  - id: arcanum12th-documents.society-of-magi-en-truncated#t4
+    text_en: The final note in the English file of the school text 'The society of magi (a fragment of the artifacts course)' points to the Russian original (content.ru.md).
+- statement: arcanum12th-documents.gaia-proven-vs-cited-page
+  revision: bb53c327203cfaf4823f2a21e23b21ef57eeec91ed683d793fc3d971b3aed452
+  theses:
+  - id: arcanum12th-documents.gaia-proven-vs-cited-page#t1
+    text_en: The school text on adrenochrome (a fragment of the course 'The Art of Dreaming, the First Gate') says the Gaia hypothesis 'is currently proven'.
+  - id: arcanum12th-documents.gaia-proven-vs-cited-page#t2
+    text_en: The Wikipedia page the school text on adrenochrome relies on calls the Gaia hypothesis a supposition from 1970.
+  - id: arcanum12th-documents.gaia-proven-vs-cited-page#t3
+    text_en: The Wikipedia page the school text on adrenochrome relies on says many scientists find the Gaia hypothesis weakly supported.
+  - id: arcanum12th-documents.gaia-proven-vs-cited-page#t4
+    text_en: The Wikipedia page the school text on adrenochrome relies on does not say the Gaia hypothesis is proven.
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  theses:
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t1
+    text_en: The school text 'Eleven or all twelve dimensions of your consciousness' says scientists modelled a cortex column in 2015.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t2
+    text_en: The school text 'Eleven or all twelve dimensions of your consciousness' says scientists modelled a cortex column of 0.3 cubic millimetres.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t3
+    text_en: The school text 'Eleven or all twelve dimensions of your consciousness' says scientists recorded the activity of 14 thousand neurons before modelling a cortex column.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t4
+    text_en: The school text 'Eleven or all twelve dimensions of your consciousness' draws on the 2017 paper by Reimann et al. in Frontiers in Computational Neuroscience.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t5
+    text_en: The 2017 paper by Reimann et al. in Frontiers in Computational Neuroscience reports about 31,000 neurons in a model reconstructed from data.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t6
+    text_en: The 2017 paper by Reimann et al. in Frontiers in Computational Neuroscience reports about 8 million connections in a model reconstructed from data.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t7
+    text_en: The 2017 paper by Reimann et al. in Frontiers in Computational Neuroscience does not contain '14 thousand recorded'.
+  - id: arcanum12th-documents.reimann-2017-numbers-misstated#t8
+    text_en: The 2017 paper by Reimann et al. in Frontiers in Computational Neuroscience does not contain '0.3 mm3'.
+- statement: arcanum12th-documents.autonomic-text-kox-study-place
+  revision: 3f3fc461b08f41e66cf16943c81b1d116a018448e975efeef07d5b9b9f94c4d9
+  theses:
+  - id: arcanum12th-documents.autonomic-text-kox-study-place#t1
+    text_en: The school course fragment on conscious control of the autonomic nervous system says 'American scientists' found the cold-tolerance result.
+  - id: arcanum12th-documents.autonomic-text-kox-study-place#t2
+    text_en: The 2014 PNAS endotoxin study that the school course fragment on conscious control of the autonomic nervous system draws on was run at Radboud University Medical Centre, Nijmegen, the Netherlands.
+  - id: arcanum12th-documents.autonomic-text-kox-study-place#t3
+    text_en: The 2014 PNAS endotoxin study that the school course fragment on conscious control of the autonomic nervous system draws on was one randomised trial.
+  - id: arcanum12th-documents.autonomic-text-kox-study-place#t4
+    text_en: The 2014 PNAS endotoxin study that the school course fragment on conscious control of the autonomic nervous system draws on had 12 people per group.
+  - id: arcanum12th-documents.autonomic-text-kox-study-place#t5
+    text_en: The 2014 PNAS endotoxin study that the school course fragment on conscious control of the autonomic nervous system draws on included 10 days of training.
+- statement: arcanum12th-documents.autonomic-text-brown-fat-abstract
+  revision: d72b8389fa6e10bd40c1bdc13ec688461034ee245e71ac34384e3906f41cf5cc
+  theses:
+  - id: arcanum12th-documents.autonomic-text-brown-fat-abstract#t1
+    text_en: The school course fragment that draws on the 2018 NeuroImage paper says scientists noted increased glucose uptake by brown adipose tissue.
+  - id: arcanum12th-documents.autonomic-text-brown-fat-abstract#t2
+    text_en: The abstract of the 2018 NeuroImage paper that the school course fragment draws on says brown adipose tissue activation 'was unremarkable'.
+  - id: arcanum12th-documents.autonomic-text-brown-fat-abstract#t3
+    text_en: Only the abstract of the 2018 NeuroImage paper was read.
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  theses:
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t1
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 68 document records.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t2
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 2513 findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t3
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 618 core findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t4
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1895 raw findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t5
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 920 findings with record status proven.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t6
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1398 findings with record status stated.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t7
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 195 findings with record status open.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t8
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1457 findings with basis study-text.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t9
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1041 findings with basis own-text.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t10
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 15 findings with basis own-data.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t11
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 799 sources after merging duplicates, compared with 842 before merging duplicates.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t12
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 188 resolved sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t13
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 294 probable sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t14
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 317 unresolved sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-13#t15
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 65 run records.
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  theses:
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t1
+    text_en: arcanum12th-documents records 1332 findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t2
+    text_en: arcanum12th-documents records 1181 findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t3
+    text_en: arcanum12th-documents records 618 core findings.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t4
+    text_en: arcanum12th-documents records 380 core findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t5
+    text_en: arcanum12th-documents records 238 core findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t6
+    text_en: arcanum12th-documents records 308 core findings with basis study-text.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t7
+    text_en: arcanum12th-documents records 307 core findings with basis own-text.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t8
+    text_en: arcanum12th-documents records 3 core findings with basis own-data.
+  - id: arcanum12th-documents.k-evidence-2026-12-13#t9
+    text_en: A content hub's `proven` status on own-text means only that the document makes the statement.
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  theses:
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t1
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 68 document records.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t2
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 2513 findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t3
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 618 core findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t4
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1895 raw findings.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t5
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 919 findings with record status proven.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t6
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1399 findings with record status stated.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t7
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 195 findings with record status open.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t8
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1458 findings with basis study-text.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t9
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1040 findings with basis own-text.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t10
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 15 findings with basis own-data.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t11
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 799 sources after merging duplicates, compared with 842 before merging duplicates.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t12
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 212 resolved sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t13
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 330 probable sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t14
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 257 unresolved sources.
+  - id: arcanum12th-documents.k-corpus-2026-12-19#t15
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 67 run records.
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  theses:
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t1
+    text_en: arcanum12th-documents records 1336 findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t2
+    text_en: arcanum12th-documents records 1177 findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t3
+    text_en: arcanum12th-documents records 618 core findings.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t4
+    text_en: arcanum12th-documents records 383 core findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t5
+    text_en: arcanum12th-documents records 235 core findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t6
+    text_en: arcanum12th-documents records 309 core findings with basis study-text.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t7
+    text_en: arcanum12th-documents records 306 core findings with basis own-text.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t8
+    text_en: arcanum12th-documents records 3 core findings with basis own-data.
+  - id: arcanum12th-documents.k-evidence-2026-12-19#t9
+    text_en: A content hub's `proven` status on own-text means only that the document makes the statement.
+- statement: arcanum12th-documents.k-corpus
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  theses:
+  - id: arcanum12th-documents.k-corpus#t1
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 68 document records.
+  - id: arcanum12th-documents.k-corpus#t2
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 2513 findings.
+  - id: arcanum12th-documents.k-corpus#t3
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 618 core findings.
+  - id: arcanum12th-documents.k-corpus#t4
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1895 raw findings.
+  - id: arcanum12th-documents.k-corpus#t5
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 919 findings with record status proven.
+  - id: arcanum12th-documents.k-corpus#t6
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1399 findings with record status stated.
+  - id: arcanum12th-documents.k-corpus#t7
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 195 findings with record status open.
+  - id: arcanum12th-documents.k-corpus#t8
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1458 findings with basis study-text.
+  - id: arcanum12th-documents.k-corpus#t9
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 1040 findings with basis own-text.
+  - id: arcanum12th-documents.k-corpus#t10
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 15 findings with basis own-data.
+  - id: arcanum12th-documents.k-corpus#t11
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 799 sources after merging duplicates, compared with 842 before merging duplicates.
+  - id: arcanum12th-documents.k-corpus#t12
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 212 resolved sources.
+  - id: arcanum12th-documents.k-corpus#t13
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 330 probable sources.
+  - id: arcanum12th-documents.k-corpus#t14
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 257 unresolved sources.
+  - id: arcanum12th-documents.k-corpus#t15
+    text_en: The arcanum12th-documents content hub (standard 1.2) reports 67 run records.
+- statement: arcanum12th-documents.k-evidence
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  theses:
+  - id: arcanum12th-documents.k-evidence#t1
+    text_en: arcanum12th-documents records 1336 findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence#t2
+    text_en: arcanum12th-documents records 1177 findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence#t3
+    text_en: arcanum12th-documents records 618 core findings.
+  - id: arcanum12th-documents.k-evidence#t4
+    text_en: arcanum12th-documents records 383 core findings at evidence level E0.
+  - id: arcanum12th-documents.k-evidence#t5
+    text_en: arcanum12th-documents records 235 core findings at evidence level E1.
+  - id: arcanum12th-documents.k-evidence#t6
+    text_en: arcanum12th-documents records 309 core findings with basis study-text.
+  - id: arcanum12th-documents.k-evidence#t7
+    text_en: arcanum12th-documents records 306 core findings with basis own-text.
+  - id: arcanum12th-documents.k-evidence#t8
+    text_en: arcanum12th-documents records 3 core findings with basis own-data.
+  - id: arcanum12th-documents.k-evidence#t9
+    text_en: A content hub's `proven` status on own-text means only that the document makes the statement.
+- statement: arcanum12th-documents.k-bridges
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  theses:
+  - id: arcanum12th-documents.k-bridges#t1
+    text_en: The document records of arcanum12th-documents hold 47 links to research.
+  - id: arcanum12th-documents.k-bridges#t2
+    text_en: The research links in the document records of arcanum12th-documents come from 23 documents.
+  - id: arcanum12th-documents.k-bridges#t3
+    text_en: The document records of arcanum12th-documents list 40 research links with relation same_topic.
+  - id: arcanum12th-documents.k-bridges#t4
+    text_en: The document records of arcanum12th-documents list 5 research links with relation qualifies.
+  - id: arcanum12th-documents.k-bridges#t5
+    text_en: The document records of arcanum12th-documents list 2 research links with relation undermines.
+  - id: arcanum12th-documents.k-bridges#t6
+    text_en: The document records of arcanum12th-documents list 42 research links with thematic strength.
+  - id: arcanum12th-documents.k-bridges#t7
+    text_en: The document records of arcanum12th-documents list 5 research links with direct strength.
+  - id: arcanum12th-documents.k-bridges#t8
+    text_en: The document records of arcanum12th-documents list 19 research links targeting research-hub.
+  - id: arcanum12th-documents.k-bridges#t9
+    text_en: The document records of arcanum12th-documents list 12 research links targeting hyperbolic-daat-crystal.
+  - id: arcanum12th-documents.k-bridges#t10
+    text_en: The document records of arcanum12th-documents list 12 research links targeting uap-reverse-engineering.
+  - id: arcanum12th-documents.k-bridges#t11
+    text_en: The document records of arcanum12th-documents list 3 research links targeting global-forecasting-system.
+  - id: arcanum12th-documents.k-bridges#t12
+    text_en: The document records of arcanum12th-documents list 1 research link targeting hyperbolic-blood-plasma.
+  - id: arcanum12th-documents.k-bridges#t13
+    text_en: arcanum12th-documents lists 35 document records with verification status pass.
+  - id: arcanum12th-documents.k-bridges#t14
+    text_en: arcanum12th-documents lists 21 document records with verification status pending.
+  - id: arcanum12th-documents.k-bridges#t15
+    text_en: arcanum12th-documents lists 12 document records with verification status none.
+- statement: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy
+  revision: 27bece817204d93688d646bf9e113461834489489a7b52074ab97c573e7951fe
+  theses:
+  - id: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t1
+    text_en: The documents give different bases for the caste doctrine.
+  - id: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t2
+    text_en: One of the documents on the caste doctrine declares its caste statements axioms.
+  - id: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t3
+    text_en: One of the documents grounds the caste doctrine in brain anatomy by retelling a neuroscientist's figure of fortyfold variation.
+  - id: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t4
+    text_en: One of the documents ties the caste doctrine to twelve zodiac stages.
+- statement: arcanum12th-documents.kc-gaia-peer-review-deferred
+  revision: f7b967a4a0d6715dc44b028f7ff06e43c5cdfb651d92e29f9eaaad9fdacc8a53
+  theses:
+  - id: arcanum12th-documents.kc-gaia-peer-review-deferred#t1
+    text_en: Five documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles.
+  - id: arcanum12th-documents.kc-gaia-peer-review-deferred#t2
+    text_en: None of the Five documents that refer to peer-reviewed research or scientific proofs of Gaia names a journal.
+  - id: arcanum12th-documents.kc-gaia-peer-review-deferred#t3
+    text_en: The fragment (Artifacts | Amulets) referenced by the documents on Gaia names Lenton's papers on planetary self-regulation.
+  - id: arcanum12th-documents.kc-gaia-peer-review-deferred#t4
+    text_en: Lenton's papers on planetary self-regulation named in Artifacts | Amulets do not state the Sephiroth structure the teaching builds on them.
+  - id: arcanum12th-documents.kc-gaia-peer-review-deferred#t5
+    text_en: Lenton's papers on planetary self-regulation named in Artifacts | Amulets do not state the system channels the teaching builds on them.
+- statement: arcanum12th-documents.kc-assembly-point-central
+  revision: 7430513ab62066c2eda7267e2e0b3e39643df6d64a32ab88e2b9d137f1938d86
+  theses:
+  - id: arcanum12th-documents.kc-assembly-point-central#t1
+    text_en: Seven documents make the position of the assembly point the master variable of the teaching.
+  - id: arcanum12th-documents.kc-assembly-point-central#t2
+    text_en: In the teaching, the position of the assembly point determines what a person perceives.
+  - id: arcanum12th-documents.kc-assembly-point-central#t3
+    text_en: In the teaching, the position of the assembly point determines a person's caste.
+  - id: arcanum12th-documents.kc-assembly-point-central#t4
+    text_en: In the teaching, the position of the assembly point determines a person's abilities.
+  - id: arcanum12th-documents.kc-assembly-point-central#t5
+    text_en: The teaching defines Magic as the controlled movement of the assembly point by spells, artifacts and practice.
+- statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
+  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  theses:
+  - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t1
+    text_en: The assembly point teaching takes the term 'assembly point' from Castaneda.
+  - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t2
+    text_en: Castaneda describes the assembly point as a luminous point on the cocoon seen by seers.
+  - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t3
+    text_en: The chakra scale (Anahata, Ajna) in the assembly point teaching is the author's addition.
+  - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t4
+    text_en: The extrasensory channels in the assembly point teaching are the author's addition.
+  - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t5
+    text_en: The link between the assembly point and castes is the author's addition.
+  - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t6
+    text_en: The quoted Castaneda passages do not contain the chakra scale (Anahata, Ajna), the extrasensory channels, or the link between the assembly point and castes.
+- statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
+  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  theses:
+  - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t1
+    text_en: One text teaches that the assembly point cannot jump.
+  - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t2
+    text_en: One text teaches that the assembly point moves only smoothly.
+  - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t3
+    text_en: A memoir recounts a one-night reading that left the author 'completely another' person.
+  - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t4
+    text_en: The Assembly Point lecture lists substances as causes of strong shifts of the assembly point.
+  - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t5
+    text_en: The teaching on smooth assembly point movement, the memoir's account of a one-night reading, and the Assembly Point lecture's account of strong shifts differ in emphasis.
+  - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t6
+    text_en: The teaching on smooth assembly point movement, the memoir's account of a one-night reading, and the Assembly Point lecture's account of strong shifts are not shown to exclude each other.
+- statement: arcanum12th-documents.kc-seven-bodies
+  revision: 6657be3ec710257387b9aa1de8d62c7a8dfe6a9874cebcd0f36be376ea51307f
+  theses:
+  - id: arcanum12th-documents.kc-seven-bodies#t1
+    text_en: Four documents teach that a person is a complex of seven bodies.
+  - id: arcanum12th-documents.kc-seven-bodies#t2
+    text_en: In the anatomy taught by the documents, the physical body is one of the seven bodies.
+  - id: arcanum12th-documents.kc-seven-bodies#t3
+    text_en: According to the teaching about seven bodies, subtle bodies have their own organs, mass and structure.
+  - id: arcanum12th-documents.kc-seven-bodies#t4
+    text_en: The documents that teach the anatomy of seven bodies give the author's own courses as their source.
+- statement: arcanum12th-documents.kc-planet-wide-brain-sync
+  revision: 8466591945ccece1d7bda97651a6df82c4656399331f28632ed82634a5b6f8c1
+  theses:
+  - id: arcanum12th-documents.kc-planet-wide-brain-sync#t1
+    text_en: Four documents state that human brains are linked into one planet-wide system.
+  - id: arcanum12th-documents.kc-planet-wide-brain-sync#t2
+    text_en: Two texts use near-identical wording to claim that the brains of all REM sleepers join into a 'biological mainframe'.
+  - id: arcanum12th-documents.kc-planet-wide-brain-sync#t3
+    text_en: Two texts claim that the Schumann resonance synchronises the brains of all living beings.
+  - id: arcanum12th-documents.kc-planet-wide-brain-sync#t4
+    text_en: None of the four documents claiming a planet-wide brain system cites a study of sleeping or synchronised humans.
+- statement: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
+  revision: 35f87e011171b0a40cb6c7d7e55ced76741fa48a741cf90f388900f2e6359211
+  theses:
+  - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t1
+    text_en: Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses.
+  - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t2
+    text_en: The six documents link to the author's own articles, posts and courses on the key mechanisms.
+  - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t3
+    text_en: The six documents do not reproduce the author's own articles, posts and courses on the key mechanisms.
+  - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t4
+    text_en: The corpus holds 102 own-publication sources.
+  - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t5
+    text_en: Own-publication sources appear in 36 documents in the corpus.
+- statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
+  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  theses:
+  - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t1
+    text_en: Castaneda is the outside author the corpus leans on most.
+  - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t2
+    text_en: The corpus has 21 source records for Castaneda.
+  - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t3
+    text_en: The corpus has Castaneda source records in 12 documents.
+  - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t4
+    text_en: The corpus draws the assembly point, the cocoon, recapitulation and the warrior's path from Castaneda.
+  - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t5
+    text_en: One memoir in the corpus prints that Castaneda's claim of reality is doubted.
+  - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t6
+    text_en: Another memoir says the author's group confirmed practically all of Castaneda's account.
+- statement: arcanum12th-documents.kc-chakra-gland-map
+  revision: 5334bf906980266c6527cab64df3b16b4c1ad6042b85c5a5e321f2c0318193e6
+  theses:
+  - id: arcanum12th-documents.kc-chakra-gland-map#t1
+    text_en: The crystals article presents the chakra-to-plexus-and-gland map as a hypothesis in the article's own voice.
+  - id: arcanum12th-documents.kc-chakra-gland-map#t2
+    text_en: The 2020 teaching ties the pineal gland to Ajna.
+  - id: arcanum12th-documents.kc-chakra-gland-map#t3
+    text_en: The 2020 teaching ties the pineal gland to 'true vision'.
+- statement: arcanum12th-documents.kc-decomposition-without-metric
+  revision: 6f6e7ad9d1b97b3c1ae5ae5f42d2911b8c1e292ee63fe2eb20d7e333c2a711e0
+  theses:
+  - id: arcanum12th-documents.kc-decomposition-without-metric#t1
+    text_en: Two articles report that splitting one overloaded agent into several narrow agents improved quality.
+  - id: arcanum12th-documents.kc-decomposition-without-metric#t2
+    text_en: Neither of the two articles on splitting an overloaded agent gives a metric for the decline in quality.
+  - id: arcanum12th-documents.kc-decomposition-without-metric#t3
+    text_en: Neither of the two articles on splitting an overloaded agent gives a metric for the improvement in quality.
+- statement: arcanum12th-documents.kc-lm-studio-guide-twice
+  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  theses:
+  - id: arcanum12th-documents.kc-lm-studio-guide-twice#t1
+    text_en: The LM Studio guide exists as two documents, one English and one Russian.
+  - id: arcanum12th-documents.kc-lm-studio-guide-twice#t2
+    text_en: The English and Russian LM Studio guides state the same mission.
+  - id: arcanum12th-documents.kc-lm-studio-guide-twice#t3
+    text_en: Both LM Studio guides make the same claim from their own testing that 4-bit models reach near-FP16 quality.
+  - id: arcanum12th-documents.kc-lm-studio-guide-twice#t4
+    text_en: Neither the English nor the Russian LM Studio guide gives a measurement for its claim that 4-bit models reach near-FP16 quality.
+  - id: arcanum12th-documents.kc-lm-studio-guide-twice#t5
+    text_en: The English and Russian LM Studio guides give the same verdict.
+  - id: arcanum12th-documents.kc-lm-studio-guide-twice#t6
+    text_en: The Russian LM Studio guide labels itself a draft.
+- statement: arcanum12th-documents.kc-electronics-lessons-unsourced
+  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  theses:
+  - id: arcanum12th-documents.kc-electronics-lessons-unsourced#t1
+    text_en: The five electronics lessons state standard textbook facts about bit and byte, protocols, I2C, flip-flops and the RS latch.
+  - id: arcanum12th-documents.kc-electronics-lessons-unsourced#t2
+    text_en: The five electronics lessons do not identify their sources.
+  - id: arcanum12th-documents.kc-electronics-lessons-unsourced#t3
+    text_en: Some of the five electronics lessons use numbered citation markers without a reference list.
+  - id: arcanum12th-documents.kc-electronics-lessons-unsourced#t4
+    text_en: Source material for the five electronics lessons includes one video file.
+  - id: arcanum12th-documents.kc-electronics-lessons-unsourced#t5
+    text_en: Some of the five electronics lessons give no source material.
+  - id: arcanum12th-documents.kc-electronics-lessons-unsourced#t6
+    text_en: The RS-latch lesson repeats the flip-flop part of the electronics outline.

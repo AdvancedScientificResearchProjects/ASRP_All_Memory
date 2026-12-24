@@ -1,0 +1,96 @@
+format: asrp.memory/vnext-theses-1
+entity: way-home-series
+statements:
+- statement: way-home-series.publication
+  revision: 72c0f76e82f104ab91d71aa828a4886344083ce0a21824deb3c54ccde0a772df
+  theses:
+  - id: way-home-series.publication#t1
+    text_en: The series consists of 11 documents.
+  - id: way-home-series.publication#t2
+    text_en: The series includes parts one to ten plus a separate 'part ten, part II'.
+  - id: way-home-series.publication#t3
+    text_en: According to the metadata, the series was published from 2021-06-07 to 2021-06-30.
+- statement: way-home-series.author-byline
+  revision: 83df93f4f620fe06b7c8a76ef79f5bfcc07a45ef2bafbfea233cb721a94c7bc8
+  theses:
+  - id: way-home-series.author-byline#t1
+    text_en: The text credits the author of the articles (photo and hashtags) as 'Lord Banchenko Denis Yurievich'.
+  - id: way-home-series.author-byline#t2
+    text_en: The articles' metadata field author_id is empty.
+- statement: way-home-series.parts-overview
+  revision: fa6abfa6acf4ede9b9d2358d7cec61f46daba040380bb530f5d62cd1a24cd49b
+  theses:
+  - id: way-home-series.parts-overview#t1
+    text_en: Parts 1-3 of the series cover the Arecibo message and an alleged reply.
+  - id: way-home-series.parts-overview#t2
+    text_en: Part 4 of the series covers official UK/US government UFO/UAP records.
+  - id: way-home-series.parts-overview#t3
+    text_en: Part 5 of the series recounts the author’s account of a childhood encounter.
+  - id: way-home-series.parts-overview#t4
+    text_en: Parts 6-7 of the series cover Area 51 and Bob Lazar.
+  - id: way-home-series.parts-overview#t5
+    text_en: Part 8 of the series covers a reported 1998 sighting.
+  - id: way-home-series.parts-overview#t6
+    text_en: Part 8 of the series covers Soviet-disc claims.
+  - id: way-home-series.parts-overview#t7
+    text_en: Part 9 of the series covers the 'genetic bracelet' episode.
+  - id: way-home-series.parts-overview#t8
+    text_en: Part 10 of the series covers silicon-based life and Mars.
+  - id: way-home-series.parts-overview#t9
+    text_en: Part 10 II of the series gives background on Cosmopoisk, CAUS and a Soviet popular-science publisher.
+- statement: way-home-series.unfinished
+  revision: 6a63c827056fb1e671c5efef89e4cc681beebe3b380c1818f77af3cb465e120e
+  theses:
+  - id: way-home-series.unfinished#t1
+    text_en: Part ten ends with the words 'To be continued...'.
+  - id: way-home-series.unfinished#t2
+    text_en: The document set contains no part later than part ten.
+- statement: way-home-series.title-meaning-open
+  revision: 1adafff414e49437b34ab7404557fc1407daf6e5e82e97eaa622d09e2dcf21ed
+  theses:
+  - id: way-home-series.title-meaning-open#t1
+    text_en: The search on 2026-11-20 found no passage explaining what 'my way home' means in parts 1-11 of the Way Home series.
+  - id: way-home-series.title-meaning-open#t2
+    text_en: The title 'my way home' is not elaborated in parts 1-11 of the series.
+- statement: way-home-series.part6-7-area51
+  revision: 76a058199fee2a96c156ac92323403ee744f903a0081b1843bcd5f08e8295d38
+  theses:
+  - id: way-home-series.part6-7-area51#t1
+    text_en: Parts six and seven describe the history of the Area 51 test site.
+  - id: way-home-series.part6-7-area51#t2
+    text_en: Parts six and seven describe the account of Bob Lazar.
+- statement: way-home-series.part10-silicon-mars
+  revision: b2ebe02ff50796a56fe32e93f837121e6329f94a9c0c56dd575e8fcf0753df02
+  theses:
+  - id: way-home-series.part10-silicon-mars#t1
+    text_en: In part ten, the author argues that silicon-hydrogen life is plausible, citing a 1969 silicon-biology study.
+  - id: way-home-series.part10-silicon-mars#t2
+    text_en: In part ten, the author argues that the international race to Mars suggests Mars is not as uninhabited as many assume.
+- statement: way-home-series.part10ii-background
+  revision: 37d82b2e2be3b104beb7bf935c1cfe67ceaf40bc5c9cd7676033e4d31a149100
+  theses:
+  - id: way-home-series.part10ii-background#t1
+    text_en: Part ten II consists mostly of encyclopedic background.
+  - id: way-home-series.part10ii-background#t2
+    text_en: Part ten II gives encyclopedic background on the Cosmopoisk association and dates its founding to 1980.
+  - id: way-home-series.part10ii-background#t3
+    text_en: Part ten II gives encyclopedic background on the CAUS disclosure group and dates it to 1977.
+  - id: way-home-series.part10ii-background#t4
+    text_en: Part ten II describes a newspaper report on CIA UFO files and dates the report to 1979.
+  - id: way-home-series.part10ii-background#t5
+    text_en: Part ten II includes a personal note about the author's childhood reading.
+- statement: way-home-series.cited-en-wikipedia-pages-missing
+  revision: d751591e9ec400caea75c1aecfb881460f0f227768949e70c8fff36281f49fd7
+  theses:
+  - id: way-home-series.cited-en-wikipedia-pages-missing#t1
+    text_en: Four English Wikipedia pages cited in the Way Home series return HTTP 404, so the links point to missing English pages.
+  - id: way-home-series.cited-en-wikipedia-pages-missing#t2
+    text_en: The English Wikipedia page Biogenic_radiation cited in the Way Home series returns HTTP 404.
+  - id: way-home-series.cited-en-wikipedia-pages-missing#t3
+    text_en: The English Wikipedia page National_Center_for_Space_Communications cited in the Way Home series returns HTTP 404.
+  - id: way-home-series.cited-en-wikipedia-pages-missing#t4
+    text_en: The English Wikipedia page Oleg_Rzhiga cited in the Way Home series returns HTTP 404.
+  - id: way-home-series.cited-en-wikipedia-pages-missing#t5
+    text_en: The English Wikipedia page Cosmopoisk cited in the Way Home series returns HTTP 404.
+  - id: way-home-series.cited-en-wikipedia-pages-missing#t6
+    text_en: The wording quoted in the Way Home series for Biogenic_radiation, National_Center_for_Space_Communications, Oleg_Rzhiga and Cosmopoisk exists on Russian-language Wikipedia pages.

@@ -1,0 +1,10 @@
+format: asrp.memory/vnext-theses-1
+entity: waverox
+statements:
+- statement: waverox.partner-collaborations-page
+  revision: 363b2a12fbe3209442165a3056c1fc42c3b2996dd2fa847cdfa733665dc17abc
+  theses:
+  - id: waverox.partner-collaborations-page#t1
+    text_en: The collaborations page co-mentions Waverox (neurointerface / cognitive analytics) with another neurointerface maker in the context of neurophysiological studies.
+  - id: waverox.partner-collaborations-page#t2
+    text_en: There are no repository documents for Waverox.

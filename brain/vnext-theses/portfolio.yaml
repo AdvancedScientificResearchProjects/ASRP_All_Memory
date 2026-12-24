@@ -1,0 +1,72 @@
+format: asrp.memory/vnext-theses-1
+entity: portfolio
+statements:
+- statement: portfolio.site-order-products-then-studies
+  revision: d60112b7448fc02c570e5f6fd54a8fbad4bdf8840ff90e942afaf99c547b8dd7
+  theses:
+  - id: portfolio.site-order-products-then-studies#t1
+    text_en: The projects list has no group headings.
+  - id: portfolio.site-order-products-then-studies#t2
+    text_en: Items 1-13 of the projects list are products, platforms and channels (GFS ... Inspira-X).
+  - id: portfolio.site-order-products-then-studies#t3
+    text_en: Items 14-18 of the projects list are the five studies whose names end in 'Study'.
+  - id: portfolio.site-order-products-then-studies#t4
+    text_en: The grouping of the projects list is by order and name only.
+- statement: portfolio.site-status-labels-nine
+  revision: 6edff4b9b7d088cb5d6d72a1295d094f8b22f3d843920805f3390845568e7bd7
+  theses:
+  - id: portfolio.site-status-labels-nine#t1
+    text_en: The asrp.tech research-portfolio page gives a status label to nine programmes only.
+  - id: portfolio.site-status-labels-nine#t2
+    text_en: The asrp.tech research-portfolio page labels seven programmes Active.
+  - id: portfolio.site-status-labels-nine#t3
+    text_en: The asrp.tech research-portfolio page labels DAAT Crystal Active.
+  - id: portfolio.site-status-labels-nine#t4
+    text_en: The asrp.tech research-portfolio page labels Blood Plasma Active.
+  - id: portfolio.site-status-labels-nine#t5
+    text_en: The asrp.tech research-portfolio page labels Saccharomyces Active.
+  - id: portfolio.site-status-labels-nine#t6
+    text_en: The asrp.tech research-portfolio page labels Agriculture Active.
+  - id: portfolio.site-status-labels-nine#t7
+    text_en: The asrp.tech research-portfolio page labels UAP Active.
+  - id: portfolio.site-status-labels-nine#t8
+    text_en: The asrp.tech research-portfolio page labels GFS Active.
+  - id: portfolio.site-status-labels-nine#t9
+    text_en: The asrp.tech research-portfolio page labels ASRP.art Active.
+  - id: portfolio.site-status-labels-nine#t10
+    text_en: The asrp.tech research-portfolio page labels two programmes Development.
+  - id: portfolio.site-status-labels-nine#t11
+    text_en: The asrp.tech research-portfolio page labels ASRP.drift (PlayOne) Development.
+  - id: portfolio.site-status-labels-nine#t12
+    text_en: The asrp.tech research-portfolio page labels Global Mental System Development.
+- statement: portfolio.daat-product-not-a-row
+  revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
+  theses:
+  - id: portfolio.daat-product-not-a-row#t1
+    text_en: The projects list has no separate row for the DAAT Crystal product.
+  - id: portfolio.daat-product-not-a-row#t2
+    text_en: The projects list includes the DAAT Crystal Study as item 14.
+  - id: portfolio.daat-product-not-a-row#t3
+    text_en: The ecosystem map lists DAAT Crystal as its own product component.
+- statement: portfolio.dance-no-study
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  theses:
+  - id: portfolio.dance-no-study#t1
+    text_en: The ecosystem map describes ASRP.dance as a research-project stage.
+  - id: portfolio.dance-no-study#t2
+    text_en: The ecosystem map describes ASRP.dance as having no published study.
+  - id: portfolio.dance-no-study#t3
+    text_en: The ASRP.dance activation target is a target, not a result.
+  - id: portfolio.dance-no-study#t4
+    text_en: The ecosystem map's own evidence table marks its account of ASRP.dance as stated.
+- statement: portfolio.fashion-listing-only
+  revision: 44df3a053a110addb17f58531e7569d33c70512d0c8e9b54f2d55ad8b6949fb0
+  theses:
+  - id: portfolio.fashion-listing-only#t1
+    text_en: The ecosystem map describes ASRP.fashion as 'living biocompatible textiles grown ... under hyperbolic + quantum field exposure'.
+  - id: portfolio.fashion-listing-only#t2
+    text_en: The ecosystem map lists ASRP.fashion under Active Development.
+  - id: portfolio.fashion-listing-only#t3
+    text_en: The sources contain no experiment, prototype or product document for ASRP.fashion.
+  - id: portfolio.fashion-listing-only#t4
+    text_en: The base for ASRP.fashion is the hyperbolic platform family.
