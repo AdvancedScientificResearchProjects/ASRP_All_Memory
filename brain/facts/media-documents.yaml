@@ -98,9 +98,9 @@ facts:
   say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1271 (ядро 237, сырьё
     1034; статус записи proven 679, stated 492, open 100; основа own-text 744, study-text 527), источников 235 (опознано 94,
     вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.'
-  note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
-    and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest still says 1280 because
-    a privacy sweep later removed findings.'
+  note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agreed on 2026-12-09. The
+    corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest
+    still says 1280 because a privacy sweep later removed findings. It also replaces media-documents.k-corpus-2026-12-12.'
   status: stated
   provenance:
     author: unknown
@@ -123,7 +123,7 @@ facts:
   say_ru: 'Выводы media-documents по уровню опоры: E0 997, E1 274; ядро 237 по уровню E0 174, E1 63, по основе own-text 152,
     study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: recounted from
-    the files after the privacy sweep.'
+    the files after the privacy sweep. It also replaces media-documents.k-evidence-2026-12-12.'
   status: stated
   provenance:
     author: unknown

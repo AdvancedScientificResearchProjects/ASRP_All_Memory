@@ -258,7 +258,7 @@ statements:
       over corner branch feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next
       full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
 - id: media-documents.k-corpus
-  revision: 670bf977339628a66b82be7bb6d1768ee4624850468b2ac38f25eb27ebda234f
+  revision: cb4639807ff2ba144ca2df970343e2520cf06ffbe667e9a25fa3216b16405e4d
   order:
   - id
   - claim
@@ -313,16 +313,16 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is
-      agent-made and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest still says
-      1280 because a privacy sweep later removed findings.'
+    note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agreed on 2026-12-09.
+      The corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest
+      still says 1280 because a privacy sweep later removed findings. It also replaces media-documents.k-corpus-2026-12-12.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:fullcheck-2026-12-24
 - id: media-documents.k-evidence
-  revision: 5a5ce30dca21396f5e72b15175024aa913e344b420389ae3549a8f3e5068c0f3
+  revision: 50eb37375b78366e4cbfcfe6836731d503dcd9891eadc9b8a5d2ad8c8fd89fcf
   order:
   - id
   - claim
@@ -367,7 +367,7 @@ statements:
   disputes: []
   extensions:
     note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: recounted from
-      the files after the privacy sweep.'
+      the files after the privacy sweep. It also replaces media-documents.k-evidence-2026-12-12.'
     provenance:
       author: unknown
       publisher: unknown
@@ -1855,4 +1855,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-checksum: b5c1eb02a27fcf3154966f181c8aeaf97aeda3aad01873e02baf462acb84f9f0
+checksum: 4d577dcba2ad07740cee949905e8548965de3438ab731fe15d0dc601a516ef1e

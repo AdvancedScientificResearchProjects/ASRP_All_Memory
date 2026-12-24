@@ -132,7 +132,7 @@ facts:
   origin: agent:2026-11-20
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
-    two of the seven dreams came after the course (induction paper, p. 5).'
+    two of the seven participants had the dream after the course (induction paper, p. 5).'
 - id: pub-banchenko-market.drug-market-section
   claim: The article treats prescription dementia drugs (donepezil, galantamine, memantine, rivastigmine) as 'one of the main
     components' of the lucid-dream market and prints their Russian sales for 2020-2022 (total 25,087.9 to 41,679.7 thousand

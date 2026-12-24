@@ -219,7 +219,7 @@ facts:
   verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.s-blp-8
   claim: 'Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels,
-    manuscript, 30 donors; no data, fixed A/B/C order, plans only.'
+    manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only.'
   status: open
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
   as_of: 2026-11-19
@@ -411,8 +411,9 @@ facts:
   external: caveat
   say_en: The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
   say_ru: Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано.
-  note: 'New version 2026-12-24: the donor count is located (table of sets per patient, README.md:138); the earlier version
-    said it was not. A single operator is still not found.'
+  note: 'New version 2026-12-24: the donor count is located (README.md:138; table of sets per patient in the 2026-03-14 report,
+    lines 37-45); the earlier version said it was not. The article DOI 10.66082/asrp-2026-003 says seven donors with complete
+    triplets; the repository table gives five. A single operator is still not found.'
   supersedes: hyperbolic-blood-plasma.c19-data-unlocated@2026-11-20
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/README.md:138

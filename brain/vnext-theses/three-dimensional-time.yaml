@@ -11,10 +11,10 @@ statements:
   - id: three-dimensional-time.kletetschka-doi#t3
     text_en: Kletetschka's work is NOT an ASRP work.
 - statement: three-dimensional-time.definition
-  revision: 851fc54d50358757c11847cf313eef95ac094894387db8a2dfb4c3008f3a9fc6
+  revision: 545630c96035c59b05db2d99e2cd809fe231d333c658afef2ddd089d1b66ea8f
   theses:
   - id: three-dimensional-time.definition#t1
-    text_en: "ASRP separately uses a T+/T0/T- notation in its own texts; the external 3DT paper is not a source for it."
+    text_en: "ASRP separately uses a T+/T0/T- notation in its own texts; the abstract of the external 3DT paper does not use it."
   - id: three-dimensional-time.definition#t2
     text_en: '3DT is an EXTERNAL publication: Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045.'
   - id: three-dimensional-time.definition#t3

@@ -54,7 +54,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: three-dimensional-time.definition
-  revision: 851fc54d50358757c11847cf313eef95ac094894387db8a2dfb4c3008f3a9fc6
+  revision: 545630c96035c59b05db2d99e2cd809fe231d333c658afef2ddd089d1b66ea8f
   order:
   - id
   - claim
@@ -72,8 +72,8 @@ statements:
   - verified_by
   assertion:
     claim: '3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045,
-      Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the external paper is
-      not a source for it.'
+      Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the abstract of the external
+      paper does not use it.'
     status: stated
     external: caveat
     say_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
@@ -107,7 +107,8 @@ statements:
       author: Gunther Kletetschka
       publisher: World Scientific Pub Co Pte Ltd
       archive: unknown
-    note: 'New version 2026-12-24: the T+/T0/T- notation is ASRP''s own label and was attributed to the external paper.'
+    note: 'New version 2026-12-24: the T+/T0/T- notation was attributed to the external paper; its abstract does not use it
+      (full text not opened). The ecosystem map cites the paper as a theoretical anchor.'
     verified_by: agent:fullcheck-2026-12-24
 - id: three-dimensional-time.kletetschka-record-2026-11-20
   revision: 337741f3778360dea27240ffe3dd1823251b084ba7e3505a948984cebd44635b
@@ -205,4 +206,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: ecd14c56509ca909d99815eb63fa352bdfe3f1105cb1fcd4be4876d2cfe21c74
+checksum: c57c4f5a7bf33e2f7346d8a744999a7d7065b2fd3d530404c84d32aebbdb36bb

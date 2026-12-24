@@ -21,3 +21,5 @@ facts:
   note: 'New version 2026-12-24: pages 66-69 per the press archive; "first" and the mention of ASRP.art itself are not established
     by the annotation.'
   verified_by: agent:fullcheck-2026-12-24
+  also:
+  - sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8

@@ -128,14 +128,14 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-7#t6
     text_en: KZ 2025/1095.1 is an application, not a patent.
 - statement: hyperbolic-blood-plasma.s-blp-8
-  revision: 54d5d1f04821300f4bdf939ddfa686c7b5fc3621cec1d222270cc3166c640844
+  revision: d975b66707a93cd491206f6eb39de933b5ac0cbd44e91dff7c14e40ddb72f7a1
   theses:
   - id: hyperbolic-blood-plasma.s-blp-8#t1
     text_en: 'Not done: clotting-time measurement (the predeclared primary outcome).'
   - id: hyperbolic-blood-plasma.s-blp-8#t2
     text_en: 'Not done: biochemical panel, randomized blinding labels, manuscript and 30 donors.'
   - id: hyperbolic-blood-plasma.s-blp-8#t3
-    text_en: There are no data; the labels are a fixed A/B/C order, and only plans exist.
+    text_en: There are no data for these items; the labels are a fixed A/B/C order, and only plans exist.
 - statement: hyperbolic-blood-plasma.oq-blp-1
   revision: d656d7d2fdf849aa0f251c1842100b569ed4febc9424feba00b94cb038257489
   theses:
@@ -237,7 +237,7 @@ statements:
   - id: hyperbolic-blood-plasma.first-concept-text#t3
     text_en: The "Time as Medicine" workspace record was created two days after plasma data collection began (2026-01-24).
 - statement: hyperbolic-blood-plasma.c19-data-unlocated
-  revision: 2842fe587071fa31e2e7ea6fd974ea4e4584f5b305994b935634d933acb2f6ae
+  revision: 9f33040f34bba76e1dd111e162b10ae61619c45bf1a71f81ec75da823a38be41
   theses:
   - id: hyperbolic-blood-plasma.c19-data-unlocated#t1
     text_en: "The 19 triplets come from 5 donors."

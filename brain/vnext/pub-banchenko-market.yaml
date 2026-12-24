@@ -353,7 +353,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
 - id: pub-banchenko-market.induction-result-as-restated
-  revision: b08b95714ca87fdb612452b51cf8597265ad1c4df2d5daa48b84b64e022c90cd
+  revision: ab0113d87ba7ef31ac76bc10a70fd2da23d4621852dca37184d5d39d67b3a464
   order:
   - id
   - claim
@@ -415,7 +415,7 @@ statements:
     verified_by: agent:fullcheck-2026-12-24
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
-      two of the seven dreams came after the course (induction paper, p. 5).'
+      two of the seven participants had the dream after the course (induction paper, p. 5).'
 - id: pub-banchenko-market.drug-market-section
   revision: 76577967d219382242bc8e8b5ab984b38bcf14d1b05673d365cd372e55bfeab2
   order:
@@ -751,4 +751,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: b6bd19821d3f81dd09198658c81d7c3e007f595d1e9d471c660c4ce781b11ee9
+checksum: 71eab8cf5d115f01e0096547d0722769c2c19a917cb17a98b80f2c8f7756db16

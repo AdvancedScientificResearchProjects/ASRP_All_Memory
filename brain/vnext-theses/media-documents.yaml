@@ -87,7 +87,7 @@ statements:
   - id: media-documents.k-bridges-2026-12-13#t15
     text_en: 'The media-documents document records have these verification statuses: pending 20, pass 10, none 1.'
 - statement: media-documents.k-corpus
-  revision: 670bf977339628a66b82be7bb6d1768ee4624850468b2ac38f25eb27ebda234f
+  revision: cb4639807ff2ba144ca2df970343e2520cf06ffbe667e9a25fa3216b16405e4d
   theses:
   - id: media-documents.k-corpus#t1
     text_en: The media-documents knowledge corner is a content hub under standard 1.2.
@@ -120,7 +120,7 @@ statements:
   - id: media-documents.k-corpus#t15
     text_en: The media-documents knowledge corner contains 30 run records.
 - statement: media-documents.k-evidence
-  revision: 5a5ce30dca21396f5e72b15175024aa913e344b420389ae3549a8f3e5068c0f3
+  revision: 50eb37375b78366e4cbfcfe6836731d503dcd9891eadc9b8a5d2ad8c8fd89fcf
   theses:
   - id: media-documents.k-evidence#t1
     text_en: "media-documents records 997 findings at evidence level E0."

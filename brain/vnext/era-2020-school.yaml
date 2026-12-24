@@ -327,7 +327,7 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:136 -> content.en.md:135 New version 2026-12-21 (round
       4 narrowing): "later added" replaced by the author''s own wording (initially not planned); say attributed to the author.'
 - id: era-2020-school.system-channels-are-arcana
-  revision: 5097245948e2d31bfbfc99293e19f0c16ce686614521e0e7cb52914a8bc34c8a
+  revision: 3d9eeaab063d4d9e065b8593acb889bfb8695af35bfa519a7fae1eaaccdebaba
   order:
   - id
   - claim
@@ -351,7 +351,7 @@ statements:
     say_en: 'The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.'
     say_ru: 'Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.'
   qualifiers:
-    as_of: '2020-10-09'
+    as_of: '2021-03-15'
     checked: '2026-12-24'
   provenance:
     origin: sleep:B2
@@ -533,4 +533,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 218532b6274cc6769a16f4779ee241ca0180cfbe47f47a0d4712ad21e610a1fa
+checksum: 26fdda9eb29197530111dd59ae88d0d5fce98d62f66f3e8c4851cbf7b7458e64

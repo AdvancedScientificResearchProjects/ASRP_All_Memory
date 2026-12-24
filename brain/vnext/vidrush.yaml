@@ -13,7 +13,7 @@ sources:
   s-fabf6d5371ba7ef2ed4caa762ff41ce84ccfa4721b69f0b8b565f4c7640e5471: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:58-63
 statements:
 - id: vidrush.derivative-fanout
-  revision: f41f117d4530f5e7e4a584a1b1d32d6506d88d5fc09520c36e3ca92a40cd5393
+  revision: af7e312c84b4923556d191c2a8bddc8d28b938d19951ea22d607dc9f46b93b72
   order:
   - id
   - claim
@@ -35,10 +35,10 @@ statements:
       people. The map does not show the fan-out running.'
     status: stated
     external: 'no'
-    say_en: ASRP's plan is to produce most social posts automatically from a few primary materials; the public map shows a
-      target, not a running system.
-    say_ru: По плану ASRP большинство соцпостов должно автоматически производиться из нескольких первичных материалов; открытая
-      карта показывает цель, а не работающую систему.
+    say_en: ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target,
+      not a running system.
+    say_ru: По плану ASRP каждый исходный материал автоматически превращается примерно в 11 публикаций; открытая карта показывает
+      цель, а не работающую систему.
   qualifiers:
     as_of: '2026-11-19'
     checked: '2026-12-24'
@@ -76,4 +76,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it.'
-checksum: 8a6951ac00371f7854e33adc7dd3758934b32eb18d178f34943bd4507e9792c5
+checksum: 6e5721c869e4c5db57170a5cf44c3d3878f9b013eacfe58f1c9cc65a3c99d541

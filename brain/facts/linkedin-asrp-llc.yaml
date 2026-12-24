@@ -18,7 +18,7 @@ facts:
   as_of: '2026-11-19'
   checked: '2026-12-24'
   external: caveat
-  say_en: ASRP has a LinkedIn company page with about 50+ followers.
+  say_en: ASRP has a LinkedIn company page with 50+ followers.
   say_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
   supersedes: linkedin-asrp-llc.company-page@2026-11-19
   note: 'New version 2026-12-24: "50-65 followers", "8 employees" and "St. Petersburg FL" removed; the public source gives

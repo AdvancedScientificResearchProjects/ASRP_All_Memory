@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: banchenko-algorithm
 statements:
 - statement: banchenko-algorithm.first-appearance
-  revision: 40fefb9303d4b219a032cb63e204850673f44b3dd69623dcd44733b102765792
+  revision: 88cb3d449f7ace52631faec533937966b4bb803c64ed00f12b2bb64ad8dbdfd4
   theses:
   - id: banchenko-algorithm.first-appearance#t1
     text_en: The Banchenko Algorithm is first documented in the paper in Brain and Nerves, which the publisher dates 2023-03-24 and Crossref lists under issue year 2022 (open conflict).

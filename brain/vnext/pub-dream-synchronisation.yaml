@@ -266,7 +266,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-dream-synchronisation.train-example
-  revision: e585cb186b258f42639f53c4a54c301d33010b58a6e79a8942617d06cbed468f
+  revision: bfd0ad7279b82b80628ae213dfd08023eb3b6a06757b742e4022804fdb644009
   order:
   - id
   - claim
@@ -281,6 +281,7 @@ statements:
   - supersedes
   - origin
   - note
+  - also
   assertion:
     claim: The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train
       dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member "had a vivid
@@ -306,13 +307,20 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-3b0f75502567f48a1a07589783df6b96c462c2d23f15a445971e3032fa226546
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: the paper says the member had the experience; it does not say that the group was told about
-      it.'
+    note: 'New version 2026-12-24: wording follows p. 11 ("had a vivid experience related to a train"); the table on p. 10
+      calls it an "active discussed experience of one member". The paper does not call it a journey.'
 - id: pub-dream-synchronisation.own-alternative-explanation
   revision: 80366da945b8ca03df3a7a415f0b2b37f0bd5875614eb8e5b47f352c2002ab3d
   order:
@@ -798,4 +806,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 80f9d088629e39e3e6f5f5f3109196f78e1ee1a5a85109aba9f38e38b89f2a55
+checksum: 6e33d75e6beefa95d837e0cbb2f3369e14884d8c0fb37273b8c47e12b1d6e281

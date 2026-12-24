@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: asrp-ecosystem-map
 statements:
 - statement: asrp-ecosystem-map.claims-vs-evidence-count
-  revision: e37e35bf940de58ffcdaba8b160c97573ec96c097aead4dc075fddaa0d59afc9
+  revision: 9f10587e4cb6da1786728e335bddf99eb708c5716b1d02bd32b771dffb3dcfc2
   theses:
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t1
     text_en: Thirteen detail pages each end with an evidence-status table.
@@ -11,7 +11,7 @@ statements:
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t3
     text_en: "The largest NOT VERIFIED row counts are TRACK_RECORD 14, OUTREACH 12, PATHS_TO_MONEY_RESEARCH 12, ECOSYSTEM 11, PATHS_TO_MONEY_PRODUCTS 11, LEGAL_ENTITIES 9."
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t4
-    text_en: "A fourteenth page, VALUATION, has one more NOT VERIFIED row."
+    text_en: "A fourteenth page, VALUATION, has one more NOT VERIFIED row and one marked STATED / NOT VERIFIED."
 - statement: asrp-ecosystem-map.uk-reinstatement-claim
   revision: ae98e8a38831e178c6b00f6d499dff49c1b234ecfa9e32330676c44dddcfa0f9
   theses:

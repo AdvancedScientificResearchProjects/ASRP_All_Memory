@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f: sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
 statements:
 - id: asrp-art.printed-mention-2024
-  revision: a86788214183cf7e7eae7c9b6e91e47bca399e69185f31acf9b29af815665a7c
+  revision: e451668bb9ce3aacba47c9876f62b948e44dd83ba95f2f2f8912521cc54e243a
   order:
   - id
   - claim
@@ -26,6 +27,7 @@ statements:
   - supersedes
   - note
   - verified_by
+  - also
   assertion:
     claim: 'The article ''Awakening of art: creativity through lucid dreams...'' appeared in the magazine ''Russkaya Galereya
       XXI'' no. 6/2024, pp. 66-69 (panor.ru). The published annotation names ASRP; whether the text names ASRP.art was not
@@ -50,6 +52,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -61,4 +70,4 @@ statements:
     note: 'New version 2026-12-24: pages 66-69 per the press archive; "first" and the mention of ASRP.art itself are not established
       by the annotation.'
     verified_by: agent:fullcheck-2026-12-24
-checksum: 6fcfd62f012a8f52368ae4d6a4e672ba40804f2826dcb86aeec72318d5a7c15a
+checksum: 91e05be2367aa20807bc1c2f233bf363a792b0bca4ddb307df4ed0d0b6c2dbfd

@@ -757,7 +757,7 @@ statements:
       for the time-lapse, model and patent statements.'
     verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.s-blp-8
-  revision: 54d5d1f04821300f4bdf939ddfa686c7b5fc3621cec1d222270cc3166c640844
+  revision: d975b66707a93cd491206f6eb39de933b5ac0cbd44e91dff7c14e40ddb72f7a1
   order:
   - id
   - claim
@@ -775,7 +775,7 @@ statements:
   - verified_by
   assertion:
     claim: 'Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding
-      labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only.'
+      labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only.'
     status: open
     external: caveat
     say_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them,
@@ -1307,7 +1307,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-blood-plasma.c19-data-unlocated
-  revision: 2842fe587071fa31e2e7ea6fd974ea4e4584f5b305994b935634d933acb2f6ae
+  revision: 9f33040f34bba76e1dd111e162b10ae61619c45bf1a71f81ec75da823a38be41
   order:
   - id
   - claim
@@ -1365,8 +1365,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-    note: 'New version 2026-12-24: the donor count is located (table of sets per patient, README.md:138); the earlier version
-      said it was not. A single operator is still not found.'
+    note: 'New version 2026-12-24: the donor count is located (README.md:138; table of sets per patient in the 2026-03-14
+      report, lines 37-45); the earlier version said it was not. The article DOI 10.66082/asrp-2026-003 says seven donors
+      with complete triplets; the repository table gives five. A single operator is still not found.'
     verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.comparative-llm-p-exact
   revision: 1ed6f41587708b16a467079a425f86e27d83bef0db646b1ab5325c7a24617589
@@ -2334,4 +2335,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
-checksum: bbe024b73aa6beeaf35c56d66e263b91358e04c14c2b7fc92cf8157c2d72c124
+checksum: 76f1ac6c2565e24cc9143f3182f72221c9822574a8172ca5077884d3a5a0a4b4

@@ -91,8 +91,10 @@ facts:
     четверым из восьми, всего семь снов против одного раньше.
   supersedes: pub-dream-synchronisation.train-example@2026-11-20
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: the paper says the member had the experience; it does not say that the group was told about
-    it.'
+  note: 'New version 2026-12-24: wording follows p. 11 ("had a vivid experience related to a train"); the table on p. 10 calls
+    it an "active discussed experience of one member". The paper does not call it a journey.'
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10
 - id: pub-dream-synchronisation.own-alternative-explanation
   claim: 'The Results section names the alternative itself: ''the potential impact of dream recall training and an increase
     in discipline towards dream journaling over time should not be ruled out'', and the abstract says ''The systematic keeping

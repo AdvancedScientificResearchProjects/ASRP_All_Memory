@@ -17,10 +17,10 @@ facts:
   as_of: '2026-11-19'
   checked: '2026-12-24'
   external: 'no'
-  say_en: ASRP's plan is to produce most social posts automatically from a few primary materials; the public map shows a target,
+  say_en: ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target,
     not a running system.
-  say_ru: По плану ASRP большинство соцпостов должно автоматически производиться из нескольких первичных материалов; открытая
-    карта показывает цель, а не работающую систему.
+  say_ru: По плану ASRP каждый исходный материал автоматически превращается примерно в 11 публикаций; открытая карта показывает
+    цель, а не работающую систему.
   supersedes: vidrush.derivative-fanout@2026-11-19
   verified_by: agent:fullcheck-2026-12-24
   note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it.'

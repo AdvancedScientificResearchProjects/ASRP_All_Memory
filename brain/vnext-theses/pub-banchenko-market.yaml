@@ -23,7 +23,7 @@ statements:
   - id: pub-banchenko-market.full-text-located#t9
     text_en: The axionetic-art study's reports folder holds nothing else for the article besides the README and figures.
 - statement: pub-banchenko-market.induction-result-as-restated
-  revision: b08b95714ca87fdb612452b51cf8597265ad1c4df2d5daa48b84b64e022c90cd
+  revision: ab0113d87ba7ef31ac76bc10a70fd2da23d4621852dca37184d5d39d67b3a464
   theses:
   - id: pub-banchenko-market.induction-result-as-restated#t1
     text_en: The article's restatement of the 2023 induction pilot reports 18 participants.

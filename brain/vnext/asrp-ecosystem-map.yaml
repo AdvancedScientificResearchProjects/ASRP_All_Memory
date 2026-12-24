@@ -72,7 +72,7 @@ sources:
   s-825708f848c8560fe605a40080d5228900caeba6ebf95b7faf30e8e1c58cbd53: sources/ecosystem-map/docs/VALUATION.md:35
 statements:
 - id: asrp-ecosystem-map.claims-vs-evidence-count
-  revision: e37e35bf940de58ffcdaba8b160c97573ec96c097aead4dc075fddaa0d59afc9
+  revision: 9f10587e4cb6da1786728e335bddf99eb708c5716b1d02bd32b771dffb3dcfc2
   order:
   - id
   - claim
@@ -92,7 +92,7 @@ statements:
   assertion:
     claim: 'Thirteen detail pages each end with an evidence-status table; 107 rows are marked NOT VERIFIED (most: TRACK_RECORD
       14, OUTREACH 12, PATHS_TO_MONEY_RESEARCH 12, ECOSYSTEM 11, PATHS_TO_MONEY_PRODUCTS 11, LEGAL_ENTITIES 9). A fourteenth
-      page, VALUATION, has one more such row.'
+      page, VALUATION, has one more such row and one marked STATED / NOT VERIFIED.'
     status: stated
     external: 'no'
     say_en: The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
@@ -2782,4 +2782,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: eaa196e5ba16748d09ea9b99c8d7c0e4932548c578aab633121bf13561b44314
+checksum: c79dfbec9ad59216da5fdde0ade04775b3822c8a84946bb5dd3b5fc6e86e2264

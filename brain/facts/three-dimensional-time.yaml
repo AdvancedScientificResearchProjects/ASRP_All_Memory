@@ -15,8 +15,8 @@ facts:
   verified_by: provenance-auditor
 - id: three-dimensional-time.definition
   claim: '3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045,
-    Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the external paper is not
-    a source for it.'
+    Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the abstract of the external
+    paper does not use it.'
   status: stated
   provenance:
     author: Gunther Kletetschka
@@ -31,7 +31,8 @@ facts:
   supersedes: three-dimensional-time.definition@2026-11-19
   also:
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:72
-  note: 'New version 2026-12-24: the T+/T0/T- notation is ASRP''s own label and was attributed to the external paper.'
+  note: 'New version 2026-12-24: the T+/T0/T- notation was attributed to the external paper; its abstract does not use it
+    (full text not opened). The ecosystem map cites the paper as a theoretical anchor.'
   verified_by: agent:fullcheck-2026-12-24
 - id: three-dimensional-time.kletetschka-record-2026-11-20
   claim: 'Crossref on 2026-11-20: G. Kletetschka, "Three-Dimensional Time: A Mathematical Framework for Fundamental Physics",

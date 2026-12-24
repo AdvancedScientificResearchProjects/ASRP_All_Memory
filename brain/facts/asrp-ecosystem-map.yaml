@@ -4,7 +4,7 @@ facts:
 - id: asrp-ecosystem-map.claims-vs-evidence-count
   claim: 'Thirteen detail pages each end with an evidence-status table; 107 rows are marked NOT VERIFIED (most: TRACK_RECORD
     14, OUTREACH 12, PATHS_TO_MONEY_RESEARCH 12, ECOSYSTEM 11, PATHS_TO_MONEY_PRODUCTS 11, LEGAL_ENTITIES 9). A fourteenth
-    page, VALUATION, has one more such row.'
+    page, VALUATION, has one more such row and one marked STATED / NOT VERIFIED.'
   status: stated
   provenance:
     author: unknown

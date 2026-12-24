@@ -58,7 +58,7 @@ statements:
   - id: pub-dream-synchronisation.tag-meme-table#t12
     text_en: Table 1 of the paper reports that the bed dream count went from 12 before the shared viewing to 6 after.
 - statement: pub-dream-synchronisation.train-example
-  revision: e585cb186b258f42639f53c4a54c301d33010b58a6e79a8942617d06cbed468f
+  revision: bfd0ad7279b82b80628ae213dfd08023eb3b6a06757b742e4022804fdb644009
   theses:
   - id: pub-dream-synchronisation.train-example#t1
     text_en: The dream synchronisation paper notes that trains did not appear in the series.

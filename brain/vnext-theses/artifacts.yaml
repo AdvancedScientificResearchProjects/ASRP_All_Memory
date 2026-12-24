@@ -2,10 +2,10 @@ format: asrp.memory/vnext-theses-1
 entity: artifacts
 statements:
 - statement: artifacts.hub-lessons
-  revision: 84ebe52f80c6d88c0d043de25a06820b04ff48f476fe582878bc2cfc987bf300
+  revision: 97a8e5125f77f1df553f8f7e029c378473168b6d07c3377d68aa75a915b4f63a
   theses:
   - id: artifacts.hub-lessons#t1
-    text_en: Four lessons on the school hub carry the Artifacts course id c5273db3-...
+    text_en: Six lessons on the school hub carry the Artifacts course id c5273db3-...
   - id: artifacts.hub-lessons#t2
     text_en: '"Artifacts | Amulets - technologies of making and use" is dated 2020-09-30 and is RU only.'
   - id: artifacts.hub-lessons#t3
@@ -15,9 +15,13 @@ statements:
   - id: artifacts.hub-lessons#t5
     text_en: "The EN file of \"The society of magi\" has 49 lines against 116 in RU and says its translation is incomplete."
   - id: artifacts.hub-lessons#t6
-    text_en: The 2025 crystals-and-chakras article is one of the four lessons.
+    text_en: The 2025 crystals-and-chakras article is one of the six lessons.
   - id: artifacts.hub-lessons#t7
     text_en: The 2020 fragments name the author as Lord Denis Banchenko.
+  - id: artifacts.hub-lessons#t8
+    text_en: "\"Totem or 'Magical Animal of Power'\" is dated 2021-03-13 and is EN+RU."
+  - id: artifacts.hub-lessons#t9
+    text_en: '"Magical technologies - part one" is dated 2021-09-16 and is RU only.'
 - statement: artifacts.artifact-definition-2020
   revision: 1c6a4d751147871018735282ed8cdb493dc9e3ff23bfcd2d271639e19a3e92e6
   theses:

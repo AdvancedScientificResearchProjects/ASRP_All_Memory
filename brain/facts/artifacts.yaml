@@ -2,8 +2,9 @@ entity: artifacts
 visibility: public
 facts:
 - id: artifacts.hub-lessons
-  claim: 'Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
-    making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03
+  claim: 'Six lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
+    making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or ''Magical Animal of
+    Power''" (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03
     hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras
     article. The 2020 fragments name the author as Lord Denis Banchenko.'
   status: proven
@@ -13,15 +14,17 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:229
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:13
   as_of: '2025-09-29'
   checked: '2026-12-24'
   verified_by: agent:fullcheck-2026-12-24
   external: caveat
-  say_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
-  say_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
+  say_en: The Artifacts course has six published lessons on the school site, from 2020 to 2025.
+  say_ru: У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год.
   supersedes: artifacts.hub-lessons@2025-09-29
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: recounted.'
+  note: 'New version 2026-12-24: recounted; two lessons with the same course id were missing.'
 - id: artifacts.artifact-definition-2020
   claim: The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using a
     magical technology, able to exert a registrable influence on a person's consciousness, physiology, or the noosphere of

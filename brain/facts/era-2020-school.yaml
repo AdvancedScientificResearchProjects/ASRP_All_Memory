@@ -111,7 +111,7 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:243
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:8
-  as_of: '2020-10-09'
+  as_of: '2021-03-15'
   checked: '2026-12-24'
   external: 'no'
   say_en: 'The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.'
