@@ -15,7 +15,7 @@ The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers.
 - **Говорить (RU):** Расчёт физика показал, что квантовые состояния в мозге распадаются примерно в десять миллиардов раз быстрее, чем нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-tegmark-2000-decoherence.reading"></a>
 <a id="ref-tegmark-2000-decoherence.reading"></a>
@@ -31,7 +31,7 @@ A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied.
 - **Говорить (RU):** Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-tegmark-2000-decoherence.record"></a>
 <a id="ref-tegmark-2000-decoherence.record"></a>
@@ -44,4 +44,4 @@ Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 20
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** External reference: Tegmark 2000, Phys. Rev. E 61:4194.
 - **Говорить (RU):** Внешняя работа: Tegmark, 2000, Phys. Rev. E.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

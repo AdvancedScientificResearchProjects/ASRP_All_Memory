@@ -18,4 +18,4 @@ Woolf University (education / accreditation) is listed as a partner on the colla
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Woolf University is listed as a collaboration partner on the ASRP site.
 - **Говорить (RU):** Woolf University указан как партнёр на сайте ASRP.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

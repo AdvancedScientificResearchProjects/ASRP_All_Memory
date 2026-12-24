@@ -15,7 +15,7 @@ The crystal-and-centres line has dated texts: the Artifacts-course article on cr
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
 - **Говорить (RU):** Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-daat-crystal.osf-m9h6g"></a>
 <a id="hyperbolic-daat-crystal.osf-m9h6g"></a>
@@ -29,4 +29,4 @@ Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not 
 - **Say (EN):** Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола.
 - **Replaces:** `hyperbolic-daat-crystal.osf-m9h6g@2026-12-20`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

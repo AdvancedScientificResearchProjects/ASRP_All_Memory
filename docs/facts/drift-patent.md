@@ -15,4 +15,4 @@ The ASRP Patents Hub lists ASRP.drift under Kazakhstan patent application number
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2026-0347-1.md#L9
 - **Say (EN):** The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant.
 - **Говорить (RU):** В хабе патентов ASRP для ASRP.drift указана заявка KZ 2026/0347.1. Сам номер заявки не подтверждает выдачу патента.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -18,7 +18,7 @@ The organisers say the hackathon ran five days instead of the usual 24-48 hours,
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md#L7-L23
 - **Say (EN):** ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention ASRP's own project or result.
 - **Говорить (RU):** Технический директор ASRP взял интервью у организаторов пятидневного хакатона в Берлине в 2025 году; в интервью не упоминается ни проект ASRP, ни его результат.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-blockjam-interviews-2025.what"></a>
 <a id="asrp-media-blockjam-interviews-2025.what"></a>
@@ -31,4 +31,4 @@ Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCo
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L3
 - **Say (EN):** ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
 - **Говорить (RU):** Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

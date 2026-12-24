@@ -34,7 +34,7 @@
     "ASRP"
    ],
    "isAccessibleForFree": true,
-   "temporalCoverage": "2017/2026-12-22",
+   "temporalCoverage": "2017/2026-12-24",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
    "inLanguage": [
     "en",
@@ -47,7 +47,7 @@
     "@id": "https://ror.org/03v7hjb52"
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
-   "dateModified": "2026-12-22",
+   "dateModified": "2026-12-24",
    "version": "2026.12",
    "distribution": [
     {
@@ -65,7 +65,7 @@
     {
      "@type": "PropertyValue",
      "propertyID": "review_as_of",
-     "value": "2026-12-22"
+     "value": "2026-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -3400,6 +3400,38 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-embedded-systems.public-catalog-entry-2026-12-21"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-scope"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-limits"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-scope"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.two-anonymized-cases"
      },
      "value": "unverifiable"
     },
@@ -11610,7 +11642,7 @@
    ],
    "name": "ASRP.drift patent application (Kazakhstan)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-22."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-24."
   },
   {
    "@type": "Thing",
@@ -11640,6 +11672,17 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-embedded-systems",
    "identifier": "embedded-systems",
    "name": "Embedded systems programming",
+   "additionalType": "work"
+  },
+  {
+   "@type": "Thing",
+   "alternateName": [
+    "asrp:entity/engineering-portfolio",
+    "Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)"
+   ],
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio",
+   "identifier": "engineering-portfolio",
+   "name": "ASRP Engineering Portfolio",
    "additionalType": "work"
   },
   {
@@ -11783,7 +11826,7 @@
    ],
    "name": "GFS — Global Forecasting System (Kazpatent)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-22."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-24."
   },
   {
    "@type": "Thing",
@@ -24515,6 +24558,110 @@
    },
    "keywords": [
     "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-scope",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope"
+   },
+   "identifier": "engineering-portfolio.ai-agent-platform-scope",
+   "text": "ASRP states that it worked on the multi-tenant backend, the operator dashboard and the agent-deployment layer of a client's platform for building and running AI agents.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-08-20",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.ai-agent-platform-scope",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-limits",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits"
+   },
+   "identifier": "engineering-portfolio.cloud-telephony-limits",
+   "text": "The cloud-telephony case gives no adoption, latency or utilization figures, because none were measured on production-scale traffic; the engagement ended in July 2026, and ASRP makes no claim about the later state.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-07-11",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-limits",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-scope",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope"
+   },
+   "identifier": "engineering-portfolio.cloud-telephony-scope",
+   "text": "ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-07-11",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-scope",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.two-anonymized-cases",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases"
+   },
+   "identifier": "engineering-portfolio.two-anonymized-cases",
+   "text": "The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP's own account and have not been independently verified. It is not the 18-project list on asrp.tech (neuron portfolio).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.two-anonymized-cases",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
     "external use: caveat"
    ]
   },

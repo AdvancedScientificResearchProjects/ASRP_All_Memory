@@ -19,4 +19,4 @@ Valeria Ovseannicova is the Founder of ASRP and its CBE (Chief Biomedical Engine
 - **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE).
 - **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE).
 - **Replaces:** `valeria-ovseannicova.role-founder-cbe@2026-12-21`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -18,4 +18,4 @@ Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post,
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L183
 - **Say (EN):** ASRP has a Facebook page used for cross-posting.
 - **Говорить (RU):** У ASRP есть страница в Facebook для кросс-постинга.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

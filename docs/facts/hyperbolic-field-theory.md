@@ -18,7 +18,7 @@ Hyperbolic field (H-field): a non-ionising field whose action ASRP's small exper
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated.
 - **Говорить (RU):** «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field-theory.first-appearance-asrp-text"></a>
 <a id="hyperbolic-field-theory.first-appearance-asrp-text"></a>
@@ -31,4 +31,4 @@ The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) f
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper.
 - **Говорить (RU):** ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

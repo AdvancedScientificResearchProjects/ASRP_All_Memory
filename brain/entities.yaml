@@ -802,6 +802,18 @@
   since: 2026-06-28
   v1_status: draft
   visibility: public
+- id: engineering-portfolio
+  name: ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`)
+  name_ru: Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)
+  aliases:
+  - asrp-portfolio-public
+  - engineering case studies
+  kind: work
+  direction: null
+  status: active
+  since: null
+  origin: agent:2026-12-24
+  visibility: public
 - id: era-2017-founding
   name: 'Era 2017-2019: founding and first copyrights'
   name_ru: 'Эра 2017-2019: основание и первые копирайты'

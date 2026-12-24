@@ -16,4 +16,4 @@ Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей.
 - **Replaces:** `osf.prereg-jgt3h-2026-04-22@2026-12-20`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

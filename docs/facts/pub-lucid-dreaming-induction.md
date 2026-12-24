@@ -15,7 +15,7 @@ The paper's 'control group' is the participants who dropped out: 'those who comp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The study had no real control group; the paper calls the people who dropped out its control group.
 - **Говорить (RU):** Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.date-2023-vs-2022"></a>
 <a id="pub-lucid-dreaming-induction.date-2023-vs-2022"></a>
@@ -29,7 +29,7 @@ For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication 
 - **Say (EN):** The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved.
 - **Говорить (RU):** Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено.
 - **Replaces:** `pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-lucid-dreaming-induction.doi"></a>
 <a id="pub-lucid-dreaming-induction.doi"></a>
@@ -42,7 +42,7 @@ Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (jour
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** DOI 10.15761/JBN.1000134.
 - **Говорить (RU):** DOI 10.15761/JBN.1000134.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-lucid-dreaming-induction.health-claim-single-case"></a>
 <a id="pub-lucid-dreaming-induction.health-claim-single-case"></a>
@@ -55,7 +55,7 @@ Not for outside use (status: documented): The paper makes no supported health cl
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper makes no supported health claim; never present the routine as improving blood values or health.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.licence-cc-by"></a>
 <a id="pub-lucid-dreaming-induction.licence-cc-by"></a>
@@ -68,7 +68,7 @@ The article is published open access under the Creative Commons Attribution Lice
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper is open access under a Creative Commons Attribution licence.
 - **Говорить (RU):** Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.lucid-dream-counts-table2"></a>
 <a id="pub-lucid-dreaming-induction.lucid-dream-counts-table2"></a>
@@ -81,7 +81,7 @@ Table 2 lists the seven completers with their lucid-dream counts over the 68 day
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended.
 - **Говорить (RU):** Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них случились сразу после курса.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.ninety-ten-base-unstated"></a>
 <a id="pub-lucid-dreaming-induction.ninety-ten-base-unstated"></a>
@@ -94,7 +94,7 @@ Not for outside use (status: open): Do not quote the 90 %/10 % figures: the pape
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: open): Do not quote the 90 %/10 % figures: the paper gives no base for them.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Цифры 90 %/10 % не цитировать: в статье нет базы расчёта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.no-eeg-self-report"></a>
 <a id="pub-lucid-dreaming-induction.no-eeg-self-report"></a>
@@ -107,7 +107,7 @@ No EEG or other sleep recording was used. Lucidity was judged by self-report aga
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective.
 - **Говорить (RU):** Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют результаты субъективными.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.participant-table-names"></a>
 <a id="pub-lucid-dreaming-induction.participant-table-names"></a>
@@ -120,7 +120,7 @@ Not for outside use (status: documented): Do not reproduce Tables 1-3 of the pap
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): Do not reproduce Tables 1-3 of the paper: they contain participants' names.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Таблицы 1-3 статьи не воспроизводить: в них имена участников.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.published-2023"></a>
 <a id="pub-lucid-dreaming-induction.published-2023"></a>
@@ -134,7 +134,7 @@ Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JB
 - **Say (EN):** The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref.
 - **Говорить (RU):** Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref.
 - **Replaces:** `pub-lucid-dreaming-induction.published-2023@2026-11-20`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-lucid-dreaming-induction.pwb-five-of-seven"></a>
 <a id="pub-lucid-dreaming-induction.pwb-five-of-seven"></a>
@@ -147,7 +147,7 @@ Not for outside use (status: documented): The paper reports no statistical test;
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper reports no statistical test; do not say its results were statistically significant.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статистических тестов в статье нет; не говорить о статистической значимости её результатов.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.remaining-11-misprint"></a>
 <a id="pub-lucid-dreaming-induction.remaining-11-misprint"></a>
@@ -160,7 +160,7 @@ Not for outside use (status: documented): The induction paper has a counting sli
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-lucid-dreaming-induction.routine-components"></a>
 <a id="pub-lucid-dreaming-induction.routine-components"></a>
@@ -173,7 +173,7 @@ The routine as the paper lists it: breathing practices (hyperventilation followe
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks.
 - **Говорить (RU):** Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.sample-and-dropout"></a>
 <a id="pub-lucid-dreaming-induction.sample-and-dropout"></a>
@@ -186,7 +186,7 @@ The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, livi
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it.
 - **Говорить (RU):** Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.submit-accept-publish-2023"></a>
 <a id="pub-lucid-dreaming-induction.submit-accept-publish-2023"></a>
@@ -202,7 +202,7 @@ Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain an
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023.
 - **Говорить (RU):** Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-lucid-dreaming-induction.twelve-hypotheses-none-measured"></a>
 <a id="pub-lucid-dreaming-induction.twelve-hypotheses-none-measured"></a>
@@ -215,7 +215,7 @@ Not for outside use (status: documented): The paper lists twelve hypotheses abou
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-lucid-dreaming-induction.venue-status-2026-11-20"></a>
 <a id="pub-lucid-dreaming-induction.venue-status-2026-11-20"></a>
@@ -228,7 +228,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt 
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ.
 - **Говорить (RU):** Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию, не индексируемом в PubMed и DOAJ.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-05-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
 
 <a id="f-pub-lucid-dreaming-induction.volume-and-year-records-differ"></a>
 <a id="pub-lucid-dreaming-induction.volume-and-year-records-differ"></a>
@@ -242,4 +242,4 @@ Not for outside use (status: documented): The paper prints volume 8 and 2023; th
 - **Say (EN):** Not for outside use (status: documented): The paper prints volume 8 and 2023; the DOI registry lists volume 6, issue 2, 2022. Cite the DOI and say the records differ.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение.
 - **Replaces:** `pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-12
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-12

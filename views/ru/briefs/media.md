@@ -311,6 +311,15 @@
 
 </details>
 
+<details><summary><b>Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)</b> (4)</summary>
+
+- ASRP сообщает, что разрабатывала основные части мультитенантной платформы ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
+- Кейс по телефонии заявляет только объём работ: без показателей продакшн-масштаба и без утверждений о системе после июля 2026 года. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-limits](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits)</sub>
+- ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
+- В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP. (с оговоркой) <sub>[engineering-portfolio.two-anonymized-cases](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases)</sub>
+
+</details>
+
 <details><summary><b>Как я нашёл дорогу домой</b> (9)</summary>
 
 - Фотографии в серии подписаны Денисом Юрьевичем Банченко. (с оговоркой) <sub>[way-home-series.author-byline](../../../docs/facts/way-home-series.md#way-home-series.author-byline)</sub>

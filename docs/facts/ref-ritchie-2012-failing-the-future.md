@@ -18,4 +18,4 @@ Not for outside use (status: stated): Three preregistered 2012 replications of a
 - **Source:** https://doi.org/10.1371/journal.pone.0033423
 - **Say (EN):** Not for outside use (status: stated): Three preregistered 2012 replications of a precognition experiment found no effect.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Три предрегистрированные репликации 2012 года эксперимента о предвидении эффекта не нашли.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-12
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-12

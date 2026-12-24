@@ -15,7 +15,7 @@ American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 20
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
 - **Говорить (RU):** Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-grivtsova-stress.doi"></a>
 <a id="pub-grivtsova-stress.doi"></a>
@@ -32,7 +32,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 - **Say (EN):** Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
 - **Говорить (RU):** Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
 - **Replaces:** `pub-grivtsova-stress.doi@2026-07-14`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-grivtsova-stress.no-group-statistics"></a>
 <a id="pub-grivtsova-stress.no-group-statistics"></a>
@@ -45,7 +45,7 @@ Not for outside use (status: documented): The paper reports selected individual 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-grivtsova-stress.osf-trbq5-dead"></a>
 <a id="pub-grivtsova-stress.osf-trbq5-dead"></a>
@@ -59,7 +59,7 @@ Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10
 - **Say (EN):** Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был ошибочным во все даты.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-grivtsova-stress.published-2024"></a>
 <a id="pub-grivtsova-stress.published-2024"></a>
@@ -76,7 +76,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 - **Say (EN):** The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
 - **Говорить (RU):** Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
 - **Replaces:** `pub-grivtsova-stress.published-2024@2024`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-grivtsova-stress.state-transfer-not-tested"></a>
 <a id="pub-grivtsova-stress.state-transfer-not-tested"></a>
@@ -89,7 +89,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-grivtsova-stress.venue-status-2026-11-20"></a>
 <a id="pub-grivtsova-stress.venue-status-2026-11-20"></a>
@@ -102,4 +102,4 @@ Web check 2026-11-20: the DOI is registered in Crossref with the journal itself 
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ.
 - **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-05-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
