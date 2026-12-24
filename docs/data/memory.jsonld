@@ -24622,7 +24622,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope"
    },
    "identifier": "engineering-portfolio.cloud-telephony-scope",
-   "text": "ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer.",
+   "text": "ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer; the portfolio marks the case as a pilot.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },

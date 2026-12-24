@@ -313,9 +313,9 @@
 
 <details><summary><b>Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)</b> (4)</summary>
 
-- ASRP сообщает, что разрабатывала основные части мультитенантной платформы ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
+- ASRP сообщает, что работала над мультитенантной платформой ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
 - Кейс по телефонии заявляет только объём работ: без показателей продакшн-масштаба и без утверждений о системе после июля 2026 года. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-limits](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits)</sub>
-- ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
+- ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. Кейс помечен как пилот. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
 - В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP. (с оговоркой) <sub>[engineering-portfolio.two-anonymized-cases](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases)</sub>
 
 </details>

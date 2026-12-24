@@ -16,8 +16,8 @@ ASRP states that it worked on the multi-tenant backend, the operator dashboard a
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/ai-agent-platform/README.md#L61-L63
-- **Say (EN):** ASRP says it built core parts of a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment.
-- **Говорить (RU):** ASRP сообщает, что разрабатывала основные части мультитенантной платформы ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов.
+- **Say (EN):** ASRP says it worked on a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment.
+- **Говорить (RU):** ASRP сообщает, что работала над мультитенантной платформой ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-engineering-portfolio.cloud-telephony-limits"></a>
@@ -41,15 +41,15 @@ The cloud-telephony case gives no adoption, latency or utilization figures, beca
 
 ### `engineering-portfolio.cloud-telephony-scope`
 
-ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer.
+ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer; the portfolio marks the case as a pilot.
 
 - **Status:** stated · **as of** 2026-07-11 · checked 2026-12-24 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L26
-- **Say (EN):** ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI.
-- **Говорить (RU):** ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ.
+- **Say (EN):** ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI. The case is marked as a pilot.
+- **Говорить (RU):** ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. Кейс помечен как пилот.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-engineering-portfolio.two-anonymized-cases"></a>

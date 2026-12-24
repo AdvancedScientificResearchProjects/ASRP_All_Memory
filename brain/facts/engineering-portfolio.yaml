@@ -22,25 +22,30 @@ facts:
   provenance: {"author": "ASRP", "publisher": "ASRP", "archive": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"}
   source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:61-63
   also:
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:9
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:16
+  - sources/engineering-portfolio/README.md:22
   as_of: '2026-08-20'
   checked: '2026-12-24'
   external: caveat
-  say_en: "ASRP says it built core parts of a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment."
-  say_ru: "ASRP сообщает, что разрабатывала основные части мультитенантной платформы ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов."
+  say_en: "ASRP says it worked on a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment."
+  say_ru: "ASRP сообщает, что работала над мультитенантной платформой ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов."
   supersedes: null
   origin: agent:2026-12-24
   note: "ASRP's own account; the client is not named and no public document backs it. Do not guess the client."
 - id: engineering-portfolio.cloud-telephony-scope
-  claim: "ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer."
+  claim: "ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer; the portfolio marks the case as a pilot."
   status: stated
   provenance: {"author": "ASRP", "publisher": "ASRP", "archive": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"}
   source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:26
+  also:
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:9
+  - sources/engineering-portfolio/README.md:23
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat
-  say_en: "ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI."
-  say_ru: "ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ."
+  say_en: "ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI. The case is marked as a pilot."
+  say_ru: "ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. Кейс помечен как пилот."
   supersedes: null
   origin: agent:2026-12-24
   note: "ASRP's own account; the client is not named and no public document backs it. Do not guess the client."

@@ -68,9 +68,9 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`)</b> (4)</summary>
 
-- ASRP says it built core parts of a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment. (caveat) <sub>[engineering-portfolio.ai-agent-platform-scope](../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
+- ASRP says it worked on a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment. (caveat) <sub>[engineering-portfolio.ai-agent-platform-scope](../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
 - The telephony case claims engineering scope only: no production-scale figures, and nothing about the system after July 2026. (caveat) <sub>[engineering-portfolio.cloud-telephony-limits](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits)</sub>
-- ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI. (caveat) <sub>[engineering-portfolio.cloud-telephony-scope](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
+- ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI. The case is marked as a pilot. (caveat) <sub>[engineering-portfolio.cloud-telephony-scope](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
 - The public engineering portfolio of ASRP holds two anonymized cases, told by ASRP itself. (caveat) <sub>[engineering-portfolio.two-anonymized-cases](../../docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases)</sub>
 
 </details>
