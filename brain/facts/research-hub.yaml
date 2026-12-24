@@ -224,8 +224,9 @@ facts:
     7, metadata 1; уровень источников: E0 3, E1 6, E2 1; верность цитирования: matches 7, misreported 2, not-checked 1); судьба
     источников: contested 3, unknown 2.'
   note: 'ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet. pointer fixed 2026-12-21 (round
-    4): sources/research-hub/knowledge/sources.yaml:1 -> sources/research-hub/knowledge/sources.yaml:4-3553 [also sources/research-hub/knowledge/findings.yaml:955-14571; at hub commit eabbbc23 the block is 953-14566].
-    Recount 2026-12-07/2026-12-21 matches when sources are selected by the core findings'' references.'
+    4): sources/research-hub/knowledge/sources.yaml:1 -> sources/research-hub/knowledge/sources.yaml:4-3553 [also sources/research-hub/knowledge/findings.yaml:955-14571;
+    at hub commit eabbbc23 the block is 953-14566]. Recount 2026-12-07/2026-12-21 matches when sources are selected by the
+    core findings'' references.'
   supersedes: null
   origin: corner:research-hub
   also:
