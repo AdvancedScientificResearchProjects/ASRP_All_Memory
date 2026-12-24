@@ -226,6 +226,7 @@ def fragment(cfg, g, corner, tree):
         ok = cfg.public_place if corner == "memory" else lambda c, p: here(p)
         x = {"kind": n.kind, "path": path, "line": lines.of(path, ident), "sha": n.sha, "own": n.own, "level": n.level if n.level in G.LEVEL else None, "basis": n.basis,
              "reason": _reason(cache, tree, n), "places": sorted([c, p] for c, p in n.places if ok(c, p)),
+             "aside": sorted([c, p] for c, p in n.aside if ok(c, p)),
              "outside": sorted(n.outside), "parents": sorted(n.parents)}
         nodes[k] = {a: b for a, b in x.items() if b not in (None, [], ())}
     for e in g.edges:
@@ -412,7 +413,8 @@ def graph_of(cfg, raw):
     h = G.Graph(cfg)
     for k, n in raw["nodes"].items():
         h.nodes[k] = Known(k, n["sha"], None, n["kind"], n["own"], n.get("level"), frozenset(map(tuple, n.get("places") or [])),
-                           frozenset(n.get("outside") or []), tuple(n.get("parents") or []), "", n.get("basis"))
+                           frozenset(n.get("outside") or []), tuple(n.get("parents") or []), "", n.get("basis"),
+                           frozenset(map(tuple, n.get("aside") or [])))
     for e in raw["edges"]:
         h.edges.append(G.Edge(e["source"], e["rel"], e["target"] or "", e.get("pin"), e["path"], bool(e.get("idea")), e.get("checked") or {}, e.get("key")))
     h.disputed, h.losing = set(raw["registry"]["disputed"]), set(raw["registry"]["losing"])
@@ -935,7 +937,7 @@ def public_files(root=HERE):
 # ---------------------------------------------------------------- verify (check C3)
 
 _INPUT = {"commit", "date", "read", "materials", "own_dois", "marked_up"}
-_NODE = {"kind", "path", "line", "sha", "own", "level", "basis", "reason", "places", "outside", "parents", "standing", "roots", "marks", "disputed"}
+_NODE = {"kind", "path", "line", "sha", "own", "level", "basis", "reason", "places", "aside", "outside", "parents", "standing", "roots", "marks", "disputed"}
 _EDGE = {"source", "rel", "target", "path", "line", "idea", "critical", "checked", "key", "pin", "pin_level", "pin_problem", "unresolved", "human", "state",
          "why", "standing", "roots", "open", "event", "verified"}
 

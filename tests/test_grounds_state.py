@@ -172,6 +172,14 @@ class Snapshot(Case):
         self.assertEqual(self.w.edge("hub:s-n")["roots"], ["series:one"])
         self.verified()
 
+    def test_evidence_that_does_not_support_gives_no_root(self):
+        ev = self.w.files["Study"]["knowledge/findings.yaml"]["findings"][0]["evidence"]
+        ev[0]["relation"] = "qualifies"
+        self.w.commit("Study")
+        self.w.refresh()
+        self.assertNotIn("roots", self.w.edge("hub:s-n"))
+        self.verified()
+
     def test_coverage_missing_and_unverified(self):
         r = self.w.rel("study:f-data")
         r["checked"]["verdict"] = "proposed"
