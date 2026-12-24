@@ -482,7 +482,8 @@ They are closed here; numbering follows the ADR.
 ## 15. Version 1.4 — grounds: what a statement rests on (2026-12-24, ADR-0018)
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
-Not implemented yet: the snapshot, `refresh`, `sync` and the generated blocks. `grounds-check` and the schemas are.
+Not implemented yet: the snapshot, `refresh`, `sync`, the generated blocks, recheck after a fall of `evidence_level`,
+`replicates` as a ground. `grounds-check` and the schemas are. `NOT CHECKED` (exit code 2) is not a passing result.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
 nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5). A repository without a corner may hold `grounds.yaml` alone.
 
@@ -621,7 +622,7 @@ disproved; a public mark says which of the two happened.
    `publisher_affiliation` must be `independent`. A memory fact, a hub claim, a README, a press text, a blog and a profile
    (`never_roots`) are never roots. Otherwise the ground is circular and does not count: an error for
    `basis: grounded`, a warning for the other values of `basis`. A root with `pin_required` (a specification, a plan) needs a
-   pin on every link of a statement with `basis: grounded` that reaches it.
+   pin on every supporting link of a statement that reaches it.
 3. **Roots are counted, not links.** Three retellings of one series are one root.
 4. **Only `relies_on` and `derived_from` can ground a statement,** and `replicates` through its own data. A `derived_from`
    read from `hypothesis_source` shows where the idea came from and never grounds. `same` in a hub claim counts only
