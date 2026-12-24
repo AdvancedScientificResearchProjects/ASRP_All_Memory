@@ -23,7 +23,7 @@ visibility: public
 # Global Mental System (GMS)
 
 ## What it is
-GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people; it is an analytical meta-cluster of the consciousness economy with dreams plus biosensors as inputs [f:gms.definition](../../docs/facts/gms.md#gms.definition). The ASRP ecosystem map describes it as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money, and lists a Mental Objects database as a planned /stock subdomain [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster). The published material is the 2025 GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
+GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people [f:gms.definition](../../docs/facts/gms.md#gms.definition). The ASRP ecosystem map describes it as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money, and lists a Mental Objects database as a planned /stock subdomain [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster). The published material is the 2025 GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
 
 ## Study card
 | Field | Value |

@@ -16,7 +16,7 @@ visibility: public
 # Концепции Global Mental System и Mental Object: контекст опубликованных исследований
 
 ## Что заявляет ASRP
-- ASRP заявляет, что Global Mental System (GMS) — это синхронизация когнитивных процессов, аналитический метакластер экономики сознания [f:gms.definition](../../docs/facts/gms.md#gms.definition).
+- ASRP заявляет, что Global Mental System (GMS) — это синхронизация когнитивных процессов [f:gms.definition](../../docs/facts/gms.md#gms.definition).
 - ASRP заявляет, что Mental Object (ментальный объект) — устойчивый нейронный паттерн, извлечённый из состояния сознания, классифицированный ИИ и токенизированный; в реестре фактов ASRP это отмечено как проектная концепция, не реализованная [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).
 - Термин «Mental Object» впервые появляется в программном документе (white paper) 2025 года [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers); DOI журнальной версии: 10.33140/JIBF.03.01.03 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi).
 - ASRP не публиковала измерений ни по одной из концепций.

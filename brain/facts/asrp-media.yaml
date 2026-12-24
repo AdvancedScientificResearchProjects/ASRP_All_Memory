@@ -376,18 +376,23 @@ facts:
     co-author; it says ASRP.art was first mentioned in the founder''s article "Awakening of Art: Creativity through Lucid
     Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7-15
-  as_of: '2024-12-18'
-  checked: '2026-11-21'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and
-    then in an ASRP.media interview in December 2024.
-  say_ru: ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media
-    в декабре 2024 года.
-  supersedes: null
+  say_en: An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian
+    Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69.
+  say_ru: В интервью ASRP.media (декабрь 2024 года) сказано, что ASRP.art впервые упомянут в статье журнала «Русская галерея
+    XXI» (№ 6, 2024). В интервью указаны с. 67–69, в архиве прессы — с. 66–69.
+  supersedes: asrp-media.asrpart-what@2024-12-18
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: the first mention is attributed to the interview; pages of the press archive are given beside
+    it (asrp-art.printed-mention-2024).'
 - id: asrp-media.asrpart-three-paintings
   claim: 'The interview presents three paintings made by the project''s artist from her own dreams, each with a description
     and a written "transmitted state of consciousness": "Bearer of Souls" (compassion; an old man as a bridge whose faces

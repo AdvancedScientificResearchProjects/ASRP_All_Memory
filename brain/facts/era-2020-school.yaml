@@ -142,14 +142,14 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:243
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:8
-  as_of: '2021-03-15'
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: 'no'
   say_en: 'The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.'
   say_ru: 'Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.'
-  supersedes: era-2020-school.system-channels-are-arcana@2020-10-09
+  supersedes: era-2020-school.system-channels-are-arcana@2021-03-15
   origin: sleep:B2
-  note: 'New version 2026-12-24: the two texts carry different hub dates, so they are not one bulk import.'
+  note: 'New version 2026-12-24: the two texts carry different hub dates.'
   verified_by: agent:fullcheck-2026-12-24
 - id: era-2020-school.first-published-on-medium-facebook
   claim: "One 2020 lesson (\"What are dreams\") states that it was first published on Medium on 14 November 2020, which is also its hub publish date; other lessons of that layer only name Medium or the author's Facebook profile as a source to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is not informative."
