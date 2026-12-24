@@ -131,6 +131,17 @@ class Rules(unittest.TestCase):
         self.assertEqual(row["new_en"], "Not for outside use. ASRP could not verify: Old.")
         self.assertIn("only the word", str(self.errors(row | {"others": {"word": "disputed", "sides": "A and B."}})))
 
+    def test_banned_word_after_a_link(self):
+        row = pair(fact(), fact(say="New."))[0][0]
+        for bad in (dict(sides="https://x.org fraud by Y"), dict(date="fake")):
+            o = {"word": "disputed", "source": "https://x.org/fraud", "date": "2026", "sides": "A and B."} | bad
+            self.assertEqual("others: word not allowed" in str(self.errors(row | {"others": o})), True)
+
+    def test_a_retired_entry_keeps_nothing_of_the_editor(self):
+        rows = rd.compare({"a.1": fact("a.1")}, {"b.1": fact("b.1")}, {"a.1": "b.1"})[0]
+        last = [rows[0] | {"others": {"word": "not_verified"}}]
+        self.assertEqual(rd.merge([dict(rows[0])], last, {}), rows[:1])
+
     def test_line_breaks_cannot_carry_markup(self):
         row = pair(fact(), fact(say="New."))[0][0] | {"class": "weakened", "by": "editor", "reason_ru": "б"}
         self.assertIn("one line", str(self.errors(row | {"reason_en": "a\n## Injected"})))
@@ -334,6 +345,55 @@ class GateInCi(Tree):
     def test_into_main_an_invented_candidate_fails(self):
         self.assertIn("not available", str(self.merge(lambda _: self.put(f"brain/eval/{V}.yaml", result()), into="main")))
 
+    def merge_back(self, closed, clean):
+        """The release goes into main, where the listed fact was changed after the test."""
+        def change(base):
+            self.put(f"brain/eval/{V}.yaml", result(candidate=base))
+            self.facts(closed)
+            if clean:
+                ids = clean if isinstance(clean, tuple) else ()
+                self.put(f"brain/changes/{V}.yaml", rd.redact(rd.load(self.root)[V], rd.tree_facts(self.root), {}, ids))
+        return self.merge(change, into="main") + rd.check(self.root)[0]
+
+    def test_into_main_a_fact_closed_after_the_test(self):
+        self.assertIn("run python3", str(self.merge_back(fact(status="refuted", external="no"), False)))
+
+    def test_into_main_the_cleaned_list_passes(self):
+        self.assertEqual(self.merge_back(fact(status="refuted", external="no"), True), [])
+
+    def test_into_main_a_list_without_a_removed_fact_passes(self):
+        self.assertEqual(self.merge_back(fact("e.other"), True), [])
+
+    def test_into_main_a_wording_cleaned_by_hand_passes(self):
+        self.assertEqual(self.merge_back(fact(say="Redacted.", status="refuted"), ("e.one",)), [])
+        out = "".join(rd.data_files(self.root).values())
+        self.assertNotIn("Old.", out)
+        self.assertIn("Redacted.", out)
+
+    def test_into_main_an_edited_list_fails(self):
+        def change(base):
+            self.put(f"brain/eval/{V}.yaml", result(candidate=base))
+            d = rd.load(self.root)[V]
+            d["entries"][0]["reason_en"] = "Other."
+            self.put(f"brain/changes/{V}.yaml", d)
+        self.assertIn("e.one: edited", str(self.merge(change, into="main")))
+
+    def test_publishing_needs_a_valid_result(self):
+        out = self.root / "written"
+        for n, bad in enumerate((dict(verdict="failed"), dict(verdict="x", counts={}), dict(candidate=f"--output={out}"))):
+            with self.subTest(bad=bad):
+                if n:
+                    self.setUp()
+                self.merge(lambda base: self.put(f"brain/eval/{V}.yaml", result(**{"candidate": base} | bad)))
+                self.assertTrue(rg.check_head(self.root, V, "HEAD"))
+                self.assertFalse(out.exists())
+
+    def test_publishing_with_an_exception_checks_the_generated_files(self):
+        self.merge(lambda base: self.put(f"brain/eval/{V}.yaml", result(candidate=base, verdict="failed", exception=EXCEPTION)), scope="corrections")
+        errs = rg.check_head(self.root, V, "HEAD", built=lambda _: ["stale"])
+        self.assertIn("stale", errs)
+        self.assertIn("feed.json", str(errs))
+
     def test_commit_to_publish(self):
         self.merge(lambda base: self.put(f"brain/eval/{V}.yaml", result(candidate=base)))
         self.assertEqual(rg.check_head(self.root, V, "HEAD"), [])
@@ -341,7 +401,9 @@ class GateInCi(Tree):
         self.git("add", "-A")
         self.git("commit", "-qm", "late")
         self.assertIn("late.yaml", str(rg.check_head(self.root, V, "HEAD")))
-        self.assertIn("missing", str(rg.check_head(self.root, V, "HEAD~3")))
+        self.assertIn("check out", str(rg.check_head(self.root, V, "HEAD~1")))
+        self.put("late.yaml", {"a": 2})
+        self.assertIn("clean working tree", str(rg.check_head(self.root, V, "HEAD")))
 
     def test_bad_release_branch_name(self):
         self.assertIn("expected release/", str(rg.check(self.root, {"GITHUB_BASE_REF": "release/next"})))
