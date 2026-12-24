@@ -38,7 +38,8 @@ git rebase -r <base> --exec "git commit --amend --no-edit --allow-empty --reset-
 ```
 
 `<base>` is `origin/<branch>` if the branch is already pushed, otherwise `origin/main`. Every commit after `<base>` gets your
-name as author, so use it only when all of them are yours. Conflicts resolved in merges may have to be resolved again.
+name as author, so use it only when all of them are yours.
+Look first: `git log <base>..HEAD`; a merge of a newer `main` brings other people's commits into that range. Conflicts resolved in merges may have to be resolved again.
 If the commit is already pushed, or is not yours, do not rewrite it: tell the owner.
 
 **Limits**

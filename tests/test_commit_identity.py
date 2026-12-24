@@ -131,6 +131,7 @@ class CommitIdentityTest(unittest.TestCase):
         self.git("push", "-q", "origin", "topic")
         self.commit(BAD, GOOD)
         self.git("checkout", "-q", "main")  # the pushed branch is not HEAD
+        (self.repo / "argparse.py").write_text("raise SystemExit(0)\n")  # a file in the work tree must not replace a module
         r = self.run_in("git", "push", "-q", "origin", "topic")
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("author address is not in the allowed list", r.stdout + r.stderr)
