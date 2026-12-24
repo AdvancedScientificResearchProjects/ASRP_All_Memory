@@ -35,7 +35,7 @@ T = {
         "st_long": {"proven": "documented — a document says so (path:line)", "stated": "stated — someone says so",
                     "open": "open — not settled", "refuted": "refuted — a document contradicts it"},
         "links": lambda n: f"{n} curated {'link' if n == 1 else 'links'}",
-        "hyp": lambda n: f"{n} {'hypothesis' if n == 1 else 'hypotheses'}",
+        "hyp": lambda n: f"{n} {'suggested link' if n == 1 else 'suggested links'}",
         "asof": lambda d: f"As of {d}",
         "links_u": lambda n: f"{n} {'link' if n == 1 else 'links'}",
         "neurons": lambda n: f"{n} {'neuron' if n == 1 else 'neurons'}",
@@ -44,16 +44,16 @@ T = {
         "ov_k": "LINKS BETWEEN KINDS",
         "ov_t": lambda n, k: f"{n} curated links between {k} kinds of neuron",
         "ov_s": ("Band width = number of curated links (brain/links/strong.yaml) from one kind to another; a link to a "
-                 "fact counts for the fact's neuron. Kinds with no link are shown, not hidden. Hypotheses are not "
+                 "fact counts for the fact's neuron. Kinds with no link are shown, not hidden. Suggested links are not "
                  "counted here."),
         "ov_s_m": ("Number = curated links from the row kind to the column kind (brain/links/strong.yaml); lighter = "
-                   "more. Hypotheses are not counted here."),
-        "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"{n} hypotheses (weak links) are drawn on the link map, not here.",
+                   "more. Suggested links are not counted here."),
+        "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"{n} suggested links (weak) are drawn on the link map, not here.",
         "ov_thin": "A thin band carries its count at the end where it arrives, named by where it comes from (\"Company → 3\").",
         "lm_k": "LINK MAP",
-        "lm_t": lambda n, s, w: f"{n} neurons with public facts · {s} curated links · {w} hypotheses among them",
+        "lm_t": lambda n, s, w: f"{n} neurons with public facts · {s} curated links · {w} suggested links among them",
         "lm_s": ("Seeded force layout of the public graph: neurons with at least one public fact. Violet = curated "
-                 "link, grey dashed = hypothesis. Node area grows with public facts; position is layout only, distance "
+                 "link, grey dashed = suggested link. Node area grows with public facts; position is layout only, distance "
                  "means nothing. Label = name · public facts; the best-linked neurons are labelled."),
         "lm_iso": lambda n, k: (f"Outside the main graph: {n} neurons with facts" +
                                 (f" ({k} of them in a small separate group, drawn side by side)" if k else "")),
@@ -63,7 +63,7 @@ T = {
                                         f"hypotheses). Each link is counted once, at the kind it starts from."),
         "lm_more": lambda n: f"{n} more neurons are drawn without a label; every neuron is named in the figure description.",
         "lm_s_m": "The phone version lists the link map by kind of neuron. Full graph: docs/graph/.",
-        "lm_row": lambda n, N, s, S, w: f"{n} of {N} neurons drawn · curated links: {s} drawn of {S} · hypotheses: {w}",
+        "lm_row": lambda n, N, s, S, w: f"{n} of {N} neurons drawn · curated links: {s} drawn of {S} · suggested links: {w}",
         "ev_k": "FACT STATUS",
         "ev_t": lambda n: f"{n} public facts by status, per direction and tag",
         "ev_s": ("documented = a document says so (path:line); it is not a verdict that the claim is true. stated = "
@@ -73,7 +73,7 @@ T = {
         "ev_all": "All facts", "ev_none": "no direction tag", "ev_tag": lambda t: f"tag: {t}",
         "glyph": {"own": "ASRP's own imprint", "doi": "journal DOI", "patent": "application — not granted", "preprint": "preprint",
                   "page": "neuron with a story page", "nopage": "neuron without a page",
-                  "strong": "curated link", "weak": "hypothesis"},
+                  "strong": "curated link", "weak": "suggested link"},
     },
     "ru": {
         "title": "Карта памяти ASRP",
@@ -83,7 +83,7 @@ T = {
         "st_long": {"proven": "задокументировано — так написано в документе (путь:строка)", "stated": "заявлено — так кто-то говорит",
                     "open": "открыто — не решено", "refuted": "опровергнуто — документ противоречит"},
         "links": lambda n: f"{n} {plural_ru(n, 'курируемая связь', 'курируемые связи', 'курируемых связей')}",
-        "hyp": lambda n: f"{n} {plural_ru(n, 'гипотеза', 'гипотезы', 'гипотез')}",
+        "hyp": lambda n: f"{n} {plural_ru(n, 'предполагаемая', 'предполагаемые', 'предполагаемых')}",
         "asof": lambda d: f"Данные на {d}",
         "links_u": lambda n: f"{n} {plural_ru(n, 'связь', 'связи', 'связей')}",
         "neurons": lambda n: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')}",
@@ -92,17 +92,17 @@ T = {
         "ov_k": "СВЯЗИ МЕЖДУ ВИДАМИ",
         "ov_t": lambda n, k: f"{n} {plural_ru(n, 'курируемая связь', 'курируемые связи', 'курируемых связей')} между {k} {plural_ru(k, 'видом', 'видами', 'видами')} нейронов",
         "ov_s": ("Ширина ленты = число курируемых связей (brain/links/strong.yaml) от одного вида к другому; связь с "
-                 "фактом считается за нейрон этого факта. Виды без связей показаны, а не скрыты. Гипотезы здесь не "
+                 "фактом считается за нейрон этого факта. Виды без связей показаны, а не скрыты. Предполагаемые связи здесь не "
                  "считаются."),
         "ov_s_m": ("Число = курируемые связи от вида строки к виду столбца (brain/links/strong.yaml); светлее — "
-                   "больше. Гипотезы здесь не считаются."),
+                   "больше. Предполагаемые связи здесь не считаются."),
         "ov_from": "ОТКУДА", "ov_to": "КУДА", "ov_rc": "строка откуда",
-        "ov_hyp": lambda n: f"Гипотезы (слабые связи, {n}) нарисованы на карте связей, а не здесь.",
+        "ov_hyp": lambda n: f"Предполагаемые связи (слабые, {n}) нарисованы на карте связей, а не здесь.",
         "ov_thin": "У тонкой ленты число стоит у конца, куда она приходит, с именем вида, откуда она идёт («Компания → 3»).",
         "lm_k": "КАРТА СВЯЗЕЙ",
-        "lm_t": lambda n, s, w: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с публичными фактами · курируемых связей: {s} · гипотез: {w}",
+        "lm_t": lambda n, s, w: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с публичными фактами · курируемых связей: {s} · предполагаемых связей: {w}",
         "lm_s": ("Силовая раскладка публичного графа с фиксированным зерном: нейроны, у которых есть хотя бы один "
-                 "публичный факт. Фиолетовая линия — курируемая связь, серый пунктир — гипотеза. Площадь узла растёт "
+                 "публичный факт. Фиолетовая линия — курируемая связь, серый пунктир — предполагаемая связь. Площадь узла растёт "
                  "с числом публичных фактов; положение — только раскладка, расстояние ничего не значит. Подпись — имя · "
                  "публичных фактов; подписаны самые связанные нейроны."),
         "lm_iso": lambda n, k: (f"Вне основного графа: {n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')} с фактами" +
@@ -110,10 +110,10 @@ T = {
         "lm_scope": lambda e, s, S, z: (f"Нарисованы только нейроны, у которых есть хотя бы один публичный факт; у {z} "
                                         f"нейронов фактов нет (например, у патентных заявок), их здесь нет. Поэтому из {S} "
                                         f"курируемых связей memory-overview здесь нарисовано {s} (всего {e} связей вместе "
-                                        f"с гипотезами). Каждая связь считается один раз — у вида, откуда она идёт."),
+                                        f"с предполагаемыми связями). Каждая связь считается один раз — у вида, откуда она идёт."),
         "lm_more": lambda n: f"Ещё {n} {plural_ru(n, 'нейрон нарисован', 'нейрона нарисованы', 'нейронов нарисованы')} без подписи; все нейроны названы в описании рисунка.",
         "lm_s_m": "Телефонная версия — карта связей списком по видам нейронов. Полный граф: docs/graph/.",
-        "lm_row": lambda n, N, s, S, w: f"нарисовано нейронов: {n} из {N} · курируемых связей: {s} из {S} · гипотез: {w}",
+        "lm_row": lambda n, N, s, S, w: f"нарисовано нейронов: {n} из {N} · курируемых связей: {s} из {S} · предполагаемых связей: {w}",
         "ev_k": "СТАТУС ФАКТА",
         "ev_t": lambda n: f"{n} {plural_ru(n, 'публичный факт', 'публичных факта', 'публичных фактов')} по статусам, направлениям и меткам",
         "ev_s": ("задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. "
@@ -123,7 +123,7 @@ T = {
         "ev_all": "Все факты", "ev_none": "без метки направления", "ev_tag": lambda t: f"метка: {t}",
         "glyph": {"own": "собственный импринт ASRP", "doi": "DOI журнала", "patent": "заявка — патент не выдан", "preprint": "препринт",
                   "page": "нейрон со страницей", "nopage": "нейрон без страницы",
-                  "strong": "курируемая связь", "weak": "гипотеза"},
+                  "strong": "курируемая связь", "weak": "предполагаемая связь"},
     },
 }
 

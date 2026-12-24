@@ -151,7 +151,7 @@ try {
     assert.equal(cameraSize, shown ? 3 : 2);
     assert.equal(output.innerHTML.includes('weakOnly'), shown);
     assert.equal(cy.getElementById('weakOnly').hasClass('hl'), shown);
-    assert.equal(output.innerHTML.includes('hypothesis'), shown);
+    assert.equal(output.innerHTML.includes('suggested link'), shown);
     assert.equal(cy.getElementById('mixed').hasClass('hl'), true);
     assert.equal(output.innerHTML.split('data-id="mixed"').length, 2);
     button.onclick();

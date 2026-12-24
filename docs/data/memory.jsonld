@@ -26,7 +26,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map",
    "name": "ASRP memory map",
    "alternateName": "Карта памяти ASRP",
-   "description": "Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source and status, curated links and hypotheses. Status 'documented' (stored as proven) means a document says so, not that the claim is true; patents are applications; asrp.science is ASRP's own imprint and the journal states it is peer-reviewed; no review records are documented.",
+   "description": "Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source and status, curated links and suggested links. Status 'documented' (stored as proven) means a document says so, not that the claim is true; patents are applications; asrp.science is ASRP's own imprint and the journal states it is peer-reviewed; no review records are documented.",
    "keywords": [
     "knowledge graph",
     "provenance",
