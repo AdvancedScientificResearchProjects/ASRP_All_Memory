@@ -212,7 +212,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims | 2020-09-28 | 2026-11-21 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology | 2020-09-28 | 2026-11-21 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.eleven-dimensions-thesis | 2020-09-28 | 2026-11-21 | — | unverifiable |
-| art-of-dreaming-first-gates-2020.fragments-on-hub | 2021-03-15 | 2026-11-21 | — | unverifiable |
+| art-of-dreaming-first-gates-2020.fragments-on-hub | 2021-03-15 | 2026-12-24 | — | unverifiable |
 | artifacts.artifact-definition-2020 | 2020-09-30 | 2026-11-21 | — | unverifiable |
 | artifacts.assembly-point-fixed-by-artifacts | 2020-10-21 | 2026-12-21 | — | unverifiable |
 | artifacts.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
@@ -740,7 +740,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | kazpatent.hub-7-applications-6-families | 2026-07-14 | 2026-12-21 | — | unverifiable |
 | kazpatent.no-grant-documented | 2026-07-14 | 2026-12-21 | — | unverifiable |
 | kazpatent.pct-deemed-withdrawn-2026-05-12 | 2026-05-12 | 2026-12-21 | — | unverifiable |
-| linkedin-asrp-llc.company-page | 2026-11-19 | 2026-12-21 | — | unverifiable |
+| linkedin-asrp-llc.company-page | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | lucid-dreams.public-catalog-entry-2026-12-21 | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | media-documents.k-bridges | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | media-documents.k-bridges-2026-12-13 | 2026-12-13 | 2026-12-13 | — | unverifiable |
@@ -912,10 +912,10 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-dream-synchronisation.published-2024 | 2024 | 2026-12-20 | 2027-12-20 | current |
 | pub-dream-synchronisation.submit-accept-publish-2024 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |
 | pub-dream-synchronisation.tag-meme-table | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-dream-synchronisation.train-example | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
+| pub-dream-synchronisation.train-example | 2026-11-20 | 2026-12-24 | 2027-12-24 | current |
 | pub-dream-synchronisation.venue-status-2026-11-20 | 2026-11-20 | 2026-11-21 | 2027-05-20 | current |
 | pub-dream-synchronisation.voss-abstract-first-person | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-forecasting-banchenko-technology.bkfhx-citation-error | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
+| pub-forecasting-banchenko-technology.bkfhx-citation-error | 2026-11-19 | 2026-12-24 | 2027-12-24 | current |
 | pub-forecasting-banchenko-technology.cites-own-media-and-school | 2026-11-20 | 2026-12-24 | 2027-12-24 | current |
 | pub-forecasting-banchenko-technology.conclusion-reads-coefficients-as-effects | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-forecasting-banchenko-technology.data-pipeline-as-stated | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
@@ -925,7 +925,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-forecasting-banchenko-technology.four-hypotheses | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-forecasting-banchenko-technology.licence-cc-by-4 | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-forecasting-banchenko-technology.money-and-dominance-wording | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-forecasting-banchenko-technology.psi-meta-analyses-cited | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
+| pub-forecasting-banchenko-technology.psi-meta-analyses-cited | 2026-11-20 | 2026-12-24 | 2027-12-24 | current |
 | pub-forecasting-banchenko-technology.published-2024 | 2024 | 2026-12-20 | 2027-12-20 | current |
 | pub-forecasting-banchenko-technology.regression-tables-values | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-forecasting-banchenko-technology.submit-accept-publish-2024 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |

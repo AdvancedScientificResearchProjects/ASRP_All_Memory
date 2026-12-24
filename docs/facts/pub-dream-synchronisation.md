@@ -158,13 +158,14 @@ Table 1 of the paper counts dream elements before / after the shared viewing as 
 
 ### `pub-dream-synchronisation.train-example`
 
-The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'.
+The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member "had a vivid experience related to a train", and the paper concludes that the train 'also became a form of tag-meme'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
-- **Say (EN):** One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before.
-- **Говорить (RU):** Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего семь снов против одного раньше.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** Shortly before the synchronisation one member had a vivid experience related to a train; after it four of the eight participants dreamed of trains, seven dreams in all, against one dream before.
+- **Говорить (RU):** Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились четверым из восьми, всего семь снов против одного раньше.
+- **Replaces:** `pub-dream-synchronisation.train-example@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-dream-synchronisation.venue-status-2026-11-20"></a>
 <a id="pub-dream-synchronisation.venue-status-2026-11-20"></a>

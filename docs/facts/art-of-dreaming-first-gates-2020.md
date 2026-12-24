@@ -300,10 +300,11 @@ The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 20
 
 ### `art-of-dreaming-first-gates-2020.fragments-on-hub`
 
-Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness", "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the body". Dates are hub publish dates; the texts say they were first published on Medium.
+Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness", "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the body". Dates are hub publish dates; one of them, "What are dreams", says it was first published on Medium.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-03-15 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2021-03-15 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L13
 - **Say (EN):** Six lecture fragments of the 2020 dreaming course are published on the school site.
 - **Говорить (RU):** На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
+- **Replaces:** `art-of-dreaming-first-gates-2020.fragments-on-hub@2021-03-15`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

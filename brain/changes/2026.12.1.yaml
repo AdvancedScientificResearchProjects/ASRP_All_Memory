@@ -1,10 +1,10 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: bc98af291f7bf42027803d0eb4d581dde7bc7f33
+to: 28c414cc46d46318f0a216a1cc5d2eba2ab78f0b
 scope: full
 counted:
-  source_changed: 238
+  source_changed: 237
   metadata: 443
 entries:
 - id: ai-agents.public-catalog-entry-2026-12-21
@@ -204,6 +204,19 @@ entries:
   withheld: true
   reason_en: The wording no longer says what the cited study showed; it says only that the lecture cites the paper.
   reason_ru: Формулировка больше не говорит, что показало исследование; сказано только, что лекция ссылается на эту статью.
+- id: art-of-dreaming-first-gates-2020.fragments-on-hub
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 87babd259036403380056116b97a185e89299bfe70ff0ad67f1151c3da2e5f6b
+  new_en: Six lecture fragments of the 2020 dreaming course are published on the school site.
+  new_ru: На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
+  source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:13
+  reason_en: "Only one of the six texts states a first publication on Medium."
+  reason_ru: "О первой публикации на Medium говорит только один из шести текстов."
 - id: artifacts.assembly-point-fixed-by-artifacts
   class: weakened
   by: editor
@@ -2475,6 +2488,19 @@ entries:
   new_en: The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.
   new_ru: Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года.
   source: sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34
+- id: linkedin-asrp-llc.company-page
+  class: weakened
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: a8565e440cafc90ba2cf7fc943e17cb69c538a2ae5a90d9d3f86d10e76d2d98c
+  new_en: ASRP has a LinkedIn company page with about 50+ followers.
+  new_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:156
+  reason_en: "The public source gives only \"50+ followers\"."
+  reason_ru: "Открытый источник называет только «50+ подписчиков»."
 - id: lucid-dreams.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -2853,6 +2879,25 @@ entries:
   source: https://doi.org/10.33140/iimj.02.01.06
   reason_en: The wording now adds a Crossref link from the preprint to another DOI and says the article version link is unverified.
   reason_ru: Добавлена связь препринта с другим DOI по Crossref и сказано, что связь версии с журнальной статьёй не подтверждена.
+- id: pub-dream-synchronisation.train-example
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 07360c862b3c7ca74e5f3968eded50696e3eeb41ea325824deffd02c47034a26
+  old_en: One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven
+    dreams in all, against one dream before.
+  old_ru: Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего
+    семь снов против одного раньше.
+  new_en: Shortly before the synchronisation one member had a vivid experience related to a train; after it four of the eight
+    participants dreamed of trains, seven dreams in all, against one dream before.
+  new_ru: Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились
+    четверым из восьми, всего семь снов против одного раньше.
+  source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
+  reason_en: "The paper says the member had the experience, not that the group was told about it."
+  reason_ru: "Статья говорит, что у участника было такое переживание, а не что он рассказал о нём группе."
 - id: pub-forecasting-banchenko-technology.cites-own-media-and-school
   class: value_fixed
   by: editor
@@ -2871,6 +2916,21 @@ entries:
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   reason_en: One of the ten cited pieces is a biographical article, not an interview.
   reason_ru: Один из десяти материалов — биографическая статья, а не интервью.
+- id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 5b9f1877399b5276fa63145f9cb2566901e1d5ad445b82576a86523e1119c484
+  new_en: The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very
+    small pooled effect (g = 0.09).
+  new_ru: Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень
+    малым суммарным эффектом (g = 0,09).
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3
+  reason_en: "The reference numbers in the text match the list; no shift was found."
+  reason_ru: "Номера ссылок в тексте совпадают со списком; сдвига нет."
 - id: pub-gms-gfs-whitepaper.doi
   class: clarified
   by: editor

@@ -6769,7 +6769,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-dream-synchronisation.train-example"
      },
-     "value": "2027-11-21"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -6817,7 +6817,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-forecasting-banchenko-technology.bkfhx-citation-error"
      },
-     "value": "2027-11-20"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -6977,7 +6977,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-forecasting-banchenko-technology.psi-meta-analyses-cited"
      },
-     "value": "2027-11-21"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -15993,13 +15993,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.fragments-on-hub"
    },
    "identifier": "art-of-dreaming-first-gates-2020.fragments-on-hub",
-   "text": "Six lessons on the school hub carry the course id aac1c47f-...: \"What are dreams\" (2020-11-14, RU only), \"Assembly point\" (2020-11-07, RU only), \"What is Cocoon\" (2021-03-15), \"Eleven or all twelve dimensions of your consciousness\", \"Adrenochrome or how to become a superhuman\", and \"Consciousness, access to the subconscious and direct control of the body\". Dates are hub publish dates; the texts say they were first published on Medium.",
+   "text": "Six lessons on the school hub carry the course id aac1c47f-...: \"What are dreams\" (2020-11-14, RU only), \"Assembly point\" (2020-11-07, RU only), \"What is Cocoon\" (2021-03-15), \"Eleven or all twelve dimensions of your consciousness\", \"Adrenochrome or how to become a superhuman\", and \"Consciousness, access to the subconscious and direct control of the body\". Dates are hub publish dates; one of them, \"What are dreams\", says it was first published on Medium.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-art-of-dreaming-first-gates-2020"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L13",
    "dateCreated": "2021-03-15",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/art-of-dreaming-first-gates-2020.fragments-on-hub",
    "sameAs": [],
    "isPartOf": {
@@ -16007,7 +16007,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -30249,13 +30249,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page"
    },
    "identifier": "linkedin-asrp-llc.company-page",
-   "text": "LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second company page and project groups ASRP.art / ASRP.science): 50-65 followers, 8 employees, St. Petersburg FL; LinkedIn is the highest-yield B2B channel. Reach is stated, not verified.",
+   "text": "LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second company page and project groups ASRP.art / ASRP.science): 50+ followers; the map calls LinkedIn the highest-yield single channel. Reach is stated, not verified.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-asrp-llc"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L156",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/linkedin-asrp-llc.company-page",
    "sameAs": [],
    "isPartOf": {
@@ -30263,7 +30263,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -34893,13 +34893,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example"
    },
    "identifier": "pub-dream-synchronisation.train-example",
-   "text": "The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'.",
+   "text": "The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member \"had a vivid experience related to a train\", and the paper concludes that the train 'also became a form of tag-meme'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-dream-synchronisation"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-dream-synchronisation.train-example",
    "sameAs": [],
    "isPartOf": {
@@ -34978,9 +34978,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-forecasting-banchenko-technology"
    },
-   "citation": "https://doi.org/10.33425/2690-8077.1119",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-forecasting-banchenko-technology.bkfhx-citation-error",
    "sameAs": [],
    "isPartOf": {
@@ -34988,7 +34988,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -35244,13 +35244,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited"
    },
    "identifier": "pub-forecasting-banchenko-technology.psi-meta-analyses-cited",
-   "text": "For 'event predictability' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers are shifted by one against the reference list (the Bem passage is marked [36] correctly, the Mossbridge passage is marked [35]).",
+   "text": "For 'event predictability' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers [34], [35] and [36] match the reference list.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-forecasting-banchenko-technology"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-forecasting-banchenko-technology.psi-meta-analyses-cited",
    "sameAs": [],
    "isPartOf": {
