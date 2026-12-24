@@ -27,6 +27,7 @@ repository that has a closed module (ASRP_Research_Hub, ASRP_Courses_Catalog, AS
 | Patent application texts, claims, office correspondence beyond public register data | | yes | |
 | Third-party texts under CC0 or CC BY | yes | | |
 | Third-party texts under NC, ND or an unclear licence; images with unclear rights | | yes | |
+| Copies of outside web pages that facts cite (ADR-0020 D2) | never; only address, date, hash, state, a quote of at most two sentences | not in `private/`: only in the closed repository ASRP_Source_Archive, through `tools/source_copies.py` | in any git history |
 | Names of private repositories | name only, no link | | |
 | Exact paths and links to files in private repositories | shown as "closed ASRP materials" | exact reference | |
 | Ids of closed claims and of findings in private studies (`research-hub:c-…`, `<study>:f-…`): the id is a sentence that states the finding. The name of the study itself is public | `<study>:(closed ASRP materials)` | exact id | |

@@ -114,6 +114,7 @@ ResearchGate publication id is 404163473.
 - **Publisher:** www.researchgate.net
 - **Archive:** unknown
 - **Source:** https://www.researchgate.net/publication/404163473
+- **State of the source** https://www.researchgate.net/publication/404163473: not checked automatically
 - **Say (EN):** ResearchGate id 404163473.
 - **Говорить (RU):** ResearchGate id 404163473.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-19
