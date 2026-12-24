@@ -420,7 +420,8 @@ class Origin(Case):
                   "https://api.crossref.org/prefixes/10.66082", "doi:10.31219/osf.io/abcde", "https://doi.org/10.31219/osf.io/abcde"):
             self.assertIsNone(c.outside(r), r)
         self.assertEqual(c.outside("https://api.crossref.org/works/10.1000/abc"), c.outside("https://doi.org/10.1000/abc"))
-        self.assertEqual(c.place("sources/study/a.pdf:p1"), ("study", "a.pdf"), "a page of a PDF")
+        for tail in ("", ":1", ":1-3", ":p1", ":p1-3", ":p1-p3"):
+            self.assertEqual(c.place("sources/study/a.pdf" + tail), ("study", "a.pdf"), tail)
         c.never = {"press.example"}
         self.assertIsNone(c.outside("https://www.press.example/a"))
 
@@ -451,6 +452,11 @@ class Origin(Case):
         f["data/notes.md"] = "x\n\nGuide only.<!-- /claim:f-guide -->\n"
         self.w.grounds("Study", "study", marks=[{"id": "f-guide", "at": "data/notes.md", "sha": {"en": G.h1("Guide only."), "ru": None}}])
         self.has(self.ground("study:f-guide")[0], "K30", "s-n")
+
+    def test_locator_with_a_page(self):
+        self.w.files["Study"]["knowledge/findings.yaml"]["findings"][0]["evidence"][0]["locator"] = "data/t.csv:p2"
+        self.w.commit("Study")
+        self.assertEqual(self.ground("study:f-data")[0], [])
 
     def test_evidence_that_undermines_is_not_an_origin(self):
         self.w.files["Study"]["knowledge/findings.yaml"]["findings"][0]["evidence"][0]["relation"] = "undermines"

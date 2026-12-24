@@ -68,6 +68,7 @@ GENERATED = re.compile(r"<!-- excerpt .*?<!-- /excerpt -->|<!-- asrp-grounds:beg
 CODE_SPAN = re.compile(r"(?ms)^```.*?^```|`[^`\n]+`")
 LOCAL = re.compile(r"[a-z0-9][a-z0-9-]*")
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+LINES = re.compile(r":p?\d+(?:-p?\d+)?$")    # `:12`, `:12-15`, a page of a PDF `:p3`, `:p3-5`
 BLOCK = re.compile(r"(?m)^[ \t]*(?:(?:[-*+]|\d+[.)])[ \t]+|>[ \t]?|#{1,6}[ \t]+)+")
 STEP = re.compile(r"([^.\[\]]+)|\[([^\[\]]+)\]")
 OLD_FORM = re.compile(r"\((?:private finding|closed ASRP materials)\)")   # `<corner>:(…)`, replaced by `closed` with a key
@@ -296,7 +297,7 @@ class Config:
 
     def place(self, ref):
         """(corner, path) of a source reference of memory, or None when it is not a path in a known corner."""
-        ref = re.sub(r":p?\d+(?:-p?\d+)?$", "", ref)
+        ref = LINES.sub("", ref)
         for m, k in self.mounts:
             if ref.startswith(m):
                 return k, ref[len(m):]
@@ -662,7 +663,7 @@ def add_corner(g, corner, tree, full=False):
         for f in d.get("findings") or []:
             places, backed, outside, bad = set(), set(), set(), f.get("record_status") == "refuted"
             for ev in f.get("evidence") or []:
-                loc = re.sub(r":\d+(?:-\d+)?$", "", str(ev.get("locator", "")))
+                loc = LINES.sub("", str(ev.get("locator", "")))
                 if loc in tree.files:
                     places.add((corner, loc))
                     if ev.get("relation", "supports") == "supports":
