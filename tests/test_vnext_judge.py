@@ -386,17 +386,38 @@ class BaseCheck(Base):
         self.assertEqual(errs, [])
         self.assertIn("skipped", note)
 
-    def test_ci_fetch_failure_is_a_warning(self):
+    def test_ci_pull_request_uses_the_merge_ref_first_parent_not_the_moving_tip(self):
+        sha = self.fake_remote(b'{"a": 1}\n')
+        root = self.root
+        tree = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD^{tree}"], capture_output=True, text=True).stdout.strip()
+        head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(root, "fetch", "-q", "origin", "main")
+        merge = subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", "commit-tree", tree, "-p", sha, "-p", head,
+                                "-m", "merge"], capture_output=True, text=True).stdout.strip()
+        git(root, "reset", "-q", "--hard", merge)
+        (root / ve.JOURNAL).write_bytes(b'{"a": 1}\n{"b": 2}\n')
+        # main moves while the job runs: its tip holds a line the merge ref has not got
+        w = Path(self.tmp.name + "-w")
+        (w / ve.JOURNAL).write_bytes(b'{"a": 1}\n{"L4": 4}\n')
+        git(w, "add", "-A")
+        git(w, "commit", "-q", "-m", "moved")
+        git(w, "push", "-q", str(Path(self.tmp.name + "-remote")), "HEAD:refs/heads/main")
+        errs, note = ve.check_base(root, env={"GITHUB_ACTIONS": "true", "GITHUB_BASE_REF": "main"})
+        self.assertEqual(errs, [])
+        self.assertIn(sha[:8], note)
+
+    def test_ci_fetch_failure_is_an_error(self):
         subprocess.run(["git", "-C", str(self.root), "remote", "remove", "origin"], capture_output=True)
         git(self.root, "remote", "add", "origin", str(Path(self.tmp.name) / "nowhere"))
         errs, note = ve.check_base(self.root, env={"GITHUB_ACTIONS": "true", "GITHUB_BASE_REF": "main"})
-        self.assertEqual(errs, [])
-        self.assertIn("could not fetch", note)
+        self.assertEqual(len(errs), 1)
+        self.assertIn("could not fetch", errs[0])
+        self.assertIn("rerun the job", errs[0])
 
-    def test_ci_without_a_usable_event_skips(self):
+    def test_ci_without_a_usable_event_is_an_error(self):
         errs, note = ve.check_base(self.root, env={"GITHUB_ACTIONS": "true"})
-        self.assertEqual(errs, [])
-        self.assertIn("skipped", note)
+        self.assertEqual(len(errs), 1)
+        self.assertIn("rerun the job", errs[0])
 
     def test_no_history_skips_with_a_note(self):
         git(self.root, "update-ref", "-d", "refs/remotes/origin/main")

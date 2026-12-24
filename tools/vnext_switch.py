@@ -161,7 +161,7 @@ class History:
         """{final line: (commit, committer time)} from `git blame --porcelain` of the working file; one call per file, cached."""
         key = ("blame", path)
         if key not in self.cache:
-            out = self._git("blame", "--porcelain", "--", path)
+            out = self._git("blame", "-M", "--porcelain", "--", path)
             res, times, cur = {}, {}, None
             for ln in (out.decode("utf-8", "replace").split("\n") if out else []):
                 parts = ln.split(" ")
@@ -173,10 +173,10 @@ class History:
             self.cache[key] = {n: (c, times.get(c, 0)) for n, c in res.items()}
         return self.cache[key]
 
-    def row_commit(self, path, start, end):
-        """Newest commit (topological order) among the lines start..end of the sidecar (the commit that set the row's current content), or None."""
+    def row_commit(self, path, lines):
+        """Newest commit (topological order) among the given sidecar lines (the commit that set the row's current content), or None."""
         bl = self.blame(path)
-        hits = [bl[n] for n in range(start, end + 1) if n in bl]
+        hits = [bl[n] for n in lines if n in bl]
         if not hits or any(set(c) == {"0"} for c, _ in hits):
             return None
         rank = self._rank()
@@ -260,6 +260,24 @@ def row_lines(text):
     return []
 
 
+def verdict_lines(text):
+    """YAML text of a sidecar -> [set of 1-based lines of each row without its `note` (the verdict fields only)]."""
+    node = yaml.compose(text)
+    out = []
+    for k, v in node.value:
+        if k.value == "rows" and isinstance(v, yaml.SequenceNode):
+            for r in v.value:
+                first = r.start_mark.line + 1
+                last = r.end_mark.line + (1 if r.end_mark.column else 0)
+                rows = set(range(first, last + 1))
+                for nk, nv in r.value:
+                    if nk.value == "note":
+                        end = nv.end_mark.line + (1 if nv.end_mark.column else 0)
+                        rows -= set(range(nk.start_mark.line + 1, max(end, nk.start_mark.line + 1) + 1))
+                out.append(rows)
+    return out
+
+
 def event_id(statement, slot, position, thesis=None):
     i = f"vs.{statement}.{slot}{position}" + (f".t{thesis.rsplit('#t', 1)[1]}" if thesis else "")
     return i if ve.ID.fullmatch(i) else "vs." + m.digest([statement, slot, position, thesis])[:32]
@@ -276,7 +294,7 @@ def convert(root, link_sha, recorded, today=None):
         text = f.read_text(encoding="utf-8")
         data = yaml.safe_load(text)
         lines = row_lines(text)
-        text_lines = len(text.split("\n")) - (1 if text.endswith("\n") else 0)
+        vlines = verdict_lines(text)
         rows = data.get("rows") or []
         rel = f"{vs.DIR}/{f.name}"
         for n, r in enumerate(rows):
@@ -302,8 +320,7 @@ def convert(root, link_sha, recorded, today=None):
                 total = sum(1 for p, s in st["edges"]["also"] if s == sid)
             tsha = None
             if th is not None:
-                end = lines[n + 1] - 1 if n + 1 < len(lines) else text_lines
-                commit = hist.row_commit(rel, lines[n], end)
+                commit = hist.row_commit(rel, vlines[n])
                 text, twhere = hist.thesis_text(entity, r["statement"], r["revision"], th, st["sha"], commit)
                 if text is None:
                     out["failures"].append(tag + (twhere,))
