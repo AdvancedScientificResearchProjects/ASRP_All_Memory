@@ -24,6 +24,7 @@ import json
 import re
 import sys
 import tempfile
+from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
 
@@ -68,7 +69,11 @@ WORDS = {
         "legend": "**ok** the target's text is the same as when the link was made · **recheck** the English text changed, "
                   "or a supporting target is weak · **translation** only the Russian text changed · **broken** the link does "
                   "not resolve · **closed** the ground is not public · **not checked** the link has no pin yet. A *weak* target is refuted, retracted, corrected, "
-                  "superseded or not replicated; an *unsettled* one is open, disputed or rests on something weak.",
+                  "superseded or not replicated; an *unsettled* one is open, disputed or rests on something weak. **Grounded** means the chain ends in a "
+                  "primary document; the label says whose.",
+        "whose": {3: "ASRP's own data or document", 2: "article by ASRP authors in an outside journal", 1: "external document or registry record",
+                  0: "no public primary document"},
+        "grounded": "grounded in", "sum": "Grounded statements: {n}. Each is counted once, by its weakest root: {parts}.",
         "state": {"ok": "ok", "recheck": "recheck", "translation": "translation", "broken": "broken", "closed": "closed",
                   "not checked": "not checked"},
         "closed": MASK, "broken": "target not shown", "lost": "text not shown",
@@ -92,7 +97,11 @@ WORDS = {
         "legend": "**в порядке** — текст цели тот же, что при создании связи · **перепроверить** — изменился английский "
                   "текст или опора слаба · **сверить перевод** — изменился только русский текст · **не разрешается** — "
                   "связь никуда не ведёт · **закрыто** — основание не публично · **не проверено** — у связи ещё нет привязки. *Слабая* цель опровергнута, отозвана, "
-                  "исправлена, заменена или не воспроизвелась; цель *под вопросом* открыта, оспорена или опирается на слабое.",
+                  "исправлена, заменена или не воспроизвелась; цель *под вопросом* открыта, оспорена или опирается на слабое. **Обосновано** — цепочка "
+                  "доходит до первичного документа; подпись говорит, чей он.",
+        "whose": {3: "собственные данные или документ ASRP", 2: "статья авторов ASRP во внешнем журнале", 1: "внешний документ или запись реестра",
+                  0: "публичного первичного документа нет"},
+        "grounded": "обосновано", "sum": "Обоснованных утверждений: {n}. Каждое посчитано один раз, по самому слабому корню: {parts}.",
         "state": {"ok": "в порядке", "recheck": "перепроверить", "translation": "сверить перевод", "broken": "не разрешается",
                   "closed": "закрыто", "not checked": "не проверено"},
         "closed": "закрытые материалы ASRP", "broken": "цель не показывается", "lost": "текст не показывается",
@@ -285,6 +294,14 @@ class Book:
         """Public marks of an announcement whose ground weakened (D13)."""
         return ((self.accepted or {"nodes": {}})["nodes"].get(key) or {}).get("marks") or []
 
+    def whose(self, key):
+        """Whose primary documents a grounded statement reaches, the weakest first: 3 ASRP's own data or document, 2 an article by
+        ASRP authors in an outside journal, 1 an external document or registry record; [0] when no public root is reached, [] when not grounded."""
+        if self.g.nodes[key].basis != "grounded":
+            return []
+        found = set().union(*(self.g.roots(key, e.dst) for e in self.g.out(key) if e.rel in G.SUPPORT and not e.idea))
+        return sorted({3 if not r.startswith(("doi:", "url:")) else 2 if r in self.cfg.works else 1 for r in found}, reverse=True) or [0]
+
     def quiet(self, e):
         """A link between two records of one repository that needs nothing from the reader."""
         if e.src.split(":", 1)[0] != e.dst.split(":", 1)[0] or e.dst not in self.g.nodes or self.marks(e.src):
@@ -347,7 +364,9 @@ def _section(book, groups, lang, incoming):
             out.append(f"### {escape(path)}\n")
         last = path
         lines = sorted({_link_line(book, e, lang, incoming) for e in groups[key]})
-        out.append(f"**{_text(book, key, lang)}** — {_ref(book, key, lang, key.split(':', 1)[1])}\n")
+        whose = "; ".join(WORDS[lang]["whose"][i] for i in book.whose(key))
+        out.append(f"**{_text(book, key, lang)}** — {_ref(book, key, lang, key.split(':', 1)[1])}"
+                   + (f" · {WORDS[lang]['grounded']}: {whose}" if whose else "") + "\n")
         for m in book.marks(key) if not incoming else ():
             ground = f" — {_ref(book, m['ground'], lang, m['ground'])}" if m["ground"] in book.g.nodes else ""
             out.append(f"> **{WORDS[lang]['mark']}:** {WORDS[lang]['reason'][m['reason']]}{ground}, {WORDS[lang]['event']} {_event(m['event'])}\n")
@@ -368,19 +387,22 @@ def render(book, corner):
             cited.setdefault(e.dst, []).append(e)
     if not rests and not cited and not own:
         return None
+    weakest = Counter(w[0] for w in (book.whose(k) for k in book.g.nodes if k.startswith(corner + ":")) if w)
     for book.limit in LIMITS:
-        out = _bodies(book, rests, cited, own)
+        out = _bodies(book, rests, cited, own, weakest)
         if max(len(t.encode()) for t in out.values()) <= SIZE:
             return out
     raise Stop("a page would be too large; nothing is written")
 
 
-def _bodies(book, rests, cited, own):
+def _bodies(book, rests, cited, own, weakest):
     out = {}
     for lang, w in WORDS.items():
         count = w["own"].format(n=own) + "\n"
+        parts = "; ".join(f"{w['whose'][i]} — {weakest[i]}" for i in (3, 2, 1, 0) if weakest[i])
+        total = w["sum"].format(n=sum(weakest.values()), parts=parts) + "\n\n" if parts else ""
         out[lang] = (f"{w['switch']}\n\n# {w['title']}\n\n{w['intro']}\n\n{w['legend']}\n\n"
-                     f"## {w['rests']}\n\n{_section(book, rests, lang, 0) if rests or not own else ''}"
+                     f"## {w['rests']}\n\n{total}{_section(book, rests, lang, 0) if rests or not own else ''}"
                      + ("\n" * bool(rests) + count if own else "") + "\n"
                      f"## {w['cited']}\n\n{_section(book, cited, lang, 1)}")
         if any(d.lower() in out[lang].lower() for d in book.mask.deny):

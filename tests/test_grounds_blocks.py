@@ -104,6 +104,43 @@ class Pages(Base):
             self.assertIn(part, ru)
         self.assertNotIn("f-not-there", en + ru)
 
+    def test_whose_document_a_grounded_statement_reaches(self):
+        rel, ev = self.w.rel, self.w.files["ASRP_All_Memory"]["brain/evidence.yaml"]
+        own, ours, out = "ASRP's own data or document", "article by ASRP authors in an outside journal", "external document or registry record"
+        for targets, declared, label, count in (
+                (["study:f-data"], [], own, own),
+                (["study:f-out"], [], out, out),
+                (["study:f-out"], [{"root": "doi:10.1000/x", "doi": "10.1000/x"}], ours, ours),
+                (["study:f-out"], [{"root": "doc:osf-y", "doi": "10.1000/x"}], own, own),      # a deposit of ours is no journal article
+                (["study:f-out", "study:f-data"], [], f"{own}; {out}", own)):                  # all are shown, the weakest is counted
+            with self.subTest(targets=targets, declared=declared):
+                ev["roots"][:] = [r for r in ev["roots"] if r.get("doi") != "10.1000/x"] + declared
+                self.w.commit("ASRP_All_Memory")
+                self.w.grounds("Hub", "hub", statements=[self.w.field(*map(rel, targets))])
+                en, ru = self.written("Hub")
+                self.assertRegex(en, rf"\*\* — \[`s-n`\]\([^)]*\) · grounded in: {label}\n")
+                self.assertIn(f"Grounded statements: 1. Each is counted once, by its weakest root: {count} — 1.\n", en)
+                self.assertIn("Обоснованных утверждений: 1.", ru)
+                self.assertIn(" · обосновано: ", ru)
+
+    def test_grounded_without_a_primary_document(self):
+        self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("press:f-news"))])       # its source is not known to be independent
+        self.assertIn("grounded in: no public primary document\n", self.written("Hub")[0])
+
+    def test_a_statement_that_is_not_grounded_gets_no_label(self):
+        self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("study:f-data"), basis="missing")])
+        en, ru = self.written("Hub")
+        self.assertNotIn("grounded in", en)
+        self.assertNotIn("Grounded statements", en)
+        self.assertNotIn("Обоснованных утверждений", ru)
+
+    def test_grounded_on_closed_material_only(self):
+        self.w.grounds("Hub", "hub", statements=[self.w.field({"rel": "relies_on", "target": "closed", "key": KEY})])
+        en, ru = self.written("Hub")
+        self.assertIn("grounded in: no public primary document\n", en)
+        self.assertIn("no public primary document — 1.", en)
+        self.assertIn("обосновано: публичного первичного документа нет\n", ru)
+
     def test_open_dispute_marks_nothing_here(self):
         self.w.files["ASRP_All_Memory"]["brain/conflicts.yaml"] = {"entries": [
             {"id": "P1", "status": "open", "sides": [{"label": "A", "statement": "study:f-data"}]}]}
