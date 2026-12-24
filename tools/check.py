@@ -404,6 +404,19 @@ def visibility_gate(root=None, deny=None, key=None):
     return [f"visibility: {x}" for x in e], [f"visibility: {x}" for x in w] + ([notice] if notice else [])
 
 
+def evidence_events_check(warn):
+    """§ 11 journal brain/evidence-events.jsonl: format, accepted prefixes; a dropped valid time is a warning (ADR-0019 D1)."""
+    import evolution
+    path = ROOT / "brain/evidence-events.jsonl"
+    try:
+        rows = evolution.journal(path)
+        evolution.verify_prefix(path)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        return [f"evidence-events: {exc}"]
+    warn.extend(f"evidence-events: {m}" for m in evolution.lost_periods(rows))
+    return []
+
+
 def vnext_theses_check(warn):
     """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
     import vnext_theses
@@ -637,6 +650,7 @@ def schema():
             err.append(f"constraint input: {exc}")
     import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
+    err.extend(evidence_events_check(warn))
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))

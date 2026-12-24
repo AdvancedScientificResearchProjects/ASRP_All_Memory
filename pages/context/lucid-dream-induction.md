@@ -16,7 +16,7 @@ visibility: public
 # Lucid dream induction: published research context
 
 ## What ASRP states
-- A 2023 ASRP paper describes a 68-day multi-component daily routine (breathing practices, physical exercises, dietary changes including supplements, evening light exposure, a dream journal and reality checks) [f:pub-lucid-dreaming-induction.routine-components](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components).
+- An ASRP paper (2022 or 2023) describes a 68-day multi-component daily routine (breathing practices, physical exercises, dietary changes including supplements, evening light exposure, a dream journal and reality checks) [f:pub-lucid-dreaming-induction.routine-components](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components).
 - 18 volunteers started, 11 dropped out and 7 completed [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout). The seven completers recorded 19 lucid dreams in 68 days (1, 6, 3, 3, 3, 2 and 1 per person) [f:pub-lucid-dreaming-induction.lucid-dream-counts-table2](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2).
 - The paper calls the participants who dropped out its "control group"; no data are reported for them [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts).
 - Lucid dreams were self-reported; no EEG was recorded [f:pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report).
