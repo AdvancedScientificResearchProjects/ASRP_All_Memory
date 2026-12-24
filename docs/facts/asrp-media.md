@@ -502,15 +502,16 @@ Not for outside use (status: stated): The publication dates are real (confirmed 
 
 ### `asrp-media.no-independent-coverage-2026-11-21`
 
-Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th, Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian) found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger, Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
+Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th, Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian) found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger, Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The press archive, updated later, attributes 36 of its 61 entries to third parties; some of them quote or mention ASRP. The acronym ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** habr.com
 - **Archive:** unknown
 - **Source:** https://habr.com/ru/articles/947040/
 - **Say (EN):** A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention ASRP; say "quoted by" or "mentioned in", not "covered by".
 - **Говорить (RU):** Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года. Отдельные издания цитируют или упоминают ASRP; говорить «цитирует» или «упоминает», а не «о нас писали».
+- **Replaces:** `asrp-media.no-independent-coverage-2026-11-21@2026-11-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.no-journal-links"></a>

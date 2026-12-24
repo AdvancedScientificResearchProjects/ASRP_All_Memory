@@ -12,7 +12,7 @@ sources:
   s-69de9e9c6edda895b1c7a911368a1611353fe856844872b36930f650a8292484: https://www.facebook.com/asrp.tech/
 statements:
 - id: facebook-asrp-tech.crosspost
-  revision: 56f95b812f3538f44d5dd8417042281fd1a35a3d622ada879084cee5d2e2177f
+  revision: 134d7b172b8327d38ee1fda98f4cd411d5344fc3f93b0d4180b6bf550bb192d7
   order:
   - id
   - claim
@@ -28,16 +28,17 @@ statements:
   - say_ru
   - supersedes
   assertion:
-    claim: Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.
+    claim: Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is listed as active, with the purpose 'Cross-industry
+      AI solutions page'.
     status: stated
     external: ok
-    say_en: ASRP has a Facebook page used for cross-posting.
-    say_ru: У ASRP есть страница в Facebook для кросс-постинга.
+    say_en: ASRP has a Facebook page, described as a cross-industry AI solutions page.
+    say_ru: У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: facebook-asrp-tech.crosspost@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -55,8 +56,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
-    note: Line fixed 137->138. Source shows page listed Active; "cross-post, no unique content" is not stated there.; self-description
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "cross-post, no unique content" removed; the map page does not say it. self-description'
 - id: facebook-asrp-tech.current-status
   revision: 9e3b014a1fa3b69a8249d7a03f36ef1744bdb31947f87882a739df11f312c2dc
   order:
@@ -107,4 +108,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 4489de8900aa7ee15a33ae44ecc3c7e7d3fcdaf08c2549d22c499bfcb1611d0f
+checksum: 21defc8d72edd6f18547eed8af9d35455bf238cf059999bec199bb25d0228cff

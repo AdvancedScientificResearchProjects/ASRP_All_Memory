@@ -86,13 +86,14 @@ Not for outside use (status: stated): Knowledge corner science-documents (standa
 
 Not for outside use (status: stated): Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text 17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-22 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/knowledge/README.md#L34
 - **Say (EN):** Not for outside use (status: stated): Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text 17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы science-documents по уровню опоры: E0 269, E1 461; ядро 33 по уровню E0 12, E1 21, по основе own-text 17, own-data 9, study-text 7. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
+- **Replaces:** `science-documents.k-evidence@2026-12-22`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-articles-state-own-evidence-limits"></a>

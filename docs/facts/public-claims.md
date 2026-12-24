@@ -25,13 +25,14 @@ Not for outside use (status: open): NOT FOUND: the 2023 article says the model c
 
 Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP's own paper infers health benefit from one participant's two blood tests, with dropouts as the 'control group'. Retitle.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-09-15 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-09-15 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP's own paper infers health benefit from one participant's two blood tests, with dropouts as the 'control group'. Retitle.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Только заявлено: собственная статья ASRP выводит пользу для здоровья из двух анализов одного участника.
+- **Replaces:** `public-claims.algorithm-health-title-2023@2023-09-15`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.all-dreams-prophetic-2021"></a>
@@ -144,13 +145,14 @@ Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensi
 
 Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2023-06-16 · checked 2026-12-24 · external: caveat
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L21-L23
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L25-L27
 - **Say (EN):** Stated only: architecture described by its author; code not re-read for this register.
 - **Говорить (RU):** Только заявлено автором; код не перечитывался.
+- **Replaces:** `public-claims.dream-matching-stack-2023@2023-06-16`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.dream-sync-confirmed-2023"></a>
@@ -503,10 +505,11 @@ Original claim refuted. Correction — The catalogue reviewed contains interview
 
 Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2023-04-27 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L11
+- **Status:** open · **source support:** not checked · **as of** 2023-04-27 · checked 2026-12-24 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L15
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: источника нет, исследования ASRP нет; утверждение о риске рака от лекарства. Не повторять.
+- **Replaces:** `public-claims.melatonin-pills-cancer-2023@2023-04-27`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.named-companies-uap-2025"></a>
@@ -560,10 +563,11 @@ Not for outside use (status: stated): A 2022 essay promised NFT buyers a rise in
 
 Not for outside use (status: open): NOT FOUND: no reference given.
 
-- **Status:** open · **source support:** supports in part · **as of** 2022-01-25 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L29
+- **Status:** open · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-24 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L33
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no reference given.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: ссылки нет.
+- **Replaces:** `public-claims.obe-room-accuracy-2022@2022-01-25`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.padova-conference-2024"></a>
@@ -705,11 +709,12 @@ Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to
 
 Not for outside use (status: stated): Stated only (overstated): the published paper notes, without numbers, that some clients' dreams turned negative and then neutral.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L47
 - **Say (EN):** Not for outside use (status: stated): Stated only (overstated): the published paper notes, without numbers, that some clients' dreams turned negative and then neutral.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено (преувеличено): статья без чисел отмечает, что сны некоторых клиентов стали негативными, затем нейтральными.
+- **Replaces:** `public-claims.stress-dream-restructuring-2024@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

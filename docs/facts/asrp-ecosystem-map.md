@@ -38,15 +38,16 @@ Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perpl
 
 ### `asrp-ecosystem-map.claims-vs-evidence-count`
 
-Not for outside use (status: stated): The ecosystem map is a self-portrait; 121 of its evidence rows are not verified.
+Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L11
-- **Say (EN):** Not for outside use (status: stated): The ecosystem map is a self-portrait; 121 of its evidence rows are not verified.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта экосистемы — автопортрет; 121 строка её таблиц доказательств не подтверждена.
+- **Say (EN):** Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта экосистемы — автопортрет; более 100 строк её таблиц доказательств не подтверждены.
+- **Replaces:** `asrp-ecosystem-map.claims-vs-evidence-count@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.components-active-development-12"></a>
@@ -205,15 +206,16 @@ Not for outside use (status: stated): ecosystem-map checks the repository's own 
 
 ### `asrp-ecosystem-map.k-claims`
 
-Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
+Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1
-- **Say (EN):** Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба ecosystem-map: утверждений 28; смысловую проверку вторым агентом прошли 20, не прошли 8 (остаются open); в памяти фактами — 20, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).
+- **Say (EN):** Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба ecosystem-map: утверждений 28; смысловую проверку вторым агентом прошли 20, не прошли 8 (остаются open); в памяти фактами — 19 из 20, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).
+- **Replaces:** `asrp-ecosystem-map.k-claims@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-corpus"></a>

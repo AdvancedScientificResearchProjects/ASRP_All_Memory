@@ -14,7 +14,7 @@ sources:
   s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:182
 statements:
 - id: linkedin-asrp-llc.company-page
-  revision: 9fc680ea9b595d4c7a91567ee673b9d6799dc0deda2dc555a7e819e4a69d26f5
+  revision: f1bbf8cd2d4e1f5d89159c11f1f039b9da881a09b306f5c23cba2dc1673d67f4
   order:
   - id
   - claim
@@ -32,43 +32,43 @@ statements:
   - verified_by
   assertion:
     claim: 'LinkedIn company page ''ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC'' (plus a second company page and project groups
-      ASRP.art / ASRP.science): 50-65 followers, 8 employees, St. Petersburg FL; LinkedIn is the highest-yield B2B channel.
-      Reach is stated, not verified.'
+      ASRP.art / ASRP.science): 50+ followers; the map calls LinkedIn the highest-yield single channel. Reach is stated, not
+      verified.'
     status: stated
     external: caveat
-    say_en: ASRP has a LinkedIn company page with about 50+ followers.
+    say_en: ASRP has a LinkedIn company page with 50+ followers.
     say_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: linkedin-asrp-llc.company-page@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-fd6344dcd4aa904b1f0d4ef5ca399f024f9df9313f4f305c787c8593a80167a6
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -79,9 +79,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    note: Source (l.111, l.174) gives highest-yield claim and "50+ followers", marked NOT VERIFIED; "8 employees", "St. Petersburg
-      FL" and "50-65" not found in this file.
-    verified_by: provenance-auditor
+    note: 'New version 2026-12-24: "50-65 followers", "8 employees" and "St. Petersburg FL" removed; the public source gives
+      only "50+ followers" (line 182), marked NOT VERIFIED.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: linkedin-asrp-llc.current-status
   revision: 7b4709e149954614c601d235d843132fe170d5b82b0bba6b2202a97437555fcc
   order:
@@ -124,4 +124,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 513fd27daf62d2603c5565d03ca8434d4befe35710218f0d9b74d590af5e8429
+checksum: 3b071e328c4c68f827a1d97463fec5af82d7c2fc0c0c925ea667c1572ddb5c40

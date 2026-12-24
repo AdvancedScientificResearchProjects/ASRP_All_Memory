@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8ee9f5f0d474a1ab706333bf71bacd4dc0508b754d4d42b753ce103f9623d0ce: https://doi.org/10.1142/S2424942425500045
+  s-e78dd32c3832654a1f69cffe39b889b2284409502ab8b7c4b4490c24da976aea: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:72
   s-477085917ee4c4cf0e97aa909bff4c4d677011b6ce11a105f64ea3e72115902c: https://www.eurekalert.org/news-releases/1088239
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
@@ -53,7 +54,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: three-dimensional-time.definition
-  revision: b31c7822b6d621597ad80d2610462a4a98876fc891f81f5c9ccf02cfce411a6f
+  revision: 545630c96035c59b05db2d99e2cd809fe231d333c658afef2ddd089d1b66ea8f
   order:
   - id
   - claim
@@ -66,25 +67,36 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - note
+  - verified_by
   assertion:
-    claim: '3DT - Three-Dimensional Time: T+/T0/T- formalism, temporal backbone of the platform. An EXTERNAL publication (Kletetschka,
-      World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work.'
+    claim: '3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045,
+      Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the abstract of the external
+      paper does not use it.'
     status: stated
     external: caveat
     say_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
     say_ru: Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: three-dimensional-time.definition@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-8ee9f5f0d474a1ab706333bf71bacd4dc0508b754d4d42b753ce103f9623d0ce
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e78dd32c3832654a1f69cffe39b889b2284409502ab8b7c4b4490c24da976aea
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -95,6 +107,9 @@ statements:
       author: Gunther Kletetschka
       publisher: World Scientific Pub Co Pte Ltd
       archive: unknown
+    note: 'New version 2026-12-24: the T+/T0/T- notation was attributed to the external paper; its abstract does not use it
+      (full text not opened). The ecosystem map cites the paper as a theoretical anchor.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: three-dimensional-time.kletetschka-record-2026-11-20
   revision: 337741f3778360dea27240ffe3dd1823251b084ba7e3505a948984cebd44635b
   order:
@@ -193,4 +208,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 0946ac511f856e24cfdd1744de1680fff3c9c6fef6ba16680d705df265741144
+checksum: a46a374e0505a0cb0725d3488d1e9a8bea2a609044637311b503115ecbb74442

@@ -9,15 +9,16 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `facebook-asrp-tech.crosspost`
 
-Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.
+Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is listed as active, with the purpose 'Cross-industry AI solutions page'.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L183
-- **Say (EN):** ASRP has a Facebook page used for cross-posting.
-- **Говорить (RU):** У ASRP есть страница в Facebook для кросс-постинга.
+- **Say (EN):** ASRP has a Facebook page, described as a cross-industry AI solutions page.
+- **Говорить (RU):** У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.
+- **Replaces:** `facebook-asrp-tech.crosspost@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-facebook-asrp-tech.current-status"></a>

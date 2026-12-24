@@ -547,7 +547,7 @@ statements:
       research-hub:f-p3-forecasting-table1-n10 …. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict
       instead of the "Critical premise" template.'
 - id: research-hub.k-sources
-  revision: a3c7392c3a89306a275a6d7a5f87e3834a26120acc117c86e2186e3f4b6f47b3
+  revision: 8a0b009f005245e723914eaaaf97e29571d107b08d5085aded36f6c520cfa311
   order:
   - id
   - claim
@@ -606,8 +606,9 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
     note: 'ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet. pointer fixed 2026-12-21 (round
-      4): sources/research-hub/knowledge/sources.yaml:1 -> sources/research-hub/knowledge/sources.yaml:4-3553 [also sources/research-hub/knowledge/findings.yaml:955-14571].
-      Recount 2026-12-07/2026-12-21 matches when sources are selected by the core findings'' references.'
+      4): sources/research-hub/knowledge/sources.yaml:1 -> sources/research-hub/knowledge/sources.yaml:4-3553 [also sources/research-hub/knowledge/findings.yaml:955-14571;
+      at hub commit eabbbc23 the block is 953-14566]. Recount 2026-12-07/2026-12-21 matches when sources are selected by the
+      core findings'' references.'
 - id: research-hub.k-context
   revision: bf2ad6e74d18a9820a60711362612a98a842cd6d12ec0229fcf043795234d077
   order:
@@ -1319,4 +1320,4 @@ statements:
       author: unknown
       publisher: github.com
       archive: unknown
-checksum: c35e74dbc789ec68462fc094d26f6c0abd1b1f0c736f7bc41839e718582842b5
+checksum: e65a36d808bbb37490b32257978ffac15b5ac1c079d8f58bbaf63d9294726838

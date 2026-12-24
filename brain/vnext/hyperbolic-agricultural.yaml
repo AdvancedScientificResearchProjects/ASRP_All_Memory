@@ -1229,7 +1229,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-agricultural.no-backer-object
-  revision: c7dc5aa9288437940684acfb0691e66a289d14e8b812e5580e16e61aff6f955c
+  revision: 79ae0433dfcd69d9149d21edfc046e2f284348c14bbdb75c89e96cdb03c85808
   order:
   - id
   - claim
@@ -1244,20 +1244,21 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol, consumer product or harvest;
-      the crops photographed are pea, chickpea, radish and broccoli microgreens grown in shop trays, and no seed variety,
-      supplier or batch is recorded.
+      the crops photographed are pea, chickpea, radish and broccoli microgreens grown in trays, and no seed variety, supplier
+      or batch is recorded.
     status: stated
     external: 'no'
     say_en: Nothing in the plant study is packaged for people outside the lab yet.
     say_ru: В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-agricultural.no-backer-object@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -1275,7 +1276,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "shop" is not in the source.'
 - id: hyperbolic-agricultural.live-repo-2026-11-20
   revision: f41957aa5200619bcaad1a455609aa23e694465d6fafe3103d85a07b50b3cea2
   order:
@@ -2155,4 +2157,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: dc14ebeb101071d1a7f1e24180c9ebe22fecf768d1c72ff76b594623341b7370
+checksum: 856b665a739f6b8eec347a42a771f61021987e027320b8b5ce84e6ef18d71e04

@@ -8,14 +8,15 @@ metadata:
   entity: body-food-system
   visibility: public
 sources:
-  s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
+  s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
+  s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-bea0f8efbcb1cacfdc02ef020f12f1522e4d65e3c298b609f68a3887677d5386: sources/ecosystem-map/docs/ROADMAP.md:49
   s-2aaeb3286013819f5c778e68630eadeb7d1b0c5e3037a55069d1afc6f61be0e7: sources/ecosystem-map/README.md:303
   s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
 statements:
 - id: body-food-system.first-appearance
-  revision: 70a0c6ed837f4e4b83d4cf9e5cba32d99fd70d29007e282f9b85a6924f0b1e21
+  revision: 867b2b830344652ab338400fbf51adfd10f87ee31eb81a7dfbbd52b5f65cd163
   order:
   - id
   - claim
@@ -28,36 +29,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
+  - verified_by
   assertion:
     claim: Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the
       press item "Nutrition Based on Genetic Code" (dated 2021-10-07) which states that in 2018 ASRP developed the concept
-      BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses
-      (2026).
+      BFS and links the copyright record; the term is in a course title quoted in the ASRP.media interview of 2024-12-18 and
+      in the titles of the lucid-dreams and extrasensory courses (2026).
     status: proven
     external: caveat
     say_en: Body Food System dates from 2018 and was publicly described in 2021.
     say_ru: Body Food System датируется 2018 годом, публично описана в 2021.
   qualifiers:
     as_of: '2021-10-07'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: body-food-system.first-appearance@2021-10-07
   measurement: {}
   evidence:
     source:
-      source_id: s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507
+      source_id: s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    note: 'New version 2026-12-24: pointer :21 -> :25; the course title is older than 2026.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: body-food-system.origin-answers-open-question
-  revision: bf3f6b4f51be745e0e0ab9f8fb45d149b50e5f9dbdd492c432b51ab6271f36fd
+  revision: 18ca96dcf57343b7a48fc9fbeb74ba28a06e0d02cc8f01c62cd536dcb1ca9030
   order:
   - id
   - claim
@@ -71,6 +84,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
     claim: The study repo asked where the term "Body Food System" originates and found no source outside the course card;
       the origin is the 2018 copyright and the 2021-10-07 press item, so the term is an ASRP own concept (nutrigenetics-based
@@ -81,10 +96,10 @@ statements:
     say_ru: Body Food System - концепция питания ASRP 2018 года, отдельная от GFS.
   qualifiers:
     as_of: '2018-09-08'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: body-food-system.origin-answers-open-question@2018-09-08
   measurement: {}
   evidence:
     source:
@@ -95,16 +110,18 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507
+    - source_id: s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    note: 'New version 2026-12-24: pointer :21 -> :25.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: body-food-system.current-status
   revision: ced21ab0a9357e5ebfd6c0000c6f010c992d96aea56bf75bbecba3c729c1bb40
   order:
@@ -166,4 +183,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: d7386322b289d3ac4ee23904f8bc4038a026760bf84ef928f7e48c6d4423556b
+checksum: 5cf12527f2bf7ebb5cf87ef315c2ff81c8e891c578dd711a66a83cb5b9bc91ca

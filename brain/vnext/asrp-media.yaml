@@ -72,6 +72,7 @@ sources:
   s-a55ab7d39f7e851bc3bda8391eeca7fe93f18ef7cbeec1d5e79cfda800118bc9: sources/press/README.md:20
   s-a34adbe960432e40958c624c7569a37eae319cfaa50b4cdafee6aa1808cd7e75: sources/press/metadata.yaml:53-59
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
+  s-566aa3c5332eee0d7d2a80a5fa8ee9b30083bb636ebe89ea275c7a95cee3f6be: sources/press/metadata.yaml:48
   s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
   s-495c5719a0f2678683c3eef43943a3f1c75eb6b86afc050d476b304668c57248: sources/press/README.md:11
 statements:
@@ -1680,7 +1681,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.giza-what
-  revision: e04b392904b03ea269c73429a151143adfdedfb5fcbe9c7771317b635a96288a
+  revision: dc977f31048a9b30dabcfec5064638eae1b6304f884d8989e7de786a38d6384b
   order:
   - id
   - claim
@@ -1698,10 +1699,10 @@ statements:
   - origin
   assertion:
     claim: 'Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12,
-      topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences,
-      director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute
-      in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and
-      dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
+      topic "UAP and Cosmology") is a conversation of 14 labelled questions after an introductory one with Dmitry Pavlov,
+      introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry
+      and Physics, "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry
+      with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
     status: stated
     external: caveat
     say_en: In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on
@@ -1710,17 +1711,17 @@ statements:
       работающего над финслеровыми моделями пространства-времени.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.giza-what@2025-03-12
   measurement: {}
   evidence:
     source:
       source_id: s-87d08c20b1e701f8bceffd577876ce3cedac4b0d53e2ed0acb97103322f21238
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1731,8 +1732,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines.'
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines. New version 2026-12-24: the introductory question is
+      counted separately.'
 - id: asrp-media.giza-theory-unfinished
   revision: bcf9f6dcec3b410df375177daa938c55fb97505df4bca6b21653e07510e902b1
   order:
@@ -2295,7 +2297,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     basis: agent count over ASRP archives and web search
 - id: asrp-media.no-independent-coverage-2026-11-21
-  revision: e724328c4a2796533e1ce34652e2485028d1ced6a14efa55f30deffb9bb4ce04
+  revision: 77f2ec06a44c31e19aa01e5cfadb506015bd494e17683d6c25d430166b13ffb8
   order:
   - id
   - claim
@@ -2310,11 +2312,13 @@ statements:
   - supersedes
   - origin
   - basis
+  - also
   assertion:
     claim: Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th,
       Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian)
       found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger,
-      Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym
+      Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The press
+      archive, updated later, attributes 36 of its 61 entries to third parties; some of them quote or mention ASRP. The acronym
       ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
     status: stated
     external: caveat
@@ -2323,18 +2327,25 @@ statements:
     say_ru: Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года. Отдельные издания цитируют или упоминают
       ASRP; говорить «цитирует» или «упоминает», а не «о нас писали».
   qualifiers:
-    as_of: '2026-11-21'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.no-independent-coverage-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
       source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-566aa3c5332eee0d7d2a80a5fa8ee9b30083bb636ebe89ea275c7a95cee3f6be
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2665,4 +2676,4 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-checksum: 3cfee8e5d12fb9933fd557894007dfea5891b06a0d4e95bbfe10b68307feef5f
+checksum: 34dd2703900e7cc83c01b24e222486c827f774e9ebdfa6c6b278190731654688

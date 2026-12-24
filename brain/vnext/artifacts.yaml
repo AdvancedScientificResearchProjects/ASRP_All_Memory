@@ -13,6 +13,8 @@ sources:
   s-e31b2a45fe622b5cadf0ff659f192221d3caa0957851edaf95d1086906b7e073: sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml:13
   s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   s-6059a6b73f0c9e8df2cd0e83b2ac68a019c0aac6ef01a85cf759c3e57f2d515d: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:229
+  s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
+  s-96533cf578ae3662627502ce0bc59b4c4c58b86f00010027adb7c595c5cea61d: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:13
   s-56f4a98490edf45fb5622711170e9574c65fb0b45a383020b93b841c23974063: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
   s-91fd7c185223bb009d23eaa9353be266478a13a35e5d5da3d4ed8d8ee170db67: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:15
   s-f49b8585963ed6badb9331b3201c94219853f37077d7f9052cfe1f24c84ec0c5: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:235
@@ -75,7 +77,7 @@ sources:
   s-69e9d99bb84786c6905cbfb13cbf0bd034049e4e7d36646f62b510c761d4e8c8: ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:4
 statements:
 - id: artifacts.hub-lessons
-  revision: 73388690e179650b7d121249c7cafdc2678ec5d471496dbc3642037e16df9170
+  revision: b7c662920c6a445e5ec05e7f676a516ac3a1e4da134d40751fb3130dc67dd6ac
   order:
   - id
   - claim
@@ -90,21 +92,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies
-      of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03
-      hub date; EN file holds 50 of the 116 RU lines) and the 2025 crystals-and-chakras article. The 2020 fragments name the
-      author as Lord Denis Banchenko.'
+    claim: '6 lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
+      making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or ''Magical Animal
+      of Power''" (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03
+      hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras
+      article. The 2020 fragments name the author as Lord Denis Banchenko.'
     status: proven
     external: caveat
-    say_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
-    say_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
+    say_en: The Artifacts course has six published lessons on the school site, from 2020 to 2025.
+    say_ru: У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год.
   qualifiers:
     as_of: '2025-09-29'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: artifacts.hub-lessons@2025-09-29
   measurement: {}
   evidence:
     source:
@@ -139,11 +143,24 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-96533cf578ae3662627502ce0bc59b4c4c58b86f00010027adb7c595c5cea61d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: recounted; two lessons with the same course id were missing.'
 - id: artifacts.artifact-definition-2020
   revision: a33c2f03b052c216d8b8c7bfe5d17f8afbb33921dd219685c072e13088c00e52
   order:
@@ -1268,4 +1285,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 858264789533940c3e8fa2db4274f3972ee202253cd9bf5bf68e2a84ac117c7a
+checksum: fd541f9bf05cdc8825e4908df2b9410ef6ae6c95de1846c51096f3f72c6e2478

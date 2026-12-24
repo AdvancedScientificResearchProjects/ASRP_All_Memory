@@ -12,6 +12,7 @@ sources:
   s-e94062c201a3c01874588a60c75a5c5256d2d365b645e843a97929b106249927: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:172
   s-fe1dc6c3acdff734def40403c733a3431d7d29834e0594d483883ab6c80dc27f: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:200
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-bb2b57d3f98336cca172968f533808d4bc02cb6902d0d7859331babca7f12b30: sources/ecosystem-map/docs/ECOSYSTEM.md:109-110
   s-8a1569f4f95f7f4ab5871b2486bee8d7f32e2f9af0b78de990411449f86c7289: sources/research-hub/docs/studies/gms.md:34
   s-d6bf53163d79f9509538fa0f395b3b8aec5492707897eb9b29c81f6927b3ad11: sources/research-hub/docs/studies/gms.md:26
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
@@ -86,7 +87,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: gms.definition
-  revision: bf56d514f3bebf7a7e1c8449e6411394137e5ca29346a05724ff3695a7db8d5d
+  revision: d799ce4cd129a5e9aff2e1bb5dac98c0972acc10f37d71d5b9039af32e1d6dfa
   order:
   - id
   - claim
@@ -99,25 +100,35 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - note
+  - verified_by
   assertion:
-    claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
-      economy (inputs: dreams plus biosensors from arcanum12th).'
+    claim: 'GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the public ecosystem map).
+      Dream and biosensor input is listed there for GFS, not for GMS.'
     status: stated
     external: caveat
     say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
     say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: gms.definition@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bb2b57d3f98336cca172968f533808d4bc02cb6902d0d7859331babca7f12b30
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -128,6 +139,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    note: 'New version 2026-12-24: the dream and biosensor input belongs to GFS on the public map.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: gms.current-status
   revision: 95c995de96aa83df93a12e47c883908533eafb0c8a503ddd9a30ca501fc5d1c5
   order:
@@ -251,4 +264,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: 6536549404f8868e6a041fb5831c13390a17369615feb497c8aaa31458750b86
+checksum: 01769557239843cc72b3bf2802f7bf6ad50d276ee952774de1f0ad8d43627035

@@ -41,7 +41,7 @@ sources:
   s-b41f6568942e921a399db990903ac29a1d96e5ca281b1a794ef6e8363419473f: ext/ASRP_UAP_Reverse_Engineering_Study/graph/REFERENCES-LAYER.md:54
 statements:
 - id: uap-literature-base.verdict-totals
-  revision: 193e62cb0357fe8096ba886532acb92187df96d1adef33b79ee1ce17612e04c2
+  revision: ee736cb9d75c6f2de759763298e518e12abf326baef4154917e4b0f6f13c984d
   order:
   - id
   - claim
@@ -56,10 +56,13 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
     claim: 'Each outside source that an ASRP text cites was compared with that text. Totals in the base README: 15 matches,
       2 overstated, 8 misreported, 3 not checked, 8 context sources that no ASRP text cites. The record file sources.json
-      carries the verdict "not checked (no full text)" on 5 records, because some notes cover more than one record.'
+      carries the verdict "not checked (no full text)" on 5 records, against 3 in the README; two of the five have no reading
+      note.'
     status: proven
     external: 'no'
     say_en: Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
@@ -67,10 +70,10 @@ statements:
       неверно.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.verdict-totals@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -92,6 +95,9 @@ statements:
   disputes: []
   extensions:
     basis: ASRP document
+    note: 'New version 2026-12-24: the stated reason for the difference is not in the source; the two counts are given side
+      by side.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: uap-literature-base.moscovium-half-lives
   revision: 2052b0fdda69cb415e016c4debbb73944f03d178b322cc7e65c38be9734343c7
   order:
@@ -706,4 +712,4 @@ statements:
   disputes: []
   extensions:
     basis: ASRP document
-checksum: 69b8f1de02be52a4ecf50aace60c0b81b681119f62f5621494bdefcef2749e9b
+checksum: 754c81a7693b87da845e13c87a324cbd4bbab4b35c8fcc5ac5d0b4ff99d1b1c8

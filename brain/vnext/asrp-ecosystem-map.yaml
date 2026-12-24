@@ -427,7 +427,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.claims-vs-evidence-count
-  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  revision: 9f10587e4cb6da1786728e335bddf99eb708c5716b1d02bd32b771dffb3dcfc2
   order:
   - id
   - claim
@@ -445,19 +445,19 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Thirteen detail pages each end with an evidence-status table; 121 rows are marked NOT VERIFIED (most: TRACK_RECORD
-      15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10) and the pages
-      carry the note ''as of 2026-Q2, stated by the project''.'
+    claim: 'Thirteen detail pages each end with an evidence-status table; 107 rows are marked NOT VERIFIED (most: TRACK_RECORD
+      14, OUTREACH 12, PATHS_TO_MONEY_RESEARCH 12, ECOSYSTEM 11, PATHS_TO_MONEY_PRODUCTS 11, LEGAL_ENTITIES 9). A fourteenth
+      page, VALUATION, has one more such row and one marked STATED / NOT VERIFIED.'
     status: stated
     external: 'no'
-    say_en: The ecosystem map is a self-portrait; 121 of its evidence rows are not verified.
-    say_ru: Карта экосистемы — автопортрет; 121 строка её таблиц доказательств не подтверждена.
+    say_en: The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
+    say_ru: Карта экосистемы — автопортрет; более 100 строк её таблиц доказательств не подтверждены.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G5
-    supersedes: null
+    supersedes: asrp-ecosystem-map.claims-vs-evidence-count@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -494,10 +494,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
-    note: count derived by grep 'NOT VERIFIED' over the 13 English detail pages (ECOSYSTEM 12, FUNDING 8, LEGAL_ENTITIES 10,
-      MEDIA_AND_CHANNELS 7, OUTREACH 14, PARTNERSHIPS_AND_TERMS 7, PATHS_TO_MONEY_PRODUCTS 12, PATHS_TO_MONEY_RESEARCH 13,
-      ROADMAP 4, RESEARCH_AND_IP 6, TEAM 4, TARGET_MARKETS 9, TRACK_RECORD 15 = 121 lines)
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'Recounted 2026-12-24: rows of the evidence tables only; the earlier 121 also counted the legend line of each page.
+      ECOSYSTEM 11, FUNDING 7, LEGAL_ENTITIES 9, MEDIA_AND_CHANNELS 6, OUTREACH 12, PARTNERSHIPS_AND_TERMS 6, PATHS_TO_MONEY_PRODUCTS
+      11, PATHS_TO_MONEY_RESEARCH 12, ROADMAP 3, RESEARCH_AND_IP 5, TEAM 3, TARGET_MARKETS 8, TRACK_RECORD 14 = 107.'
 - id: asrp-ecosystem-map.uk-reinstatement-claim
   revision: 649ac56cad7429bb9c7c147286a0258d12bcefb08d0293675bba502de04fd1f9
   order:
@@ -1463,7 +1463,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.k-claims
-  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  revision: 38f0505ff7588c57b1c481a28c71b6da312308c1f1bb2449a9dc985d802904aa
   order:
   - id
   - claim
@@ -1478,21 +1478,23 @@ statements:
   - external
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: 'Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay
-      open; memory holds 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).'
+      open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).'
     status: stated
     external: 'no'
     say_en: 'Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and
-      stay open; memory holds 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).'
+      stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal,
+      people).'
     say_ru: 'Реестр утверждений хаба ecosystem-map: утверждений 28; смысловую проверку вторым агентом прошли 20, не прошли
-      8 (остаются open); в памяти фактами — 20, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).'
+      8 (остаются open); в памяти фактами — 19 из 20, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-ecosystem-map.k-claims@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -1506,11 +1508,13 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Open (failed) claims are leads, not findings; they are never imported.
+    note: 'Open (failed) claims are leads, not findings; they are never imported. New version 2026-12-24: one passing claim
+      (c-cortical-labs-talks-graded-differently) has no fact in memory.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+    verified_by: agent:fullcheck-2026-12-24
 - id: asrp-ecosystem-map.kc-three-grade-evidence-scale
   revision: 77e8404c6f9c675d6cac93b4f40500d9c3500bb8e1d4a3abdfafedd144972d27
   order:
@@ -3176,4 +3180,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 1586e19da2c03f8c3f6d65ce4634feb43203c9cad5eecda4b9fd8791ab44e7a4
+checksum: 0e3f778f01464c0875709540fdb9b393f22d39fea827dcbb55036e4b64225e57

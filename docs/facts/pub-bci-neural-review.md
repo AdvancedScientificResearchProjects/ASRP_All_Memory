@@ -15,7 +15,7 @@ BCI report is dated 2025-10 in the hub record of the report.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/bci-systems-and-neural-interfaces-review/metadata.yaml#L10
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/metadata.yaml#L10
 - **Say (EN):** The BCI neural review is dated October 2025.
 - **Говорить (RU):** Обзор по BCI датирован октябрём 2025 г.
 - **Replaces:** `pub-bci-neural-review.dated-2025-10@2025-10`
