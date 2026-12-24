@@ -644,6 +644,7 @@ reviewed по checked. Это не даты публикации. Новые с�
 | peer_reviewed, independent_replication, replication_failed | Рецензия отмечается отдельно. Только независимый повтор без нерешённого отрицательного результата даёт E4 |
 | reviewed, disputed, refuted | Связь с источником получает support (supports, partial, not_supported), availability (available, unavailable, pointer_off), inferred отдельно. Неполная или смешанная опора не даёт preferred. Спор и опровержение явные |
 | corrected, retracted, withdrawn, superseded | Первые два адресуют событие target, его опора исключается. Отзыв тезиса и замена редакции не стирают прошлое |
+| rated, predicted, resolved | Сила доказательства и гипотезы (ADR-0019). У каждого типа свой предмет, см. ниже. Не меняют support, E-уровень, допуск и ранг |
 
 Каждая ось допускает unknown и not_applicable. Для рода `kinds` — список из
 fact, measurement, plan, hypothesis, opinion, marketing, prediction, definition.
@@ -651,6 +652,25 @@ fact, measurement, plan, hypothesis, opinion, marketing, prediction, definition.
 current, future, expired, historical. Замена даёт superseded. Свежесть определяется
 по review_due на дату среза (fresh, due, overdue, never_checked). Без срока
 после проверки — unknown, у исторической записи — not_applicable.
+
+**Два времени (ADR-0019).** `replay(events, at, disclosure, about)`: `at` — что было известно на дату
+(по `recorded`), `about` — что было верно на дату (по `valid_from`, `until`). Без `about` берётся `at`.
+`about` влияет только на `life`; ранг и свежесть считаются на `at`. `recorded` — время записи события, а не факта: время записи факта хранит git.
+Событие `revised` повторяет `valid_from`, `until` и `historical`, если период ещё верен. Иначе период снова
+unknown, и `check.py --schema` предупреждает. Утверждение ASRP датируют события claimed и withdrawn, а не период.
+
+**Предметы новых событий (ADR-0019).** Другие типы событий у этих предметов запрещены. Кроме обязательных
+и своих полей допустимы только `external`, `kinds` и `target` (у revised, corrected, superseded). Дата события не раньше
+предыдущих; отменённое событие и сама отмена не считаются.
+
+| `claim` | События | `revision` | Свои поля |
+|---|---|---|---|
+| `strength.<серия>.<исход>` | rated, revised, corrected | SHA-256 определения исхода | `strength`: high, moderate, low, very_low, not_rated, not_applicable. `raters`: не меньше двух разных `{by, strength}`. При расхождении действует нижняя оценка; not_rated и not_applicable — только при согласии всех |
+| `hypothesis.<карточка>.<n>` | predicted, resolved, superseded, corrected | SHA-256 предсказания вместе с критерием | predicted: `prediction_sha` — SHA-256 одного текста предсказания. resolved: `outcome` — came_true, failed, undetermined |
+
+История начинается с rated или predicted. Новое определение исхода — сначала revised, затем rated.
+Изменённое предсказание — новая гипотеза, прежняя получает superseded, пока исход не определён.
+corrected отменяет только rated или resolved; после отмены исход можно записать заново.
 
 Допуск определяется до ранга. Нужны открытая карточка и разрешение ok или caveat
 как в истории, так и в текущей записи. no, embargo, legal_review и неопределённость
@@ -674,4 +694,4 @@ SHA публичного снимка и номер строки, отражён
 Для проверки сравнить с предыдущим журналом через `python3 tools/evolution.py --base OLD.jsonl`.
 Добавить пару (длина файла в байтах, SHA-256) к CHECKPOINTS, сохранив предыдущие пары.
 Генератор проверяет каждую принятую часть. Для реконструкции использовать
-`python3 tools/evolution.py --at YYYY-MM-DD`. CLI без текущего допуска не назначает ранг.
+`python3 tools/evolution.py --at YYYY-MM-DD --about YYYY-MM-DD`. CLI без текущего допуска не назначает ранг.
