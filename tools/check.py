@@ -351,6 +351,8 @@ def conflicts(fids, fext=None, fvis=None):
             pub = not s.get("withheld")
             if s.get("withheld") and set(s) != {"label", "withheld"}:
                 err.append(f"conflicts:{lab}: a withheld side keeps only label and withheld")
+            if s.get("statement") is not None and not re.fullmatch(r"[a-z0-9][a-z0-9-]*:[a-z0-9][\w.@#-]*", str(s["statement"])):
+                err.append(f"conflicts:{lab}: statement is one address of the grounds graph, <corner>:<id> (ADR-0018 D13)")
             fl = s.get("facts") or []
             if not isinstance(fl, list):
                 err.append(f"conflicts:{lab}: facts must be a list")
@@ -641,6 +643,12 @@ def schema():
     verr, vwarn = visibility_gate()  # CI runs only `check.py --schema`: the visibility gate must run here too
     err.extend(verr)
     warn.extend(vwarn)
+    import grounds  # ADR-0018: input repositories, declared roots, closed keys; the tool's own tests run below
+    gerr, gwarn = grounds.memory_part(ROOT)
+    err.extend(gerr)
+    warn.extend(gwarn)
+    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_grounds.py"], cwd=ROOT).returncode:
+        err.append("grounds graph checks failed")
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
