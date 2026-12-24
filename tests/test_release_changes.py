@@ -45,6 +45,7 @@ class Classes(unittest.TestCase):
     def test_script_classes(self):
         for change, expected in [(dict(status="refuted"), "refuted"), (dict(status="open"), "weakened"),
                                  (dict(status="proven"), "strengthened"), (dict(value=8), "value_fixed"),
+                                 (dict(value=None, say_en="New."), None),
                                  (dict(say_en="New."), None), (dict(claim="Raw new."), None)]:
             rows, _, _ = pair(fact(value=7), fact(value=7) | change)
             self.assertEqual(rows[0]["class"], expected, change)
@@ -59,6 +60,8 @@ class Classes(unittest.TestCase):
         rows, _, gone = rd.compare({"e.one": fact(), "e.x": fact("e.x")}, {"e.two": fact("e.two")}, {"e.one": "e.two"})
         self.assertIn({"id": "e.one", "class": "retired", "by": "script", "successor": "e.two"}, rows)
         self.assertEqual(gone, ["e.x"])
+        rows, _, gone = rd.compare({"a.1": fact("a.1")}, {"c.1": fact("c.1")}, {"a.1": "b.1", "b.1": "c.1"})
+        self.assertEqual((rows[0]["successor"], gone), ("c.1", []))
         self.assertNotIn("e.x", str(rows))
 
     def test_wording_closed_now_or_before_is_not_repeated(self):
@@ -71,9 +74,10 @@ class Classes(unittest.TestCase):
     def test_editor_work_survives_only_while_wordings_stand(self):
         first = pair(fact(), fact(say="New."))[0]
         first[0].update({"class": "weakened", "by": "editor", "reason_en": "Why.", "reason_ru": "Почему."})
-        same = rd.merge(pair(fact(), fact(say="New."))[0], first)[0]
+        moved = fact(say="New.", source="x.md:2")  # a moved source line changes no wording
+        same = rd.merge(pair(fact(), moved)[0], first, {"e.one": moved})[0]
         self.assertEqual((same["class"], same["by"], same["reason_en"]), ("weakened", "editor", "Why."))
-        other = rd.merge(pair(fact(), fact(say="Newer."))[0], first)[0]
+        other = rd.merge(pair(fact(), fact(say="Newer."))[0], first, {})[0]
         self.assertEqual((other["class"], other.get("reason_en")), (None, None))
 
 
@@ -105,13 +109,35 @@ class Rules(unittest.TestCase):
         row = pair(fact(), fact(status="refuted"))[0][0] | {"reason_en": "a", "reason_ru": "б"}
         word = {"word": "not_confirmed", "source": "https://example.org", "date": "2026-12-01"}
         self.assertIn("not repeated", str(self.errors(row | {"others": word})))
-        clean = {k: v for k, v in row.items() if not k.startswith("old_")}
+        now = {"e.one": fact(status="refuted")}
+        clean = rd.merge(pair(fact(), now["e.one"])[0], [row | {"others": word}], now)[0]
+        self.assertEqual(clean["new_en"], "Not confirmed: Old.")
+        self.assertIn("refuted is a word", str(self.errors(clean | {"new_en": row["new_en"]})))
+        shown = rd.public_entry(clean)
+        self.assertEqual((shown["class"], "status" in shown), ("about_others", False))
+        self.assertIn("not allowed", str(self.errors(clean | {"others": word | {"sides": "Fraud by X."}})))
+        self.assertIn("others", str(self.errors(clean | {"others": {"word": ["x"]}})))
         self.assertEqual(self.errors(clean | {"others": word}), [])
         self.assertIn("source and date", str(self.errors(clean | {"others": {"word": "retracted"}})))
         self.assertIn("both sides", str(self.errors(clean | {"others": word | {"word": "disputed"}})))
         self.assertIn("others", str(self.errors(clean | {"others": {"word": "fake"}})))
         for bad in ("This is a fake.", "Это ложь."):
             self.assertIn("not allowed", str(self.errors(clean | {"reason_en": bad})))
+
+    def test_closed_fact_about_others_shows_the_word_only(self):
+        now = {"e.one": fact(status="refuted", external="no")}
+        row = rd.merge(pair(fact(), now["e.one"])[0], [pair(fact(), now["e.one"])[0][0] | {"others": {"word": "not_verified"}}], now)[0]
+        self.assertEqual(self.errors(row), [])
+        self.assertEqual(row["new_en"], "Not for outside use. ASRP could not verify: Old.")
+        self.assertIn("only the word", str(self.errors(row | {"others": {"word": "disputed", "sides": "A and B."}})))
+
+    def test_line_breaks_cannot_carry_markup(self):
+        row = pair(fact(), fact(say="New."))[0][0] | {"class": "weakened", "by": "editor", "reason_ru": "б"}
+        self.assertIn("one line", str(self.errors(row | {"reason_en": "a\n## Injected"})))
+
+    def test_malformed_documents_are_errors_not_crashes(self):
+        for bad in (None, [], {}, {"entries": 1}, {1: 2, "entries": []}, doc(5), doc({"id": "e.one", 7: 8, "class": ["x"]})):
+            self.assertTrue(rd.document_errors(V, bad, True), bad)
 
 
 class Tree(unittest.TestCase):
@@ -130,12 +156,43 @@ class Tree(unittest.TestCase):
         self.put("changelog.yaml", [{"version": v, "date": "2026-12-19", "en": ["Text."], "ru": ["Текст."]} for v in versions])
 
 
+    def facts(self, *facts):
+        self.put("brain/facts/e.yaml", {"entity": "e", "visibility": "public", "facts": list(facts)})
+
+
 class Files(Tree):
     def release(self, *rows, **extra):
         self.changelog(V, "2026.12")
+        self.facts(fact(say="Now.", status="refuted"), fact("e.two", "Fresh."))
         self.put(f"brain/changes/{V}.yaml", doc(*rows, **extra))
 
+    def test_a_fact_closed_or_removed_later_is_cleaned_from_old_lists(self):
+        row = pair(fact(), fact(say="Now.", status="refuted"))[0][0] | {"reason_en": "Why.", "reason_ru": "Почему."}
+        self.release(row, rd.compare({}, {"e.two": fact("e.two", "Fresh.")}, {})[0][0])
+        self.assertEqual(rd.check(self.root)[0], [])
+        self.facts(fact(say="Now.", status="refuted", external="no"))
+        errs = str(rd.check(self.root)[0])
+        self.assertIn("e.one: the fact is closed", errs)
+        self.assertIn("e.two: the fact is not public", errs)
+        clean = rd.redact(rd.load(self.root)[V], rd.tree_facts(self.root), {})
+        self.put(f"brain/changes/{V}.yaml", clean)
+        self.assertEqual(rd.check(self.root)[0], [])
+        out = "".join(rd.data_files(self.root).values())
+        for gone in ("Old.", "Why.", "Fresh.", "e.two"):
+            self.assertNotIn(gone, out)
+
+    def test_unreadable_list(self):
+        self.changelog(V, "2026.12")
+        path = self.root / f"brain/changes/{V}.yaml"
+        path.parent.mkdir(parents=True)
+        path.write_text("entries: [\n")
+        self.assertTrue(rd.check(self.root)[0])
+        self.assertTrue(rg.check_results(self.root))
+        with self.assertRaises(SystemExit):
+            rd.data_files(self.root)
+
     def test_draft_warns_and_named_release_must_have_a_list(self):
+        self.facts(fact(say="New."))
         self.put(f"brain/changes/{V}.yaml", doc(pair(fact(), fact(say="New."))[0][0]))
         errs, warns = rd.check(self.root)
         self.assertEqual((errs, len(warns)), ([], 1))
@@ -201,6 +258,13 @@ class Gate(Tree):
         self.assertIn("base commit", str(rg.check_pull(self.root, V, B, [("A", path)])))
         self.assertIn("nothing else", str(rg.check_pull(self.root, V, A, [("A", path), ("M", "START.md")])))
         self.assertIn("new test", str(rg.check_pull(self.root, V, A, [("M", "START.md")])))
+        self.assertIn("never edited", str(rg.check_pull(self.root, V, A, [("M", path)])))
+        notice = [("A", path), ("M", "views/corrections.md"), ("M", "docs/data/feed.json")]
+        self.assertIn("nothing else", str(rg.check_pull(self.root, V, A, notice)))
+        self.put(path, result(verdict="failed", exception=EXCEPTION))
+        self.assertEqual(rg.check_pull(self.root, V, A, notice), [])
+        (self.root / path).write_text("- a\n")
+        self.assertIn("does not parse", str(rg.check_pull(self.root, V, A, [("A", path)])))
 
 
 class GateInCi(Tree):
@@ -211,19 +275,29 @@ class GateInCi(Tree):
         return subprocess.run(["git", "-C", str(self.root), "-c", "user.name=t", "-c", "user.email=t@localhost", *args],
                               env=env, check=True, capture_output=True, text=True).stdout.strip()
 
-    def merge(self, change):
-        self.changelog(V, "2026.12")
+    def candidate(self, *listed, **extra):
+        self.facts(fact())
         self.git("init", "-q", "-b", "main")
         self.git("add", "-A")
+        self.git("commit", "-qm", "previous release")
+        old = self.git("rev-parse", "HEAD")
+        self.facts(fact(status="refuted"))
+        row = pair(fact(), fact(status="refuted"))[0][0] | {"reason_en": "Why.", "reason_ru": "Почему."}
+        self.changelog(V, "2026.12")
+        self.put(f"brain/changes/{V}.yaml", doc(*(listed or [row]), **{"from": old}, **extra))
+        self.git("add", "-A")
         self.git("commit", "-qm", "candidate")
-        base = self.git("rev-parse", "HEAD")
+        return self.git("rev-parse", "HEAD")
+
+    def merge(self, change, into=f"release/{V}", **extra):
+        base = self.candidate(**extra)
         self.git("switch", "-qc", "pr")
         change(base)
         self.git("add", "-A")
         self.git("commit", "-qm", "pr")
         self.git("switch", "-q", "main")
         self.git("merge", "-q", "--no-ff", "-m", "merge", "pr")
-        return rg.check(self.root, {"GITHUB_BASE_REF": f"release/{V}"})
+        return rg.check(self.root, {"GITHUB_BASE_REF": into})
 
     def test_result_for_the_candidate_passes(self):
         self.assertEqual(self.merge(lambda base: self.put(f"brain/eval/{V}.yaml", result(candidate=base))), [])
@@ -239,6 +313,35 @@ class GateInCi(Tree):
 
     def test_ordinary_pr_to_main_is_not_blocked(self):
         self.assertEqual(rg.check(self.root, {"GITHUB_BASE_REF": "main"}), [])
+
+    def test_incomplete_list_fails_on_the_release_branch(self):
+        def change(_):
+            self.facts(fact(status="refuted"), fact("e.new", "Unlisted."))
+        self.assertIn("e.new: changed, not listed", str(self.merge(change)))
+
+    def test_exception_changes_the_generated_notice_with_it(self):
+        def change(base, feed=True):
+            self.put(f"brain/eval/{V}.yaml", result(candidate=base, verdict="failed", exception=EXCEPTION))
+            if feed:
+                p = self.root / "docs/data/feed.json"
+                p.parent.mkdir(parents=True)
+                p.write_text(rd.data_files(self.root)["docs/data/feed.json"], encoding="utf-8")
+        self.assertEqual(self.merge(change, scope="corrections"), [])
+
+    def test_into_main_the_candidate_must_be_real(self):
+        self.assertEqual(self.merge(lambda base: self.put(f"brain/eval/{V}.yaml", result(candidate=base)), into="main"), [])
+
+    def test_into_main_an_invented_candidate_fails(self):
+        self.assertIn("not available", str(self.merge(lambda _: self.put(f"brain/eval/{V}.yaml", result()), into="main")))
+
+    def test_commit_to_publish(self):
+        self.merge(lambda base: self.put(f"brain/eval/{V}.yaml", result(candidate=base)))
+        self.assertEqual(rg.check_head(self.root, V, "HEAD"), [])
+        self.put("late.yaml", {"a": 1})  # pushed directly, no CI
+        self.git("add", "-A")
+        self.git("commit", "-qm", "late")
+        self.assertIn("late.yaml", str(rg.check_head(self.root, V, "HEAD")))
+        self.assertIn("missing", str(rg.check_head(self.root, V, "HEAD~3")))
 
     def test_bad_release_branch_name(self):
         self.assertIn("expected release/", str(rg.check(self.root, {"GITHUB_BASE_REF": "release/next"})))
@@ -257,10 +360,13 @@ class Verify(Tree):
             self.put(f"brain/changes/{V}.yaml", doc(*rows, counted=counted, **{"from": old}))
             self.assertEqual(rd.verify(repo, self.root, V), [])
             self.assertIn("e.two: differs", str(rd.verify(repo, self.root, V, only_listed=True)))
+            for forged in ({"old_en": "Invented."}, {"external": "caveat"}, {"source": "z.md:1"}):
+                self.put(f"brain/changes/{V}.yaml", doc(rows[0] | forged, counted=counted, **{"from": old}))
+                self.assertIn("differs", str(rd.verify(repo, self.root, V)), forged)
             self.put(f"brain/changes/{V}.yaml", doc(counted=counted, **{"from": old}))
             self.assertIn("e.one: changed, not listed", str(rd.verify(repo, self.root, V)))
             self.put(f"brain/changes/{V}.yaml", doc(rows[0] | {"key": "x"}, counted=counted, **{"from": old}))
-            self.assertIn("after the list was made", str(rd.verify(repo, self.root, V)))
+            self.assertIn("differs from what the facts give", str(rd.verify(repo, self.root, V)))
 
 
 class ThisRepository(unittest.TestCase):

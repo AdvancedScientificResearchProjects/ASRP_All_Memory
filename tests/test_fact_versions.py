@@ -140,6 +140,13 @@ class Known(Clone):
                 self.assertNotIn("One.", str(got))
                 self.assertIn("not repeated", got["then"]["wording"])
 
+    def test_wrong_wording_about_someone_else_is_not_repeated(self):
+        self.commit(3, fact("Two."))
+        path = self.root / "brain/changes/2026.12.1.yaml"
+        path.parent.mkdir(parents=True)
+        path.write_text(yaml.safe_dump({"entries": [{"id": "e.one", "others": {"word": "not_verified"}}]}))
+        self.assertNotIn("One.", str(known(self.repo, "main", [], "e.one", "2026-01-03")))
+
     def test_refuted_fact_carries_its_verdict(self):
         self.commit(3, fact("Two.", status="refuted"))
         got = known(self.repo, "main", [], "e.one", "2026-01-09")

@@ -6,6 +6,7 @@
   python3 tools/release_diff.py OLD NEW --version V           # write or refresh the draft; OLD, NEW: commits
   python3 tools/release_diff.py --verify V                    # is the list complete and current? needs OLD in the clone
   python3 tools/release_diff.py --verify V --only-listed      # urgent corrections: no other fact may differ at all
+  python3 tools/release_diff.py --redact                      # after closing or removing a fact: clean the published lists
 
 The script finds the facts and sets the class where it can. The editor sets `class: ... by: editor` for the rest, with a
 reason. A refreshed draft keeps the editor's work while both wordings are unchanged. Facts that left the public tree are
@@ -13,6 +14,7 @@ printed for the owner and never written to the file. Generated from the file by 
 docs/data/changes/<version>.json, docs/data/feed.json, views/corrections.md, views/ru/corrections.md.
 """
 import argparse
+import datetime
 import json
 import re
 import sys
@@ -38,10 +40,12 @@ BANNED = re.compile(r"\b(false|fake\w*|fraud\w*|plagiar\w*)\b|\bлож(ь|н)\w*
 TOP = {"version", "previous", "from", "to", "scope", "counted", "entries"}
 ENTRY = {"id", "class", "by", "external", "status", "key", "old_en", "old_ru", "new_en", "new_ru", "reason_en", "reason_ru",
          "source", "successor", "others"}
-RESTRICTED_EXTRA = ("old_en", "old_ru", "reason_en", "reason_ru", "others")
+RESTRICTED_EXTRA = ("old_en", "old_ru", "reason_en", "reason_ru")
+ABOUT_OTHERS = "about_others"  # public class of an entry about someone else's work: "refuted" is a word for ASRP's own
+PUBLIC_ORDER = (ORDER[0], ABOUT_OTHERS, *ORDER[1:])
 LABEL = {"refuted": ("Refuted", "Опровергнуто"), "value_fixed": ("Value corrected", "Исправлено значение"),
          "weakened": ("Weakened", "Ослаблено"), "strengthened": ("Strengthened", "Усилено"), "added": ("Added", "Добавлено"),
-         "retired": ("Retired", "Заменён идентификатор"), "clarified": ("Clarified", "Уточнено")}
+         "retired": ("Retired", "Заменён идентификатор"), ABOUT_OTHERS: ("About works of others", "О чужих работах"), "clarified": ("Clarified", "Уточнено")}
 LEFT_MAP = ("Records can leave the public map for reasons of privacy or law. They are not listed here.",
             "Записи могут уйти с публичной карты из-за приватности или закона. Здесь они не перечислены.")
 TEST_FAILED = ("The reader test did not pass. Published because of an urgent correction.",
@@ -54,10 +58,21 @@ def order_key(version):
     return tuple(int(x) for x in str(version).split("."))
 
 
-def wording(fact):
-    """The wording memory.json exports, with its verdict."""
-    return {f"new_{lang}": quotations.verdict(fact, ru) + " ".join((quotations.say_text(fact, ru) or "").split())
-            for lang, ru in (("en", False), ("ru", True))}
+def wording(fact, others=None):
+    """The wording memory.json exports, with its verdict. About someone else's work the verdict is one of OTHERS."""
+    out = {}
+    for lang, ru in (("en", False), ("ru", True)):
+        verdict = quotations.verdict(fact, ru)
+        if others:
+            word = OTHERS[others][ru]
+            closed = quotations.verdict({"status": "stated", "external": "no"}, ru).split(" (")[0] + ". " if fact["external"] == "no" else ""
+            verdict = f"{closed}{word[0].upper()}{word[1:]}: "
+        out["new_" + lang] = verdict + " ".join((quotations.say_text(fact, ru) or "").split())
+    return out
+
+
+def is_restricted(value):
+    return str(value).startswith("Not for outside use") or str(value).startswith(quotations.verdict({"status": "refuted"}))
 
 
 def classify(old, new):
@@ -72,8 +87,9 @@ def classify(old, new):
         if a in rank and b in rank and rank[a] != rank[b]:
             return "weakened" if rank[b] < rank[a] else "strengthened"
         return None
-    if fv.digest([old.get("value"), old.get("unit")]) != fv.digest([new.get("value"), new.get("unit")]):
-        return "value_fixed"
+    if None not in (old.get("value"), new.get("value")) and (
+            fv.digest([old["value"], old.get("unit")]) != fv.digest([new["value"], new.get("unit")])):
+        return "value_fixed"  # a value added or dropped was not wrong: the wording decides
     if any(old.get(k) != new.get(k) for k in ("claim", "say_en", "say_ru")):
         return None
     return ""
@@ -83,7 +99,8 @@ def entry(fact_id, old, new):
     kind = classify(old, new)
     row = {"id": fact_id, "class": kind, "by": "script", "external": new["external"],
            "status": [old and old["status"], new["status"]],
-           "key": fv.digest([[f and f.get(k) for k in (*fv.FIELDS, "unit", "external")] for f in (old, new)])}
+           "key": fv.digest([[f and f.get(k) for k in ("claim", "say_en", "say_ru", "status", "value", "unit", "external")]
+                             for f in (old, new)])}
     # An old wording that is, or was, closed to outside use is never repeated.
     if old and new["external"] != "no" and old["external"] != "no" and kind != "added":
         for lang, ru in (("en", False), ("ru", True)):
@@ -97,8 +114,8 @@ def compare(old, new, aliases):
     for i in sorted(old.keys() | new.keys()):
         a, b = old.get(i), new.get(i)
         if b is None:
-            if aliases.get(i) in new:
-                entries.append({"id": i, "class": "retired", "by": "script", "successor": aliases[i]})
+            if resolve(i, aliases) in new:
+                entries.append({"id": i, "class": "retired", "by": "script", "successor": resolve(i, aliases)})
             else:
                 gone.append(i)
         elif a is None or classify(a, b) != "":
@@ -110,8 +127,16 @@ def compare(old, new, aliases):
     return entries, counted, gone
 
 
-def merge(entries, earlier):
-    """Keep the editor's class, reasons and `others` where both wordings are the ones the editor saw."""
+def resolve(fact_id, aliases):
+    seen = set()
+    while fact_id in aliases and fact_id not in seen:
+        seen.add(fact_id)
+        fact_id = aliases[fact_id]
+    return fact_id
+
+
+def merge(entries, earlier, new):
+    """Keep the editor's class, reasons and `others` where both wordings are the ones the editor saw. `new`: {id: fact}."""
     before = {e["id"]: e for e in earlier}
     for e in entries:
         last = before.get(e["id"])
@@ -121,9 +146,10 @@ def merge(entries, earlier):
             if k in last:
                 e[k] = last[k]
         if last.get("by") == "editor":
-            e["class"], e["by"] = last["class"], "editor"
-        if "others" in e:  # a wrong old wording of ASRP about someone else is not repeated
-            e.pop("old_en", None), e.pop("old_ru", None)
+            e["class"], e["by"] = last.get("class"), "editor"
+        if isinstance(e.get("others"), dict) and e["others"].get("word") in tuple(OTHERS):
+            e.pop("old_en", None), e.pop("old_ru", None)  # a wrong old wording of ASRP about someone else is not repeated
+            e.update(wording(new[e["id"]], e["others"]["word"]))
     return entries
 
 
@@ -133,16 +159,81 @@ def load_aliases(root):
     return {a["id"]: a["superseded_by"] for a in rows if isinstance(a, dict) and a.get("kind") == "fact" and a.get("superseded_by")}
 
 
+def plain(value):
+    """YAML dates as text, so that a list reads the same with and without quotes."""
+    if isinstance(value, dict):
+        return {k: plain(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [plain(v) for v in value]
+    return value.isoformat() if isinstance(value, datetime.date) else value
+
+
+def read(path):
+    """A document, or None if it does not parse."""
+    try:
+        return plain(yaml.safe_load(path.read_text(encoding="utf-8")))
+    except (yaml.YAMLError, UnicodeDecodeError):
+        return None
+
+
 def load(root):
-    """version -> document, newest first."""
-    docs = {}
-    for path in (Path(root) / CHANGES).glob("*.yaml"):
-        docs[path.stem] = yaml.safe_load(path.read_text(encoding="utf-8"))
+    """version -> document, newest first; None for a file that does not parse."""
+    docs = {path.stem: read(path) for path in (Path(root) / CHANGES).glob("*.yaml")}
     return dict(sorted(docs.items(), key=lambda kv: order_key(kv[0]) if VERSION.fullmatch(kv[0]) else (0,), reverse=True))
 
 
+def tree_facts(root):
+    """Public facts of the working tree."""
+    out = {}
+    for path in sorted((Path(root) / fv.FACTS).glob("*.yaml")):
+        d = yaml.load(path.read_text(encoding="utf-8"), fv.Loader) or {}
+        out.update({f["id"]: f for f in d.get("facts") or [] if f.get("visibility", d.get("visibility")) == "public"})
+    return out
+
+
 def text(value):
-    return isinstance(value, str) and bool(value.strip())
+    """One line of text: a line break could smuggle markup into the page."""
+    return isinstance(value, str) and bool(value.strip()) and not re.search(r"[\r\n\x85\u2028\u2029]", value)
+
+
+def outdated(e, facts, aliases):
+    """What an entry must no longer show, because the fact was closed or left the public tree after the list was made."""
+    now = facts.get(resolve(e["id"], aliases))
+    if now is None:
+        return "the fact is not public"
+    if e.get("class") != "retired" and now.get("external") == "no" and (e.get("external") != "no" or any(k in e for k in RESTRICTED_EXTRA)):
+        return "the fact is closed to outside use"
+    return None
+
+
+def redact(doc, facts, aliases):
+    """Drop entries of facts that are not public any more; restrict those that are closed to outside use."""
+    kept = []
+    for e in doc["entries"]:
+        why = outdated(e, facts, aliases)
+        if why == "the fact is not public":
+            continue
+        if why:
+            others = (e.get("others") or {}).get("word")
+            e = {k: v for k, v in e.items() if k not in RESTRICTED_EXTRA} | {"external": "no"}
+            e |= wording(facts[resolve(e["id"], aliases)], others) | ({"others": {"word": others}} if others else {})
+        kept.append(e)
+    return doc | {"entries": kept}
+
+
+def others_errors(o, restricted):
+    if not isinstance(o, dict) or not set(o) <= {"word", "source", "date", "sides"} or not isinstance(o.get("word"), str) or o["word"] not in OTHERS:
+        return ["others: word (" + ", ".join(OTHERS) + "), source, date, sides"]
+    if restricted:
+        return [] if set(o) == {"word"} else ["external: no allows only the word in others"]
+    out = [f"others: {k} must be one line of text" for k in o if not text(o[k])]
+    if o["word"] != "not_verified" and not ("source" in o and "date" in o):
+        out.append(f"others: {o['word']} needs its source and date")
+    if o["word"] == "disputed" and "sides" not in o:
+        out.append("others: disputed names both sides")
+    if any(BANNED.search(str(o.get(k) or "")) for k in ("sides", "source") if not str(o.get(k)).startswith("https://")):
+        out.append("others: word not allowed in a list of changes")
+    return out
 
 
 def entry_errors(e, ready):
@@ -150,12 +241,13 @@ def entry_errors(e, ready):
         return ["entry without id"]
     out, kind = [], e.get("class")
     if set(e) - ENTRY:
-        out.append(f"unknown fields {sorted(set(e) - ENTRY)}")
+        out.append(f"unknown fields {sorted(map(str, set(e) - ENTRY))}")
+    out += [f"{k} must be one line of text" for k in ("old_en", "old_ru", "reason_en", "reason_ru") if k in e and not text(e[k])]
     if kind is None:
         if ready:
             out.append("no class: the editor has to name the change")
-    elif kind not in CLASSES:
-        out.append(f"class {kind!r}")
+    elif not isinstance(kind, str) or kind not in CLASSES:
+        return [f"class {kind!r}"]
     if e.get("by") not in ("script", "editor"):
         out.append("by must be script or editor")
     if kind == "retired":
@@ -173,21 +265,16 @@ def entry_errors(e, ready):
     if e.get("external") == "no":
         if any(k in e for k in RESTRICTED_EXTRA):
             out.append("external: no allows neither an old wording nor a reason")
-        if not str(e.get("new_en")).startswith((quotations.verdict({"status": "refuted"}), "Not for outside use")):
+        if not is_restricted(e.get("new_en")):
             out.append("external: no needs the restricted wording")
     elif ready and kind in NEED_REASON and not all(text(e.get(k)) for k in ("reason_en", "reason_ru")):
         out.append(f"{kind} needs reason_en and reason_ru")
     if "others" in e:
-        o = e["others"]
-        if not (isinstance(o, dict) and set(o) <= {"word", "source", "date", "sides"} and o.get("word") in OTHERS):
-            out.append("others: word, source, date, sides")
-        else:
-            if o["word"] != "not_verified" and not (text(o.get("source")) and text(o.get("date"))):
-                out.append(f"others: {o['word']} needs its source and date")
-            if o["word"] == "disputed" and not text(o.get("sides")):
-                out.append("others: disputed names both sides")
+        out += others_errors(e["others"], e.get("external") == "no")
         if "old_en" in e or "old_ru" in e:
             out.append("an old wording about someone else is not repeated")
+        if str(e.get("new_en")).startswith(quotations.verdict({"status": "refuted"})):
+            out.append("refuted is a word for ASRP's own statements: run release_diff.py again to rebuild the wording")
     for k in ("reason_en", "reason_ru"):
         if BANNED.search(str(e.get(k) or "")):
             out.append(f"{k}: word not allowed in a list of changes")
@@ -197,7 +284,7 @@ def entry_errors(e, ready):
 def document_errors(version, doc, ready):
     if not VERSION.fullmatch(version):
         return ["file name must be a version YYYY.MM.N"]
-    if not isinstance(doc, dict) or set(doc) - TOP or not isinstance(doc.get("entries"), list):
+    if not isinstance(doc, dict) or not set(doc) <= TOP or not isinstance(doc.get("entries"), list):
         return ["top level: " + ", ".join(sorted(TOP))]
     out = []
     if doc.get("version") != version or not text(doc.get("previous")):
@@ -222,9 +309,14 @@ def released(root):
 def check(root=ROOT):
     """-> (errors, warnings). A list named in changelog.yaml must be ready; one that is not yet named is a draft."""
     errs, warns, docs, versions = [], [], load(root), released(root)
+    facts, aliases = (tree_facts(root), load_aliases(root)) if docs else ({}, {})
     for version, doc in docs.items():
         ready = version in versions
-        errs += [f"{CHANGES}/{version}.yaml: {m}" for m in document_errors(version, doc, ready)]
+        bad = document_errors(version, doc, ready)
+        if not bad:
+            bad = [f"{e['id']}: {why}; run python3 tools/release_diff.py --redact" for e in doc["entries"]
+                   if (why := outdated(e, facts, aliases))]
+        errs += [f"{CHANGES}/{version}.yaml: {m}" for m in bad]
         if not ready:
             warns.append(f"{CHANGES}/{version}.yaml: draft, not in changelog.yaml")
     errs += [f"changelog.yaml: {v} has no {CHANGES}/{v}.yaml" for v in versions if v != FIRST_RELEASE and v not in docs]
@@ -233,23 +325,40 @@ def check(root=ROOT):
 
 # ---------------------------------------------------------------- generated files
 def ready_docs(root):
-    versions = released(root)
-    return [(v, d) for v, d in load(root).items() if v in versions]
+    """Lists of published releases. A list with errors is not rendered: nothing half-checked gets out."""
+    versions, out = released(root), []
+    for v, d in load(root).items():
+        if v in versions:
+            bad = document_errors(v, d, True)
+            if bad:
+                raise SystemExit(f"{CHANGES}/{v}.yaml: {bad[0]}; see python3 tools/check.py --schema")
+            out.append((v, d))
+    return out
+
+
+def public_entry(e):
+    """Without the editor's working fields. An entry about someone else's work carries its own class and no status."""
+    out = {k: v for k, v in e.items() if k not in ("key", "by")}
+    if "others" in e:
+        out["class"] = ABOUT_OTHERS
+        out.pop("status", None)
+    return out
 
 
 def exported(root, version, doc):
     """The public form of one list: ordered, without the editor's working fields."""
     dates = {str(r["version"]): str(r["date"]) for r in yaml.safe_load((Path(root) / "changelog.yaml").read_text(encoding="utf-8"))}
-    rows = sorted(doc["entries"], key=lambda e: (ORDER.index(e["class"]), e["id"]))
-    counts = {c: n for c in ORDER if (n := sum(e["class"] == c for e in rows))} | doc["counted"]
+    rows = sorted(map(public_entry, doc["entries"]), key=lambda e: (PUBLIC_ORDER.index(e["class"]), e["id"]))
+    counts = {c: n for c in PUBLIC_ORDER if (n := sum(e["class"] == c for e in rows))} | doc["counted"]
     return {"format": "asrp.memory/changes-1", "version": version, "date": dates[version], "previous": doc["previous"],
             "scope": doc.get("scope", "full"), "counts": counts, "note_en": LEFT_MAP[0], "note_ru": LEFT_MAP[1],
-            "entries": [{k: v for k, v in e.items() if k not in ("key", "by")} for e in rows]}
+            "entries": rows}
 
 
 def exception(root, version):
     path = Path(root) / f"brain/eval/{version}.yaml"
-    return bool(path.exists() and (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("exception"))
+    doc = read(path) if path.exists() else None
+    return isinstance(doc, dict) and bool(doc.get("exception"))
 
 
 def feed(root):
@@ -263,12 +372,12 @@ def feed(root):
                 "date_published": f"{r['date']}T00:00:00Z", "language": "en"}
         if v in lists:
             pub = exported(root, v, lists[v])
-            by_class = {c: [e for e in pub["entries"] if e["class"] == c] for c in ORDER}
+            by_class = {c: [e for e in pub["entries"] if e["class"] == c] for c in PUBLIC_ORDER}
             item["url"] = f"{GH}/releases/tag/memory-{v}"
-            item["title"] += ": " + (", ".join(f"{len(by_class[c])} {LABEL[c][0].lower()}" for c in ORDER if by_class[c]) or "no changed facts")
+            item["title"] += ": " + (", ".join(f"{len(by_class[c])} {LABEL[c][0].lower()}" for c in PUBLIC_ORDER if by_class[c]) or "no changed facts")
             lines = [TEST_FAILED[0]] if exception(root, v) else []
-            for c in ("refuted", "value_fixed", "weakened"):
-                lines += [f"{LABEL[c][0]}: {e['new_en']} ({e['id']})" for e in by_class[c]]
+            for c in ("refuted", ABOUT_OTHERS, "value_fixed", "weakened"):
+                lines += [("" if c == ABOUT_OTHERS else LABEL[c][0] + ": ") + f"{e['new_en']} ({e['id']})" for e in by_class[c]]
             lines += [f"{LABEL[c][0]}: {len(by_class[c])}." for c in ORDER[3:] if by_class[c]]
             item["content_text"] = "\n".join([*lines, LEFT_MAP[0]])
             item["_asrp"] = {"changes": f"{RAW}docs/data/changes/{v}.json"}
@@ -289,7 +398,7 @@ def data_files(root=ROOT):
 
 def corrections_page(root, tr, prefix):
     """views/corrections.md: refuted and fixed claims, newest release first."""
-    esc = lambda s: re.sub(r"([\\`*_\[\]<>|~])", r"\\\1", str(s))
+    esc = lambda s: re.sub(r"([\\`*_\[\]<>|~])", r"\\\1", " ".join(str(s).split()))
     lines = ["# " + tr("Corrections", "Исправления"), "",
              tr("Claims that a release of this memory refuted or whose value it corrected, newest first. The other changes are in "
                 "the JSON file of each release.",
@@ -307,7 +416,7 @@ def corrections_page(root, tr, prefix):
         if exception(root, v):
             lines += [tr(*TEST_FAILED), ""]
         lines += [f"[{tr('All changes of this release', 'Все изменения выпуска')}]({prefix}docs/data/changes/{v}.json)", ""]
-        rows = [e for e in pub["entries"] if e["class"] in ("refuted", "value_fixed")]
+        rows = [e for e in pub["entries"] if e["class"] in ("refuted", ABOUT_OTHERS, "value_fixed")]
         if not rows:
             lines += [tr("Nothing refuted and no value corrected.", "Опровергнутых утверждений и исправленных значений нет."), ""]
         for e in rows:
@@ -335,16 +444,16 @@ def verify(repo, root, version, only_listed=False):
     doc = load(root).get(version)
     if doc is None:
         return [f"{CHANGES}/{version}.yaml is missing"]
-    old = {i: row[0] for i, row in repo.snapshot(doc["from"]).items()}
-    new = {}
-    for path in sorted((Path(root) / fv.FACTS).glob("*.yaml")):
-        d = yaml.load(path.read_text(encoding="utf-8"), fv.Loader) or {}
-        new.update({f["id"]: f for f in d.get("facts") or [] if f.get("visibility", d.get("visibility")) == "public"})
+    bad = document_errors(version, doc, ready=False)
+    if bad:
+        return bad
+    old, new = {i: row[0] for i, row in repo.snapshot(doc["from"]).items()}, tree_facts(root)
     entries, counted, gone = compare(old, new, load_aliases(root))
+    entries = merge(entries, doc["entries"], new)
     have = {e["id"]: e for e in doc["entries"]}
     out = [f"{e['id']}: changed, not listed" for e in entries if e["id"] not in have]
-    out += [f"{e['id']}: changed after the list was made" for e in entries
-            if e["id"] in have and have[e["id"]].get("key") != e.get("key")]
+    out += [f"{e['id']}: differs from what the facts give; run release_diff.py again" for e in entries
+            if e["id"] in have and have[e["id"]] != e]
     out += [f"{i}: listed, but not changed" for i in sorted(have.keys() - {e["id"] for e in entries})]
     if doc["counted"] != counted:
         out.append(f"counted: {doc['counted']}, found {counted}")
@@ -355,16 +464,30 @@ def verify(repo, root, version, only_listed=False):
     return out
 
 
+def save(path, doc):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+
+
 def main(argv):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("old", nargs="?")
     p.add_argument("new", nargs="?")
     p.add_argument("--version")
     p.add_argument("--previous", help="version of OLD; the latest in changelog.yaml by default")
-    p.add_argument("--scope", choices=("full", "corrections"), default="full")
+    p.add_argument("--scope", choices=("full", "corrections"), help="kept from the draft, else full")
     p.add_argument("--verify", metavar="V")
     p.add_argument("--only-listed", action="store_true")
+    p.add_argument("--redact", action="store_true")
     a = p.parse_args(argv)
+    if a.redact:
+        facts, aliases = tree_facts(ROOT), load_aliases(ROOT)
+        for version, doc in load(ROOT).items():
+            clean = redact(doc, facts, aliases)
+            if clean != doc:
+                save(ROOT / CHANGES / f"{version}.yaml", clean)
+                print(f"redacted {version}: {len(doc['entries'])} -> {len(clean['entries'])} entries")
+        return 0
     try:
         with fv.Repo() as repo:
             if a.verify:
@@ -382,13 +505,15 @@ def main(argv):
         return 2
     entries, counted, gone = compare(old, new, load_aliases(ROOT))
     path = ROOT / CHANGES / f"{a.version}.yaml"
-    earlier = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("entries", []) if path.exists() else []
-    entries = merge(entries, earlier)
+    earlier = read(path) if path.exists() else {}
+    if not isinstance(earlier, dict) or not isinstance(earlier.get("entries", []), list):
+        print(f"release_diff: {path} does not parse; repair or remove it", file=sys.stderr)
+        return 2
+    entries = merge(entries, earlier.get("entries", []), new)
     previous = a.previous or max((v for v in released(ROOT) if v != a.version), key=order_key)
-    doc = {"version": a.version, "previous": previous, "from": old_sha, "to": new_sha, "scope": a.scope,
+    doc = {"version": a.version, "previous": previous, "from": old_sha, "to": new_sha, "scope": a.scope or earlier.get("scope", "full"),
            "counted": counted, "entries": entries}
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+    save(path, doc)
     for c in (*CLASSES, None):
         print(f"{c or 'no class yet'}: {sum(e['class'] == c for e in entries)}")
     print(f"counted only: {counted}")
