@@ -17,7 +17,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field blood plasma study**
 
-> Neuron `hyperbolic-blood-plasma` · kind `project` · 42 public facts (18 documented, 17 stated, 6 open, 1 refuted) in [`brain/facts/hyperbolic-blood-plasma.yaml`](../../brain/facts/hyperbolic-blood-plasma.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-blood-plasma` · kind `project` · 42 public facts (18 documented, 17 stated, 6 open, 1 refuted), as of 2026-12-24, in [`brain/facts/hyperbolic-blood-plasma.yaml`](../../brain/facts/hyperbolic-blood-plasma.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#blood-plasma-study--hyperbolic-blood-plasma) · [chronology](../chronology.md) (2 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
 

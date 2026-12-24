@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [People](README.md) › **Valeria Ovseannicova**
 
-> Neuron `valeria-ovseannicova` · kind `person` · 1 public facts (0 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/valeria-ovseannicova.yaml`](../../brain/facts/valeria-ovseannicova.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `valeria-ovseannicova` · kind `person` · 1 public fact (0 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/valeria-ovseannicova.yaml`](../../brain/facts/valeria-ovseannicova.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

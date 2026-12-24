@@ -13,6 +13,7 @@ Activity not established: the lab page refuses automated requests (403), so its 
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L181
+- **State of the source** https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko: not checked automatically
 - **Say (EN):** Activity not established: the lab page refuses automated requests (403), so its content was not checked.
 - **Говорить (RU):** Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

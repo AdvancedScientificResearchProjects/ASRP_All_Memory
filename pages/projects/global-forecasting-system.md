@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Global Forecasting System study**
 
-> Neuron `global-forecasting-system` · kind `study` · 2 public facts (1 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/global-forecasting-system.yaml`](../../brain/facts/global-forecasting-system.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `global-forecasting-system` · kind `study` · 2 public facts (1 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/global-forecasting-system.yaml`](../../brain/facts/global-forecasting-system.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#gfs-study--global-forecasting-system)
 

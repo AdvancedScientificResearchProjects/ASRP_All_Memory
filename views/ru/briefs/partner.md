@@ -3,11 +3,11 @@
 
 [Компания (EN)](../../../pages/company.md) · [Направления](../../../pages/directions/README.ru.md) · [Идеи](../../../pages/ideas/README.ru.md) · [Проекты](../../../pages/projects/README.ru.md) · [Публикации](../../../publications/README.ru.md) · [Люди](../../../pages/people/README.ru.md) · **Представления** · [Карта связей](../../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../../README.ru.md) › [Представления](../../../views/ru/catalog.md) › **Бриф для партнёра**
+[Карта памяти ASRP](../../../README.ru.md) › [Представления](../../../views/ru/catalog.md) › **Справка для партнёра**
 
-# Бриф для партнёра
+# Справка для партнёра
 
-Записи с пометкой external ok или caveat. При цитировании сохраняйте оговорки.
+Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). При цитировании сохраняйте оговорки.
 
 ## commerce
 
@@ -39,7 +39,7 @@
 
 <details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (дата факта: 2026-12-21) (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
@@ -52,7 +52,7 @@
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. (дата факта: 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
 - Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field agricultural study**
 
-> Neuron `hyperbolic-agricultural` · kind `project` · 39 public facts (16 documented, 18 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-agricultural.yaml`](../../brain/facts/hyperbolic-agricultural.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-agricultural` · kind `project` · 39 public facts (16 documented, 18 stated, 4 open, 1 refuted), as of 2026-12-24, in [`brain/facts/hyperbolic-agricultural.yaml`](../../brain/facts/hyperbolic-agricultural.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#agricultural-study--hyperbolic-agricultural) · [chronology](../chronology.md) (4 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
 

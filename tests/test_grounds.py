@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """tools/grounds.py on small made-up repositories (ADR-0018). Offline; every repository is built in a temporary folder."""
+import atexit
 import contextlib
 import copy
+import functools
 import io
 import json
 import os
@@ -84,7 +86,7 @@ class World:
         }
         for r in self.files:
             (self.t / r).mkdir(parents=True)
-            git(self.t / r, "init", "-q", "-b", "main")
+            git(self.t / r, "init", "-q", "-b", "main", "--template=")   # no sample hooks: every test copies these folders
             self.commit(r)
         self.grounds("Hub", "hub")
         self.grounds("Journal", "journal", marks=[{"id": "f-robust", "at": "doc/content.en.md",
@@ -134,12 +136,18 @@ class World:
         return {"id": "s-n", "at": "data/card.yaml", "field": "n", "kind": "number", "basis": basis, "grounds": list(grounds), **kw}
 
 
+@functools.lru_cache(maxsize=None)
+def template():
+    """One world for all tests of the process, never changed: each test works in its own copy."""
+    t = tempfile.TemporaryDirectory()
+    atexit.register(t.cleanup)
+    return World(Path(t.name) / "w")
+
+
 class Case(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        t = tempfile.TemporaryDirectory()
-        cls.addClassCleanup(t.cleanup)
-        cls.template = World(Path(t.name) / "w")
+        cls.template = template()
 
     def setUp(self):
         t = tempfile.TemporaryDirectory()

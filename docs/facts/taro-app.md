@@ -13,6 +13,7 @@ Availability not established: no Google Play page opens under the package name t
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://play.google.com/store/apps/details?id=tech.asrp.tarot
+- **State of the source** https://play.google.com/store/apps/details?id=tech.asrp.tarot: not yet checked
 - **Say (EN):** Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded.
 - **Говорить (RU):** Доступность не установлена: страница Google Play по имени пакета tech.asrp.tarot не открывается (404 при проверке), адрес в другом магазине не записан.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

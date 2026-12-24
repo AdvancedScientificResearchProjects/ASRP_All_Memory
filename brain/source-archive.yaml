@@ -1124,6 +1124,21 @@
     - status
     - types
   wayback: null
+- url: https://asrp.art/en
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://asrp.art/en
+    http: 200
+    media_type: text/html
+    bytes: 72805
+    text_sha256: c1f4982dcd509271f2c589d6d62d65f6aa84653ba86af006c4db12c58c8b0762
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   class: page
   state: refused
@@ -7086,6 +7101,22 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://play.google.com/store/apps/details?id=tech.asrp.tarot
+  class: page
+  state: not_checked
+  pending: retry
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://play.google.com/store/apps/details?id=tech.asrp.tarot
+    http: 404
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
 - url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   class: registry
   state: live
@@ -7942,6 +7973,13 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://www.facebook.com/asrp.tech/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
 - url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full
   class: page
   state: live
@@ -7976,6 +8014,20 @@
   wayback:
   - 20240629063844
   - 20261208130205
+- url: https://www.instagram.com/asrp.media/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: null
 - url: https://www.researchgate.net/publication/370913525
   class: page
   state: not_checked
@@ -8047,6 +8099,83 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://www.tiktok.com/@arcanum12th
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://www.tiktok.com/@arcanum12th
+    http: 200
+    media_type: text/html
+    bytes: 410462
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
+- url: https://www.tiktok.com/@asrp.art
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:06Z'
+    final_url: https://www.tiktok.com/@asrp.art
+    http: 200
+    media_type: text/html
+    bytes: 410295
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
+- url: https://www.tiktok.com/@asrp.media
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:07Z'
+    final_url: https://www.tiktok.com/@asrp.media
+    http: 200
+    media_type: text/html
+    bytes: 412788
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback:
+  - 20240704131738
+- url: https://www.tiktok.com/@asrp.science
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:09Z'
+    final_url: https://www.tiktok.com/@asrp.science
+    http: 200
+    media_type: text/html
+    bytes: 409327
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback:
+  - 20260305131426
+- url: https://www.tiktok.com/@asrp.tech
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:10Z'
+    final_url: https://www.tiktok.com/@asrp.tech
+    http: 200
+    media_type: text/html
+    bytes: 414044
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
 - url: https://www.udemy.com/user/denis-banchenko/
   class: page
   state: not_checked
@@ -8054,3 +8183,87 @@
   checked: null
   checks: []
   wayback: null
+- url: https://www.youtube.com/@ASRPart
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://www.youtube.com/@ASRPart?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 936913
+    text_sha256: f3409dc23a9fc139fd00c30c8e8db81a94d450f84a0761846b96cbfaeaa27969
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://www.youtube.com/@ASRPfashion
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:07Z'
+    final_url: https://www.youtube.com/@ASRPfashion?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 918424
+    text_sha256: daa9167a37bb56e06aba7d2eafb74ff326acf42c4f33c8b121f7dc086051ea9f
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://www.youtube.com/@ASRPmedia
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:09Z'
+    final_url: https://www.youtube.com/@ASRPmedia?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 1019985
+    text_sha256: fa5fc7dc2c6266ab873f14e246ca62842ebae9428fd2dc09848ce355b2c19650
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250701223606
+- url: https://www.youtube.com/@ASRPtech
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:11Z'
+    final_url: https://www.youtube.com/@ASRPtech?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 991107
+    text_sha256: 4ae6cb1bc72c40cd869d8b407dfcf091880635a36e75521ecf5f51aaf4e0c8ea
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251009001713
+- url: https://www.youtube.com/@Arcanum12th
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:14Z'
+    final_url: https://www.youtube.com/@Arcanum12th?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 917234
+    text_sha256: 58ca08bf83f83d27daf478b254c8945055112287dd73770efbae0ec4f24b6a4c
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://x.com/ASRPtech
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []

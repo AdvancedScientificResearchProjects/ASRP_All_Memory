@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Ideas](README.md) › **Hypercomplex numbers and hyperbolic fields (maths base)**
 
-> Neuron `hypercomplex-hyperbolic-math` · kind `concept` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hypercomplex-hyperbolic-math` · kind `concept` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-24, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

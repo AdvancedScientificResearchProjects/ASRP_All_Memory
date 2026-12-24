@@ -7,7 +7,7 @@
 
 # Fact-checker brief
 
-These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
+These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
 ## Refuted claims - correction shown (13)
 

@@ -3045,6 +3045,13 @@
    "short_id": "asrp:fact/asrp-art.current-status",
    "source": "https://asrp.art/en",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://asrp.art/en"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://asrp.art/en",
    "status": "stated",
@@ -13513,6 +13520,13 @@
    "short_id": "asrp:fact/facebook-asrp-tech.current-status",
    "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://www.facebook.com/asrp.tech/"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L183",
    "status": "open",
@@ -18734,6 +18748,13 @@
    "short_id": "asrp:fact/instagram-asrp-media.current-status",
    "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:185",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://www.instagram.com/asrp.media/"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L185",
    "status": "open",
@@ -32549,6 +32570,13 @@
    "short_id": "asrp:fact/researchgate-lab.current-status",
    "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:181",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L181",
    "status": "open",
@@ -34421,6 +34449,13 @@
    "short_id": "asrp:fact/taro-app.current-status",
    "source": "https://play.google.com/store/apps/details?id=tech.asrp.tarot",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "not_checked",
+     "url": "https://play.google.com/store/apps/details?id=tech.asrp.tarot"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://play.google.com/store/apps/details?id=tech.asrp.tarot",
    "status": "open",
@@ -34891,6 +34926,13 @@
    "short_id": "asrp:fact/tiktok-arcanum12th.current-status",
    "source": "https://www.tiktok.com/@arcanum12th",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.tiktok.com/@arcanum12th"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.tiktok.com/@arcanum12th",
    "status": "stated",
@@ -34922,6 +34964,13 @@
    "short_id": "asrp:fact/tiktok-asrp-art.current-status",
    "source": "https://www.tiktok.com/@asrp.art",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.tiktok.com/@asrp.art"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.tiktok.com/@asrp.art",
    "status": "stated",
@@ -34953,6 +35002,13 @@
    "short_id": "asrp:fact/tiktok-asrp-media.current-status",
    "source": "https://www.tiktok.com/@asrp.media",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.tiktok.com/@asrp.media"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.tiktok.com/@asrp.media",
    "status": "stated",
@@ -34984,6 +35040,13 @@
    "short_id": "asrp:fact/tiktok-asrp-science.current-status",
    "source": "https://www.tiktok.com/@asrp.science",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.tiktok.com/@asrp.science"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.tiktok.com/@asrp.science",
    "status": "stated",
@@ -35015,6 +35078,13 @@
    "short_id": "asrp:fact/tiktok-asrp-tech.current-status",
    "source": "https://www.tiktok.com/@asrp.tech",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.tiktok.com/@asrp.tech"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.tiktok.com/@asrp.tech",
    "status": "stated",
@@ -37254,6 +37324,13 @@
    "short_id": "asrp:fact/x-asrptech.current-status",
    "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": null,
+     "state": "not_checked",
+     "url": "https://x.com/ASRPtech"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L184",
    "status": "open",
@@ -37285,6 +37362,13 @@
    "short_id": "asrp:fact/youtube-arcanum12th.current-status",
    "source": "https://www.youtube.com/@Arcanum12th",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.youtube.com/@Arcanum12th"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.youtube.com/@Arcanum12th",
    "status": "stated",
@@ -37316,6 +37400,13 @@
    "short_id": "asrp:fact/youtube-asrpart.current-status",
    "source": "https://www.youtube.com/@ASRPart",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.youtube.com/@ASRPart"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.youtube.com/@ASRPart",
    "status": "stated",
@@ -37347,6 +37438,13 @@
    "short_id": "asrp:fact/youtube-asrpfashion.current-status",
    "source": "https://www.youtube.com/@ASRPfashion",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.youtube.com/@ASRPfashion"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.youtube.com/@ASRPfashion",
    "status": "stated",
@@ -37378,6 +37476,13 @@
    "short_id": "asrp:fact/youtube-asrpmedia.current-status",
    "source": "https://www.youtube.com/@ASRPmedia",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.youtube.com/@ASRPmedia"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.youtube.com/@ASRPmedia",
    "status": "stated",
@@ -37409,6 +37514,13 @@
    "short_id": "asrp:fact/youtube-asrptech.current-status",
    "source": "https://www.youtube.com/@ASRPtech",
    "source_check_complete": false,
+   "source_state": [
+    {
+     "checked": "2026-12-24",
+     "state": "live",
+     "url": "https://www.youtube.com/@ASRPtech"
+    }
+   ],
    "source_support": "unknown",
    "source_url": "https://www.youtube.com/@ASRPtech",
    "status": "stated",

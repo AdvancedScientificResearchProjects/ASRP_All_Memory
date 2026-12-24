@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Inspira-X**
 
-> Neuron `inspira-x` · kind `project` · 4 public facts (2 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/inspira-x.yaml`](../../brain/facts/inspira-x.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `inspira-x` · kind `project` · 4 public facts (2 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/inspira-x.yaml`](../../brain/facts/inspira-x.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#inspira-x--inspira-x) · [chronology](../chronology.md) (1 dated event) · [research context](#research-context)
 
