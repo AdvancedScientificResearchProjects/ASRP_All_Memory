@@ -22,7 +22,7 @@ visibility: public
 articles. The ecosystem map positions the journal as a media channel; the articles themselves do not link to it. The other direction is documented: papers cite media interviews.
 
 ## Evidence status
-- **file (journal cites media):** the 2024 forecasting paper cites eight 2023 ASRP.media interviews as references 20-27, and the 2023 Banchenko-Market paper cites the Schredl interview [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media). The first media articles are dated 2023-03-10 [f:asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10).
+- **file (journal cites media):** the 2024 forecasting paper cites ten 2023 ASRP.media pieces as references 20-29, nine of them interviews, and the 2023 Banchenko-Market paper cites the Schredl interview [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media). The first media articles are dated 2023-03-10 [f:asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10).
 - **file:** the map lists ASRP.science among long-form text channels [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel).
 - **self-report:** one UAP interview introduces Banchenko as the journal's creator [f:asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line).
 - **claim only:** any traffic or reader flow from media to the journal. Of 31 English media texts checked on 21 December 2026, only one (the interview above) links the journal site; no 10.66082 DOI was found

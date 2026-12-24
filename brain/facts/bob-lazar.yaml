@@ -60,18 +60,17 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: bob-lazar.stable-115-claim
-  claim: Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel
-    ("115 is strictly an extraterrestrial material"); the claim rests on his testimony alone. Every measured isotope of element
-    115 decays in under about one second and no stable isotope has been observed.
+  claim: "Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel (\"115 is strictly an extraterrestrial material\"); the claim rests on his testimony alone. Every measured isotope of element 115 decays in under about one second and no stable isotope has been observed. Long-lived superheavy nuclei around Z = 114 were expected in print from 1966, so that expectation was not new in 1989 (uap-literature-base.non-trivial-prediction-sentence)."
   status: refuted
   basis: testimony, contradicted by measurement (NUBASE2020 full text)
   source: ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:144
   also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:26
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
   say_en: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
   say_ru: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.
-  supersedes: null
+  supersedes: bob-lazar.stable-115-claim@2026-11-20
   origin: agent:2026-11-21

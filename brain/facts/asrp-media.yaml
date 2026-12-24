@@ -82,16 +82,18 @@ facts:
   origin: fill:G4
   verified_by: provenance-auditor
 - id: asrp-media.ot-temnoj-2025-08-10
-  claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).
+  claim: "Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10). The topic label 'UAP and Cosmology' is already on the Pavlov interview of 2025-03-12, which mentions UFO reports."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  also:
+  - sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:11
   as_of: '2025-08-10'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: UAP appears in media in 2025-08 as an interview.
-  say_ru: UAP появляется в медиа в 2025-08 как интервью.
-  supersedes: null
+  say_en: "The Banchenko interview about UAP on ASRP.media is dated 10 August 2025. The topic label \"UAP and Cosmology\" appears earlier, on the Pavlov interview of 12 March 2025."
+  say_ru: "Интервью Банченко об UAP на ASRP.media датировано 10 августа 2025 года. Рубрика «UAP and Cosmology» появилась раньше — у интервью с Павловым от 12 марта 2025 года."
+  supersedes: asrp-media.ot-temnoj-2025-08-10@2025-08-10
   origin: fill:G4
   verified_by: provenance-auditor
 - id: asrp-media.blockjam-2025-09-10
@@ -196,35 +198,33 @@ facts:
   origin: fill:G4
   verified_by: provenance-auditor
 - id: asrp-media.first-articles-2023-03-10
-  claim: The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview
-    is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting
-    paper (refs 20-27).
+  claim: "The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the interview with Alexis Karkotis followed on 2023-03-27. The Schredl interview is cited in the Moscow Economic Journal article of August 2023; the forecasting paper cites ten ASRP.media pieces of 2023 (refs 20-29), nine of them interviews."
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11
   also:
+  - sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/metadata.yaml:11
   - closed ASRP materials
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   as_of: '2023-03-10'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: ASRP.media began on 10 March 2023; its early articles are cited in later papers.
   say_ru: ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
-  supersedes: null
+  supersedes: asrp-media.first-articles-2023-03-10@2023-03-10
   origin: sleep:B1
 - id: asrp-media.journal-cites-media
-  claim: 'Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eight 2023 media interviews as references
-    20-27, and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note "no media-to-journal
-    link" concerns links in the other direction.'
+  claim: "Journal papers cite ASRP.media articles: the forecasting paper (2024) cites ten 2023 pieces as references 20-29 (nine interviews and an article on Stephen LaBerge), and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note \"no media-to-journal link\" concerns links in the other direction."
   status: proven
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   - closed ASRP materials
   as_of: '2024-07-04'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: Some ASRP papers cite ASRP.media interviews as sources.
   say_ru: Некоторые работы ASRP цитируют интервью ASRP.media как источники.
-  supersedes: null
+  supersedes: asrp-media.journal-cites-media@2024-07-04
   origin: sleep:B1
 - id: asrp-media.landing-shell-no-100-articles-claim
   claim: The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ articles / 13 languages' claim; it

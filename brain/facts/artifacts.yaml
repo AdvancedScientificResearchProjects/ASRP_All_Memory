@@ -100,12 +100,12 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:169
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:141
   as_of: '2020-09-30'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server.'
-  say_ru: 'Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный сервер.'
-  supersedes: null
+  say_en: "The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels."
+  say_ru: "Школа сравнивала свои нумерованные каналы с линиями передачи данных и, в первом приближении, с радиоканалом. Дата-центр и резервный сервер в лекции — сравнения для сефир, а не для каналов."
+  supersedes: artifacts.channels-as-data-lines@2020-09-30
   origin: agent:2026-11-20
 - id: artifacts.charon-coin-example
   claim: 'The worked example of the lecture is the "Charon coin": a copper coin said to be made by a special technology and
