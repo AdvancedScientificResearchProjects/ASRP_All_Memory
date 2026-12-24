@@ -29115,7 +29115,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.medium-split-recomputed"
    },
    "identifier": "hyperbolic-saccharomyces.medium-split-recomputed",
-   "text": "Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).",
+   "text": "Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are counts on images; they do not establish an effect.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },

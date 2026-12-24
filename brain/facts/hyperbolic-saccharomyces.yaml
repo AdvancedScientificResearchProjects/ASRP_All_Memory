@@ -461,14 +461,17 @@ facts:
   external: 'no'
   say_en: At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient
     +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+    These are counts on images; they do not establish an effect.
   say_ru: При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная
     +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
-  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21
+    Это счёт по снимкам; эффект он не устанавливает.
+  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
   origin: agent:2026-11-20
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:19-82
   - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:36-44
-  note: 'New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control in the nutrient
+  note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say that the counts do not establish an effect.
+    New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control in the nutrient
     medium is replaced by the recount (CH17 +10.94 % over CH0 in nutrient medium, +124.71 % in neutral; CH21 -8.48 % in neutral);
     marked as a per-frame recount; pointer ranges added.'
 - id: hyperbolic-saccharomyces.focus-covaries-recomputed

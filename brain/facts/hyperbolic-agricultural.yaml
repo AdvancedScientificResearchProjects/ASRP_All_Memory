@@ -613,16 +613,20 @@ facts:
   checked: '2026-12-21'
   external: caveat
   say_en: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni
-    and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+    and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison
+    of frames does not establish a plant-level effect.
   say_ru: Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639.
-    Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.
+    Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект
+    на уровне растений.
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: hyperbolic-agricultural.reanalysis-area@2026-12-21
   reproduction:
     verdict: depends_on_choice
     code: tools/reproductions/agro/reproduce.py
     result: sensitivity.tsv:2
     metric: area
+  note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say, as for the density,
+    that a comparison of frames does not establish a plant-level effect.'
 - id: hyperbolic-agricultural.reanalysis-density
   claim: The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison
     does not establish a plant-level effect.

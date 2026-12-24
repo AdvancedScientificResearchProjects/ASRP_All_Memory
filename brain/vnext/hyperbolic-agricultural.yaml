@@ -1855,7 +1855,7 @@ statements:
       result: results.tsv:38
       metric: coherence.p
 - id: hyperbolic-agricultural.reanalysis-area
-  revision: c71a92b596ea8419218db3cf6a863bee8e86e5f10960fd3417b68d2f30467bdf
+  revision: 0c02299127bb5da3eb0b8e39b7b7b4ef751474cb28570ae74f191e1f51498bb3
   order:
   - id
   - claim
@@ -1870,21 +1870,24 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - note
   assertion:
     claim: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639
       under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
     status: stated
     external: caveat
     say_en: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and
-      0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+      0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of
+      frames does not establish a plant-level effect.
     say_ru: Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без
-      поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.
+      поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне
+      растений.
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-21'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: hyperbolic-agricultural.reanalysis-area@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -1907,6 +1910,8 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: sensitivity.tsv:2
       metric: area
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say, as for the density, that
+      a comparison of frames does not establish a plant-level effect.'
 - id: hyperbolic-agricultural.reanalysis-density
   revision: ce88a2792609290a7d2bca18b6fbb1f829e70485d5b1080773b9cb50b82b7a5a
   order:
@@ -2064,4 +2069,4 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: c4f55e2a3e0b7123a1af5877319081b4267eccd2ee4aa51ec6aa82e8ca01c38b
+checksum: 8ffeb4f2a7ff775b01a4ff22b182aeb9455569ae78e8494da451170e7b5cb209
