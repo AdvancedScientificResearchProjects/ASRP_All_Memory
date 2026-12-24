@@ -40,8 +40,10 @@ OTHERS = {"retracted": ("retracted", "отозвано"), "not_confirmed": ("not
 BANNED = re.compile(r"\b(false|fake\w*|fraud\w*|plagiar\w*)\b|\bлож(ь|н)\w*|поддел\w*|мошенн\w*|плагиат\w*", re.I)
 TOP = {"version", "previous", "from", "to", "scope", "counted", "entries"}
 ENTRY = {"id", "class", "by", "external", "status", "key", "old_en", "old_ru", "new_en", "new_ru", "reason_en", "reason_ru",
-         "source", "successor", "others", "redacted"}
+         "source", "successor", "others", "redacted", "withheld"}
 RESTRICTED_EXTRA = ("old_en", "old_ru", "reason_en", "reason_ru")
+# withheld: true — the editor keeps the old wording out (health: a struck-through warning reads as withdrawn); the reason stays.
+WITHHELD = ("The old wording is not repeated here.", "Прежняя формулировка здесь не повторяется.")
 ABOUT_OTHERS = "about_others"  # public class of an entry about someone else's work: "refuted" is a word for ASRP's own
 PUBLIC_ORDER = (ORDER[0], ABOUT_OTHERS, *ORDER[1:])
 LABEL = {"refuted": ("Refuted", "Опровергнуто"), "value_fixed": ("Value corrected", "Исправлено значение"),
@@ -105,7 +107,9 @@ def entry(fact_id, old, new):
     # An old wording that is, or was, closed to outside use is never repeated.
     if old and new["external"] != "no" and old["external"] != "no" and kind != "added":
         for lang, ru in (("en", False), ("ru", True)):
-            row["old_" + lang] = " ".join(str(old.get("say_" + lang) or "").split())
+            was, now = (" ".join((quotations.say_text(f, ru) or "").split()) for f in (old, new))
+            if was != now:  # a wording that stands is not an old one: struck through, it would read as withdrawn
+                row["old_" + lang] = " ".join(str(old.get("say_" + lang) or "").split())
     return row | wording(new) | {"source": str(new.get("source") or "")}
 
 
@@ -146,6 +150,9 @@ def merge(entries, earlier, new, clean=()):
             continue
         if e["id"] in clean or (last and last.get("redacted")):
             e.update(redacted=True)
+        if last and last.get("withheld"):  # stays when the wordings move on, until the editor takes it away
+            e.pop("old_en", None), e.pop("old_ru", None)
+            e.update(withheld=True)
         if not last or last.get("key") != e.get("key"):
             continue
         for k in ("reason_en", "reason_ru", "others"):
@@ -215,7 +222,7 @@ def outdated(e, facts, aliases):
 def redacted(e, now):
     """The entry without its old wording and reasons, with the wording the fact has now."""
     others = (e.get("others") or {}).get("word")
-    e = {k: v for k, v in e.items() if k not in RESTRICTED_EXTRA} | wording(now, others) | {"redacted": True}
+    e = {k: v for k, v in e.items() if k not in (*RESTRICTED_EXTRA, "withheld")} | wording(now, others) | {"redacted": True}
     if now["external"] == "no":
         e["external"] = "no"
     elif e["external"] == "no":  # opened again: the entry stays closed, so does its wording
@@ -293,6 +300,8 @@ def entry_errors(e, ready):
         out.append("new_en, new_ru and source are required")
     if "redacted" in e and (e["redacted"] is not True or any(k in e for k in RESTRICTED_EXTRA)):
         out.append("redacted: true allows neither an old wording nor a reason")
+    if "withheld" in e and (e["withheld"] is not True or "old_en" in e or "old_ru" in e):
+        out.append("withheld: true allows no old wording")
     if e.get("external") == "no":
         if any(k in e for k in RESTRICTED_EXTRA):
             out.append("external: no allows neither an old wording nor a reason")
@@ -455,6 +464,8 @@ def corrections_page(root, tr, prefix):
             lines += [f"### `{e['id']}` · {word}", ""]
             if e.get("old_" + lang):
                 lines += [f"- {tr('Was', 'Было')}: ~~{esc(e['old_' + lang])}~~"]
+            elif e.get("withheld"):
+                lines += [f"- {tr('Was', 'Было')}: {tr(*WITHHELD)}"]
             lines += [f"- {tr('Now', 'Стало')}: {esc(e['new_' + lang])}"]
             if e.get("reason_" + lang):
                 lines += [f"- {tr('Reason', 'Причина')}: {esc(e['reason_' + lang])}"]
