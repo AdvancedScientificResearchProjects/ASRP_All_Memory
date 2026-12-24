@@ -393,6 +393,8 @@ facts:
   origin: agent:2026-11-20
   note: 'New version 2026-12-24: the first mention is attributed to the interview; pages of the press archive are given beside
     it (asrp-art.printed-mention-2024).'
+  also:
+  - sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
 - id: asrp-media.asrpart-three-paintings
   claim: 'The interview presents three paintings made by the project''s artist from her own dreams, each with a description
     and a written "transmitted state of consciousness": "Bearer of Souls" (compassion; an old man as a bridge whose faces
