@@ -19,19 +19,20 @@ CROSSREF = {"message": {"title": ["A <i>title</i>"], "author": [{"given": "A", "
                         "type": "journal-article", "abstract": "secret abstract", "is-referenced-by-count": 5}}
 
 
-class FakeNet:
-    def __init__(self, answers, robots=True, wayback=()):
-        self.answers, self.robots, self.wayback, self.asked = answers, robots, list(wayback), []
+class FakeNet(A.Net):
+    """Answers instead of requests. An answer is a status code, or a dict with body/http/next."""
 
-    def get(self, url):
+    def __init__(self, answers, robots=True, wayback=()):
+        self.answers, self.rule, self.wayback, self.asked = answers, robots, list(wayback), []
+
+    def hop(self, url):
         self.asked.append(url)
         a = self.answers.get(url, 404)
-        if isinstance(a, int):
-            return {"http": a or None, "final_url": url, "permanent": False, "media_type": "text/html", "body": b""}
-        return {"http": 200, "final_url": url, "permanent": False, "media_type": "text/html", "body": b"", **a}
+        a = {"http": a or None} if isinstance(a, int) else a
+        return {"http": 200, "next": None, "media_type": "text/html", "body": b"", **a}
 
     def allowed(self, url):
-        return self.robots
+        return self.rule(url) if callable(self.rule) else self.rule
 
     def captures(self, url):
         return self.wayback
@@ -65,7 +66,9 @@ class Addresses(Base):
         self.assertEqual(sorted(A.addresses(self.root)), ["https://doi.org/10.1/(x)", PAGE, "https://example.org/b"])
 
     def test_bad_address(self):
-        for u in ("https://u:p@example.org/", "https://example.org/?token=1", "https://example.org/?a=1&session_id=2", "https://example.org/jane%40example.com"):
+        for u in ("https://u:p" + "@example.org/", "https://example.org/?token=1", "https://example.org/?a=1&session_id=2", "https://example.org/jane%40example.com",
+                  "https://example.org/p;jsessionid=AA", "https://example.org/?X-Amz-Signature=1", "https://example.org/?PHPSESSID=1",
+                  "https://example.org/?access_key=1"):
             self.assertTrue(A.bad_address(u), u)
             self.facts(u)
             self.assertTrue(A.check(self.root)[0], u)
@@ -79,8 +82,38 @@ class States(Base):
         r = self.go(PAGE, r, {PAGE: {"body": html(LONG, "<meta name=x content=2>")}})
         self.assertEqual(r["state"], "live")
         self.assertEqual(self.go(PAGE, r, {PAGE: {"body": html(LONG + "New words.")}})["state"], "changed")
-        self.assertEqual(self.go(PAGE, r, {PAGE: {"body": html(LONG), "final_url": "https://example.org/new", "permanent": True}})["state"], "moved")
-        self.assertEqual(self.go(PAGE, r, {PAGE: {"body": html(LONG), "final_url": "http://www.example.org/a/", "permanent": True}})["state"], "live")
+        for code, to, state in ((301, "https://example.org/new", "moved"), (302, "https://example.org/new", "live"), (308, "http://www.example.org/a/", "live")):
+            r2 = self.go(PAGE, r, {PAGE: {"http": code, "next": to + "?PHPSESSID=1"}, to + "?PHPSESSID=1": {"body": html(LONG)}})
+            self.assertEqual((r2["state"], r2["checks"][-1]["final_url"]), (state, to))
+
+    def test_rules_of_every_site_on_the_way(self):
+        rg, habr = "https://www.researchgate.net/publication/1", "https://habr.com/ru/articles/1/"
+        net = FakeNet({PAGE: {"http": 302, "next": rg}, rg: {"body": html(LONG)}})
+        self.assertEqual(A.visit(PAGE, self.sites, net, "x")[0], "skipped")
+        self.assertNotIn(rg, net.asked)
+        r = self.go(PAGE, None, {PAGE: {"http": 302, "next": habr}, habr: {"body": html(LONG)}})
+        self.assertEqual((r["state"], r["checks"][0]["text_sha256"], r["checks"][0]["bytes"]), ("live", None, None))
+        other = "https://other.example/x"
+        net = FakeNet({PAGE: {"http": 302, "next": other}, other: {"body": html(LONG)}}, robots=lambda u: "other" not in u)
+        self.assertEqual(A.visit(PAGE, self.sites, net, "x")[0], "skipped")
+        self.assertNotIn(other, net.asked)
+        self.assertEqual(self.go(PAGE, None, {}, robots=None)["pending"], "retry")
+
+    def test_robots_file(self):
+        class Net(FakeNet):
+            allowed = A.Net.allowed
+        for answer, want in (({"body": b"User-agent: *\nDisallow: /", "media_type": "text/plain"}, False), (404, True), (503, None), (0, None)):
+            net = Net({"https://example.org/robots.txt": answer})
+            net.sites, net.robots = self.sites, {}
+            self.assertEqual(net.allowed(PAGE), want)
+
+    def test_refusal_ends_the_wait_for_confirmation(self):
+        r = self.go(PAGE, self.go(PAGE, None, {}), {})
+        self.assertEqual(r["pending"], "confirm_gone")
+        r = self.go(PAGE, r, {PAGE: 403})
+        self.assertNotIn("pending", r)
+        with self.assertRaises(ValueError):
+            A.confirm_gone(r)
 
     def test_empty_shell_has_no_hash(self):
         r = self.go(PAGE, None, {PAGE: {"body": html("Loading")}})
@@ -124,7 +157,17 @@ class States(Base):
         c = self.go(DOI, r, {api: body(**{"updated-by": [{"type": "retraction", "DOI": "10.1/r"}]})})
         self.assertEqual((c["state"], c["record"]["notices"]), ("changed", ["retraction 10.1/r"]))
         self.assertEqual(self.go(DOI, r, {api: 503})["pending"], "retry")
-        self.assertEqual(self.go(DOI, r, {})["pending"], "confirm_gone")  # neither registry knows it
+        ra = "https://doi.org/doiRA/10.1/x"
+        self.assertEqual(self.go(DOI, r, {ra: {"body": b'[{"status": "DOI does not exist"}]'}})["pending"], "confirm_gone")
+        self.assertEqual(self.go(DOI, r, {})["pending"], "retry")
+        self.assertEqual(self.go(DOI, None, {ra: {"body": b'[{"RA": "mEDRA"}]'}})["state"], "not_checked")
+
+    def test_only_names_of_people(self):
+        m = {**CROSSREF["message"], "author": [{"given": "A", "family": "B"}, {"name": "CEO, Some Company, Berlin"}]}
+        self.assertEqual(A._crossref({"message": m})["authors"], ["A B"])
+        self.assertEqual(A._crossref({"message": {**m, "author": [{"name": "Some Consortium"}]}})["authors"], ["Some Consortium"])
+        self.assertEqual(A._osf({"data": {"type": "users", "id": "m9h6g", "attributes": {"full_name": "A B", "date_registered": "2020-01-01"}}}),
+                         {"type": "users", "id": "m9h6g"})
 
     def test_copyright_answer_without_home_address(self):
         u = "https://publicrecords.copyright.gov/detailed-record/30414706"
@@ -166,9 +209,23 @@ class File(Base):
         self.assertEqual(self.saved(quote=q)[0], [])
         for bad in ({"state": "dead"}, {"class": "doi"}, {"copy": "kept"}, {"quote": {**q, "text": "One. Two. Three."}}, {"quote": {**q, "author": ""}},
                     {"quote": {**q, "text": "word " * 51}}, {"state": "gone_with_capture"}, {"checked": "2020-01-01"}, {"wayback": [2025]},
-                    {"record": {"abstract": "x"}, "via": "crossref"}, {"checks": []}, {"checks": [{"taken": "x"}]}):
+                    {"record": {"abstract": "x"}, "via": "crossref"}, {"checks": []}, {"checks": [{"taken": "x"}]},
+                    {"checks": [1]}, {"checks": 5}, {"quote": {**q, "text": 5}}, {"quote": "x"}, {"state": "gone"}, {"wayback": "x"}, {"pending": "x"}):
             with self.subTest(bad):
                 self.assertTrue(self.saved(**bad)[0])
+
+    def test_record_is_only_what_the_registry_gave(self):
+        self.facts(DOI)
+        r = self.go(DOI, None, {"https://api.crossref.org/works/10.1/x": {"body": json.dumps(CROSSREF).encode()}})
+
+        def errors(record=None, **check):
+            A.save({DOI: {**r, "record": {**r["record"], **(record or {})}, "checks": [{**r["checks"][0], **check}]}}, self.root)
+            return A.check(self.root)[0]
+        self.assertEqual(errors(), [])
+        for bad in ({"Abstract": "x"}, {"claimant_address": "x"}, {"email": "x"}, {"title": {"abstract": "x"}}, {"title": "Other"}):
+            self.assertTrue(errors(bad), bad)
+        for bad in ({"fields": "home: 1 Street"}, {"bytes": "+7"}, {"http": 404}, {"final_url": "https://example.org/?token=1"}, {"media_type": "a b"}):
+            self.assertTrue(errors(**bad), bad)
 
     def test_site_rules_hold_in_the_file(self):
         rg = "https://www.researchgate.net/publication/1"
