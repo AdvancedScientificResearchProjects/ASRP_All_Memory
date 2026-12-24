@@ -420,6 +420,7 @@ class Origin(Case):
                   "https://api.crossref.org/prefixes/10.66082", "doi:10.31219/osf.io/abcde", "https://doi.org/10.31219/osf.io/abcde"):
             self.assertIsNone(c.outside(r), r)
         self.assertEqual(c.outside("https://api.crossref.org/works/10.1000/abc"), c.outside("https://doi.org/10.1000/abc"))
+        self.assertEqual(c.place("sources/study/a.pdf:p1"), ("study", "a.pdf"), "a page of a PDF")
         c.never = {"press.example"}
         self.assertIsNone(c.outside("https://www.press.example/a"))
 

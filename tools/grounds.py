@@ -296,7 +296,7 @@ class Config:
 
     def place(self, ref):
         """(corner, path) of a source reference of memory, or None when it is not a path in a known corner."""
-        ref = re.sub(r":\d+(?:-\d+)?$", "", ref)
+        ref = re.sub(r":p?\d+(?:-p?\d+)?$", "", ref)
         for m, k in self.mounts:
             if ref.startswith(m):
                 return k, ref[len(m):]
