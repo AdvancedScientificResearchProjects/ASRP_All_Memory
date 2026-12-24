@@ -16,7 +16,8 @@ states the format. Machine form: JSON Schemas in [`rules/knowledge/`](knowledge/
 `python3 tools/check_knowledge.py <corner-repo>`.
 
 **Scope.** A *knowledge corner* is a repository that keeps its own knowledge: a study repository, the
-research hub, and content hubs — school and media (§13, ADR-0008). asrp.memory reads corners. It never writes to them (ADR-0006 D1).
+research hub, and content hubs — school and media (§13, ADR-0008). asrp.memory reads corners. It never writes to them (ADR-0006 D1); it may
+propose the generated files `GROUNDS.md` and `GROUNDS.ru.md` by PR (ADR-0018 D12).
 
 ## 1. Terms
 
@@ -43,7 +44,8 @@ knowledge/
   files/<source-id>/  # downloaded full texts (Git LFS), only where the licence allows
 ```
 
-Every YAML file starts with `standard: asrp-knowledge/1.4` (1.0–1.3 are still accepted; `grounds.yaml` needs 1.4) and `corner: <corner>`.
+Every YAML file starts with `standard: asrp-knowledge/<version>`; `grounds.yaml` needs 1.4, the other files may keep
+1.0–1.2 even when they carry a `pin`. The next line is `corner: <corner>`.
 Findings may be split by document into `knowledge/findings/<part>.yaml` (ADR-0007 D4); ids stay unique in the corner.
 Sources may be split the same way into `knowledge/sources/<part>.yaml` (1.2). The hub corner may add
 `knowledge/claims.yaml` (§12); a content hub may too (§13). A content hub has no `argument.yaml`; it has document records.
@@ -477,7 +479,10 @@ They are closed here; numbering follows the ADR.
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
-nothing: a corner that passes 1.0–1.3 passes 1.4. A repository without a corner may hold `grounds.yaml` alone.
+nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5).
+
+**Not implemented yet:** the schemas, the checker and the script `grounds-check` come in the next change. Until then keep
+`standard: asrp-knowledge/1.2` and do not add `pin`, `grounds.yaml` or `target: closed`. A repository without a corner may hold `grounds.yaml` alone.
 
 ### 15.1 One link, one home
 A link that a record can express stays in the record: premise and document `rests_on`, `links_research`, claim
@@ -490,14 +495,14 @@ The **dependent** writes the link and points to its ground.
 |---|---|---|---|
 | `relies_on` | the statement stands on the target | yes | recheck, issue, passes on |
 | `derived_from` | produced from the target (data ← protocol, paper ← result) | origin | recheck, issue, passes on |
-| `qualifies` | the target limits the statement | no | recheck, issue |
-| `announces` | tells the target to an audience | no | recheck, issue, public mark |
-| `replicates` | an independent repeat of the target | only through its own data | recheck, issue |
-| `contradicts` | says the opposite | no | recheck, issue |
+| `qualifies` | the target limits the statement | no | recheck, issue, stops |
+| `announces` | tells the target to an audience | no | recheck, issue, public mark, stops |
+| `replicates` | an independent repeat of the target | only through its own data | recheck, issue, stops |
+| `contradicts` | says the opposite | no | recheck, issue, stops |
 | `cites` | mentions the target | no | shown in the graph only |
 | `corrects`, `supersedes` | corrects or replaces the target | no | is itself an event of the target |
 
-"Is a source for" is not a type. It is the reverse reading of `relies_on` and `derived_from`; the tool computes it, and
+Issues go to direct dependents only. "Is a source for" is not a type. It is the reverse reading of `relies_on` and `derived_from`; the tool computes it, and
 it never supports the statement it starts from.
 
 Existing relations are read by field:
@@ -510,14 +515,16 @@ Existing relations are read by field:
 | `links_internal`, `links_other_hubs` | contradicts → `contradicts` · promotes → `announces` · all others → `cites` |
 | `links_code` | confirmed_by → `relies_on` · contradicted_by → `contradicts` · undecided → `cites` |
 | `same_as` | no link: two ids of one claim |
+| memory fact `source`, `also`, `derived_from` | origin of the fact, not a link (§15.7) |
 
 The subject of a `links_research` entry is its `finding`; without one, the document. `links_other_hubs` holds an address
 only when no space follows the colon (`press: some name` is a label). An unknown relation is an error.
 
 ### 15.3 Address
 `asrp:<repo>/<path>#<id>`. Identity is the pair (corner, id); path, line and repository name are locators filled in by
-the tool. Short forms: `<corner>:<id>` and `asrp:fact/<id>` for a memory fact, `asrp:fact/<id>#t<n>` for its thesis.
-`fact` and `closed` are reserved corner names. An id is never renamed and never reused: a deleted statement goes to
+the tool. The address splits at the first `#`; in a web address a `#` inside an id is `%23`. Short forms:
+`<corner>:<id>`; for a memory fact `memory:<fact-id>` or `asrp:fact/<fact-id>`, for its thesis the same with `#t<n>`.
+`memory`, `fact` and `closed` are reserved corner names. An id is never renamed and never reused: a deleted statement goes to
 `retired` as `{id, at, replaced_by, reason}`, and `replaced_by` forms no cycle. The same claim in new words keeps its
 id; a different claim gets a new one.
 
@@ -541,17 +548,24 @@ statements:                              # sentences without a record, and field
     target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement'
     pin: {commit: <40 hex>, sha: {en: 'h1:…', ru: 'h1:…'}}
     checked: {by: 'agent:<role>', at: 2026-12-24, verdict: holds}   # proposed | holds; accepts: <event id>
-edges: []                                # {id, grounds}: grounds of existing records that the record cannot hold
+edges: []                                # {id, stage?, grounds}: grounds of existing records that the record cannot hold
 retired: []
 ```
 
 - `basis: grounded` — a link passes §15.7. `own` — the repository's own teaching, opinion or statement about itself;
   not allowed for a measured effect, health or the result of a study. `missing` — a ground is needed and not found.
+- `field` is a path in a YAML file: `format.lessons.value`. A list element is chosen by its `id` or `slug`:
+  `studies[hyperbolic-agricultural].summary_en`. Two paths are the English and the Russian text.
+- Optional `text: {en, ru}` narrows the statement to a verbatim part of the field. The checker requires that the part
+  stands in the field, and the hash covers the part only.
+- `stage` (on a material in `edges`): hypothesis · protocol · data · result · publication · announcement.
 - Health, patents and money: an agent proposes the end of a recheck, a person approves it (§10 rule 5).
 
 ### 15.5 Closed grounds
 A public repository writes `target: closed` with a random `key` used by one link only. The address and the pin live
-under that key in the closed module; no hash is published. The name of a closed study may stay in a public text (owner,
+under that key in the closed module; no hash is published. In `grounds.yaml`: `{rel, target: closed, key: g-<12 hex>}`,
+without `pin`. In `links_research`: `{target: closed, key, relation}` with `strength` absent or `unknown` and no
+`note_en/ru`. It replaces the A14 form of §13.3. The name of a closed study may stay in a public text (owner,
 2026-12-24); the id of a closed claim and the form `(private finding)` may not (K31). A link that does not resolve is
 reported in public as `broken`, without its target.
 
@@ -576,20 +590,30 @@ reported in public as `broken`, without its target.
 - `pin.commit` is the commit of the target's `main` that was read. In a record, `pin` stands next to `target` or
   `finding`. A line number is computed, never stored.
 
-State of the text: `ok` · `recheck` (the English text changed, or the target was retired with a replacement) ·
+State of the text: `ok` · `recheck` (the English text changed, the target was retired with a replacement, or
+its `evidence_level` fell since the pin) ·
 `translation` (only the Russian text changed) · `broken` · `unpinned` · `closed`. Standing of the target **now**: `sound`
 · `unsettled` (open, disputed, or something it rests on is weak) · `weak` (refuted, retracted, withdrawn, superseded,
 corrected, failed to replicate). A `relies_on` or `derived_from` to a `weak` target is never shown as fine. State and
 standing are computed, never written by hand.
 
+A hub claim or a thesis has no level of its own: it is `unsettled` when a member it rests on is weak, and `weak` when all
+of them are. `record_status: refuted` in a corner says that the record misreports its source, not that the claim is
+disproved; a public mark says which of the two happened.
+
 ### 15.7 What counts as a ground
 1. **Direction follows origin, not similarity.** A memory fact taken from a repository is not a ground for that
-   repository; the repository is a source for the fact. The same text in two places is not support.
+   repository; the repository is a source for the fact. Origin is read from `source`, `also` and `derived_from` of a fact,
+   `evidence` of a finding and the DOI of an article; matching text never creates a link. The same text in two places is not support.
 2. **A ground must reach a root** without passing through the statement, its record or the file it stands in. Roots are
-   an outside source, or a data series, protocol, registration or original document declared in `brain/evidence.yaml`.
-   A memory fact, a hub claim, a README and a press text are never roots. Otherwise the ground is circular and does not
+   an outside source (not made by ASRP or its people and not a retelling of ASRP material), or a data series, protocol,
+   registration or original document declared in `brain/evidence.yaml`. ASRP's own publication is a root only if declared
+   there. The DOI, URL and file of one work are one node. A source of unknown origin does not count. A memory fact, a hub claim, a README and a press text are never roots. Otherwise the ground is circular and does not
    count: a warning in old data, an error in a new link.
 3. **Roots are counted, not links.** Three retellings of one series are one root.
+4. **Only `relies_on` and `derived_from` can ground a statement,** and `replicates` through its own data. A `derived_from`
+   read from `hypothesis_source` shows where the idea came from and never grounds. `same` in a hub claim counts only
+   through the member's own path to a root.
 
 ### 15.8 Checker rules
 
@@ -605,4 +629,4 @@ standing are computed, never written by hand.
 | K33 | a date or a stage rests on the owner hub of that property (ADR-0013 D1) |
 
 **Before a merge.** In a repository without CI, the merging agent runs `grounds-check` on the last commit of the branch
-and records the result (ADR-0018 D9). No result, no merge.
+and records the result (ADR-0018 D9). Without a passing result (no errors) on the last commit there is no merge.

@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: verified
 related: ["[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0003-research-method]]"]
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 # ADR-0008 — Стандарт знаний 1.2

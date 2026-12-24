@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: verified
 related: ["[[ADR-0002-canonical-writable-layer]]", "[[ADR-0003-research-method]]", "[[ADR-0005-memory-v2-brain]]"]
-updated: 2026-12-07
+updated: 2026-12-24
 ---
 
 # ADR-0006 — Уголки знаний: один стандарт, знание живёт в своём репозитории
