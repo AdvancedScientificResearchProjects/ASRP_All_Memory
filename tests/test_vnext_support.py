@@ -194,6 +194,16 @@ class T(unittest.TestCase):
         self.assertEqual(e, [])
         self.assertTrue(any("path:line" in m for m in w), w)
 
+    def test_editorial_rule_only_on_rule_theses(self):
+        th = theses_doc()
+        th["statements"][0]["theses"][0]["text_en"] = "RULE: cite s-a for this."
+        v2 = {"fmt": "asrp.memory/vnext-support-2", "theses": th}
+        rule = row(thesis="e.one#t1", support="not_applicable", note="editorial rule")
+        self.assertEqual(self.run_rows([rule], **v2), ([], []))
+        self.warn([row(thesis="e.one#t2", support="not_applicable", note="editorial rule")], "registry record", **v2)
+        self.warn([row(support="not_applicable", note="editorial rule")], "registry record")
+        self.warn([row(thesis="e.one#t1", support="not_applicable")], "registry record", **v2)
+
     def test_registry_record(self):
         self.warn([row(support="not_applicable")], "registry record")
         e, w = self.run_rows([row(support="not_applicable", note="registry record, not the text")])

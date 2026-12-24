@@ -25,6 +25,9 @@ TEXT_MAX = 1000
 THESIS_ID = re.compile(r"(.+)#t([1-9]\d*)")
 
 
+RULE_PREFIX = "RULE:"
+
+
 def load(root, entity):
     """Best-effort index of a theses file; {} when absent or unreadable."""
     p = Path(root) / DIR / f"{entity}.yaml"
@@ -36,8 +39,11 @@ def load(root, entity):
     if isinstance(data, dict) and isinstance(data.get("statements"), list):
         for s in data["statements"]:
             if isinstance(s, dict) and isinstance(s.get("statement"), str) and isinstance(s.get("theses"), list):
+                ts = [t for t in s["theses"] if isinstance(t, dict) and isinstance(t.get("id"), str)]
                 out[s["statement"]] = {"revision": s.get("revision"),
-                                       "ids": {t.get("id") for t in s["theses"] if isinstance(t, dict) and isinstance(t.get("id"), str)}}
+                                       "ids": {t["id"] for t in ts},
+                                       # editorial-rule theses ("RULE: cite X for Y"): a pointer to which source to cite
+                                       "rules": {t["id"] for t in ts if str(t.get("text_en", "")).startswith(RULE_PREFIX)}}
     return out
 
 
