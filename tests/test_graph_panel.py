@@ -23,10 +23,10 @@ class GraphPanelTests(unittest.TestCase):
 
     def test_weak_links_are_not_called_hypotheses(self):
         """ADR-0019 D4: a hypothesis is an entry of the registry, a weak link is a suggested link."""
-        names = ["README.md", "README.ru.md", "CITATION.cff", "llms.txt", "docs/graph/README.md", "docs/graph/README.ru.md", "docs/graph/memory-map.html"]
+        names = ["README.md", "README.ru.md", "CITATION.cff", "llms.txt", "docs/graph/README.md", "docs/graph/README.ru.md", "docs/graph/memory-map.html", "graph/README.md"]
         figures = [p for kind in ("link-map", "memory-overview", "howbuilt", "hero-banner") for p in (ROOT / "docs/assets/visuals").glob(kind + "*.svg")]
         self.assertTrue(figures)
-        weak = re.compile(r"\d+ (hypothes|гипотез)|links (and|\+) hypothes|weak links?\W+(are )?hypothes|слабые связи\W+гипотез|[Hh]ypotheses \(weak|гипотез[^.]{0,3}: \d", re.I)
+        weak = re.compile(r"\d+ (hypothes|гипотез)|links(,| and| \+)\s+hypothes|weak links?\W+(are )?hypothes|слабые связи\W+гипотез|[Hh]ypotheses \(weak|гипотез[^.]{0,3}: \d", re.I)
         for path in [ROOT / n for n in names] + figures:
             text = re.sub(r"<[^>]*>", " ", re.sub(r'id="graph-data">.*?</script>', "", path.read_text(), flags=re.S))
             self.assertIsNone(weak.search(text), path.name)
