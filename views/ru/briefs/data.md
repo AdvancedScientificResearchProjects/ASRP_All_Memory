@@ -15,7 +15,7 @@
 
 ## Схема
 
-[rules/schema.md](../../../rules/schema.md) — нейроны, факты (статус proven / stated / open / refuted; external ok / caveat / no), связи, видимость.
+[rules/schema.md](../../../rules/schema.md) — нейроны, факты (статус documented, в данных `proven` / stated / open / refuted; external ok / caveat / no), связи, видимость.
 
 ## Лицензия
 

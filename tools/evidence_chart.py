@@ -10,7 +10,7 @@ Panel A, axis 2 (evidence level E0-E4): findings of each knowledge corner, read 
 latest `<corner>.k-evidence*` fact in memory.json (the corner's own count, restated in memory,
 status `stated`). Levels a corner does not list are printed "not listed", never 0.
 Panel B, axis 1 (record status): the public memory facts by status, per direction tag.
-`proven` is shown as "documented". Status != evidence level (rules/knowledge-standard.md section 5).
+`proven` is never shown, only "documented". Status != evidence level (rules/knowledge-standard.md section 5).
 
 Colour: theme tokens only (tools/theme/asrp-dark.json via svg_engine.C); the card is always dark (no light variant).
 Every segment carries a pattern or solid fill whose marks reach >= 3:1 on the card, an in-bar glyph when it fits and
@@ -299,7 +299,7 @@ def render(mem: dict, lang: str = "en", mobile: bool = False) -> str:
     y += 10
     lx = M
     for s in STATUSES:
-        item = f"{GLYPH[s]} {t['st'][s]}" + (" (proven)" if s == "proven" else "")
+        item = f"{GLYPH[s]} {t['st'][s]}"
         iw = 20 + tw(item, S) + 18
         if lx + iw > W - M:
             lx = M; y += 22

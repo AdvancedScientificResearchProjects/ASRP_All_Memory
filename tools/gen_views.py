@@ -16,16 +16,18 @@ briefs/<role> — external-safe facts only (external ok|caveat) grouped by direc
 """
 from __future__ import annotations
 
+import functools
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
 import yaml
 
 if __package__:
-    from . import check_quotations as quotations, evidence_map
+    from . import check_quotations as quotations, evidence_map, fact_support
 else:
     import check_quotations as quotations
     import evidence_map
+    import fact_support
 
 ROOT = Path(__file__).resolve().parent.parent
 V = ROOT / "views"
@@ -98,6 +100,21 @@ def index_text(x, ru=False):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
     return (x.get("say_ru") if ru else None) or claim
+
+
+@functools.lru_cache(maxsize=None)
+def _supports(root):
+    return fact_support.load(root)
+
+
+def status_words(x, ru=False):
+    """Status as a reader sees it; a documented fact also says whether its source was read and carries it."""
+    lang = "ru" if ru else "en"
+    word = fact_support.label(x.get("status"), lang)
+    if x.get("status") != "proven":
+        return word
+    support = fact_support.words(_supports(ROOT).get(x["id"], fact_support.NOT_CHECKED), lang)
+    return f"{word}; {'источник' if ru else 'source'}: {support}"
 
 
 def timeline_attribution(x, ru=False):
@@ -304,7 +321,7 @@ def render(*, check_export=False):
                 # Put the verdict before a long title or URL so that short snippets retain it.
                 lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {timeline_attribution(x, ru)}{link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
             else:
-                lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {index_card(x, out, ru)}{vis(x)}")
+                lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({status_words(x, ru)})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -513,8 +530,8 @@ def extra_views(ents, facts):
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
                  f"\n## [{title}](../evidence-map.md)\n", *summary,
                  "\n## " + T("All directions", "Все направления"),
-                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.",
-                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (факт описывает измерение или набор данных с числами; определено по формулировке, может ошибаться) -> повторено (независимо воспроизведено). До «измерено» и «повторено» доходят только proven-факты с приоритетом проверенного внешнего повтора. При оценке по тексту исключаются отрицания. Ступени выводятся по правилу; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
+                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only documented facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.",
+                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (факт описывает измерение или набор данных с числами; определено по формулировке, может ошибаться) -> повторено (независимо воспроизведено). До «измерено» и «повторено» доходят только задокументированные факты с приоритетом проверенного внешнего повтора. При оценке по тексту исключаются отрицания. Ступени выводятся по правилу; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
                  f"\n| {T('direction', 'направление')} | " + " | ".join(T(*STATUS_LAB[k]) for k in STATUS_LAB) + " |", "|---|" + "---|" * len(STATUS_LAB)]
         for g in sorted(groups):
             lines.append(f"| {g} | " + " | ".join(str(len(groups[g].get(k, []))) for k in STATUS_LAB) + " |")
@@ -630,7 +647,7 @@ def extra_views(ents, facts):
                  f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [{RAW}/memory.json]({RAW}/memory.json) ({T('in repo', 'в репозитории')}: [docs/data/memory.json]({up}docs/data/memory.json))",
                  f"- `memory.jsonld` — {T('JSON-LD graph', 'граф JSON-LD')}: [{RAW}/memory.jsonld]({RAW}/memory.jsonld) ({T('in repo', 'в репозитории')}: [docs/data/memory.jsonld]({up}docs/data/memory.jsonld))",
                  f"- `llms.txt` — {T('map for AI agents', 'карта для ИИ-агентов')}: [llms.txt]({up}llms.txt)",
-                 f"\n## {T('Schema', 'Схема')}\n", f"[rules/schema.md]({up}rules/schema.md) — {T('neurons, facts (status proven / stated / open / refuted; external ok / caveat / no), links, visibility', 'нейроны, факты (статус proven / stated / open / refuted; external ok / caveat / no), связи, видимость')}.",
+                 f"\n## {T('Schema', 'Схема')}\n", f"[rules/schema.md]({up}rules/schema.md) — {T('neurons, facts (status documented, stored as `proven` / stated / open / refuted; external ok / caveat / no), links, visibility', 'нейроны, факты (статус documented, в данных `proven` / stated / open / refuted; external ok / caveat / no), связи, видимость')}.",
                  f"\n## {T('Licence', 'Лицензия')}\n",
                  f"- [LICENSE]({up}LICENSE) — {T('CC BY 4.0: original text, tables, diagrams, metadata and documentation, unless stated otherwise', 'CC BY 4.0: оригинальные тексты, таблицы, схемы, метаданные и документация, если не указано иное')}.",
                  f"- [LICENSE-CODE]({up}LICENSE-CODE) — {T('MIT: source code in tools/ and the graph viewer', 'MIT: исходный код в tools/ и просмотрщик графа')}.",

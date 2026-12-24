@@ -80,7 +80,8 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 | `rules/schema.md` | the format of everything above |
 
 ## Truth rules (non-negotiable)
-- Fact `status`: **proven** (shown outside as *documented*: a document says so, not that it is true) · **stated** (someone says so) · **open** · **refuted**.
+- Fact `status`: **documented** (stored as `proven`: a document says so, not that it is true) · **stated** (someone says so) · **open** · **refuted**.
+  Never write "proven" / "доказано" about a documented fact. *Source support* on a card says whether the cited sources carry the claim; "not checked" is part of the answer.
   Say "stated"/"not documented" when that is the status. Weak links are never evidence.
 - Patents: **application ≠ granted**; applicants are **individuals**, not an ASRP entity; never "company patent".
   ASRP.science is ASRP's **own imprint**: the journal states it is peer-reviewed; no review records are documented. No clinical validation exists.
