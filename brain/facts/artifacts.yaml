@@ -2,11 +2,11 @@ entity: artifacts
 visibility: public
 facts:
 - id: artifacts.hub-lessons
-  claim: 'Six lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
-    making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or ''Magical Animal of
-    Power''" (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03
-    hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras
-    article. The 2020 fragments name the author as Lord Denis Banchenko.'
+  claim: '6 lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of making
+    and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or ''Magical Animal of Power''"
+    (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03 hub date;
+    the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras article.
+    The 2020 fragments name the author as Lord Denis Banchenko.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13
   also:

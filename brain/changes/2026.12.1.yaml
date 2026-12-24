@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: 28c414cc46d46318f0a216a1cc5d2eba2ab78f0b
+to: a9fcc64cfa35b3d6908abda4418afeedd4683e16
 scope: full
 counted:
   source_changed: 237
@@ -215,8 +215,8 @@ entries:
   new_en: Six lecture fragments of the 2020 dreaming course are published on the school site.
   new_ru: На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:13
-  reason_en: "Only one of the six texts states a first publication on Medium."
-  reason_ru: "О первой публикации на Medium говорит только один из шести текстов."
+  reason_en: Only one of the six texts states a first publication on Medium.
+  reason_ru: О первой публикации на Medium говорит только один из шести текстов.
 - id: artifacts.assembly-point-fixed-by-artifacts
   class: weakened
   by: editor
@@ -257,18 +257,20 @@ entries:
   reason_ru: О затравочных кристаллах лекция не говорит; выращивание из купленных кристаллов теперь приведено как утверждение
     самого автора.
 - id: artifacts.hub-lessons
-  class: clarified
+  class: value_fixed
   by: editor
   external: caveat
   status:
   - proven
   - proven
-  key: 9b6a16f7742e51859cb52b1b100a26d3e0a1b2045e5717f34a8a0e281ca48709
-  new_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
-  new_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
+  key: d178a49a056abcde9fc35b70a47eebadcdec13aa901a0a69b355b38a479771d1
+  old_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
+  old_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
+  new_en: The Artifacts course has six published lessons on the school site, from 2020 to 2025.
+  new_ru: У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год.
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13
-  reason_en: Line counts of one lesson are recounted.
-  reason_ru: Пересчитаны строки одного урока.
+  reason_en: "Six lessons carry the course id, not four; line counts of one lesson are recounted."
+  reason_ru: "Идентификатор курса стоит у шести уроков, а не у четырёх; пересчитаны строки одного урока."
 - id: artifacts.magic-ahead-of-science
   class: weakened
   by: editor
@@ -361,7 +363,7 @@ entries:
   status:
   - stated
   - stated
-  key: 5d60210125d3647d5e2072e23e7a7d75417881d2fe228d85a9e25a98659a6b06
+  key: 0499d3fe89e4c23bef448aa56247a82a5995b79f722711fd05bd9344262cc00d
   new_en: 'Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence
     tables are not verified.'
   new_ru: 'Не для внешнего использования (статус: заявлено): Карта экосистемы — автопортрет; более 100 строк её таблиц доказательств
@@ -981,7 +983,7 @@ entries:
     2022.
   new_ru: Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён
     к 2022 году.
-  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1
   reason_en: The publisher and Crossref give different years; the conflict is open and is now named.
   reason_ru: Издатель и Crossref указывают разные годы; расхождение открыто и теперь названо.
 - id: banchenko-dream-research.k-content-change
@@ -1963,7 +1965,7 @@ entries:
   status:
   - open
   - open
-  key: 0cf205d1720ad606558a7d97a6fa80ee9c59b071b820c59b589fe640cc703dc8
+  key: b1b0b98927a6fa0386be6ddc42a36d432d0e5393eb707058f13405035acf28bf
   old_en: Clotting time, the biochemical panel and randomized blinding are not done.
   old_ru: Нет данных / фиксированный порядок A/B/C / планы
   new_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them,
@@ -1971,8 +1973,8 @@ entries:
   new_ru: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет,
     порядок A/B/C зафиксирован.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
-  reason_en: Data are missing for the listed items, not for the whole study, which has photographs.
-  reason_ru: 'Данных нет по перечисленным пунктам, а не по всему исследованию: фотографии в нём есть.'
+  reason_en: "Data are missing for the listed items, not for the whole study, which has photographs."
+  reason_ru: "Данных нет по перечисленным пунктам, а не по всему исследованию: фотографии в нём есть."
 - id: hyperbolic-daat-crystal.osf-m9h6g
   class: refuted
   by: script
@@ -2495,8 +2497,9 @@ entries:
   status:
   - stated
   - stated
-  key: a8565e440cafc90ba2cf7fc943e17cb69c538a2ae5a90d9d3f86d10e76d2d98c
-  new_en: ASRP has a LinkedIn company page with about 50+ followers.
+  key: 2fed176c538ea9dbed6c8efdfb2651d293e0604606fe5f3ff4e1b2a28223d4d0
+  old_en: ASRP has a LinkedIn company page with about 50+ followers.
+  new_en: ASRP has a LinkedIn company page with 50+ followers.
   new_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:156
   reason_en: "The public source gives only \"50+ followers\"."
@@ -2896,8 +2899,8 @@ entries:
   new_ru: Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились
     четверым из восьми, всего семь снов против одного раньше.
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
-  reason_en: "The paper says the member had the experience, not that the group was told about it."
-  reason_ru: "Статья говорит, что у участника было такое переживание, а не что он рассказал о нём группе."
+  reason_en: The paper says the member had the experience, not that the group was told about it.
+  reason_ru: Статья говорит, что у участника было такое переживание, а не что он рассказал о нём группе.
 - id: pub-forecasting-banchenko-technology.cites-own-media-and-school
   class: value_fixed
   by: editor
@@ -2929,8 +2932,8 @@ entries:
   new_ru: Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень
     малым суммарным эффектом (g = 0,09).
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3
-  reason_en: "The reference numbers in the text match the list; no shift was found."
-  reason_ru: "Номера ссылок в тексте совпадают со списком; сдвига нет."
+  reason_en: The reference numbers in the text match the list; no shift was found.
+  reason_ru: Номера ссылок в тексте совпадают со списком; сдвига нет.
 - id: pub-gms-gfs-whitepaper.doi
   class: clarified
   by: editor
@@ -3583,9 +3586,11 @@ entries:
   status:
   - proven
   - proven
-  key: 1b0f578f2e0e7a83d6a9f6c5efab2e37ea66ff3f34966d7d0c535c78c4cfdd43
-  new_en: 'Not for outside use (status: documented): '
-  new_ru: 'Не для внешнего использования (статус: задокументировано): '
+  key: 3e3f530412d81638ea879954f2c0e37875b4725e81dfb8f69734e36f04e3dd02
+  new_en: 'Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies
+    found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.'
+  new_ru: 'Не для внешнего использования (статус: задокументировано): Систематический обзор 2010 года (66 клинических исследований
+    биополевых методик) нашёл данные от сильных до неоднозначных в зависимости от исхода и призвал к новым качественным исследованиям.'
   source: https://doi.org/10.1007/s12529-009-9062-4
 - id: ref-jorgensen-tyers-2004-growth-division.asrp-use
   class: clarified
@@ -4172,12 +4177,12 @@ entries:
   status:
   - stated
   - stated
-  key: 4c5ee81f55a6351f09e59496cfe9ca796b2a43d92ed84e54e70b470b061fb296
+  key: 680f305d21ecc5e48e1c491abffe0d6bfcd5ad9efce2112d8de6ad1cdd44afc8
   new_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
   new_ru: Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
   source: https://doi.org/10.1142/S2424942425500045
-  reason_en: The T+/T0/T- notation is ASRP's own and is not from the external paper.
-  reason_ru: Обозначения T+/T0/T- принадлежат ASRP, а не внешней статье.
+  reason_en: "The T+/T0/T- notation is ASRP's own; the abstract of the external paper does not use it."
+  reason_ru: "Обозначения T+/T0/T- принадлежат ASRP; в аннотации внешней статьи их нет."
 - id: tiktok-asrp-tech.main-reach
   class: weakened
   by: editor
@@ -4435,11 +4440,11 @@ entries:
   status:
   - stated
   - stated
-  key: 2733ec199be9cc2cbc0c59ef580e1e3f21565f9650f6991037679045b11a24b0
-  new_en: 'Not for outside use (status: stated): ASRP''s plan is to produce most social posts automatically from a few primary
-    materials; the public map shows a target, not a running system.'
-  new_ru: 'Не для внешнего использования (статус: заявлено): По плану ASRP большинство соцпостов должно автоматически производиться
-    из нескольких первичных материалов; открытая карта показывает цель, а не работающую систему.'
+  key: c3f34172ae8365f5ae0f48878e5aec2ecbab0dde2b6f7cba7e7b65a3d02bccba
+  new_en: 'Not for outside use (status: stated): ASRP''s plan is to turn each source asset into about 11 social posts automatically;
+    the public map shows a target, not a running system.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): По плану ASRP каждый исходный материал автоматически превращается
+    примерно в 11 публикаций; открытая карта показывает цель, а не работающую систему.'
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51
 - id: youtube-asrptech.main-reach
   class: weakened

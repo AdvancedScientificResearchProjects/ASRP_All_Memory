@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: artifacts
 statements:
 - statement: artifacts.hub-lessons
-  revision: 97a8e5125f77f1df553f8f7e029c378473168b6d07c3377d68aa75a915b4f63a
+  revision: b7c662920c6a445e5ec05e7f676a516ac3a1e4da134d40751fb3130dc67dd6ac
   theses:
   - id: artifacts.hub-lessons#t1
     text_en: Six lessons on the school hub carry the Artifacts course id c5273db3-...

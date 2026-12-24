@@ -77,7 +77,7 @@ sources:
   s-69e9d99bb84786c6905cbfb13cbf0bd034049e4e7d36646f62b510c761d4e8c8: ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:4
 statements:
 - id: artifacts.hub-lessons
-  revision: 97a8e5125f77f1df553f8f7e029c378473168b6d07c3377d68aa75a915b4f63a
+  revision: b7c662920c6a445e5ec05e7f676a516ac3a1e4da134d40751fb3130dc67dd6ac
   order:
   - id
   - claim
@@ -94,8 +94,8 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'Six lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies
-      of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or ''Magical Animal
+    claim: '6 lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
+      making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or ''Magical Animal
       of Power''" (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03
       hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras
       article. The 2020 fragments name the author as Lord Denis Banchenko.'
@@ -1282,4 +1282,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 847e6438f97838d072003c69be5bddfcbacf7cedc715a7cb42fc86627fd71146
+checksum: 0e6f6f482476977d116e5d849899ba0f6175d7787cb95247285dffbcfc0b9cf3
