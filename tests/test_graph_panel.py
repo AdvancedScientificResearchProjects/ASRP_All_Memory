@@ -21,6 +21,16 @@ class GraphPanelTests(unittest.TestCase):
                 self.assertTrue((ROOT / "docs/facts" / (node["id"] + ".md")).is_file())
                 self.assertTrue((ROOT / "brain/facts" / (node["id"] + ".yaml")).is_file())
 
+    def test_weak_links_are_not_called_hypotheses(self):
+        """ADR-0019 D4: a hypothesis is an entry of the registry, a weak link is a suggested link."""
+        names = ["README.md", "README.ru.md", "CITATION.cff", "llms.txt", "docs/graph/README.md", "docs/graph/README.ru.md", "docs/graph/memory-map.html"]
+        figures = [p for kind in ("link-map", "memory-overview", "howbuilt", "hero-banner") for p in (ROOT / "docs/assets/visuals").glob(kind + "*.svg")]
+        self.assertTrue(figures)
+        weak = re.compile(r"\d+ (hypothes|гипотез)|links (and|\+) hypothes|weak links?\W+(are )?hypothes|слабые связи\W+гипотез|[Hh]ypotheses \(weak|гипотез[^.]{0,3}: \d", re.I)
+        for path in [ROOT / n for n in names] + figures:
+            text = re.sub(r"<[^>]*>", " ", re.sub(r'id="graph-data">.*?</script>', "", path.read_text(), flags=re.S))
+            self.assertIsNone(weak.search(text), path.name)
+
     @unittest.skipUnless(shutil.which("node"), "Node required to render the JavaScript panel")
     def test_links_in_both_languages(self):
         source = VIEWER.read_text()

@@ -48,7 +48,7 @@ FS, LH = 14, 18  # desktop label size and line step
 T = {
     "en": {
         "kicker": "ASRP MEMORY MAP · LINK MAP",
-        "title": lambda n, s, w: f"{n} neurons on the map · {s} curated links · {w} hypotheses",
+        "title": lambda n, s, w: f"{n} neurons on the map · {s} curated links · {w} suggested links",
         "sub": ("Each panel is one corner of the memory. Inside a panel every link is drawn; links between panels run "
                 "as bundles through the channel between the two rows. Node area grows with public facts; position is layout only, distance means "
                 "nothing. The best-linked neurons are labelled: name · public facts."),

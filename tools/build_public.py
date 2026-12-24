@@ -1045,7 +1045,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
             f"Карта связей: нейронов {len(D['lm_nodes'])}, курируемых связей {sum(1 for w in D['lm_edge_weak'] if not w)}, предполагаемых связей {sum(D['lm_edge_weak'])}, на {D['as_of']}"), D), "",
             T(f"**What is drawn** (the same in the map and the viewer): the {len(D['lm_nodes'])} neurons that have at least one public fact, "
               f"plus the patent applications; the {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} "
-              f"hypotheses whose two ends are drawn. The other links touch neurons without public facts.",
+              f"suggested links whose two ends are drawn. The other links touch neurons without public facts.",
               f"**Что нарисовано** (одинаково на карте и в просмотрщике): {len(D['lm_nodes'])} нейронов, у которых есть хотя бы один "
               f"публичный факт, и патентные заявки; {sum(1 for w in D['lm_edge_weak'] if not w)} курируемых связей и {sum(D['lm_edge_weak'])} "
               f"предполагаемых связей, оба конца которых нарисованы. Остальные связи касаются нейронов без публичных фактов."), "",

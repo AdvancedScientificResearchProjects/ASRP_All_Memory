@@ -60,7 +60,7 @@ T = {
         "lm_scope": lambda e, s, S, z: (f"Only neurons with at least one public fact are drawn; {z} neurons have none "
                                         f"(for example the patent applications) and are left out. So {s} of the {S} "
                                         f"curated links in memory-overview are drawn here ({e} links in all with "
-                                        f"hypotheses). Each link is counted once, at the kind it starts from."),
+                                        f"suggested ones). Each link is counted once, at the kind it starts from."),
         "lm_more": lambda n: f"{n} more neurons are drawn without a label; every neuron is named in the figure description.",
         "lm_s_m": "The phone version lists the link map by kind of neuron. Full graph: docs/graph/.",
         "lm_row": lambda n, N, s, S, w: f"{n} of {N} neurons drawn · curated links: {s} drawn of {S} · suggested links: {w}",
