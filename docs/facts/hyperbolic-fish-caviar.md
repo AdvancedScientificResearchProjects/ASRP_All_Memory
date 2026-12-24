@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-fish-caviar.md)
 Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43
 - **Say (EN):** Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.
 - **Говорить (RU):** Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась ли она.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
@@ -25,7 +25,7 @@ Only a plan is documented: a pre-registration was planned for 2026-04-22 and the
 The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned for 2026-04-22; its status is not recorded here'.
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43
 - **Say (EN):** The fish-egg study is mentioned only as a planned registration whose status is not recorded.
 - **Говорить (RU):** Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
 - **Replaces:** `hyperbolic-fish-caviar.hub-readme-declared@2026-11-19`

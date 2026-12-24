@@ -15,7 +15,7 @@ Gorelik on astrology: "artificially reviving it is not worth it", although he ex
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L40-L55
 - **Say (EN):** Gorelik told ASRP.media that astrology should not be revived, while rhythm research may give better-grounded forecasting.
 - **Говорить (RU):** Горелик сказал ASRP.media, что возрождать астрологию не стоит, хотя изучение ритмов может дать более обоснованные методы прогноза.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): Do not reuse the Poincaré passage as math
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L65-L72
 - **Say (EN):** Not for outside use (status: stated): Do not reuse the Poincaré passage as mathematics: it mixes the Poincaré conjecture with the recurrence theorem.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Отрывок о Пуанкаре нельзя использовать как математику: в нём смешаны гипотеза Пуанкаре и теорема о возвращении.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ Not for outside use (status: stated): Disease-risk prediction wording in this in
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L102-L103
 - **Say (EN):** Not for outside use (status: stated): Disease-risk prediction wording in this interview is the interviewee's own claim about his work; not for campaign use.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Слова о предсказании рисков болезней — утверждение собеседника о своей работе; для кампаний не использовать.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Gorelik contrasts this with what he treats as established: external rhythmic inf
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L25-L52
 - **Say (EN):** Gorelik separates established circadian findings from his own unconfirmed hypotheses in the interview.
 - **Говорить (RU):** В интервью Горелик отделяет установленные данные о циркадных ритмах от собственных неподтверждённых гипотез.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -79,7 +79,7 @@ Asked about the shared dream in the Dorokhov interview, Gorelik answers: "A vote
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L23-L24
 - **Say (EN):** ASRP.media printed an outside scientist's caution on shared dreams: an academic vote is not proof, and the hypothesis must first be stated and tested (Gorelik, 2023). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** ASRP.media напечатало осторожное мнение стороннего учёного о совместных снах: голосование учёного совета — не доказательство, гипотезу нужно сначала сформулировать и проверить (Горелик, 2023). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -92,7 +92,7 @@ Asked about the shared dream in the Dorokhov interview, Gorelik answers: "A vote
 Long interview (6 questions) with Samuil Gorelik on sleep physiology, biorhythms, mathematics in science, ageing and prenosology ("donozology"), publication_date 2023-05-25, topic "Health and Sleep"; byline: an ASRP.media author, translation and editing Mykhailo Kapustin. The interviewer credits him with more than 600 scientific publications.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-05-25 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L105-L109
 - **Say (EN):** In May 2023 ASRP.media published an interview with Samuil Gorelik on sleep physiology and mathematical models.
 - **Говорить (RU):** В мае 2023 года ASRP.media опубликовало интервью с Самуилом Гореликом о физиологии сна и математических моделях.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

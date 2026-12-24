@@ -15,7 +15,7 @@ The organisers say the hackathon ran five days instead of the usual 24-48 hours,
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md#L7-L23
 - **Say (EN):** ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention ASRP's own project or result.
 - **Говорить (RU):** Технический директор ASRP взял интервью у организаторов пятидневного хакатона в Берлине в 2025 году; в интервью не упоминается ни проект ASRP, ни его результат.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -28,7 +28,7 @@ The organisers say the hackathon ran five days instead of the usual 24-48 hours,
 Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon in Berlin, published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo); both organisers answer the same three questions about the hackathon.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-10-07 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L3
 - **Say (EN):** ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
 - **Говорить (RU):** Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

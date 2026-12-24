@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/banchenko-dream-research.m
 The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L34
 - **Say (EN):** The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
 - **Говорить (RU):** Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
@@ -116,7 +116,7 @@ Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisa
 Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining 11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated denominator.
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator.
 - **Говорить (RU):** Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель.
 - **Replaces:** `banchenko-dream-research.s-drm-2@2026-11-19`

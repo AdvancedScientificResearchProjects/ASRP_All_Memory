@@ -15,7 +15,7 @@ By the portfolio description, the platform builds an agent configuration from a 
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L83
 - **Say (EN):** By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
 - **Говорить (RU):** По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in p
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L28
 - **Say (EN):** ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last checked on 20 August 2026.
 - **Говорить (RU):** Портфолио ASRP ведёт кейс платформы ИИ-агентов с 2025 года и отмечает его как работающий в продакшне; этот статус последний раз проверяли 20 августа 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ ASRP states that it worked on the multi-tenant backend, the operator dashboard a
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L95-L97
 - **Say (EN):** ASRP says it worked on a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment.
 - **Говорить (RU):** ASRP сообщает, что работала над мультитенантной платформой ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ The cloud-telephony case gives no adoption, latency or utilization figures, beca
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L243
 - **Say (EN):** The telephony case claims engineering scope only: no production-scale figures, and nothing about the system after July 2026.
 - **Говорить (RU):** Кейс по телефонии заявляет только объём работ: без показателей продакшн-масштаба и без утверждений о системе после июля 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -79,7 +79,7 @@ The portfolio gives November 2025 to July 2026 as the period of the cloud-teleph
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L22
 - **Say (EN):** The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status, on 11 July 2026, is pilot.
 - **Говорить (RU):** Портфолио указывает для кейса облачной телефонии период с ноября 2025 по июль 2026 года; последний записанный статус, на 11 июля 2026 года, — пилот.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -95,7 +95,7 @@ In the telephony case the first call queue, with a conference bridge and a key p
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L179
 - **Say (EN):** In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered one.
 - **Говорить (RU):** В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили; позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -111,7 +111,7 @@ ASRP states that it delivered three subsystems for a client's cloud-telephony pl
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L41
 - **Say (EN):** ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI. The case is marked as a pilot.
 - **Говорить (RU):** ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. Кейс помечен как пилот.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -127,7 +127,7 @@ The telephony delivery included a self-testing framework for the voice agent, ba
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L236
 - **Say (EN):** The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case reports no quality figures from production traffic.
 - **Говорить (RU):** В поставку по телефонии вошёл фреймворк самотестирования голосового агента на сценарных сессиях. Показателей качества на промышленном трафике кейс не приводит.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -143,7 +143,7 @@ The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are AS
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/README.md#L7
 - **Say (EN):** The public engineering portfolio of ASRP holds two anonymized cases, told by ASRP itself.
 - **Говорить (RU):** В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

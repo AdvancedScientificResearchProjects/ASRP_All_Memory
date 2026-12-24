@@ -15,7 +15,7 @@ The channel posts: the last entry at the check was dated 2026-09-24. The channel
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L180
 - **Say (EN):** The channel posts: the last entry at the check was dated 2026-09-24. The channel's own title is Enigma.
 - **Говорить (RU):** Канал публикует: последняя запись при проверке датирована 2026-09-24. Собственное название канала — Enigma.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

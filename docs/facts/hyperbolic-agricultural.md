@@ -52,7 +52,7 @@ Pilot reports are proxies, not an RCT: the 03.07 report is a 'Preliminary signal
 The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-agricultural.md#L34
 - **Say (EN):** The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.
 - **Говорить (RU):** Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков, они предварительные; у одного опыта по всхожести результата пока нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

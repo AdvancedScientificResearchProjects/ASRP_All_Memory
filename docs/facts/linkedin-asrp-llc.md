@@ -15,7 +15,7 @@ LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L156
 - **Say (EN):** ASRP has a LinkedIn company page with about 50+ followers.
 - **Говорить (RU):** У ASRP есть страница компании в LinkedIn (50+ подписчиков).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -28,7 +28,7 @@ LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second
 Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded.
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L182
 - **Say (EN):** Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded.
 - **Говорить (RU):** Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде не записаны.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

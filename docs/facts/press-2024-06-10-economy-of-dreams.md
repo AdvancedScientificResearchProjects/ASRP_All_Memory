@@ -15,7 +15,7 @@ Not for outside use (status: stated): Risky: the 2024 interview says a share-pri
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
 - **Say (EN):** Not for outside use (status: stated): Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP's article, and that the group confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: в интервью 2024 года сказано, что за статьёй ASRP последовал рост акций и фьючерсов на какао и что группа подтвердила гипотезу о влиянии какао на индукцию осознанных снов; данных не приведено. Не повторять.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.cocoa-shares-claim@2026-11-21`
@@ -32,7 +32,7 @@ Not for outside use (status: stated): Dual-use and "combat parapsychology" frami
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L111
 - **Say (EN):** Not for outside use (status: stated): Dual-use and "combat parapsychology" framing contradicts the outside researcher's own 2023 answer and should stay out of campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рамка «двойного назначения» и «боевой парапсихологии» противоречит ответу самого стороннего исследователя (2023) и в кампании не идёт.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -48,7 +48,7 @@ Banchenko says the group tried to publish the market concept "in four countries:
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L11-L25
 - **Say (EN):** The author says they tried to publish their concept in four countries.
 - **Говорить (RU):** По словам автора, они пытались опубликовать свою концепцию в четырёх странах.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -64,7 +64,7 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L115
 - **Say (EN):** Not for outside use (status: stated): Contact with a University of Padova group is stated by one side only; not a partnership.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Контакт с группой Университета Падуи заявлен одной стороной; это не партнёрство.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -80,7 +80,7 @@ Not for outside use (status: stated): Prediction-accuracy and drug-free treatmen
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
 - **Say (EN):** Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -96,7 +96,7 @@ Not for outside use (status: stated): In a 2024 interview Banchenko said AI iden
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113
 - **Say (EN):** Not for outside use (status: stated): In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the interviewee's statement; the press text describes no control group.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью 2024 года Банченко заявил, что ИИ выявил общие элементы в снах группы из семи человек. Это слова собеседника; контрольная группа в тексте прессы не описана.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.seven-person-sync@2024-06-10`
@@ -113,7 +113,7 @@ Not for outside use (status: stated): Stress-and-dreams result is announced in t
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
 - **Say (EN):** Not for outside use (status: stated): Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Результат о стрессе и снах в интервью лишь анонсирован; при необходимости ссылаться на опубликованную работу.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -129,7 +129,7 @@ The interview cites an essay by sleep scientists from MIT, Harvard and McGill on
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
 - **Say (EN):** The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test.
 - **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10`
@@ -143,7 +143,7 @@ The interview cites an essay by sleep scientists from MIT, Harvard and McGill on
 Interview with Denis Banchenko, "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10; archive status live on 2026-07-10 ("Earlier memory incorrectly marked this dead - corrected"). The journalist's lead calls him a "Kazakhstan-Russian scientist-enthusiast" studying lucid dreaming "for over 25 years".
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L11
 - **Say (EN):** AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026.
 - **Говорить (RU):** В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была доступна в июле 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

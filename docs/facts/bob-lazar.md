@@ -15,7 +15,7 @@ The series dates Lazar's public appearance to an interview with journalist Georg
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3
 - **Say (EN):** Lazar went public in a 1989 Las Vegas TV interview.
 - **Говорить (RU):** Лазар выступил публично в 1989 году в телеинтервью в Лас-Вегасе.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): The author says element 115 supports Lazar
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
 - **Say (EN):** Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор считает элемент 115 подтверждением Лазара; это его аргумент.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ The author says Lazar changed the view that Area 51 had nothing to do with extra
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L85
 - **Say (EN):** The author calls Lazar the turning point in the topic.
 - **Говорить (RU):** Автор называет Лазара переломным моментом темы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L11
 - **Say (EN):** Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шестая и седьмая части пересказывают заявления Лазара.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

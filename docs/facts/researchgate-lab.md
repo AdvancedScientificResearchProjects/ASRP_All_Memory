@@ -12,7 +12,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 Activity not established: the lab page refuses automated requests (403), so its content was not checked.
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L181
 - **State of the source** https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko: not checked automatically
 - **Say (EN):** Activity not established: the lab page refuses automated requests (403), so its content was not checked.
 - **Говорить (RU):** Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено.
@@ -29,7 +29,7 @@ ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsov
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
 - **Say (EN):** ASRP has a ResearchGate lab profile.
 - **Говорить (RU):** У ASRP есть профиль лаборатории на ResearchGate.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

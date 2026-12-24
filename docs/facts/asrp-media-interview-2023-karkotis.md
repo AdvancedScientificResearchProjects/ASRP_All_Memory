@@ -12,7 +12,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 The interviewer introduces the organisation as "Advanced Scientific Research Projects & Association of Sleep Research Projects ... a scientific research group in the field of sleep" — the double expansion of the abbreviation ASRP used in 2023.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-03-27 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L31
 - **Say (EN):** In 2023 ASRP also styled itself "Advanced Scientific Research Projects & Association of Sleep Research Projects".
 - **Говорить (RU):** В 2023 году ASRP также называло себя «Advanced Scientific Research Projects & Association of Sleep Research Projects».
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -28,7 +28,7 @@ Karkotis says a Ngöbe person who had a nightmare does not work the next day, an
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L36-L37
 - **Say (EN):** Karkotis: among the Ngöbe a bad dream changes the next day's work, for example a woman will not weave her bag (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Каркотис: у нгобе дурной сон меняет следующий день — например, женщина не будет плести сумку (его полевой рассказ). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -44,7 +44,7 @@ Karkotis says the Ngöbe morning greeting "Mo boko ninio?" translates as "What d
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L35
 - **Say (EN):** Anthropologist Alexis Karkotis told ASRP.media that the Ngöbe greet each other in the morning with "What did you dream last night?". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Антрополог Алексис Каркотис рассказал ASRP.media, что нгобе по утрам здороваются вопросом «Что тебе снилось этой ночью?». Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -60,7 +60,7 @@ Figures Karkotis gives: about 350,000 Ngöbe, about 200,000 of them in the comar
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L18-L19
 - **Say (EN):** Population and area figures for the Ngöbe-Buglé comarca in this interview are the interviewee's and are not checked against a census.
 - **Говорить (RU):** Цифры населения и площади комарки — со слов собеседника, по переписи не проверены.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -76,7 +76,7 @@ Karkotis says the Ngöbe, without electricity, sleep 6-8 hours a day broken into
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L45-L46
 - **Say (EN):** Karkotis describes segmented sleep among the Ngöbe: 6-8 hours a day in several pieces (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Каркотис описывает сегментированный сон нгобе: 6–8 часов в сутки несколькими отрезками (его полевой рассказ). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -89,7 +89,7 @@ Karkotis says the Ngöbe, without electricity, sleep 6-8 hours a day broken into
 Interview (3 questions) with social anthropologist Alexis Karkotis about the place of dreams among the Ngöbe (Ngöbe-Buglé comarca, western Panama), publication_date 2023-03-27; byline: an ASRP author, translation and editing Mykhailo Kapustin. Karkotis says his doctoral work at the University of Bristol ran 2006-2012 and that he lived 18 months in the comarca.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-03-27 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L13-L16
 - **Say (EN):** In March 2023 ASRP.media published an interview with anthropologist Alexis Karkotis on dreams among the Ngöbe of Panama.
 - **Говорить (RU):** В марте 2023 года ASRP.media опубликовало интервью с антропологом Алексисом Каркотисом о сновидениях у народа нгобе (Панама).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

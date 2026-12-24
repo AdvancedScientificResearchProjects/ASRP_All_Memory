@@ -15,7 +15,7 @@ The article describes the dream-analysis stack: Elasticsearch for storage and in
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L25-L27
 - **Say (EN):** The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language model, built as TypeScript microservices.
 - **Говорить (RU):** Система сопоставления снов 2023 года публично описана как Elasticsearch + векторный поиск Pinecone + языковая модель OpenAI на микросервисах TypeScript.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): The lucid-dream market on blockchain is a 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L65-L79
 - **Say (EN):** Not for outside use (status: stated): The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ Not for outside use (status: stated): The 2023 tproger article says the model ca
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49
 - **Say (EN):** Not for outside use (status: stated): The 2023 tproger article says the model can be useful in therapy; no therapeutic test is in memory; do not repeat. The database is called "extensive"; its size is not stated.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В статье tproger 2023 года сказано, что модель может быть полезна в терапии; терапевтической проверки в памяти нет; не повторять. База снов названа «обширной», её размер не указан.
 - **Replaces:** `press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy@2026-11-21`
@@ -61,7 +61,7 @@ Not for outside use (status: stated): The 2023 tproger article says the model ca
 Article "How AI Helps to Study Lucid Dreaming", tproger.ru, 2023-06-16, signed Mikhail Kapustin, CTO, representing ASRP; archive status live on 2026-07-10. An authored guest article, not independent coverage.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L97
 - **Say (EN):** In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports.
 - **Говорить (RU):** В июне 2023 года технический директор ASRP опубликовал на tproger.ru статью об ИИ-модели для поиска и сравнения описаний снов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

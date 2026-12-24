@@ -15,7 +15,7 @@ The next day he and the friend, with an acquaintance, calculated the object's pa
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L23
 - **Say (EN):** The next day they calculated the object's parameters.
 - **Говорить (RU):** На следующий день они рассчитали параметры объекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -31,7 +31,7 @@ The author reports that on April 21-22, 1998 he and a friend saw an unusual obje
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L5
 - **Say (EN):** He reports a sighting over Taraz in April 1998 with a friend.
 - **Говорить (RU):** Он сообщает о наблюдении над Таразом в апреле 1998 года вместе с другом.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -47,7 +47,7 @@ Not for outside use (status: stated): He describes a fast bubble-shaped object t
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L11
 - **Say (EN):** Not for outside use (status: stated): He describes a fast bubble-shaped object that paused and rotated.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает быстрый пузыреобразный объект, который останавливался и вращался.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): The author relays a second-hand account th
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33
 - **Say (EN):** Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор передаёт чужой рассказ, который связывает с рассказом Лазара.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -79,7 +79,7 @@ Not for outside use (status: stated): The article repeats press claims about Sov
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L43
 - **Say (EN):** Not for outside use (status: stated): The article repeats press claims about Soviet disc aircraft.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья повторяет газетные утверждения о советских дисколётах.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

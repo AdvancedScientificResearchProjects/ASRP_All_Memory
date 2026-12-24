@@ -15,7 +15,7 @@ Planned: the channel inventory names per-project Medium publications as in scope
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L187
 - **Say (EN):** Planned: the channel inventory names per-project Medium publications as in scope and not yet represented.
 - **Говорить (RU):** В планах: перечень каналов называет публикации Medium по проектам среди намеченных и ещё не представленных.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -15,7 +15,7 @@ Historical references in the essay: Hervey de Saint-Denys's 1867 French book on 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L9-L17
 - **Say (EN):** The essay leans on van Eeden 1913, Hervey de Saint-Denys 1867, LaBerge et al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers).
 - **Говорить (RU):** Эссе опирается на ван Эдена (1913), Эрве де Сен-Дени (1867), ЛаБержа и соавт. (2018, галантамин) и Конколи и соавт. (2021, диалог со спящими).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L3-L17
 - **Say (EN):** Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Эссе 2022 года объявляло о совместном исследовании осознанных снов с институтом РАН; его завершение в пресс-архиве не задокументировано.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21
 - **Say (EN):** Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами не обещает финансовой отдачи.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): Unreferenced out-of-body verification clai
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L29
 - **Say (EN):** Not for outside use (status: stated): Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о проверенном «выходе из тела» в эссе 2022 года дано без ссылки; не повторять.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -76,7 +76,7 @@ Not for outside use (status: stated): Unreferenced out-of-body verification clai
 Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archive marks the original live on 2026-07-10, found manually); it is an authored piece in an outside outlet, not independent reporting about ASRP.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L11
 - **Say (EN):** In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru.
 - **Говорить (RU):** В январе 2022 года Денис Банченко опубликовал на digital-report.ru эссе о финансировании исследований осознанных снов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

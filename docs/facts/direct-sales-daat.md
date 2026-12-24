@@ -15,7 +15,7 @@ Not for outside use (status: stated): The owner reports DAAT crystal orders on c
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/graph/MONEY_FLOW.md#L32
 - **Say (EN):** Not for outside use (status: stated): The owner reports DAAT crystal orders on contracts or prepayment, not yet shipped; buyers are not named and nothing is independently confirmed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По словам владельца, кристаллы DAAT заказаны по договорам или предоплате и ещё не отгружены; покупатели не названы, независимого подтверждения нет.
 - **Replaces:** `direct-sales-daat.c6-realised@2026-07-14`
@@ -33,7 +33,7 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 10 count
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
 - **Say (EN):** The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified.
 - **Говорить (RU):** По словам владельца, оформлены договоры или предоплаты на 10 кристаллов DAAT по прайсовой цене 3500 долларов, 3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет.
 - **Replaces:** `direct-sales-daat.stated-10-units-prepaid@2026-12-21`

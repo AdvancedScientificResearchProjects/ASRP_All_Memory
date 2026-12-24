@@ -15,7 +15,7 @@ The channel inventory lists Instagram @asrp.media as active (login-gated preview
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L185
 - **Say (EN):** ASRP has an Instagram account meant for cross-posting; whether it is active is not established.
 - **Говорить (RU):** У ASRP есть аккаунт в Instagram для кросс-постинга; активен ли он, не установлено.
 - **Replaces:** `instagram-asrp-media.crosspost@2026-11-19`
@@ -29,7 +29,7 @@ The channel inventory lists Instagram @asrp.media as active (login-gated preview
 Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L185
 - **State of the source** https://www.instagram.com/asrp.media/: not checked automatically
 - **Say (EN):** Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
 - **Говорить (RU):** Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат.

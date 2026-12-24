@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/asrp-drift.md) · [definit
 The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/asrp-drift.md#L34
 - **Say (EN):** The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
 - **Говорить (RU):** Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

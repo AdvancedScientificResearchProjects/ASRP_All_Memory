@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/inspira-x.md) · [definiti
 The Research Hub lists the study as planned, while the ecosystem map lists the product under active development; one article is self-published under ASRP's own imprint and is not independently reviewed.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/inspira-x.md#L34
 - **Say (EN):** The Research Hub lists the study as planned, while the ecosystem map lists the product under active development; one article is self-published under ASRP's own imprint and is not independently reviewed.
 - **Говорить (RU):** Research Hub числит исследование запланированным, а карта экосистемы относит продукт к активной разработке; одна статья издана в собственном импринте ASRP, независимого рецензирования не было.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

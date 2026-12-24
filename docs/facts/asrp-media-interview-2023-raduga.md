@@ -15,7 +15,7 @@ Raduga describes the dream world as "a full-fledged alternative reality, where, 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L24
 - **Say (EN):** Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Радуга называет осознанный сон полноценной альтернативной реальностью со всеми ощущениями, в отличие от VR. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Asked about the future market, Raduga says: until there is a "magical" device th
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L40
 - **Say (EN):** Raduga told ASRP.media that lucid dreaming stays a niche market until an easy induction device exists. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Радуга сказал ASRP.media, что осознанные сны останутся нишевым рынком, пока нет простого устройства для входа. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ Raduga says publications in his field almost doubled year on year and that lucid
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L16
 - **Say (EN):** Raduga, in an ASRP.media interview, says up to 88% of people have met lucid dreams or related states at least once (his figure, source not given in the interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Радуга в интервью ASRP.media: до 88% людей хотя бы раз сталкивались с осознанными снами или близкими состояниями (его цифра, источник в интервью не назван). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): The "no more than 20 researchers" figure i
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L28-L32
 - **Say (EN):** Not for outside use (status: stated): The "no more than 20 researchers" figure is the interviewer's premise, not a confirmed number.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Не более 20 исследователей» — посылка вопроса, а не подтверждённая цифра.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -76,7 +76,7 @@ Not for outside use (status: stated): The "no more than 20 researchers" figure i
 Short Q&A interview (6 questions) with phase-state researcher Michael Raduga, publication_date 2023-03-10, topic tag "Technology and AI"; byline: an ASRP.media author, translation and editing Mikhail Kapustin. The English text renders the Russian abbreviation for lucid dreams (OS) as "operating system" / "OS" in several questions (machine-translation artefact).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-03-10 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L20-L52
 - **Say (EN):** ASRP.media published a short interview with Michael Raduga in March 2023.
 - **Говорить (RU):** ASRP.media опубликовало короткое интервью с Михаилом Радугой в марте 2023 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

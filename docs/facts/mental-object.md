@@ -28,7 +28,7 @@ Mental Object: a stable neural pattern extracted from a state of consciousness, 
 Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere), so their order is open. Earlier 2023 texts are not in the pinned sources.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L25
 - **Say (EN):** The earliest located use of Mental Object is in the interview dated 18 December 2024. Its order relative to the cited white paper is unresolved. Earlier 2023 texts are outside the sample.
 - **Говорить (RU):** Самое раннее найденное употребление Mental Object — в интервью от 18.12.2024. Порядок относительно цитируемого whitepaper не установлен, ранние тексты 2023 года в выборке отсутствуют.
 - **Replaces:** `mental-object.first-appearance@2024-12-18`
@@ -42,7 +42,7 @@ Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-
 The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), published 2025-01-23; the three earlier papers (2023 market, 2024 forecasting, 2024 dream synchronisation) and the 2024 stress paper contain no occurrence of "mental object" or QRL.
 
 - **Status:** documented · **source support:** not checked · **as of** 2025-01-23 · checked 2026-11-20 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
 - **Say (EN):** Mental Object is a 2025 whitepaper concept.
 - **Говорить (RU):** Mental Object - понятие white paper 2025 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

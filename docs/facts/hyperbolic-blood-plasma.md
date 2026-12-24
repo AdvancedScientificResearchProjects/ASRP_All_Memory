@@ -176,7 +176,7 @@ The repository front page counts: 101 photographs, 11 scanned protocol PDFs, 47 
 Not for outside use (status: documented): The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January 2026. No publication date is given.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-26 · checked 2026-12-24 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml#L9
 - **Say (EN):** Not for outside use (status: documented): The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January 2026. No publication date is given.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Запись о тексте «Время как лекарство», где описана обработка плазмы крови, создана 26 января 2026 года. Дата публикации не указана.
 - **Replaces:** `hyperbolic-blood-plasma.first-concept-text@2026-01-26`
