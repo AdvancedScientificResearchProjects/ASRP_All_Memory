@@ -22,3 +22,6 @@
 {"id":"ge-000022","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:hyperbolic-blood-plasma.reanalysis-tail","what":["text"],"human":["health"]}
 {"id":"ge-000023","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:pub-forecasting-banchenko-technology.submit-accept-publish-2024","what":["text"]}
 {"id":"ge-000024","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:pub-forecasting-banchenko-technology.venue-status-2026-11-20","what":["text"],"human":["money"]}
+{"id":"ge-000025","event":"changed","date":"2026-12-24","commit":"30808f8f2cf40bcd53f5a0e0992f85dc97da0163","target":"memory:hyperbolic-blood-plasma.c19-pvalue","what":["text"],"human":["health"]}
+{"id":"ge-000026","event":"changed","date":"2026-12-24","commit":"30808f8f2cf40bcd53f5a0e0992f85dc97da0163","target":"memory:hyperbolic-blood-plasma.comparative-llm-p-exact","what":["text"],"human":["health"]}
+{"id":"ge-000027","event":"changed","date":"2026-12-24","commit":"30808f8f2cf40bcd53f5a0e0992f85dc97da0163","target":"memory:public-claims.dream-sync-confirmed-2023","what":["text"]}

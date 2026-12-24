@@ -1,11 +1,11 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: 40254a2c07b9408836e005b2a332fccca36dd59c
+to: 30808f8f2cf40bcd53f5a0e0992f85dc97da0163
 scope: full
 counted:
   source_changed: 235
-  metadata: 469
+  metadata: 468
 entries:
 - id: ai-agents.public-catalog-entry-2026-12-21
   class: added
@@ -500,15 +500,15 @@ entries:
   status:
   - stated
   - stated
-  key: e71729f39c3572d7d62a04f66dc46a493b4679dac3e1dac0124de7b49db6de21
+  key: 29d4e55965d1c582a9f3d9b9a652782af391f308570382a19ed1f8812879adcc
   old_en: Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
   old_ru: Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
-  new_en: Describe the block as press items archived in the press repo, some of them written by ASRP people; it is not a count
-    of outlets.
-  new_ru: Описывать блок как материалы из архива прессы, часть которых написана людьми ASRP; это не число изданий.
+  new_en: Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not
+    a count of outlets.
+  new_ru: Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий.
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:223
-  reason_en: Some of the archived items are written by ASRP people, so they are no longer called third-party.
-  reason_ru: Часть материалов архива написана людьми ASRP, поэтому они больше не названы сторонними.
+  reason_en: The press archive includes items written by ASRP people, so the block is no longer called third-party.
+  reason_ru: В архиве прессы есть материалы, написанные людьми ASRP, поэтому блок больше не назван упоминаниями третьих сторон.
 - id: asrp-media.articles-2023-cluster
   class: weakened
   by: editor
@@ -689,12 +689,16 @@ entries:
   status:
   - stated
   - stated
-  key: bc7b02a959f4df853fc0360246291ca5314d1875b286e08a47dca329a2312f67
+  key: f132e08dd7066bb01b9a8dd204dcbd98c0659e9ec4b2a3b6bf9514f310a1f277
+  old_en: Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only
+    an application.
   old_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni;
     внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP
     401)'
-  new_en: Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only
-    an application.
+  new_en: 'Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024)
+    does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee
+    approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted.
+    The yeast data on OSF are unavailable (HTTP 401).'
   new_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024)
     не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического
     комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast
@@ -953,21 +957,23 @@ entries:
   status:
   - refuted
   - refuted
-  key: 4fea0119ea2614f29ec70324b9b98e4cdea64c91b1eef472c79b795eac351484
+  key: d5ee9dae32e74db3c3dad03dcbbab5a562e9ddbf80b8c30f0c54401af24034ca
   old_en: 'The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave
     power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test
     is still missing.'
   old_ru: 'Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля:
     из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной
     контролируемой проверки до сих пор нет.'
-  new_en: Original claim refuted. Correction — The article turns "18 of 20 affected" into "18 of 20 increased". The paper
-    (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged
-    in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording without
-    touch and describes no control object, sham, blinding or statistical test.
-  new_ru: 'Исходное утверждение опровергнуто. Поправка — Статья превратила «18 из 20 с изменением» в «18 из 20 с ростом».
+  new_en: Original claim refuted. Correction — The article turns 18 of 20 people affected into 18 of 20 with an increase.
+    The paper (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7
+    and unchanged in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording
+    without touch and describes no control object, sham, blinding or statistical test. Its authors conclude that the crystal
+    is effective; a study of this design does not show that.
+  new_ru: 'Исходное утверждение опровергнуто. Поправка — Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом.
     В самой работе (Lai и др., 2012, с. 143-144) после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у
     7 и не изменилась у 2; её 18 из 20 - это изменения в обе стороны. Это доклад конференции: сравнение с записью без касания,
-    контрольный предмет, имитация, ослепление и статистический тест не описаны.'
+    контрольный предмет, имитация, ослепление и статистический тест не описаны. Её авторы делают вывод, что кристалл действует;
+    такая постановка опыта этого не показывает.'
   source: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
   reason_en: 'The refuted part is named: the paper counts 18 of 20 people whose energy changed in either direction, not 18
     with an increase; the numbers 11, 7 and 2 stay.'
@@ -1274,13 +1280,13 @@ entries:
   status:
   - proven
   - proven
-  key: 35db96258d0885fd116193ac4a349d127822389a6722ec5e7dbb302e91c64718
+  key: 7343becbf2d6dfb40c89192d004fb320d223297fde1d636a2da4c1655609a927
   old_en: Press mentions of ASRP and its founders span 2021 to mid-2024.
   old_ru: Упоминания в прессе охватывают период с 2021 до середины 2024 года.
   new_en: ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight of
-    the 28 opened were written or co-written by ASRP people.
+    the 28 read were written or co-written by ASRP people.
   new_ru: В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь
-    из 28 открытых написаны людьми ASRP или при их участии.
+    из 28 прочитанных написаны людьми ASRP или при их участии.
   source: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   reason_en: The items are counted, and the count is no longer presented as independent coverage.
   reason_ru: Материалы посчитаны, и их число больше не подаётся как независимые публикации.
@@ -1513,16 +1519,18 @@ entries:
   reason_en: The English wording no longer calls the schedule open; the result is still missing and the issues remain open.
   reason_ru: Из английской формулировки убраны слова об открытом графике; результата по-прежнему нет, задачи остаются открытыми.
 - id: hyperbolic-blood-plasma.c19-pvalue
-  class: clarified
+  class: value_fixed
   by: editor
   external: ok
   status:
   - proven
   - proven
-  key: a8bd51dd7c3a982a4a639c6d1a1f10cffc1020a2899172d6ca4f402b25fba2cf
+  key: 23dec2818ae64bdebc9d0d14ecc9e28b81ddf20880c5016a9bd910dde297fa79
   new_en: The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.
   new_ru: p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024.
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
+  reason_en: The earlier record said that no method is given for 0.027. The reports name the test.
+  reason_ru: Прежняя запись говорила, что метод для 0,027 не указан. Отчёты называют тест.
 - id: hyperbolic-blood-plasma.comparative-llm-p-exact
   class: value_fixed
   by: editor
@@ -1530,12 +1538,14 @@ entries:
   status:
   - proven
   - proven
-  key: 8b1bc8a3599ecfefcfef48df1a3bf75993e8758adfdacb0b2e0f98d4daf9c95a
+  key: 99f05e2f0d6e90414d6bf22bf8be42fe12dbed6131b1f3927b224ecad17c7f1f
   old_en: The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024.
   old_ru: Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024.
-  new_en: The reports print p = 0.027 for 11 of 19. The one-sided binomial test they name gives 0.024.
-  new_ru: В отчётах для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный тест даёт 0,024.
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
+  new_en: The 2026-03-14 report and article 003 print p = 0.027 for 11 of 19. The one-sided binomial test they name gives
+    0.024.
+  new_ru: В отчёте 2026-03-14 и в статье 003 для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный
+    тест даёт 0,024.
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:222
   reason_en: The earlier wording said that 0.027 has no documented method. The reports do name the test; the number does not
     reproduce with it.
   reason_ru: Прежняя формулировка говорила, что метод для 0,027 не описан. Отчёты называют тест; число этим тестом не воспроизводится.
@@ -1648,9 +1658,10 @@ entries:
   status:
   - open
   - open
-  key: a1f28cffba16c0906c42873bbe4e4362e0fada246c687521b307450cbd2f93d8
-  new_en: 'Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status
-    without this caveat.'
+  key: 6161c87a22c78e9a8d2241d8136d0d70b0293a78574ff8e729c8bfc2f990a615
+  new_en: 'Not for outside use (status: open): Counting units: 7 donors, 101 photos, 40 single-channel, 33 "samples", 19 triplets
+    from 5 donors, "41 unique comparison sets"; 24 against 34 multichannel photos (24+10 reconciles, an inference); p 0.027
+    against the exact 0.024 by the same named test, the cause of the difference is unknown.'
   new_ru: 'Не для внешнего использования (статус: открыто): Счётные единицы: 7 доноров, 101 фото, 40 одноканальных, 33 «образца»,
     19 триплетов от 5 доноров, «41 unique comparison sets»; 24 против 34 мультиканальных фото (сходятся арифметикой 24+10,
     это вывод); p 0.027 против точного 0.024 по тому же названному тесту, причина расхождения неизвестна'
@@ -1691,7 +1702,7 @@ entries:
     The cause of the difference is unknown. These are model choices on images, not direct coagulation measurements.
   new_ru: Опубликовано p = 0,027. Названный авторами односторонний биномиальный тест для 11 из 19 при вероятности 1/3 даёт
     0,024072. Причина расхождения неизвестна. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:222
 - id: hyperbolic-blood-plasma.s-blp-4
   class: clarified
   by: editor
@@ -1714,14 +1725,14 @@ entries:
   status:
   - stated
   - stated
-  key: 983c76e70eaca1b1c4fb8c0be7dbd4310ecaddba3770559478477479a55419f5
+  key: 1aa8a6cfb2733b8ee2d1de0fee2a9caf11909a07be2cf886c660fa403bbef7b3
   old_ru: За ними — неслепой CV/LLM без inferential-теста; точный односторонний биномиальный тест для 11/19 при 1/3 = 0.024
     (метод 0.027 не указан, скрипта статистики нет); −37 %/−42 % без теста
   new_en: The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42%
     have no test.
   new_ru: Заявленная значимость (p=0,027) из репозитория не воспроизводится; точный односторонний биномиальный тест даёт 0,024,
     а для −37 %/−42 % теста нет.
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
   reason_en: The Russian wording said that there was no inferential test and that no method was given for 0.027. The p-value
     comes from a blinded run and the reports name the test.
   reason_ru: Русская формулировка говорила, что статистического теста нет и метод для 0,027 не указан. Число получено в слепом
@@ -2372,6 +2383,25 @@ entries:
     about dream-incubation advertising, and the test has no named source.
   reason_ru: Убраны год и вид документа, которых нет в интервью; это не отменяет опасений по поводу рекламы через инкубацию
     снов, а источник теста не назван.
+- id: press-2025-09-17-habr-gfs-hackathon.what
+  class: clarified
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: e38e8cea31b6e92ee2c4f34768d9cf9cf64fa50efd8a163141f9a98257995ab5
+  old_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation,
+    not a win).
+  old_ru: CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не
+    победа).
+  new_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the article
+    does not mention an award.
+  new_ru: CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025; о награде в статье
+    не сказано.
+  source: https://habr.com/ru/articles/947040/
+  reason_en: The article does not mention an award; the earlier wording said that there was no win.
+  reason_ru: В статье о награде не сказано; прежняя формулировка утверждала, что победы не было.
 - id: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market
   class: clarified
   by: editor
@@ -2599,13 +2629,13 @@ entries:
   status:
   - refuted
   - refuted
-  key: 2c963d602f7dea55d9ef68fd870b09eb934ea027c65fc7930942c619b72933db
-  new_en: 'Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1
-    (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered: doi.org answered
-    HTTP 404 on 2026-12-24.'
-  new_ru: 'Исходное утверждение опровергнуто. Поправка — Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный
-    DOI — 10.31219/osf.io/trbq5_v1 (Crossref, размещён 2024-07-27). Не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5:
-    2026-12-24 doi.org ответил HTTP 404.'
+  key: a9e61156f99798f7734f81a600fbf560578437946a517c3d795878b74114d7a5
+  new_en: Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1
+    (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24
+    (doi.org answers HTTP 404); its earlier state is not known.
+  new_ru: Исходное утверждение опровергнуто. Поправка — Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный
+    DOI — 10.31219/osf.io/trbq5_v1 (Crossref, размещён 2024-07-27). На 2026-12-24 не зарегистрирована только форма без версии,
+    10.31219/osf.io/trbq5 (doi.org отвечает HTTP 404); её прежнее состояние неизвестно.
   source: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
 - id: pub-inspira-x-validation.c18-design
   class: weakened
@@ -2694,12 +2724,14 @@ entries:
   status:
   - stated
   - stated
-  key: 0e1ff762f25ddeb5da63cf956593bd32d5f8f30521dbb51bc7940959a2a8e1a8
+  key: 03a379f9a7134dfa85c768c203d7af05645d46252356dc04cbcd08d06515d33d
   old_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive
     multiplicity; plant RCT not run).'
+  old_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
   new_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated
     as 0.024, that does not survive multiplicity; plant RCT not run).'
-  new_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
+  new_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное
+    p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён).'
   source: https://doi.org/10.66082/asrp-2026-003
   reason_en: 0.027 is marked as the published number; the recalculation gives 0.024.
   reason_ru: Число 0,027 помечено как опубликованное; пересчёт даёт 0,024.
@@ -2736,15 +2768,15 @@ entries:
   status:
   - refuted
   - open
-  key: f5fafb92777e89bb14c7b14c8fceeea0e85402f49ac42162a5f72c1d980161d1
+  key: e5bd4a83fb312a25be9e61888ad20f3a8ff3d8acc3312f9aa374bc7247b33bb8
   new_en: 'Not for outside use (status: open): NOT CONFIRMED: ASRP''s own paper (eight participants, no comparison group)
     reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain
-    part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no
-    accuracy figure or significance test for the AI model.'
+    part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the
+    AI model effective but gives no accuracy figure or significance test for it.'
   new_ru: 'Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без
     группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений
-    объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза, показателя
-    точности и проверки значимости для ИИ-модели в статье нет.'
+    объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья
+    называет ИИ-модель эффективной, но не приводит ни показателя точности, ни проверки значимости.'
   source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
 - id: public-claims.employee-dream-prediction-2024
   class: weakened
@@ -2766,12 +2798,12 @@ entries:
   status:
   - refuted
   - open
-  key: 21f7503e9faf29e8d0e80061c79feb2597f409134267ac6eea952adf3a1283fa
+  key: 6ae71434f551b8cbc9c87313bddf92b69fcda810bfb96731e303932f444df58f
   new_en: 'Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP''s events page and the
-    team''s own report describe a presentation; the organiser''s page announces three winners but names none. Do not state
-    a win, and do not state that there was none.'
+    team''s own report describe a presentation; the organiser''s page lists prizes but names no winners. Do not state a win,
+    and do not state that there was none.'
   new_ru: 'Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий
-    ASRP и отчёт самой команды описывают выступление; страница организатора сообщает о трёх победителях, но не называет их.
+    ASRP и отчёт самой команды описывают выступление; на странице организатора перечислены призы, но победители не названы.
     Не утверждать ни победу, ни её отсутствие.'
   source: https://asrp.tech/en/events
 - id: public-claims.gfs-presented-hackathon-2025
@@ -3707,7 +3739,7 @@ entries:
   status:
   - refuted
   - open
-  key: aeb936bbb9e34d106260bedf054b6f555a5b684318f9a5966fb3e4fe05633d76
+  key: ce9e5cf77fdcfc877e9934208037c0e133d96182903dbeb2a5c78ab29642ab28
   new_en: 'Not for outside use (status: open): No document in memory shows that GFS won the Theta EuroCon 2025 hackathon,
     and none lists the winners; state neither a win nor its absence.'
   new_ru: 'Не для внешнего использования (статус: открыто): В памяти нет документа о победе GFS на хакатоне Theta EuroCon
