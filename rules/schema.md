@@ -516,8 +516,12 @@ append-only). Связь может покрывать не все тезисы.
 
 Журнал append-only. Обычные вердикты не требуют правки кода: `check.py --schema` проверяет, что журнал на
 merge-base с `origin/main` (`git merge-base HEAD origin/main`, как история в `page_drift`/`conflicts_index`) является
-байтовым префиксом журнала PR (`vnext_events.check_base`). Нет истории git или `origin/main` (мелкий клон) — проверка
-пропускается с предупреждением. Список CHECKPOINTS в `tools/vnext_events.py` (пары «длина в байтах, SHA-256») остаётся
+байтовым префиксом журнала PR (`vnext_events.check_base`). В CI (`GITHUB_ACTIONS`) без правки workflow: одна выборка
+`git fetch --depth=1 origin $GITHUB_BASE_REF` (pull request; чекаут — merge-ref, рабочий журнал уже содержит строки main)
+или SHA `before` из `$GITHUB_EVENT_PATH` (push; нулевой SHA пропускается) и тест префикса с `FETCH_HEAD`; неудачная
+выборка в CI — предупреждение, не ошибка. Локально сети нет: берётся merge-base с локальным `origin/main`, в сообщении
+показан его SHA и подсказка `git fetch origin` (устаревшая ссылка пропустит правку более новой строки). Нет истории
+git или `origin/main` — проверка пропускается с предупреждением. Список CHECKPOINTS в `tools/vnext_events.py` (пары «длина в байтах, SHA-256») остаётся
 только для вех (например, импорт при переключении): каждый записанный префикс обязан сохранять хеш, байты после
 последней пары допустимы. Пока вех нет, список пуст.
 
@@ -587,7 +591,7 @@ merge-base с `origin/main` (`git merge-base HEAD origin/main`, как исто�
 в `brain/vnext-edge-events.jsonl`. Из текущей копии берёт `source_id`, `occurrence`, `occurrences`, `claim_sha`, `revision`
 (и `thesis_sha` = H(`text_en`) для тезиса из `brain/vnext-theses`); `date` = `recorded` = сегодня; `source`/`link` —
 строка оценённой связи в `brain/vnext/<entity>.yaml` на `HEAD`. Дерево может быть не чистым только по работе самой
-сессии: журнал отличается от `HEAD` лишь добавленными событиями, а копия — лишь полями вердиктов и `checksum` (строки связей не
+сессии: журнал отличается от `HEAD` лишь добавленными событиями, а копия — лишь полями вердиктов связей (`support`, `availability`, `inferred`) и `checksum` (`rank` и прочее равны `HEAD`) (строки связей не
 сдвигаются); поэтому несколько вердиктов можно добавить до одного коммита. Иное изменение журнала или копии — отказ. `id` = `vj.<утверждение>.<слот><позиция>.<дата>`
 с суффиксом при повторе. Событие проверяется вместе с журналом (`vnext_events.validate`) до записи; потом копия
 пересоздаётся (правка `CHECKPOINTS` не нужна). Пока `canonical: v2`, судья отказывает: вердикты пишут в `brain/vnext-support/`.

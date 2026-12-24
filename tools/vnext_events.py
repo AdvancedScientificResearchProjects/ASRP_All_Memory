@@ -15,6 +15,7 @@ check_base (append-only against the merge base, needs git history) is called fro
 import datetime
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -204,18 +205,55 @@ def _git(root, *args):
     return r.stdout if r.returncode == 0 else None
 
 
-def check_base(root, ref="origin/main"):
-    """Append-only without checkpoints: the journal at the merge base with `ref` must be a byte prefix of the working journal.
-    -> (errors, note). note is a message when the check was skipped (no git history or no `ref`)."""
-    base = (_git(root, "merge-base", "HEAD", ref) or b"").decode().strip()
-    if not base:
-        return [], f"vnext-edge-events: append-only check against {ref} skipped (no merge base: shallow clone or no {ref})"
-    old = _git(root, "show", f"{base}:{JOURNAL}") or b""
+def _prefix_errors(root, old, label):
     p = Path(root) / JOURNAL
     new = p.read_bytes() if p.is_file() else b""
-    if not new.startswith(old):
-        return [f"{JOURNAL}: the journal at merge base {base[:8]} is not a prefix of this journal (history edited, only appends are allowed)"], None
-    return [], None
+    if new.startswith(old):
+        return []
+    return [f"{JOURNAL}: the journal at {label} is not a prefix of this journal (history edited, only appends are allowed)"]
+
+
+def _ci_base(root, env):
+    """In GitHub Actions: one cheap fetch of the base tip. -> (journal bytes at the base, label) or (None, warning).
+    Pull request: the checkout is the merge ref, so the working journal already holds main's lines; compare with the base tip.
+    Push: the `before` SHA of the event (all zeros: a new branch, nothing to compare)."""
+    ref = env.get("GITHUB_BASE_REF")
+    if ref:
+        what = f"origin/{ref}"
+    else:
+        try:
+            before = json.loads(Path(env["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8")).get("before")
+        except (KeyError, OSError, ValueError, AttributeError):
+            before = None
+        if not isinstance(before, str) or not re.fullmatch(r"[0-9a-f]{40}", before):
+            return None, "vnext-edge-events: append-only check skipped (CI event has no base ref and no usable `before` SHA)"
+        if set(before) == {"0"}:
+            return None, "vnext-edge-events: append-only check skipped (new branch, `before` is all zeros)"
+        ref = what = before
+    if _git(root, "fetch", "--quiet", "--depth=1", "origin", ref) is None:
+        return None, f"vnext-edge-events: append-only check skipped (could not fetch {what} in CI)"
+    sha = (_git(root, "rev-parse", "FETCH_HEAD") or b"").decode().strip()
+    return _git(root, "show", f"FETCH_HEAD:{JOURNAL}") or b"", f"{what} {sha[:8]}"
+
+
+def check_base(root, ref="origin/main", env=None):
+    """Append-only without checkpoints: the journal at the base must be a byte prefix of the working journal.
+    -> (errors, note). note is a message when the check was skipped or only as fresh as the local `ref`.
+    In CI (GITHUB_ACTIONS) the base tip is fetched (depth 1, no workflow change); elsewhere the merge base with the local `ref`
+    is used, with no network: run `git fetch origin` first, or a stale ref lets an edit of a newer line pass."""
+    env = os.environ if env is None else env
+    if env.get("GITHUB_ACTIONS"):
+        old, label = _ci_base(root, env)
+        if old is None:
+            return [], label
+        errs = _prefix_errors(root, old, label)
+        return errs, (None if errs else f"vnext-edge-events: append-only verified against {label} (CI fetch)")
+    base = (_git(root, "merge-base", "HEAD", ref) or b"").decode().strip()
+    if not base:
+        return [], f"vnext-edge-events: append-only check against {ref} skipped (no merge base: shallow clone or no {ref}; run git fetch origin)"
+    errs = _prefix_errors(root, _git(root, "show", f"{base}:{JOURNAL}") or b"", f"merge base {base[:8]} with {ref}")
+    hint = f"vnext-edge-events: append-only checked against merge base {base[:8]} with local {ref}; run `git fetch origin` first so the ref is current"
+    return [e + "; run git fetch origin if the ref is stale" for e in errs], hint
 
 
 def committed_journal(root):

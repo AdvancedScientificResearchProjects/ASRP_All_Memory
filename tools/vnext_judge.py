@@ -17,6 +17,7 @@ canonical: v2 (until the switch verdicts go to brain/vnext-support/ sidecars). A
 Reads only the public tree; private/ is never opened.
 """
 import argparse
+import copy
 import datetime
 import json
 import subprocess
@@ -29,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vnext_corpus as vc  # noqa: E402
 import vnext_events as ve  # noqa: E402
 import vnext_switch as sw  # noqa: E402
-from migrate_vnext import default_verdicts, digest  # noqa: E402
+from migrate_vnext import digest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -65,6 +66,18 @@ def edge_line(text, statement, slot, position):
     return None
 
 
+def _without_edge_verdicts(doc):
+    """The copy graph with only the edge verdict fields (support, availability, inferred) and checksum reset. rank stays."""
+    doc = copy.deepcopy(doc)
+    doc["checksum"] = None
+    for st in doc.get("statements") or []:
+        ev = st.get("evidence") or {}
+        edges = ([ev["source"]] if isinstance(ev.get("source"), dict) else []) + [e for e in ev.get("also") or [] if isinstance(e, dict)]
+        for e in edges:
+            e.update(support="unknown", availability="unknown", inferred=None)
+    return doc
+
+
 def check_tree(root, entity):
     """Refuse unless the journal and the judged copy file are as at HEAD apart from this session's appended verdicts.
     -> the copy text at HEAD (the link line is taken from it)."""
@@ -84,7 +97,7 @@ def check_tree(root, entity):
     if text != head_text:
         try:
             a_, b_ = yaml.safe_load(head_text), yaml.safe_load(text)
-            same = default_verdicts({**a_, "checksum": None}) == default_verdicts({**b_, "checksum": None})
+            same = _without_edge_verdicts(a_) == _without_edge_verdicts(b_)
         except Exception:  # noqa: BLE001 - any unreadable copy is a refusal
             same = False
         if not same:
