@@ -10,7 +10,12 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-import check_knowledge as ck  # noqa: E402
+try:
+    import check_knowledge as ck  # noqa: E402
+except ModuleNotFoundError as error:
+    if error.name != "jsonschema":
+        raise
+    ck = None  # CI has only pyyaml
 import hypotheses as hy  # noqa: E402
 import strength as st  # noqa: E402
 
@@ -135,6 +140,7 @@ class Ceilings(unittest.TestCase):
         self.assertIn("has no features", str(st.errors(EVIDENCE, [rated("low")], set())))
 
 
+@unittest.skipUnless(ck, "jsonschema is not installed (CI has only pyyaml)")
 class Corner(unittest.TestCase):
     """The good fixture of the checker, raised to 1.5."""
     def setUp(self):

@@ -125,7 +125,7 @@ class RealFiles(unittest.TestCase):
         cp.write_text(t, encoding="utf-8")
         IC.put_block(cp, IC.LINK_MARK, block)
         self.assertEqual(cp.read_text(encoding="utf-8"), t)
-        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 245)  # 252 before the 7 science-documents links got public sources
+        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 234)  # 252 before 7 science-documents links got public sources, 245 before 11 more (#247)
 
     def test_no_partial_write_when_one_file_lacks_marker(self):
         bad = self.d / "bad.yaml"
