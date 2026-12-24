@@ -581,6 +581,35 @@ def record_errors(r, mode):
     return out
 
 
+CAPTURE = "https://web.archive.org/web/"
+
+
+def reader_note(r):
+    """What a reader sees next to a source (ADR-0020 D3), or None when there is nothing to say."""
+    day, state, caps = r.get("checked"), r["state"], r.get("wayback") or []
+    if state == "changed":
+        return f"the page changed after our check (last visit {day})"
+    if state == "moved":
+        return f"moved to {r['checks'][-1]['final_url']} (checked {day})"
+    if state == "not_checked" and r.get("pending"):  # the first request failed; that says nothing yet
+        return "not yet checked"
+    if state in ("not_checked", "refused"):
+        return "not checked automatically" + (f" (last visit {day})" if day else "")
+    if state == "gone_with_capture":
+        t = str(max(caps))
+        return f"source no longer opens (checked {day}); archived capture of {t[:4]}-{t[4:6]}-{t[6:8]}: {CAPTURE}{t}/{r['url']}"
+    if state == "gone":
+        known = next((c["text_sha256"] for c in reversed(r["checks"]) if c["text_sha256"]), None)
+        return f"source no longer opens (checked {day})" + (f"; SHA-256 of the {'text' if r['class'] == 'page' else 'record'} we saw: {known}" if known else "")
+    return None
+
+
+def of_fact(fact, recs):
+    """Records of the addresses in `source` and `also` of a fact, in that order."""
+    urls = [clean(m) for v in [fact.get("source"), *(fact.get("also") or [])] for m in URL_RE.findall(str(v or ""))]
+    return [recs[u] for u in dict.fromkeys(urls) if u in recs]
+
+
 def check(root=ROOT):
     """Offline validation -> (errors, warnings)."""
     err, warn, sites = [], [], Sites(root)

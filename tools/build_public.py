@@ -22,6 +22,7 @@ the latest of the facts' verification dates and the changelog release dates.
 from __future__ import annotations
 
 import argparse
+import functools
 import hashlib
 import json
 import os
@@ -33,6 +34,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import archive_sources  # noqa: E402
 import check_quotations as quotations  # noqa: E402
 import gen_views  # noqa: E402
 import grounds_state  # noqa: E402
@@ -1223,7 +1225,7 @@ def memory_json(D: dict) -> dict:
               "review_status": x["review_status"], "canonical_id": canonical_fact_id(x["id"]),
               "short_id": f"asrp:fact/{x['id']}", **exported_provenance(x),
               "say_en": export_say(x), "say_ru": export_say(x, ru=True),
-              "url": fact_url(x), "source_url": source_label(x.get("source")),
+              "url": fact_url(x), "source_url": source_label(x.get("source")), **exported_source_state(x),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
               **({"reproduction": x["reproduction"]} if x.get("reproduction") else {}),
               "supersedes": x.get("supersedes")} for x in sorted(D["facts"], key=lambda x: x["id"])]
@@ -1250,6 +1252,7 @@ FACT_FIELDS = {
     "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
     "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
+    "source_state": "outside addresses of the fact: state at the last check (live, changed, moved, not_checked, refused, gone_with_capture, gone). It says nothing about the status",
     "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",
     "last_verified_at": "last check against the source", "next_review_at": "scheduled review date, if applicable",
     "review_status": "scheduling state at meta.review_as_of. Unverifiable includes records without an applicable schedule.", "canonical_id": "permanent fact IRI",
@@ -1260,6 +1263,19 @@ FACT_FIELDS = {
     "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
     "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
     "url": "stable page anchor of the fact: docs/facts/<neuron>.md#<fact-id>"}
+
+
+@functools.lru_cache(maxsize=None)
+def source_records() -> dict:
+    return archive_sources.load(ROOT)
+
+
+def exported_source_state(x) -> dict:
+    """State of the outside addresses of a fact, for the ones that have a record."""
+    rows = [{"url": r["url"], "state": r["state"], "checked": r.get("checked"),
+             **({"capture": f"{archive_sources.CAPTURE}{max(r['wayback'])}/{r['url']}"} if r["state"] == "gone_with_capture" else {})}
+            for r in archive_sources.of_fact(x, source_records())]
+    return {"source_state": rows} if rows else {}
 
 
 def source_label(src) -> str:
@@ -1324,6 +1340,10 @@ def fact_pages(D: dict) -> dict:
                 labels, code, result = reproduction_links.checked(x)
                 L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
+            for r in archive_sources.of_fact(x, source_records()):  # ADR-0020 D3: a lost page says nothing about the status
+                note = archive_sources.reader_note(r)
+                if note:
+                    L.append(f"- **State of the source** {r['url']}: {note}")
             if x.get("say_en"):
                 L.append(f"- **Say (EN):** {export_say(x)}")
             if x.get("say_ru"):

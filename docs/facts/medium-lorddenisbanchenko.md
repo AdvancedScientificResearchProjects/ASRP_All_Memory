@@ -16,6 +16,7 @@ Not for outside use (status: stated): A dormant Medium mirror of interviews.
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://medium.com/@lorddenisbanchenko
+- **State of the source** https://medium.com/@lorddenisbanchenko: not checked automatically
 - **Say (EN):** Not for outside use (status: stated): A dormant Medium mirror of interviews.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Неактивное зеркало интервью на Medium.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
