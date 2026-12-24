@@ -324,7 +324,6 @@ def known(repo, ref, events, fact_id, at, about=None):
     rows = fact_versions.history(repo, ref)[fact_id]
     events = [e for e in events if e["claim"] == fact_id]
     past = [r for r in rows if r["recorded"][:10] <= at]
-    restricted = current[0]["external"] == "no"
 
     def shown(row, fact, cutoff, wording=True):
         part = {"recorded": row["recorded"], "commit": row["commit"], "status": fact["status"], "as_of": fact.get("as_of")}
@@ -332,16 +331,17 @@ def known(repo, ref, events, fact_id, at, about=None):
             for lang, ru in (("say_en", False), ("say_ru", True)):
                 part[lang] = check_quotations.verdict(fact, ru) + (check_quotations.say_text(fact, ru) or "")
         else:
-            part["wording"] = "not repeated: the fact is not for outside use"
+            part["wording"] = "not repeated: since then the fact was closed to outside use or not public"
         return part | period(events, cutoff, about, fact["external"])
 
     latest = max([at, *(e["recorded"] for e in events)])
     out["now"] = shown(rows[-1], current[0], latest)
     if past and past[-1]["state"] == "present":
         row = past[-1]
-        # An old wording is not repeated when the fact is, or was, closed to outside use (ADR-0019 D5).
-        closed = (restricted or row["fact"]["external"] == "no") and row is not rows[-1]
-        out["then"] = shown(row, row["fact"], at, not closed)
+        # The wording that still stands is shown as it may be shown today. An older one is not repeated if the fact was
+        # closed to outside use or left the public tree at any time since (ADR-0019 D5).
+        same = row is rows[-1]
+        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not row["closed"])
     return out
 
 
