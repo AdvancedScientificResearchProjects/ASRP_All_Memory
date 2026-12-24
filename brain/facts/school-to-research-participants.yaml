@@ -34,13 +34,14 @@ facts:
   provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   also:
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
   - sources/research-hub/metadata.yaml:615
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The only documented school-to-study flow is one small April 2026 yeast cohort.
-  say_ru: 'Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026).'
-  supersedes: null
+  say_en: "Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort."
+  say_ru: "Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026 года."
+  supersedes: school-to-research-participants.yeast-cohort-at-school@2026-11-20
   origin: fill:G4
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private

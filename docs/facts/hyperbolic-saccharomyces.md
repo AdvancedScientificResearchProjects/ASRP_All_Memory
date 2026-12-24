@@ -192,10 +192,11 @@ Regen-protection: 'stat. group-2 superiority' was replaced by 'CH17 +83% cell co
 
 Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-04-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-04-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L159
-- **Say (EN):** Yeast imaging took place 19-22 April 2026.
-- **Говорить (RU):** Съёмка дрожжей проведена 19-22 апреля 2026 г.
+- **Say (EN):** 198 of 990 yeast images are dated, 19-22 April 2026.
+- **Говорить (RU):** У 198 из 990 снимков дрожжей дата 19–22.04.2026.
+- **Replaces:** `hyperbolic-saccharomyces.imaging-2026-04-19@2026-04-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-saccharomyces.k-ch19-division-not-supported"></a>
@@ -506,10 +507,10 @@ osf.io/vxkum is the yeast registration (2026-04-04/04-07); non-public (HTTP 401)
 
 The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
-- **Say (EN):** The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
-- **Говорить (RU):** Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
+- **Say (EN):** The yeast protocol takes the meanings of settings 19 and 21 from prior plasma observations and cites the plasma registration; the registration text does not contain them.
+- **Говорить (RU):** Протокол по дрожжам берёт значения настроек 19 и 21 из прежних наблюдений на плазме и ссылается на регистрацию плазмы; в тексте регистрации этих значений нет.
 - **Replaces:** `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

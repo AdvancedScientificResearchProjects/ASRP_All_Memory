@@ -277,12 +277,13 @@ Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest
 
 ### `asrp-media.first-articles-2023-03-10`
 
-The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting paper (refs 20-27).
+The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the interview with Alexis Karkotis followed on 2023-03-27. The Schredl interview is cited in the Moscow Economic Journal article of August 2023; the forecasting paper cites ten ASRP.media pieces of 2023 (refs 20-29), nine of them interviews.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2023-03-10 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L11
 - **Say (EN):** ASRP.media began on 10 March 2023; its early articles are cited in later papers.
 - **Говорить (RU):** ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
+- **Replaces:** `asrp-media.first-articles-2023-03-10@2023-03-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.frequency-ladder"></a>
@@ -418,12 +419,13 @@ ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia Y
 
 ### `asrp-media.journal-cites-media`
 
-Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eight 2023 media interviews as references 20-27, and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note "no media-to-journal link" concerns links in the other direction.
+Journal papers cite ASRP.media articles: the forecasting paper (2024) cites ten 2023 pieces as references 20-29 (nine interviews and an article on Stephen LaBerge), and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note "no media-to-journal link" concerns links in the other direction.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Some ASRP papers cite ASRP.media interviews as sources.
 - **Говорить (RU):** Некоторые работы ASRP цитируют интервью ASRP.media как источники.
+- **Replaces:** `asrp-media.journal-cites-media@2024-07-04`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.journal-creator-line"></a>
@@ -522,15 +524,16 @@ Not for outside use (status: open): Of 31 English media texts checked on 21 Dece
 
 ### `asrp-media.ot-temnoj-2025-08-10`
 
-Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).
+Banchenko interview 'From the dark side of force to the light', which discusses UAP among other topics (publication_date 2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on the Pavlov interview of 2025-03-12, which mentions UFO reports.
 
-- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11
-- **Say (EN):** UAP appears in media in 2025-08 as an interview.
-- **Говорить (RU):** UAP появляется в медиа в 2025-08 как интервью.
+- **Say (EN):** The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label "UAP and Cosmology" is on the Pavlov interview of 12 March 2025.
+- **Говорить (RU):** Интервью Банченко, где речь идёт и об UAP, датировано 10 августа 2025 года и стоит в рубрике «Lucid Dreaming». Рубрика «UAP and Cosmology» — у интервью с Павловым от 12 марта 2025 года.
+- **Replaces:** `asrp-media.ot-temnoj-2025-08-10@2025-08-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.outlets-tally-2026-11-21"></a>

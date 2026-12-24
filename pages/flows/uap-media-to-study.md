@@ -29,7 +29,7 @@ visibility: public
 - **claim only:** any citation from the study back to these articles. None is documented.
 
 ## How it came to be
-Media carried the topic from 2025-08 [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); the study session was in 2026 [f:ecp-2026-04-04-session.session-2026-04-04](../../docs/facts/ecp-2026-04-04-session.md#ecp-2026-04-04-session.session-2026-04-04). The shared node is
+The Banchenko interview, which discusses UAP among other topics, is dated 2025-08-10; the topic label "UAP and Cosmology" is on an interview of 2025-03-12 [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); the study session was in 2026 [f:ecp-2026-04-04-session.session-2026-04-04](../../docs/facts/ecp-2026-04-04-session.md#ecp-2026-04-04-session.session-2026-04-04). The shared node is
 Bob Lazar and EG&G.
 
 ## Built on

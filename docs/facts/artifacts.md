@@ -51,10 +51,11 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 The lecture describes the Tree of Sephiroth as the structure of the planet's consciousness and the "system channels", each described by a Major Arcanum, as "data transmission lines", "in a first primitive approximation a kind of radio channel"; the sephira Hod is compared to a data centre, Yesod with Malkuth to a 3D printer at birth and a backup server at death.
 
-- **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L163
-- **Say (EN):** The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server.
-- **Говорить (RU):** Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный сервер.
+- **Say (EN):** The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels.
+- **Говорить (RU):** Школа сравнивала свои нумерованные каналы с линиями передачи данных и, в первом приближении, с радиоканалом. Дата-центр и резервный сервер в лекции — сравнения для сефир, а не для каналов.
+- **Replaces:** `artifacts.channels-as-data-lines@2020-09-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-artifacts.charon-coin-example"></a>

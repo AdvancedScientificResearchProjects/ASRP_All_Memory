@@ -181,12 +181,13 @@ The lecture "Consciousness, access to the subconscious and direct control of the
 
 ### `art-of-dreaming-first-gates-2020.course-shape`
 
-The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
+The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135
 - **Say (EN):** The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
 - **Говорить (RU):** Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
+- **Replaces:** `art-of-dreaming-first-gates-2020.course-shape@2020-11-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.dreams-lecture-network-claim"></a>

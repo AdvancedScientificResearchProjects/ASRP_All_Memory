@@ -2,11 +2,7 @@ entity: art-of-dreaming-first-gates-2020
 visibility: public
 facts:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  claim: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes
-    on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered
-    by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly
-    point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00
-    XAU) and are not a memory fact.
+  claim: "The course \"The Art of Dreaming - The First Gates\" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle \"What are dreams\", second lecture of the second cycle \"Cocoon\" and \"Assembly point\", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact."
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
   also:
@@ -15,12 +11,12 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:237
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:3
   as_of: '2020-11-14'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
   say_ru: Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
-  supersedes: null
+  supersedes: art-of-dreaming-first-gates-2020.course-shape@2020-11-14
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.fragments-on-hub
   claim: 'Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly

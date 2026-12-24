@@ -265,12 +265,12 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:159
   as_of: '2026-04-19'
-  checked: 2026-11-20
+  checked: '2026-12-24'
   verified_by: provenance-auditor
   external: ok
-  say_en: Yeast imaging took place 19-22 April 2026.
-  say_ru: Съёмка дрожжей проведена 19-22 апреля 2026 г.
-  supersedes: null
+  say_en: "198 of 990 yeast images are dated, 19-22 April 2026."
+  say_ru: "У 198 из 990 снимков дрожжей дата 19–22.04.2026."
+  supersedes: hyperbolic-saccharomyces.imaging-2026-04-19@2026-04-19
 - id: hyperbolic-saccharomyces.density-analysis-2026-06-09
   claim: 2026-06-09 density-analysis report (CH17 +83%, CH21 -21% for cycles 2-3 - agent recalculation).
   status: proven
@@ -569,10 +569,10 @@ facts:
   - https://api.datacite.org/dois/10.17605/osf.io/gwa9e
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/DESIGN.md:46
   as_of: '2026-11-21'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
-  say_ru: Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
+  say_en: "The yeast protocol takes the meanings of settings 19 and 21 from prior plasma observations and cites the plasma registration; the registration text does not contain them."
+  say_ru: "Протокол по дрожжам берёт значения настроек 19 и 21 из прежних наблюдений на плазме и ссылается на регистрацию плазмы; в тексте регистрации этих значений нет."
   supersedes: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21
   origin: agent:2026-11-21
   note: 'pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:27 -> https://doi.org/10.17605/OSF.IO/GWA9E; also

@@ -156,7 +156,7 @@
 
 <details><summary><b>Поток: школа — участники исследований и данные</b> (1)</summary>
 
-- Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026). (с оговоркой) <sub>[school-to-research-participants.yeast-cohort-at-school](../../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
+- Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026 года. (с оговоркой) <sub>[school-to-research-participants.yeast-cohort-at-school](../../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
 
 </details>
 
