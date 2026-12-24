@@ -15,7 +15,7 @@ ASRP states that it worked on the multi-tenant backend, the operator dashboard a
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/ai-agent-platform/README.md#L61-L63
 - **Say (EN):** ASRP says it built core parts of a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment.
 - **Говорить (RU):** ASRP сообщает, что разрабатывала основные части мультитенантной платформы ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ The cloud-telephony case gives no adoption, latency or utilization figures, beca
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L209
 - **Say (EN):** The telephony case claims engineering scope only: no production-scale figures, and nothing about the system after July 2026.
 - **Говорить (RU):** Кейс по телефонии заявляет только объём работ: без показателей продакшн-масштаба и без утверждений о системе после июля 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ ASRP states that it delivered three subsystems for a client's cloud-telephony pl
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L26
 - **Say (EN):** ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI.
 - **Говорить (RU):** ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are AS
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/README.md#L7
 - **Say (EN):** The public engineering portfolio of ASRP holds two anonymized cases, told by ASRP itself.
 - **Говорить (RU):** В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

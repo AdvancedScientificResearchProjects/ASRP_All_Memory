@@ -24574,7 +24574,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/ai-agent-platform/README.md#L61-L63",
    "dateCreated": "2026-08-20",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/engineering-portfolio.ai-agent-platform-scope",
@@ -24600,7 +24600,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L209",
    "dateCreated": "2026-07-11",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-limits",
@@ -24626,7 +24626,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L26",
    "dateCreated": "2026-07-11",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-scope",
@@ -24652,7 +24652,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/README.md#L7",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/engineering-portfolio.two-anonymized-cases",
