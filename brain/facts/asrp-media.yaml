@@ -710,24 +710,27 @@ facts:
   claim: Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th,
     Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian)
     found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger,
-    Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym
-    ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
+    Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The press archive,
+    updated later, attributes 36 of its 61 entries to third parties; some of them quote or mention ASRP. The acronym ASRP
+    collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
   status: stated
   provenance:
     author: unknown
     publisher: habr.com
     archive: unknown
   source: https://habr.com/ru/articles/947040/
-  as_of: '2026-11-21'
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
   say_en: A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention ASRP;
     say "quoted by" or "mentioned in", not "covered by".
   say_ru: Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года. Отдельные издания цитируют или упоминают
     ASRP; говорить «цитирует» или «упоминает», а не «о нас писали».
-  supersedes: null
+  supersedes: asrp-media.no-independent-coverage-2026-11-21@2026-11-21
   origin: agent:2026-11-21
   basis: web search (agent, 2026-11-21)
+  also:
+  - sources/press/metadata.yaml:48
 - id: asrp-media.repetition-pattern-2026-11-21
   claim: 'Repetition between items (agent reading): the 2023-09-05 tproger pet-project article reappears as an Astana Hub
     post with the same title; the 2024-12-09 tproger article retells the 2023 Erlacher interview; the 2024-12-05 tproger article

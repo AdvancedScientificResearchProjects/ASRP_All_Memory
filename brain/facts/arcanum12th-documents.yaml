@@ -306,7 +306,7 @@ facts:
   claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
     consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
     are not recorded.'
-  source: sources/knowledge/arcanum12th-documents/knowledge/hub.md:267
+  source: sources/knowledge/arcanum12th-documents/knowledge/hub.md:272
   say_en: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
     consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
     are not recorded.'

@@ -2720,21 +2720,6 @@
   status: stated
   origin: agent:2026-12-09
   note: the corner covers the texts of this channel
-- from: research-hub
-  type: qualifies
-  to: asrp-press
-  source: sources/press/knowledge/claims.yaml:396
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dreams-carry-hidden-information,
-    c-lucid-dreaming-learnable-skill'
-- from: research-hub
-  type: undermines
-  to: asrp-press
-  source: sources/press/knowledge/claims.yaml:1115
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dream-ai-model-accuracy-claimed'
 # --- end of generated block ---
 # --- content-corner links: science-documents (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - from: science-documents
