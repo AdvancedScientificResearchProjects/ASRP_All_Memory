@@ -211,7 +211,7 @@
 </details>
 
 
-## Противоречия (15)
+## Противоречия (16)
 
 Факты, в тексте которых сказано, что источники расходятся, противоречат друг другу или не сведены (отобраны по формулировке).
 
@@ -246,9 +246,10 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (1)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (2)</summary>
 
 - Один из трёх циклов по дрожжам противоречит результату. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки. <sub>[hyperbolic-saccharomyces.s-sac-2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 
 </details>
 

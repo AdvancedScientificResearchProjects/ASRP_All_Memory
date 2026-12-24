@@ -211,7 +211,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## Contradictions (15)
+## Contradictions (16)
 
 Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
 
@@ -258,9 +258,10 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (1)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (2)</summary>
 
 - One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are needed. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 
 </details>
 
