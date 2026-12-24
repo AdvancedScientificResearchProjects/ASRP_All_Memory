@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-ecosystem-map
 rows:
 - statement: asrp-ecosystem-map.claims-vs-evidence-count
@@ -6,14 +6,49 @@ rows:
   position: 0
   revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
   source_id: s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t1
+  note: not in excerpt
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: source
+  position: 0
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t2
+  note: not in excerpt
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: source
+  position: 0
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: source
+  position: 0
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 13 pages; 121 total; per-page counts; line 11 has the as-of 2026-Q2 stated-by-project note; evidence tables
-    not in excerpt'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t4
+  note: line 11
 - statement: asrp-ecosystem-map.claims-vs-evidence-count
   slot: also
   position: 0
@@ -22,11 +57,46 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: other 11 pages; 121 total; TRACK_RECORD count 15; Evidence status table lines 59-80 has 14 NOT VERIFIED
-    rows, not 15; note 2026-Q2 stated by project line 11'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t1
+  note: only one table in this page
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 0
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-4a69fdc9d50347351f25b1791405a3d9e3f2a01ecfca8583c96cf2869d019040
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t2
+  note: total across pages not in file
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 0
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-4a69fdc9d50347351f25b1791405a3d9e3f2a01ecfca8583c96cf2869d019040
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t3
+  note: this page has 14 not verified rows (lines 63-80), not 15
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 0
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-4a69fdc9d50347351f25b1791405a3d9e3f2a01ecfca8583c96cf2869d019040
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t4
+  note: line 11
 - statement: asrp-ecosystem-map.claims-vs-evidence-count
   slot: also
   position: 1
@@ -35,24 +105,106 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: other 11 pages; OUTREACH count 14; 121 total; Evidence status table lines 73-90 has 12 NOT VERIFIED rows,
-    not 14; note line 11'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t1
+  note: only one table in this page
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 1
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-23cdbc09fd33862f7c7eb17d0de316c15f82588f8e6710c21a7428b1e8a03fea
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t2
+  note: total across pages not in file
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 1
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-23cdbc09fd33862f7c7eb17d0de316c15f82588f8e6710c21a7428b1e8a03fea
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t3
+  note: this page has 12 not verified rows (lines 77-90), not 14
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 1
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-23cdbc09fd33862f7c7eb17d0de316c15f82588f8e6710c21a7428b1e8a03fea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t4
+  note: line 11
 - statement: asrp-ecosystem-map.claims-vs-evidence-count
   slot: also
   position: 2
   revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
   source_id: s-4c12080eb4b636d797e02773e5390decb70c03f7dd03809de0a7c7f4efeec19f
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: evidence table rows not in excerpt; NOT VERIFIED count 13; Evidence status heading line 118; table rows
-    beyond excerpt; 2026-Q2 note line 11'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t1
+  note: evidence table not in excerpt
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 2
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-4c12080eb4b636d797e02773e5390decb70c03f7dd03809de0a7c7f4efeec19f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t2
+  note: not in excerpt
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 2
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-4c12080eb4b636d797e02773e5390decb70c03f7dd03809de0a7c7f4efeec19f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  slot: also
+  position: 2
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  source_id: s-4c12080eb4b636d797e02773e5390decb70c03f7dd03809de0a7c7f4efeec19f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.claims-vs-evidence-count#t4
+  note: line 11
+- statement: asrp-ecosystem-map.uk-reinstatement-claim
+  slot: source
+  position: 0
+  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  source_id: s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.uk-reinstatement-claim#t1
+  note: ''
 - statement: asrp-ecosystem-map.uk-reinstatement-claim
   slot: source
   position: 0
@@ -61,24 +213,58 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.uk-reinstatement-claim#t2
+  note: line 11 says not independently re-verified; line 17 says reinstatement stage; explicit NOT VERIFIED mark missing
+- statement: asrp-ecosystem-map.uk-reinstatement-claim
+  slot: source
+  position: 0
+  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  source_id: s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Companies House dissolved 2019-03-26; NOT VERIFIED marker; Line 17: UK entity currently on corporate-status
-    reinstatement; no registry data in excerpt'
+  thesis: asrp-ecosystem-map.uk-reinstatement-claim#t3
+  note: not in excerpt
 - statement: asrp-ecosystem-map.uk-reinstatement-claim
   slot: also
   position: 0
   revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
   source_id: s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Companies House dissolved 2019-03-26; line 94 grades UK reinstatement NOT VERIFIED, no registry link; no
-    dissolution date'
+  thesis: asrp-ecosystem-map.uk-reinstatement-claim#t1
+  note: ''
+- statement: asrp-ecosystem-map.uk-reinstatement-claim
+  slot: also
+  position: 0
+  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  source_id: s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.uk-reinstatement-claim#t2
+  note: ''
+- statement: asrp-ecosystem-map.uk-reinstatement-claim
+  slot: also
+  position: 0
+  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  source_id: s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.uk-reinstatement-claim#t3
+  note: line 94 says UK entity not verified, under reinstatement; no dissolution date
 - statement: asrp-ecosystem-map.patron-figure
   slot: source
   position: 0
@@ -89,8 +275,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 22 named patrons; payments STATED only, no records; line 21 gives about 165k stated and list sum 164.1k'
+  thesis: asrp-ecosystem-map.patron-figure#t1
+  note: line 21 gives the sum; count of 22 names not in excerpt
+- statement: asrp-ecosystem-map.patron-figure
+  slot: source
+  position: 0
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t2
+  note: line 21 gives both figures; rounding not stated in excerpt
+- statement: asrp-ecosystem-map.patron-figure
+  slot: source
+  position: 0
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t3
+  note: line 21 says stated, self-reported; payment not mentioned
+- statement: asrp-ecosystem-map.patron-figure
+  slot: source
+  position: 0
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t4
+  note: not in excerpt
 - statement: asrp-ecosystem-map.patron-figure
   slot: also
   position: 0
@@ -101,8 +323,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 95-96: sum 164.1k, 22 names, rounding; paid is STATED, no payment records'
+  thesis: asrp-ecosystem-map.patron-figure#t1
+  note: ''
+- statement: asrp-ecosystem-map.patron-figure
+  slot: also
+  position: 0
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t2
+  note: ''
+- statement: asrp-ecosystem-map.patron-figure
+  slot: also
+  position: 0
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t3
+  note: 'pointer off: line 96'
+- statement: asrp-ecosystem-map.patron-figure
+  slot: also
+  position: 0
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t4
+  note: 'pointer off: line 96'
 - statement: asrp-ecosystem-map.patron-figure
   slot: also
   position: 1
@@ -113,8 +371,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 96 STATED, no payment records; line 95 sum 164.1k, 22 names, rounded 165k
+  thesis: asrp-ecosystem-map.patron-figure#t1
+  note: 'pointer off: line 95'
+- statement: asrp-ecosystem-map.patron-figure
+  slot: also
+  position: 1
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t2
+  note: 'pointer off: line 95'
+- statement: asrp-ecosystem-map.patron-figure
+  slot: also
+  position: 1
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t3
+  note: ''
+- statement: asrp-ecosystem-map.patron-figure
+  slot: also
+  position: 1
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  source_id: s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.patron-figure#t4
+  note: line 96 states no payment records in the repository
 - statement: asrp-ecosystem-map.accreditation-framing
   slot: source
   position: 0
@@ -125,8 +419,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 60 DARPA BAA proposal-portal access 16 Sep 2025; line 56 says none is an award
+  thesis: asrp-ecosystem-map.accreditation-framing#t1
+  note: line 60 date and portal access; heading line 54
+- statement: asrp-ecosystem-map.accreditation-framing
+  slot: source
+  position: 0
+  revision: 9e2100d86b8e93359d654209d140665c5c619de2cc30c722c019a1299380832e
+  source_id: s-c2fadd9d96166b8d6c889f8ace88fbc0420314dce8011adb57cfdf232f132b78
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.accreditation-framing#t2
+  note: 'pointer off: line 56 none is an award; account to submit proposals'
 - statement: asrp-ecosystem-map.six-clusters
   slot: source
   position: 0
@@ -137,8 +443,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: lines 39-44 list all six clusters with the named items
+  thesis: asrp-ecosystem-map.six-clusters#t1
+  note: six items listed at lines 39-44
+- statement: asrp-ecosystem-map.six-clusters
+  slot: source
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t2
+  note: ''
+- statement: asrp-ecosystem-map.six-clusters
+  slot: source
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t3
+  note: ''
+- statement: asrp-ecosystem-map.six-clusters
+  slot: source
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t4
+  note: ''
+- statement: asrp-ecosystem-map.six-clusters
+  slot: source
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t5
+  note: ''
+- statement: asrp-ecosystem-map.six-clusters
+  slot: source
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t6
+  note: ''
+- statement: asrp-ecosystem-map.six-clusters
+  slot: source
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t7
+  note: ''
 - statement: asrp-ecosystem-map.six-clusters
   slot: also
   position: 0
@@ -149,8 +527,116 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: lines 39-44 list all six clusters; line 44 Commerce & Lifestyle
+  thesis: asrp-ecosystem-map.six-clusters#t1
+  note: six items listed at lines 39-44
+- statement: asrp-ecosystem-map.six-clusters
+  slot: also
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t2
+  note: 'pointer off: line 39'
+- statement: asrp-ecosystem-map.six-clusters
+  slot: also
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t3
+  note: 'pointer off: line 40'
+- statement: asrp-ecosystem-map.six-clusters
+  slot: also
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t4
+  note: 'pointer off: line 41'
+- statement: asrp-ecosystem-map.six-clusters
+  slot: also
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t5
+  note: 'pointer off: line 42'
+- statement: asrp-ecosystem-map.six-clusters
+  slot: also
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t6
+  note: 'pointer off: line 43'
+- statement: asrp-ecosystem-map.six-clusters
+  slot: also
+  position: 0
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.six-clusters#t7
+  note: line 44
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: source
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-98f19133443e80c142687e0eb112bd4076a3bea808ebe3bfe49e0a1baaa631b3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t1
+  note: 'pointer off: line 74; courses at line 64, bot biosensor data at line 86'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: source
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-98f19133443e80c142687e0eb112bd4076a3bea808ebe3bfe49e0a1baaa631b3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t2
+  note: line 64
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: source
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-98f19133443e80c142687e0eb112bd4076a3bea808ebe3bfe49e0a1baaa631b3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t3
+  note: 'pointer off: line 74'
 - statement: asrp-ecosystem-map.designed-data-flow
   slot: source
   position: 0
@@ -161,9 +647,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: evidence table NOT VERIFIED marks (student data, Kapusta); Line 64 flow to publications, GFS, GMS; line
-    74 Kapusta rating substrate closes loop; table not shown'
+  thesis: asrp-ecosystem-map.designed-data-flow#t4
+  note: line 64 says stated, not verified; evidence table not in excerpt
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: source
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-98f19133443e80c142687e0eb112bd4076a3bea808ebe3bfe49e0a1baaa631b3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t5
+  note: evidence table not in excerpt; no not-verified mark for this mechanism
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-e67081e24247c2ef7e84a223931b4fd5016f5370e2d037532731e5bd4bec5521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t1
+  note: line 74; bot biosensor data at line 86
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-e67081e24247c2ef7e84a223931b4fd5016f5370e2d037532731e5bd4bec5521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t2
+  note: 'pointer off: line 64'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-e67081e24247c2ef7e84a223931b4fd5016f5370e2d037532731e5bd4bec5521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t3
+  note: line 74
 - statement: asrp-ecosystem-map.designed-data-flow
   slot: also
   position: 0
@@ -172,11 +705,22 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: evidence-table NOT VERIFIED for both claims; line 74: analytic layer, three outputs, Kapusta rating substrate
-    closes loop'
+  thesis: asrp-ecosystem-map.designed-data-flow#t4
+  note: lines 64, 70 say stated, not verified; the evidence table is not in excerpt
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 0
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-e67081e24247c2ef7e84a223931b4fd5016f5370e2d037532731e5bd4bec5521
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t5
+  note: not in excerpt
 - statement: asrp-ecosystem-map.designed-data-flow
   slot: also
   position: 1
@@ -185,11 +729,58 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t1
+  note: line 164 says courses collect biological data that feeds outputs; bot stream and analytical layer not named
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 1
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t2
+  note: line 164 has publications, GFS forecasts, GMS tokens; "consciousness-state" and analytical layer not stated
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 1
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t3
+  note: 'pointer off: line 165; rating mechanism named, "closes the loop" not stated'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 1
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Kapusta closes loop as rating substrate; dream stream; line 164 NOT VERIFIED raw-data feeds publications,
-    GFS, GMS tokens; line 165 Kapusta NOT VERIFIED'
+  thesis: asrp-ecosystem-map.designed-data-flow#t4
+  note: line 164
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 1
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t5
+  note: 'pointer off: line 165'
 - statement: asrp-ecosystem-map.designed-data-flow
   slot: also
   position: 2
@@ -198,11 +789,58 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t1
+  note: 'pointer off: line 164; missing: bot dream-and-biosensor stream, "analytical layer"'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 2
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-30183c05438e320ed94299d0d1e8d3675cfd5c88cc7d2c0a3a600c22a5943a9f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t2
+  note: 'pointer off: line 164; missing: "analytical layer", "consciousness-state" wording'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 2
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-30183c05438e320ed94299d0d1e8d3675cfd5c88cc7d2c0a3a600c22a5943a9f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t3
+  note: 'line 165 describes the rating mechanism; missing: "closes the loop"'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 2
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-30183c05438e320ed94299d0d1e8d3675cfd5c88cc7d2c0a3a600c22a5943a9f
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Kapusta closes loop as rating substrate; flow to analytic layer; line 165 Kapusta mechanism NOT VERIFIED;
-    line 164 raw-data claim NOT VERIFIED'
+  thesis: asrp-ecosystem-map.designed-data-flow#t4
+  note: 'pointer off: line 164'
+- statement: asrp-ecosystem-map.designed-data-flow
+  slot: also
+  position: 2
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  source_id: s-30183c05438e320ed94299d0d1e8d3675cfd5c88cc7d2c0a3a600c22a5943a9f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.designed-data-flow#t5
+  note: line 165
 - statement: asrp-ecosystem-map.inspira-in-daat-stack
   slot: source
   position: 0
@@ -213,9 +851,33 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: DAAT study does not combine them; Line 112: primary placement DAAT Crystal stack, respiratory biosensor,
-    ASRP.drift module; line 115 stack'
+  thesis: asrp-ecosystem-map.inspira-in-daat-stack#t1
+  note: 'pointer off: line 115; respiratory biosensor in crystal stack seen; map lists DAAT Crystal under active development,
+    not planned'
+- statement: asrp-ecosystem-map.inspira-in-daat-stack
+  slot: source
+  position: 0
+  revision: 229b737076709b64af963331c95cf57b3dc8cb7be635b56a8735df711e32e737
+  source_id: s-137d1a943f4006f3e2f7b977222d52ba16b77d3a35a9e8b37998f2fcf322912c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.inspira-in-daat-stack#t2
+  note: line 112
+- statement: asrp-ecosystem-map.inspira-in-daat-stack
+  slot: source
+  position: 0
+  revision: 229b737076709b64af963331c95cf57b3dc8cb7be635b56a8735df711e32e737
+  source_id: s-137d1a943f4006f3e2f7b977222d52ba16b77d3a35a9e8b37998f2fcf322912c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.inspira-in-daat-stack#t3
+  note: not in excerpt
 - statement: asrp-ecosystem-map.inspira-in-daat-stack
   slot: also
   position: 0
@@ -224,11 +886,34 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.inspira-in-daat-stack#t1
+  note: DAAT stack with Inspira-X as respiratory biosensor (lines 112, 115); listed as active development, not planned
+- statement: asrp-ecosystem-map.inspira-in-daat-stack
+  slot: also
+  position: 0
+  revision: 229b737076709b64af963331c95cf57b3dc8cb7be635b56a8735df711e32e737
+  source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: DAAT study does not combine them; planned status; line 115 stack crystal + Inspira-X + neurointerface; line
-    112 drift module'
+  thesis: asrp-ecosystem-map.inspira-in-daat-stack#t2
+  note: 'pointer off: line 112'
+- statement: asrp-ecosystem-map.inspira-in-daat-stack
+  slot: also
+  position: 0
+  revision: 229b737076709b64af963331c95cf57b3dc8cb7be635b56a8735df711e32e737
+  source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.inspira-in-daat-stack#t3
+  note: absence not checkable in excerpt; excerpt describes product as crystal + Inspira-X + neurointerface
 - statement: asrp-ecosystem-map.gms-meta-cluster
   slot: source
   position: 0
@@ -239,20 +924,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 128 GMS binds the five; lines 116, 123 Mental Objects DB, /stock planned
+  thesis: asrp-ecosystem-map.gms-meta-cluster#t1
+  note: line 128
+- statement: asrp-ecosystem-map.gms-meta-cluster
+  slot: source
+  position: 0
+  revision: 02c9bc0459b9aa6cb25aa123d8f0d9a1ff1df5c9c48528604e6edc1788f2ec47
+  source_id: s-96c93e57ce743b99200b1200d5205f52dc0e020b2355468be078a893d73cec3b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.gms-meta-cluster#t2
+  note: 'pointer off: line 116, 123'
 - statement: asrp-ecosystem-map.gms-meta-cluster
   slot: also
   position: 0
   revision: 02c9bc0459b9aa6cb25aa123d8f0d9a1ff1df5c9c48528604e6edc1788f2ec47
   source_id: s-ef1462c69268394f544aff8232865ddb4c0559b822daf66d484c329935371f2e
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Mental Objects DB planned /stock subdomain; line 23 GMS binds the five into one consciousness-economy layer'
+  thesis: asrp-ecosystem-map.gms-meta-cluster#t1
+  note: line 23
+- statement: asrp-ecosystem-map.gms-meta-cluster
+  slot: also
+  position: 0
+  revision: 02c9bc0459b9aa6cb25aa123d8f0d9a1ff1df5c9c48528604e6edc1788f2ec47
+  source_id: s-ef1462c69268394f544aff8232865ddb4c0559b822daf66d484c329935371f2e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.gms-meta-cluster#t2
+  note: not in excerpt
 - statement: asrp-ecosystem-map.gms-meta-cluster
   slot: also
   position: 1
@@ -263,8 +972,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 123 /stock Planned; line 116 Mental Objects DB; line 128 GMS binding
+  thesis: asrp-ecosystem-map.gms-meta-cluster#t1
+  note: 'pointer off: line 128'
+- statement: asrp-ecosystem-map.gms-meta-cluster
+  slot: also
+  position: 1
+  revision: 02c9bc0459b9aa6cb25aa123d8f0d9a1ff1df5c9c48528604e6edc1788f2ec47
+  source_id: s-2f7c8cc35ba937ba716a4e47f61caf2bbbd9d310c5a01120f8cac48bb7256d54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.gms-meta-cluster#t2
+  note: 'pointer off: line 116 names Mental Objects DB; line 123 gives planned status'
+- statement: asrp-ecosystem-map.one-account-claim
+  slot: source
+  position: 0
+  revision: 19ca641e605d28b3c3c633c91986931f6cf6874e8ec45f84eba695d25a1212e4
+  source_id: s-5a6b9f4641f1d6c6de645d88a8f558fb3aead3a421c7f2a3556fd3e0021e7e99
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.one-account-claim#t1
+  note: line 19
 - statement: asrp-ecosystem-map.one-account-claim
   slot: source
   position: 0
@@ -275,9 +1008,8 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: evidence table marks NOT VERIFIED; line 19 one account gives access to all listed services; table beyond
-    excerpt'
+  thesis: asrp-ecosystem-map.one-account-claim#t2
+  note: 'missing: evidence table, NOT VERIFIED label'
 - statement: asrp-ecosystem-map.one-account-claim
   slot: also
   position: 0
@@ -288,8 +1020,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'line 159 NOT VERIFIED: one account gives access to every service'
+  thesis: asrp-ecosystem-map.one-account-claim#t1
+  note: line 159
+- statement: asrp-ecosystem-map.one-account-claim
+  slot: also
+  position: 0
+  revision: 19ca641e605d28b3c3c633c91986931f6cf6874e8ec45f84eba695d25a1212e4
+  source_id: s-ecfa7bbb155e9eb5c84b69d89820cbf4d572dc744625e9605e69ace0436089e0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.one-account-claim#t2
+  note: line 159
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t1
+  note: 'pointer off: line 1-5'
 - statement: asrp-ecosystem-map.k-corpus-2026-12-12
   slot: source
   position: 0
@@ -300,8 +1056,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: manifest lines 6, 13 give different findings and stated counts than the claim
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t2
+  note: line 6 gives a different findings count; raw count not in excerpt
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t3
+  note: 'lines 12 and 14 match proven and open; missing: stated count (line 13 differs)'
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t4
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t5
+  note: 'line 7 gives sources count; missing: resolved, probable, unresolved split'
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t6
+  note: 'pointer off: line 8'
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-12#t7
+  note: 'pointer off: line 11'
 - statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
   slot: source
   position: 0
@@ -312,8 +1128,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 93 STATED, whitepaper lists no plasma article; line 95 agricultural NOT VERIFIED, none on page
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t1
+  note: ''
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: source
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-17cfb5c0731bae5dccf2e92fc437024ff5219eb77d91c2ee7955a7cf5d607194
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t2
+  note: ''
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: source
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-17cfb5c0731bae5dccf2e92fc437024ff5219eb77d91c2ee7955a7cf5d607194
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t3
+  note: ''
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: source
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-17cfb5c0731bae5dccf2e92fc437024ff5219eb77d91c2ee7955a7cf5d607194
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t4
+  note: line 95
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: source
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-17cfb5c0731bae5dccf2e92fc437024ff5219eb77d91c2ee7955a7cf5d607194
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t5
+  note: line 95
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-e9f1e732ba2aa5de22b09d5ca81982768e74d43bc5f29720d1080af9b3c40804
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t1
+  note: line 26-27
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-e9f1e732ba2aa5de22b09d5ca81982768e74d43bc5f29720d1080af9b3c40804
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t2
+  note: not in excerpt
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-e9f1e732ba2aa5de22b09d5ca81982768e74d43bc5f29720d1080af9b3c40804
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t3
+  note: not in excerpt
 - statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
   slot: also
   position: 0
@@ -324,9 +1224,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: STATED grade; whitepaper note; agricultural NOT VERIFIED; line 26 plasma study (published) ticked; evidence
-    list beyond excerpt'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t4
+  note: line 29-30 entry shown with in-progress marker; NOT VERIFIED grade not in excerpt
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 0
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-e9f1e732ba2aa5de22b09d5ca81982768e74d43bc5f29720d1080af9b3c40804
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t5
+  note: absence not checkable in excerpt
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 1
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-3e198c8e27470da4d9e855768544d66c8b0ad1130c59e45a4b5cdcd7a0abadca
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t1
+  note: 'pointer off: line 93'
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 1
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-3e198c8e27470da4d9e855768544d66c8b0ad1130c59e45a4b5cdcd7a0abadca
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t2
+  note: 'pointer off: line 93'
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 1
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-3e198c8e27470da4d9e855768544d66c8b0ad1130c59e45a4b5cdcd7a0abadca
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t3
+  note: 'pointer off: line 93'
 - statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
   slot: also
   position: 1
@@ -337,8 +1284,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 95 agricultural NOT VERIFIED none on page; line 93 plasma STATED, whitepaper note
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t4
+  note: ''
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  slot: also
+  position: 1
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  source_id: s-3e198c8e27470da4d9e855768544d66c8b0ad1130c59e45a4b5cdcd7a0abadca
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t5
+  note: ''
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t1
+  note: lines 1-5
 - statement: asrp-ecosystem-map.k-corpus-2026-12-13
   slot: source
   position: 0
@@ -349,9 +1320,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: raw 178; basis own-text 135, study-text 109; resolved/probable/unresolved; manifest lines 5-14 match documents,
-    findings, sources, core, runs, proven, stated, open'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t2
+  note: 'missing: raw 178'
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t3
+  note: lines 12-14
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t4
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t5
+  note: 'line 7; missing: resolved 15, probable 34, unresolved 1'
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t6
+  note: line 8
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus-2026-12-13#t7
+  note: line 11
+- statement: asrp-ecosystem-map.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: b4b5ecc7da75a69c0c6ca0f9a08ed91d37c9a240bfe4db709597d96f236a74b6
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-evidence-2026-12-13#t1
+  note: not in excerpt
 - statement: asrp-ecosystem-map.k-evidence-2026-12-13
   slot: source
   position: 0
@@ -362,9 +1404,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: E0 107 / E1 137; core by level and basis; line 10 core 66; README says 235 findings, claim implies 244;
-    no E-levels'
+  thesis: asrp-ecosystem-map.k-evidence-2026-12-13#t2
+  note: E0 30; E1 36 (core split not shown)
+- statement: asrp-ecosystem-map.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: b4b5ecc7da75a69c0c6ca0f9a08ed91d37c9a240bfe4db709597d96f236a74b6
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-evidence-2026-12-13#t3
+  note: own-text 39; study-text 27 (core split not shown)
+- statement: asrp-ecosystem-map.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: b4b5ecc7da75a69c0c6ca0f9a08ed91d37c9a240bfe4db709597d96f236a74b6
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-evidence-2026-12-13#t4
+  note: 'labels proven and own-text appear as counts; missing: definition of meaning'
 - statement: asrp-ecosystem-map.k-checks-2026-12-13
   slot: source
   position: 0
@@ -373,11 +1438,46 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:opus-dispute
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 48 findings; verdict counts; money/legal not recorded; line 2-3: corner name ecosystem-map, standard 1.2,
-    checks of own statements against outside sources (full line 3); no counts'
+  thesis: asrp-ecosystem-map.k-checks-2026-12-13#t1
+  note: README line 3 mentions checks against outside sources; 48 findings not shown
+- statement: asrp-ecosystem-map.k-checks-2026-12-13
+  slot: source
+  position: 0
+  revision: f857e441b476773f6cadebebe41247f425928f6d1d595f342d6d6fafee4924b7
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-checks-2026-12-13#t2
+  note: not in excerpt; line 10 gives other counts
+- statement: asrp-ecosystem-map.k-checks-2026-12-13
+  slot: source
+  position: 0
+  revision: f857e441b476773f6cadebebe41247f425928f6d1d595f342d6d6fafee4924b7
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-checks-2026-12-13#t3
+  note: absence not checkable in excerpt
+- statement: asrp-ecosystem-map.k-corpus
+  slot: source
+  position: 0
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus#t1
+  note: lines 1-5
 - statement: asrp-ecosystem-map.k-corpus
   slot: source
   position: 0
@@ -388,9 +1488,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: raw 178; basis split; resolved 15, probable 35, unresolved 0; manifest lines 5-14 match documents, findings,
-    sources, core, runs, status counts'
+  thesis: asrp-ecosystem-map.k-corpus#t2
+  note: 'missing: raw 178 (only core 66 stated)'
+- statement: asrp-ecosystem-map.k-corpus
+  slot: source
+  position: 0
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus#t3
+  note: lines 12-14
+- statement: asrp-ecosystem-map.k-corpus
+  slot: source
+  position: 0
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus#t4
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-corpus
+  slot: source
+  position: 0
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus#t5
+  note: 'missing: resolved 15, probable 35, unresolved 0'
+- statement: asrp-ecosystem-map.k-corpus
+  slot: source
+  position: 0
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus#t6
+  note: line 8
+- statement: asrp-ecosystem-map.k-corpus
+  slot: source
+  position: 0
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  source_id: s-1588d536aac867d74ea78e8f1758def20a426bb9dbc0128c9c8c8f6418148907
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-corpus#t7
+  note: line 11
+- statement: asrp-ecosystem-map.k-evidence
+  slot: source
+  position: 0
+  revision: 50e72681c5903ccc10bcf21ccdcfc4d4200b63eecf52a7875236fe72f0479403
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-evidence#t1
+  note: not in excerpt; excerpt gives other counts
 - statement: asrp-ecosystem-map.k-evidence
   slot: source
   position: 0
@@ -401,22 +1572,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: E0 107 / E1 137; core by level and basis; line 10 core 66; README says 235 findings, claim implies 244;
-    no E-levels'
+  thesis: asrp-ecosystem-map.k-evidence#t2
+  note: line 10 gives core 66; E0 30 and E1 36 not shown
+- statement: asrp-ecosystem-map.k-evidence
+  slot: source
+  position: 0
+  revision: 50e72681c5903ccc10bcf21ccdcfc4d4200b63eecf52a7875236fe72f0479403
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-evidence#t3
+  note: not in excerpt; excerpt gives other counts
+- statement: asrp-ecosystem-map.k-evidence
+  slot: source
+  position: 0
+  revision: 50e72681c5903ccc10bcf21ccdcfc4d4200b63eecf52a7875236fe72f0479403
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-evidence#t4
+  note: not in excerpt
 - statement: asrp-ecosystem-map.k-bridges
   slot: source
   position: 0
   revision: 404c2ebaa6226bca2697c748c1efca8ee6c6b55673b2280c87edb8c299600142
   source_id: s-518a196002458b92f235bfe04038044ddc4efd26e3da38245cf9e0a752b8312b
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: fable:opus-dispute
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 60 links; relation/strength counts; target corners; line 2: corner ecosystem-map; lines 1-4: one document
-    record; no link counts or targets visible'
+  thesis: asrp-ecosystem-map.k-bridges#t1
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-bridges
+  slot: source
+  position: 0
+  revision: 404c2ebaa6226bca2697c748c1efca8ee6c6b55673b2280c87edb8c299600142
+  source_id: s-518a196002458b92f235bfe04038044ddc4efd26e3da38245cf9e0a752b8312b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-bridges#t2
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-bridges
+  slot: source
+  position: 0
+  revision: 404c2ebaa6226bca2697c748c1efca8ee6c6b55673b2280c87edb8c299600142
+  source_id: s-518a196002458b92f235bfe04038044ddc4efd26e3da38245cf9e0a752b8312b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-bridges#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-bridges
+  slot: source
+  position: 0
+  revision: 404c2ebaa6226bca2697c748c1efca8ee6c6b55673b2280c87edb8c299600142
+  source_id: s-518a196002458b92f235bfe04038044ddc4efd26e3da38245cf9e0a752b8312b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-bridges#t4
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-bridges
+  slot: source
+  position: 0
+  revision: 404c2ebaa6226bca2697c748c1efca8ee6c6b55673b2280c87edb8c299600142
+  source_id: s-518a196002458b92f235bfe04038044ddc4efd26e3da38245cf9e0a752b8312b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-bridges#t5
+  note: not in excerpt
 - statement: asrp-ecosystem-map.k-checks
   slot: source
   position: 0
@@ -425,24 +1666,94 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:opus-dispute
+  judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 48 findings; verdict counts; money/legal not recorded; line 2-3: corner name ecosystem-map, standard 1.2,
-    checks of own statements against outside sources (full line 3); no counts'
+  thesis: asrp-ecosystem-map.k-checks#t1
+  note: checks against outside sources stated line 3; 48 findings not there (235 total)
+- statement: asrp-ecosystem-map.k-checks
+  slot: source
+  position: 0
+  revision: eee1c76c3dea3d8531438c9530a610239941e0b00ba93c51de9681f6a64a2a60
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-checks#t2
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-checks
+  slot: source
+  position: 0
+  revision: eee1c76c3dea3d8531438c9530a610239941e0b00ba93c51de9681f6a64a2a60
+  source_id: s-03d1106b40ef3b0a0339ef65ccbf9fd3d521af4146edab0ca79d1b856fa83afc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-checks#t3
+  note: absence not checkable in excerpt
 - statement: asrp-ecosystem-map.k-claims
   slot: source
   position: 0
   revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
   source_id: s-d655509bc35ad137279ea2458d2d6788b3406eb71f2d67c525b347ef81dae67f
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 28 claims; 20 passed, 8 failed; 20 as facts, 0 routed; lines 1-16 are the registry header; counts not in
-    excerpt'
+  thesis: asrp-ecosystem-map.k-claims#t1
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-claims
+  slot: source
+  position: 0
+  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  source_id: s-d655509bc35ad137279ea2458d2d6788b3406eb71f2d67c525b347ef81dae67f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-claims#t2
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-claims
+  slot: source
+  position: 0
+  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  source_id: s-d655509bc35ad137279ea2458d2d6788b3406eb71f2d67c525b347ef81dae67f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-claims#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-claims
+  slot: source
+  position: 0
+  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  source_id: s-d655509bc35ad137279ea2458d2d6788b3406eb71f2d67c525b347ef81dae67f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-claims#t4
+  note: not in excerpt
+- statement: asrp-ecosystem-map.k-claims
+  slot: source
+  position: 0
+  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  source_id: s-d655509bc35ad137279ea2458d2d6788b3406eb71f2d67c525b347ef81dae67f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.k-claims#t5
+  note: not in excerpt
 - statement: asrp-ecosystem-map.kc-three-grade-evidence-scale
   slot: source
   position: 0
@@ -453,8 +1764,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 10-15 claim_en states the three-word scale and four pages verbatim
+  thesis: asrp-ecosystem-map.kc-three-grade-evidence-scale#t1
+  note: 'pointer off: line 10-12'
+- statement: asrp-ecosystem-map.kc-three-grade-evidence-scale
+  slot: source
+  position: 0
+  revision: 77e8404c6f9c675d6cac93b4f40500d9c3500bb8e1d4a3abdfafedd144972d27
+  source_id: s-fc9745f69e2d04711e0635ede4bdf2b58064a4859315447d82f24692e1766207
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-three-grade-evidence-scale#t2
+  note: 'pointer off: line 10-12'
+- statement: asrp-ecosystem-map.kc-three-grade-evidence-scale
+  slot: source
+  position: 0
+  revision: 77e8404c6f9c675d6cac93b4f40500d9c3500bb8e1d4a3abdfafedd144972d27
+  source_id: s-fc9745f69e2d04711e0635ede4bdf2b58064a4859315447d82f24692e1766207
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-three-grade-evidence-scale#t3
+  note: 'pointer off: line 10-12'
+- statement: asrp-ecosystem-map.kc-three-grade-evidence-scale
+  slot: source
+  position: 0
+  revision: 77e8404c6f9c675d6cac93b4f40500d9c3500bb8e1d4a3abdfafedd144972d27
+  source_id: s-fc9745f69e2d04711e0635ede4bdf2b58064a4859315447d82f24692e1766207
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-three-grade-evidence-scale#t4
+  note: 'pointer off: line 10-12'
 - statement: asrp-ecosystem-map.kc-verified-defined-two-ways
   slot: source
   position: 0
@@ -465,21 +1812,176 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: lines 156-158 claim_en matches the claim text verbatim
+  thesis: asrp-ecosystem-map.kc-verified-defined-two-ways#t1
+  note: 'pointer off: line 156-158'
+- statement: asrp-ecosystem-map.kc-verified-defined-two-ways
+  slot: source
+  position: 0
+  revision: d1a715d2689a473ea5f2018aa5e04e8920948e466b5b1c6762106f5e75ccc246
+  source_id: s-1530aefe21e03032700713c25e027ec5bb9f98c0db8f0c6adf0b6f64f1f11440
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-verified-defined-two-ways#t2
+  note: 'pointer off: line 156-158'
+- statement: asrp-ecosystem-map.kc-verified-defined-two-ways
+  slot: source
+  position: 0
+  revision: d1a715d2689a473ea5f2018aa5e04e8920948e466b5b1c6762106f5e75ccc246
+  source_id: s-1530aefe21e03032700713c25e027ec5bb9f98c0db8f0c6adf0b6f64f1f11440
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-verified-defined-two-ways#t3
+  note: 'pointer off: line 156-158'
+- statement: asrp-ecosystem-map.kc-verified-defined-two-ways
+  slot: source
+  position: 0
+  revision: d1a715d2689a473ea5f2018aa5e04e8920948e466b5b1c6762106f5e75ccc246
+  source_id: s-1530aefe21e03032700713c25e027ec5bb9f98c0db8f0c6adf0b6f64f1f11440
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-verified-defined-two-ways#t4
+  note: 'pointer off: line 156-158'
 - statement: asrp-ecosystem-map.kc-one-cross-linked-system
   slot: source
   position: 0
   revision: 3bdc2edd0993e8d41a93dfeecfa9c26361706745edc7956343ca1b779aecdedb
   source_id: s-e7d19ea760a218904df8f075d9ad746a993f6849dadf131a911732f720f04826
-  support: partial
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-one-cross-linked-system#t1
+  note: ''
+- statement: asrp-ecosystem-map.kc-one-cross-linked-system
+  slot: source
+  position: 0
+  revision: 3bdc2edd0993e8d41a93dfeecfa9c26361706745edc7956343ca1b779aecdedb
+  source_id: s-e7d19ea760a218904df8f075d9ad746a993f6849dadf131a911732f720f04826
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:221: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-one-cross-linked-system#t2
+  note: 'pointer off: line 222-224'
+- statement: asrp-ecosystem-map.kc-one-cross-linked-system
+  slot: source
+  position: 0
+  revision: 3bdc2edd0993e8d41a93dfeecfa9c26361706745edc7956343ca1b779aecdedb
+  source_id: s-e7d19ea760a218904df8f075d9ad746a993f6849dadf131a911732f720f04826
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-one-cross-linked-system#t3
+  note: 'pointer off: line 222-224'
+- statement: asrp-ecosystem-map.kc-one-cross-linked-system
+  slot: source
+  position: 0
+  revision: 3bdc2edd0993e8d41a93dfeecfa9c26361706745edc7956343ca1b779aecdedb
+  source_id: s-e7d19ea760a218904df8f075d9ad746a993f6849dadf131a911732f720f04826
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-one-cross-linked-system#t4
+  note: 'pointer off: line 222-224'
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t1
+  note: lines 444-445 and member eco-gms-active
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t2
+  note: line 445
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t3
+  note: line 445-446 and member eco-gms-binds
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t4
+  note: claim text line 446
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t5
+  note: claim text line 447
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t6
+  note: claim text line 447
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  slot: source
+  position: 0
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t7
+  note: claim text line 447-448
 - statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
   slot: source
   position: 0
@@ -490,126 +1992,548 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:443: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t8
+  note: claim text line 447-448; code reports not shown
 - statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
   slot: source
   position: 0
   revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
   source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:531: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t1
+  note: 'pointer off: line 532-533'
+- statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
+  slot: source
+  position: 0
+  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t2
+  note: 'pointer off: line 532-533'
+- statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
+  slot: source
+  position: 0
+  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t3
+  note: 'pointer off: line 532-533'
+- statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
+  slot: source
+  position: 0
+  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t4
+  note: 'pointer off: line 534-535'
+- statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
+  slot: source
+  position: 0
+  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t5
+  note: 'pointer off: line 534-535'
+- statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
+  slot: source
+  position: 0
+  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t6
+  note: 'pointer off: line 535'
 - statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
   slot: source
   position: 0
   revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
   source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:607: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t1
+  note: 'pointer off: line 608-611'
+- statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
+  slot: source
+  position: 0
+  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t2
+  note: 'pointer off: line 608-611'
+- statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
+  slot: source
+  position: 0
+  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t3
+  note: 'pointer off: line 608-611'
+- statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
+  slot: source
+  position: 0
+  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t4
+  note: 'pointer off: line 608-611'
+- statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
+  slot: source
+  position: 0
+  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t5
+  note: 'pointer off: line 608-611'
+- statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
+  slot: source
+  position: 0
+  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t6
+  note: 'pointer off: line 608-611'
 - statement: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
   slot: source
   position: 0
   revision: beb37f77f668c7e7cda73c6f7aba2c15992a4801924023667f2fb4741b2a6f46
   source_id: s-f86b3fbcb3d6e161730a430a97e4f57db6c13dd34ad97423d543b4c14c5e1fcf
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:692: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t1
+  note: ''
+- statement: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
+  slot: source
+  position: 0
+  revision: beb37f77f668c7e7cda73c6f7aba2c15992a4801924023667f2fb4741b2a6f46
+  source_id: s-f86b3fbcb3d6e161730a430a97e4f57db6c13dd34ad97423d543b4c14c5e1fcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t2
+  note: ''
+- statement: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
+  slot: source
+  position: 0
+  revision: beb37f77f668c7e7cda73c6f7aba2c15992a4801924023667f2fb4741b2a6f46
+  source_id: s-f86b3fbcb3d6e161730a430a97e4f57db6c13dd34ad97423d543b4c14c5e1fcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t3
+  note: ''
+- statement: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
+  slot: source
+  position: 0
+  revision: beb37f77f668c7e7cda73c6f7aba2c15992a4801924023667f2fb4741b2a6f46
+  source_id: s-f86b3fbcb3d6e161730a430a97e4f57db6c13dd34ad97423d543b4c14c5e1fcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t4
+  note: ''
 - statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
   slot: source
   position: 0
   revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
   source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:767: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-uap-line-beyond-checks#t1
+  note: lines 768
+- statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
+  slot: source
+  position: 0
+  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-uap-line-beyond-checks#t2
+  note: lines 768-769
+- statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
+  slot: source
+  position: 0
+  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-uap-line-beyond-checks#t3
+  note: line 769
+- statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
+  slot: source
+  position: 0
+  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-uap-line-beyond-checks#t4
+  note: lines 769-770
+- statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
+  slot: source
+  position: 0
+  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-uap-line-beyond-checks#t5
+  note: lines 770-771
+- statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
+  slot: source
+  position: 0
+  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-uap-line-beyond-checks#t6
+  note: line 771
 - statement: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
   slot: source
   position: 0
   revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
   source_id: s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:839: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t1
+  note: ''
+- statement: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
+  slot: source
+  position: 0
+  revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
+  source_id: s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t2
+  note: ''
+- statement: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
+  slot: source
+  position: 0
+  revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
+  source_id: s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t3
+  note: lines 840-842 state both graded NOT VERIFIED by README and research-and-IP page
+- statement: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
+  slot: source
+  position: 0
+  revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
+  source_id: s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t4
+  note: lines 841-842 state DARPA item is portal access, not an award
+- statement: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
+  slot: source
+  position: 0
+  revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
+  source_id: s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t5
+  note: ''
 - statement: asrp-ecosystem-map.kc-en-ru-versions-differ
   slot: source
   position: 0
   revision: 8963b57af46b80c4ee07c4058c52890ceaa8696c308f8ccd8f7cae76016101d7
   source_id: s-8e5cca1793e0b3f8797c4584e5adb00ca64614671e2d1439dbd44d64cc2ea37f
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1133: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-en-ru-versions-differ#t1
+  note: ''
+- statement: asrp-ecosystem-map.kc-en-ru-versions-differ
+  slot: source
+  position: 0
+  revision: 8963b57af46b80c4ee07c4058c52890ceaa8696c308f8ccd8f7cae76016101d7
+  source_id: s-8e5cca1793e0b3f8797c4584e5adb00ca64614671e2d1439dbd44d64cc2ea37f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-en-ru-versions-differ#t2
+  note: ''
+- statement: asrp-ecosystem-map.kc-en-ru-versions-differ
+  slot: source
+  position: 0
+  revision: 8963b57af46b80c4ee07c4058c52890ceaa8696c308f8ccd8f7cae76016101d7
+  source_id: s-8e5cca1793e0b3f8797c4584e5adb00ca64614671e2d1439dbd44d64cc2ea37f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-en-ru-versions-differ#t3
+  note: ''
+- statement: asrp-ecosystem-map.kc-en-ru-versions-differ
+  slot: source
+  position: 0
+  revision: 8963b57af46b80c4ee07c4058c52890ceaa8696c308f8ccd8f7cae76016101d7
+  source_id: s-8e5cca1793e0b3f8797c4584e5adb00ca64614671e2d1439dbd44d64cc2ea37f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-en-ru-versions-differ#t4
+  note: ''
 - statement: asrp-ecosystem-map.kc-grounded-in-own-publications
   slot: source
   position: 0
   revision: 30c39ad781553b0085ae83d9638c0a2d20acdad52fd62cd41179693cacf2e419
   source_id: s-45aafa46005170bac0cb514582182c66f9b16f314ec52e6fbcaa2bd676403a27
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1273: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-grounded-in-own-publications#t1
+  note: 'pointer off: line 1274-1276'
+- statement: asrp-ecosystem-map.kc-grounded-in-own-publications
+  slot: source
+  position: 0
+  revision: 30c39ad781553b0085ae83d9638c0a2d20acdad52fd62cd41179693cacf2e419
+  source_id: s-45aafa46005170bac0cb514582182c66f9b16f314ec52e6fbcaa2bd676403a27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-grounded-in-own-publications#t2
+  note: 'pointer off: line 1274-1276'
+- statement: asrp-ecosystem-map.kc-grounded-in-own-publications
+  slot: source
+  position: 0
+  revision: 30c39ad781553b0085ae83d9638c0a2d20acdad52fd62cd41179693cacf2e419
+  source_id: s-45aafa46005170bac0cb514582182c66f9b16f314ec52e6fbcaa2bd676403a27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-grounded-in-own-publications#t3
+  note: 'pointer off: line 1274-1276'
+- statement: asrp-ecosystem-map.kc-grounded-in-own-publications
+  slot: source
+  position: 0
+  revision: 30c39ad781553b0085ae83d9638c0a2d20acdad52fd62cd41179693cacf2e419
+  source_id: s-45aafa46005170bac0cb514582182c66f9b16f314ec52e6fbcaa2bd676403a27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-grounded-in-own-publications#t4
+  note: 'pointer off: line 1274-1276'
 - statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
   slot: source
   position: 0
   revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
   source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
-  support: partial
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t1
+  note: 'pointer off: line 1345-1348'
+- statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
+  slot: source
+  position: 0
+  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1344: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t2
+  note: 'pointer off: line 1345-1347'
+- statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
+  slot: source
+  position: 0
+  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t3
+  note: 'pointer off: line 1345-1348'
+- statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
+  slot: source
+  position: 0
+  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t4
+  note: 'pointer off: line 1346-1348'
+- statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
+  slot: source
+  position: 0
+  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t5
+  note: 'pointer off: line 1345-1348'
+- statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
+  slot: source
+  position: 0
+  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t6
+  note: 'pointer off: line 1345-1348'
 - statement: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf
   slot: source
   position: 0
   revision: 060903cbc5829919cf8d71dcb8ae192cad195a6daefa730d5596f8d5bff8bab6
   source_id: s-5bc47b16ac75b9f0cb1c2e2ae0b0a0b4ccd63ec6561e2df1d60788c83a24b013
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1493: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t1
+  note: lines 1494-1497
+- statement: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf
+  slot: source
+  position: 0
+  revision: 060903cbc5829919cf8d71dcb8ae192cad195a6daefa730d5596f8d5bff8bab6
+  source_id: s-5bc47b16ac75b9f0cb1c2e2ae0b0a0b4ccd63ec6561e2df1d60788c83a24b013
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t2
+  note: lines 1494-1495
+- statement: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf
+  slot: source
+  position: 0
+  revision: 060903cbc5829919cf8d71dcb8ae192cad195a6daefa730d5596f8d5bff8bab6
+  source_id: s-5bc47b16ac75b9f0cb1c2e2ae0b0a0b4ccd63ec6561e2df1d60788c83a24b013
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t3
+  note: lines 1495-1496
+- statement: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf
+  slot: source
+  position: 0
+  revision: 060903cbc5829919cf8d71dcb8ae192cad195a6daefa730d5596f8d5bff8bab6
+  source_id: s-5bc47b16ac75b9f0cb1c2e2ae0b0a0b4ccd63ec6561e2df1d60788c83a24b013
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t4
+  note: lines 1496-1497
 - statement: asrp-ecosystem-map.kc-market-work-contradicts-own-figures
   slot: source
   position: 0
@@ -628,14 +2552,61 @@ rows:
   position: 0
   revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
   source_id: s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74
-  support: partial
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t1
+  note: 'pointer off: line 1639-1641'
+- statement: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
+  slot: source
+  position: 0
+  revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
+  source_id: s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t2
+  note: 'pointer off: line 1639-1641'
+- statement: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
+  slot: source
+  position: 0
+  revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
+  source_id: s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1638: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t3
+  note: lines 1639-1641 sleep-economy range unconfirmed
+- statement: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
+  slot: source
+  position: 0
+  revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
+  source_id: s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t4
+  note: lines 1640-1641 cocoa rise unconfirmed
+- statement: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
+  slot: source
+  position: 0
+  revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
+  source_id: s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t5
+  note: line 1641 NFT 'now' figure contradicted
 - statement: asrp-ecosystem-map.kc-40m-claim-graded-two-ways
   slot: source
   position: 0
@@ -654,40 +2625,193 @@ rows:
   position: 0
   revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
   source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1852: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t1
+  note: 'pointer off: line 1853-1856'
+- statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
+  slot: source
+  position: 0
+  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t2
+  note: 'pointer off: line 1853-1856'
+- statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
+  slot: source
+  position: 0
+  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t3
+  note: 'pointer off: line 1853-1856'
+- statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
+  slot: source
+  position: 0
+  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t4
+  note: 'pointer off: line 1853-1856'
+- statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
+  slot: source
+  position: 0
+  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t5
+  note: 'pointer off: line 1853-1856'
+- statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
+  slot: source
+  position: 0
+  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t6
+  note: 'pointer off: line 1853-1856'
 - statement: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
   slot: source
   position: 0
   revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
   source_id: s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476
-  support: partial
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t1
+  note: 'pointer off: line 1919-1921'
+- statement: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
+  slot: source
+  position: 0
+  revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
+  source_id: s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t2
+  note: 'pointer off: line 1919-1921'
+- statement: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
+  slot: source
+  position: 0
+  revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
+  source_id: s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1918: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t3
+  note: line 1919-1921
+- statement: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
+  slot: source
+  position: 0
+  revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
+  source_id: s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t4
+  note: line 1920-1921
+- statement: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
+  slot: source
+  position: 0
+  revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
+  source_id: s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t5
+  note: line 1921
 - statement: asrp-ecosystem-map.kc-pages-limit-their-own-claims
   slot: source
   position: 0
   revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
   source_id: s-7067ec201d2458ab09a38f4219b0f03a64ac604ba60f8cec065bc0befca5f533
-  support: partial
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t1
+  note: 'pointer off: line 1979-1981'
+- statement: asrp-ecosystem-map.kc-pages-limit-their-own-claims
+  slot: source
+  position: 0
+  revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
+  source_id: s-7067ec201d2458ab09a38f4219b0f03a64ac604ba60f8cec065bc0befca5f533
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t2
+  note: 'pointer off: line 1979-1981'
+- statement: asrp-ecosystem-map.kc-pages-limit-their-own-claims
+  slot: source
+  position: 0
+  revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
+  source_id: s-7067ec201d2458ab09a38f4219b0f03a64ac604ba60f8cec065bc0befca5f533
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t3
+  note: 'pointer off: line 1979-1981'
+- statement: asrp-ecosystem-map.kc-pages-limit-their-own-claims
+  slot: source
+  position: 0
+  revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
+  source_id: s-7067ec201d2458ab09a38f4219b0f03a64ac604ba60f8cec065bc0befca5f533
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t4
+  note: 'pointer off: line 1979-1981'
+- statement: asrp-ecosystem-map.components-live-4
+  slot: source
+  position: 0
+  revision: 03703e87ddd0ed0983cd361562b9b648b6f81dc1cea0531136aa754d4f86cf12
+  source_id: s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: underlying page statements not in excerpt; claim is cross-page comparison; claims.yaml:1978: claim record
-    itself, no source page text shown'
+  thesis: asrp-ecosystem-map.components-live-4#t1
+  note: 'line 93: 4 public services online'
 - statement: asrp-ecosystem-map.components-live-4
   slot: source
   position: 0
@@ -696,10 +2820,34 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.components-live-4#t2
+  note: 4 public services stated; names not listed in excerpt
+- statement: asrp-ecosystem-map.components-live-4
+  slot: source
+  position: 0
+  revision: 03703e87ddd0ed0983cd361562b9b648b6f81dc1cea0531136aa754d4f86cf12
+  source_id: s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.components-live-4#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.components-active-development-12
+  slot: source
+  position: 0
+  revision: 4015696b279ab9f48fb7d94c668ec5487f3d84d243871278abf841668911825f
+  source_id: s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: service names; dated 2026-Q2; line 93: "4 public services online"; names and date not in excerpt'
+  thesis: asrp-ecosystem-map.components-active-development-12#t1
+  note: ''
 - statement: asrp-ecosystem-map.components-active-development-12
   slot: source
   position: 0
@@ -708,11 +2856,34 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: label definition; YouTube channel/not shipped; line 93: "12 components listed as in active development";
-    definition lines 274-276 outside excerpt'
+  thesis: asrp-ecosystem-map.components-active-development-12#t2
+  note: line 93 uses the label; definition missing
+- statement: asrp-ecosystem-map.components-active-development-12
+  slot: source
+  position: 0
+  revision: 4015696b279ab9f48fb7d94c668ec5487f3d84d243871278abf841668911825f
+  source_id: s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.components-active-development-12#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.components-active-development-12
+  slot: source
+  position: 0
+  revision: 4015696b279ab9f48fb7d94c668ec5487f3d84d243871278abf841668911825f
+  source_id: s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.components-active-development-12#t4
+  note: line 93 counts services online and components separately; distinction not stated
 - statement: asrp-ecosystem-map.components-planned-3
   slot: source
   position: 0
@@ -723,8 +2894,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'line 269: "Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding"; 2026-Q2 at line 279'
+  thesis: asrp-ecosystem-map.components-planned-3#t1
+  note: line 269
+- statement: asrp-ecosystem-map.components-planned-3
+  slot: source
+  position: 0
+  revision: 8f2ffd81bba93eb43593a0fd35480f92b04195323c433cf808669e03d8e69ba6
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.components-planned-3#t2
+  note: line 269
 - statement: asrp-ecosystem-map.studies-seven-stated
   slot: source
   position: 0
@@ -735,9 +2918,105 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Plants/Fish Caviar listed, marked not counted; 957c07f count of 7; Line 269: 5 public studies of 14, hub
-    statuses, checked 2026-12-21, other 9 private; line 276-278'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t1
+  note: line 269 shows 5 of 14 studies; absence of a count of 7 not checkable in excerpt
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: source
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t2
+  note: ''
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: source
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t3
+  note: ''
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: source
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t4
+  note: ''
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: source
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t5
+  note: lines 276-278 say two more lines are planned preregistrations, not studies yet; the exact marking and study names
+    not in excerpt
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: source
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t6
+  note: not in excerpt
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: source
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t7
+  note: not in excerpt
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t1
+  note: README says 14 studies, 5 public (line 330); no 7 count; no-longer claim not checkable
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t2
+  note: line 330 gives 14 and 5; per-study hub statuses and check date missing
 - statement: asrp-ecosystem-map.studies-seven-stated
   slot: also
   position: 0
@@ -748,9 +3027,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 5-study statuses incl. QTDSA; 957c07f count; line 337: Plants "not counted as a study by the Research Hub";
-    rest of claim not here'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t3
+  note: 'lines 332-335 show UAP, plasma, agricultural, yeast with stage words; missing: QTDSA sensor array, "available" status'
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t4
+  note: line 330 gives 5 public; nine private not named not stated
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t5
+  note: line 337-338
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t6
+  note: 7 items listed lines 332-338; commit and explicit count of 7 not in excerpt
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 0
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t7
+  note: Plants and Fish Caviar listed lines 337-338; QTDSA exclusion not checkable; commit not shown
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 1
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t1
+  note: absence not checkable in excerpt; line 330 gives 14 studies, 5 public
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 1
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t2
+  note: line 330 has 14 studies and 5 public; missing check date
 - statement: asrp-ecosystem-map.studies-seven-stated
   slot: also
   position: 1
@@ -761,9 +3111,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 5-study statuses incl. QTDSA; 957c07f count; line 338: Fish Caviar "not counted as a study by the Research
-    Hub"; rest of claim not here'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t3
+  note: 'lines 332, 334 match; missing: Blood plasma, Yeast, QTDSA statuses'
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 1
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t4
+  note: line 336 names one private study; other 9 not mentioned
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 1
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t5
+  note: line 337-338
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 1
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t6
+  note: lines 332-338 list seven studies; commit and count not stated
+- statement: asrp-ecosystem-map.studies-seven-stated
+  slot: also
+  position: 1
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.studies-seven-stated#t7
+  note: lines 337-338 list Plants and Fish Caviar, QTDSA absent; commit not shown
 - statement: asrp-ecosystem-map.stated-chocolate-60-bars
   slot: source
   position: 0
@@ -809,10 +3206,46 @@ rows:
   support: supports
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-repo-portfolio-1-81m#t1
+  note: ''
+- statement: asrp-ecosystem-map.model-repo-portfolio-1-81m
+  slot: source
+  position: 0
+  revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
+  source_id: s-2cc2d3ae4cbd0400a82a0db8e742d67634b72c39daa3d0d6318719a77c6129f3
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'line 30: (amount) cost basis, (amount) newly measured, tools/ecosystem_valuation.py; line 25 not market price'
+  thesis: asrp-ecosystem-map.model-repo-portfolio-1-81m#t2
+  note: line 30
+- statement: asrp-ecosystem-map.model-repo-portfolio-1-81m
+  slot: source
+  position: 0
+  revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
+  source_id: s-2cc2d3ae4cbd0400a82a0db8e742d67634b72c39daa3d0d6318719a77c6129f3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-repo-portfolio-1-81m#t3
+  note: 'missing: cost approach wording'
+- statement: asrp-ecosystem-map.model-repo-portfolio-1-81m
+  slot: source
+  position: 0
+  revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
+  source_id: s-2cc2d3ae4cbd0400a82a0db8e742d67634b72c39daa3d0d6318719a77c6129f3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-repo-portfolio-1-81m#t4
+  note: 'line 30 cost basis; pointer off: line 22-25 says neither basis is a market price'
 - statement: asrp-ecosystem-map.model-web-properties-140-7k
   slot: source
   position: 0
@@ -823,8 +3256,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'line 31: (amount), content measured + platform analogies; four domains named'
+  thesis: asrp-ecosystem-map.model-web-properties-140-7k#t1
+  note: ''
+- statement: asrp-ecosystem-map.model-web-properties-140-7k
+  slot: source
+  position: 0
+  revision: 25df363529867809254597647b1b01b73d8a0c67195fdd469c41950689a52d7d
+  source_id: s-741ac77109775006a4df6afce1fc84a5d907195439e72511776c985b431b6e79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-web-properties-140-7k#t2
+  note: ''
 - statement: asrp-ecosystem-map.model-asset-core-1-28m
   slot: source
   position: 0
@@ -835,21 +3280,116 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'line 29: (amount) at P50, (amount) P10-P90, valuation models 2026-12-01'
+  thesis: asrp-ecosystem-map.model-asset-core-1-28m#t1
+  note: line 29
+- statement: asrp-ecosystem-map.model-asset-core-1-28m
+  slot: source
+  position: 0
+  revision: 8bd4c756bb7aa982456b9b4ecd951b7196dbd36ca5e2132d74b159cdf7df49b2
+  source_id: s-d81cdb905fa50c81687fc133eab9f8b784601f95e8d15550997e29d77618409e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-asset-core-1-28m#t2
+  note: ''
+- statement: asrp-ecosystem-map.model-asset-core-1-28m
+  slot: source
+  position: 0
+  revision: 8bd4c756bb7aa982456b9b4ecd951b7196dbd36ca5e2132d74b159cdf7df49b2
+  source_id: s-d81cdb905fa50c81687fc133eab9f8b784601f95e8d15550997e29d77618409e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-asset-core-1-28m#t3
+  note: ''
 - statement: asrp-ecosystem-map.model-base-scenario-4-6m
   slot: source
   position: 0
   revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
   source_id: s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: MODEL grade; 3-5M dashboard text; conservative range variants; line 34: base scenario (amount), scorecard
-    mid + portfolio + patron validation; inconsistencies not in excerpt'
+  thesis: asrp-ecosystem-map.model-base-scenario-4-6m#t1
+  note: ''
+- statement: asrp-ecosystem-map.model-base-scenario-4-6m
+  slot: source
+  position: 0
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
+  source_id: s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-base-scenario-4-6m#t2
+  note: ''
+- statement: asrp-ecosystem-map.model-base-scenario-4-6m
+  slot: source
+  position: 0
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
+  source_id: s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-base-scenario-4-6m#t3
+  note: not in excerpt
+- statement: asrp-ecosystem-map.model-base-scenario-4-6m
+  slot: source
+  position: 0
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
+  source_id: s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-base-scenario-4-6m#t4
+  note: not in excerpt
+- statement: asrp-ecosystem-map.model-base-scenario-4-6m
+  slot: source
+  position: 0
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
+  source_id: s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-base-scenario-4-6m#t5
+  note: not in excerpt
+- statement: asrp-ecosystem-map.model-upside-scenario-10-22m
+  slot: source
+  position: 0
+  revision: 944f5487dc46c5e92b8b81b1b084e60952c84863282a0dd1edc5b9be3a59337d
+  source_id: s-825708f848c8560fe605a40080d5228900caeba6ebf95b7faf30e8e1c58cbd53
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-upside-scenario-10-22m#t1
+  note: ''
+- statement: asrp-ecosystem-map.model-upside-scenario-10-22m
+  slot: source
+  position: 0
+  revision: 944f5487dc46c5e92b8b81b1b084e60952c84863282a0dd1edc5b9be3a59337d
+  source_id: s-825708f848c8560fe605a40080d5228900caeba6ebf95b7faf30e8e1c58cbd53
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-ecosystem-map.model-upside-scenario-10-22m#t2
+  note: line 35
 - statement: asrp-ecosystem-map.model-upside-scenario-10-22m
   slot: source
   position: 0
@@ -860,5 +3400,5 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: MODEL grade; line 35: upside (amount) only IF patents granted AND B2G/B2B contracts land; not a forecast'
+  thesis: asrp-ecosystem-map.model-upside-scenario-10-22m#t3
+  note: 'conditional, not a forecast stated; missing: MODEL grade'

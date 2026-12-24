@@ -1,6 +1,30 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: doe-los-alamos
 rows:
+- statement: doe-los-alamos.c22-first-reader
+  slot: source
+  position: 0
+  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: doe-los-alamos.c22-first-reader#t1
+  note: line 112 mentions DOE only as a source of declassified records; no first-reader claim
+- statement: doe-los-alamos.c22-first-reader
+  slot: source
+  position: 0
+  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: doe-los-alamos.c22-first-reader#t2
+  note: not in excerpt
 - statement: doe-los-alamos.c22-first-reader
   slot: source
   position: 0
@@ -11,6 +35,29 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: absence not checkable in excerpt; LANL; line 112: DOE appears among PURSUE records; no first-reader claim
-    seen'
+  thesis: doe-los-alamos.c22-first-reader#t3
+  note: line 112 lists DOE among PURSUE record sources; "only" and LANL not checkable
+- statement: doe-los-alamos.c22-first-reader
+  slot: source
+  position: 0
+  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: doe-los-alamos.c22-first-reader#t4
+  note: not in excerpt
+- statement: doe-los-alamos.c22-first-reader
+  slot: source
+  position: 0
+  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: doe-los-alamos.c22-first-reader#t5
+  note: not in excerpt

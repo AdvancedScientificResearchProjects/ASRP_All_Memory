@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: extrasensory
 rows:
 - statement: extrasensory.public-catalog-entry-2026-12-21
@@ -6,62 +6,241 @@ rows:
   position: 0
   revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
   source_id: s-e238cb777cf05c34d5845d259a2a70acaf3fa738211a6454d90a5a05472e4feb
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 9 modules; 40 lessons; line 6 status on-sale; group consciousness-practice, frame esoteric/health; counts
-    not in excerpt'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: line 6 on-sale; line 3 re-check date; line 10 school url
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-e238cb777cf05c34d5845d259a2a70acaf3fa738211a6454d90a5a05472e4feb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8 group and frame'
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-e238cb777cf05c34d5845d259a2a70acaf3fa738211a6454d90a5a05472e4feb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-e238cb777cf05c34d5845d259a2a70acaf3fa738211a6454d90a5a05472e4feb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: extrasensory.public-catalog-entry-2026-12-21
   slot: also
   position: 0
   revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
   source_id: s-5dd41bd8ad7844d4f31352f98e425853ac162fffb50d79f2cf4145900e88e673
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: modules/lessons counts; line 10 site url; status on-sale line 6, group, frame lines 7-8'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 6 status on-sale; line 3 re-check date; line 10 school url'
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-5dd41bd8ad7844d4f31352f98e425853ac162fffb50d79f2cf4145900e88e673
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8 group and frame'
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-5dd41bd8ad7844d4f31352f98e425853ac162fffb50d79f2cf4145900e88e673
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-5dd41bd8ad7844d4f31352f98e425853ac162fffb50d79f2cf4145900e88e673
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: extrasensory.public-catalog-entry-2026-12-21
   slot: also
   position: 1
   revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
   source_id: s-2559571c9ddd21ae57234a002a61d244877fed0638abd868ef5d9dbf03ce9212
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; line 68 value: 40 (source: site)'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-2559571c9ddd21ae57234a002a61d244877fed0638abd868ef5d9dbf03ce9212
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-2559571c9ddd21ae57234a002a61d244877fed0638abd868ef5d9dbf03ce9212
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: 'pointer off: line 70-72 modules value 9, source site'
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-2559571c9ddd21ae57234a002a61d244877fed0638abd868ef5d9dbf03ce9212
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: line 68 lessons value 40, source site
 - statement: extrasensory.public-catalog-entry-2026-12-21
   slot: also
   position: 2
   revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
   source_id: s-e056cfe30e6c7d4ebf556e6db897ba2c026180609c74c84759fe6200048a55b8
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; line 71 value: 9 (source: site)'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-e056cfe30e6c7d4ebf556e6db897ba2c026180609c74c84759fe6200048a55b8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-e056cfe30e6c7d4ebf556e6db897ba2c026180609c74c84759fe6200048a55b8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: line 71 modules value 9, source site
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-e056cfe30e6c7d4ebf556e6db897ba2c026180609c74c84759fe6200048a55b8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: 'pointer off: line 67-69 lessons value 40, source site'
 - statement: extrasensory.public-catalog-entry-2026-12-21
   slot: also
   position: 3
   revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
   source_id: s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; modules/lessons counts; group; line 41 program source: site; no counts here'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: extrasensory.public-catalog-entry-2026-12-21
   slot: also
   position: 4
@@ -70,11 +249,46 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; modules/lessons; line 31: re-checked on school website on 2026-12-21; no per-course
-    data'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: statuses re-checked on school site 2026-12-21 (line 31); course name and on-sale status missing
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: extrasensory.public-catalog-entry-2026-12-21
   slot: also
   position: 5
@@ -83,8 +297,43 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:opus-dispute
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; modules/lessons; group; line 31 is audience text; pointer off; only program source: site (line
-    41)'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 16-19; course title; missing: on sale, 2026-12-21 date'
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 5
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-7b5c041d67b66cbc1fc290ae598aff7abd375e3437fb53b053b5c28ed68e61f6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 5
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-7b5c041d67b66cbc1fc290ae598aff7abd375e3437fb53b053b5c28ed68e61f6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  slot: also
+  position: 5
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  source_id: s-7b5c041d67b66cbc1fc290ae598aff7abd375e3437fb53b053b5c28ed68e61f6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: extrasensory.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt

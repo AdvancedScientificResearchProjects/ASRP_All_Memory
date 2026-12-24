@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: osf
 rows:
 - statement: osf.prereg-jgt3h-2026-04-22
@@ -9,11 +9,22 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: fable:opus-dispute
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'node jgt3h: category project, registration false, created 2026-03-28, modified 2026-04-10; contradicts pre-registration
-    status, date absent'
+  thesis: osf.prereg-jgt3h-2026-04-22#t1
+  note: node is a project, registration false, no 2026-04-22 date
+- statement: osf.prereg-jgt3h-2026-04-22
+  slot: source
+  position: 0
+  revision: fcdab285e5a01d9bcbff579772cb3713b4d21b22dfee166e6bff7a12e184d7a5
+  source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: osf.prereg-jgt3h-2026-04-22#t2
+  note: node is a project, registration false
 - statement: osf.prereg-jgt3h-2026-04-22
   slot: also
   position: 0

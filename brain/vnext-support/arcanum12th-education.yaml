@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: arcanum12th-education
 rows:
 - statement: arcanum12th-education.catalogue-14-courses
@@ -47,9 +47,128 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: date 2026-12-19; summary says 67; 68 table links; filename counts 47/20/1; L31-34 hub_snapshot 68 articles;
-    46 en+ru; 21 ru; 1 en'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: 'line 31 gives 68 active articles; missing: date 2026-12-19'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: line 32
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: line 33
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: line 34
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: source
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: not in excerpt
 - statement: arcanum12th-education.hub-article-counts-disagree
   slot: also
   position: 0
@@ -60,8 +179,152 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 68 articles; 67 summary; language counts; classification; L98 last_updated "2026-12-19" only'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: 'line 98 gives date 2026-12-19; missing: 68 articles count'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 0
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: line 19
 - statement: arcanum12th-education.hub-article-counts-disagree
   slot: also
   position: 1
@@ -72,9 +335,128 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 68 in metadata; 68 table links; filename counts 47/20/1; metadata RU-only folder; L19-22 table: 67 active;
-    46 en+ru; 20 ru-only; 1 en-only'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: table not countable in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: 'line 21 gives 20 Russian-only; missing: by-filename basis'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: 'line 22 gives 1 English-only; missing: by-filename basis'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: line 20
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: line 21 gives 20, not 21
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: line 22
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 1
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: not in excerpt
 - statement: arcanum12th-education.hub-article-counts-disagree
   slot: also
   position: 2
@@ -85,9 +467,152 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: metadata 68 and 46/21/1; README summary 67; RU-only classification; L46-113 table: 68 distinct folders;
-    languages 47 en+ru, 20 ru, 1 en (counted)'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: table rows listed but truncated; distinct count not checkable
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 2
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
 - statement: arcanum12th-education.hub-article-counts-disagree
   slot: also
   position: 3
@@ -98,9 +623,128 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: actual counts 68/47/20/1; metadata date; L52-56 langs from content files, overridden by lang_actual (mechanism
-    for RU-only classification)'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: 'line 52 classifies by content file existence; missing: count 47'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: 'line 52 classifies by content file existence; missing: count 20'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: 'line 52 classifies by content file existence; missing: count 1'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 3
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: 'lines 54-56 lang_actual overrides filename; missing: which folder, one'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
 - statement: arcanum12th-education.hub-article-counts-disagree
   slot: also
   position: 4
@@ -111,21 +755,308 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: actual counts; 67 summary; 47/20/1; date; L151-153 counts both, ru_only, en_only computed from langs'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: 'lines 151-153 compute counts from detected languages; missing: count 47, filename basis'
 - statement: arcanum12th-education.hub-article-counts-disagree
   slot: also
-  position: 5
+  position: 4
   revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
-  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: whole count comparison; 68 folders; 2026-12-19; L72-73 lang_actual: ru; L71 comment: counted as RU-only
-    despite content.en.md'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: 'lines 151-153 compute counts from detected languages; missing: count 20, filename basis'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: 'lines 151-153 compute counts from detected languages; missing: count 1, filename basis'
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 4
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t8
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t9
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t10
+  note: not in excerpt
+- statement: arcanum12th-education.hub-article-counts-disagree
+  slot: also
+  position: 5
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  source_id: s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-article-counts-disagree#t11
+  note: lines 62-63 list both content files; lines 72-73 lang_actual ru
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: source
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t8
+  note: not in excerpt
 - statement: arcanum12th-education.hub-layers
   slot: source
   position: 0
@@ -136,8 +1067,104 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: five layers and sub-counts; 68 articles; L7-13 topic counts 19+5+4+4+15+15+3 = 65 in 7 topics'
+  thesis: arcanum12th-education.hub-layers#t9
+  note: 'missing: 68 total; 65 is a sum of table counts'
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 0
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t8
+  note: not in excerpt
 - statement: arcanum12th-education.hub-layers
   slot: also
   position: 0
@@ -148,9 +1175,104 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: five layers; 68 articles; 65-in-7 total partly (rows sum); L11 Magic 15 articles; table of 7 topics sums
-    to 65'
+  thesis: arcanum12th-education.hub-layers#t9
+  note: 'missing: 68 total; 65 is a sum of table counts'
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t1
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t2
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t3
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t4
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t5
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t6
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t7
+  note: not in excerpt
+- statement: arcanum12th-education.hub-layers
+  slot: also
+  position: 1
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.hub-layers#t8
+  note: not in excerpt
 - statement: arcanum12th-education.hub-layers
   slot: also
   position: 1
@@ -161,8 +1283,8 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: five layers; 68 articles; L13 Reference & Miscellaneous 3; seven topic rows sum to 65'
+  thesis: arcanum12th-education.hub-layers#t9
+  note: 'missing: 68 total; 65 is a sum of table counts'
 - statement: arcanum12th-education.site-course-cards-dream-tarot-artifacts
   slot: source
   position: 0
@@ -245,9 +1367,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: GitHub org path; school/course-list URLs; L11 visibility public; L12-13 version 1.1.2, date 2026-12-21;
-    L14-16 courses not part'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: line 6, 11, 14 name, public, catalog; owner prefix and URL not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: source
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-ac0ebb226f51d8170df6fc020d407e7e2c67b0f9fe0227098a4a38670deca68c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: source
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-ac0ebb226f51d8170df6fc020d407e7e2c67b0f9fe0227098a4a38670deca68c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: source
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-ac0ebb226f51d8170df6fc020d407e7e2c67b0f9fe0227098a4a38670deca68c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'pointer off: line 12-13'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: source
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-ac0ebb226f51d8170df6fc020d407e7e2c67b0f9fe0227098a4a38670deca68c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: 'pointer off: line 14-16'
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 0
@@ -258,9 +1427,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: public visibility; version/date; URLs; description; L6 name: ASRP_Courses_Catalog only (visibility L11,
-    version L12 nearby)'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: line 6, 14 name and public catalog of Arcanum12th; owner prefix and URL not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-d7452d384941c313ff57db5a7ecb35c75faab4ad3f25f87c182bd1aef9b64453
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-d7452d384941c313ff57db5a7ecb35c75faab4ad3f25f87c182bd1aef9b64453
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'pointer off: line 11'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-d7452d384941c313ff57db5a7ecb35c75faab4ad3f25f87c182bd1aef9b64453
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'pointer off: line 12-13'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 0
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-d7452d384941c313ff57db5a7ecb35c75faab4ad3f25f87c182bd1aef9b64453
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: line 14-16
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 1
@@ -271,8 +1487,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: org path; URLs; description; L12 "version: 1.1.2"; L11 public; L13 date 2026-12-21'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: name and public catalog on lines 6, 11, 14; owner prefix and URL not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 1
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-7baee6af422f23673a5586a84e48faf9f84032a2cdd0a276a348b515c9cfeae5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 1
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-7baee6af422f23673a5586a84e48faf9f84032a2cdd0a276a348b515c9cfeae5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'pointer off: line 11'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 1
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-7baee6af422f23673a5586a84e48faf9f84032a2cdd0a276a348b515c9cfeae5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: line 12-13
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 1
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-7baee6af422f23673a5586a84e48faf9f84032a2cdd0a276a348b515c9cfeae5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: 'pointer off: line 14-16'
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 2
@@ -283,8 +1547,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: org path; URLs; version/date; L14-16 public catalog; lessons and materials not part of this repository'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: line 14 public catalog of Arcanum12th courses; owner prefix and URL not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 2
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-9c684c5d37c8f092c666acb6205463f03c7e07e1d1e3ec6739f42ca00aad7aa9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 2
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-9c684c5d37c8f092c666acb6205463f03c7e07e1d1e3ec6739f42ca00aad7aa9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: line 11
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 2
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-9c684c5d37c8f092c666acb6205463f03c7e07e1d1e3ec6739f42ca00aad7aa9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: lines 12-13
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 2
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-9c684c5d37c8f092c666acb6205463f03c7e07e1d1e3ec6739f42ca00aad7aa9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: line 14-16
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 3
@@ -295,8 +1607,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: GitHub path; public visibility; version/date; description; L37-38 school url and courses_url_en arcanum12th.education/en/courses'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: line 37 school URL; owner prefix and public catalog not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 3
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa878ec6bfeb8b5838433dff0bd8bab377e9ddcb3e1d50f57d1f9d85ea57b10f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: 'pointer off: line 38'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 3
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa878ec6bfeb8b5838433dff0bd8bab377e9ddcb3e1d50f57d1f9d85ea57b10f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'pointer off: line 11'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 3
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa878ec6bfeb8b5838433dff0bd8bab377e9ddcb3e1d50f57d1f9d85ea57b10f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'pointer off: line 12-13'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 3
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa878ec6bfeb8b5838433dff0bd8bab377e9ddcb3e1d50f57d1f9d85ea57b10f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: line 46-47 licence excludes lessons and materials; describes-the-courses not stated
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 4
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-a95306295d9e217c6a12a07b92d015f2ef6e5d0528251b19981626f8a424583d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: public catalog of the school courses seen (line 44); owner name, school link missing
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 4
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-a95306295d9e217c6a12a07b92d015f2ef6e5d0528251b19981626f8a424583d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 4
@@ -307,8 +1691,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: passport visibility; version 1.1.2; URLs; description; L30 "The repository is public."'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'missing: passport; line 30 only says repository is public'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 4
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-a95306295d9e217c6a12a07b92d015f2ef6e5d0528251b19981626f8a424583d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'missing: passport, version 1.1.2; 2026-12-21 seen for 1.1.1 and 1.1.0'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 4
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-a95306295d9e217c6a12a07b92d015f2ef6e5d0528251b19981626f8a424583d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: courses moved to closed module (line 44-45); explicit exclusion of lessons not stated
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 5
@@ -319,8 +1727,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: GitHub path; URLs; description; L13 date 2026-12-21; L11 visibility public; L12 version 1.1.2'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: name and public catalog on lines 6, 14; owner prefix and URL not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 5
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa92f851ebefb27ed3ace185f3afb2799869af55824866709caa06c1e9252f91
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 5
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa92f851ebefb27ed3ace185f3afb2799869af55824866709caa06c1e9252f91
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'pointer off: line 11'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 5
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa92f851ebefb27ed3ace185f3afb2799869af55824866709caa06c1e9252f91
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'pointer off: line 12-13'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 5
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-aa92f851ebefb27ed3ace185f3afb2799869af55824866709caa06c1e9252f91
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: 'pointer off: line 14-16'
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 6
@@ -331,8 +1787,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: visibility/version/date; GitHub path; description; L37-39 arcanum12th.education and /en/courses URLs'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: line 37 school URL; owner prefix and public catalog not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 6
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-08a95caade6b9c08805b1ac311a59a8667f300f024684d1c0dfd43e162ab5a63
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: line 38
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 6
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-08a95caade6b9c08805b1ac311a59a8667f300f024684d1c0dfd43e162ab5a63
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'pointer off: line 11'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 6
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-08a95caade6b9c08805b1ac311a59a8667f300f024684d1c0dfd43e162ab5a63
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'pointer off: line 12-13'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 6
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-08a95caade6b9c08805b1ac311a59a8667f300f024684d1c0dfd43e162ab5a63
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: line 46-47 licence excludes lessons and materials; describes-the-courses not stated
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 7
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-c9f8e6dc83bbb46efb373378c6153aeb602098f0258e82908fcf7d9ab6e3edd7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: 'pointer off: line 30; repo public, course provider and school roles (line 35); owner name and URL missing'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 7
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-c9f8e6dc83bbb46efb373378c6153aeb602098f0258e82908fcf7d9ab6e3edd7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 7
@@ -343,9 +1871,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: passport visibility; URLs; description; L21 [1.1.1] 2026-12-21; L13 [1.1.2] 2026-12-21 (version 1.1.2 dated
-    2026-12-21 visible)'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: 'pointer off: line 30; changelog says repository is public; passport record not shown'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 7
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-c9f8e6dc83bbb46efb373378c6153aeb602098f0258e82908fcf7d9ab6e3edd7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: 'pointer off: line 13; changelog shows 1.1.2 dated 2026-12-21; passport record not shown'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 7
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-c9f8e6dc83bbb46efb373378c6153aeb602098f0258e82908fcf7d9ab6e3edd7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: 'pointer off: line 24; draft topics not shown in catalog; lessons and materials exclusion not stated'
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 8
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t1
+  note: line 3 and 13 show catalog name only; org, URL, public status missing
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 8
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 8
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t3
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-repo-public
   slot: also
   position: 8
@@ -356,8 +1943,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: passport visibility; URLs; description; L13 "[1.1.2] - 2026-12-21"'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t4
+  note: changelog line 13 shows 1.1.2 and date; passport record not shown
+- statement: arcanum12th-education.courses-catalog-repo-public
+  slot: also
+  position: 8
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  source_id: s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-repo-public#t5
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: source
   position: 0
@@ -456,8 +2055,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: L8-10 CC BY 4.0 text/data/figures, MIT tools/ tests/; L3 LLC Florida; L17-19 courses commercial, not licensed
+  thesis: arcanum12th-education.courses-catalog-licence#t1
+  note: ''
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: source
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-656e13ee0059c8842a5541bbae843bb10e1a51555e7d5651251ae69a4be44469
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t2
+  note: 'pointer off: line 10'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: source
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-656e13ee0059c8842a5541bbae843bb10e1a51555e7d5651251ae69a4be44469
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t3
+  note: 'pointer off: line 3'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: source
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-656e13ee0059c8842a5541bbae843bb10e1a51555e7d5651251ae69a4be44469
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t4
+  note: 'pointer off: line 17'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: source
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-656e13ee0059c8842a5541bbae843bb10e1a51555e7d5651251ae69a4be44469
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t5
+  note: 'pointer off: line 15-19'
 - statement: arcanum12th-education.courses-catalog-licence
   slot: also
   position: 0
@@ -468,8 +2115,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: L3 copyright LLC (Florida, USA); L8-10 split CC BY/MIT; L15-18 courses commercial product, not covered
+  thesis: arcanum12th-education.courses-catalog-licence#t1
+  note: 'pointer off: line 8'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-bf3422d856da89d8c4d2997680c07ce7deedcd494da1dcbd0a48c13947b43a7b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t2
+  note: 'pointer off: line 10'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-bf3422d856da89d8c4d2997680c07ce7deedcd494da1dcbd0a48c13947b43a7b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-bf3422d856da89d8c4d2997680c07ce7deedcd494da1dcbd0a48c13947b43a7b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t4
+  note: 'pointer off: line 17'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 0
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-bf3422d856da89d8c4d2997680c07ce7deedcd494da1dcbd0a48c13947b43a7b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t5
+  note: 'pointer off: line 15-17'
 - statement: arcanum12th-education.courses-catalog-licence
   slot: also
   position: 1
@@ -480,8 +2175,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: L10 MIT for tools/ tests/; L3 LLC Florida; L8 CC BY 4.0; L17-19 courses commercial, not licensed
+  thesis: arcanum12th-education.courses-catalog-licence#t1
+  note: 'pointer off: line 8'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 1
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-59d35ee832d26a1304c8e1ac0e69c8a1e6a0d7d85983f6d89ae99b65cae0e58b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 1
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-59d35ee832d26a1304c8e1ac0e69c8a1e6a0d7d85983f6d89ae99b65cae0e58b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t3
+  note: 'pointer off: line 3'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 1
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-59d35ee832d26a1304c8e1ac0e69c8a1e6a0d7d85983f6d89ae99b65cae0e58b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t4
+  note: 'pointer off: line 17'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 1
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-59d35ee832d26a1304c8e1ac0e69c8a1e6a0d7d85983f6d89ae99b65cae0e58b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t5
+  note: 'pointer off: line 15-19'
 - statement: arcanum12th-education.courses-catalog-licence
   slot: also
   position: 2
@@ -492,8 +2235,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'NOTICE 3-17: CC BY 4.0, MIT tools/tests, LLC Florida, courses commercial not licensed'
+  thesis: arcanum12th-education.courses-catalog-licence#t1
+  note: 'pointer off: line 8'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 2
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-35c381a60fffbc01f267743c03be067bdb7d953a2f0d23c9022adc479efa81d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t2
+  note: 'pointer off: line 10'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 2
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-35c381a60fffbc01f267743c03be067bdb7d953a2f0d23c9022adc479efa81d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t3
+  note: 'pointer off: line 3'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 2
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-35c381a60fffbc01f267743c03be067bdb7d953a2f0d23c9022adc479efa81d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 2
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-35c381a60fffbc01f267743c03be067bdb7d953a2f0d23c9022adc479efa81d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t5
+  note: ''
 - statement: arcanum12th-education.courses-catalog-licence
   slot: also
   position: 3
@@ -504,9 +2295,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Florida; copyright holder; metadata 41-47: CC-BY-4.0, MIT, tools/tests, courses commercial; LLC only as
-    org name'
+  thesis: arcanum12th-education.courses-catalog-licence#t1
+  note: 'line 41; missing: data, figures'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 3
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-3d3ed3d0cf309345d168a8a227deaa3c59497c4a2c3d7b075bf747dca78a02da
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t2
+  note: 'pointer off: line 42-45'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 3
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-3d3ed3d0cf309345d168a8a227deaa3c59497c4a2c3d7b075bf747dca78a02da
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t3
+  note: 'pointer off: line 31-32; missing: copyright holder, Florida'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 3
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-3d3ed3d0cf309345d168a8a227deaa3c59497c4a2c3d7b075bf747dca78a02da
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t4
+  note: 'pointer off: line 46'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 3
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-3d3ed3d0cf309345d168a8a227deaa3c59497c4a2c3d7b075bf747dca78a02da
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t5
+  note: 'pointer off: line 46-47'
 - statement: arcanum12th-education.courses-catalog-licence
   slot: also
   position: 4
@@ -517,9 +2355,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Florida; copyright holder; CC BY/MIT detail; line 46-47: courses commercial, licence covers texts and code
-    only; 41-45 licences'
+  thesis: arcanum12th-education.courses-catalog-licence#t1
+  note: 'pointer off: line 41; missing: data, figures'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 4
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-2fe7e1bdd4edeadefed97dd71086aa370d7e6064c8faff0c68508de0309865d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t2
+  note: 'pointer off: line 42-45'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 4
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-2fe7e1bdd4edeadefed97dd71086aa370d7e6064c8faff0c68508de0309865d3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t3
+  note: 'pointer off: line 31-32; missing: copyright holder, Florida'
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 4
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-2fe7e1bdd4edeadefed97dd71086aa370d7e6064c8faff0c68508de0309865d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-licence
+  slot: also
+  position: 4
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  source_id: s-2fe7e1bdd4edeadefed97dd71086aa370d7e6064c8faff0c68508de0309865d3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-licence#t5
+  note: line 46-47
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: source
+  position: 0
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-51c2b44b68ba0116810da1509d4627c7ca92775bc39969c5bac2e2d73156b5a8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
+  note: line 20
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: source
+  position: 0
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-51c2b44b68ba0116810da1509d4627c7ca92775bc39969c5bac2e2d73156b5a8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
+  note: 'counts lines 20-22: 14 on sale of 15; school catalog'
 - statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
   slot: source
   position: 0
@@ -530,8 +2439,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: UAP Reverse Engineering; re-check 2026-12-21; line 20-22: courses 15, on_sale 14, in_development 1'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
+  note: line 22 in_development 1; course name and not-on-sale wording missing
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: source
+  position: 0
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-51c2b44b68ba0116810da1509d4627c7ca92775bc39969c5bac2e2d73156b5a8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
+  note: date 2026-12-21 at line 13; re-check of statuses not stated
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 0
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-d210f80e69af508dfe6f33d9f039d80c01c8aaa2dbfbe35790d08eddf83ac2bd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
+  note: 'pointer off: line 20'
 - statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
   slot: also
   position: 0
@@ -542,8 +2475,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: UAP Reverse Engineering; re-check 2026-12-21; 15 courses; line 21: on_sale: 14; adjacent 20,22 counts'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
+  note: 'missing: on school website'
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 0
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-d210f80e69af508dfe6f33d9f039d80c01c8aaa2dbfbe35790d08eddf83ac2bd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
+  note: 'missing: UAP course name'
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 0
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-d210f80e69af508dfe6f33d9f039d80c01c8aaa2dbfbe35790d08eddf83ac2bd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 1
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-c94d7bc79e857e6e4c4f0f2da91048257fd9101172346ab6b0f7de875a8bd943
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
+  note: 'pointer off: line 20'
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 1
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-c94d7bc79e857e6e4c4f0f2da91048257fd9101172346ab6b0f7de875a8bd943
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
+  note: ''
 - statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
   slot: also
   position: 1
@@ -554,8 +2535,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 15 and 14 counts; UAP name; not on sale; line 22: in_development: 1; courses 15, on_sale 14 adjacent'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
+  note: course name not in excerpt
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 1
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-c94d7bc79e857e6e4c4f0f2da91048257fd9101172346ab6b0f7de875a8bd943
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 2
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
+  note: count of 15 not in excerpt
 - statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
   slot: also
   position: 2
@@ -566,20 +2571,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: counts 15/14/1; UAP Reverse Engineering; line 31: statuses re-checked on school website on 2026-12-21'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
+  note: only the non-sale course shown; 14 on sale not stated
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 2
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
+  note: line 16
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 2
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
+  note: ''
 - statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
   slot: also
   position: 3
   revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
   source_id: s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 15/14 counts; re-check date; line 6: status in-development; caveat: in development, not on sale; UAP course'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 3
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 3
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  slot: also
+  position: 3
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  source_id: s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
+  note: line 3 says site program as of 2026-12-19; no re-check on 2026-12-21
 - statement: arcanum12th-education.courses-catalog-groups
   slot: source
   position: 0
@@ -590,9 +2655,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: groups 4-6 (body 2, consciousness 4, UAP 1); six count; line 96-108 engineering 6 + order note, ai, math
-    visible'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, six groups'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: 'pointer off: line 97-108'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: 'pointer off: line 100'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: group header lines 109-111; courses not shown
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: source
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-groups
   slot: also
   position: 0
@@ -603,9 +2751,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: body 2; consciousness 4; UAP 1; six count; line 100: order note; engineering 6 courses, ai, math header
-    visible'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, six groups'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: lines 103-108 list the 6 courses
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: line 100
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: lines 109-113 list 1 course
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: group header at line 114 only; course and count cut off
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 0
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-groups
   slot: also
   position: 1
@@ -616,8 +2847,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: consciousness 4; UAP 1; lines 102-124: engineering 6 and order, ai, math, body 2 visible'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, six groups'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: 'pointer off: line 97-108'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: 'pointer off: line 100'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: line 109-113
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: 'pointer off: line 114-118'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: excerpt ends at line 124; count of 2 not confirmable
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 1
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-groups
   slot: also
   position: 2
@@ -628,8 +2943,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: consciousness courses 3-4; UAP 1; lines 102-129: engineering, ai, math, body, consciousness start visible'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, six groups'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: 'pointer off: line 99-108'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: 'pointer off: line 100'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: 'pointer off: line 109-113'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: ''
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: 'pointer off: line 119-124'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: only lucid-dreams visible; tarot, extrasensory, artifacts missing
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 2
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-6bed8023d3f603eb872ca6d6956b5da0bf6884a74f895a19cb9ff642afce7d07
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-groups
   slot: also
   position: 3
@@ -640,9 +3039,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: suggested order note; UAP course; lines 104-134: engineering list, ai, math, body, consciousness 4, uap
-    group header'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, six groups'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: 'missing: microelectronics, group name'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: lines 109-113
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: lines 114-118
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: lines 119-124
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: lines 125-132
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 3
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-450228a22ca5235d3fb11a014f3c2bc5f435ba2a93e20c4cb6ee4c230ba85e3a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: 'missing: course in group'
 - statement: arcanum12th-education.courses-catalog-groups
   slot: also
   position: 4
@@ -653,9 +3135,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: engineering stack group list and order note; lines 110-140: ai, math, body 2, consciousness 4, uap with
-    uap-reverse-engineering'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, engineering group'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: order list shown only to line 140; missing RTOS, protocols, robotics/security
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: ''
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: ''
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: ''
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 4
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-d9c443d29ae09253bb50d1390f9c3fcaf39a4ac928cf6e3732414e096c09bc27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: ''
 - statement: arcanum12th-education.courses-catalog-groups
   slot: also
   position: 5
@@ -666,9 +3231,152 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: engineering group header; suggested-order note; lines 118-148: body, consciousness 4, uap; order list 139-148
-    lists engineering courses'
+  thesis: arcanum12th-education.courses-catalog-groups#t1
+  note: 'missing: 15 courses, engineering and ai group entries'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t3
+  note: order list lines 139-144 only; no group note, no "robotics or security"
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t4
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t5
+  note: line 118 course only; group name not shown
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t6
+  note: 'pointer off: line 119-124'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t7
+  note: 'pointer off: line 125-132'
+- statement: arcanum12th-education.courses-catalog-groups
+  slot: also
+  position: 5
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  source_id: s-8ab597fce2adb9addf67c158af59b8e812c4fe54a570cf6c9e928ea682ed7897
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-groups#t8
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: source
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: source
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: source
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: source
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t4
+  note: 'pointer off: line 82-83'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: source
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t5
+  note: 'pointer off: line 87-88'
 - statement: arcanum12th-education.courses-catalog-frames
   slot: source
   position: 0
@@ -679,45 +3387,248 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: every card carries frame under its title; lines 77-92: esoteric, health, research, technical frame texts
-    present'
+  thesis: arcanum12th-education.courses-catalog-frames#t6
+  note: 'pointer off: line 92; missing: certify skills or outcomes (line cut at 92)'
 - statement: arcanum12th-education.courses-catalog-frames
   slot: also
   position: 0
   revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
   source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: every card carries frame under its title; lines 77-95: all four frame texts present at 82'
+  thesis: arcanum12th-education.courses-catalog-frames#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t2
+  note: 'pointer off: line 77-78'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t3
+  note: 'pointer off: line 77-78'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t5
+  note: 'pointer off: line 87-88'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 0
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t6
+  note: 'pointer off: line 92-93'
 - statement: arcanum12th-education.courses-catalog-frames
   slot: also
   position: 1
   revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
   source_id: s-d6fc5031b0714f88e8d427c4b538048dc418c98883dc51850dcd1f45a42d6e15
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: every card carries frame under its title; lines 77-95: all four frame texts present'
+  thesis: arcanum12th-education.courses-catalog-frames#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 1
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-d6fc5031b0714f88e8d427c4b538048dc418c98883dc51850dcd1f45a42d6e15
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t2
+  note: 'pointer off: line 77-78'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 1
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-d6fc5031b0714f88e8d427c4b538048dc418c98883dc51850dcd1f45a42d6e15
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t3
+  note: 'pointer off: line 77-78'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 1
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-d6fc5031b0714f88e8d427c4b538048dc418c98883dc51850dcd1f45a42d6e15
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t4
+  note: 'pointer off: line 82-83'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 1
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-d6fc5031b0714f88e8d427c4b538048dc418c98883dc51850dcd1f45a42d6e15
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t5
+  note: 'pointer off: line 87-88'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 1
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-d6fc5031b0714f88e8d427c4b538048dc418c98883dc51850dcd1f45a42d6e15
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t6
+  note: 'pointer off: line 92-93'
 - statement: arcanum12th-education.courses-catalog-frames
   slot: also
   position: 2
   revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
   source_id: s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: every card carries frame under its title; lines 77-95: all four frame texts present'
+  thesis: arcanum12th-education.courses-catalog-frames#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 2
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t2
+  note: 'pointer off: line 77-78'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 2
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t3
+  note: 'pointer off: line 77-78'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 2
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t4
+  note: 'pointer off: line 82-83'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 2
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t5
+  note: 'pointer off: line 87-88'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 2
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t6
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 3
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-02a9be55fef5b48a69e949e1086d9191be0f0be47fd480a0f04f89fdb53608ba
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t1
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 3
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-02a9be55fef5b48a69e949e1086d9191be0f0be47fd480a0f04f89fdb53608ba
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t2
+  note: ''
 - statement: arcanum12th-education.courses-catalog-frames
   slot: also
   position: 3
@@ -728,9 +3639,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: technical frame; educational content; replaces a doctor; AGENTS 36-39: every card keeps frame; esoteric,
-    research, health not medical advice'
+  thesis: arcanum12th-education.courses-catalog-frames#t3
+  note: 'missing: ability, prediction, health effect not confirmed'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 3
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-02a9be55fef5b48a69e949e1086d9191be0f0be47fd480a0f04f89fdb53608ba
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t4
+  note: 'missing: does not replace a doctor'
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 3
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-02a9be55fef5b48a69e949e1086d9191be0f0be47fd480a0f04f89fdb53608ba
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t5
+  note: ''
+- statement: arcanum12th-education.courses-catalog-frames
+  slot: also
+  position: 3
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  source_id: s-02a9be55fef5b48a69e949e1086d9191be0f0be47fd480a0f04f89fdb53608ba
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-frames#t6
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: source
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: 'pointer off: line 35'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: source
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: source
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: source
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: 'pointer off: line 41'
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: source
   position: 0
@@ -741,22 +3735,164 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: research link does not confirm claims; Arcanum 12th/Lord tests; AGENTS 35-43: rules present, no Lord/Arcanum
-    12th test'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: never as support stated, but not that a link does not confirm claims
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: source
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: 'pointer off: line 43'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: source
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 0
   revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
   source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: research link does not confirm claims; Arcanum 12th/Lord tests; AGENTS 35-43: rules present, no Lord/Arcanum
-    12th test'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: 'pointer off: line 35'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: line 40
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: line 40
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: line 41
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: lines 38-41
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: line 43
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 0
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 1
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: 'pointer off: line 35'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 1
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 1
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 1
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: ''
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 1
@@ -767,35 +3903,236 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: research link does not confirm claims; Arcanum 12th/Lord tests; AGENTS 35-43: rules present, no Lord/Arcanum
-    12th test'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: 'pointer off: line 41; "does not confirm claims" not stated literally'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 1
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 1
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 2
   revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
   source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: research link does not confirm claims; Arcanum 12th/Lord tests; AGENTS 35-43: rules present, no Lord/Arcanum
-    12th test'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: 'pointer off: line 35'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 2
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: 'pointer off: line 40'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 2
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: 'pointer off: line 40'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 2
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: 'pointer off: line 41'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 2
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: 'pointer off: line 38-41'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 2
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: 'pointer off: line 43'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 2
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 3
   revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
   source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: research link does not confirm claims; Arcanum 12th/Lord tests; AGENTS 35-43: rules present, no Lord/Arcanum
-    12th test'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: 'pointer off: line 35'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 3
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 3
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 3
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 3
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: 'line 41: research linked as explains or related, never as support; line 37-39 same frame'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 3
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: 'pointer off: line 43'
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 3
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 4
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 4
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 4
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 4
@@ -806,9 +4143,116 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: prices rule; titles; explains/related; lessons rule; Lord test; README 114: research link does not confirm
-    course claims'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: only related reading stated; explains, never as support missing
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 4
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: ''
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 4
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 4
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 5
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 5
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 5
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 5
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 5
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 5
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: not in excerpt
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 5
@@ -819,9 +4263,8 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: prices etc rules; titles; research link; lessons; Lord; test_typography 106: asserts no "Arcanum 12th" in
-    README, llms.txt'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: test at line 106 covers the school spelling only; the honorific check is missing
 - statement: arcanum12th-education.courses-catalog-editorial-rules
   slot: also
   position: 6
@@ -832,9 +4275,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: prices etc rules; titles; research link; lessons; Arcanum 12th; test_catalog 135: test asserts no Lord/Лорд
-    honorific'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t1
+  note: line 149 checks no offers or price in the structured data; other atoms not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 6
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t2
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 6
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t3
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 6
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t4
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 6
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t5
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 6
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t6
+  note: not in excerpt
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  slot: also
+  position: 6
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-editorial-rules#t7
+  note: line 135 tests no "Lord"/"Лорд"; "Arcanum 12th" spelling check not in excerpt
 - statement: arcanum12th-education.courses-catalog-open-gaps
   slot: source
   position: 0
@@ -845,8 +4359,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'metadata 24-28: all four open_gaps listed'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t1
+  note: 'pointer off: line 23-28'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: source
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-f7dfe4008514aa436566fe4a813d45c890f2579fdae7b57142a872b0ad58171b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: source
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-f7dfe4008514aa436566fe4a813d45c890f2579fdae7b57142a872b0ad58171b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t3
+  note: ''
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: source
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-f7dfe4008514aa436566fe4a813d45c890f2579fdae7b57142a872b0ad58171b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: source
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-f7dfe4008514aa436566fe4a813d45c890f2579fdae7b57142a872b0ad58171b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t5
+  note: ''
 - statement: arcanum12th-education.courses-catalog-open-gaps
   slot: also
   position: 0
@@ -857,8 +4419,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'metadata 25-28: all four open_gaps listed'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t1
+  note: 'pointer off: line 23-28'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-2990de261f779f545da7bd79f8eb740afb456da6d4e0db0e4578336f33361e4d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t2
+  note: ''
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-2990de261f779f545da7bd79f8eb740afb456da6d4e0db0e4578336f33361e4d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t3
+  note: 'pointer off: line 26'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-2990de261f779f545da7bd79f8eb740afb456da6d4e0db0e4578336f33361e4d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t4
+  note: 'pointer off: line 27'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 0
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-2990de261f779f545da7bd79f8eb740afb456da6d4e0db0e4578336f33361e4d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t5
+  note: 'pointer off: line 28'
 - statement: arcanum12th-education.courses-catalog-open-gaps
   slot: also
   position: 1
@@ -869,8 +4479,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'metadata 24-28: all four open_gaps listed'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t1
+  note: 'pointer off: line 23-28'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 1
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t2
+  note: 'pointer off: line 25'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 1
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t3
+  note: 'pointer off: line 26'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 1
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t4
+  note: 'pointer off: line 27'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 1
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t5
+  note: ''
 - statement: arcanum12th-education.courses-catalog-open-gaps
   slot: also
   position: 2
@@ -881,8 +4539,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'metadata 24-28: all four open_gaps listed'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t1
+  note: 'pointer off: line 23-28'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 2
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t2
+  note: line 25
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 2
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t3
+  note: line 26
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 2
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t4
+  note: 'pointer off: line 27'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 2
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t5
+  note: 'pointer off: line 28'
 - statement: arcanum12th-education.courses-catalog-open-gaps
   slot: also
   position: 3
@@ -893,5 +4599,53 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'metadata 24-28: all four open_gaps listed'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t1
+  note: 'pointer off: line 23-28'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 3
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t2
+  note: 'pointer off: line 25'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 3
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t3
+  note: 'pointer off: line 26'
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 3
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t4
+  note: ''
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  slot: also
+  position: 3
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  source_id: s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-education.courses-catalog-open-gaps#t5
+  note: 'pointer off: line 28'
