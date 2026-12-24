@@ -1784,7 +1784,7 @@ statements:
       result: results.tsv:38
       metric: coherence.p
 - id: hyperbolic-agricultural.reanalysis-area
-  revision: c71a92b596ea8419218db3cf6a863bee8e86e5f10960fd3417b68d2f30467bdf
+  revision: 6d7cc80b30f279ec21fcd80bfbae795dd4892f09798986c9a9f266c4432c67d3
   order:
   - id
   - claim
@@ -1799,15 +1799,18 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - note
   assertion:
     claim: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639
       under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
     status: stated
     external: caveat
     say_en: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and
-      0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+      0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of
+      frames does not establish a plant-level effect.
     say_ru: Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без
-      поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.
+      поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне
+      растений.
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-21'
@@ -1836,6 +1839,8 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: sensitivity.tsv:2
       metric: area
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say, as for the density, that
+      a comparison of frames does not establish a plant-level effect.'
 - id: hyperbolic-agricultural.reanalysis-density
   revision: ce88a2792609290a7d2bca18b6fbb1f829e70485d5b1080773b9cb50b82b7a5a
   order:
@@ -1993,4 +1998,4 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: aa9d8d17b42a9135d114cfc28ef6830c21c4b5e5fa8633619c25b02649384197
+checksum: a2482bbfec29ea1e337a0edafc848c69316630b19815068ed18793b5666ef7d8

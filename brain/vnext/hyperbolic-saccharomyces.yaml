@@ -1449,7 +1449,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     verified_by: agent:memory-verify-2026-11-21
 - id: hyperbolic-saccharomyces.medium-split-recomputed
-  revision: 38b2c554b73cc1ab90cf7d57c957c78bd8036eef6cbe9ecec2a8cae6ac0003d0
+  revision: 41a30ae31b7edbeedc8620ced61b820c21181181f0e2476e80532741f3a89a93
   order:
   - id
   - claim
@@ -1476,9 +1476,11 @@ statements:
     status: stated
     external: 'no'
     say_en: At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient
-      +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+      +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are
+      counts on images; they do not establish an effect.
     say_ru: При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная
-      +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
+      +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет). Это
+      счёт по снимкам; эффект он не устанавливает.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-21'
@@ -1516,9 +1518,10 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     verified_by: agent:memory-verify-2026-11-21
-    note: 'New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control in the nutrient
-      medium is replaced by the recount (CH17 +10.94 % over CH0 in nutrient medium, +124.71 % in neutral; CH21 -8.48 % in
-      neutral); marked as a per-frame recount; pointer ranges added.'
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say that the counts do not
+      establish an effect. New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control
+      in the nutrient medium is replaced by the recount (CH17 +10.94 % over CH0 in nutrient medium, +124.71 % in neutral;
+      CH21 -8.48 % in neutral); marked as a per-frame recount; pointer ranges added.'
 - id: hyperbolic-saccharomyces.focus-covaries-recomputed
   revision: 920c8af329c2b8add68d27a4145e66f4116b2370a53be6b3287a2370180cbb9b
   order:
@@ -2466,4 +2469,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 08a5fb89adab14c8e8bd02348b919ceae8c6b6a5ff5f6da869a133d9a266f4eb
+checksum: d40804a6357eeeb6130876b053e8ca4a59e783719968c9609e1a4a302a1be1f5
