@@ -37,7 +37,7 @@ digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology
 
 Not for outside use (status: documented): Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml#L3-L12
 - **Say (EN):** Not for outside use (status: documented): Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: врезка в криминальной заметке, где он назван «мистиком, психокинетиком».
@@ -50,7 +50,7 @@ Not for outside use (status: documented): Not for citing: a crime-report sidebar
 
 Not for outside use (status: documented): Not for citing: a one-paragraph comment in a medical-topic article outside his field.
 
-- **Status:** documented · **source support:** not checked · **as of** 2021-10-27 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports · **as of** 2021-10-27 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md#L23
 - **Say (EN):** Not for outside use (status: documented): Not for citing: a one-paragraph comment in a medical-topic article outside his field.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: один абзац комментария в медицинской статье вне его области.
@@ -150,7 +150,7 @@ SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep 
 
 Not for outside use (status: stated): Not for citing: popular IQ-decline figures without sources.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-05-17 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-05-17 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -215,7 +215,7 @@ Not for outside use (status: stated): The market-overview digest lists drugs, he
 
 Not for outside use (status: stated): A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the paper.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-10-02 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-10-02 · checked 2026-12-24 · external: no
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -264,7 +264,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-15 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-09-15 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -312,7 +312,7 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?" 
 
 Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of them only as PROBABLE matches: postnews.ru and the 2022-01-18 announcement), and 5 have no outside original (insomnia explainer 2023-02-28; "How to Learn Lucid Dreaming" 2022-01-24; BTC/NFT 2022-09-23; shared-dream digest 2024-01-18; the Moscow Economic Journal page itself, replaced by a phasetoday.com mirror). Liveness was not re-checked on 2026-11-20.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

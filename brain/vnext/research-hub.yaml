@@ -593,8 +593,8 @@ statements:
     also:
     - source_id: s-b0a6e005fae14c940f88e1d43a0f952803e5488ccd1977e0e00b64aaed73706e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -658,8 +658,8 @@ statements:
     source:
       source_id: s-ce016151a96bed70dde84560585afe0e91dcbe501c571ede5658cd09e52dfc27
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1128,8 +1128,8 @@ statements:
     source:
       source_id: s-4937b00ac55cb1bb19b490c6f3300286e751493e694a8a83028611e57afe961a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1174,8 +1174,8 @@ statements:
     source:
       source_id: s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1320,4 +1320,4 @@ statements:
       author: unknown
       publisher: github.com
       archive: unknown
-checksum: e65a36d808bbb37490b32257978ffac15b5ac1c079d8f58bbaf63d9294726838
+checksum: 3524869342942488eba18146dd9b3a8011badfb95daa9a2f073d1e964bb05590

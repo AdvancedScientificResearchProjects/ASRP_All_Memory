@@ -517,15 +517,15 @@ statements:
     source:
       source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1484,7 +1484,7 @@ statements:
     source:
       source_id: s-c3548807a79af09e62a2f520e8b2205b1281bfa51711dbf2f7983300861a4972
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2349,15 +2349,15 @@ statements:
     source:
       source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-566aa3c5332eee0d7d2a80a5fa8ee9b30083bb636ebe89ea275c7a95cee3f6be
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2688,4 +2688,4 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-checksum: f8b22e4a712e4f1d2c35e3934c0c5139944672798d7cf6506c9ff7857cbf61a5
+checksum: 3f82a7029e06109cc5a4fd211e510cd536ad4de8bd1375801a2bd90979296949

@@ -154,7 +154,7 @@ Not for outside use (status: stated): At press corner snapshot 7bfc845 (2026-12-
 
 Not for outside use (status: stated): press checks the repository's own statements against outside sources in 16 findings: consistent 8, partly 8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -383,7 +383,7 @@ Not for outside use (status: stated): A recurring idea is that dreams carry info
 
 Not for outside use (status: stated): Finland is the corpus's recurring diet evidence and is never referenced: one piece cites studies 'in many countries, for example Finland' linking food quality to chronic disease, the other retells a Finnish regional diet intervention that raised life expectancy; two separate source records, no study named.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -399,7 +399,7 @@ Not for outside use (status: stated): Finland is the corpus's recurring diet evi
 
 Not for outside use (status: stated): As of 9 December 2026 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

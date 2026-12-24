@@ -76,7 +76,7 @@ Not for outside use (status: stated): Document records of arcanum12th-documents 
 
 Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -468,7 +468,7 @@ Not for outside use (status: stated): Bob Lazar's account is the reference point
 
 Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/media-documents.md) · [de
 
 Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering 3, research-hub 1); document records verified: pending 20, pass 10, none 1.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -93,7 +93,7 @@ Not for outside use (status: stated): Hub claim registry of media-documents: 46 
 
 Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw 1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -110,7 +110,7 @@ Not for outside use (status: stated): Knowledge corner media-documents (standard
 
 Not for outside use (status: stated): As of 12 December 2026: Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -127,7 +127,7 @@ Not for outside use (status: stated): As of 12 December 2026: Knowledge corner m
 
 Not for outside use (status: stated): Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text 152, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -144,7 +144,7 @@ Not for outside use (status: stated): Findings of media-documents by evidence le
 
 Not for outside use (status: stated): As of 12 December 2026: Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

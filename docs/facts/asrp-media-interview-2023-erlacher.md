@@ -75,7 +75,7 @@ Not for outside use (status: stated): Do not attribute "lucid dreaming is a natu
 
 Erlacher: cue devices face the threshold problem (strong enough to enter the dream, not strong enough to wake), "none of these stimuli provide a 100% guarantee of lucid dreaming", "it will take more time before we get the perfect device", and "We still don't have an easy way to access lucid dreaming. In VR, it's much easier."
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-11-06 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

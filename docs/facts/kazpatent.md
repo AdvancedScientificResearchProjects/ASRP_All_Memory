@@ -27,7 +27,7 @@ The ASRP Patents Hub states that the applications are filed by ASRP researchers 
 
 The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010) filed through Kazpatent as receiving office; the Hub card records the PCT application as deemed withdrawn since 2026-05-12 (PCT Art. 14(3)), per the office notice of that date.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-14 · checked 2026-12-21 · external: caveat
 - **Value:** 7 applications
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7
 - **Say (EN):** The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents.

@@ -45,8 +45,8 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -100,4 +100,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 7666e9951417d2d22084e39562c51647f12b7923baecb9344ba9c81e76537de8
+checksum: c90d65373561f6d2b535696edfd18be6ef782771af8a4b20923ee00e0ebead6f

@@ -37,7 +37,7 @@ Not for outside use (status: documented): The UAP study graph has a new, unpubli
 
 Not for outside use (status: open): For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L25
 - **Say (EN):** Not for outside use (status: open): For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В аннотации и заявлении IUPAC по элементу 115 нет указания, что признание вызвано повторением в GSI. Полный текст отчёта не проверен.
@@ -158,7 +158,7 @@ The one published precedent of a laboratory test of an alleged UAP fragment that
 
 Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L38
 - **Say (EN):** Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Из внешних источников, на которые ссылается исследование UAP, 15 процитированы верно, 2 преувеличены, 8 переданы неверно.

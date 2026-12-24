@@ -47,15 +47,15 @@ statements:
     source:
       source_id: s-bab493d82f9c31c930b34063170b77fcdd6659980aa556115094cabc68c8418f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5971c7cb90138fa505b90bc45de0f25aa6b315e7d60eaa16a0b946ae058e08a9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
@@ -118,4 +118,4 @@ statements:
       author: unknown
       publisher: youtube.com
       archive: unknown
-checksum: ce56e5de702d5cf9221ee0e9c4d58358ee1c08b3dbc987a271ac4fa7c979e611
+checksum: f268e166596c726ca093d7553a6a28ab73068eef7fc66a7d1179e765f910c9d9

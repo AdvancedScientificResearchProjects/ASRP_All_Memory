@@ -172,7 +172,7 @@ The series consists of 11 documents (parts one to ten plus a separate 'part ten,
 
 No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated.
 
-- **Status:** open · **source support:** not checked · **as of** 2021-06-09 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2021-06-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L1-L97
 - **Say (EN):** The text does not say what 'home' refers to in the title.
 - **Говорить (RU):** В тексте не объясняется, что именно значит «дорога домой» в названии.

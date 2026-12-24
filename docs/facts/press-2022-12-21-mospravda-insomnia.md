@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Banchenko's advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a general practitioner first (Russian "терапевт", a doctor; the English copy says "therapist") for chronic sleep problems.
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-12-21 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2022-12-21 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

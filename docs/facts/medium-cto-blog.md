@@ -11,8 +11,8 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Activity not established: the public memory records no address for this blog.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** open · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/57982c1c28008206514e5e29b854a32ed0cbf636/brain/entities.yaml#L1364-L1371
 - **Say (EN):** Activity not established: the public memory records no address for this blog.
 - **Говорить (RU):** Активность не установлена: адрес этого блога в публичной памяти не записан.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

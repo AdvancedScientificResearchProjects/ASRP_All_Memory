@@ -129,7 +129,7 @@ Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin
 
 Not for outside use (status: documented): Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам).

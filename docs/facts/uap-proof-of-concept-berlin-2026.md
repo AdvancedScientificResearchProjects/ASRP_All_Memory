@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The asrp.tech events page (crawl 2026-07-09) lists "Unidentified Aerial Phenomena: Proof of Concept for a New Class of Energy and Propulsion Technologies", Berlin, 21 May 2026, with one outside speaker, and names four ASRP team members as participants. What ASRP did there (talk, attendance) is not documented.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

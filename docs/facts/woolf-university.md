@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Woolf University (education / accreditation) is listed as a partner on the collaborations page; the repo 'woolf' is a dump of vendored external projects (code) and is NOT part of memory; the partnership is recorded here.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

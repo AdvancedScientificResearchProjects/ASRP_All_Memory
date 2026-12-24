@@ -102,7 +102,7 @@ statements:
     source:
       source_id: s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -115,4 +115,4 @@ statements:
       publisher: tproger.ru
       archive: unknown
     basis: press (fetched 2026-11-21)
-checksum: 8b3d2dbdefc0d299d34d279d389f9ddbc3a327a012da2743702cc6d8b790c94c
+checksum: b6dc7a48e81169db0bc4d4ac587b49e95e63fd2b0df40e37e6574ae564124ff0

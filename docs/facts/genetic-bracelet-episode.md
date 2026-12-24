@@ -59,7 +59,7 @@ The author says two screen works (District 9 and the series Taken) and a former 
 
 Not for outside use (status: stated): He says he was given a device called a genetic bracelet.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-23 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2021-06-23 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

@@ -27,7 +27,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 3
 
 Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

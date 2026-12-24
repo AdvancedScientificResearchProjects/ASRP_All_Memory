@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations page; it is an accreditation, not a contract.
 
-- **Status:** stated · **source support:** not checked · **as of** 2025-08-22 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2025-08-22 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-saccharomyces.m
 
 Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JPG (data/photos/jpg) and 990 originals (972 HEIC + 18 PNG); 3 equipment photos (a yeast sachet, a second sachet view, a hand sketch of a dish with sensor layout); 3 microscope photos and 3 photos named 'stained' in data/microscopy/staining although the analysed batch was unstained; 5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM). None of these report charts shows cycle 1 (the guide diagram density-results does), no photo shows the emitter, a dish in place, or a person.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
@@ -155,7 +155,7 @@ The journal mapping (81 data rows) resolves to 48 distinct dishes: 3 cycles x 4 
 
 Of 972 eyepiece photos, cell counts exist for 398 fields at 100x (cycles 2-3; CH0 82, CH17 112, CH19 110, CH21 94); 389 fields are 10x; cycle 1 has 186 journal fields (182 analysed) with no magnification split; the blind LLM scored 920 fields; occupancy was computed on all 972. The 18 PNG digital-microscope frames are not in the channel analysis.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L36
 - **Say (EN):** Cells were actually counted in 398 of the 972 photos; the other measures cover more photos.
 - **Говорить (RU):** Клетки реально подсчитаны на 398 из 972 снимков; остальные показатели охватывают больше снимков.
@@ -229,7 +229,7 @@ Not for outside use (status: stated): The yeast study record reports that this s
 
 Not for outside use (status: stated): No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
@@ -246,7 +246,7 @@ Not for outside use (status: stated): No independent work on the ASRP hyperbolic
 
 Not for outside use (status: stated): The yeast study record reports that across the two cycles with cell counts, channel 17 had more cells than the control and channel 21 fewer. Channel 17 ranked first and channel 21 last in every analysis method.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
@@ -375,7 +375,7 @@ At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead
 
 Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 %), CH19 290 (n=250), CH21 200 (n=221, -35 %); per-field Spearman agreement at 100x: count vs occupancy 0.88, occupancy vs LLM 0.89, count vs LLM 0.81; at 10x occupancy vs LLM 0.62. The report notes the methods share the same images, so agreement does not exclude an imaging confound.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L123
 - **Say (EN):** In the yeast study at 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias.
 - **Говорить (RU):** В опыте с дрожжами при 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки.
@@ -433,7 +433,7 @@ Not for outside use (status: open): The yeast preregistration file already conta
 
 Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
 - **Say (EN):** Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
@@ -447,7 +447,7 @@ Not for outside use (status: open): The earlier yeast README (kept in the archiv
 
 Not for outside use (status: open): In the yeast study the CH17+CH19 group is in the README but not in the data (four groups, not five); photo counts differ (198 and 990); 'randomized double-blind' has no randomization record. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md
 - **Say (EN):** Not for outside use (status: open): In the yeast study the CH17+CH19 group is in the README but not in the data (four groups, not five); photo counts differ (198 and 990); 'randomized double-blind' has no randomization record. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В опыте с дрожжами группа CH17+CH19 есть в README, но не в данных (четыре группы вместо пяти); число фото расходится (198 и 990); «randomized double-blind» не подкреплено записью рандомизации. Не устранено; эти данные приводить только с оговоркой.
@@ -461,7 +461,7 @@ Not for outside use (status: open): In the yeast study the CH17+CH19 group is in
 
 Not for outside use (status: open): Checking the yeast study needs material outside the repository: the OSF page, the handwritten journal, the staining recipe, the randomization log and a statement on the channels. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
 - **Say (EN):** Not for outside use (status: open): Checking the yeast study needs material outside the repository: the OSF page, the handwritten journal, the staining recipe, the randomization log and a statement on the channels. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Для проверки опыта с дрожжами нужны материалы вне репозитория: страница OSF, рукописный журнал, рецепт окраски, лог рандомизации и пояснение о каналах. Не устранено; эти данные приводить только с оговоркой.
@@ -488,7 +488,7 @@ OSF_PREREGISTRATION.md of the yeast repo was first committed on 2026-06-10, afte
 
 By the study's own protocol, the yeast OSF registration osf.io/vxkum was filed 2026-04-04 and accepted 2026-04-07; the OSF record is not public.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-04-04 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-04-04 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** osf.io
 - **Archive:** unknown
@@ -547,7 +547,7 @@ The protocol's equipment table gives the emitter only by observable parameters: 
 
 Protocol exposure conditions: 80 minutes per session, Petri dishes, basement (-1 floor) in complete darkness at 10 C, lab on the 3rd floor at 18 C; DHT11 temperature/humidity sensor next to each sample and photoresistors for light. What the control dishes experienced (place, distance, device state) is not stated.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-09 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L16
 - **Say (EN):** Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood.
 - **Говорить (RU):** Чашки облучали 80 минут в тёмном подвале при 10 C; где стояли контрольные чашки, в протоколе не сказано.
@@ -603,14 +603,14 @@ The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two coun
 
 The reported +83% image count contrast reproduces: with the channel labels of the lab-journal mapping, all 398 counted fields give +82.81%. The reproduction package takes labels from the blind-scoring file; the 377 fields that have them give +84.04%. This is not a rate measurement.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/results.tsv#L19)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
-- **Say (EN):** The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.
-- **Говорить (RU):** Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81 %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.
+- **Say (EN):** The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is a recount of the same images from cycles 2–3, not a replication of the effect and not a rate measurement.
+- **Говорить (RU):** Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81 %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Это пересчёт тех же снимков циклов 2–3, а не повторение эффекта; скорость не измерялась.
 - **Replaces:** `hyperbolic-saccharomyces.reanalysis-count@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -651,10 +651,10 @@ Cell density at 100x field, cycles 2-3: CH0 112, CH17 205 (+83 %), CH19 118, CH2
 
 Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report records the flip; at least 5 cycles in one imaging protocol are needed.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
-- **Say (EN):** In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least five cycles under one imaging protocol are needed.
-- **Говорить (RU):** В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Нужно минимум пять циклов с единым протоколом съёмки.
+- **Say (EN):** In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are needed.
+- **Говорить (RU):** В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки.
 - **Replaces:** `hyperbolic-saccharomyces.s-sac-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

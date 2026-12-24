@@ -24,7 +24,7 @@ No documented state: the site labels the study Active, while the Research Hub re
 
 The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29, the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name DAAT is older (2020-10-09).
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-29 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
 - **Говорить (RU):** Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.

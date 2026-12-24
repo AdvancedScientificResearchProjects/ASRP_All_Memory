@@ -234,7 +234,7 @@ statements:
     also:
     - source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -425,7 +425,7 @@ statements:
   extensions:
     ledger: S-SAC-1
 - id: hyperbolic-saccharomyces.s-sac-2
-  revision: 547174d33f3070c7f759f91b07a3d63c48a0198257475075793289b214e0ff78
+  revision: b0b212b6c7f3da3ec19f6a1d4ab84d664b7569397c271deb6b5a281821c3618a
   order:
   - id
   - claim
@@ -443,12 +443,13 @@ statements:
       cycles in one imaging protocol are needed.'
     status: proven
     external: ok
-    say_en: 'In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least
-      five cycles under one imaging protocol are needed.'
-    say_ru: 'В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Нужно
-      минимум пять циклов с единым протоколом съёмки.'
+    say_en: 'In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This
+      contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are
+      needed.'
+    say_ru: 'В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это
+      противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки.'
   qualifiers:
-    as_of: 2026-11-19
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-saccharomyces.s-sac-2@2026-11-19
@@ -2449,7 +2450,7 @@ statements:
       metric: ABC/19
       comparison_metric: ABC/0
 - id: hyperbolic-saccharomyces.reanalysis-count
-  revision: 8cb2be6020bc19f37a2ae9ce43b2b903203bfe56c0472b496069516a252ebdf3
+  revision: 3e69114f2288d53585bd003300fb4763bca44e94b59ba156796e6b6c8e6c5f62
   order:
   - id
   - claim
@@ -2474,11 +2475,13 @@ statements:
     status: stated
     external: caveat
     say_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
-      +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.'
+      +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is a recount of the
+      same images from cycles 2–3, not a replication of the effect and not a rate measurement.'
     say_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
-      %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.'
+      %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Это пересчёт тех же снимков циклов 2–3,
+      а не повторение эффекта; скорость не измерялась.'
   qualifiers:
-    as_of: '2026-12-21'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
@@ -2630,4 +2633,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 1132e53616570fadb6008aebdef67b367b4086fa2817e2e45ffdd949b68c1bdc
+checksum: 8d0ec9ee3172c806080ec1ad0eca57de3ee03ccc20c07e74c584db4fd5e29f86

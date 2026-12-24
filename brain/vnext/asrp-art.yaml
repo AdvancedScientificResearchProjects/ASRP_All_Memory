@@ -114,8 +114,8 @@ statements:
     also:
     - source_id: s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -184,4 +184,4 @@ statements:
       author: unknown
       publisher: asrp.art
       archive: unknown
-checksum: e8e576229a230e95fbc91d25cba72f20df31a9395773c87b40aa8e1825832dd7
+checksum: 7285697a76719de8419140f1f8569218d3b68bc02baabd9e4989c0ecdf4c9913

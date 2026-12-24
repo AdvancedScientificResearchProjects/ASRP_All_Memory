@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 "My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
 - **Say (EN):** ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform.
 - **Говорить (RU):** ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на платформе Arcanum12th агенты уже помогают ученикам.

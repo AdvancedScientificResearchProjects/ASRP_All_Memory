@@ -76,7 +76,7 @@ The author says the roughly 15-minute event divided his life into before and aft
 
 Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -110,7 +110,7 @@ The author says that while writing he tried to find the most rational earthly or
 
 The author says the event happened on one summer evening in the city of Jambul (now Taraz); the year is not stated.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

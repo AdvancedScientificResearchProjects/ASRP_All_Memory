@@ -27,7 +27,7 @@ The channel publishes: its newest video at the check was dated 2026-06-07.
 
 YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not re-measured, start date not checked).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

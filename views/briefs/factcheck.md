@@ -211,7 +211,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## Contradictions (15)
+## Contradictions (16)
 
 Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
 
@@ -258,9 +258,10 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (1)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (2)</summary>
 
 - One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are needed. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 
 </details>
 
@@ -285,7 +286,7 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 <details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (1)</summary>
 
-- Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. Hagan, Hameroff and Tuszynski disputed them in a 2002 reply. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed these estimates in a 2002 reply. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
 
 </details>
 

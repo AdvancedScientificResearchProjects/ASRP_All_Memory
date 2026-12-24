@@ -481,8 +481,8 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-science.current-status | 2026-12-24 | 2026-12-24 | 2027-06-22 | current |
 | asrp-science.external-venues-summary-2026-11-20 | 2026-11-20 | 2026-12-24 | — | unverifiable |
 | asrp-science.header-date-2025-09-13 | 2025-09-13 | 2026-11-20 | — | unverifiable |
-| asrp-science.oq-jrn-1 | 2026-11-19 | 2026-12-24 | — | unverifiable |
-| asrp-science.oq-jrn-3 | 2026-11-19 | 2026-12-24 | — | unverifiable |
+| asrp-science.oq-jrn-1 | 2026-12-24 | 2026-12-24 | — | unverifiable |
+| asrp-science.oq-jrn-3 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | asrp-science.s-jrn-3 | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | asrp-science.s-jrn-4 | 2026-11-19 | 2026-12-24 | 2027-06-22 | current |
 | asrp-science.s-jrn-5 | 2026-11-19 | 2026-12-24 | — | unverifiable |
@@ -666,7 +666,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-agricultural.report-own-limits-and-fix | 2026-07-03 | 2026-12-24 | — | unverifiable |
 | hyperbolic-agricultural.s-agr-1 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-agricultural.s-agr-2 | 2026-11-19 | 2026-12-24 | — | unverifiable |
-| hyperbolic-agricultural.s-agr-3 | 2026-11-19 | 2026-12-24 | — | unverifiable |
+| hyperbolic-agricultural.s-agr-3 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | hyperbolic-agricultural.s-agr-4 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-agricultural.s-agr-5 | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-agricultural.s-agr-6 | 2026-11-19 | 2026-12-24 | — | unverifiable |
@@ -770,10 +770,10 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-saccharomyces.protocol-organism-batch | 2026-06-09 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.protocol-schedule-vs-data | 2026-06-09 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.reanalysis-correlation | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| hyperbolic-saccharomyces.reanalysis-count | 2026-12-21 | 2026-12-24 | — | unverifiable |
+| hyperbolic-saccharomyces.reanalysis-count | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.reanalysis-mix | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-1 | 2026-11-19 | 2026-11-19 | — | unverifiable |
-| hyperbolic-saccharomyces.s-sac-2 | 2026-11-19 | 2026-12-24 | — | unverifiable |
+| hyperbolic-saccharomyces.s-sac-2 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-3 | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-4 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-5 | 2026-11-19 | 2026-12-24 | 2027-06-22 | current |
@@ -899,7 +899,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | press-2024-06-10-economy-of-dreams.prophetic-dreambooks | 2024-06-10 | 2026-12-24 | — | unverifiable |
 | press-2024-06-10-economy-of-dreams.seven-person-sync | 2024-06-10 | 2026-12-24 | — | unverifiable |
 | press-2024-06-10-economy-of-dreams.stress-collab | 2024-06-10 | 2026-12-24 | — | unverifiable |
-| press-2024-06-10-economy-of-dreams.tdi-advertising | 2024-06-10 | 2026-12-24 | — | unverifiable |
+| press-2024-06-10-economy-of-dreams.tdi-advertising | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | press-2024-06-10-economy-of-dreams.what | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-2024-12-05-tproger-hr-neurointerfaces.claims | 2024-12-05 | 2026-11-21 | — | unverifiable |
 | press-2024-12-05-tproger-hr-neurointerfaces.what | 2024-12-05 | 2026-11-21 | — | unverifiable |
@@ -955,7 +955,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-chrono-regulatory.caveat-no-ethics | 2026-11-19 | 2026-12-22 | 2027-12-22 | current |
 | pub-chrono-regulatory.caveat-p-0.027-multiplicity | 2026-11-19 | 2026-12-24 | 2027-12-24 | current |
 | pub-chrono-regulatory.caveat-plants-rct-empty | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
-| pub-chrono-regulatory.caveat-yeast-ch17 | 2026-11-19 | 2026-12-24 | 2027-12-24 | current |
+| pub-chrono-regulatory.caveat-yeast-ch17 | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
 | pub-chrono-regulatory.doi-first-hyperbolic-pub | 2026-07-19 | 2026-12-24 | 2027-12-24 | current |
 | pub-chrono-regulatory.nine-limitations | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-chrono-regulatory.percipient-at-chance | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
@@ -1047,7 +1047,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-reincarnation.tarot-section-no-predictive-claim | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | public-claims.ai-model-therapy-2023 | 2023-06-16 | 2026-12-21 | — | unverifiable |
 | public-claims.algorithm-health-title-2023 | 2023-09-15 | 2026-12-24 | — | unverifiable |
-| public-claims.all-dreams-prophetic-2021 | 2021-11-17 | 2026-12-24 | — | unverifiable |
+| public-claims.all-dreams-prophetic-2021 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | public-claims.asrpart-canvas-valuations-2024 | 2024-12-18 | 2026-12-24 | — | unverifiable |
 | public-claims.atlantis-neurointerface-2021 | 2021-08-10 | 2026-11-21 | — | unverifiable |
 | public-claims.chrono-reproducible-signal-2026 | 2026-07-19 | 2026-12-24 | — | unverifiable |
@@ -1077,7 +1077,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.journal-peer-reviewed | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | public-claims.led-lamps-melatonin-2022 | 2022-12-21 | 2026-12-21 | — | unverifiable |
 | public-claims.love-state-postpartum-2024 | 2024-10-06 | 2026-11-21 | — | unverifiable |
-| public-claims.lucid-rejuvenation-2021 | 2021-11-17 | 2026-12-24 | — | unverifiable |
+| public-claims.lucid-rejuvenation-2021 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | public-claims.media-13-languages-100-articles | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | public-claims.media-medical-title | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | public-claims.melatonin-pills-cancer-2023 | 2023-04-27 | 2026-12-24 | — | unverifiable |
@@ -1130,7 +1130,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | ref-babcock-2024-superradiance.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-beevers-lipson-1934-cuso4.reading | 2026-12-20 | 2026-12-21 | 2027-12-21 | current |
 | ref-beevers-lipson-1934-cuso4.record | 2026-11-20 | 2026-12-24 | 2027-12-24 | current |
-| ref-button-2013-power-failure.reading | 2026-12-20 | 2026-12-24 | 2027-12-24 | current |
+| ref-button-2013-power-failure.reading | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
 | ref-button-2013-power-failure.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-derakhshani-2022-orch-or-bounds.finding | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-derakhshani-2022-orch-or-bounds.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
@@ -1186,7 +1186,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | ref-stumbrys-2012-induction-review.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-task-force-1996-hrv.reading | 2026-12-20 | 2026-12-20 | 2027-12-20 | current |
 | ref-task-force-1996-hrv.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| ref-tegmark-2000-decoherence.finding | 2026-11-20 | 2026-12-24 | 2027-12-24 | current |
+| ref-tegmark-2000-decoherence.finding | 2026-12-24 | 2026-12-24 | 2027-12-24 | current |
 | ref-tegmark-2000-decoherence.reading | 2026-12-20 | 2026-12-20 | 2027-12-20 | current |
 | ref-tegmark-2000-decoherence.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-tononi-2008-iit.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |

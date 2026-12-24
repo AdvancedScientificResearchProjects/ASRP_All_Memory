@@ -251,14 +251,14 @@ statements:
     also:
     - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -465,4 +465,4 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-checksum: 39aa327ce30247780cfddd6e0e1ae55732f7a3a7e229b4ae1f2dd31a28ba28a6
+checksum: b056b840d766cc951ebacc50d26a5858832e654a6d02fd7f48b65cfac1481616

@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is listed as active, with the purpose 'Cross-industry AI solutions page'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

@@ -152,7 +152,7 @@ statements:
       level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -167,4 +167,4 @@ statements:
     verified_by: provenance-auditor
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
-checksum: 0d917163d135421b02cf714e8c9f15d65d1ae4bdf40eb7a88588ac637659bae2
+checksum: 4208f53d09973a405f9ec1753c2e3fc1d22e15ee4d31d83309acb59e0b7b7e21

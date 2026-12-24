@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#forecasting-paper-ba
 
 Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -28,7 +28,7 @@ Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/
 
 References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik, Fan and Tan, Erlacher) and a biographical article on Stephen LaBerge (reference 28); reference 56 is a 2020 fragment of the school course 'The Art of Lucid Dreaming - The First Gate' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: 'the mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper cites ten 2023 pieces of ASRP's own media outlet: nine interviews on sleep and dreams and one biographical article.
 - **Говорить (RU):** Статья 2024 года ссылается на десять материалов собственного медиа ASRP за 2023 год: девять интервью о сне и сновидениях и одну биографическую статью.
@@ -198,7 +198,7 @@ The regression tables are extractable text. Table 1 has ten rows dated 21.12.202
 
 The first page of the forecasting paper (publisher PDF) prints: received 21 June 2024, accepted 30 June 2024, publication date 4 July 2024. Crossref gives 2024-06-30 as the date of online publication, the same day as the printed acceptance; its record was created on 2024-07-05.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -215,7 +215,7 @@ The first page of the forecasting paper (publisher PDF) prints: received 21 June
 
 Web check 2026-11-20: the DOI is registered in Crossref by SciVision Publishers LLC ('Japan Journal of Research', ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30 (the paper itself prints 4 July 2024 as its publication date), cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). Receipt to acceptance took 9 days (21 to 30 June 2024). The fee charged was not found. The title suggests a Japanese journal; the registered publisher is a US company.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ.
 - **Говорить (RU):** Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом в PubMed и DOAJ.

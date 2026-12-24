@@ -91,7 +91,7 @@ The batch staged on 2026-07-08 holds 16 macro growth photos of 2026-06-29, one f
 
 Not for outside use (status: stated): Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found, so the thesis (a planned, unexecuted trial plus preliminary pilot signals) rests on general methodology works. Works on pseudoreplication and on data leakage in machine-learning studies support the reading that frame-level pilot results cannot establish an effect; the works against only soften how strictly pseudoreplication is judged, and none of them tests the ASRP emitter or defends the pilot results. Two magnetic-field reviews found earlier (2014, 2020) were removed in the semantic check, because they do not argue against the thesis. The against list is thin and not exhaustive. All items were judged from titles and abstracts only.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -222,7 +222,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-16 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-06-16 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L95
 - **Say (EN):** A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.
 - **Говорить (RU):** Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
@@ -248,7 +248,7 @@ In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had m
 
 Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -279,7 +279,7 @@ Not for outside use (status: open): The protocol v8.3 text is absent from the re
 
 Not for outside use (status: open): The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is recorded as absent. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L285
 - **Say (EN):** Not for outside use (status: open): The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is recorded as absent. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): README аграрного исследования сохраняет статус прежней версии (июль 2026) «Protocol Complete, Equipment Setup Pending», хотя опыт 29, микроскопия и панель по редису уже в репозитории; основного эксперимента в записях нет. Не устранено; эти данные приводить только с оговоркой.
@@ -346,7 +346,7 @@ The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgre
 
 Preliminary photos span 2026-05-02..2026-06-10; 2026-07-07 working summary on 'censor' sessions before a blind plant protocol; 2026-07-08 batch 'earlier samples' (frames 29.06-02.07) received.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/README.md#L47
 - **Say (EN):** The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026.
 - **Говорить (RU):** Предварительные фото агро-исследования охватывают 2 мая - 10 июня 2026; партия «earlier samples» поступила 8 июля 2026.
@@ -441,7 +441,7 @@ The reported frame-level density p-value of 0.002 reproduces after rounding (0.0
 
 The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -472,7 +472,7 @@ Not for outside use (status: documented): The agricultural study's report of 3 J
 
 No quantitative RCT results exist; target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo is assigned to any of the 13 RCT bins; CH19 and CH21 have 0 photos.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -502,10 +502,10 @@ Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did n
 
 Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM panel 51 % (chance). Frame-level with leakage (admitted); report verdict 'distinguishable but not proof of effect' (pseudoreplication); greenness on 02.07 not reproduced.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md
-- **Say (EN):** On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment effect.
-- **Говорить (RU):** На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить об эффекте.
+- **Say (EN):** On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment effect. The greenness difference seen in the 2 July set was not reproduced.
+- **Говорить (RU):** На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить об эффекте. Разница по зелёному цвету из набора от 02.07 не воспроизвелась.
 - **Replaces:** `hyperbolic-agricultural.s-agr-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -532,7 +532,7 @@ Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups 
 
 Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal-mediated arm. No data at all; which crystal is not stated.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -549,7 +549,7 @@ Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon r
 
 Claim: one percipient session on plant trays (n=3), blind to the percipient. The impressions are subjective, the outcome codes were added post hoc by the researcher, and the summary allows them for generating hypotheses, not for proving an effect. Its words 'NOT blind' and 'zero value' are about other sessions, on the fractal, not on plants.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study

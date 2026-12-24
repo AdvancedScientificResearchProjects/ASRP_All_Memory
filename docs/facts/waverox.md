@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Waverox (neurointerface / cognitive analytics) is co-mentioned with another neurointerface maker on the collaborations page (neurophysiological studies); no repo docs.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

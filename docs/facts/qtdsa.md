@@ -110,7 +110,7 @@ Not for outside use (status: stated): The QTDSA record describes a concept and s
 
 Not for outside use (status: stated): No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget was used up), so it is a sample of preprints, not a systematic review.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
@@ -242,7 +242,7 @@ Not for outside use (status: stated): QTDSA is a concept and specification only,
 
 Not for outside use (status: open): QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126
 - **Say (EN):** Not for outside use (status: open): QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В QTDSA расходятся минимум каналов (8 в ТЗ, 4–8 в Фазе 1), разрешение (≤10–50 пс и ≤50 пс) и эталоны времени Фазы 4. Не устранено; эти данные приводить только с оговоркой.
@@ -256,7 +256,7 @@ Not for outside use (status: open): QTDSA documents disagree on minimum channels
 
 Not for outside use (status: open): In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment contact is 'pending'. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L314
 - **Say (EN):** Not for outside use (status: open): In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment contact is 'pending'. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В QTDSA не присвоен уровень безопасности публичного репозитория, состав команды помечен «TBD», контакт для инвестиций — «pending». Не устранено; эти данные приводить только с оговоркой.
@@ -301,7 +301,7 @@ The QTDSA snapshot provides design targets but no measurement series. The propos
 
 The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself says hardware is not built, firmware not written, data not collected.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
@@ -317,7 +317,7 @@ The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA pat
 
 Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks last. Design targets without hardware or measurements; formula not validated; no phase started.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
@@ -334,7 +334,7 @@ Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_cor
 
 Claim: the term 'Quantum-Grade' in the name. It is not defined in the text.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA

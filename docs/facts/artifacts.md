@@ -66,7 +66,7 @@ The lecture describes the Tree of Sephiroth as the structure of the planet's con
 
 Not for outside use (status: stated): The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-09-30 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -138,7 +138,7 @@ Original claim refuted. Correction — The Gaia papers the lecture cites are rea
 
 6 lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or 'Magical Animal of Power'" (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03 hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras article. The 2020 fragments name the author as Lord Denis Banchenko.
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml#L13
 - **Say (EN):** The Artifacts course has six published lessons on the school site, from 2020 to 2025.
 - **Говорить (RU):** У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год.
@@ -252,7 +252,7 @@ Not for outside use (status: stated): The society-of-magi fragment is internal d
 
 Captions in the market lecture define tarot as "a system of cryptographic visual glyphs for tuning the consciousness and human brain to the corresponding systemic channels of Gaia" and attach example "forms" to the 13th, 15th, 17th and 20th Major Arcana; the 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully synchronizing the left and right hemispheres".
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207
 - **Say (EN):** Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck.
 - **Говорить (RU):** Подписи в лекции о рынке 2020 года называют таро системой визуальных глифов для настройки сознания и мозга на «системные каналы» Гайи; показаны четыре карты (13, 15, 17 и 20), а не вся колода.

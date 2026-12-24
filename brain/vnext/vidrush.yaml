@@ -49,8 +49,8 @@ statements:
     source:
       source_id: s-8c07eef3b922e3251602b98d5542c5437164d9c3371f04e40e5c19fb4c51f0fb
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
@@ -62,8 +62,8 @@ statements:
       level: LEVEL_U
     - source_id: s-fabf6d5371ba7ef2ed4caa762ff41ce84ccfa4721b69f0b8b565f4c7640e5471
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -76,4 +76,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it.'
-checksum: 6e5721c869e4c5db57170a5cf44c3d3878f9b013eacfe58f1c9cc65a3c99d541
+checksum: 77a785c332703f85150d4729b2a6f1672166ae8164481c3bd30df7cce2e609d8

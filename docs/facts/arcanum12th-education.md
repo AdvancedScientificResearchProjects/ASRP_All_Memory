@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#arcanum12theducation
 
 The About page describes Arcanum12th as integrating "cutting-edge scientific research with practices that were previously considered mystical, presenting them in the light of modern scientific data"; the landing page calls it "combining cutting-edge scientific achievements and ancient mystical practices".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The school describes itself as presenting practices once considered mystical in the light of scientific data.
 - **Говорить (RU):** Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
@@ -106,7 +106,7 @@ Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hu
 
 The catalog groups the 15 courses into six groups: engineering stack 6 (microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging; suggested order: microelectronics, embedded systems, RTOS, protocols, then robotics or security), artificial intelligence 1 (AI agents), mathematics and physics 1 (Finsler geometry), body and health practice 2 (breathing practices, bodybuilding), consciousness and practice 4 (lucid dreams, tarot, extrasensory, artifacts), UAP studies 1 (UAP reverse engineering).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 6 groups
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L96
 - **Say (EN):** The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies.
@@ -247,7 +247,7 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 
 At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons, for the tarot course 25 lessons, and for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical sleep and neurotraining including virtual reality; the tarot card describes "semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines". Student counters shown beside them are site-reported and unverified.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons.
 - **Говорить (RU):** 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро.

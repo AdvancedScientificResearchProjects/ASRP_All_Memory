@@ -47,21 +47,21 @@ statements:
     source:
       source_id: s-a80b5490957ea2de51839257387eb47c3cc63d93cc13d42007e53e712cb18a4b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -73,4 +73,4 @@ statements:
       2026-12-24: the page now says "dissolved in 2019; not being reinstated"; the old wording is cited at the commit where
       it stands.'
     ledger: MF-stale
-checksum: 4527c60cf167ca26a4eec70dbb3678a0284d217a39a9d482cbeda7b2d5bf24e6
+checksum: 8c11d8545afacaa9b446ff0d7c2c38a7fedc92e379c124e2a85adba5d58a42b3

@@ -75,7 +75,7 @@ Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 
 Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** refuted · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144
 - **Say (EN):** Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.

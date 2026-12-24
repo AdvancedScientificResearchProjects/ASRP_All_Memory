@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: stated): Not for citing: unvalidated HR-matching and state-transfer claims.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-05 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-12-05 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** tproger.ru
 - **Archive:** unknown

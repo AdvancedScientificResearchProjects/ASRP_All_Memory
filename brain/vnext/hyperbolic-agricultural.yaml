@@ -357,7 +357,7 @@ statements:
   extensions:
     ledger: S-AGR-2
 - id: hyperbolic-agricultural.s-agr-3
-  revision: a2bf1b3e44c642e267eeb3811873bc88834e5a2ce45b1469d0f7bdffa513391e
+  revision: 1ed3ff0eeb278008e42b51477fdc92dff3b765965d2b4c03d2374b6fe206d108
   order:
   - id
   - claim
@@ -378,12 +378,12 @@ statements:
     external: ok
     say_en: On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced
       accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring
-      a treatment effect.
+      a treatment effect. The greenness difference seen in the 2 July set was not reproduced.
     say_ru: На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную
       точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить
-      об эффекте.
+      об эффекте. Разница по зелёному цвету из набора от 02.07 не воспроизвелась.
   qualifiers:
-    as_of: 2026-11-19
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-agricultural.s-agr-3@2026-11-19
@@ -2157,4 +2157,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 856b665a739f6b8eec347a42a771f61021987e027320b8b5ce84e6ef18d71e04
+checksum: 0ea2b6b6355c360fc5264d4c6d1d5445740b5815192803661b3b8bb198eae9c1

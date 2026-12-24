@@ -2909,8 +2909,8 @@ statements:
     source:
       source_id: s-6853513b4b70a841ad9c0ce3b42c68f4c0c59d194735a8d6a14c5cc771b65041
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -3180,4 +3180,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 0e3f778f01464c0875709540fdb9b393f22d39fea827dcbb55036e4b64225e57
+checksum: 0e2b8168b76085418c40f51caeef34a27ae28fd987e6e3d3a47f2fe7c79f30fd

@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Original claim refuted. Correction — The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on 14 July 2026.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** refuted · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on 14 July 2026.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — По канону британская компания ликвидирована в 2019 году. Заявление о её восстановлении опровергнуто 14.07.2026.

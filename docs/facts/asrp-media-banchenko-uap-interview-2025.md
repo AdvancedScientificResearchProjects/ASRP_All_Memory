@@ -107,7 +107,7 @@ Not for outside use (status: stated): Do not repeat statements that named compan
 
 On the dream-synchronisation study he says the group used "meme theory" to synchronise groups but did not take existing memes: "we create our own memes ... In closed groups, we came up with our own jokes, our own short phrases, and took little-known works of art."
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

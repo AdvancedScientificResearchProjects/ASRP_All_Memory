@@ -275,8 +275,8 @@ statements:
     also:
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-9f8ac7e9dbfae1d66d6ba0e912ac9c395bd2ef98808f482bbb746ad4a1ae49e7
@@ -751,4 +751,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 084af9c8385483b4bbe72d42af2439e68fb0bf8f1957016290e38904699488af
+checksum: b830827872dc60896c4208ee732dff4e855c79dc7997041f509a49841563ce95

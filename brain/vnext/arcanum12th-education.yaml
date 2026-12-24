@@ -724,7 +724,7 @@ statements:
     source:
       source_id: s-9aa6c252d8e23212ca8107267ed5e5ce48cabec7792d84ed40054db5546062c8
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -737,13 +737,13 @@ statements:
       level: LEVEL_U
     - source_id: s-7335870c2a360f49a954b09cffb5477a604c11b36efe9a4cc14f4bc2fa2515a2
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-36cdc120dba98b80ed8fafc0580e916dc09c8ec90b92809fb9dcecbe40612567
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1293,4 +1293,4 @@ statements:
       author: unknown
       publisher: arcanum12th.education
       archive: unknown
-checksum: 08efbe4a4a009e61d6da878ea16fa8f35b23ea5973b00fda388bbd5cc2ef924d
+checksum: 32f34b580d7289c9eb6aaf715e4782d2f3df8a2966a534918a917d93825b595e

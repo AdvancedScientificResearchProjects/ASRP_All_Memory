@@ -59,7 +59,7 @@ Not for outside use (status: stated): Third-party business figure from a convers
 
 Asked whether recorded rhythms could be stored and matched automatically across employers, Bernadotte answers with limits: labelled data under identical conditions are needed; a repeated test "can be learned" so "a moment of cheating arises"; "to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including external conditions"; "Automation is possible, but it still falls into the category of expert opinions."
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-10-06 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

@@ -9,7 +9,9 @@ metadata:
   visibility: public
 sources:
   s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:17
+  s-1f66bed3805137f94e28b1d04f24c10f3f6fe3cd5296ce03ffa485f757769f9d: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49-63
   s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:41
+  s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-c5918fdf08e6fe84e709092c090780f962dd0fe35f677cfe0fe9fb1408c1bf35: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25-26
   s-a3edc0686cc0dc3a9a7b5f07ba0d1d5dc88ff568efe074f7b2d0c1ec8063c356: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:15
   s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
@@ -50,7 +52,6 @@ sources:
   s-4144fe38b39144e053c17e1504febb96c137c117fdf98993d5ec5b23593dd392: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:39
   s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:69
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
-  s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
@@ -94,7 +95,7 @@ sources:
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: public-claims.lucid-rejuvenation-2021
-  revision: 5fd96658c0536182c63e74d962e8e09f3a747f0f938b857d01fdb7d65acf8a7d
+  revision: 1347b9fd4270226fb5e018c8373e29be5fd6f56165c2e76cb1a1cd024a26a214
   order:
   - id
   - claim
@@ -111,18 +112,21 @@ statements:
   - support
   - area
   - refs
+  - also
   assertion:
     claim: 'Public claim (AiF Samara interview, 2021-11-17, ASRP founder): in a lucid dream a person "can influence their
-      health, even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.'
+      health, even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.
+      Two sleep specialists quoted in the same article are cautious about practising lucid dreaming.'
     status: open
     external: 'no'
     say_en: 'ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical
-      evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Never repeat.'
+      evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Two sleep specialists quoted
+      in the same article are cautious. Never repeat.'
     say_ru: 'Материалы ASRP утверждают, что осознанный сон может омолодить тело или вернуть утраченную память; клинических
-      доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Не
-      повторять.'
+      доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Два
+      специалиста по сну, чьи слова приведены в той же статье, высказываются осторожно. Не повторять.'
   qualifiers:
-    as_of: '2021-11-17'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
@@ -132,8 +136,15 @@ statements:
     source:
       source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-1f66bed3805137f94e28b1d04f24c10f3f6fe3cd5296ce03ffa485f757769f9d
+      relation: cited
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -147,7 +158,7 @@ statements:
     - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
     - press-2021-11-17-aif-keys-to-subconscious.polyakov-caution
 - id: public-claims.all-dreams-prophetic-2021
-  revision: b42bb763fd7d18c4746720633f5c73a24325ab6b652f145e049ade688f1624c8
+  revision: 79cae7c2894e4c11593820b7501dee6e1cff1abf43aafe4a1fe1e0a0f483fdde
   order:
   - id
   - claim
@@ -164,15 +175,18 @@ statements:
   - support
   - area
   - refs
+  - also
   assertion:
-    claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic".'
+    claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic". ASRP''s own 2024 paper
+      (ten rows) shows no significant coefficient.'
     status: open
     external: 'no'
     say_en: In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that
-      claim.
-    say_ru: В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено.
+      claim. ASRP's own 2024 paper (ten rows) shows no significant coefficient.
+    say_ru: В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено. Собственная
+      статья ASRP 2024 года (десять строк) не показывает значимого коэффициента.
   qualifiers:
-    as_of: '2021-11-17'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
@@ -181,6 +195,13 @@ statements:
   evidence:
     source:
       source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc
       relation: cited
       support: unknown
       availability: unknown
@@ -292,8 +313,8 @@ statements:
     source:
       source_id: s-a3edc0686cc0dc3a9a7b5f07ba0d1d5dc88ff568efe074f7b2d0c1ec8063c356
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -349,15 +370,15 @@ statements:
     source:
       source_id: s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5
@@ -563,8 +584,8 @@ statements:
     source:
       source_id: s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
@@ -917,7 +938,7 @@ statements:
     also:
     - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -978,7 +999,7 @@ statements:
     also:
     - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1040,8 +1061,8 @@ statements:
     source:
       source_id: s-b3a00afdcfb4387c124e1bc98e869c5e83301a4d24d315a1ceac3adf1308db40
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
@@ -1127,7 +1148,7 @@ statements:
     source:
       source_id: s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1206,15 +1227,15 @@ statements:
     source:
       source_id: s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9b4fd22c2eab02c4f4653cb5359340c9078fb67e09e90f33c00db98141d29289
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1403,14 +1424,14 @@ statements:
     source:
       source_id: s-4144fe38b39144e053c17e1504febb96c137c117fdf98993d5ec5b23593dd392
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -1628,21 +1649,21 @@ statements:
     source:
       source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1777,7 +1798,7 @@ statements:
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2187,7 +2208,7 @@ statements:
     source:
       source_id: s-02ed72b264e5daa7b9bd210c982aec5dec7f03588a223bac79588d9c8612aaa7
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2340,8 +2361,8 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2395,8 +2416,8 @@ statements:
     source:
       source_id: s-1649616716de952d4a8b7531afb670c9e8a4cdc227671296177d276c4d124ee9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2500,8 +2521,8 @@ statements:
     source:
       source_id: s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2701,8 +2722,8 @@ statements:
     source:
       source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2824,13 +2845,13 @@ statements:
     also:
     - source_id: s-f9f45160becec04499d8d3486a5793690c199ce0457e99c41cd8ce7954fd44f5
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-43d5b3392f737e21fbf34d76fc3138b40ddb0cc08dc50e23f30e31a3340a8f83
       relation: cited
-      support: partial
+      support: supports
       availability: available
       inferred: null
       level: LEVEL_U
@@ -2996,8 +3017,8 @@ statements:
     source:
       source_id: s-90a02fa7e48586309d05f11c0dce753800fed45e1f1c066b9b5e1e99803081ef
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -3082,4 +3103,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 763dfe5568999da12293cd3d2839e26c3ced6e984987505872e5f2d4d48d613e
+checksum: 4d689d64df77b1c2abf27e6a3eaf54e657cb9c860eb7a1398adeb5bc34c7953f
