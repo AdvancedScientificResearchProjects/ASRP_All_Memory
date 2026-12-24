@@ -410,6 +410,13 @@ class Refresh(Case):
         self.assertEqual(self.w.edge("hub:c-main")["state"], "unpinned", "the others stay as they were read last")
         self.verified()
 
+    def test_only_without_a_state_writes_nothing(self):
+        files = (S.SNAPSHOT, S.EVENTS, S.PUBLIC)
+        for p in files:
+            (self.w.t / MEM / p).unlink(missing_ok=True)
+        self.assertIn("merge main into the branch first", self.w.run("refresh", "--only", "memory", rc=2))
+        self.assertEqual([p for p in files if (self.w.t / MEM / p).exists()], [])
+
     def test_retired_with_a_replacement(self):
         fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
         fs.append({**fs.pop(0), "id": "f-new"})
