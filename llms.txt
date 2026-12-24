@@ -92,6 +92,8 @@
 - [ADR-0016](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0016-conflicts-registry.md): Registry of contradictions and open questions in memory (proposed; in Russian)
 - [ADR-0017](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0017-properties-by-type.md): Properties by entity type: applications, courses, studies (proposed; in Russian)
 - [ADR-0018](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0018-grounds-graph.md): ASRP grounds graph: claims across repositories, pinned to versions (accepted; in Russian)
+- [ADR-0019](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0019-trust-and-time.md): Trust and time (knowledge standard 1.5) (accepted; in Russian)
+- [ADR-0020](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0020-source-archive-releases.md): Source archive and verifiable releases (accepted; in Russian)
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications
