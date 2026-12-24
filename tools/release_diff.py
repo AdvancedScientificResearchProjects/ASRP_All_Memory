@@ -302,6 +302,7 @@ def entry_errors(e, ready):
         out.append("redacted: true allows neither an old wording nor a reason")
     if "withheld" in e and (e["withheld"] is not True or "old_en" in e or "old_ru" in e):
         out.append("withheld: true allows no old wording")
+    out += [f"old_{x}: the wording stands, so it is not an old one" for x in ("en", "ru") if e.get("old_" + x) and e["old_" + x] == e.get("new_" + x)]
     if e.get("external") == "no":
         if any(k in e for k in RESTRICTED_EXTRA):
             out.append("external: no allows neither an old wording nor a reason")

@@ -129,6 +129,7 @@ class Rules(unittest.TestCase):
             row.pop(k)
         self.assertEqual(self.errors(row), [])
         self.assertIn("withheld", str(self.errors(row | {"withheld": "yes"})))
+        self.assertIn("stands", str(self.errors(row | {"old_ru": row["new_ru"]})))
 
     def test_works_of_others(self):
         row = pair(fact(), fact(say="Now.", status="refuted"))[0][0] | {"reason_en": "a", "reason_ru": "б"}
