@@ -71,6 +71,26 @@ class Classes(unittest.TestCase):
             self.assertNotIn("Raw", str(row))
         self.assertTrue(pair(fact(), fact(say="New.", external="no"))[0][0]["new_en"].startswith("Not for outside use"))
 
+    def test_a_wording_that_stands_in_one_language_is_not_an_old_one(self):
+        row = pair(fact(say_ru="Не лекарство."), fact(say="New.", say_ru="Не  лекарство."))[0][0]
+        self.assertEqual((row["old_en"], "old_ru" in row), ("Old.", False))
+        row = pair(fact(status="refuted", say_en="Contradicted: no cure."), fact(status="refuted", say_en="No cure.", say_ru="Новое."))[0][0]
+        self.assertIn("old_en", row)  # a different case is a different wording
+        row = pair(fact(status="refuted", say_en="Contradicted: no cure."), fact(status="refuted", say_en="no cure.", say_ru="Новое."))[0][0]
+        self.assertNotIn("old_en", row)  # the page shows the same text for both
+        same = {"say_en": "Contradicted: no cure.", "say_ru": "Опровергнуто: не лекарство."}
+        row = pair(fact(status="refuted", **same), fact(status="open", **same))[0][0]
+        self.assertFalse({"old_en", "old_ru"} & set(row))  # what the tool writes must pass its own check
+
+    def test_a_withheld_wording_does_not_come_back(self):
+        first = pair(fact(), fact(say="New."))[0]
+        first[0].update({"class": "weakened", "by": "editor", "reason_en": "Why.", "reason_ru": "Почему.", "withheld": True})
+        for say, reason in (("New.", "Why."), ("Newer.", None)):
+            now = {"e.one": fact(say=say)}
+            e = rd.merge(pair(fact(), now["e.one"])[0], first, now)[0]
+            self.assertEqual((e["withheld"], "old_en" in e, "old_ru" in e, e.get("reason_en")), (True, False, False, reason))
+        self.assertNotIn("withheld", rd.redacted(e, now["e.one"]))
+
     def test_editor_work_survives_only_while_wordings_stand(self):
         first = pair(fact(), fact(say="New."))[0]
         first[0].update({"class": "weakened", "by": "editor", "reason_en": "Why.", "reason_ru": "Почему."})
@@ -105,13 +125,22 @@ class Rules(unittest.TestCase):
             self.assertIn("allows neither", str(self.errors(row | extra)))
         self.assertIn("restricted wording", str(self.errors(row | {"new_en": "Bare statement."})))
 
+    def test_withheld_entry_keeps_its_reason_only(self):
+        row = pair(fact(), fact(say="New."))[0][0] | {"class": "weakened", "by": "editor", "reason_en": "Why.", "reason_ru": "Почему.", "withheld": True}
+        self.assertIn("withheld", str(self.errors(row)))
+        for k in ("old_en", "old_ru"):
+            row.pop(k)
+        self.assertEqual(self.errors(row), [])
+        self.assertIn("withheld", str(self.errors(row | {"withheld": "yes"})))
+        self.assertIn("stands", str(self.errors(row | {"old_ru": row["new_ru"]})))
+
     def test_works_of_others(self):
-        row = pair(fact(), fact(status="refuted"))[0][0] | {"reason_en": "a", "reason_ru": "б"}
+        row = pair(fact(), fact(say="Now.", status="refuted"))[0][0] | {"reason_en": "a", "reason_ru": "б"}
         word = {"word": "not_confirmed", "source": "https://example.org", "date": "2026-12-01"}
         self.assertIn("not repeated", str(self.errors(row | {"others": word})))
-        now = {"e.one": fact(status="refuted")}
+        now = {"e.one": fact(say="Now.", status="refuted")}
         clean = rd.merge(pair(fact(), now["e.one"])[0], [row | {"others": word}], now)[0]
-        self.assertEqual(clean["new_en"], "Not confirmed: Old.")
+        self.assertEqual(clean["new_en"], "Not confirmed: Now.")
         self.assertIn("refuted is a word", str(self.errors(clean | {"new_en": row["new_en"]})))
         shown = rd.public_entry(clean)
         self.assertEqual((shown["class"], "status" in shown), ("about_others", False))
@@ -236,6 +265,15 @@ class Files(Tree):
             page = rd.corrections_page(self.root, lambda en, r: r if ru else en, "../")
             self.assertIn(was.replace("\\.", "."), page)
             self.assertNotIn("e.two", page)
+
+    def test_page_says_that_an_old_wording_is_withheld(self):
+        row = pair(fact(), fact(say="Now.", status="refuted"))[0][0] | {"reason_en": "Table 1.", "reason_ru": "Таблица 1.", "withheld": True}
+        row.pop("old_en"), row.pop("old_ru")
+        self.release(row)
+        self.assertEqual(rd.check(self.root)[0], [])
+        page = rd.corrections_page(self.root, lambda en, r: en, "../")
+        self.assertIn("Was: " + rd.WITHHELD[0], page)
+        self.assertNotIn("~~", page)
 
     def test_failed_test_is_said_in_feed_and_page(self):
         self.release(pair(None, fact())[0][0], scope="corrections")

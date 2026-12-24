@@ -16,6 +16,7 @@ sources:
   s-39cbe0b8531aa315eb1d5c72678112d7d5f44430396f44831181acf519da7d6a: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:26
   s-6d61618dd50dcfebfc64e7a03b432ee382700dc9b3ea9b4734ca7e487e8b5d53: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:43
   s-ce01ae3b3c8555830f64cbadae0dc5026ffea6670beb81e0b93d7f22863c6249: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:59
+  s-d5a81cbfd3bb701ca163c48682ec8ddbdbbd65c25607c987b418a7aa710c0772: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:57
   s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:21
   s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
   s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:27
@@ -128,7 +129,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: press-2022-12-21-mospravda-insomnia.daylight-advice
-  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  revision: 5c7e8cf8d38b3af3a415b833208a27d1c31954e68ca5dd9cf789860e76c29f4d
   order:
   - id
   - claim
@@ -147,20 +148,22 @@ statements:
   - note
   assertion:
     claim: 'Banchenko''s advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time
-      outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a therapist
-      first for chronic sleep problems.'
+      outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a general
+      practitioner first (Russian "терапевт", a doctor; the English copy says "therapist") for chronic sleep problems.'
     status: stated
     external: caveat
     say_en: The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime,
-      see a therapist for chronic problems); it is his own statement, not treatment or medical advice.
+      seeing a general practitioner (a doctor) first for chronic problems); it is his own statement, not treatment or medical
+      advice.
     say_ru: В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну,
-      при хронических проблемах - к терапевту); это его собственное высказывание, не лечение и не медицинская рекомендация.
+      при хронических проблемах - сначала к терапевту, то есть к врачу); это его собственное высказывание, не лечение и не
+      медицинская рекомендация.
   qualifiers:
     as_of: '2022-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-2022-12-21-mospravda-insomnia.daylight-advice@2026-11-21
+    supersedes: press-2022-12-21-mospravda-insomnia.daylight-advice@2022-12-21
   measurement: {}
   evidence:
     source:
@@ -189,6 +192,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-d5a81cbfd3bb701ca163c48682ec8ddbdbbd65c25607c987b418a7aa710c0772
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -198,8 +207,9 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
-    note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-55 -> article.en.md:17 New version 2026-12-21 (round
-      4 narrowing): "safe to repeat" removed (the source cannot support a safety assessment).'
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): "see a therapist" corrected to a general
+      practitioner after article.ru.md:57 and :116. pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-55 -> article.en.md:17
+      New version 2026-12-21 (round 4 narrowing): "safe to repeat" removed (the source cannot support a safety assessment).'
 - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
   revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
   order:
@@ -317,4 +327,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35'
-checksum: c63c120520ea9719daad6976d8233fce795cb78a52eb6466430dbafeaef7b5bc
+checksum: f3211e92d33f802eb9fd357c00cfec539d8fea61588a899f7f47bd5f127bc76d

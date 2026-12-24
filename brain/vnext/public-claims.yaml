@@ -1162,7 +1162,7 @@ statements:
     - press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
     - pub-lucid-dreaming-induction.sample-and-dropout
 - id: public-claims.induction-leading-method-2024
-  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  revision: 67d0f59c151b424a2ced5bd4bf16d756cd8d62c283e5ef254930841a2e0a1013
   order:
   - id
   - claim
@@ -1176,6 +1176,7 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   - origin
   - basis
   - support
@@ -1187,14 +1188,17 @@ statements:
     status: stated
     external: 'no'
     say_en: The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This
-      is the interview’s assessment.
+      is the interview’s assessment. The paper on the method rests on self-reports, its control group is the participants
+      who dropped out, and it reports no trial against another method.
     say_ru: В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью.
+      Статья о методе опирается на самоотчёты, контрольная группа в ней — выбывшие участники, сравнительного испытания с другим
+      методом в ней нет.
   qualifiers:
     as_of: '2024-12-18'
     checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.induction-leading-method-2024@2024-12-18
   measurement: {}
   evidence:
     source:
@@ -1225,6 +1229,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings state the limits of the paper
+      on the method (self-reports, dropouts as the control group, no trial against another method).'
     basis: ASRP media and press vs ASRP paper
     support: stated only
     area: science
@@ -2964,4 +2970,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: f71fb7e9b3b679a2d26f7a1275bbd49c08f33cbe62b474b1493cef28ca8f8340
+checksum: 9b06788f00e90b6758a3b511dc01f0b4493562c6e6456adcd9e6cc89617f7ae3
