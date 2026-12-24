@@ -44,7 +44,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -98,14 +98,14 @@ statements:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_applicable
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -122,4 +122,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: e77638a6a9c71d286514cc4d44756e8dce76245c7aa0f9f758e7f62f49f81120
+checksum: 363a6eeef1207c104431e70ab6441ae20459255c5e98882d27af6fac5deeb147

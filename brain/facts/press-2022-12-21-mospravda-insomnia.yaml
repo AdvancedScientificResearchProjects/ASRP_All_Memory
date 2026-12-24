@@ -36,8 +36,7 @@ facts:
   origin: agent:2026-11-20
 - id: press-2022-12-21-mospravda-insomnia.daylight-advice
   claim: 'Banchenko''s advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time
-    outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a therapist
-    first for chronic sleep problems.'
+    outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a general practitioner first (Russian "терапевт", a doctor; the English copy says "therapist") for chronic sleep problems.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:17
@@ -45,17 +44,17 @@ facts:
   - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:26
   - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:43
   - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:59
+  - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:57
   as_of: '2022-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime,
-    see a therapist for chronic problems); it is his own statement, not treatment or medical advice.
-  say_ru: В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при
-    хронических проблемах - к терапевту); это его собственное высказывание, не лечение и не медицинская рекомендация.
-  supersedes: press-2022-12-21-mospravda-insomnia.daylight-advice@2026-11-21
+    seeing a general practitioner (a doctor) first for chronic problems); it is his own statement, not treatment or medical advice.
+  say_ru: В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - сначала к терапевту, то есть к врачу); это его собственное высказывание, не лечение и не медицинская рекомендация.
+  supersedes: press-2022-12-21-mospravda-insomnia.daylight-advice@2022-12-21
   origin: agent:2026-11-20
-  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-55 -> article.en.md:17 New version 2026-12-21 (round
+  note: 'New version 2026-12-24 (medical safety review of the list of changes): "see a therapist" corrected to a general practitioner after article.ru.md:57 and :116. pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-55 -> article.en.md:17 New version 2026-12-21 (round
     4 narrowing): "safe to repeat" removed (the source cannot support a safety assessment).'
 - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
   claim: 'The interview says LED and mercury lamps "cause serious damage in terms of melatonin synthesis" and recommends red

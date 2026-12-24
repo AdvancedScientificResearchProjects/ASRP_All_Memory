@@ -334,7 +334,7 @@ def known(repo, ref, events, fact_id, at, about=None):
             for lang, ru in (("say_en", False), ("say_ru", True)):
                 part[lang] = check_quotations.verdict(fact, ru) + (check_quotations.say_text(fact, ru) or "")
         else:
-            part["wording"] = "not repeated: closed to outside use or not public since then, or wrong about someone else's work"
+            part["wording"] = "not repeated: closed to outside use or not public since then, wrong about someone else's work, or withheld by the editor of a list of changes"
         return part | period(events, cutoff, about, fact["external"])
 
     latest = max([at, *(e["recorded"] for e in events)])
@@ -344,10 +344,10 @@ def known(repo, ref, events, fact_id, at, about=None):
         # The wording that still stands is shown as it may be shown today. An older one is not repeated if the fact was
         # closed to outside use or left the public tree at any time since (ADR-0019 D5).
         same = row is rows[-1]
-        # Nor is an old wording that a list of changes marks as wrong about someone else's work.
-        others = any(isinstance(e, dict) and e.get("id") == fact_id and "others" in e
+        # Nor is an old wording that a list of changes marks as wrong about someone else's work, withholds or has cleaned.
+        kept_out = any(isinstance(e, dict) and e.get("id") == fact_id and ("others" in e or e.get("withheld") or e.get("redacted"))
                      for doc in release_diff.load(repo.root).values() if isinstance(doc, dict) for e in doc.get("entries") or [])
-        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or others))
+        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or kept_out))
     return out
 
 
@@ -437,6 +437,7 @@ CHECKPOINTS = [
     (38319, "cf9d0b1289fa0edba52fac5338335957ef00cc81b3ebee673bc53519f43d18d0"),
     (38803, "c7614d4964b5aaf37148be937f3be8d49bab3cef271172eefd6cf969120a74e2"),
     (39287, "847009bd5a3934c4bcd845b2cd9cd9d20b4d190700ce6e2ce11effde502e7083"),
+    (39761, "302cb4a3dd61df98c54e2159d110f10ca89c636c0a3ea8bdf9642f23d1dcd5a0"),
 ]
 
 
