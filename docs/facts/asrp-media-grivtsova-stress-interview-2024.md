@@ -60,7 +60,7 @@ Not for outside use (status: stated): The sleep-phase passage of this interview 
 
 Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers "neurotraining with alpha rhythm" (individually selected binaural-beat tracks after EEG); bylines: two ASRP.media authors, translation and editing Mykhailo Kapustin.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-12-26 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2024-12-26 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L308-L312
 - **Say (EN):** In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside the lucid-dream induction programme.
 - **Говорить (RU):** В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах, который применяется вместе с программой индукции осознанных снов.

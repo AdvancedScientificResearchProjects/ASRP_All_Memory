@@ -55,7 +55,7 @@ Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko 
 
 Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interviews (seven with outside researchers, each with its own neuron: Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Gorelik, Erlacher; one with two Chinese researchers; one with a lucid-dream book author; one with a course participant) and 10 are short explainers written in September-October 2023 (history, methods, gadgets, the bot, the induction method, the market paper). Two of the ten explainers (the dream dictionary and the six life hacks) call the reader to the Arcanum12th bot or channel; some name other articles of the wave.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-11-06 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md#L25
 - **Say (EN):** In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers, and ten short explainers.
 - **Говорить (RU):** В 2023 году ASRP.media опубликовало двадцать материалов об осознанных снах: десять интервью, из них семь со сторонними исследователями, и десять коротких объяснительных статей.
@@ -209,7 +209,7 @@ Not for outside use (status: stated): A participant of the 2022 induction study 
 
 Not for outside use (status: stated): Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British journal".
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-09-11 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-09-11 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

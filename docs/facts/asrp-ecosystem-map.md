@@ -40,7 +40,7 @@ Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perpl
 
 Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -158,7 +158,7 @@ The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal
 
 Not for outside use (status: stated): Document records of ecosystem-map hold 59 links to research from 9 documents (relation qualifies 30, disputed_by 15, same_topic 9, explains 4, supports 1; strength unknown 51, direct 7, thematic 1; target corners closed 51, hyperbolic-blood-plasma 2, research-hub 2, uap-reverse-engineering 2, hyperbolic-agricultural 1, hyperbolic-saccharomyces 1); document records verified: pending 9.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -208,7 +208,7 @@ Not for outside use (status: stated): ecosystem-map checks the repository's own 
 
 Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -225,7 +225,7 @@ Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 cl
 
 Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 51 sources (resolved 16, probable 35, unresolved 0; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -357,7 +357,7 @@ Not for outside use (status: stated): Three pages record that their English and 
 
 Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -374,7 +374,7 @@ Not for outside use (status: stated): The track record says a GFS early flag mat
 
 Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the related research and code records are closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -391,7 +391,7 @@ Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exch
 
 Not for outside use (status: stated): The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024, extended preprint, article in the Journal of Investment Banking and Finance, January 2025). At the map's commit d22a2c86 the whitepaper page gave it the DOI 10.17605/OSF.IO/P9KHU; as of 2026-12-24 the page gives the article DOI 10.33140/JIBF.03.01.03 and names P9KHU as an OSF registration.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -408,7 +408,7 @@ Not for outside use (status: stated): The research-and-IP page and the whitepape
 
 Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them a family of publications on ResearchGate, one of them self-published; the related research hub record is closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -537,7 +537,7 @@ Not for outside use (status: stated): The media page's ladder speaks of about 1M
 
 Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem page called ASRP.science a peer-review journal, the research-and-IP page said the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page graded the Inspira-X article 'journal-published'; as of 2026-12-24 the ecosystem page says 'self-published journal (peer review not documented)', the research-and-IP page says 'a family of publications', and the whitepaper page grades the article 'self-published'. The related research and code records are closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -554,7 +554,7 @@ Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem p
 
 Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem page and the track record presented the hyperbolic-field studies as advanced: blood plasma with 'lab results published' and the protocol reproduced, the agricultural study in 'field trials (Day 4+)'. As of 2026-12-24 the ecosystem page lists plasma as an exploratory pilot, suggestive but inconclusive, and the agricultural study as planned with no results; the track record still says the plasma protocol was reproduced. The study corners record no direct coagulation measurement for plasma and no randomised-trial data for the agricultural study, and the related research hub record is closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -751,7 +751,7 @@ Not for outside use (status: stated): About 165 thousand USD from patrons is the
 
 Not for outside use (status: stated): The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -850,7 +850,7 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 
 The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -886,7 +886,7 @@ The ecosystem README no longer counts 7 research studies: it lists 5 public stud
 
 Original claim refuted. Correction — The UK entity is dissolved; no reinstatement is documented.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — The UK entity is dissolved; no reinstatement is documented.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британское юрлицо ликвидировано; восстановление не документировано.

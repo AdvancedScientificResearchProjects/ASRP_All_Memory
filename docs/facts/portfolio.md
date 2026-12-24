@@ -27,7 +27,7 @@ The project page of the site is online and opened at the check; each project in 
 
 The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while the ecosystem map lists DAAT Crystal as its own product component.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115
 - **Say (EN):** On the site DAAT Crystal appears only as a study.
 - **Говорить (RU):** На сайте DAAT Crystal представлен только исследованием.
@@ -72,7 +72,7 @@ ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grow
 
 The site describes the Global Foresight (Forecasting) System as 'monitoring and optimization of energy flows for sustainable development', not as forecasting from dreams.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The site's one-line description of GFS differs from what the repositories document.
 - **Говорить (RU):** Описание GFS на сайте отличается от того, что документируют репозитории.

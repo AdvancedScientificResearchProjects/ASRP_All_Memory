@@ -28,7 +28,7 @@ Not for outside use (status: stated): An item of 18 January 2022 says a RAS inst
 
 AiF Samara article "The Future Belongs to Dreams: Why the World's Intelligence Services Study Lucid Dreaming", 2022-02-22, co-bylined by Denis Banchenko; the archive holds metadata only (no full text) and marks it live on 2026-07-10; the note mentions its statements about a joint project with a RAS institute.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L11
 - **Say (EN):** Archive metadata lists a 22 February 2022 AiF Samara article on dreams co-authored by Denis Banchenko. The archive lacks the full text.
 - **Говорить (RU):** По метаданным архива, 22.02.2022 в «АиФ-Самара» вышла статья о снах в соавторстве с Денисом Банченко. Полного текста в архиве нет.

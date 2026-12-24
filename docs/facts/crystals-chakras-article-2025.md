@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#article-crystals-and
 
 Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version would have to be translated.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L1
 - **Say (EN):** Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version would have to be translated.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
@@ -67,7 +67,7 @@ The article says claims about "gravitational" interactions or "hyperbolic fields
 
 Original claim refuted. Correction — The article turns 18 of 20 people affected into 18 of 20 with an increase. The paper (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording without touch and describes no control object, sham, blinding or statistical test. Its authors conclude that the crystal is effective; a study of this design does not show that.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
 - **Say (EN):** Original claim refuted. Correction — The article turns 18 of 20 people affected into 18 of 20 with an increase. The paper (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording without touch and describes no control object, sham, blinding or statistical test. Its authors conclude that the crystal is effective; a study of this design does not show that.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом. В самой работе (Lai и др., 2012, с. 143-144) после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и статистический тест не описаны. Её авторы делают вывод, что кристалл действует; такая постановка опыта этого не показывает.

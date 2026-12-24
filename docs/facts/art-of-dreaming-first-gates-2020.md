@@ -185,7 +185,7 @@ The lecture "Consciousness, access to the subconscious and direct control of the
 
 The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
 
-- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135
 - **Say (EN):** Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles.
 - **Говорить (RU):** Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре.
@@ -274,7 +274,7 @@ Not for outside use (status: documented): ASRP materials state this; it is not s
 
 The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion at puberty and decline with age. These parts are ordinary physiology retold with links mostly to encyclopedia pages.
 
-- **Status:** stated · **source support:** not checked · **as of** 2020-09-28 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2020-09-28 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -307,7 +307,7 @@ The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 20
 
 Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness", "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the body". Dates are hub publish dates; one of them, "What are dreams", says it was first published on Medium.
 
-- **Status:** documented · **source support:** not checked · **as of** 2021-03-15 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2021-03-15 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L13
 - **Say (EN):** Six lecture fragments of the 2020 dreaming course are published on the school site.
 - **Говорить (RU):** На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.

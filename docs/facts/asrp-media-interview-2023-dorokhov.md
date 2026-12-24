@@ -59,7 +59,7 @@ Dorokhov says his laboratory ran many dialogue-in-sleep experiments with one hig
 
 In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he experienced lucid dreams in his youth; "70% of young people have lucid dreams, but they disappear with age"; travel to other places in such dreams "is not scientifically proven"; "The practice of lucid dreaming does no harm. But one shouldn't get carried away ... One cannot practice lucid dreams at the expense of regular sleep."
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-11-17 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-11-17 · checked 2026-12-24 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

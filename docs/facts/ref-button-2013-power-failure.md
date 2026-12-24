@@ -11,13 +11,13 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The review shows that low statistical power in small neuroscience studies inflates effect estimates and lowers the chance that a significant result reflects a true effect. It applies to any small pilot, ASRP's own included.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** Katherine S. Button; John P. A. Ioannidis; Claire Mokrysz; Brian A. Nosek; Jonathan Flint; Emma S. J. Robinson; Marcus R. Munafò
 - **Publisher:** Springer Science and Business Media LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1038/nrn3475
-- **Say (EN):** Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies to ASRP's small pilots too.
-- **Говорить (RU):** По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта могут быть завышены. Это относится и к малым пилотам ASRP.
+- **Say (EN):** Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies to ASRP's small pilots too: a significant result there is less likely to reflect a true effect.
+- **Говорить (RU):** По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта могут быть завышены. Это относится и к малым пилотам ASRP: значимый результат в них с меньшей вероятностью отражает настоящий эффект.
 - **Replaces:** `ref-button-2013-power-failure.reading@2026-12-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

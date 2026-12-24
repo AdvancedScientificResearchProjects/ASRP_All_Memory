@@ -76,7 +76,7 @@ The author says the roughly 15-minute event divided his life into before and aft
 
 Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

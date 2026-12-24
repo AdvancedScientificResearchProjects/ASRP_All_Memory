@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#arcanum12theducation
 
 The About page describes Arcanum12th as integrating "cutting-edge scientific research with practices that were previously considered mystical, presenting them in the light of modern scientific data"; the landing page calls it "combining cutting-edge scientific achievements and ancient mystical practices".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The school describes itself as presenting practices once considered mystical in the light of scientific data.
 - **Говорить (RU):** Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
@@ -247,7 +247,7 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 
 At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons, for the tarot course 25 lessons, and for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical sleep and neurotraining including virtual reality; the tarot card describes "semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines". Student counters shown beside them are site-reported and unverified.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons.
 - **Говорить (RU):** 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро.

@@ -11,10 +11,10 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain, against dynamical time scales of about 10^-3 to 10^-1 s, for neuron firing and for microtubule excitations, and concludes that this "disagrees with suggestions by Penrose and others that the brain acts as a quantum computer".
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
-- **Say (EN):** Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. Hagan, Hameroff and Tuszynski disputed them in a 2002 reply.
-- **Говорить (RU):** По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Хаган, Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года.
+- **Say (EN):** Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed these estimates in a 2002 reply.
+- **Говорить (RU):** По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года.
 - **Replaces:** `ref-tegmark-2000-decoherence.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

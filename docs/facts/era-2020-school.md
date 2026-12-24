@@ -39,7 +39,7 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 
 The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the archive metadata. It is not the earliest school text on the hub: "Why am I so complicated" is dated 2020-09-18.
 
-- **Status:** documented · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
 - **Say (EN):** The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school text on the hub is 18 September 2020.
 - **Говорить (RU):** Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста на хабе — 18 сентября 2020 года.
@@ -100,7 +100,7 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 
 One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is also its hub publish date; other lessons of that layer only name Medium or the author's Facebook profile as a source to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is not informative.
 
-- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
 - **Say (EN):** One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Other lessons only name Medium or Facebook as a source.
 - **Говорить (RU):** Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Другие уроки только называют Medium или Facebook источником.
@@ -114,7 +114,7 @@ One 2020 lesson ("What are dreams") states that it was first published on Medium
 
 The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party coverage, but eight of the 28 items that were read are written or co-written by ASRP people.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
 - **Say (EN):** ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight of the 28 read were written or co-written by ASRP people.
 - **Говорить (RU):** В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь из 28 прочитанных написаны людьми ASRP или при их участии.
@@ -128,7 +128,7 @@ The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. 
 
 Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
 - **Say (EN):** Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.

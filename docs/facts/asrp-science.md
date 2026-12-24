@@ -99,12 +99,12 @@ The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue N
 
 ### `asrp-science.oq-jrn-1`
 
-Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data only with this caveat.
+Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older adults, and the dates disagree. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data only with this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, даты расходятся. Не устранено; эти данные приводить только с оговоркой.
+- **Say (EN):** Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older adults, and the dates disagree. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, хотя в выборке есть дети и пожилые, даты расходятся. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `asrp-science.oq-jrn-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -113,12 +113,12 @@ Not for outside use (status: open): Article 001: 5 of 12 percentages do not reco
 
 ### `asrp-science.oq-jrn-3`
 
-Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this caveat.
+Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Article 002 cites empirical correlates in plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Не устранено; эти данные приводить только с оговоркой.
+- **Say (EN):** Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Article 002 cites empirical correlates in plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Статья 002 ссылается на эмпирические корреляты в растениях и плазме, а статья 003 говорит, что фото растений не несут доказательной силы. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `asrp-science.oq-jrn-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -146,7 +146,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; 'prac
 
 Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni; external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is not public (HTTP 401).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown

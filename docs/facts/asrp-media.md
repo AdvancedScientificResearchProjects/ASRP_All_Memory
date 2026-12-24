@@ -28,7 +28,7 @@ The map says seven topics were featured in external media under the asrp.tech 'T
 
 Agent count over the press archive (29 items) and the media archive (29 documents) plus four items found on the web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated): outside-outlet items by year 2021: 7, 2022: 7, 2023: 12, 2024: 5 (3 archived plus the 2 tproger articles found on the web), 2025: 1, 2026: 0; ASRP.media items by year 2023: 20, 2024: 3, 2025: 6, 2026: 0. All outside items found are in Russian-language outlets; ASRP.media is EN/RU. The web search of 2026-11-21 found no outside item after 2025-09-17; the archive later added some. Later count: the press archive (61 entries, 2026-12-19) dates 7 items to 2021, 7 to 2022, 15 to 2023, 12 to 2024, 15 to 2025 and 4 to 2026.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -284,7 +284,7 @@ Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest
 
 The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the interview with Alexis Karkotis followed on 2023-03-27. The Schredl interview is cited in the Moscow Economic Journal article of August 2023; the forecasting paper cites ten ASRP.media pieces of 2023 (refs 20-29), nine of them interviews.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2023-03-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L11
 - **Say (EN):** The earliest dated ASRP.media pieces are the Raduga and Schredl interviews of 10 March 2023. Later papers cite ASRP.media interviews.
 - **Говорить (RU):** Самые ранние датированные тексты ASRP.media — интервью Радуги и Шредля от 10 марта 2023 года. Интервью ASRP.media позже цитировались в статьях.
@@ -488,7 +488,7 @@ The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ ar
 
 Not for outside use (status: stated): The publication dates are real (confirmed by the owner). 24 of 29 timestamps share the same time tail, so the time of day means nothing.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -505,7 +505,7 @@ Not for outside use (status: stated): The publication dates are real (confirmed 
 
 Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th, Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian) found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger, Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The press archive, updated later, attributes 36 of its 61 entries to third parties; some of them quote or mention ASRP. The acronym ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** habr.com
 - **Archive:** unknown
@@ -536,7 +536,7 @@ Not for outside use (status: open): Of 31 English media texts checked on 21 Dece
 
 Banchenko interview 'From the dark side of force to the light', which discusses UAP among other topics (publication_date 2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on the Pavlov interview of 2025-03-12, which mentions UFO reports.
 
-- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

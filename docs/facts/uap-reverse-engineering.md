@@ -94,7 +94,7 @@ Not for outside use (status: stated): The UAP archive records testimony and clai
 
 Not for outside use (status: stated): Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
@@ -236,7 +236,7 @@ Not for outside use (status: open): The UAP study's counters disagree: the graph
 
 Not for outside use (status: open): Blinding in the UAP session is worse than '2 of 3': the first percipient was also partly not blind, and the 10 parameters were scored after the reference was revealed. The AI gave the artifact photo 0.8912 on its bio/organic score (a control urchin fossil got 0.9870); this is not reconciled with the 'biometal' reference. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L43
 - **Say (EN):** Not for outside use (status: open): Blinding in the UAP session is worse than '2 of 3': the first percipient was also partly not blind, and the 10 parameters were scored after the reference was revealed. The AI gave the artifact photo 0.8912 on its bio/organic score (a control urchin fossil got 0.9870); this is not reconciled with the 'biometal' reference. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Ослепление сессии UAP хуже, чем «2 из 3»: первый перципиент тоже был частично не слеп, а 10 параметров оценили после раскрытия референса. ИИ дал фото артефакта 0,8912 по шкале «био/органика» (контрольный ископаемый ёж получил 0,9870); с референсом «biometal» это не согласовано. Не устранено; эти данные приводить только с оговоркой.
@@ -441,7 +441,7 @@ Claim: artifact function (navigation beacon/triangulation), 'biometal', 'variabl
 
 Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json with no source field; no letters or replies are in the repository. Three of the four outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
@@ -489,7 +489,7 @@ Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, g
 
 asrp.tech (crawl 2026-07-09) lists the "UAP Reverse Engineering Study" as Active, a "multidisciplinary research framework for analysis and theoretical reconstruction of UAP technologies", with a GitHub link under the old repository name UAP_Reverse_Engineering_Study.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The ASRP site lists the UAP study as an active research framework.
 - **Говорить (RU):** Сайт ASRP показывает исследование UAP как активную исследовательскую программу.

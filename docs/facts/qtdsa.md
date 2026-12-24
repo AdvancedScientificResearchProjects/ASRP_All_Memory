@@ -110,7 +110,7 @@ Not for outside use (status: stated): The QTDSA record describes a concept and s
 
 Not for outside use (status: stated): No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget was used up), so it is a sample of preprints, not a systematic review.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA

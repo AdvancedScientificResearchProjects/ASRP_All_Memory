@@ -137,7 +137,7 @@ The article divides the Tree of Sephiroth into three columns by time: Hod, Gebur
 
 A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN (290 lines) and RU (295 lines), signed "Lord Banchenko Denis"; it is the only text on the hub that gives a complete tarot spread with its rule of reading.
 
-- **Status:** documented · **source support:** not checked · **as of** 2020-09-23 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2020-09-23 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml#L8
 - **Say (EN):** The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020.
 - **Говорить (RU):** Школа опубликовала свой метод одного расклада таро - расклада 6-го Старшего аркана - в 2020 году.

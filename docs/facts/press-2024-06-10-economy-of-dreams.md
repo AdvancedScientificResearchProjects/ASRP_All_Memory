@@ -28,7 +28,7 @@ Not for outside use (status: stated): Risky: the 2024 interview says a share-pri
 
 Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology" framing should stay out of campaigns.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-06-10 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -94,7 +94,7 @@ Not for outside use (status: stated): Prediction-accuracy and drug-free treatmen
 
 Not for outside use (status: stated): In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the interviewee's statement; the press text describes no control group.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -111,7 +111,7 @@ Not for outside use (status: stated): In a 2024 interview Banchenko said AI iden
 
 Not for outside use (status: stated): Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -128,13 +128,13 @@ Not for outside use (status: stated): Stress-and-dreams result is announced in t
 
 The interview cites an essay by sleep scientists from MIT, Harvard and McGill on marketers trying to enter dreams, and a company test of targeted dream incubation advertising in which "five of 18 test subjects dreamed of the advertised product".
 
-- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
-- **Say (EN):** The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test.
-- **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
+- **Say (EN):** The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for ways to invade dreams, and a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test.
+- **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться в сны, и тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

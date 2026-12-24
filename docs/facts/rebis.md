@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Rebis (rebis.site; neurointerface / consciousness research) is listed as a partner on the collaborations page; non-invasive intelligent neurointerfaces; projects ASRP.art and GMS; no repo docs.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

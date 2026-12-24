@@ -399,7 +399,7 @@ Not for outside use (status: stated): Finland is the corpus's recurring diet evi
 
 Not for outside use (status: stated): As of 9 December 2026 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

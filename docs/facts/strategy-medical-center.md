@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Medical Center 'Strategy' (stress diagnostics) is listed as a partner on the asrp.tech collaborations page; the listing is ASRP's own statement and is not confirmed by the centre. The centre's method is the subject of publication 10.58372/2835-6276.1206.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown

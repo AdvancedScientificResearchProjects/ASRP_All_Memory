@@ -27,7 +27,7 @@ The repository is public and was updated on the day of the check.
 
 Not for outside use (status: stated): Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation, the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme's own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -127,7 +127,7 @@ Not for outside use (status: stated): The Research Hub describes the reports as 
 
 Not for outside use (status: stated): Core of research-hub rests on 10 sources, 6 of them ASRP's own; appraised 10 (read: abstract 2, full-text 7, metadata 1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3, unknown 2.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -316,7 +316,7 @@ The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI
 
 The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
 - **Value:** 14 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L192-L483
 - **Say (EN):** The ASRP Research Hub lists 14 studies.
@@ -344,7 +344,7 @@ Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (
 
 The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors, art and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
 - **Value:** 8 families
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L96-L191
 - **Say (EN):** The studies fall into 8 study families.
