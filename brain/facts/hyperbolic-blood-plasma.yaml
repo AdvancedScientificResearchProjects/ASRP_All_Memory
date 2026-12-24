@@ -121,26 +121,24 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: ok
-  say_en: The 11-of-19 result is one model run and cannot be separated from position preference.
-  say_ru: 'Один слепой прогон Gemini выбрал канал 19 в 11 из 19 триплетов (B=11, A=5, C=3) - Не отделим от предпочтения позиции:
-    метки фиксированного порядка A контроль / B ch19 / C ch21, shuffle нет'
+  say_en: "In one blind run Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded."
+  say_ru: "В одном слепом прогоне Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено."
   ledger: S-BLP-2
-  supersedes: null
+  supersedes: hyperbolic-blood-plasma.s-blp-2@2026-11-19
 - id: hyperbolic-blood-plasma.s-blp-3
   claim: CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when cropped to plasma (47.8 % to 34.3
     %), so it is tube context; best CV verdict by the authors is 'suggestive but inconclusive' (p=0.1462).
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: ok
-  say_en: Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict.
-  say_ru: CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал
-    — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462)
+  say_en: "No CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops."
+  say_ru: "На 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез."
   ledger: S-BLP-3
-  supersedes: null
+  supersedes: hyperbolic-blood-plasma.s-blp-3@2026-11-19
 - id: hyperbolic-blood-plasma.s-blp-4
   claim: The study's own CV clot detector is rejected by the repo (false positives >95 %); exactly 1 of 101 photos shows lysis
     (ch19), an n=1 observation.
@@ -224,14 +222,12 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Протоколы расходятся: время экспозиции (≈1 ч 12 мин / 35–40 / 30 мин / окна 68–94 мин в логах); пробирки и центрифуга
-    (EDTA, 3000 об/мин, 10 мин в issue 3 против без антикоагулянта в issue 1 и 2000 об/мин, 5 мин в логах); **тип антикоагулянта
-    NOT VERIFIED**'
+  say_en: "The plasma protocols disagree on exposure time (from 30 to 94 minutes), tubes and centrifuge settings; the anticoagulant type is not verified. Unresolved; cite these data only with this caveat."
+  say_ru: "Протоколы по плазме расходятся во времени экспозиции (от 30 до 94 минут), пробирках и режиме центрифуги; тип антикоагулянта не проверен. Не устранено; эти данные приводить только с оговоркой."
   ledger: BLP-1
-  supersedes: null
+  supersedes: hyperbolic-blood-plasma.oq-blp-1@2026-11-19
 - id: hyperbolic-blood-plasma.oq-blp-2
   claim: 'Clocks: photo EXIF times and protocol times mismatch for several donors (photos before or within the irradiation
     window for four; a 3 h shift would reconcile but is undocumented), so a clotting-time axis cannot be built; OSF date 25.01.2026
@@ -277,14 +273,12 @@ facts:
   - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L96
   - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L99
   as_of: 2026-11-19
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21
-    > контроль, при том что в строке Gemini контроль 26.3 % выше ch21 15.8 %; issue 5: фибриноген «In Progress», но r=0.72;
-    PT/APTT «Complete» при папках «planned»; «8 LLM+CV моделей» против 4 семейств провайдеров'
+  say_en: "The plasma reports contradict themselves: the 25 February one gives channel 19 the highest lysis while its table has channel 21 higher (0.626 against 0.595); fibrinogen is 'In Progress' yet has r = 0.72. Unresolved; cite these data only with this caveat."
+  say_ru: "Отчёты по плазме противоречат себе: 25 февраля высший лизис приписан каналу 19, а в таблице он у канала 21 (0,626 против 0,595); фибриноген помечен «In Progress», но для него дан r = 0,72. Не устранено; эти данные приводить только с оговоркой."
   ledger: BLP-4
-  supersedes: null
+  supersedes: hyperbolic-blood-plasma.oq-blp-4@2026-11-19
   note: "pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...riginal_research/reports/ -> https://github.com/Advanc...original_research/reports; also + report_en.md#L96, #L99 (02-25 lysis row and ch19 sentence)"
 - id: hyperbolic-blood-plasma.oq-blp-7
   claim: The mirror README (423 lines) differs from the root README (504 in the earlier version); issues 4, 7, 9 exist only
@@ -292,13 +286,12 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-blood-plasma/README.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Зеркальный README (423 строки) расходится с корневым (504 в прежней версии); issues 4, 7, 9 существуют только строками
-    таблицы
+  say_en: "In the plasma study the mirror README (423 lines) differs from the root one (504 in the earlier version); issues 4, 7 and 9 exist only as table rows. Unresolved; cite these data only with this caveat."
+  say_ru: "В исследовании плазмы зеркальный README (423 строки) расходится с корневым (504 в прежней версии); задачи (issues) 4, 7 и 9 есть только как строки таблицы. Не устранено; эти данные приводить только с оговоркой."
   ledger: BLP-7
-  supersedes: null
+  supersedes: hyperbolic-blood-plasma.oq-blp-7@2026-11-19
 - id: hyperbolic-blood-plasma.data-collection-2026-01-24
   claim: 'Plasma data collection 2026-01-24..2026-02-07: 7 patients, 101 photos (data README); OSF registration osf.io/gwa9e
     dated 2026-01-25, a day after the first session.'
@@ -372,11 +365,11 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
   as_of: '2026-01-26'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: A "temporal medicine" text on plasma was written in January 2026.
-  say_ru: Текст о «временной медицине» с плазмой написан в январе 2026 года.
-  supersedes: null
+  say_en: "The workspace record for \"Time as Medicine\", which describes processing blood plasma, was created on 26 January 2026. No publication date is given."
+  say_ru: "Запись о тексте «Время как лекарство», где описана обработка плазмы крови, создана 26 января 2026 года. Дата публикации не указана."
+  supersedes: hyperbolic-blood-plasma.first-concept-text@2026-01-26
   origin: sleep:B1
 - id: hyperbolic-blood-plasma.c19-data-unlocated
   claim: '19 triplets from 5 donors and a single operator: not located in data/README (a CV/ML report refers to ''19 sets''

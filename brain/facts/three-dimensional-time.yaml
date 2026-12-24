@@ -50,10 +50,10 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it.
-  say_ru: Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил.
-  supersedes: null
+  say_en: "A search on 20 November 2026 found no published replication or independent confirmation of the particle-mass claims of the single-author \"three-dimensional time\" proposal."
+  say_ru: "Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели «трёхмерного времени» одного автора."
+  supersedes: three-dimensional-time.kletetschka-reception@2026-11-20
   origin: agent:2026-11-20

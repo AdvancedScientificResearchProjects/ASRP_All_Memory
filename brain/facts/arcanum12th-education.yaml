@@ -6,11 +6,11 @@ facts:
   status: proven
   source: closed ASRP materials
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: ok
-  say_en: The platform catalogue has 14 courses.
-  say_ru: В каталоге платформы 14 курсов.
-  supersedes: null
+  say_en: "The catalogue showed 14 courses on 9 July 2026."
+  say_ru: "09.07.2026 каталог показывал 14 курсов."
+  supersedes: arcanum12th-education.catalogue-14-courses@2026-07-09
   origin: fill:G4
   verified_by: provenance-auditor
 - id: arcanum12th-education.lessons-zero-8-of-14
@@ -18,11 +18,11 @@ facts:
   status: proven
   source: closed ASRP materials
   as_of: '2026-07-09'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction.
-  say_ru: У половины курсов каталога на 2026-07-09 не было видимых уроков.
-  supersedes: null
+  say_en: "In the 9 July 2026 extract, 8 of 14 courses showed zero lessons."
+  say_ru: "В выгрузке от 09.07.2026 у 8 из 14 курсов было видно 0 уроков."
+  supersedes: arcanum12th-education.lessons-zero-8-of-14@2026-07-09
   origin: fill:G4
   verified_by: provenance-auditor
 - id: arcanum12th-education.landing-cross-promotes-media
@@ -98,12 +98,12 @@ facts:
   - https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba
   - https://arcanum12th.education/en/courses/c5273db3-e078-4485-8e0d-6795bf8dab1f
   as_of: '2026-07-09'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course.
-  say_ru: На сайте школы есть курс осознанных сновидений из 33 уроков и курс таро из 25 уроков.
-  supersedes: null
+  say_en: "On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons."
+  say_ru: "09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро."
+  supersedes: arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09
   origin: agent:2026-11-20
 - id: arcanum12th-education.about-page-self-description
   claim: The About page describes Arcanum12th as integrating "cutting-edge scientific research with practices that were previously
@@ -130,11 +130,11 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-07-09'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: On the live platform two courses (lucid dreams, tarot) carry most of the lessons.
-  say_ru: На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро).
-  supersedes: null
+  say_en: "On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons."
+  say_ru: "09.07.2026 на курсы по осознанным снам и таро приходилось 58 из 62 видимых уроков."
+  supersedes: arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09
   origin: agent:2026-11-21
   basis: site crawl
 - id: arcanum12th-education.courses-catalog-repo-public

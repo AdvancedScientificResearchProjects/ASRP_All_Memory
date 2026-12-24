@@ -25,13 +25,11 @@ facts:
   provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-002
   as_of: '2026-05-17'
-  checked: '2026-12-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, not independently
-    peer-reviewed).
-  say_ru: Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самиздат, без независимого
-    рецензирования).
-  supersedes: null
+  say_en: "A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, no peer review documented)."
+  say_ru: "Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание, рецензирование не задокументировано)."
+  supersedes: pub-reincarnation.published-2026-05-17@2026-05-17
 - id: pub-reincarnation.structure-five-aspects
   claim: The full text exists only as a 34-page Russian PDF (about 200,000 characters, reference numbers up to 216). It is
     a review essay in five 'aspects' (archetypal narratives; biophysical carriers with the tukdam literature; network model;

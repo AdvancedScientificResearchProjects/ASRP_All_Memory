@@ -10,15 +10,12 @@ facts:
   independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: ok
-  say_en: The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding
-    was broken.
-  say_ru: 'ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость
-    отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше;
-    baseline шанса нет'
+  say_en: "The ECP session gave descriptive matches only: of 10 parameters, 7 exact, 2 partial, 1 miss. Blinding was broken for two percipients, and the first had seen the object. No chance baseline was given; the report rejects independent convergence."
+  say_ru: "Сессия ECP дала только описательные совпадения: из 10 параметров 7 точных, 2 частичных, 1 промах. У двух перципиентов ослепление нарушено, первый ранее видел объект. Уровень случайных совпадений не задан; отчёт отвергает независимую сходимость."
   ledger: S-UAP-1
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-1@2026-11-19
   also:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:43
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:93
@@ -73,13 +70,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:124
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The artifact's function and 'biometal'/'variable radioactivity' properties are unsupported by any measurement.
-  say_ru: Только ссылка на директора программы; нет SEM/XRF/гамма; 0.98 в README — это кроп (0.89 на полном фото); «Supported»
-    в старом README при нарушенной слепоте
+  say_en: "The artifact's function, 'biometal' and variable radioactivity rest only on the programme director's word; the repository has no SEM, XRF or gamma results. The AI's bio/organic score is 0.98 on a crop and 0.89 on the full photo."
+  say_ru: "Функция артефакта, «биометалл» и переменная радиоактивность известны только со слов директора программы; результатов SEM, XRF и гамма-измерений в репозитории нет. Оценка ИИ «био/органика» — 0,98 на фрагменте фото и 0,89 на полном снимке."
   ledger: S-UAP-4
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-4@2026-11-19
   also:
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   verified_by: provenance-auditor
@@ -108,13 +104,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
   source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: 'The graph''s patent anchor and course-licence loop are not supported: no patent covers the UAP study and the course
-    is not launched.'
-  say_ru: 'README: патента под исследованием нет; курс не запущен'
+  say_en: "The README lists no patent for the UAP study. The course has not launched. Graph links do not establish patent coverage."
+  say_ru: "По README, патента по исследованию UAP нет. Курс не запущен. Связи в графе не означают патентного покрытия."
   ledger: S-UAP-6
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-6@2026-11-19
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-7
   claim: 'Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status
@@ -142,31 +137,26 @@ facts:
   status: open
   source: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:57
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Статистика графа: `graph/README.md` 275 сущностей/447 связей/64 факта, JSON — 499/896/83; PURSUE: README 164 карточки/8
-    синтезов/6362 строки MASTER, на диске 222/10/9306; Lazar: «24 выступления» против «25 + 1 внешний» транскриптов, на диске
-    26; «14 reference images» против 13 контролей + фото артефакта'
+  say_en: "The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat."
+  say_ru: "Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой."
   ledger: UAP-1
-  supersedes: null
+  supersedes: uap-reverse-engineering.oq-uap-1@2026-11-19
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.oq-uap-2
-  claim: 'Blinding is worse than ''2 of 3'': the first percipient was also partly not blind; the 10 parameters were scored
-    after the reference was revealed; the cross-comparison is a different 14-topic table; the protocol has only a TP/FP template;
-    the AI result (dark echinoid 0.9870) is not reconciled with the ''biometal'' reference; 0.98 (crop) vs 0.8912 (full photo).'
+  claim: "Blinding is worse than '2 of 3': the first percipient was also partly not blind; the 10 parameters were scored after the reference was revealed; the cross-comparison is a different 14-topic table; the protocol has only a TP/FP template; the AI bio/organic score of the artifact photo (0.8912 on the full photo, 0.98 on a crop; the control image A1, a dark textured urchin, scored 0.9870) is not reconciled with the 'biometal' reference."
   status: open
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:43
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Слепота хуже «2 из 3»: первый перципиент тоже частично не слеп; 10 параметров оценены после раскрытия референса;
-    кросс-сравнение — другая таблица из 14 тем; протокол имеет только TP/FP-шаблон; ИИ-результат (тёмный эхиноид 0.9870) против
-    референса «biometal» не согласован; 0.98 (кроп) против 0.8912 (полное фото)'
+  say_en: "Blinding in the UAP session is worse than '2 of 3': the first percipient was also partly not blind, and the 10 parameters were scored after the reference was revealed. The AI gave the artifact photo 0.8912 on its bio/organic score (a control urchin fossil got 0.9870); this is not reconciled with the 'biometal' reference. Unresolved; cite these data only with this caveat."
+  say_ru: "Ослепление сессии UAP хуже, чем «2 из 3»: первый перципиент тоже был частично не слеп, а 10 параметров оценили после раскрытия референса. ИИ дал фото артефакта 0,8912 по шкале «био/органика» (контрольный ископаемый ёж получил 0,9870); с референсом «biometal» это не согласовано. Не устранено; эти данные приводить только с оговоркой."
   ledger: UAP-2
-  supersedes: null
+  supersedes: uap-reverse-engineering.oq-uap-2@2026-11-19
   also:
+  - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71-72
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.oq-uap-4
@@ -176,14 +166,12 @@ facts:
   status: open
   source: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:56
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Русский текст прежнего README: «все десять треков доступны, Трек 10 зарезервирован» против таблицы из 11 и 62 транскриптов
-    Трека 10; Track 7 «placeholder» в README графа; папка `mermaid/` (60 PNG) не в дереве README; интервью Dubna архивировано
-    дважды без перекрёстных ссылок; репо назван `UAP_Reverse_Engineering_Study`, папка — `ASRP_UAP_Reverse_Engineering_Study`'
+  say_en: "The old Russian UAP README calls Track 10 reserved although the track holds 62 transcripts; the Dubna interview is archived twice without cross-links; the repository and folder names differ. Unresolved; cite these data only with this caveat."
+  say_ru: "Прежний русский README по UAP называет Трек 10 зарезервированным, хотя в этом треке 62 транскрипта; интервью Dubna в архиве дважды без перекрёстных ссылок; имена репозитория и папки различаются. Не устранено; эти данные приводить только с оговоркой."
   ledger: UAP-4
-  supersedes: null
+  supersedes: uap-reverse-engineering.oq-uap-4@2026-11-19
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.ai-control-2026-04-09
   claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological
@@ -266,11 +254,11 @@ facts:
   also:
   - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:71
   as_of: '2026-05-08'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source.
-  say_ru: Первый выпуск архива — 163 исходных файла на 161 опубликованную запись; один файл 1944–45 гг. повреждён в источнике.
-  supersedes: null
+  say_en: "The PURSUE Release 01 manifest lists 163 files for 161 records. The raw files are absent from git and one PDF is corrupt at source."
+  say_ru: "В манифесте PURSUE Release 01 числятся 163 файла на 161 запись. В git исходников нет, один PDF повреждён у источника."
+  supersedes: uap-reverse-engineering.pursue-r01-163-files-161-records@2026-05-08
   origin: agent:2026-11-20
 - id: uap-reverse-engineering.pursue-r02-composition
   claim: 'Release 02 (2026-05-22) is 64 records: 51 videos, 7 audio excerpts and 6 PDFs; by agency: Department of War 52,
@@ -295,11 +283,11 @@ facts:
   - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/CHANGELOG.md:27
   - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest_r02.json:25
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The archive draws on records of seven US agencies across two releases (225 records).
-  say_ru: Архив опирается на записи семи ведомств США в двух выпусках (225 записей).
-  supersedes: null
+  say_en: "The two release lists yield seven US agencies. The changelog reports an increase from 11 to 13 agencies without explaining the discrepancy."
+  say_ru: "По перечням двух выпусков получается семь ведомств США. Журнал изменений указывает рост с 11 до 13 ведомств без объяснения расхождения."
+  supersedes: uap-reverse-engineering.pursue-seven-agencies@2026-11-20
   origin: agent:2026-11-20
 - id: uap-reverse-engineering.frag-photo-provenance-open
   claim: The only picture of fragment UAP-FRAG-001 in the repository (data/raw/control-images/artifact-uap-frag-001.jpg, 720x1280)

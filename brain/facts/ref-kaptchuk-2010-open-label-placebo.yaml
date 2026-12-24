@@ -25,14 +25,12 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/21203519/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk
-    et al., 2010).
-  say_ru: В исследовании с 80 пациентами таблетки, открыто названные плацебо, всё равно улучшали симптомы по сравнению с отсутствием
-    лечения (Kaptchuk и др., 2010).
-  supersedes: null
+  say_en: "The abstract reports that among 80 patients with irritable bowel syndrome, mean global improvement scores at day 21 were 5.0 with open-label placebo and 3.9 without treatment."
+  say_ru: "По аннотации исследования 80 пациентов с синдромом раздражённого кишечника, на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения."
+  supersedes: ref-kaptchuk-2010-open-label-placebo.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-kaptchuk-2010-open-label-placebo.reading
   claim: The trial was run at one centre with 80 patients with irritable bowel syndrome over three weeks, on self-reported

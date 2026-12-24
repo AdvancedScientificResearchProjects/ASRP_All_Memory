@@ -32,10 +32,10 @@ facts:
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:17
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The only plant data so far belong to the agricultural study's pilot.
-  say_ru: Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.
-  supersedes: null
+  say_en: "On 20 November 2026 all plant material found in memory was in the agricultural study repository. Whether that study and the \"Plants Study\" are the same remains open."
+  say_ru: "На 20.11.2026 все найденные в памяти материалы о растениях лежали в репозитории аграрного исследования. Одно ли это исследование с «Plants Study», не установлено."
+  supersedes: hyperbolic-plants.pilot-data-lives-in-agricultural@2026-11-20
   origin: agent:2026-11-20

@@ -17,7 +17,7 @@ visibility: public
 
 ## Что заявляет ASRP
 - ASRP указывает метод, который публикация описывает как диагностику и управление стрессом, как свою публикацию № 4, DOI 10.58372/2835-6276.1206. [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition)
-- Статья опубликована в 2024 году в журнале «American Journal of Medical and Clinical Research & Reviews» (открытый доступ); по веб-проверке 2026-11-20 журнала нет в DOAJ и нет записи в каталоге NLM (не индексируется PubMed/MEDLINE). [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
+- Статья опубликована в 2024 году в журнале «American Journal of Medical and Clinical Research & Reviews»; по веб-проверке 2026-11-20 журнала нет в DOAJ и нет записи в каталоге NLM (не индексируется PubMed/MEDLINE). [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
 - ASRP не публиковала групповой статистики или сравнения с контрольной группой для этого метода в изученных источниках.
 
 ## Что сообщают опубликованные исследования

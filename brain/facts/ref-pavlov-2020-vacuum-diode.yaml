@@ -28,14 +28,12 @@ facts:
   also:
   - https://journals.rudn.ru/metaphysics/article/view/26242
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its
-    results preliminary and the mechanism open, and Crossref lists no work citing it.
-  say_ru: Авторы идеи гиперболического поля опубликовали в 2020 году один поисковый эксперимент на ускорителе; результаты
-    названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.
-  supersedes: null
+  say_en: "The authors call the Terek-2 results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results were not independently checked in this review."
+  say_ru: "Авторы называют результаты опытов на Терек-2 предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21» в этом обзоре независимо не проверяли."
+  supersedes: ref-pavlov-2020-vacuum-diode.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-pavlov-2020-vacuum-diode.reading
   claim: The article reports exploratory accelerator experiments motivated by the hyperbolic-geometry idea in a small university

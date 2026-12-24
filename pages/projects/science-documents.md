@@ -24,7 +24,7 @@ visibility: public
 
 ## The corpus
 - Three articles carry DOIs under ASRP's own Crossref prefix [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles); the journal is self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
-- The Crossref records are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset).
+- On 2026-11-20 the Crossref records were typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset).
 
 ## Statements about the articles
 - Article 001 (Inspira-X) claims a significant effect without a described comparison arm or statistical method [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3); several of its percentages do not recompute [f:asrp-science.oq-jrn-1](../../docs/facts/asrp-science.md#asrp-science.oq-jrn-1).

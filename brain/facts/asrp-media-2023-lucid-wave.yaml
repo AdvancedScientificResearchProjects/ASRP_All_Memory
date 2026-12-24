@@ -149,14 +149,12 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   as_of: '2023-09-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In 2023 ASRP released a Telegram dream-diary bot that stores dreams, keeps statistics and finds matches between
-    users' dreams.
-  say_ru: В 2023 году ASRP выпустило Telegram-бота — дневник снов, который хранит сны, ведёт статистику и ищет совпадения
-    между снами пользователей.
-  supersedes: null
+  say_en: "According to the explainers, the 2023 Telegram bot stores dreams and shows symbols shared across users."
+  say_ru: "По материалам медиа, Telegram-бот 2023 года хранит сны и показывает общие символы у разных пользователей."
+  supersedes: asrp-media-2023-lucid-wave.dream-dictionary-bot@2023-09-20
   origin: agent:2026-11-20
 - id: asrp-media-2023-lucid-wave.market-explainer
   claim: 'Explainer "Blockchain, NFTs and science..." (2023-10-04) summarises the Moscow Economic Journal paper (DOI 10.55186/2413046X_2023_8_8_414):
@@ -203,12 +201,12 @@ facts:
   status: open
   source: sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:8-23
   as_of: '2023-09-21'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: 'Do not reuse: the claim that Ibn al-Haytham described lucid dreams in the Book of Optics has no source.'
-  say_ru: 'Не использовать: утверждение, что Ибн аль-Хайсам описал осознанные сны в «Книге оптики», не имеет источника.'
-  supersedes: null
+  say_en: "Do not reuse the claim that Ibn al-Haytham described lucid dreams: the explainer gives no reference, and no such section of the Book of Optics is known in the scholarly literature."
+  say_ru: "Не использовать утверждение, что Ибн аль-Хайсам описал осознанные сны: статья не даёт ссылки, а такой раздел «Книги оптики» в научной литературе не известен."
+  supersedes: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified@2023-09-21
   origin: agent:2026-11-20
 - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong
   claim: The Aristotle explainer attributes to him memory consolidation during sleep, slower regular breathing as a sign of
@@ -251,12 +249,12 @@ facts:
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
   as_of: '2023-11-06'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The 2023 articles carry named author bylines and a named translator-editor.
-  say_ru: Статьи 2023 года подписаны авторами и переводчиком-редактором.
+  say_en: "Of 20 pieces in 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview credits Mikhail Kapustin and the dream dictionary has no translator credit."
+  say_ru: "В 18 из 20 текстов 2023 года перевод и редактура подписаны Mykhailo Kapustin, в интервью Радуги — Mikhail Kapustin, в статье о соннике подписи переводчика нет."
   note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the dream-dictionary
     explainer has no translator line (counted over the 20 2023 folders).'
-  supersedes: null
+  supersedes: asrp-media-2023-lucid-wave.bylines@2023-11-06
   origin: agent:2026-11-20

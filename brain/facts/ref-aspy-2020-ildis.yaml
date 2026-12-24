@@ -26,14 +26,12 @@ facts:
   also:
   - https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid
-    dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group.
-  say_ru: В исследовании с 355 добровольцами практика MILD после будильника через пять часов сна давала осознанный сон примерно
-    в одну ночь из шести (Aspy, 2020); данные основаны на самоотчётах, контрольной группы не было.
-  supersedes: null
+  say_en: "In a study of 355 volunteers, the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control."
+  say_ru: "В работе с 355 добровольцами в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Самоотчёты, группы без вмешательства не было."
+  supersedes: ref-aspy-2020-ildis.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-aspy-2020-ildis.asrp-use
   claim: 'Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:75 and :198, crowdfunding repo) states

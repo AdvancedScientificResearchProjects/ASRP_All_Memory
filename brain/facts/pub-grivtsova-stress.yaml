@@ -124,12 +124,10 @@ facts:
   - https://portal.issn.org/resource/ISSN/2835-6276
   - https://api.openalex.org/sources/issn:2835-6276
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not
-    indexed in PubMed or DOAJ.
-  say_ru: Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа,
-    не индексируемом в PubMed и DOAJ.
-  supersedes: null
+  say_en: "Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews'. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog."
+  say_ru: "Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog."
+  supersedes: pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20
   origin: agent:2026-11-20

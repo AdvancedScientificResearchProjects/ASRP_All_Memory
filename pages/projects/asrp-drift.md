@@ -50,7 +50,7 @@ ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The neur
 ## Known problems recorded in memory
 - The neuron has no facts of its own; every statement above comes from neighbouring records.
 - The ecosystem map's statement that Inspira-X is an ASRP.drift module is the map's own statement [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack).
-- The two Astana Hub blog posts that point to the BCI review are unresolved: dates, authors and text were not found [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
+- The two Astana Hub blog posts, one of which points to the BCI review, are unresolved: dates, authors and text were not found [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
 
 ## What it does not show
 Not documented in public facts.

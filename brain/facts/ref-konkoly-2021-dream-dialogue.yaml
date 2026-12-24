@@ -23,14 +23,12 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/33607035/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye
-    signals (Konkoly et al., 2021, 36 participants).
-  say_ru: Четыре лаборатории показали, что человек в подтверждённом осознанном сне может услышать вопрос и ответить условными
-    сигналами глаз (Konkoly и др., 2021, 36 участников).
-  supersedes: null
+  say_en: "The abstract reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked."
+  say_ru: "По аннотации, в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали."
+  supersedes: ref-konkoly-2021-dream-dialogue.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-konkoly-2021-dream-dialogue.asrp-use
   claim: Listed in the course reading list per the dreams dossier (dreams-A-science.md:101). It is the best outside source
