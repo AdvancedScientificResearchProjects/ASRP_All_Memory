@@ -68,7 +68,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (3)</summary>
 
-- Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Original claim refuted. Correction — The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
 - Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>[uap-literature-base.iupac-credit-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
 - Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
@@ -85,7 +85,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 
-- Claim: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Open: ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
+- Claim: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Open: On 21 November 2026 search returned two ASRP-related Astana Hub posts. Both pages returned 403, leaving authors, dates and texts unchecked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
 
 </details>
 
@@ -188,7 +188,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
 
-- Claim: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Open: Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it. (caveat) <sub>[three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
+- Claim: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Open: A search on 20 November 2026 found no published replication or independent confirmation of the particle-mass claims of the single-author "three-dimensional time" proposal. (caveat) <sub>[three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
 </details>
 
@@ -211,7 +211,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## Contradictions (16)
+## Contradictions (15)
 
 Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
 
@@ -236,13 +236,13 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 <details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (2)</summary>
 
 - In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
 
 </details>
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (1)</summary>
 
-- In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- According to Christopher French, first author of the crystal tests (80 volunteers per study, the 2001 one double-blind), sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility. (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
 
 </details>
 
@@ -258,10 +258,9 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (1)</summary>
 
 - One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
-- Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 
 </details>
 
@@ -280,13 +279,13 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 <details><summary><b>Shared study toolchain (providers, figure kit, blind protocol, agent roster)</b> (1)</summary>
 
-- Only the plant study's blind image test includes a flip control for position bias. <sub>[study-toolchain.blind-photo-protocol](../../docs/facts/study-toolchain.md#study-toolchain.blind-photo-protocol)</sub>
+- Of the agricultural and yeast blind photo tests, only the agricultural one flips images to control position bias. <sub>[study-toolchain.blind-photo-protocol](../../docs/facts/study-toolchain.md#study-toolchain.blind-photo-protocol)</sub>
 
 </details>
 
 <details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (1)</summary>
 
-- A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. Hagan, Hameroff and Tuszynski disputed them in a 2002 reply. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
 
 </details>
 

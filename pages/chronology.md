@@ -15,7 +15,7 @@ visibility: public
 
 # Chronology of documented events
 
-Events documented in public facts, sorted by date. Status stated means ASRP states it; documented means a document says so (not a scientific verdict); open means unresolved. Hub dates of school texts come from a bulk import, so day-level dates there are approximate [f:era-2020-school.first-published-on-medium-facebook](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook).
+Events documented in public facts, sorted by date. Status stated means ASRP states it; documented means a document says so (not a scientific verdict); open means unresolved. Hub dates of school texts come from a bulk import, so the time of day there is not informative [f:era-2020-school.first-published-on-medium-facebook](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook).
 
 | Date | Event | Type | Neuron | Status | Fact |
 |---|---|---|---|---|---|

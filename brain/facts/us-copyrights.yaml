@@ -42,11 +42,11 @@ facts:
   status: proven
   source: sources/legal/patents-hub/docs/copyrights/README.md:11
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   value: 3
   unit: count
-  say_en: 3 related US copyright registrations - records of works, not patents.
-  say_ru: 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
+  say_en: "The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications."
+  say_ru: "Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки."
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: us-copyrights.hub-three-related@2026-12-21

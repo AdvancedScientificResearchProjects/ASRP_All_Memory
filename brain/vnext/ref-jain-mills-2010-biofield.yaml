@@ -13,7 +13,7 @@ sources:
   s-c54319bdce2adada08df5e12fc52d3cb7d75abe2eb5bd8a623daa5d5e73bd1a2: https://pubmed.ncbi.nlm.nih.gov/19856109/
 statements:
 - id: ref-jain-mills-2010-biofield.record
-  revision: a07a9e4e1925d9c766f10dda5709363570d2d4525e17697e586c0d20a97e9b2e
+  revision: d0fd800c61c67c45bd93a200dcab379187b0fd2b5a42b4b05766286ccc555d2a
   order:
   - id
   - claim
@@ -33,14 +33,16 @@ statements:
       PubMed lists an erratum (Int J Behav Med 2011;18(1):79-82).'
     status: proven
     external: caveat
-    say_en: 'External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1.'
-    say_ru: 'Внешняя работа: Jain & Mills, 2010.'
+    say_en: 'External reference: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (online 24 October 2009). PubMed lists a 2011
+      erratum.'
+    say_ru: 'Внешняя работа: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (онлайн 24.10.2009). В PubMed указано исправление
+      2011 года.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-jain-mills-2010-biofield.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -157,4 +159,4 @@ statements:
       publisher: Springer Science and Business Media LLC
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 07b00493f93a2678bcd97cd61ce03a09b1de4bf1994c6f67c895eb4cbad9bc23
+checksum: d3d7dd56d6dab0b53da6b36c18db16b42cfe0031c30002ef2bf47b084c44d6e8

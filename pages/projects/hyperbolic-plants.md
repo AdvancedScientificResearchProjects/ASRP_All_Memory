@@ -21,7 +21,7 @@ visibility: public
 # Hyperbolic field plants study
 
 ## What it is
-The plants study is named in ASRP's hyperbolic-field study family. The only plant data in memory belong to the agricultural study's pilot, and no file is attributed to a separate plants study [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). Whether the two names mean one study is recorded as open elsewhere in the memory [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
+The plants study is named in ASRP's hyperbolic-field study family. As of 2026-11-20 the only plant data in memory belong to the agricultural study's pilot, and no file is attributed to a separate plants study [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). Whether the two names mean one study is recorded as open elsewhere in the memory [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
 
 ## Study card
 | Field | Value |
@@ -32,7 +32,7 @@ The plants study is named in ASRP's hyperbolic-field study family. The only plan
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
 | OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) is an OSF project on yeast, not a registration. It does not establish pre-registration of this study. |
-| Raw data public | The plant material found in memory sits in the agricultural study repository [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). |
+| Raw data public | The plant material found in memory sat in the agricultural study repository on 2026-11-20 [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
 | Publication | Not documented in public facts. |
@@ -48,7 +48,7 @@ The plants study is named in ASRP's hyperbolic-field study family. The only plan
 - A project DOI alone does not verify registration or timing relative to data collection.
 
 ## What it does not show
-- Any result: the only plant data so far belong to the agricultural study's pilot [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
+- Any result: the only plant data as of 2026-11-20 belong to the agricultural study's pilot [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
 
 ## Not documented
 - Hypothesis, design, sample, intervention and outcomes.

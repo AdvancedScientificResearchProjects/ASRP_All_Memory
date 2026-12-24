@@ -267,12 +267,12 @@ facts:
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:159
   as_of: '2026-11-20'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: A single account for all services is a claim with no evidence.
-  say_ru: Единая учётная запись для всех сервисов — заявление без доказательств.
-  supersedes: null
+  say_en: "The map marks single sign-on across all services as unverified."
+  say_ru: "На карте единый вход во все сервисы помечен как непроверенное утверждение."
+  supersedes: asrp-ecosystem-map.one-account-claim@2026-11-20
   origin: agent:2026-11-20
 - id: asrp-ecosystem-map.k-corpus-2026-12-12
   claim: 'Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169;
@@ -896,14 +896,14 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/README.md:93
   as_of: '2026-06-30'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   value: 4
   unit: count
-  say_en: 4 ASRP services are live online (the project's own list).
-  say_ru: 4 сервиса ASRP работают онлайн (по собственному списку проекта).
+  say_en: "In Q2 2026 the project listed four public services as live."
+  say_ru: "Во II квартале 2026 года проект перечислял четыре работающих публичных сервиса."
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: asrp-ecosystem-map.components-live-4@2026-06-30
 - id: asrp-ecosystem-map.components-active-development-12
   claim: The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection
     or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.

@@ -83,13 +83,13 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:9
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: The Gaia hypothesis is not proven; the school text overstates it.
-  say_ru: Гипотеза Геи не доказана; текст школы преувеличивает.
+  say_en: "The school calls the Gaia hypothesis proven. The cited page does not."
+  say_ru: "Школа назвала гипотезу Геи доказанной. Цитируемая страница этого не утверждает."
   note: School line re-read at 52d1e4f; the outside page was read by a fetch tool in the deep study (readings + verify/src-19.yaml,
     pass).
-  supersedes: null
+  supersedes: arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12
   origin: agent:2026-12-12
 - id: arcanum12th-documents.reimann-2017-numbers-misstated
   claim: The school text 'Eleven or all twelve dimensions of your consciousness' says that in 2015 scientists modelled a cortex

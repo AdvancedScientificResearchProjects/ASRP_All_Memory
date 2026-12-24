@@ -231,7 +231,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-erlacher.practice-drops
-  revision: d995094145a38a1f713f1b83f388d2e8974ad7c728eaac31b3edaef154804a72
+  revision: 1d666c15a451510b8d10bb7843b8df04f1af401da853e435ef87813ce27fd5ef
   order:
   - id
   - claim
@@ -251,17 +251,16 @@ statements:
       then you also decrease the frequency of your lucid dreams."'
     status: stated
     external: caveat
-    say_en: 'Erlacher: lucid-dream frequency rises with daily practice and falls when practice stops (his own experience).
-      Reuse of the interviewee''s words on a campaign page needs the interviewee''s permission; cite as an ASRP.media interview,
-      never as an endorsement.'
-    say_ru: 'Эрлахер: частота осознанных снов растёт при ежедневной практике и падает, когда практику бросают (его опыт).
-      Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.'
+    say_en: Erlacher reports more lucid dreams with regular reality checks and fewer after stopping. Campaign quotations require
+      permission. The interview implies no endorsement.
+    say_ru: По опыту Эрлахера, при регулярных проверках реальности осознанные сны учащаются, после прекращения практики становятся
+      реже. Для цитирования в кампании нужно разрешение, интервью не означает поддержки.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-erlacher.practice-drops@2023-11-06
   measurement: {}
   evidence:
     source:
@@ -432,4 +431,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 1585b4149aebe28c355e90312dce8bc77527f60ed57720ab347926c71851af5b
+checksum: bbe95fb4f688c376f54328cf5072dad1792cf6e2401b637821f6fd7c9ee64872

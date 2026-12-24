@@ -93,7 +93,7 @@ sources:
   s-5e17b077f3815f381f161a39512ae72211253de386b5b9a339f0a580d9bc3cf2: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
 statements:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  revision: db8c5a6709c5b8412f8f40432ed93953bde20d3f8df770abdf975ecd1e38d5b2
+  revision: 29ffdcf07d6acab9f8ea4c3f7932d3e45debeb8567b2a49e30a9f6f01b42d4ca
   order:
   - id
   - claim
@@ -116,8 +116,10 @@ statements:
       cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
     status: proven
     external: caveat
-    say_en: The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
-    say_ru: Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
+    say_en: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture
+      numbering suggests four cycles.
+    say_ru: Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по
+      нумерации лекций циклов было четыре.
   qualifiers:
     as_of: '2020-11-14'
     checked: '2026-12-24'
@@ -228,7 +230,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
-  revision: 02531b89d97121a1ed8cbc0794f4e8e6a71ebbc44c51ab2be65a3e7f96b2c27d
+  revision: ef15aed48fa73f380aa78c4092a480974be09b50bfe504b2eb200b975c8c80e8
   order:
   - id
   - claim
@@ -250,16 +252,16 @@ statements:
       forming "a kind of biological mainframe". This is the author's thesis; the lecture offers no measurement of it in humans.
     status: stated
     external: caveat
-    say_en: In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether
-      any trace of that can be measured.
-    say_ru: В 2020 году основатель школы учил, что спящие умы, возможно, образуют единую сеть; исследования снов ASRP проверяют,
-      можно ли измерить хоть какой-то её след.
+    say_en: In a 2020 lecture the author claims that sleepers in REM sleep join one network; the lecture offers no measurement
+      of it in humans.
+    say_ru: В лекции 2020 года автор утверждает, что люди в фазе REM объединяются в единую сеть; измерений такой сети у людей
+      в лекции нет.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim@2020-11-14
   measurement: {}
   evidence:
     source:
@@ -596,7 +598,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
-  revision: 3ff1babf03cfeb32bf2b4149813b2ecfd1e729d7e40a63fc5c14875544909df9
+  revision: 2c916666fa2f3f0e37c6ee918bcbd965991353e506c556c57fd55339040a520d
   order:
   - id
   - claim
@@ -618,16 +620,16 @@ statements:
       in awareness, memory and perception.'
     status: proven
     external: caveat
-    say_en: The 2020 lecture already says dream memory is lost unless memory is trained - the reason a dream journal has to
-      be written at once.
-    say_ru: Уже лекция 2020 года говорит, что память о сне теряется, если память не тренирована, - поэтому дневник снов пишут
-      сразу.
+    say_en: A 2020 lecture says that after a strong "assembly point" shift even memories of the previous world may be gone
+      if memory is not trained enough.
+    say_ru: По лекции 2020 года, после сильного сдвига «точки сборки» от прежнего мира может не остаться даже воспоминаний,
+      если память недостаточно тренирована.
   qualifiers:
     as_of: '2020-11-07'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity@2020-11-07
   measurement: {}
   evidence:
     source:
@@ -1096,7 +1098,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
-  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  revision: 5e60ac26f1b8c3c9ff28b5edf8b619b37462d9e1f491986f51fde2e99fcc296d
   order:
   - id
   - claim
@@ -1115,19 +1117,19 @@ statements:
   assertion:
     claim: 'The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made
       at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak
-      secretion at puberty and decline with age. These parts are ordinary physiology retold without references.'
+      secretion at puberty and decline with age. These parts are ordinary physiology retold with links mostly to encyclopedia
+      pages.'
     status: stated
     external: caveat
-    say_en: The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom
-      dark.
-    say_ru: Лекция учит, что свет ночью прерывает выработку мелатонина - простая физиология, стоящая за требованием тёмной
-      спальни.
+    say_en: A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production.
+    say_ru: Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать
+      выработку мелатонина.
   qualifiers:
     as_of: '2020-09-28'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28
   measurement: {}
   evidence:
     source:
@@ -1326,7 +1328,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture
-  revision: db5ed2e4210b987b94fbc361e55ae14072267fc1056d6d0c951ded3a88661f00
+  revision: 213952b3a458ceffd3e53d3e99cc7583fa3427411ff9a07e137a5cf629355cdc
   order:
   - id
   - claim
@@ -1349,16 +1351,16 @@ statements:
       four states studied in the course: wakefulness, sleep, lucid dreams, magical states.'
     status: stated
     external: 'no'
-    say_en: The course taught four states - waking, sleep, lucid dream and a fourth "magical" state; its adrenochrome biochemistry
-      is unsupported and not used.
-    say_ru: Курс учил о четырёх состояниях - бодрствование, сон, осознанный сон и четвёртое «магическое»; его биохимия адренохрома
-      не подтверждена и не используется.
+    say_en: 'The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome
+      biochemistry is unsupported; do not repeat it.'
+    say_ru: 'Лекция 2020 года об адренохроме называет четыре состояния: бодрствование, сон, осознанный сон и «магическое».
+      Её биохимия адренохрома не подтверждена, не повторять.'
   qualifiers:
     as_of: '2020-09-25'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.adrenochrome-lecture@2020-09-25
   measurement: {}
   evidence:
     source:
@@ -1525,4 +1527,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 58c1885edb4cda02d3d4e76c4055adb6a62d083b433fbcf9e605acaae485bcb7
+checksum: 37e29f1287aeaae1d244fa22f2cdcd330bc2e7aaa3f7bec48c7e88ffe79592df

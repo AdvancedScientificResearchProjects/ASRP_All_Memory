@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The asrp.tech events page (crawl 2026-07-09) lists "Unidentified Aerial Phenomena: Proof of Concept for a New Class of Energy and Propulsion Technologies", Berlin, 21 May 2026, with one outside speaker, and names four ASRP team members as participants. What ASRP did there (talk, attendance) is not documented.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/events
-- **Say (EN):** ASRP team members are listed as participants of a UAP session in Berlin on 21 May 2026.
-- **Говорить (RU):** Члены команды ASRP указаны участниками сессии по UAP в Берлине 21 мая 2026 года.
+- **Say (EN):** ASRP's events page lists four team members for the Berlin UAP session on 21 May 2026. Their actual role is undocumented.
+- **Говорить (RU):** Страница событий ASRP перечисляет четырёх членов команды для сессии UAP в Берлине 21 мая 2026 года. Их фактическая роль не документирована.
+- **Replaces:** `uap-proof-of-concept-berlin-2026.site-listing@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

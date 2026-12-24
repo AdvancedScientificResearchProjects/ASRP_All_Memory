@@ -207,7 +207,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: jambyl-childhood-encounter.aftermath
-  revision: b08bcdcdb2aff1558507b5fe0bd0ce380a4f1fbdeaf36c9d45d26e377852ce77
+  revision: 4c109580cc72be1ccce2a46c7b8e2888a82fc8e93d382d65d1903ad391e9bb3b
   order:
   - id
   - claim
@@ -226,14 +226,16 @@ statements:
       says he later regretted not observing and sketching it calmly.
     status: stated
     external: caveat
-    say_en: He found only broken branches afterwards and says he would now sketch it calmly.
-    say_ru: Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект.
+    say_en: After a childhood sighting the author found only broken branches and recalls later regretting not having calmly
+      observed and sketched the object.
+    say_ru: После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел
+      и не зарисовал объект.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: jambyl-childhood-encounter.aftermath@2021-06-18
   measurement: {}
   evidence:
     source:
@@ -344,4 +346,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: 'rechecked 2026-12-21 (round 4): the last sentences of line 45 at 8c9d2df say the author tried to find the most
       rational earthly origin and promises the result in the next part; wording unchanged.'
-checksum: 0cf510529fba7c09f2911c3671d5aeb9db0387e66a204823b9efdc3ea60b518a
+checksum: 2681026540dc2963eeb09cf1afbcf309541e3e88ba87f4423147d02ab3de4b8e

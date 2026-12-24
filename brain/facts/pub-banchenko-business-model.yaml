@@ -32,10 +32,10 @@ facts:
   also:
   - https://api.crossref.org/works/10.31219/osf.io/3k7tn
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: A 2024 preprint on OSF; it has not been through peer review.
-  say_ru: Препринт 2024 года на OSF; рецензирования не проходил.
-  supersedes: null
+  say_en: "Crossref lists \"The Banchenko Business Model\" as an OSF preprint dated 27 June 2024. The server itself does not conduct peer review."
+  say_ru: "В Crossref работа «The Banchenko Business Model» зарегистрирована как препринт OSF от 27.06.2024. Сам сервер рецензирования не проводит."
+  supersedes: pub-banchenko-business-model.osf-preprint-registered-2024-06-27@2026-11-20
   origin: agent:2026-11-20

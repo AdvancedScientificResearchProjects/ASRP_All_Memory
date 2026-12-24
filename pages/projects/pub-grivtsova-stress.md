@@ -36,7 +36,7 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 | Raw data public | Not documented in public facts |
 | Code public | Not documented in public facts |
 | Independent replication | Cited-by 0 in Crossref at the web check [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20); replication: not documented in public facts |
-| Publication | DOI 10.58372/2835-6276.1206; American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, vol. 3, issue 9; received 15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024; citation pages 1-11, the PDF has 15 pages; five authors [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). Registered in Crossref with the journal itself as publisher; not in DOAJ; no NLM Catalog record [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20). Peer-review record: not documented |
+| Publication | DOI 10.58372/2835-6276.1206; American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, vol. 3, issue 9; received 15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024; citation pages 1-11, the PDF has 15 pages; five authors [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). Registered in Crossref with the journal itself as publisher; on 2026-11-20 not in DOAJ; no NLM Catalog record [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20). Peer-review record: not documented |
 | State | Published article; ten days from receipt to acceptance [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages) |
 
 ## Reported numbers
@@ -47,7 +47,7 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 | No results number | No outcome number of the article is recorded in public facts | not documented | Not documented in public facts |
 
 ## Known problems recorded in memory
-- The venue is an open-access journal not indexed in PubMed or DOAJ; the fee charged was not found [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20).
+- The venue was not in PubMed or DOAJ on 2026-11-20; the fee charged was not found [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20).
 - The citation line gives pages 1-11 while the PDF has 15 pages [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages).
 
 ## What it does not show

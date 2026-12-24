@@ -21,14 +21,14 @@ facts:
     flipped (B) orientation as position-bias control, 5+5 runs; the yeast blind runs contain no flip/orientation control,
     so the two designs differ.'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:1
+  source: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:9
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/results/llm_blind/blind_run_1.json:1
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: ok
-  say_en: Only the plant study's blind image test includes a flip control for position bias.
-  say_ru: Контроль позиционного смещения (отражение кадра) есть только в слепом тесте изображений для растений.
-  supersedes: null
+  say_en: "Of the agricultural and yeast blind photo tests, only the agricultural one flips images to control position bias."
+  say_ru: "Из слепых тестов по фото растений и дрожжей только в растительном есть зеркальное отражение кадра для контроля позиционного смещения."
+  supersedes: study-toolchain.blind-photo-protocol@2026-11-19
   origin: fill:G2
   verified_by: provenance-auditor

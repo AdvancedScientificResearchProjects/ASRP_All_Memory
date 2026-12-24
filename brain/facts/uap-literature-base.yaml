@@ -28,11 +28,11 @@ facts:
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
   - https://doi.org/10.1088/1674-1137/abddae
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Every known isotope of element 115 decays in under about one second; no stable isotope has been observed.
-  say_ru: Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался.
-  supersedes: null
+  say_en: "The five known moscovium isotopes have measured half-lives below one second. No stable isotope has been observed."
+  say_ru: "Измеренные периоды полураспада пяти известных изотопов московия меньше секунды. Стабильный изотоп не наблюдался."
+  supersedes: uap-literature-base.moscovium-half-lives@2026-11-20
   origin: agent:2026-11-21
 - id: uap-literature-base.half-life-range-sentence
   claim: 'The study text says: "no isotope in the 113-118 range exceeds ~1 s." The NUBASE2020 table gives 286Nh about 12 s
@@ -43,12 +43,11 @@ facts:
   also:
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:18
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
-  say_ru: Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько
-    секунд.
-  supersedes: null
+  say_en: "The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s."
+  say_ru: "Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118: для ²⁸⁹Fl указано около 2,1 с."
+  supersedes: uap-literature-base.half-life-range-sentence@2026-11-20
   origin: agent:2026-11-21
 - id: uap-literature-base.iupac-credit-sentence
   claim: 'The study text says moscovium is "credited to JINR / JINR+LLNL". The IUPAC statement of 30 Dec 2015 names three
@@ -77,11 +76,11 @@ facts:
   also:
   - ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/jinr-facts-and-history.md:93
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
-  say_ru: Не писать, что ИЮПАК признал 115-й элемент из-за повторения в GSI; писать, что он признан 30 декабря 2015 года.
-  supersedes: null
+  say_en: "For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked."
+  say_ru: "В аннотации и заявлении IUPAC по элементу 115 нет указания, что признание вызвано повторением в GSI. Полный текст отчёта не проверен."
+  supersedes: uap-literature-base.gsi-cause-overstated@2026-11-20
   origin: agent:2026-11-21
 - id: uap-literature-base.non-trivial-prediction-sentence
   claim: The study text calls the 1989 element-115 claim "a non-trivial 1989 prediction". An island of long-lived superheavy
@@ -147,12 +146,11 @@ facts:
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/odni2022.md:14
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/odni2022.md:15
   as_of: '2023-01-12'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane.
-  say_ru: Разведка США насчитала 144 сообщения об UAP в 2021 году и 510 к августу 2022-го; большинство охарактеризованных
-    оказались обыденными.
-  supersedes: null
+  say_en: "The 2021 ODNI assessment covered 144 UAP reports. By 30 August 2022 the total was 510, with 163 of 366 newly identified reports characterised as balloons or balloon-like."
+  say_ru: "Оценка разведки США (ODNI) 2021 года охватывала 144 сообщения об UAP. К 30 августа 2022 года их было 510; из 366 новых 163 отнесены к шарам или похожим объектам."
+  supersedes: uap-literature-base.odni-report-counts@2023-01-12
   origin: agent:2026-11-21
 - id: uap-literature-base.ubatuba-precedent
   claim: 'The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full (Powell

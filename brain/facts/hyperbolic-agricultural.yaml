@@ -80,14 +80,12 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: ok
-  say_en: A blind-LLM preference for the treated radish side was seen in one frame; it is descriptive and not confirmed by
-    pixel metrics.
-  say_ru: 'Редис: 10 из 10 прогонов слепой LLM выбрали обработанную сторону; пиксельные метрики не подтвердили - Один модельный
-    ряд на одном кадре, прогоны не независимы; p — только описательный'
+  say_en: "On one radish frame a blind LLM chose the treated side in 10 of 10 non-independent runs. Pixel metrics did not confirm the preference."
+  say_ru: "На одном кадре редиса слепая LLM выбрала обработанную сторону в 10 из 10 зависимых прогонов. Пиксельные метрики выбор не подтвердили."
   ledger: S-AGR-2
-  supersedes: null
+  supersedes: hyperbolic-agricultural.s-agr-2@2026-11-19
 - id: hyperbolic-agricultural.s-agr-3
   claim: 'Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM
     panel 51 % (chance). Frame-level with leakage (admitted); report verdict ''distinguishable but not proof of effect'' (pseudoreplication);
@@ -95,14 +93,12 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: ok
-  say_en: Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect.
-  say_ru: 'Паттерн-анализ 52 кадров (34 контроль/18 обработка): balanced accuracy 0.921, perm. p=0.001; слепая LLM-панель
-    51 % (шанс) - Кадровый уровень с утечкой (признано отчётом); вывод отчёта — «distinguishable, но не доказательство эффекта»
-    (pseudoreplication); greenness 02.07 не воспроизвелась (g_chroma 0.514 vs 0.517)'
+  say_en: "On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment effect."
+  say_ru: "На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить об эффекте."
   ledger: S-AGR-3
-  supersedes: null
+  supersedes: hyperbolic-agricultural.s-agr-3@2026-11-19
 - id: hyperbolic-agricultural.s-agr-4
   claim: 'Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups x 200 x 6). The v8.3 protocol text
     is not in the repo; 15,600 is a design number, not an executed experiment.'
@@ -117,18 +113,19 @@ facts:
   ledger: S-AGR-4
   supersedes: null
 - id: hyperbolic-agricultural.s-agr-5
-  claim: 'Claim: channel 14 (new cultivars), >80 % survival in Mars/Moon regolith, crystal-mediated arm. No data at all; which
-    crystal is not stated.'
+  claim: "Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal-mediated arm. No data at all; which crystal is not stated."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"}
   source: sources/research-hub/studies/hyperbolic-agricultural/README.md
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:43-45
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: caveat
-  say_en: Channel 14, regolith survival and a crystal arm are claimed without any data.
-  say_ru: Ни одного данного; какой именно кристалл — не сказано
+  say_en: "Channel 14 (new plant varieties), over 80% survival in regolith simulants and a crystal arm are plans and targets. There is no data on them, and the crystal is not named."
+  say_ru: "Канал 14 (новые сорта), выживаемость свыше 80% в имитаторах реголита и группа с кристаллом — это планы и цели. Данных по ним нет, кристалл не назван."
   ledger: S-AGR-5
-  supersedes: null
+  supersedes: hyperbolic-agricultural.s-agr-5@2026-11-19
 - id: hyperbolic-agricultural.s-agr-6
   claim: 'Claim: one percipient session on plant trays (n=3), blind to the percipient. The impressions are subjective, the outcome codes were added post hoc by the researcher, and the summary allows them for generating hypotheses, not for proving an effect. Its words ''NOT blind'' and ''zero value'' are about other sessions, on the fractal, not on plants.'
   status: stated
@@ -165,13 +162,12 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-agricultural/README.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Текст протокола v8.3 отсутствует в репо; цели и дизайн 15 600 семян к нему не прослеживаются; какой кристалл в плече
-    G7 (DAAT или иной); дальнейшие размещения security-уровней папок
+  say_en: "The protocol v8.3 text is absent from the repository, so the 15,600-seed goals and design cannot be traced to it; which crystal is in arm G7 is not settled. Unresolved; cite these data only with this caveat."
+  say_ru: "Текста протокола v8.3 в репозитории нет, цели и дизайн на 15 600 семян к нему не прослеживаются; какой кристалл в группе G7, не установлено. Не устранено; эти данные приводить только с оговоркой."
   ledger: AGR-1
-  supersedes: null
+  supersedes: hyperbolic-agricultural.oq-agr-1@2026-11-19
 - id: hyperbolic-agricultural.oq-agr-2
   claim: 'README status header lags the work: July 2026 README says ''Protocol Complete, Equipment Setup Pending'' though
     exp29, microscopy and the radish panel are in the repo; plan schedule (issues #4-#8, June 2026 start) vs recorded absence
@@ -184,12 +180,10 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Шапка статуса отстаёт от работ: README июля 2026 «Protocol Complete, Equipment Setup Pending», при том что exp29,
-    микроскопия и редис-панель уже в репо; график планов (issues #4–#8, старт в июне 2026) против записанного отсутствия основного
-    эксперимента; hot-linked диаграммы старого имени репо'
+  say_en: "The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is recorded as absent. Unresolved; cite these data only with this caveat."
+  say_ru: "README аграрного исследования сохраняет статус прежней версии (июль 2026) «Protocol Complete, Equipment Setup Pending», хотя опыт 29, микроскопия и панель по редису уже в репозитории; основного эксперимента в записях нет. Не устранено; эти данные приводить только с оговоркой."
   ledger: AGR-2
-  supersedes: null
+  supersedes: hyperbolic-agricultural.oq-agr-2@2026-11-19
 - id: hyperbolic-agricultural.oq-agr-3
   claim: 'README ''no quantitative results'' vs three reports with numbers (pilot proxies, not RCT); microscopy frames 07-02:
     report says 8 (3/5), blind_key.tsv has 9 rows (3/6); a radish frame is not in the 23-photo manifest; exp29 mixes in an
@@ -197,14 +191,12 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'README «no quantitative results» против трёх отчётов с числами (пилотные прокси, не RCT); кадры микроскопии 07-02:
-    отчёт — 8 (3/5), `blind_key.tsv` — 9 строк (3/6); кадр редиса не в манифесте из 23 фото; в exp29 примешан «experiment
-    17» без протокола и три системы кодов групп'
+  say_en: "The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'), while three reports have numbers (pilot, not RCT); microscopy frames are 8 in the report and 9 in the key; experiment 29 mixes in an 'experiment 17' without protocol. Unresolved; cite these data only with this caveat."
+  say_ru: "В README аграрного исследования отмечена фраза «no quantitative results» (сейчас там «no quantitative RCT results»), а в трёх отчётах числа есть (пилотные, не RCT); кадров микроскопии 8 в отчёте и 9 в ключе; в опыт 29 примешан «experiment 17» без протокола. Не устранено; эти данные приводить только с оговоркой."
   ledger: AGR-3
-  supersedes: null
+  supersedes: hyperbolic-agricultural.oq-agr-3@2026-11-19
 - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
   claim: '2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.'
   status: proven
@@ -286,11 +278,11 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:12
   as_of: '2026-06-29'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Experiment 29 crosses treated or ordinary seeds with treated or ordinary water; its result was never recorded.
-  say_ru: Эксперимент 29 сочетает облучённые или обычные семена с облучённой или обычной водой; результат не записан.
-  supersedes: null
+  say_en: "The agricultural study repository describes a 2×2 design for experiment 29 and contains no outcome."
+  say_ru: "Для опыта 29 в репозитории аграрного исследования описана схема 2×2, результата там нет."
+  supersedes: hyperbolic-agricultural.exp29-design@2026-06-29
   origin: agent:2026-11-20
 - id: hyperbolic-agricultural.radish-frame-design
   claim: The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and
@@ -415,13 +407,13 @@ facts:
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:101
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:102
   as_of: '2026-07-03'
-  checked: '2026-12-13'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: The agricultural report itself names its main weakness and the steps that would remove it; none has been run yet.
-  say_ru: Отчёт сельхоз-исследования сам называет свою главную слабость и шаги, которые её снимут; ни один ещё не выполнен.
+  say_en: "The agricultural study's report of 3 July 2026 identifies counting frames instead of plants or leaves as the main limitation and proposes changing the test."
+  say_ru: "Отчёт аграрного исследования от 03.07.2026 называет основной проблемой подсчёт кадров вместо растений или листьев и предлагает изменить проверку."
   note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
     (study-hyperbolic-agricultural s2, s9).'
-  supersedes: null
+  supersedes: hyperbolic-agricultural.report-own-limits-and-fix@2026-07-03
   origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-agricultural.k-thesis

@@ -169,7 +169,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
-  revision: f4f62637be9d5cbaa9b1545a29fedb355b5160066a1058e39555c2704ff711b5
+  revision: 48769833b48f670ee568fb3478c50167c936123f6cf21f5d05096a250d9fcf40
   order:
   - id
   - claim
@@ -189,14 +189,14 @@ statements:
       academic journal named ASRP.science".
     status: proven
     external: caveat
-    say_en: ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science.
-    say_ru: ASRP делала инструменты для превращения поданных статей в структурированные данные для журнала ASRP.science.
+    say_en: A school article says Docling was explored while automating manuscript submissions for ASRP.science.
+    say_ru: По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -320,7 +320,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
-  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  revision: 03b2b6bf7e36bb45f143df4a1a5e8b80e34b1fd23eb4392710a06f18999222ed
   order:
   - id
   - claim
@@ -343,16 +343,16 @@ statements:
       interfaces based on autologous neural organoids as a future direction. It reports no ASRP experiment.'
     status: stated
     external: caveat
-    say_en: A review on the school site argues that future brain interfaces should be grown from a person's own cells rather
-      than implanted as metal.
-    say_ru: Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека,
-      а не вживлять металл.
+    say_en: A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a
+      person's own cells. It reports no ASRP experiment.
+    say_ru: Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных
+      клеток человека. Экспериментов ASRP в нём нет.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -644,4 +644,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: School line re-read at 52d1e4f; blog table read in the deep study (verify/src-13.yaml, pass).
-checksum: 2103dc7d6f10f92b815181fc969b1c7d3b4d76c892dea3b41c46877bed65f9a4
+checksum: 1bf144845daf677a3aeeb182ebf58d97c7292e661d3ec95d394d7738df127fe6

@@ -10,7 +10,7 @@ metadata:
 sources:
   s-da06d145ca204b07a389560ee0a78d7afb7dccd88d5e6200c51b4f88c011e03b: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3
   s-ee280318dc90123f9ce7aaa9d98df9d2959af489b93b1ce204d7847e267e3357: sources/research-hub/studies/hyperbolic-saccharomyces/scripts/llm_analysis/providers.py:4
-  s-b86f98abde018434af4dba63e1a03ada7c48a8b7b1f004a50be08df484fb132a: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:1
+  s-8353311ef80e44e5030a465cbd5f19b23de62146ab2aa1c5364b9e5177739fe1: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:9
   s-961c72fa5842b1e184a0afbe5fb99e12929c273e5bad2bbabf34ee3d53724ed2: sources/research-hub/studies/hyperbolic-saccharomyces/results/llm_blind/blind_run_1.json:1
 statements:
 - id: study-toolchain.provider-layer-lineage
@@ -64,7 +64,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: study-toolchain.blind-photo-protocol
-  revision: 6bc6e2392daf69859eccc19b41b5a7a04efe6b93525610d8b843190fc25eafd5
+  revision: a8896592efe04ee9f5a046831e6b969b1a882e6183084c4618ad0f5f829eeaa0
   order:
   - id
   - claim
@@ -85,18 +85,19 @@ statements:
       so the two designs differ.'
     status: proven
     external: ok
-    say_en: Only the plant study's blind image test includes a flip control for position bias.
-    say_ru: Контроль позиционного смещения (отражение кадра) есть только в слепом тесте изображений для растений.
+    say_en: Of the agricultural and yeast blind photo tests, only the agricultural one flips images to control position bias.
+    say_ru: Из слепых тестов по фото растений и дрожжей только в растительном есть зеркальное отражение кадра для контроля
+      позиционного смещения.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G2
-    supersedes: null
+    supersedes: study-toolchain.blind-photo-protocol@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-b86f98abde018434af4dba63e1a03ada7c48a8b7b1f004a50be08df484fb132a
+      source_id: s-8353311ef80e44e5030a465cbd5f19b23de62146ab2aa1c5364b9e5177739fe1
       relation: cited
       support: unknown
       availability: unknown
@@ -114,4 +115,4 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: a6cb375af7977a8066619a001f419ba1a8a1a5d63aac8538c5c3b709fbfa0701
+checksum: 64feec0d83d0f619ab144cdfe3962563c2686123f433b29f1f1b6fc6a6f3e441

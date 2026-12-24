@@ -9,9 +9,9 @@
 
 [Evidence history](../evolution.md)
 
-The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.
+The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026.
 
-Fact as of (`as_of`) 2026-05-12 · Source checked 2026-12-21 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-05-12 · Source checked 2026-12-24 · Journal cutoff 2026-12-24
 
 unknown · supports · caveat · normal
 

@@ -66,14 +66,12 @@ facts:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'After sixteen evenings of watching the same series, images from it turned up in more of the group''s dreams: doors
-    in 10 dreams instead of 5, trees in 8 instead of 4.'
-  say_ru: 'После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в
-    10 снах вместо 5, деревья в 8 вместо 4.'
-  supersedes: null
+  say_en: "In Table 1 of the dream-synchronisation paper, doors appeared in 5 dreams before shared viewing and 10 after, trees in 4 and 8."
+  say_ru: "В таблице 1 статьи о синхронизации снов двери до и после совместного просмотра встречались в 5 и 10 снах, деревья в 4 и 8."
+  supersedes: pub-dream-synchronisation.tag-meme-table@2026-11-20
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.train-example
   claim: The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train
@@ -123,12 +121,12 @@ facts:
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.'
-  say_ru: 'Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо.'
-  supersedes: null
+  say_en: "Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper's abstract describes the frequency as stable."
+  say_ru: "Совместный просмотр не увеличил число осознанных снов: 62 до и 48 после. В аннотации статьи частота названа стабильной."
+  supersedes: pub-dream-synchronisation.lucid-dreams-did-not-rise@2026-11-20
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.model-limits-stated
   claim: On the matching model the paper concludes that it 'demonstrated high efficacy in detecting and tallying physical
@@ -242,12 +240,10 @@ facts:
   - https://api.openalex.org/sources/issn:2837-4835
   - https://api.crossref.org/works/10.31219/osf.io/mgpxn
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in
-    PubMed or DOAJ; a preprint is on OSF.
-  say_ru: Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом
-    в PubMed и DOAJ; препринт размещён на OSF.
-  supersedes: null
+  say_en: "Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog."
+  say_ru: "Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast); препринт размещён на OSF. При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog."
+  supersedes: pub-dream-synchronisation.venue-status-2026-11-20@2026-11-20
   origin: agent:2026-11-20

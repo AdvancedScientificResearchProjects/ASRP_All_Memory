@@ -22,11 +22,10 @@ facts:
   provenance: {"author": "Katherine S. Button; John P. A. Ioannidis; Claire Mokrysz; Brian A. Nosek; Jonathan Flint; Emma S. J. Robinson; Marcus R. Munafò", "publisher": "Springer Science and Business Media LLC", "archive": "unknown"}
   source: https://doi.org/10.1038/nrn3475
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a
-    larger blinded test.
-  say_ru: Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки.
-  supersedes: null
+  say_en: "Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies to ASRP's small pilots too."
+  say_ru: "По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта могут быть завышены. Это относится и к малым пилотам ASRP."
+  supersedes: ref-button-2013-power-failure.reading@2026-12-20
   origin: agent:2026-12-20
   note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials

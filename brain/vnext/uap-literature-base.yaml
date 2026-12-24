@@ -93,7 +93,7 @@ statements:
   extensions:
     basis: ASRP document
 - id: uap-literature-base.moscovium-half-lives
-  revision: 7ad7c615d10d70564431fce4d33b84783dd46b9ce00b8ae0f392f8e67b638857
+  revision: 2052b0fdda69cb415e016c4debbb73944f03d178b322cc7e65c38be9734343c7
   order:
   - id
   - claim
@@ -113,14 +113,14 @@ statements:
       2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020). No stable isotope has been observed.
     status: proven
     external: caveat
-    say_en: Every known isotope of element 115 decays in under about one second; no stable isotope has been observed.
-    say_ru: Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался.
+    say_en: The five known moscovium isotopes have measured half-lives below one second. No stable isotope has been observed.
+    say_ru: Измеренные периоды полураспада пяти известных изотопов московия меньше секунды. Стабильный изотоп не наблюдался.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.moscovium-half-lives@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -149,7 +149,7 @@ statements:
   extensions:
     basis: full text (NUBASE2020 evaluation table) and abstract (Phys. Rev. C 106, 064306)
 - id: uap-literature-base.half-life-range-sentence
-  revision: 5bd70fb8c91ede0e0131497c4a4652a0609980e8252e6318b7463c0a9d95b673
+  revision: d78e09ac2326dff0420757bb02007f7454462984dca05f4cdc97a099741a21ad
   order:
   - id
   - claim
@@ -169,15 +169,16 @@ statements:
       s (recommended 9.5 s) and 289Fl about 2.1 s, so the sentence is wrong for the range; it holds for element 115 only.'
     status: refuted
     external: caveat
-    say_en: No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
-    say_ru: Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько
-      секунд.
+    say_en: The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The
+      listed half-life for ²⁸⁹Fl is about 2.1 s.
+    say_ru: 'Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118:
+      для ²⁸⁹Fl указано около 2,1 с.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.half-life-range-sentence@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -257,7 +258,7 @@ statements:
   extensions:
     basis: full text (official IUPAC statement)
 - id: uap-literature-base.gsi-cause-overstated
-  revision: 0902bdbcf9fbcbca9d798bc3a62b945106a9a197ff5f7be643f738cd4af2166c
+  revision: cf760752c4ef0d6dffb75a8eff4761b611a15f8d2c07d4b6d4c5c6aef7d5eeee
   order:
   - id
   - claim
@@ -278,14 +279,16 @@ statements:
       The body of the IUPAC report (Pure Appl. Chem. 88, 139) was not read because of a browser check.
     status: open
     external: 'no'
-    say_en: Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
-    say_ru: Не писать, что ИЮПАК признал 115-й элемент из-за повторения в GSI; писать, что он признан 30 декабря 2015 года.
+    say_en: For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full
+      report was not checked.
+    say_ru: В аннотации и заявлении IUPAC по элементу 115 нет указания, что признание вызвано повторением в GSI. Полный текст
+      отчёта не проверен.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.gsi-cause-overstated@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -482,7 +485,7 @@ statements:
   extensions:
     basis: official statement (full text)
 - id: uap-literature-base.odni-report-counts
-  revision: a77d1c72ece8ee7f1b5b8f5a9838e324f97429d52171e97918ada76297a9eb5d
+  revision: ea9f28bef494dde697f002d6bf4c453b42067b93a186de749a26d6ef887e48a8
   order:
   - id
   - claim
@@ -503,15 +506,16 @@ statements:
       the 366 newly identified were characterised as balloon or balloon-like.
     status: proven
     external: caveat
-    say_en: US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane.
-    say_ru: Разведка США насчитала 144 сообщения об UAP в 2021 году и 510 к августу 2022-го; большинство охарактеризованных
-      оказались обыденными.
+    say_en: The 2021 ODNI assessment covered 144 UAP reports. By 30 August 2022 the total was 510, with 163 of 366 newly identified
+      reports characterised as balloons or balloon-like.
+    say_ru: Оценка разведки США (ODNI) 2021 года охватывала 144 сообщения об UAP. К 30 августа 2022 года их было 510; из 366
+      новых 163 отнесены к шарам или похожим объектам.
   qualifiers:
     as_of: '2023-01-12'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.odni-report-counts@2023-01-12
   measurement: {}
   evidence:
     source:
@@ -702,4 +706,4 @@ statements:
   disputes: []
   extensions:
     basis: ASRP document
-checksum: 7f4429f2cc02de06ca3e991094233c08337d931f3095d27a5f65dc6f514db9c0
+checksum: 69b8f1de02be52a4ecf50aace60c0b81b681119f62f5621494bdefcef2749e9b

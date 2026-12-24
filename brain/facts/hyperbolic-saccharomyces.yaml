@@ -105,13 +105,12 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: ok
-  say_en: Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established.
-  say_ru: 'Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно
-    ≥5 циклов в одном протоколе съёмки'
+  say_en: "In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least five cycles under one imaging protocol are needed."
+  say_ru: "В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Нужно минимум пять циклов с единым протоколом съёмки."
   ledger: S-SAC-2
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.s-sac-2@2026-11-19
 - id: hyperbolic-saccharomyces.s-sac-3
   claim: 'Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No fermentation, gas, OD600 or kinetics
     are in the repo; LME was not run.'
@@ -119,12 +118,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: caveat
-  say_en: Fermentation kinetics were not measured; the study contains only cell-density data.
-  say_ru: Ни ферментации, ни газа, ни OD600, ни кинетики в репо нет; LME не запускался
+  say_en: "The yeast study repository contains no fermentation, gas, OD600 or kinetics data. LME was not run."
+  say_ru: "В репозитории исследования дрожжей нет данных о ферментации, газе, OD600 и кинетике. LME не запускали."
   ledger: S-SAC-3
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.s-sac-3@2026-11-19
 - id: hyperbolic-saccharomyces.s-sac-4
   claim: 'Claim: ''reproducible directional effect''; CH19 accelerates division; ''CH17 in blue-whale studies''. The report
     says ''not yet a reproducible effect''; CH19 not confirmed in this batch (area -7.6 % but all fields smaller); the ''blue
@@ -148,14 +147,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: caveat
-  say_en: The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the
-    report (9 June 2026). It includes the result and is not a pre-data registration.
-  say_ru: Файл `OSF_PREREGISTRATION.md` впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит
-    результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
+  say_en: "The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the report (9 June 2026). It includes the result and is not a pre-data registration; its registration DOI is \"TBD - pending\". Only scoring was blind, and the data lack the CH17+CH19 group."
+  say_ru: "Файл `OSF_PREREGISTRATION.md` впервые внесён 10.06.2026, после данных (19–22 апреля) и отчёта (9 июня), и содержит результат: это не регистрация до сбора данных. DOI регистрации — «TBD - pending». Ослепление было только при оценке, группы CH17+CH19 в данных нет."
   ledger: S-SAC-5
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.s-sac-5@2026-11-19
 - id: hyperbolic-saccharomyces.s-sac-6
   claim: 'Claim: methylene-blue protocol registered. The analysed batch was unstained (confirmed by the researcher): density,
     not viability.'
@@ -190,29 +187,23 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Файл пререгистрации содержит уже полученный результат («found: raises cell count ×1.6–1.8») и впервые закоммичен
-    2026-06-10, после данных и отчёта; ранний README первичными ставил ферментацию, файл — счёт клеток, окклюзию и LLM-оценку;
-    нужен замороженный апрельский текст OSF'
+  say_en: "The yeast preregistration file already contains the result and was first committed on 10 June 2026, after the data and the report; its primary outcome differs from the early README. The frozen April OSF text is needed. Unresolved; cite these data only with this caveat."
+  say_ru: "Файл пререгистрации по дрожжам уже содержит результат и впервые внесён 10.06.2026, после данных и отчёта; первичный показатель в нём другой, чем в раннем README. Нужен замороженный апрельский текст OSF. Не устранено; эти данные приводить только с оговоркой."
   ledger: SAC-1
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.oq-sac-1@2026-11-19
 - id: hyperbolic-saccharomyces.oq-sac-2
-  claim: README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 % MB
-    + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are
-    software IDs, not frequencies'.
+  claim: "earlier README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 % MB + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are software IDs, not frequencies'."
   status: open
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: README «reproducible» против отчёта «not yet a reproducible effect» (строже отчёт); крепость окраски «0.1 % MB +
-    0.01 % цитрата» против «0.1 мг/мл в 2 % цитрата»; журнал «ускорение 19-й частоты» против «номера каналов — идентификаторы
-    ПО, не частоты»
+  say_en: "The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat."
+  say_ru: "Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой."
   ledger: SAC-2
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.oq-sac-2@2026-11-19
 - id: hyperbolic-saccharomyces.oq-sac-3
   claim: The CH17+CH19 group is in README/hypotheses H9-H11 but not in OSF conditions, journal mapping or data (N=25-50 for
     five groups, data has four); data/README says 198 photos/180 HEIC and 'NOT attribute photos' vs 990 images and a mapping;
@@ -221,30 +212,23 @@ facts:
   status: open
   source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Группа CH17+CH19 в README/гипотезах H9–H11, но не в условиях OSF, не в маппинге журнала, не в данных (N=25–50 под
-    пять групп, в данных четыре); `data/README.md` — 198 фото/180 HEIC и «NOT attribute photos», против 990 изображений и
-    маппинга; пилотные слепые прогоны предполагают окраску, которой не было; заголовок OSF («…Cell Dynamics and Morphology»)
-    против подзаголовка README («…Fermentation Dynamics»); «randomized double-blind» без записи рандомизации
+  say_en: "In the yeast study the CH17+CH19 group is in the README but not in the data (four groups, not five); photo counts differ (198 and 990); 'randomized double-blind' has no randomization record. Unresolved; cite these data only with this caveat."
+  say_ru: "В опыте с дрожжами группа CH17+CH19 есть в README, но не в данных (четыре группы вместо пяти); число фото расходится (198 и 990); «randomized double-blind» не подкреплено записью рандомизации. Не устранено; эти данные приводить только с оговоркой."
   ledger: SAC-3
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.oq-sac-3@2026-11-19
 - id: hyperbolic-saccharomyces.oq-sac-5
-  claim: 'Access outside the repo is needed: the OSF page (what was registered 2026-04-04, DOI ''TBD - pending''), the handwritten
-    lab journal (3 pages, only a transcription in repo), original HEIC files; the hardware lead''s statement on channels;
-    the staining recipe; the randomization log; the ''blue whales'' citation.'
+  claim: "Access outside the repo is needed: the OSF page (what was registered 2026-04-04, DOI 'TBD - pending'), the handwritten lab journal (3 pages, only a transcription in repo); the hardware lead's statement on channels; the staining recipe; the randomization log; the 'blue whales' citation."
   status: open
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Нужен доступ вне репо: страница OSF (что зарегистрировано 2026-04-04, DOI «TBD - pending»), рукописный лабораторный
-    журнал (3 страницы, в репо только транскрипция), оригиналы HEIC; заявление аппаратного руководителя о каналах; рецепт
-    окраски; лог рандомизации; цитата «синие киты»'
+  say_en: "Checking the yeast study needs material outside the repository: the OSF page, the handwritten journal, the staining recipe, the randomization log and a statement on the channels. Unresolved; cite these data only with this caveat."
+  say_ru: "Для проверки опыта с дрожжами нужны материалы вне репозитория: страница OSF, рукописный журнал, рецепт окраски, лог рандомизации и пояснение о каналах. Не устранено; эти данные приводить только с оговоркой."
   ledger: SAC-5
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.oq-sac-5@2026-11-19
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
   claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
   status: stated
@@ -382,11 +366,11 @@ facts:
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:106
   as_of: '2026-06-09'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128.
-  say_ru: Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128.
-  supersedes: null
+  say_en: "In the yeast study at 100×, mean cell counts per field for CH17 and control were 226 and 95 in cycle 2, and 191 and 128 in cycle 3. Cycle 1 had no 100× fields."
+  say_ru: "В опыте с дрожжами при 100× среднее число клеток на поле для CH17 и контроля составило 226 и 95 во втором цикле, 191 и 128 в третьем. В первом цикле полей 100× нет."
+  supersedes: hyperbolic-saccharomyces.counts-per-cycle@2026-06-09
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.field-counts-by-measure
   claim: Of 972 eyepiece photos, cell counts exist for 398 fields at 100x (cycles 2-3; CH0 82, CH17 112, CH19 110, CH21 94);
@@ -410,11 +394,11 @@ facts:
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:123
   as_of: '2026-06-09'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: A blind AI scoring gave the same order as the cell counter, but both looked at the same photos.
-  say_ru: Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки.
-  supersedes: null
+  say_en: "In the yeast study at 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias."
+  say_ru: "В опыте с дрожжами при 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки."
+  supersedes: hyperbolic-saccharomyces.llm-median-crosscheck@2026-06-09
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.morphometry-area
   claim: 'Per-cell morphometry at 100x: mean cell area is smaller than control in every exposed channel (CH17 -12.7 %, CH19
@@ -439,12 +423,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
   as_of: '2026-06-09'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'The pilot had 48 dishes: four per condition in each of three cycles.'
-  say_ru: 'В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов.'
-  supersedes: null
+  say_en: "The yeast study log identifies 48 dishes, including one spilled control sample in cycle 2."
+  say_ru: "В журнале опыта с дрожжами 48 разных чашек, включая один пролитый контрольный образец во втором цикле."
+  supersedes: hyperbolic-saccharomyces.dishes-48@2026-06-09
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.medium-split-recomputed
   claim: 'Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x counts of cycles 2-3 split by medium,
@@ -504,12 +488,12 @@ facts:
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:2-183
   as_of: '2026-11-20'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.
-  say_ru: В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.
-  supersedes: null
+  say_en: "In cycle 1 of the yeast study CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral medium. This reverses the order of cycles 2 and 3."
+  say_ru: "В цикле 1 опыта с дрожжами по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3."
+  supersedes: hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20
   origin: agent:2026-11-20
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:2-18

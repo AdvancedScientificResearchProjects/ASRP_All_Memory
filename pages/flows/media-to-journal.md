@@ -26,7 +26,7 @@ articles. The ecosystem map positions the journal as a media channel; the articl
 - **file:** the map lists ASRP.science among long-form text channels [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel).
 - **self-report:** one UAP interview introduces Banchenko as the journal's creator [f:asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line).
 - **claim only:** any traffic or reader flow from media to the journal. Of 31 English media texts checked on 21 December 2026, only one (the interview above) links the journal site; no 10.66082 DOI was found
-  [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links). The journal site itself has no editorial pages or archive [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
+  [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links). The 2026-07-09 crawl found no editorial pages or archive on the journal site [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
 
 ## How it came to be
 The media archive predates the journal: articles are dated from 2023 [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster), the first journal

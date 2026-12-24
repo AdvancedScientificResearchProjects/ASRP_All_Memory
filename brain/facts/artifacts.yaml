@@ -31,14 +31,12 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:15
   as_of: '2020-09-30'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word
-    "registrable" is what the 2026 study takes literally.
-  say_ru: В 2020 году основатель определил артефакт как изготовленное устройство, которое должно оказывать регистрируемое
-    влияние на человека; слово «регистрируемое» исследование 2026 года понимает буквально.
-  supersedes: null
+  say_en: "The first lecture (2020) defines an artifact as a made device that, the lecturer says, can have a registrable effect on a person."
+  say_ru: "В первой лекции (2020) артефакт определён как изготовленное устройство, способное, по словам лектора, оказывать регистрируемое влияние на человека."
+  supersedes: artifacts.artifact-definition-2020@2020-09-30
   origin: agent:2026-11-20
 - id: artifacts.course-shape
   claim: The basic course "Artifacts | Amulets" is described as four weeks of weekend group classes, 11:00-13:00, lecture
@@ -364,12 +362,10 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:168
   - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:4
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the
-    school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
-  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс
-    подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+  say_en: "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method."
+  say_ru: "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод."
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: artifacts.public-catalog-entry-2026-12-21@2026-12-21
   note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

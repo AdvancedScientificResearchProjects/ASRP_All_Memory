@@ -61,7 +61,7 @@ sources:
   s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:11
 statements:
 - id: press-mentions-archive-2021-2024.typology
-  revision: 8da7635a5e4897a70131b3e20bd8b510eaa53d7c5f855c63b79b5130c3447153
+  revision: 7cd337827f1a4c5c378bc8542280229a066ea7d759b1a177dafa635986b7de65
   order:
   - id
   - claim
@@ -86,16 +86,17 @@ statements:
       not present; the closest items are the 2021 AiF article with two independent expert comments and the two digests.'
     status: proven
     external: caveat
-    say_en: ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published
-      in" or "quoted by", not "covered by".
-    say_ru: Пресс-архив ASRP — в основном гостевые статьи и комментарии эксперта в русскоязычных изданиях; говорить «опубликовано
-      в» или «процитирован», а не «о нас писали».
+    say_en: Of the 29 items ASRP's press archive held on 10 July 2026, 28 were read. ASRP contributors wrote or co-wrote eight;
+      interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
+    say_ru: Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, прочитали 28; в восьми авторы или соавторы связаны
+      с ASRP, в остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а
+      не «о нас писали».
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.typology@2026-07-10
   measurement: {}
   evidence:
     source:
@@ -1321,4 +1322,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: fcac73d004700ace61dfc457c2b4d218138e65ccd178cbf458cabdb82a50ab8d
+checksum: a1c2b46356e1e0ba15edabb86b711c6bc757289b9e344cca7c17fe14c2fa1de2

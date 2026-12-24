@@ -24,11 +24,11 @@ facts:
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
   as_of: '2024-12-18'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The Mental Object idea is first met in a December 2024 interview about ASRP.art.
-  say_ru: Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024.
-  supersedes: null
+  say_en: "The earliest located use of Mental Object is in the interview dated 18 December 2024. Its order relative to the cited white paper is unresolved. Earlier 2023 texts are outside the sample."
+  say_ru: "Самое раннее найденное употребление Mental Object — в интервью от 18.12.2024. Порядок относительно цитируемого whitepaper не установлен, ранние тексты 2023 года в выборке отсутствуют."
+  supersedes: mental-object.first-appearance@2024-12-18
   origin: sleep:B2
 - id: mental-object.first-in-papers
   claim: The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), published 2025-01-23; the three earlier

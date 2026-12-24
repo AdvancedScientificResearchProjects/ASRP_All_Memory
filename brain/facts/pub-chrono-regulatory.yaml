@@ -13,11 +13,11 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:615
   as_of: '2026-07-19'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
-  say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
-  supersedes: null
+  say_en: "Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented."
+  say_ru: "Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано."
+  supersedes: pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19
   verified_by: provenance-auditor
   note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
@@ -75,11 +75,11 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:615
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The yeast effect appears in two of three cycles; the first cycle reverses it.
-  say_ru: Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
-  supersedes: null
+  say_en: "The yeast CH17 figure of +83% applies to two of three cycles. Cycle 1 reverses the order."
+  say_ru: "Для дрожжей показатель CH17 +83% относится к двум из трёх циклов. В первом порядок обратный."
+  supersedes: pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'

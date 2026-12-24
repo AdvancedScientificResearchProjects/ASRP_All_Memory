@@ -74,7 +74,7 @@ statements:
       since 2026-05-12 (Patents Hub card line 34), not as a live application; ownership untouched. Review fixes (PR #89):
       same-day re-edit of a version already checked 2026-12-21: supersedes left empty.'
 - id: kazpatent.pct-deemed-withdrawn-2026-05-12
-  revision: c16cf704a626d09c1099df2ef0166c4c7e0ec870b6af33e0820e608d7892dbcb
+  revision: 7f4e46527e51f92e2c1f9f9cb2f0073cc46393b7ad1a2f37868f8cae2bcc3ea2
   order:
   - id
   - claim
@@ -92,14 +92,16 @@ statements:
       per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.
     status: proven
     external: caveat
-    say_en: The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.
-    say_ru: Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года.
+    say_en: The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration
+      on 14 July 2026.
+    say_ru: По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026
+      ещё отображалось Registration.
   qualifiers:
     as_of: '2026-05-12'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: kazpatent.pct-deemed-withdrawn-2026-05-12@2026-05-12
   measurement: {}
   evidence:
     source:
@@ -205,4 +207,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 51b147252315466812fae25ab07f21bab06766a2b4db23bf3e670ed84f7b49a6
+checksum: 76b173f53c3730e74350c95e9156d55ef5d1180898d60fd7f24d4d9e88c299c5

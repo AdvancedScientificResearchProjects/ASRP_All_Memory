@@ -658,7 +658,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-lucid-dreaming-induction.participant-table-names
-  revision: c7ea238d5a1172fe7be5a59d2c9733cb0eb14dc7bf0cb2871e37126b2a6c8bd9
+  revision: ef4e52508ac12a5416aba120673b435634a5214f5deb0c701dc4867af60ea0c6
   order:
   - id
   - claim
@@ -678,14 +678,16 @@ statements:
       the names.
     status: proven
     external: 'no'
-    say_en: 'Do not reproduce Tables 1-3 of the paper: they contain participants'' names.'
-    say_ru: 'Таблицы 1-3 статьи не воспроизводить: в них имена участников.'
+    say_en: Tables 1 and 2 of the lucid-dreaming induction paper print participant names alongside data. Do not reproduce
+      the names or Tables 1-3.
+    say_ru: В таблицах 1 и 2 статьи об индукции осознанных снов напечатаны имена участников рядом с данными. Имена и таблицы
+      1–3 не воспроизводить.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.participant-table-names@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -965,4 +967,4 @@ statements:
   extensions:
     note: Replaces date-2023-vs-2022 by naming both records exactly (volume as well as year). Paper lines read at research-hub
       6a51575; Crossref re-run by the writer on 2026-12-12 (volume 6, issue 2, issued 2022).
-checksum: 0de6685cfd59203886450ab851b94c293d76d1345c324b16a1ff144d8e3cdbd7
+checksum: bae6eed63e051707f830a48ef9babf63b177cd6b76c05e97a895cb3564218de8

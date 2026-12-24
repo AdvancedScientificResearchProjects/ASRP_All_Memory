@@ -11,10 +11,11 @@ Around these facts: [definition](../../pages/definitions.md#shared-study-toolcha
 
 Agricultural run_blind_panel.py defines a blind LLM photo protocol: neutral filenames, original (A) and horizontally flipped (B) orientation as position-bias control, 5+5 runs; the yeast blind runs contain no flip/orientation control, so the two designs differ.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L1
-- **Say (EN):** Only the plant study's blind image test includes a flip control for position bias.
-- **Говорить (RU):** Контроль позиционного смещения (отражение кадра) есть только в слепом тесте изображений для растений.
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L9
+- **Say (EN):** Of the agricultural and yeast blind photo tests, only the agricultural one flips images to control position bias.
+- **Говорить (RU):** Из слепых тестов по фото растений и дрожжей только в растительном есть зеркальное отражение кадра для контроля позиционного смещения.
+- **Replaces:** `study-toolchain.blind-photo-protocol@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-study-toolchain.provider-layer-lineage"></a>

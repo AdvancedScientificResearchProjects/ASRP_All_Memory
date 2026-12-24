@@ -85,15 +85,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
   as_of: '2023-11-06'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'Erlacher: lucid-dream frequency rises with daily practice and falls when practice stops (his own experience). Reuse
-    of the interviewee''s words on a campaign page needs the interviewee''s permission; cite as an ASRP.media interview, never
-    as an endorsement.'
-  say_ru: 'Эрлахер: частота осознанных снов растёт при ежедневной практике и падает, когда практику бросают (его опыт). Цитировать
-    на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.'
-  supersedes: null
+  say_en: "Erlacher reports more lucid dreams with regular reality checks and fewer after stopping. Campaign quotations require permission. The interview implies no endorsement."
+  say_ru: "По опыту Эрлахера, при регулярных проверках реальности осознанные сны учащаются, после прекращения практики становятся реже. Для цитирования в кампании нужно разрешение, интервью не означает поддержки."
+  supersedes: asrp-media-interview-2023-erlacher.practice-drops@2023-11-06
   origin: agent:2026-11-20
 - id: asrp-media-interview-2023-erlacher.dreams-common-ground
   claim: 'Erlacher on the Japan comparison: Japanese respondents reported fewer lucid dreams than Europeans, contrary to expectation;

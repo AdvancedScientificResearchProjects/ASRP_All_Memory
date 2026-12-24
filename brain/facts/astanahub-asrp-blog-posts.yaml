@@ -36,11 +36,11 @@ facts:
   also:
   - https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   as_of: '2026-11-21'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked.
-  say_ru: ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены.
-  supersedes: null
+  say_en: "On 21 November 2026 search returned two ASRP-related Astana Hub posts. Both pages returned 403, leaving authors, dates and texts unchecked."
+  say_ru: "21.11.2026 поиск показал два поста Astana Hub, связанных с ASRP. Обе страницы вернули 403, авторы, даты и тексты не проверены."
+  supersedes: astanahub-asrp-blog-posts.what@2026-11-21
   origin: agent:2026-11-21
   basis: web search result only
   format: blog post

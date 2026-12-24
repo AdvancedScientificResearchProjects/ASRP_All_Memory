@@ -240,12 +240,13 @@ Not for outside use (status: stated): QTDSA is a concept and specification only,
 
 ### `qtdsa.oq-qtd-1`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Минимум каналов: ТЗ — 8, Фаза 1 — 4–8, issue-шаблон — не менее 8 (какой — ворота Фазы 1?); разрешение «≤10–50 пс» против «≤50 пс»; атомные часы Фазы 4 против эталонов GPSDO/рубидий/OCXO
+- **Say (EN):** Not for outside use (status: open): QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В QTDSA расходятся минимум каналов (8 в ТЗ, 4–8 в Фазе 1), разрешение (≤10–50 пс и ≤50 пс) и эталоны времени Фазы 4. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `qtdsa.oq-qtd-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.oq-qtd-2"></a>
@@ -253,25 +254,27 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `qtdsa.oq-qtd-2`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment contact is 'pending'. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L314
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет состав команды («TBD»); контакт для инвестиций («pending», без URL)
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-19
+- **Say (EN):** Not for outside use (status: open): In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment contact is 'pending'. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В QTDSA не присвоен уровень безопасности публичного репозитория, состав команды помечен «TBD», контакт для инвестиций — «pending». Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `qtdsa.oq-qtd-2@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-qtdsa.oq-qtd-3"></a>
 <a id="qtdsa.oq-qtd-3"></a>
 
 ### `qtdsa.oq-qtd-3`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): The planned QTDSA files (`metadata.yaml` and three in `docs/`) are not created and no date is given; the repository has no OPEN or FIGURES pages. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L396
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Планируемые файлы (`metadata.yaml`, три `docs/`) не созданы, дата создания не указана; «Last Updated» июль 2026. OPEN/FIGURES-страниц в репо нет (есть только EVIDENCE)
+- **Say (EN):** Not for outside use (status: open): The planned QTDSA files (`metadata.yaml` and three in `docs/`) are not created and no date is given; the repository has no OPEN or FIGURES pages. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Планируемые файлы QTDSA (`metadata.yaml` и три в `docs/`) не созданы, срок не указан; страниц OPEN и FIGURES в репозитории нет. Не устранено; эти данные приводить только с оговоркой.
+- **Replaces:** `qtdsa.oq-qtd-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.reanalysis-readout"></a>
@@ -314,13 +317,14 @@ The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA pat
 
 Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks last. Design targets without hardware or measurements; formula not validated; no phase started.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126
-- **Say (EN):** QTDSA specifications are design targets with no hardware or measurements.
-- **Говорить (RU):** Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
+- **Say (EN):** QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase has started.
+- **Говорить (RU):** В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты.
+- **Replaces:** `qtdsa.s-qtd-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.s-qtd-3"></a>
@@ -330,13 +334,14 @@ Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_cor
 
 Claim: the term 'Quantum-Grade' in the name. It is not defined in the text.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L1
-- **Say (EN):** 'Quantum-Grade' in the QTDSA name is not defined in the document.
-- **Говорить (RU):** В тексте не определён
+- **Say (EN):** The QTDSA document does not define Quantum-Grade.
+- **Говорить (RU):** В документе QTDSA не определён термин Quantum-Grade.
+- **Replaces:** `qtdsa.s-qtd-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.s-qtd-4"></a>
@@ -371,13 +376,14 @@ The specification states its own limits: 'Quartz is not absolute time. MCU is no
 
 ### `qtdsa.seven-inconsistencies-self-listed`
 
-Not for outside use (status: documented): The QTDSA specification publishes its own seven inconsistencies instead of hiding them.
+Not for outside use (status: documented): The QTDSA guide lists seven repository inconsistencies and says they remain unresolved in the source.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-13 · external: no
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L48
-- **Say (EN):** Not for outside use (status: documented): The QTDSA specification publishes its own seven inconsistencies instead of hiding them.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Спецификация QTDSA сама публикует свои семь несоответствий.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-11
+- **Say (EN):** Not for outside use (status: documented): The QTDSA guide lists seven repository inconsistencies and says they remain unresolved in the source.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Руководство QTDSA перечисляет семь расхождений в репозитории и сообщает, что в источнике они не устранены.
+- **Replaces:** `qtdsa.seven-inconsistencies-self-listed@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-qtdsa.showcase-files-2026-11"></a>
 <a id="qtdsa.showcase-files-2026-11"></a>

@@ -95,14 +95,12 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:577
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over
-    USD 1,000.
-  say_ru: В статье 2023 года перечислены тринадцать потребительских устройств для индукции осознанных сновидений ценой примерно
-    от 95 до более чем 1000 долларов.
-  supersedes: null
+  say_en: "Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000."
+  say_ru: "Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов."
+  supersedes: pub-banchenko-market.device-comparison-table@2026-11-20
   origin: agent:2026-11-20
   amount_public: true
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private

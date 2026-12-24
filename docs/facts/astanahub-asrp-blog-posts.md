@@ -27,10 +27,11 @@ The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the 
 
 Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-11-21 · checked 2026-12-24 · external: caveat
 - **Source:** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir
 - **State of the source** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir: not checked automatically (last visit 2026-12-24)
 - **State of the source** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: not checked automatically (last visit 2026-12-24)
-- **Say (EN):** ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked.
-- **Говорить (RU):** ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены.
+- **Say (EN):** On 21 November 2026 search returned two ASRP-related Astana Hub posts. Both pages returned 403, leaving authors, dates and texts unchecked.
+- **Говорить (RU):** 21.11.2026 поиск показал два поста Astana Hub, связанных с ASRP. Обе страницы вернули 403, авторы, даты и тексты не проверены.
+- **Replaces:** `astanahub-asrp-blog-posts.what@2026-11-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
