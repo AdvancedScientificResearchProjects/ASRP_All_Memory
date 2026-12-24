@@ -809,3 +809,21 @@ SHA публичного снимка и номер строки, отражён
   `by` события resolved не совпадает с `by` события predicted; при `health` нужно `approved_by: owner`.
 - Доля сбывшихся считается только для `about: world` вместе с `posed: before_data`, всегда со всеми числами, в том числе заменённых; процент — с десяти
   исходов, undetermined остаётся в знаменателе. Страница — `views/hypotheses.md` (EN, RU).
+
+## 14. Сила доказательства (ADR-0019 D2)
+
+`features:` в `brain/evidence.yaml`, ключ `<серия>/<исход>`: форма и списки — стандарт знаний § 16.1, `claims` — id публичных
+фактов об эффекте. Список `series:` не меняется. Оценка — событие `rated` (§ 11), не поле.
+
+- Шкала: high, moderate, low, very_low, not_rated, not_applicable. Название: «оценка силы ASRP, по образцу GRADE».
+- Старт high для рандомизированного исследования с контролем, иначе low. В `rated` у каждого из `raters` есть `steps`: список
+  `{domain, change, reason, source}`. Вниз на 1–2 шага: risk_of_bias, inconsistency, indirectness, imprecision,
+  publication_bias. Вверх: large_effect, dose_response, opposing_confounding, и только если ничего не понижено.
+  Старт плюс шаги с учётом потолка должны дать `strength`. Для not_rated и not_applicable `steps` пуст.
+- Потолки проверяет `python3 tools/strength.py`: без независимого повтора (E4 по журналу на одном из `claims`: отозванный,
+  неудачный или не подтверждённый источником повтор не считается) — не выше moderate; авторы проверяют свою систему без контроля (в том числе not_reported) или со сломанным
+  ослеплением — very_low.
+- Оценка не меняет `status`, `external`, E-уровень и ранг. Факт входит только в один исход.
+- Новое определение исхода: в одной партии `revised` и новая `rated`, иначе ошибка.
+- `revision` для `rated` = H(`outcome`), печатает `python3 tools/strength.py --sha СЕРИЯ/ИСХОД`. Темы здоровья — ещё и роль
+  медицинской безопасности.

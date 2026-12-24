@@ -30,6 +30,8 @@ SUBJECTS = {
 OWN_FIELDS = {"rated": {"strength", "raters"}, "predicted": {"prediction_sha"}, "resolved": {"outcome"}}
 OPTIONAL_FIELDS = {"resolved": {"approved_by"}}  # required for health topics, see tools/hypotheses.py
 GRADES = ("very_low", "low", "moderate", "high")  # ascending
+DOWN = ("risk_of_bias", "inconsistency", "indirectness", "imprecision", "publication_bias")
+UP = ("large_effect", "dose_response", "opposing_confounding")
 STRENGTH = {*GRADES, "not_rated", "not_applicable"}
 OUTCOMES = {"came_true", "failed", "undetermined"}
 # Events on these subjects carry no axis of a fact: no support, access review, period or preference.
@@ -56,6 +58,15 @@ def day(value):
     return result
 
 
+def steps_ok(steps):
+    """Reasons of a grade, after GRADE: down one or two for a doubt, up only if nothing was lowered (ADR-0019 D2)."""
+    return isinstance(steps, list) and all(
+        isinstance(s, dict) and set(s) == {"domain", "change", "reason", "source"} and type(s["change"]) is int
+        and (s["domain"] in DOWN and s["change"] in (-1, -2) or s["domain"] in UP and s["change"] in (1, 2))
+        and all(isinstance(s[k], str) and s[k].strip() for k in ("reason", "source")) for s in steps
+    ) and len({s["domain"] for s in steps}) == len(steps) and len({s["change"] > 0 for s in steps}) <= 1
+
+
 def validate_subject(e, prior):
     """ADR-0019 D2, D4: subject, own fields and order of `rated`, `predicted`, `resolved`. `prior`: earlier events of the claim."""
     kind = e["event"]
@@ -77,9 +88,10 @@ def validate_subject(e, prior):
     if kind == "rated":
         raters = e["raters"]
         require(isinstance(raters, list) and len(raters) >= 2 and all(
-            isinstance(x, dict) and set(x) == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
+            isinstance(x, dict) and set(x) - {"steps"} == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
             and isinstance(x["strength"], str) and x["strength"] in STRENGTH for x in raters), "raters")
         require(len({x["by"].strip().casefold() for x in raters}) == len(raters), "raters must differ")
+        require(all(steps_ok(x.get("steps", [])) for x in raters), "steps: domain, change, reason, source")
         given = {x["strength"] for x in raters}
         # The lower grade stands. "not_rated" and "not_applicable" are not grades: they need agreement.
         lowest = min(given, key=GRADES.index) if given <= set(GRADES) else given.pop() if len(given) == 1 else None
