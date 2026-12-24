@@ -1334,7 +1334,7 @@ def fact_pages(D: dict) -> dict:
              f"`#<fact-id>` across versions. Status *documented* means a document says so, not that the claim is true (the data keeps `proven` as a synonym). "
              "**Source support** says whether the cited sources were read against the claim and carry it. "
              "Cite **as of** for the claim and date your answer by it. **Checked** is the date of the last check against the source. **Review schedule** tracks scheduling only. "
-             "`unverifiable` there means that no next review date can be computed: no review period is set for this kind of fact, or a date is missing. It says nothing about whether the fact can be verified.", ""]
+             "`unverifiable` there means that no next review date can be computed: no review period is set for this kind of fact, or its check date is missing or later than the snapshot. It says nothing about whether the fact can be verified.", ""]
         frm = f"docs/facts/{i}.md"
         here = [f"[story page]({rel(frm, e['home'])})"] if e.get("home") and (ROOT / e["home"]).exists() else []
         also = also_line(frm, i)  # the same neuron in the definitions, the chronology and the research context
@@ -1590,7 +1590,7 @@ def llms(D: dict, sizes: dict) -> str:
     out += ["## Fact review dates", "", f"Review snapshot: {D['review_as_of']}.", "",
             "For a dated answer cite each fact’s As of value, retaining its original precision. "
             "Last verified refers to the source check. The snapshot date applies to scheduling only. "
-            "`unverifiable` in the last column means that no next review date can be computed: no review period is set for this kind of fact, or a date is missing. "
+            "`unverifiable` in the last column means that no next review date can be computed: no review period is set for this kind of fact, or its check date is missing or later than the snapshot. "
             "It says nothing about whether the fact can be verified: see its sources.", "",
             "| Fact ID | As of | Last verified | Next review | Review status |", "|---|---|---|---|---|"]
     for x in sorted(D["facts"], key=lambda x: x["id"]):

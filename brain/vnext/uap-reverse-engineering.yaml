@@ -339,7 +339,7 @@ statements:
     ledger: S-UAP-4
     verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-5
-  revision: 6aa2f7c4efb03207d830eb21f9fc931a41cfe059c230241b4c6d0af973e3f44e
+  revision: f2dafb1f24b09ab02e5b999e3204c74e510975258babf7553d74ce0baea2c550
   order:
   - id
   - claim
@@ -361,7 +361,8 @@ statements:
       outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.'
     status: stated
     external: caveat
-    say_en: UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.
+    say_en: UAP outreach and funding-target claims are graph nodes without a source; no letters or replies are documented.
+      Three of the four outreach nodes name a time (February 2026, 2025-10-01, 2026-Q2), without a document for it.
     say_ru: Только узлы `graph/uap_kumu.json` без поля source; писем и ответов нет. В описаниях трёх из четырёх узлов названо
       время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.
   qualifiers:
@@ -2264,4 +2265,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:39
       metric: U10
-checksum: 5904f2aa3de51e66893b08ca816162848bd56f3ed8dfb180441aa8edc3da133a
+checksum: 8db5916a92e3fc6bd8eab5f6c0d3a54597d628c5314fb0a2a5be4eb894109811

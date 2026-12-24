@@ -48,7 +48,7 @@ statements:
   - id: uap-reverse-engineering.s-uap-4#t4
     text_en: The old README says 'Supported' despite broken blinding.
 - statement: uap-reverse-engineering.s-uap-5
-  revision: 6aa2f7c4efb03207d830eb21f9fc931a41cfe059c230241b4c6d0af973e3f44e
+  revision: f2dafb1f24b09ab02e5b999e3204c74e510975258babf7553d74ce0baea2c550
   theses:
   - id: uap-reverse-engineering.s-uap-5#t1
     text_en: Outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json.

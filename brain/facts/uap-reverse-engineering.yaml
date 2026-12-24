@@ -91,7 +91,7 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: caveat
-  say_en: UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.
+  say_en: 'UAP outreach and funding-target claims are graph nodes without a source; no letters or replies are documented. Three of the four outreach nodes name a time (February 2026, 2025-10-01, 2026-Q2), without a document for it.'
   say_ru: 'Только узлы `graph/uap_kumu.json` без поля source; писем и ответов нет. В описаниях трёх из четырёх узлов названо время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.'
   ledger: S-UAP-5
   supersedes: uap-reverse-engineering.s-uap-5@2026-11-19
