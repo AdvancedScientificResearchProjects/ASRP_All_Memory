@@ -4,7 +4,7 @@ facts:
 - id: medium-cto-blog.current-status
   claim: 'Activity not established: the public memory records no address for this blog.'
   status: open
-  source: null
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/57982c1c28008206514e5e29b854a32ed0cbf636/brain/entities.yaml#L1364-L1371
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
