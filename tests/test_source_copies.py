@@ -1,4 +1,5 @@
-"""tools/source_copies.py: what is copied and what is taken out first (ADR-0020 D2). No network, no closed repository."""
+"""tools/source_copies.py: what is copied, what is taken out first, and the store (ADR-0020 D2). No network, no closed repository."""
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -9,14 +10,15 @@ import source_copies as C
 
 URL = "https://example.org/a"
 BODY = "The study reports one result. " * 20
+AT = "@"
 PAGE = (f"<html><head><title>A title</title><link rel=license href='https://creativecommons.org/licenses/by/4.0/'></head><body><nav>menu</nav><article><p>{BODY}</p>"
-        "<img src=x alt=face><p>Write to jane.doe" + "@" + "example.com or +7 701 " + "123 45 67.</p><div class='post-comments'><b>Commenter Name</b><p>rude<br>words</p></div>"
-        "<p>Last line.</p></article><section id=disqus_thread>more</section></body></html>").encode()
+        "<img src=x alt=face><p>Write to jane.doe" + AT + "example.com or +7 701 " + "123 45 67.</p><div class='post-comments'><b>Commenter Name</b><p>rude<br>words</p></div>"
+        "<p hidden>secret part</p><p>Last line.</p></article><section id=disqus_thread>more</section></body></html>")
 
 
 class Net:
     def __init__(self, body=PAGE, robots=True, **kw):
-        self.answer, self.robots = {"http": 200, "next": None, "media_type": "text/html", "body": body, **kw}, robots
+        self.answer, self.robots = {"http": 200, "next": None, "media_type": "text/html", "body": body.encode(), **kw}, robots
 
     def hop(self, url):
         return self.answer
@@ -25,46 +27,179 @@ class Net:
         return self.robots
 
 
+class Remote:
+    """The closed repository in memory. `fail` names the call that breaks."""
+
+    def __init__(self):
+        self.text, self.files, self.fail, self.log = "", {}, None, []
+
+    def step(self, name):
+        self.log.append(name)
+        if self.fail == name:
+            self.fail = None
+            raise SystemExit("broken")
+
+    def read_index(self):
+        return [json.loads(l) for l in self.text.splitlines()]
+
+    def push_index(self, text):
+        self.step("push")
+        self.text = text
+
+    def assets(self):
+        return set(self.files)
+
+    def upload(self, name, data):
+        self.step("upload")
+        self.files[name] = data
+
+    def delete(self, name):
+        self.step("delete")
+        del self.files[name]
+
+
 def record(**kw):
-    check = {"taken": "2026-12-24T10:00:00Z", "text_sha256": "a" * 64, "text_recipe": A.RECIPE}
+    check = {"taken": "2026-12-24T10:00:00Z", "final_url": URL, "text_sha256": "a" * 64, "text_recipe": A.RECIPE}
     return {"url": URL, "class": "page", "state": "live", "checks": [{**check, **kw.pop("check", {})}], **kw}
 
 
-class T(unittest.TestCase):
-    sites = A.Sites()
+def wanted(r, index=(), cited=(URL,)):
+    return C.wanted({r["url"]: r}, index, A.Sites(), cited)
 
-    def test_redaction(self):
-        r = C.redact(PAGE)
-        for gone in ("jane", "701", "Commenter", "rude", "menu", "more", "face"):
+
+def made(url=URL, now="2026-12-24T10:00:00Z", sha="a" * 64):
+    return C.make(url, sha, Net(), A.Sites(), now)
+
+
+class Redaction(unittest.TestCase):
+    def test_page(self):
+        r = C.redact(PAGE.encode())
+        for gone in ("jane", "701", "Commenter", "rude", "menu", "more", "face", "secret"):
             self.assertNotIn(gone, r["text"])
         self.assertIn("Last line.", r["text"])
-        self.assertEqual((r["title"], r["removed"], r["licence"]), ("A title", {"email": 1, "phone": 1}, "https://creativecommons.org/licenses/by/4.0/"))
+        self.assertEqual((r["title"], r["removed"], r["licence"], r["unclear"]), ("A title", {"email": 1, "phone": 1}, "https://creativecommons.org/licenses/by/4.0/", False))
 
-    def test_numbers_that_are_not_phones_stay(self):
-        text = "n = 355, 2020-07-17, 10.3389/fpsyg.2020.01746, 0009-0004-6680-7349, 1 234 567"
-        self.assertEqual(C.PHONE.findall(text), [])
+    def test_comment_sections(self):
+        for open_, close in (("<div class=CommentsList>", "</div>"), ("<div class=commentsSection>", "</div>"), ("<div data-testid=comments>", "</div>"),
+                             ("<custom-comments>", "</custom-comments>"), ("<p itemprop=comment>", "</p>"), ("<div role=comment>", "</div>"),
+                             ("<div class=testimonial>", "</div>"), ("<ul class=liked-by>", "</ul>"), ("<ul class=attendees>", "</ul>")):
+            r = C.redact(f"<article>{BODY}{open_}Commenter Name{close} After.</article>".encode())
+            self.assertNotIn("Commenter", r["text"], open_)
+            self.assertIn("After.", r["text"], open_)
 
+    def test_unclear_pages_are_not_copied(self):
+        for body in (f"<article>{BODY}<h3>Comments (3)</h3><p>Commenter Name</p></article>", f"<div class=comments-enabled><article>{BODY}</article></div>",
+                     f"<article>{BODY}<h2>Комментарии</h2><p>Имя</p></article>"):
+            self.assertEqual(C.make(URL, "a", Net(body), A.Sites(), "x"), (None, "comments cannot be told from the text"))
+        self.assertFalse(C.redact(f"<article class='peer-review review-article'>{BODY}</article>".encode())["unclear"])
+
+    def test_personal_data(self):
+        for s in ("jane at example dot com", "jane [at] example [dot] com", "@jane_doe", "https://t.me/jane", "WhatsApp 87011234567", "Telegram: @jane", "020 7946 0958",
+                  "+1\u2011202\u2011555\u20110100", "87011234567", "born 12 March 1980", "Date of birth: 12.03.1980", "passport N1234567", "192.168.10.20",
+                  "https://example.org/x?utm_source=a&uid=7"):
+            left = C.take_out(f"Before {s} after", {})
+            self.assertIn("removed]", left, s)
+            for part in ("jane", "7011", "0958", "0100", "1980", "1234567", "192", "uid"):
+                self.assertNotIn(part, left, s)
+
+    def test_evidence_stays(self):
+        s = "n = 355, 2020-07-17, 10.3389/fpsyg.2020.01746, 0009-0004-6680-7349, 1 234 567, p < 0.001, 16.5 %, looked at the data. In 2020 we"
+        self.assertEqual(C.take_out(s, {}), s)
+
+
+class Selection(unittest.TestCase):
     def test_make(self):
-        row, data = C.make(URL, Net(), self.sites, "2026-12-24T10:00:00Z")
-        self.assertEqual((row["state"], row["file_sha256"]), ("kept", A.sha(data)))
+        row, data = made()
+        self.assertEqual((row["state"], row["file_sha256"], row["record_sha256"]), ("uploading", A.sha(data), "a" * 64))
         self.assertNotIn(b"Commenter", data)
-        for net in (Net(robots=False), Net(robots=None), Net(http=403), Net(media_type="application/pdf"), Net(body=b"<p>short"), Net(robots_tag="noindex, noarchive"),
-                    Net(body=PAGE.replace(b"<title>", b"<meta name=robots content=noarchive><title>")),
-                    Net(http=302, next="https://www.researchgate.net/publication/1")):
-            self.assertIsNone(C.make(URL, net, self.sites, "x")[0])
-        self.assertIsNone(C.make("https://habr.com/ru/articles/1/", Net(), self.sites, "x")[0])
+        for net in (Net(robots=False), Net(robots=None), Net(http=403), Net(media_type="application/pdf"), Net("<p>short"), Net(robots_tag="nofollow, noarchive"),
+                    Net(PAGE.replace("<title>", "<meta name=robots content=noarchive><title>")), Net(http=302, next="https://www.researchgate.net/publication/1")):
+            self.assertIsNone(C.make(URL, "a", net, A.Sites(), "x")[0])
+        self.assertIsNone(C.make("https://habr.com/ru/articles/1/", "a", Net(), A.Sites(), "x")[0])
 
     def test_wanted(self):
-        w = lambda r, index=(), cited=(URL,): C.wanted({r["url"]: r}, index, self.sites, cited)
-        self.assertEqual(w(record()), [URL])
-        kept = {"url": URL, "state": "kept", "page_text_sha256": "a" * 64}
-        self.assertEqual(w(record(), [kept]), [])
-        self.assertEqual(w(record(check={"text_sha256": "b" * 64}), [kept]), [URL])
-        self.assertEqual(w(record(check={"text_sha256": "b" * 64}), [kept, {**kept, "state": "deleted"}]), [])
+        kept = {"url": URL, "state": "kept", "record_sha256": "a" * 64}
+        new = record(check={"text_sha256": "b" * 64})
+        self.assertEqual(wanted(record()), [URL])
+        self.assertEqual(wanted(record(), [kept]), [])
+        self.assertEqual(wanted(new, [kept]), [URL])
+        self.assertEqual(wanted(record(), [{**kept, "state": "retired"}]), [URL])
+        for never in (URL, "http://www.example.org/A/"):
+            self.assertEqual(wanted(new, [{"url": never, "state": "never"}]), [])
+        self.assertEqual(wanted(record(check={"final_url": "https://example.org/b"}), [{"url": "https://example.org/b", "state": "never"}]), [])
         for r in (record(**{"class": "doi"}), record(state="gone"), record(state="refused"), record(check={"text_recipe": "file"}), record(check={"text_sha256": None})):
-            self.assertEqual(w(r), [])
-        self.assertEqual(w(record(), cited=()), [])
-        self.assertEqual(C.outdated([kept, {**kept, "state": "deleted"}], ()), [kept])
+            self.assertEqual(wanted(r), [])
+        self.assertEqual(wanted(record(), cited=()), [])
+
+
+class Storing(unittest.TestCase):
+    def setUp(self):
+        self.remote = Remote()
+
+    def states(self):
+        return [i["state"] for i in self.remote.read_index()]
+
+    def test_add_and_remove(self):
+        s, (row, data) = C.Store(self.remote), made()
+        s.add(row, data)
+        self.assertEqual((self.states(), len(self.remote.files)), (["kept"], 1))
+        self.assertEqual(s.remove("http://www.example.org/a/"), 1)
+        self.assertEqual((set(self.states()), self.remote.files), ({"never"}, {}))
+        self.assertEqual(wanted(record(check={"text_sha256": "b" * 64}), self.remote.read_index()), [])
+
+    def test_request_before_any_copy_is_remembered(self):
+        self.assertEqual(C.Store(self.remote).remove(URL), 0)
+        self.assertEqual(wanted(record(), self.remote.read_index()), [])
+
+    def test_crash_at_any_step_heals(self):
+        for call, then in (("upload", []), ("push", None)):
+            self.remote = Remote()
+            s, (row, data) = C.Store(self.remote), made()
+            self.remote.fail = call
+            with self.assertRaises(SystemExit):
+                s.add(row, data)
+            C.Store(self.remote)
+            self.assertEqual(self.states(), [], call)
+            self.assertEqual(self.remote.files, {}, call)
+
+    def test_crash_after_upload_keeps_the_copy_findable(self):
+        s, (row, data) = C.Store(self.remote), made()
+        upload = self.remote.upload
+
+        def then_break(name, d):
+            upload(name, d)
+            self.remote.fail = "push"
+        self.remote.upload = then_break
+        with self.assertRaises(SystemExit):
+            s.add(row, data)
+        self.assertEqual((self.states(), len(self.remote.files)), (["uploading"], 1))
+        self.assertEqual(C.Store(self.remote).remove(URL), 1)
+        self.assertEqual(self.remote.files, {})
+
+    def test_removal_is_written_before_the_file_goes(self):
+        s, (row, data) = C.Store(self.remote), made()
+        s.add(row, data)
+        self.remote.fail = "delete"
+        with self.assertRaises(SystemExit):
+            s.remove(URL)
+        self.assertEqual(self.states(), ["never"])
+        C.Store(self.remote)
+        self.assertEqual(self.remote.files, {})
+
+    def test_file_unknown_to_the_index_is_deleted(self):
+        self.remote.files["f.txt"] = b"x"
+        C.Store(self.remote)
+        self.assertEqual(self.remote.files, {})
+
+    def test_prune_and_changed_text(self):
+        s, (row, data) = C.Store(self.remote), made()
+        with self.assertRaises(SystemExit):
+            s.add(row, data + b"x")
+        s.add(row, data)
+        self.assertEqual(len(s.prune({URL})), 0)
+        self.assertEqual(len(s.prune(set())), 1)
+        self.assertEqual((self.states(), self.remote.files), (["retired"], {}))
+        self.assertEqual(wanted(record(), self.remote.read_index()), [URL])
 
 
 if __name__ == "__main__":
