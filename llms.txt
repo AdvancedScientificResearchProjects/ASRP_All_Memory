@@ -1,7 +1,7 @@
 # ASRP memory map
 
 > Public memory map of Advanced Scientific Research Projects LLC (ASRP): 249 neurons, 1255 facts
-> with source (path:line) and status, 420 curated links and 225 suggested links. documented means a
+> with source (path:line) and status, 420 curated links and 220 suggested links. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
 ## Read first
@@ -397,7 +397,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.asrpart-partner-logo-line | 2024-12-18 | 2026-11-21 | — | unverifiable |
 | asrp-media.asrpart-risky-claims | 2024-12-18 | 2026-11-21 | — | unverifiable |
 | asrp-media.asrpart-three-paintings | 2024-12-18 | 2026-12-24 | — | unverifiable |
-| asrp-media.asrpart-what | 2024-12-18 | 2026-11-21 | — | unverifiable |
+| asrp-media.asrpart-what | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | asrp-media.blockjam-2025-09-10 | 2025-09-10 | 2026-11-20 | — | unverifiable |
 | asrp-media.bot-cta-in-articles | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.coverage-gaps-2026-11-21 | 2026-11-21 | 2026-12-24 | — | unverifiable |
@@ -602,7 +602,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | era-2020-school.first-gates-course-2020 | 2020-08-08 | 2026-12-24 | — | current |
 | era-2020-school.first-published-on-medium-facebook | 2020-11-14 | 2026-12-24 | — | current |
 | era-2020-school.press-mentions-2021-2024 | 2024-06-10 | 2026-12-24 | — | current |
-| era-2020-school.system-channels-are-arcana | 2021-03-15 | 2026-12-24 | — | current |
+| era-2020-school.system-channels-are-arcana | 2026-12-24 | 2026-12-24 | — | current |
 | era-2020-school.thread-2020-to-2026 | 2026-01-11 | 2026-11-21 | — | current |
 | era-2023-dream-publications.media-chronology | 2026-11-20 | 2026-11-20 | — | current |
 | era-2023-dream-publications.media-wave-2023 | 2026-11-20 | 2026-11-20 | — | current |
@@ -809,9 +809,9 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | media-documents.k-checks-2026-12-13 | 2026-12-13 | 2026-12-13 | — | unverifiable |
 | media-documents.k-claims | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | media-documents.k-corpus | 2026-12-24 | 2026-12-24 | — | unverifiable |
-| media-documents.k-corpus-2026-12-12 | 2026-12-12 | 2026-12-12 | — | unverifiable |
+| media-documents.k-corpus-2026-12-12 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | media-documents.k-evidence | 2026-12-24 | 2026-12-24 | — | unverifiable |
-| media-documents.k-evidence-2026-12-12 | 2026-12-12 | 2026-12-12 | — | unverifiable |
+| media-documents.k-evidence-2026-12-12 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | media-documents.kc-accessible-to-anyone-vs-hard-and-rare | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | media-documents.kc-algorithm-articles-stronger-than-study | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | media-documents.kc-algorithm-content-drifts-across-documents | 2026-12-09 | 2026-12-09 | — | unverifiable |

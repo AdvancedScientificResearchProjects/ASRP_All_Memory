@@ -30,17 +30,3 @@
 {"id":"ge-000030","event":"changed","date":"2026-12-24","commit":"bc808b24c65f2d822cd9f8b358404823454a2d41","target":"memory:hyperbolic-saccharomyces.oq-sac-2","what":["text"]}
 {"id":"ge-000031","event":"changed","date":"2026-12-24","commit":"bc808b24c65f2d822cd9f8b358404823454a2d41","target":"memory:public-claims.named-companies-uap-2025","what":["text"]}
 {"id":"ge-000032","event":"changed","date":"2026-12-24","commit":"bc808b24c65f2d822cd9f8b358404823454a2d41","target":"memory:uap-reverse-engineering.oq-uap-2","what":["text"]}
-{"id":"ge-000033","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:asrp-art.printed-mention-2024","what":["text"]}
-{"id":"ge-000034","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:banchenko-algorithm.first-appearance","what":["text"],"human":["health"]}
-{"id":"ge-000035","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:body-food-system.first-appearance","what":["text"],"human":["health","patents"]}
-{"id":"ge-000036","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:gms.definition","what":["text"],"human":["health"]}
-{"id":"ge-000037","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:hyperbolic-blood-plasma.c19-data-unlocated","what":["text"],"human":["health"]}
-{"id":"ge-000038","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:hyperbolic-field.no-independent-replication","what":["text"],"human":["health","money"]}
-{"id":"ge-000039","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:hyperbolic-saccharomyces.osf-registration-2026-04-04","what":["text"],"human":["patents"]}
-{"id":"ge-000040","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:mykhailo-kapustin.press-titles","what":["text"]}
-{"id":"ge-000041","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:pub-banchenko-business-model.osf-doi","what":["text"],"human":["money"]}
-{"id":"ge-000042","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:pub-banchenko-market.what-it-is","what":["text"],"human":["health","money"]}
-{"id":"ge-000043","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:pub-bci-neural-review.dated-2025-10","what":["text"]}
-{"id":"ge-000044","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:pub-lucid-dreaming-induction.routine-components","what":["text"],"human":["health"]}
-{"id":"ge-000045","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:pub-lucid-dreaming-induction.twelve-hypotheses-none-measured","what":["text"],"human":["health"]}
-{"id":"ge-000046","event":"changed","date":"2026-12-24","commit":"bee1097a4f18f7cdf277def54994d84122e32ace","target":"memory:three-dimensional-time.definition","what":["text"]}

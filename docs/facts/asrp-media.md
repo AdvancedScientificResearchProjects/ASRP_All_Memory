@@ -172,13 +172,14 @@ The interview presents three paintings made by the project's artist from her own
 
 Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", an ASRP.media author, translation and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the project's co-author; it says ASRP.art was first mentioned in the founder's article "Awakening of Art: Creativity through Lucid Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L7-L15
-- **Say (EN):** ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024.
-- **Говорить (RU):** ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media в декабре 2024 года.
+- **Say (EN):** An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69.
+- **Говорить (RU):** В интервью ASRP.media (декабрь 2024 года) сказано, что ASRP.art впервые упомянут в статье журнала «Русская галерея XXI» (№ 6, 2024). В интервью указаны с. 67–69, в архиве прессы — с. 66–69.
+- **Replaces:** `asrp-media.asrpart-what@2024-12-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.blockjam-2025-09-10"></a>

@@ -49,6 +49,7 @@ sources:
   s-c0232bd0d459feb3b0d4a610d12210d92508291fee1ce3c6c447db6460e2b6ba: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:98
   s-65334a3db743d5009e830cbf42741eafda7f37de272e2380da86ae75b0216f53: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:223
   s-33296e1af7e112be631e9d22bd8200e93dc87db73bca8c69b1b6bdacae86923a: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7-15
+  s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f: sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
   s-70d324bf64a4894cd3cdaa3a70c05861cc8dc97e442068983a2e6895de511364: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65-111
   s-c3548807a79af09e62a2f520e8b2205b1281bfa51711dbf2f7983300861a4972: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53-59
   s-84a55600febe4c51be89f25b03ce76a0d0f4282de6629309f32f738528f7c22f: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-123
@@ -1334,7 +1335,7 @@ statements:
     note: 'New version 2026-12-24: "third-party mentions" removed from the wording. The share of ASRP authors is counted for
       the archive (press-mentions-archive-2021-2024.typology), not for this block.'
 - id: asrp-media.asrpart-what
-  revision: f3eba07de2a3f24e5d5ac2b21b007d5d9beda9f12db7bfb49be9e48a20950c88
+  revision: 5a979d574808f22bcfe58084cfcd3421148fdcd9776d82dfdae3535eeb3fa7c0
   order:
   - id
   - claim
@@ -1349,6 +1350,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - also
   assertion:
     claim: 'Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", an ASRP.media author, translation
       and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the
@@ -1356,16 +1359,16 @@ statements:
       Lucid Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.'
     status: stated
     external: caveat
-    say_en: ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69)
-      and then in an ASRP.media interview in December 2024.
-    say_ru: ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media
-      в декабре 2024 года.
+    say_en: An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian
+      Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69.
+    say_ru: В интервью ASRP.media (декабрь 2024 года) сказано, что ASRP.art впервые упомянут в статье журнала «Русская галерея
+      XXI» (№ 6, 2024). В интервью указаны с. 67–69, в архиве прессы — с. 66–69.
   qualifiers:
-    as_of: '2024-12-18'
-    checked: '2026-11-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.asrpart-what@2024-12-18
   measurement: {}
   evidence:
     source:
@@ -1373,6 +1376,13 @@ statements:
       relation: cited
       support: partial
       availability: available
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1384,6 +1394,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24: the first mention is attributed to the interview; pages of the press archive are given
+      beside it (asrp-art.printed-mention-2024).'
 - id: asrp-media.asrpart-three-paintings
   revision: c56f6f0b69eef88c4a8ef1c78dbab46fc9cdf2c577f31767fa7e40b5fc1966a2
   order:
@@ -2676,4 +2688,4 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-checksum: 34dd2703900e7cc83c01b24e222486c827f774e9ebdfa6c6b278190731654688
+checksum: f8b22e4a712e4f1d2c35e3934c0c5139944672798d7cf6506c9ff7857cbf61a5

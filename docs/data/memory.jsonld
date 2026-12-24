@@ -22107,8 +22107,8 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L7-L15",
-   "dateCreated": "2024-12-18",
-   "dateModified": "2026-11-21",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-media.asrpart-what",
    "sameAs": [],
    "isPartOf": {
@@ -22116,7 +22116,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -27642,7 +27642,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39",
-   "dateCreated": "2021-03-15",
+   "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/era-2020-school.system-channels-are-arcana",
    "sameAs": [],
@@ -33226,13 +33226,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.k-corpus-2026-12-12"
    },
    "identifier": "media-documents.k-corpus-2026-12-12",
-   "text": "Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.",
+   "text": "Not for outside use (status: stated): As of 12 December 2026: Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/manifest.yaml#L4",
-   "dateCreated": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/media-documents.k-corpus-2026-12-12",
    "sameAs": [],
    "isPartOf": {
@@ -33240,7 +33240,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -33280,13 +33280,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.k-evidence-2026-12-12"
    },
    "identifier": "media-documents.k-evidence-2026-12-12",
-   "text": "Not for outside use (status: stated): Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.",
+   "text": "Not for outside use (status: stated): As of 12 December 2026: Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/README.md#L1",
-   "dateCreated": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/media-documents.k-evidence-2026-12-12",
    "sameAs": [],
    "isPartOf": {
@@ -33294,7 +33294,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },

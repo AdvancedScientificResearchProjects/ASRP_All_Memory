@@ -5228,7 +5228,7 @@ type `F-F` · importance L · status `open` · `documented_disagreement`
 
 - **A** (RU): Память указывает страницы 67–69 для первой печатной статьи об ASRP.art.
   - snapshot (RU): Память на 2026-12-24.
-  - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
+  - facts: [`asrp-media.asrpart-what`](../docs/facts/asrp-media.md#asrp-media.asrpart-what)
 
 - **B** (RU): Архив прессы по странице издателя указывает страницы 66–69 того же номера; русская и английская карточки описывают одну статью.
   - snapshot (RU): Архив прессы, снимок 1b5ad71. Русская карточка опирается на веб-копию страницы издателя от 2025-03-12, английская — на просмотр страницы в браузере 2026-12-14.
