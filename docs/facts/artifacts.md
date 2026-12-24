@@ -28,7 +28,7 @@ The market lecture says "the necessary condition for the development of wizards 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85
 - **Say (EN):** The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.
 - **Говорить (RU):** В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
-- **Replaces:** `artifacts.assembly-point-fixed-by-artifacts@2026-11-21`
+- **Replaces:** `artifacts.assembly-point-fixed-by-artifacts@2020-10-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-artifacts.catalogue-card-2026-07-09"></a>

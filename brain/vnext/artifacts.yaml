@@ -752,7 +752,7 @@ statements:
       narrowing): caption quoted in full ("second level of the institute"); "seed crystals" removed because the lecture says
       only "formed the basis"; lecture date is the hub date. Review fixes (PR #89): EN and RU both say "school hub".'
 - id: artifacts.assembly-point-fixed-by-artifacts
-  revision: ca8addc0a437bd8cd4f14fe5425b696765628b22b3f0d5e1c65771875e799035
+  revision: 3361b487e931a32c0bac5cbad0fce58d1e30947735a777ba44c35775f7fb1b04
   order:
   - id
   - claim
@@ -781,7 +781,7 @@ statements:
     checked: '2026-12-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: artifacts.assembly-point-fixed-by-artifacts@2026-11-21
+    supersedes: artifacts.assembly-point-fixed-by-artifacts@2020-10-21
   measurement: {}
   evidence:
     source:
@@ -1265,4 +1265,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 4183ad52b3993a9dca4d7e1515afb581c83d6b1883cd7028e26510b7995a93b5
+checksum: 21874968f37208b3d125215d7d8d149bb99de5ec98dd888499312e198ea48628

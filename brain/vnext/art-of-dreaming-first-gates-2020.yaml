@@ -650,7 +650,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
-  revision: 5203063099a0ea10d440e3e0aff6ee6826a35b84e64e9c310c759fae30072016
+  revision: 0cff896f296c661faafa873c733d5c553616947f73b540bd6e4e5c022c9f736c
   order:
   - id
   - claim
@@ -665,6 +665,7 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   - origin
   assertion:
     claim: 'The lecture names psychoactive substances as a way of shifting the assembly point: endogenous DMT said to be produced
@@ -682,7 +683,7 @@ statements:
     checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-substances@2020-11-07
   measurement: {}
   evidence:
     source:
@@ -714,6 +715,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings state that these are the lecture''s
+      unreferenced claims and not medical advice.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
   revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
   order:
@@ -1522,4 +1525,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 1ffa262626223aaceb10dcd8ddb8b0f88a26654ae19dc3218f1c61cb5955523a
+checksum: dfd986fc491cf10b7acb70d3b68386cb7af939126924e827372e1315f20fead5

@@ -327,15 +327,16 @@ Not for outside use (status: open): NOT FOUND: no measurement; the same intervie
 
 ### `public-claims.induction-leading-method-2024`
 
-Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment: the paper on the method rests on self-reports, and its control group is the participants who dropped out.
+Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment. The paper on the method rests on self-reports, its control group is the participants who dropped out, and it reports no trial against another method.
 
 - **Status:** stated · **as of** 2024-12-18 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L123
-- **Say (EN):** Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment: the paper on the method rests on self-reports, and its control group is the participants who dropped out.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью: статья о методе опирается на самоотчёты, а контрольная группа в ней — выбывшие участники.
+- **Say (EN):** Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment. The paper on the method rests on self-reports, its control group is the participants who dropped out, and it reports no trial against another method.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью. Статья о методе опирается на самоотчёты, контрольная группа в ней — выбывшие участники, сравнительного испытания с другим методом в ней нет.
+- **Replaces:** `public-claims.induction-leading-method-2024@2024-12-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.induction-paper-doi"></a>

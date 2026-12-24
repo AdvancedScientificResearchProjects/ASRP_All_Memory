@@ -16,9 +16,9 @@ Banchenko's advice in the interview: night-sleep quality depends on daytime natu
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L17
-- **Say (EN):** The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, a general practitioner (a doctor) first for chronic problems); it is his own statement, not treatment or medical advice.
-- **Говорить (RU):** В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - к терапевту); это его собственное высказывание, не лечение и не медицинская рекомендация.
-- **Replaces:** `press-2022-12-21-mospravda-insomnia.daylight-advice@2026-12-21`
+- **Say (EN):** The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, seeing a general practitioner (a doctor) first for chronic problems); it is his own statement, not treatment or medical advice.
+- **Говорить (RU):** В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - сначала к терапевту, то есть к врачу); это его собственное высказывание, не лечение и не медицинская рекомендация.
+- **Replaces:** `press-2022-12-21-mospravda-insomnia.daylight-advice@2022-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin"></a>
