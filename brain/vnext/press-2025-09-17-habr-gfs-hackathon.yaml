@@ -11,7 +11,7 @@ sources:
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
 statements:
 - id: press-2025-09-17-habr-gfs-hackathon.what
-  revision: d2016a99821cefc3caa488536a5bcbdf340832ecba693a1cfc615e1f7efadbad
+  revision: a9352d077a0c4e8cae521e64fbc34421e9de617cce760edcb9edca3b04b59ad1
   order:
   - id
   - claim
@@ -31,6 +31,7 @@ statements:
   - format
   - language
   - paid
+  - note
   assertion:
     claim: 'Habr report (personal account of ASRP''s CTO, hubs AI / Cryptocurrency), 2025-09-17, Russian: the ASRP team presented
       the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025; claims no win or prize;
@@ -40,16 +41,16 @@ statements:
       article among the author''s ten Habr publications (the rest are engineering how-tos).'
     status: stated
     external: caveat
-    say_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation,
-      not a win).
-    say_ru: CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не
-      победа).
+    say_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the
+      article does not mention an award.
+    say_ru: CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025; о награде в статье
+      не сказано.
   qualifiers:
     as_of: '2025-09-17'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: press-2025-09-17-habr-gfs-hackathon.what@2025-09-17
     derived_from:
     - doc:column
     independent_sources: 0
@@ -74,4 +75,6 @@ statements:
     format: article
     language: ru
     paid: no label
-checksum: 8c10062c88f5127e5be1299d91a7589f89f73aa4cad95234d8b634d8088bce8b
+    note: 'New version 2026-12-24: "not a win" replaced; an article that is silent about an award does not show that there
+      was none.'
+checksum: 4d35266759e3431e6eb4bd6ed5b5377acff2e14f036e500963a2a47496d5f6e1

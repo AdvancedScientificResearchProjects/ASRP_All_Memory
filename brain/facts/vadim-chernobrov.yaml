@@ -6,8 +6,8 @@ facts:
   status: proven
   source: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Chernobrov's RU application 2003110067 was discontinued and never granted.
-  say_ru: Заявка Черноброва RU 2003110067 прекращена и не выдана.
-  supersedes: null
+  say_en: "According to the archive, proceedings on Chernobrov's RU application 2003110067 ended in 2005 without a grant."
+  say_ru: "По архиву, делопроизводство по заявке Черноброва RU 2003110067 прекращено в 2005 году, патент не выдан."
+  supersedes: vadim-chernobrov.ru-patent-2003110067@2026-11-20

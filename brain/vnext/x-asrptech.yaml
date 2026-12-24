@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-4980f36223fb4b8da9d50e6caf3e6399edace2c0c42f4584e304f5f0b37c8b67: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184
+  s-0caaaa47773e27021cfb1614a611c5d35f603e55d2c4e774e94fb0c222793bac: https://x.com/ASRPtech
 statements:
 - id: x-asrptech.announcements
-  revision: 7c7e408d21f3ad2ef455f6eca970017de2b70e438a2c670464d1e24bca8fa4f4
+  revision: ceeb7cea768d4c11fc5dcf5c896b118cd0299e4bc1e87612f5f3d7af2d6ac193
   order:
   - id
   - claim
@@ -27,16 +28,16 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: X (Twitter) @ASRPtech is active; announcements.
+    claim: The channel inventory lists X (Twitter) @ASRPtech as active, for announcements; the inventory gives no post dates.
     status: stated
-    external: ok
-    say_en: ASRP posts announcements on X.
-    say_ru: ASRP публикует анонсы в X.
+    external: caveat
+    say_en: ASRP has an X account meant for announcements; whether it is active is not established.
+    say_ru: У ASRP есть аккаунт в X для анонсов; активен ли он, не установлено.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: x-asrptech.announcements@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -56,4 +57,54 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
     note: self-description
-checksum: 7cb391b7514831c2261f07274d353164cd6b2ad34a4fd293733fa2f0f0f7161f
+- id: x-asrptech.current-status
+  revision: e5dfa3a7b3135e36decc317288f99d1f25849ee305489d9d00298d7faf55cef4
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+      dates.'
+    status: open
+    external: caveat
+    say_en: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+      dates.'
+    say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни
+      записей, ни дат.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-4980f36223fb4b8da9d50e6caf3e6399edace2c0c42f4584e304f5f0b37c8b67
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0caaaa47773e27021cfb1614a611c5d35f603e55d2c4e774e94fb0c222793bac
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: bf3a3fd720c9ee95dc4e6aef9b07fd82835607bee1fe34f5a092781ecfb04790

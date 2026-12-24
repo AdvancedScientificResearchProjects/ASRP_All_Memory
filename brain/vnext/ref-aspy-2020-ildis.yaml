@@ -55,7 +55,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-aspy-2020-ildis.finding
-  revision: 15218f4f2c7b2f2809c5f20e864df524d2e0994907beaf6a4b71e6780b62f96b
+  revision: f95db3ddffe449419a927adc398e70684342496c4c0f51cc07c85470757287ea
   order:
   - id
   - claim
@@ -79,16 +79,16 @@ statements:
       group.'
     status: proven
     external: caveat
-    say_en: In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid
-      dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group.
-    say_ru: В исследовании с 355 добровольцами практика MILD после будильника через пять часов сна давала осознанный сон примерно
-      в одну ночь из шести (Aspy, 2020); данные основаны на самоотчётах, контрольной группы не было.
+    say_en: In a study of 355 volunteers (Aspy, 2020), the four MILD groups using a five-hour alarm reported lucid dreams
+      on 16.5% of nights in the practice week. Data were self-reported, with no untreated control.
+    say_ru: В работе с 355 добровольцами (Aspy, 2020) в четырёх группах MILD при будильнике через пять часов осознанные сны
+      отмечали в 16,5% ночей недели практики. Данные — самоотчёты, группы без вмешательства не было.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-aspy-2020-ildis.finding@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -162,4 +162,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: a9d7aecb3ebdf7a3af32d9a579f1dec77e1e230198bc5fbb0ebffd85c5ea6bc5
+checksum: 2a2a1e6e0dcfa68bfc9ba9e9399f879e3f7863b9ea4377fce5a208e4fa94490c

@@ -15,7 +15,7 @@ The text credits the author of the articles (photo and hashtags) as 'Lord Banche
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L70
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Photos in the series are credited to Denis Y. Banchenko.
 - **Говорить (RU):** Фотографии в серии подписаны Денисом Юрьевичем Банченко.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): Some English Wikipedia links in the series
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L13
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -44,7 +44,7 @@ Not for outside use (status: stated): Some English Wikipedia links in the series
 The metadata marks the material as free public material from the source export, with copyright belonging to the original authors or right holders.
 
 - **Status:** documented · **source support:** supports · **as of** 2025-05-12 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L48
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The series is public material; copyright stays with its author.
 - **Говорить (RU):** Серия — публичный материал; авторские права остаются у автора.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -60,7 +60,7 @@ Not for outside use (status: stated): Moscovium got its name in November 2016; i
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -76,7 +76,7 @@ Not for outside use (status: stated): Part ten gives the author's view on silico
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L5
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Part ten gives the author's view on silicon-based life and Mars.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В десятой части автор излагает свой взгляд на кремниевую жизнь и Марс.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -89,7 +89,7 @@ Not for outside use (status: stated): Part ten gives the author's view on silico
 Part ten II is mostly encyclopedic background on the Cosmopoisk association (founded 1980), the CAUS disclosure group (1977) and a 1979 newspaper report on CIA UFO files, with a personal note about the author's childhood reading.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L1
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Part ten II collects background on UFO research groups and disclosure lawsuits.
 - **Говорить (RU):** Часть десятая II собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -105,7 +105,7 @@ Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpa
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L3
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Part two gives the history of earlier attempts to signal other worlds.
 - **Говорить (RU):** Вторая часть излагает историю более ранних попыток послать сигнал другим мирам.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -121,7 +121,7 @@ Part four presents UK Ministry of Defence UFO files released through 2010 and a 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L33
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Part four cites government UFO/UAP records from the UK and the US.
 - **Говорить (RU):** Четвёртая часть приводит государственные документы об НЛО/НЯВ из Великобритании и США.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -134,7 +134,7 @@ Part four presents UK Ministry of Defence UFO files released through 2010 and a 
 Parts six and seven describe the history of the Area 51 test site and the account of Bob Lazar.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Parts six and seven cover Area 51 and the Bob Lazar story.
 - **Говорить (RU):** Шестая и седьмая части посвящены Зоне 51 и истории Боба Лазара.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -147,7 +147,7 @@ Parts six and seven describe the history of the Area 51 test site and the accoun
 Overview of the arc: parts 1-3 the Arecibo message and an alleged reply; part 4 official UK/US government UFO/UAP records; part 5 the author's childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc claims; part 9 the 'genetic bracelet' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk, CAUS and a Soviet popular-science publisher.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L55
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.
 - **Говорить (RU):** Серия идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям о других цивилизациях.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -160,7 +160,7 @@ Overview of the arc: parts 1-3 the Arecibo message and an alleged reply; part 4 
 The series consists of 11 documents (parts one to ten plus a separate 'part ten, part II'), published 2021-06-07 to 2021-06-30 according to the metadata.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L8
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The article series 'How I found my way home' was published in June 2021 in 11 installments.
 - **Говорить (RU):** Серия статей «Как я нашёл дорогу домой» вышла в июне 2021 года в 11 частях.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -173,7 +173,7 @@ The series consists of 11 documents (parts one to ten plus a separate 'part ten,
 No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated.
 
 - **Status:** open · **source support:** not checked · **as of** 2021-06-09 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L1-L97
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The text does not say what 'home' refers to in the title.
 - **Говорить (RU):** В тексте не объясняется, что именно значит «дорога домой» в названии.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -186,7 +186,7 @@ No passage explaining what 'my way home' means was found in parts 1-11 of the se
 Part ten ends with the words 'To be continued...'; no later part exists in the document set.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-21 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L65
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The series was left open-ended after part ten.
 - **Говорить (RU):** Серия осталась незавершённой после десятой части.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

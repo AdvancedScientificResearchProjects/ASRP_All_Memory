@@ -1,6 +1,33 @@
 entity: gms
 visibility: public
 facts:
+- id: gms.concept-flow-only-entry-runs
+  claim: The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter
+    of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is
+    stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere
+    says that all five GMS components are live or in active development, which was not re-checked.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:172
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:200
+  as_of: '2026-06-30'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter
+    of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is
+    stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere
+    says that all five GMS components are live or in active development, which was not re-checked.
+  say_ru: Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года)
+    и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие
+    шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов
+    GMS работают или активно разрабатываются; это не перепроверяли.
+  supersedes: null
+  origin: agent:2026-12-24
 - id: gms.definition
   claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
     economy (inputs: dreams plus biosensors from arcanum12th).'
@@ -13,6 +40,23 @@ facts:
   say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
   say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   supersedes: null
+- id: gms.current-status
+  claim: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
+    Development.
+  status: proven
+  source: sources/research-hub/docs/studies/gms.md:34
+  also:
+  - sources/research-hub/docs/studies/gms.md:26
+  - https://asrp.tech/en/researches
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
+    Development.
+  say_ru: Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит
+    метку Development.
+  supersedes: null
+  origin: agent:2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: gms.k-3-whitepaper-mechanism
   claim: The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale

@@ -2,11 +2,7 @@ entity: art-of-dreaming-first-gates-2020
 visibility: public
 facts:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  claim: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes
-    on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered
-    by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly
-    point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00
-    XAU) and are not a memory fact.
+  claim: "The course \"The Art of Dreaming - The First Gates\" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle \"What are dreams\", second lecture of the second cycle \"Cocoon\" and \"Assembly point\", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact."
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
   also:
@@ -15,12 +11,12 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:237
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:3
   as_of: '2020-11-14'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
-  say_ru: Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
-  supersedes: null
+  say_en: "Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles."
+  say_ru: "Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре."
+  supersedes: art-of-dreaming-first-gates-2020.course-shape@2020-11-14
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.fragments-on-hub
   claim: 'Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly
@@ -51,14 +47,12 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7
   as_of: '2020-11-14'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether
-    any trace of that can be measured.
-  say_ru: В 2020 году основатель школы учил, что спящие умы, возможно, образуют единую сеть; исследования снов ASRP проверяют,
-    можно ли измерить хоть какой-то её след.
-  supersedes: null
+  say_en: "In a 2020 lecture the author claims that sleepers in REM sleep join one network; the lecture offers no measurement of it in humans."
+  say_ru: "В лекции 2020 года автор утверждает, что люди в фазе REM объединяются в единую сеть; измерений такой сети у людей в лекции нет."
+  supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim@2020-11-14
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
   claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967, published 1978 and 1984 in "Electromagnetic
@@ -161,14 +155,12 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:235
   as_of: '2020-11-07'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The 2020 lecture already says dream memory is lost unless memory is trained - the reason a dream journal has to
-    be written at once.
-  say_ru: Уже лекция 2020 года говорит, что память о сне теряется, если память не тренирована, - поэтому дневник снов пишут
-    сразу.
-  supersedes: null
+  say_en: "A 2020 lecture says that after a strong \"assembly point\" shift even memories of the previous world may be gone if memory is not trained enough."
+  say_ru: "По лекции 2020 года, после сильного сдвига «точки сборки» от прежнего мира может не остаться даже воспоминаний, если память недостаточно тренирована."
+  supersedes: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity@2020-11-07
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
   claim: 'The lecture names psychoactive substances as a way of shifting the assembly point: endogenous DMT said to be produced
@@ -305,9 +297,7 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
-  claim: 'The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at
-    night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion
-    at puberty and decline with age. These parts are ordinary physiology retold without references.'
+  claim: "The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at night from tryptophan via serotonin, \"a short light pulse is sufficient\" to interrupt melatonin production, peak secretion at puberty and decline with age. These parts are ordinary physiology retold with links mostly to encyclopedia pages."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:375
@@ -317,12 +307,12 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:381
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:389
   as_of: '2020-09-28'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom dark.
-  say_ru: Лекция учит, что свет ночью прерывает выработку мелатонина - простая физиология, стоящая за требованием тёмной спальни.
-  supersedes: null
+  say_en: "A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production."
+  say_ru: "Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина."
+  supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
   claim: 'The lecture contains health claims that must not be repeated: fluoride in toothpaste and water "calcifies" the pineal
@@ -382,14 +372,12 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
   - sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
   as_of: '2020-09-25'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The course taught four states - waking, sleep, lucid dream and a fourth "magical" state; its adrenochrome biochemistry
-    is unsupported and not used.
-  say_ru: Курс учил о четырёх состояниях - бодрствование, сон, осознанный сон и четвёртое «магическое»; его биохимия адренохрома
-    не подтверждена и не используется.
-  supersedes: null
+  say_en: "The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a \"magical\" one. Its adrenochrome biochemistry is unsupported; do not repeat it."
+  say_ru: "Лекция 2020 года об адренохроме называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять."
+  supersedes: art-of-dreaming-first-gates-2020.adrenochrome-lecture@2020-09-25
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage
   claim: The adrenochrome lecture contains a passage alleging that a ruling elite obtains adrenochrome from the blood of terrorised

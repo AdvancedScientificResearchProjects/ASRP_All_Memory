@@ -61,12 +61,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: QTDSA specifications are design targets with no hardware or measurements.
-  say_ru: Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
+  say_en: "QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase has started."
+  say_ru: "В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты."
   ledger: S-QTD-2
-  supersedes: null
+  supersedes: qtdsa.s-qtd-2@2026-11-19
   verified_by: provenance-auditor
 - id: qtdsa.s-qtd-3
   claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
@@ -74,12 +74,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:1
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: '''Quantum-Grade'' in the QTDSA name is not defined in the document.'
-  say_ru: В тексте не определён
+  say_en: "The QTDSA document does not define Quantum-Grade."
+  say_ru: "В документе QTDSA не определён термин Quantum-Grade."
   ledger: S-QTD-3
-  supersedes: null
+  supersedes: qtdsa.s-qtd-3@2026-11-19
   verified_by: provenance-auditor
 - id: qtdsa.s-qtd-4
   claim: 'Not done: status ''concept and design stage''; planned structure (hardware/firmware/software/docs) not created;
@@ -108,13 +108,12 @@ facts:
   status: open
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: 'Минимум каналов: ТЗ — 8, Фаза 1 — 4–8, issue-шаблон — не менее 8 (какой — ворота Фазы 1?); разрешение «≤10–50 пс»
-    против «≤50 пс»; атомные часы Фазы 4 против эталонов GPSDO/рубидий/OCXO'
+  say_en: "QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat."
+  say_ru: "В QTDSA расходятся минимум каналов (8 в ТЗ, 4–8 в Фазе 1), разрешение (≤10–50 пс и ≤50 пс) и эталоны времени Фазы 4. Не устранено; эти данные приводить только с оговоркой."
   ledger: QTD-1
-  supersedes: null
+  supersedes: qtdsa.oq-qtd-1@2026-11-19
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275
@@ -125,13 +124,12 @@ facts:
   status: open
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:314
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Уровень безопасности для публичного репо (четыре уровня заданы, ни одному не присвоен); кто и когда заполняет состав
-    команды («TBD»); контакт для инвестиций («pending», без URL)
+  say_en: "In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment contact is 'pending'. Unresolved; cite these data only with this caveat."
+  say_ru: "В QTDSA не присвоен уровень безопасности публичного репозитория, состав команды помечен «TBD», контакт для инвестиций — «pending». Не устранено; эти данные приводить только с оговоркой."
   ledger: QTD-2
-  supersedes: null
+  supersedes: qtdsa.oq-qtd-2@2026-11-19
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:324
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:29
@@ -142,13 +140,12 @@ facts:
   status: open
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:396
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-  say_ru: Планируемые файлы (`metadata.yaml`, три `docs/`) не созданы, дата создания не указана; «Last Updated» июль 2026.
-    OPEN/FIGURES-страниц в репо нет (есть только EVIDENCE)
+  say_en: "The planned QTDSA files (`metadata.yaml` and three in `docs/`) are not created and no date is given; the repository has no OPEN or FIGURES pages. Unresolved; cite these data only with this caveat."
+  say_ru: "Планируемые файлы QTDSA (`metadata.yaml` и три в `docs/`) не созданы, срок не указан; страниц OPEN и FIGURES в репозитории нет. Не устранено; эти данные приводить только с оговоркой."
   ledger: QTD-3
-  supersedes: null
+  supersedes: qtdsa.oq-qtd-3@2026-11-19
   verified_by: provenance-auditor
 - id: qtdsa.definition
   claim: 'QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator
@@ -249,13 +246,13 @@ facts:
   - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:50
   - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:62
   as_of: '2026-11-20'
-  checked: '2026-12-13'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: The QTDSA specification publishes its own seven inconsistencies instead of hiding them.
-  say_ru: Спецификация QTDSA сама публикует свои семь несоответствий.
+  say_en: "The QTDSA guide lists seven repository inconsistencies and says they remain unresolved in the source."
+  say_ru: "Руководство QTDSA перечисляет семь расхождений в репозитории и сообщает, что в источнике они не устранены."
   note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
     (study-qtdsa S5, F4). Concept stage only, no hardware.'
-  supersedes: null
+  supersedes: qtdsa.seven-inconsistencies-self-listed@2026-11-20
   origin: agent:2026-12-13
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: qtdsa.k-thesis
@@ -488,3 +485,16 @@ facts:
     code: tools/reproductions/qtdsa/reproduce.py
     result: results.tsv:20
     metric: resolution_observed
+- id: qtdsa.current-status
+  claim: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
+  status: proven
+  source: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/README.md:75
+  also:
+  - sources/research-hub/docs/studies/qtdsa.md:34
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
+  say_ru: 'Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.'
+  supersedes: null
+  origin: agent:2026-12-24

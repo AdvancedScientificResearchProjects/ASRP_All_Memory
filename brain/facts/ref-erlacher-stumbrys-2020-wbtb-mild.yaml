@@ -23,15 +23,12 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/32670163/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour
-    of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher
-    & Stumbrys, 2020).
-  say_ru: В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении,
-    около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).
-  supersedes: null
+  say_en: "In a sleep-laboratory study (Erlacher & Stumbrys, 2020), after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified."
+  say_ru: "В лабораторном исследовании сна (Erlacher & Stumbrys, 2020) после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил."
+  supersedes: ref-erlacher-stumbrys-2020-wbtb-mild.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading
   claim: The sample was mainly students. The three MILD groups (11, 15 and 14 participants) spent one laboratory night each;

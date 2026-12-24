@@ -55,8 +55,9 @@ The ASRP Patents Hub documents no grant for any of its 7 listed filings; they ar
 
 PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 2026-05-12 under PCT Art. 14(3), per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-05-12 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-05-12 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/pct-kz2026-000010.md#L34
-- **Say (EN):** The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.
-- **Говорить (RU):** Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года.
+- **Say (EN):** The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026.
+- **Говорить (RU):** По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration.
+- **Replaces:** `kazpatent.pct-deemed-withdrawn-2026-05-12@2026-05-12`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

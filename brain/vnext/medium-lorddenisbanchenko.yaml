@@ -52,4 +52,48 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: ff38e8a2d583350e90ee6a46c26ef79c5588068d2aa8f659fe890079cc6b0ee4
+- id: medium-lorddenisbanchenko.current-status
+  revision: 840cbe762f6b81619b9911be617f263e991d8370263131c0380d49fb51d52e09
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The newest post in the account feed at the check was dated 2023-05-28.
+    status: stated
+    external: caveat
+    say_en: The newest post in the account feed at the check was dated 2023-05-28.
+    say_ru: Самая новая запись в ленте аккаунта при проверке датирована 2023-05-28.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-b9f4da39055c465e28f135da93b908ae374847d1a3ef2688c59ca2138ffae892
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: medium.com
+      archive: unknown
+checksum: fdedfc2d6ed24fc61fe4922372f9711cb2e91ae6d0ea42a32ebfc0623c956be7

@@ -247,12 +247,12 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
   - sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md:7
   as_of: '2023-06-30'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself.
-  say_ru: Интерес основателя к сновидениям начался с книги Кастанеды «Искусство сновидения», как он сам рассказывает.
-  supersedes: null
+  say_en: "The founder recalls that one night of reading Castaneda's \"The Art of Dreaming\" brought a new understanding and started group experiments."
+  say_ru: "Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание и положила начало групповым опытам."
+  supersedes: school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts
   claim: 'Three texts are service or payment pages: "Liberate yourself" (2021-01-22, a paid service for removing attachment

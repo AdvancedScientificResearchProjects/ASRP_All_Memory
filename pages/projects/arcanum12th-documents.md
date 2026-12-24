@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Arcanum12th school documents - the school's texts as a knowledge corner**
 
-> Neuron `arcanum12th-documents` · kind `work` · 36 public facts (1 documented, 35 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `arcanum12th-documents` · kind `work` · 37 public facts (2 documented, 35 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#arcanum12th-school-documents--arcanum12th-documents)
 

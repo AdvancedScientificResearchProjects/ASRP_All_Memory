@@ -10,9 +10,9 @@ facts:
   basis: ASRP document (website)
   source: https://asrp.tech/en/events
   as_of: '2026-07-09'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: ASRP team members are listed as participants of a UAP session in Berlin on 21 May 2026.
-  say_ru: Члены команды ASRP указаны участниками сессии по UAP в Берлине 21 мая 2026 года.
-  supersedes: null
+  say_en: "ASRP's events page lists four team members for the Berlin UAP session on 21 May 2026. Their actual role is undocumented."
+  say_ru: "Страница событий ASRP перечисляет четырёх членов команды для сессии UAP в Берлине 21 мая 2026 года. Их фактическая роль не документирована."
+  supersedes: uap-proof-of-concept-berlin-2026.site-listing@2026-07-09
   origin: agent:2026-11-21

@@ -13,30 +13,30 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `facebook-asrp-tech` | Facebook /asrp.tech/ | 1 | unknown |
-| `instagram-asrp-media` | Instagram @asrp.media | 1 | unknown |
-| `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 1 | unknown |
-| `medium-cto-blog` | Medium (CTO engineering blog) | 0 | active |
-| `medium-planned` | Medium (planned per-project) | 0 | unknown |
-| `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 1 | dormant |
-| `pinterest-boards-planned` | Pinterest boards (planned) | 1 | unknown |
-| `researchgate-lab` | ResearchGate Lab | 1 | unknown |
-| `telegram-asrpmedia` | Telegram @asrpmedia | 0 | active |
-| `telegram-asrptech` | Telegram @ASRPtech | 0 | unknown |
-| `telegram-electronics-md` | Telegram @electronics_MD | 0 | unknown |
-| `tiktok-arcanum12th` | TikTok @arcanum12th | 0 | unknown |
-| `tiktok-asrp-art` | TikTok @asrp.art | 0 | unknown |
-| `tiktok-asrp-media` | TikTok @asrp.media | 0 | unknown |
-| `tiktok-asrp-science` | TikTok @asrp.science | 0 | unknown |
-| `tiktok-asrp-tech` | TikTok @asrp.tech | 2 | unknown |
-| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 1 | active |
-| `vk-planned` | VK (planned) | 0 | unknown |
-| `x-asrptech` | X (Twitter) @ASRPtech | 1 | unknown |
-| `youtube-arcanum12th` | YouTube @Arcanum12th | 0 | unknown |
-| `youtube-asrpart` | YouTube @ASRPart | 0 | unknown |
-| `youtube-asrpfashion` | YouTube @ASRPfashion | 0 | unknown |
-| `youtube-asrpmedia` | YouTube @ASRPmedia | 0 | unknown |
-| `youtube-asrptech` | YouTube @ASRPtech | 1 | unknown |
+| `facebook-asrp-tech` | Facebook /asrp.tech/ | 2 | unknown |
+| `instagram-asrp-media` | Instagram @asrp.media | 2 | unknown |
+| `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 2 | unknown |
+| `medium-cto-blog` | Medium (CTO engineering blog) | 1 | unknown |
+| `medium-planned` | Medium (planned per-project) | 1 | planned |
+| `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 2 | dormant |
+| `pinterest-boards-planned` | Pinterest boards (planned) | 2 | planned |
+| `researchgate-lab` | ResearchGate Lab | 2 | unknown |
+| `telegram-asrpmedia` | Telegram @asrpmedia | 1 | dormant |
+| `telegram-asrptech` | Telegram @ASRPtech | 1 | dormant |
+| `telegram-electronics-md` | Telegram @electronics_MD | 1 | active |
+| `tiktok-arcanum12th` | TikTok @arcanum12th | 1 | planned |
+| `tiktok-asrp-art` | TikTok @asrp.art | 1 | dormant |
+| `tiktok-asrp-media` | TikTok @asrp.media | 1 | dormant |
+| `tiktok-asrp-science` | TikTok @asrp.science | 1 | dormant |
+| `tiktok-asrp-tech` | TikTok @asrp.tech | 3 | active |
+| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | unknown |
+| `vk-planned` | VK (planned) | 1 | planned |
+| `x-asrptech` | X (Twitter) @ASRPtech | 2 | unknown |
+| `youtube-arcanum12th` | YouTube @Arcanum12th | 1 | planned |
+| `youtube-asrpart` | YouTube @ASRPart | 1 | planned |
+| `youtube-asrpfashion` | YouTube @ASRPfashion | 1 | planned |
+| `youtube-asrpmedia` | YouTube @ASRPmedia | 1 | dormant |
+| `youtube-asrptech` | YouTube @ASRPtech | 2 | active |
 
 ## company (1)
 
@@ -71,7 +71,7 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `era-2017-founding` | Era 2017-2019: founding and first copyrights | 1 | unknown |
-| `era-2020-school` | Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns | 9 | closed |
+| `era-2020-school` | Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns | 10 | closed |
 | `era-2023-dream-publications` | Era 2023: dream research and first publications | 2 | unknown |
 | `era-2024-kz` | Era 2024: Kazakhstan entity, media licence | 0 | unknown |
 | `era-2025-patents` | Era 2025: patent filings, accreditations, LLC reinstatement | 0 | unknown |
@@ -90,7 +90,7 @@
 | `nswc-ihd-outreach` | NSWC IHD — LinkedIn engagement | 0 | unknown |
 | `stanford-nolan` | Stanford / Nolan Lab — admin handoff (Feb 2026) | 1 | unknown |
 | `taraz-sighting-1998` | Taraz sighting, April 1998 (author account) | 5 | closed |
-| `theta-hackathon-berlin` | Theta Network Hackathon — Berlin | 2 | unknown |
+| `theta-hackathon-berlin` | Theta Network Hackathon — Berlin | 3 | unknown |
 | `traktor-camp-6` | Traktor CAMP 6 (5–7 June 2026, Moldova) | 0 | unknown |
 | `uap-proof-of-concept-berlin-2026` | UAP Proof of Concept session (21 May 2026, Berlin) | 1 | unknown |
 
@@ -195,46 +195,46 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `taro-app` | TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot) | 0 | active |
+| `taro-app` | TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot) | 1 | unknown |
 
 ## project (27)
 
 | id | name | facts | status |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education | 16 | unknown |
-| `arcanum12th-bot` | Arcanum12th_BOT | 2 | unknown |
-| `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 8 | active |
-| `research-hub` | ASRP research hub (studies + reports) | 20 | active |
-| `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 1 | unknown |
-| `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 0 | unknown |
-| `asrp-exchange` | ASRP.exchange / ASRP Market | 0 | unknown |
-| `asrp-fashion` | ASRP.fashion | 0 | unknown |
-| `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 44 | unknown |
-| `asrp-science` | [ASRP.science](../pages/projects/asrp-science-journal.md) | 14 | unknown |
-| `asrp-tech` | asrp.tech | 8 | unknown |
-| `asrp-shop` | ASRPshop | 0 | unknown |
-| `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 10 | unknown |
-| `body-food-system` | Body Food System | 2 | unknown |
-| `daat-crystal` | DAAT Crystal | 1 | unknown |
-| `gfs` | GFS — Global Forecasting System | 7 | unknown |
-| `gms` | [Global Mental System (GMS)](../pages/projects/gms.md) | 2 | unknown |
-| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study](../pages/projects/hyperbolic-fish-caviar.md) | 2 | unknown |
-| `hyperbolic-plants` | [Hyperbolic Field Plants Study](../pages/projects/hyperbolic-plants.md) | 2 | unknown |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../pages/projects/hyperbolic-agricultural.md) | 38 | unknown |
-| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study](../pages/projects/hyperbolic-blood-plasma.md) | 41 | unknown |
-| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study](../pages/projects/hyperbolic-daat-crystal.md) | 2 | planned |
-| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](../pages/projects/hyperbolic-saccharomyces.md) | 48 | unknown |
-| `inspira-x` | [Inspira-X](../pages/projects/inspira-x.md) | 3 | unknown |
-| `kapusta-money` | Kapusta.money | 1 | unknown |
-| `qtdsa` | [QTDSA — Quantum-Grade Time Deviation Sensor Array](../pages/projects/qtdsa.md) | 25 | unknown |
-| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study](../pages/projects/uap-reverse-engineering.md) | 34 | unknown |
+| `arcanum12th-education` | Arcanum12th.education | 18 | active |
+| `arcanum12th-bot` | Arcanum12th_BOT | 3 | active |
+| `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 9 | active |
+| `research-hub` | ASRP research hub (studies + reports) | 24 | active |
+| `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 3 | active |
+| `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 1 | planned |
+| `asrp-exchange` | ASRP.exchange / ASRP Market | 1 | planned |
+| `asrp-fashion` | ASRP.fashion | 1 | planned |
+| `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 47 | dormant |
+| `asrp-science` | [ASRP.science](../pages/projects/asrp-science-journal.md) | 15 | active |
+| `asrp-tech` | asrp.tech | 10 | active |
+| `asrp-shop` | ASRPshop | 1 | planned |
+| `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 11 | planned |
+| `body-food-system` | Body Food System | 3 | planned |
+| `daat-crystal` | DAAT Crystal | 2 | unknown |
+| `gfs` | GFS — Global Forecasting System | 8 | planned |
+| `gms` | [Global Mental System (GMS)](../pages/projects/gms.md) | 4 | planned |
+| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study](../pages/projects/hyperbolic-fish-caviar.md) | 3 | planned |
+| `hyperbolic-plants` | [Hyperbolic Field Plants Study](../pages/projects/hyperbolic-plants.md) | 3 | planned |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../pages/projects/hyperbolic-agricultural.md) | 39 | planned |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study](../pages/projects/hyperbolic-blood-plasma.md) | 42 | active |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study](../pages/projects/hyperbolic-daat-crystal.md) | 3 | unknown |
+| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](../pages/projects/hyperbolic-saccharomyces.md) | 49 | active |
+| `inspira-x` | [Inspira-X](../pages/projects/inspira-x.md) | 4 | planned |
+| `kapusta-money` | Kapusta.money | 2 | planned |
+| `qtdsa` | [QTDSA — Quantum-Grade Time Deviation Sensor Array](../pages/projects/qtdsa.md) | 26 | planned |
+| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study](../pages/projects/uap-reverse-engineering.md) | 35 | active |
 
 ## study (2)
 
 | id | name | facts | status |
 |---|---|---|---|
-| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../pages/projects/global-forecasting-system.md) | 1 | unknown |
-| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 0 | unknown |
+| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../pages/projects/global-forecasting-system.md) | 2 | planned |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 1 | planned |
 
 ## work (107)
 
@@ -247,14 +247,14 @@
 | `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,… | 9 | active |
 | `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | unknown |
 | `ai-agents` | AI agents: from theory to living systems (course repo ai-agents-course, draft) | 2 | active |
-| `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 36 | active |
+| `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 37 | active |
 | `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 18 | active |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
-| `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 49 | active |
-| `engineering-portfolio` | ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`) | 4 | active |
+| `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 54 | active |
+| `engineering-portfolio` | ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`) | 9 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |
 | `asrp-media-dubna-interview-2025` | ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09) | 6 | active |
-| `asrp-media-you-have-match-interview-2024` | ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06) | 7 | active |
+| `asrp-media-you-have-match-interview-2024` | ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06) | 8 | active |
 | `media-documents` | [ASRP.media documents (articles and interviews; knowledge corner)](../pages/projects/media-documents.md) | 33 | active |
 | `pavlov-hyperbolic-fields-interview-2025` | ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12) | 0 | active |
 | `asrp-media-interview-2023-karkotis` | ASRP.media interview with anthropologist Alexis Karkotis, "Anthropology of Dreams" (Ngöbe, Panama; 2023-03-27) | 6 | active |
@@ -267,9 +267,9 @@
 | `asrp-media-interview-2023-gorelik` | ASRP.media interview with Prof. Samuil Gorelik, "Cybernetics, space and microflora" (2023-05-25) | 6 | active |
 | `asrp-media-interview-2023-dorokhov` | ASRP.media interview with Prof. Vladimir Dorokhov, "A chance shared dream led to a unique study of lucid dreaming" (2023-04-18) | 6 | active |
 | `asrp-media-2023-lucid-wave` | ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) | 14 | active |
-| `science-documents` | [ASRP.science documents (journal articles; knowledge corner `science-documents`)](../pages/projects/science-documents.md) | 11 | active |
+| `science-documents` | [ASRP.science documents (journal articles; knowledge corner `science-documents`)](../pages/projects/science-documents.md) | 13 | active |
 | `asrpart-interview-2024-12` | ASRPART interview, 2024-12-18 (earliest located "mental object") | 0 | active |
-| `astanahub-asrp-blog-posts` | Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research") | 1 | unknown |
+| `astanahub-asrp-blog-posts` | Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research") | 2 | unknown |
 | `ref-babcock-2024-superradiance` | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024 | 3 | active |
 | `pub-banchenko-business-model` | Banchenko Business Model (NFT-funding) | 3 | unknown |
 | `sixth-channel-tarot-spread-article-2020` | Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23) | 10 | active |
@@ -322,7 +322,7 @@
 | `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 1 | active |
 | `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
 | `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
-| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 30 | active |
+| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 41 | active |
 | `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | active |
 | `press-mentions-archive-2021-2024` | Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item) | 22 | active |
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |

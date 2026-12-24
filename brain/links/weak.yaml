@@ -85,7 +85,7 @@
   why: osf.io/Jgt3h is called the yeast preregistration in ecosystem-map but the plants/fish-caviar one in v1 memory; the
     yeast repo cites osf.io/vxkum.
   evidence:
-  - sources/ecosystem-map/README.ru.md:461
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.ru.md#L461
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:20
   found_by: fill:G2
   found_at: 2026-11-20
@@ -340,7 +340,7 @@
     to nothing else. Same error class, different lines.'
   evidence:
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
-  - sources/ecosystem-map/README.ru.md:461
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.ru.md#L461
   - sources/science-documents/guide/STUDIES.md:19
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -2516,8 +2516,8 @@
     c-guests-decline-the-questions-premises, c-assembly-point-central, c-assembly-point-gradual-vs-sudden, c-mechanisms-deferred-to-own-articles.
     No claim names the other corpus.'
   evidence:
-  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:326
-  - sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:324
+  - sources/knowledge/media-documents/knowledge/claims.yaml:1446
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: arcanum12th-documents
@@ -2589,17 +2589,6 @@
   found_by: script:import_corners
   found_at: '2026-12-09'
 # --- content-corner links: media-documents (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
-- from: media-documents
-  to: research-hub
-  kind: semantic
-  weight: 0.3
-  confidence: low
-  why: A passing hub claim of the corpus lists a research claim as the same statement (c-gfs-gms-dataflow-asserted); whether
-    the study backs the corpus or the corpus retells the study is not settled by the registry.
-  evidence:
-  - sources/knowledge/media-documents/knowledge/claims.yaml:1011
-  found_by: script:import_corners
-  found_at: '2026-12-09'
 # --- end of generated block ---
 # --- content-corner links: press (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - from: asrp-press

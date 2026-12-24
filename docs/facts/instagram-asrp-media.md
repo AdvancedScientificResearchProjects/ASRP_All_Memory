@@ -9,13 +9,28 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `instagram-asrp-media.crosspost`
 
-Instagram @asrp.media is active (login-gated preview); cross-post.
+The channel inventory lists Instagram @asrp.media as active (login-gated preview), for cross-posting; the inventory gives no post dates.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L185
-- **Say (EN):** ASRP cross-posts on Instagram.
-- **Говорить (RU):** ASRP кросс-постит в Instagram.
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** ASRP has an Instagram account meant for cross-posting; whether it is active is not established.
+- **Говорить (RU):** У ASRP есть аккаунт в Instagram для кросс-постинга; активен ли он, не установлено.
+- **Replaces:** `instagram-asrp-media.crosspost@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
+<a id="f-instagram-asrp-media.current-status"></a>
+<a id="instagram-asrp-media.current-status"></a>
+
+### `instagram-asrp-media.current-status`
+
+Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
+
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **State of the source** https://www.instagram.com/asrp.media/: not checked automatically
+- **Say (EN):** Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
+- **Говорить (RU):** Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

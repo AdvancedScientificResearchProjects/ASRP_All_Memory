@@ -11,7 +11,7 @@ sources:
   s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
 statements:
 - id: uap-proof-of-concept-berlin-2026.site-listing
-  revision: 5b1bb8924295ae1b91d6fc036ca35b6ac5a787b20e771364e1af203bbc3253c3
+  revision: 14bd0f17608971cdb9fdf1e90c0c984137c206999fd53d9ab5f92602ea29668c
   order:
   - id
   - claim
@@ -32,14 +32,15 @@ statements:
       members as participants. What ASRP did there (talk, attendance) is not documented.'
     status: stated
     external: caveat
-    say_en: ASRP team members are listed as participants of a UAP session in Berlin on 21 May 2026.
-    say_ru: Члены команды ASRP указаны участниками сессии по UAP в Берлине 21 мая 2026 года.
+    say_en: ASRP's events page lists four team members for the Berlin UAP session on 21 May 2026. Their actual role is undocumented.
+    say_ru: Страница событий ASRP перечисляет четырёх членов команды для сессии UAP в Берлине 21 мая 2026 года. Их фактическая
+      роль не документирована.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-proof-of-concept-berlin-2026.site-listing@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -58,4 +59,4 @@ statements:
       publisher: unknown
       archive: unknown
     basis: ASRP document (website)
-checksum: c21cc0aa7950d131a9e5daef50bdc0ae007807ce648999eaa8fcce142e9525bc
+checksum: d3c924d1ce28251869505c94952ddb7df50add0b50c48cb80cbc796505b01cd6

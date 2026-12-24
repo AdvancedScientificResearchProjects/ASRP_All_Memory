@@ -66,15 +66,12 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
   as_of: '2024-06-10'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The interview cites an essay by sleep scientists (MIT, Harvard, McGill) on dream-incubation advertising and says
-    an American company reported that 5 of 18 test subjects dreamed of the advertised product; no source for that test is
-    given.
-  say_ru: 'В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская
-    компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан.'
-  supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2026-11-21
+  say_en: "The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test."
+  say_ru: "В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан."
+  supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:39 -> article.en.md:43 New version 2026-12-21 (round 4 narrowing):
     "2021 open letter" removed (the interview says "essay" and gives no year); the brand test is the company''s report.'
@@ -83,16 +80,14 @@ facts:
     a group of seven people. Using AI ... we were able to identify common elements in the dreams of the entire group."'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
   as_of: '2024-06-10'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: 'Say only: in a seven-person self-published study, an AI text model found shared elements in dream reports after
-    shared daytime activities; no control group is described in the press text.'
-  say_ru: 'Говорить только так: в самоизданном исследовании с семью участниками ИИ-модель нашла общие элементы в описаниях
-    снов после общих дневных занятий; контрольная группа в тексте прессы не описана.'
-  supersedes: null
+  say_en: "In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the interviewee's statement; the press text describes no control group."
+  say_ru: "В интервью 2024 года Банченко заявил, что ИИ выявил общие элементы в снах группы из семи человек. Это слова собеседника; контрольная группа в тексте прессы не описана."
+  supersedes: press-2024-06-10-economy-of-dreams.seven-person-sync@2024-06-10
   origin: agent:2026-11-20
 - id: press-2024-06-10-economy-of-dreams.dual-use-and-personal
   claim: Banchenko says Blokhin's dream cube "could eventually grow into a dual-use technology, just like our research on

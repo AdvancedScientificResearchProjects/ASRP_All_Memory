@@ -1,0 +1,18 @@
+entity: vk-planned
+visibility: public
+facts:
+- id: vk-planned.current-status
+  claim: 'Planned: the channel inventory names VK as in scope and not yet represented.'
+  status: stated
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Planned: the channel inventory names VK as in scope and not yet represented.'
+  say_ru: 'В планах: перечень каналов называет VK среди намеченных и ещё не представленных площадок.'
+  supersedes: null
+  origin: agent:2026-12-24

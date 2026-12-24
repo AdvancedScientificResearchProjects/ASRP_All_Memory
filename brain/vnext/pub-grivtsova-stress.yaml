@@ -13,8 +13,10 @@ sources:
   s-fdc40297813f4bd63f145280271ddbc76ca5106ec07ba38913dc52b4861301f5: https://api.osf.io/v2/registrations/jgubd/
   s-9652255f6dce992f0232fb45861de93cda3d3420d9c3f04625d5c632a8e37c58: https://api.datacite.org/dois/10.17605/osf.io/jgubd
   s-30525eba133a22ed7c2807ca54a674a55312e2207bcd20de0ba77f9ffcc462b7: sources/research-hub/metadata.yaml:531
+  s-aed716eaf52aa65dc23eae72a377310a9173134ee6a81f2ca1e64b4cc9b45c37: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+  s-4828408a8a7b22b92dc122763a18c95585ee24e9cd5a371ace96c593958aeae2: https://api.osf.io/v2/preprints/trbq5/
+  s-b9e2143c74bcf04c5f91d1eb0b3162fc1dddfc51cd03a09683b89a7ad1cba8ca: https://doi.org/10.31219/osf.io/trbq5_v1
   s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676: https://doi.org/10.31219/osf.io/trbq5
-  s-ef108051ac4eeab49ac637c3b69f5b0a6dd5844753a98aeb1b374cc9453f70b5: https://api.datacite.org/dois/10.31219/osf.io/trbq5
   s-65d7c7163c6d9f443de6f225de84b7e247cc9e6a0dfacf45e734d096a1379616: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
   s-13460e808c9fba7349b51bf0adc23893361192c47ee181d3a99d4d3482d85419: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
   s-4739a3e6f0909c9fe79f3db4bfb91cfb126cfd51ecdd036312b64e0a0412dd60: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12
@@ -103,7 +105,7 @@ statements:
       follows the five-author byline on PDF page 1. The suggested citation lists only the first author. The Research Hub summary
       at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
 - id: pub-grivtsova-stress.osf-trbq5-dead
-  revision: 4624bbb47b3db0f49c5e93360617aa69a4972950f7dcf08e26e1887e8254cb32
+  revision: c82d2c0ec29a63e5a1e1983d4c319d5bd28a3e9e0a7ffef085af6428e4d84bab
   order:
   - id
   - claim
@@ -118,38 +120,43 @@ statements:
   - note
   - also
   assertion:
-    claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite
-      on 2026-12-21).'
+    claim: The DOI of the OSF preprint of the Grivtsova paper is 10.31219/osf.io/trbq5, without a version number.
     status: refuted
     external: 'no'
-    say_en: On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite).
-      Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that
-      the DOI was wrong at all times.
-    say_ru: '2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно:
-      в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был
-      ошибочным во все даты.'
+    say_en: The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted
+      2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers
+      HTTP 404); its earlier state is not known.
+    say_ru: Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref,
+      размещён 2024-07-27). На 2026-12-24 не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5 (doi.org отвечает
+      HTTP 404); её прежнее состояние неизвестно.
   qualifiers:
-    as_of: '2026-12-21'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
-    supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-20
+    supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-21
   measurement: {}
   evidence:
     source:
-      source_id: s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676
+      source_id: s-aed716eaf52aa65dc23eae72a377310a9173134ee6a81f2ca1e64b4cc9b45c37
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-ef108051ac4eeab49ac637c3b69f5b0a6dd5844753a98aeb1b374cc9453f70b5
+    - source_id: s-4828408a8a7b22b92dc122763a18c95585ee24e9cd5a371ace96c593958aeae2
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-fdc40297813f4bd63f145280271ddbc76ca5106ec07ba38913dc52b4861301f5
+    - source_id: s-b9e2143c74bcf04c5f91d1eb0b3162fc1dddfc51cd03a09683b89a7ad1cba8ca
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676
       relation: cited
       support: unknown
       availability: unknown
@@ -159,9 +166,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'no primary source found. New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check
-      date 2026-07-14; doi.org and DataCite return HTTP 404 for 10.31219/osf.io/trbq5 on 2026-12-21; JGUBD is a separate live
-      registration (OSF API).'
+    note: 'New version 2026-12-24: narrowed from "the DOI does not resolve" to the form without a version. The word "dead"
+      in the ID is historical: neither the preprint nor its page is dead. 10.17605/OSF.IO/JGUBD is a separate OSF registration.'
 - id: pub-grivtsova-stress.published-2024
   revision: 7b26d6f0955c18da1741b0fd1188b33157856dcb1e3e49253bdb1fc812d26b13
   order:
@@ -374,7 +380,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-grivtsova-stress.venue-status-2026-11-20
-  revision: c3ea1e66d2d70cf31e1186402c135d49f14e15012401b78cf5cdf19eecf5d19b
+  revision: 4024ba374da024607edf5021900f104cc66dada13aa1f17a4a47099a65ccabac
   order:
   - id
   - claim
@@ -396,16 +402,16 @@ statements:
       charged was not found.'
     status: proven
     external: caveat
-    say_en: Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal
-      not indexed in PubMed or DOAJ.
-    say_ru: Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа,
-      не индексируемом в PubMed и DOAJ.
+    say_en: Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews'. On 20 November 2026 the
+      journal was not found in DOAJ or the NLM Catalog.
+    say_ru: Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026
+      журнал не найден в DOAJ и NLM Catalog.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -445,4 +451,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 1d4c52090f277ba85b6be808a8aab8c1748dc17b8feb5bb2c4fcd5d742729d28
+checksum: 072c60e48262f51c8f717ba0a9ecad835c34a4d92d42d464622b14d03f342e3c

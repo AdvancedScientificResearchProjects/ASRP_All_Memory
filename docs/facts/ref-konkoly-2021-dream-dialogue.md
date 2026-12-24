@@ -27,11 +27,12 @@ Listed in the course reading list per the dreams dossier (dreams-A-science.md:10
 
 The abstract reports two-way communication during polysomnographically verified REM sleep in 36 individuals across the laboratories: lucid dreamers perceived questions and answered with electrophysiological signals. Per-trial success rates are in the full text, which was not opened in this check.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
-- **Say (EN):** Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye signals (Konkoly et al., 2021, 36 participants).
-- **Говорить (RU):** Четыре лаборатории показали, что человек в подтверждённом осознанном сне может услышать вопрос и ответить условными сигналами глаз (Konkoly и др., 2021, 36 участников).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked.
+- **Говорить (RU):** По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
+- **Replaces:** `ref-konkoly-2021-dream-dialogue.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-konkoly-2021-dream-dialogue.record"></a>
 <a id="ref-konkoly-2021-dream-dialogue.record"></a>

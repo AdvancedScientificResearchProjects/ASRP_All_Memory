@@ -10,13 +10,6 @@ statements:
     text_en: The OSF registration 10.17605/OSF.IO/JGUBD for the Grivtsova stress diagnostics paper is live.
   - id: pub-grivtsova-stress.doi#t3
     text_en: The Grivtsova stress diagnostics paper has ResearchGate identifier 394039715.
-- statement: pub-grivtsova-stress.osf-trbq5-dead
-  revision: 4624bbb47b3db0f49c5e93360617aa69a4972950f7dcf08e26e1887e8254cb32
-  theses:
-  - id: pub-grivtsova-stress.osf-trbq5-dead#t1
-    text_en: OSF DOI 10.31219/osf.io/trbq5 for the Grivtsova paper did not resolve on doi.org on 2026-12-21, returning HTTP 404.
-  - id: pub-grivtsova-stress.osf-trbq5-dead#t2
-    text_en: OSF DOI 10.31219/osf.io/trbq5 for the Grivtsova paper returned HTTP 404 on DataCite on 2026-12-21.
 - statement: pub-grivtsova-stress.no-group-statistics
   revision: ef81780c1e64b55669be1f808e161068aab36022450cc8ca815bbe7d294e35d0
   theses:

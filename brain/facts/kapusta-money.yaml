@@ -13,3 +13,25 @@ facts:
   say_en: Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
   say_ru: Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
   supersedes: null
+- id: kapusta-money.current-status
+  claim: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is
+    recorded as existing is an internal activity counter.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/README.md:326
+  also:
+  - https://asrp.tech/en/projects/kapusta.money
+  - closed ASRP materials
+  - sources/ecosystem-map/docs/VALUATION.md:363
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what
+    is recorded as existing is an internal activity counter.
+  say_ru: Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только
+    внутренний счётчик активности.
+  supersedes: null
+  origin: agent:2026-12-24

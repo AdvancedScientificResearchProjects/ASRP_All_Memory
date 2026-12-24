@@ -19,6 +19,7 @@ sources:
   s-8a80703e58185031f6abf9b7297ecbece43d9f420f00e6e072580e5abfb53b84: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
   s-bde4f0666abfad5028ed15d717746abc741e79f3a1fab17d004e2e8aa14fc3a9: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:1
   s-5e972b8796dd5ea58b2c0def9c27ebbdce7ea61d7ede567293a428b95a608ca1: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
+  s-1da3c9c3291ce0ae02ccee1c4b3cd8a6433d6e2386780901c1e3b355ea54a2c7: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
   s-a03e528ab31fe8c363860449ff2ff6f2c06ae41481ba26b92da697a1d572f16d: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
   s-d95f810afa5fef6f0c84765f46b0fea596226869750dd8e8d19dce82c10a5351: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
   s-fd380c8f05684107303fab2fcea591af1f682521bc6d3b6eb8b31c52b10b9edf: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
@@ -168,7 +169,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
-  revision: f4f62637be9d5cbaa9b1545a29fedb355b5160066a1058e39555c2704ff711b5
+  revision: 48769833b48f670ee568fb3478c50167c936123f6cf21f5d05096a250d9fcf40
   order:
   - id
   - claim
@@ -188,14 +189,14 @@ statements:
       academic journal named ASRP.science".
     status: proven
     external: caveat
-    say_en: ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science.
-    say_ru: ASRP делала инструменты для превращения поданных статей в структурированные данные для журнала ASRP.science.
+    say_en: A school article says Docling was explored while automating manuscript submissions for ASRP.science.
+    say_ru: По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -218,7 +219,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
-  revision: a60b37a8e5872ae24b7c140370c746e16c818280e36ae7c71a7421c134ebe2a9
+  revision: 1194c98b5665f1d607ec74ea8d5af79a5e7341d785a0fcf7eb50a9cca8467c70
   order:
   - id
   - claim
@@ -235,17 +236,20 @@ statements:
   - origin
   assertion:
     claim: '"My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects
-      and testing LLM agents in EdTech, and invites readers to the author''s course on building agents.'
+      and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents
+      already support students on the Arcanum12th platform, and invites readers to the author''s course on building agents.'
     status: proven
     external: caveat
-    say_en: ASRP tested LLM agents inside its own school platform.
-    say_ru: ASRP испытывала LLM-агентов на собственной школьной платформе.
+    say_en: ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents
+      already support students on the Arcanum12th platform.
+    say_ru: ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на
+      платформе Arcanum12th агенты уже помогают ученикам.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -256,6 +260,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-1da3c9c3291ce0ae02ccee1c4b3cd8a6433d6e2386780901c1e3b355ea54a2c7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-a03e528ab31fe8c363860449ff2ff6f2c06ae41481ba26b92da697a1d572f16d
       relation: cited
       support: unknown
@@ -310,7 +320,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
-  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  revision: 03b2b6bf7e36bb45f143df4a1a5e8b80e34b1fd23eb4392710a06f18999222ed
   order:
   - id
   - claim
@@ -333,16 +343,16 @@ statements:
       interfaces based on autologous neural organoids as a future direction. It reports no ASRP experiment.'
     status: stated
     external: caveat
-    say_en: A review on the school site argues that future brain interfaces should be grown from a person's own cells rather
-      than implanted as metal.
-    say_ru: Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека,
-      а не вживлять металл.
+    say_en: A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a
+      person's own cells. It reports no ASRP experiment.
+    say_ru: Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных
+      клеток человека. Экспериментов ASRP в нём нет.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -634,4 +644,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: School line re-read at 52d1e4f; blog table read in the deep study (verify/src-13.yaml, pass).
-checksum: 6a26d3a8f22ade93478794364aaa105c90357bbfb48f0735e6eb6f5a99bef073
+checksum: 1bf144845daf677a3aeeb182ebf58d97c7292e661d3ec95d394d7738df127fe6

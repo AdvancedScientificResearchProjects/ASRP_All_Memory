@@ -65,7 +65,7 @@ statements:
   - id: public-claims.media-medical-title#t2
     text_en: 'Public claim (asrp.media landing page, crawl 2026-07-09 and again live 2026-11-21): The landing page hero reads "Medical Scientific Articles on Brain Research".'
 - statement: public-claims.media-13-languages-100-articles
-  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
+  revision: 8eef2735d6eb8a5ec09b88341398283f5127d336044e5ef2b03aafa11807cc88
   theses:
   - id: public-claims.media-13-languages-100-articles#t1
     text_en: The school landing page's cross-promotion block says ASRP.media has "13 languages".

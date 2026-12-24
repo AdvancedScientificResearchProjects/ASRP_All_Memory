@@ -8,11 +8,12 @@ metadata:
   entity: asrp-uk-entity
   visibility: public
 sources:
-  s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f: sources/ecosystem-map/graph/MONEY_FLOW.md:23
+  s-a80b5490957ea2de51839257387eb47c3cc63d93cc13d42007e53e712cb18a4b: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23
   s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed: https://find-and-update.company-information.service.gov.uk/company/11022831
+  s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f: sources/ecosystem-map/graph/MONEY_FLOW.md:23
 statements:
 - id: asrp-uk-entity.mf15-uk
-  revision: 6acb915f5825f39e6ec4725944079b285d914a24f113f99c512b4e7d14b25a56
+  revision: 5f6c34d4aba3ed63cffc6a3e12399245be88c37bc33edbb59b5cbcb1b28a70f7
   order:
   - id
   - claim
@@ -29,28 +30,35 @@ statements:
   - ledger
   - supersedes
   assertion:
-    claim: MONEY_FLOW:23 says the UK entity is 'undergoing reinstatement'; the canon says the UK entity was DISSOLVED in 2019
-      and the reinstatement claim was refuted on 2026-07-14.
+    claim: MONEY_FLOW:23, at the map's commit d22a2c86, says the UK entity is 'undergoing reinstatement'; the canon says the
+      UK entity was DISSOLVED in 2019 and the reinstatement claim was refuted on 2026-07-14.
     status: refuted
     external: 'no'
-    say_en: The UK entity was dissolved in 2019; it is not being reinstated.
-    say_ru: Британская компания ликвидирована в 2019 году; восстановление не идёт.
+    say_en: The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on
+      14 July 2026.
+    say_ru: По канону британская компания ликвидирована в 2019 году. Заявление о её восстановлении опровергнуто 14.07.2026.
   qualifiers:
-    as_of: 2026-07-14
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-uk-entity.mf15-uk@2026-07-14
   measurement: {}
   evidence:
     source:
-      source_id: s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f
+      source_id: s-a80b5490957ea2de51839257387eb47c3cc63d93cc13d42007e53e712cb18a4b
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f
       relation: cited
       support: unknown
       availability: unknown
@@ -61,6 +69,8 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-    note: 'Line fixed 15->23. Companies House, company 11022831: dissolved on 26 March 2019 (read 2026-12-24).'
+    note: 'Line fixed 15->23. Companies House, company 11022831: dissolved on 26 March 2019 (read 2026-12-24). New version
+      2026-12-24: the page now says "dissolved in 2019; not being reinstated"; the old wording is cited at the commit where
+      it stands.'
     ledger: MF-stale
-checksum: cf57abe069e91792d239bbca316c7517fe7fc7f6151dbbe2201ed2be9ab27309
+checksum: 4527c60cf167ca26a4eec70dbb3678a0284d217a39a9d482cbeda7b2d5bf24e6

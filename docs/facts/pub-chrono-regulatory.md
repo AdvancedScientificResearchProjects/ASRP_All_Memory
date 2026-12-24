@@ -38,13 +38,14 @@ Article 003 says in its section 10 that no ethics-committee approval and no docu
 
 ### `pub-chrono-regulatory.caveat-p-0.027-multiplicity`
 
-The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call the result exploratory; self-assessment: 'preliminary cross-system signal, not proof'.
+Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%), says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published: the one-sided binomial test at 33.3% that the article names gives 0.024.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The plasma result is exploratory and not corrected for multiple comparisons.
-- **Говорить (RU):** Результат по плазме — предварительный, без поправки на множественные сравнения.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** The plasma result is exploratory and does not survive correction for multiple comparisons. The article prints p = 0.027; the one-sided binomial test it names gives 0.024 for 11 of 19 when recalculated.
+- **Говорить (RU):** Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения. В статье напечатано p = 0,027; названный в ней односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024.
+- **Replaces:** `pub-chrono-regulatory.caveat-p-0.027-multiplicity@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-chrono-regulatory.caveat-plants-rct-empty"></a>
 <a id="pub-chrono-regulatory.caveat-plants-rct-empty"></a>
@@ -66,11 +67,12 @@ The planned plant RCT was not run — all 13 cells are empty.
 
 Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The yeast effect appears in two of three cycles; the first cycle reverses it.
-- **Говорить (RU):** Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** The yeast CH17 figure of +83% applies to two of three cycles. Cycle 1 reverses the order.
+- **Говорить (RU):** Для дрожжей показатель CH17 +83% относится к двум из трёх циклов. В первом порядок обратный.
+- **Replaces:** `pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
 <a id="pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
@@ -79,14 +81,15 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (combined report on three experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003; on the website since 2026-07-19, Crossref deposit date 2026-07-18.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
-- **Говорить (RU):** Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
+- **Говорить (RU):** Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано.
+- **Replaces:** `pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-chrono-regulatory.nine-limitations"></a>
 <a id="pub-chrono-regulatory.nine-limitations"></a>

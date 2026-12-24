@@ -122,3 +122,18 @@ facts:
   origin: agent:2026-11-20
   note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
     for asrp.fashion (platform family docs and the map only)
+- id: portfolio.current-status
+  claim: The project page of the site is online and opened at the check; each project in the list has its own state.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: asrp.tech
+    archive: unknown
+  source: https://asrp.tech/en/projects
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The project page of the site is online and opened at the check; each project in the list has its own state.
+  say_ru: Страница проектов на сайте работает и при проверке открылась; у каждого проекта в списке своё состояние.
+  supersedes: null
+  origin: agent:2026-12-24

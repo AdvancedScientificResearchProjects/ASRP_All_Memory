@@ -45,7 +45,7 @@ Kapustin is co-founder and CTO of ASRP per the team table and the Florida regist
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TEAM.md#L26
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Mykhailo Kapustin is co-founder and CTO of ASRP.
 - **Говорить (RU):** Михаил Капустин - сооснователь и CTO ASRP.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

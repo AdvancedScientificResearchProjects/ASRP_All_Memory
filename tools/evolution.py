@@ -110,6 +110,21 @@ def validate_subject(e, prior):
                 "only a rating or an outcome can be corrected")
 
 
+def cancelled(events):
+    """Ids that a correction or a retraction takes out. One that is itself cancelled takes out nothing: its target counts again."""
+    out = set()
+    for e in reversed(events):                  # a target always stands before the event that names it
+        if e["event"] in {"corrected", "retracted"} and e["id"] not in out:
+            out.add(e["target"])
+    return out
+
+
+def unique(pairs):
+    """object_pairs_hook: a repeated key would hide its first value from every check."""
+    require(len({k for k, _ in pairs}) == len(pairs), "repeated key")
+    return dict(pairs)
+
+
 def validate(events):
     seen = {}
     revisions = {}
@@ -142,6 +157,7 @@ def validate(events):
             require(e["valid_from"] <= e["until"], "validity interval")
         prior = by_claim.setdefault(e["claim"], [])
         validate_subject(e, prior)
+        gone = cancelled(prior) if "target" in e else set()
         prior.append(e)
         if "target" in e:
             require(isinstance(e["target"], str), "target")
@@ -155,7 +171,8 @@ def validate(events):
         if e["event"] == "preregistered":
             require(e.get("registered_before_data") is True, "prospective registration evidence missing")
         if e["event"] in {"retracted", "corrected"}:
-            require(not any(a.get("target") == e["target"] for a in seen.values()), "inactive target")
+            require(e["target"] not in gone and not any(a.get("target") == e["target"] and a["id"] not in gone for a in seen.values()),
+                    "inactive target")
         key, rev = e["claim"], e["revision"]
         if e["event"] == "revised":
             require(revisions.get(key) == old["revision"] and (key, rev) not in starts,
@@ -171,7 +188,7 @@ def validate(events):
 def journal(path, base=b""):
     raw = Path(path).read_bytes()
     require(raw.startswith(base) and raw.endswith(b"\n"), "journal must be append-only")
-    events = [json.loads(line) for line in raw.splitlines()]
+    events = [json.loads(line, object_pairs_hook=unique) for line in raw.splitlines()]
     validate(events)
     return events
 
@@ -182,12 +199,12 @@ def lost_periods(events):
     for e in events:
         by_claim.setdefault(e["claim"], []).append(e)
     for claim, group in by_claim.items():
-        cancelled = {e["target"] for e in group if e["event"] in {"corrected", "retracted"}}
+        gone = cancelled(group)
         periods = []  # one set of period fields per revision, in order
         for e in group:
             if e["event"] == "revised" or not periods:
                 periods.append(set())
-            if e["id"] not in cancelled:
+            if e["id"] not in gone:
                 periods[-1] |= {"valid_from", "until", "historical"} & set(e)
         # Compare with the last revision that had a period: a second rewording must not hide the loss.
         lost = next((p for p in reversed(periods[:-1]) if p), set()) - periods[-1]
@@ -214,7 +231,7 @@ def replay(events, at, disclosure="unknown", about=None):
         if e["event"] == "revised":
             version = e["revision"]
     rows = [e for e in history if e["revision"] == version]
-    removed = {e["target"] for e in rows if e["event"] in {"corrected", "retracted"}}
+    removed = cancelled(rows)
     active = [e for e in rows if e["id"] not in removed]
     # A later review of one locator invalidates its previous editorial decision.
     latest_edges = {}
@@ -311,7 +328,7 @@ def period(rows, at, about, disclosure):
     """Valid time of one claim as known on `at`: what holds on `about`, its bounds, and since when that is on record."""
     state = replay(rows, at, disclosure, about)
     current = [e for e in rows if e["recorded"] <= at and e["revision"] == state.get("revision")]
-    removed = {e["target"] for e in current if e["event"] in {"corrected", "retracted"}}
+    removed = cancelled(current)
     active = sorted((e for e in current if e["id"] not in removed), key=lambda e: e["date"])
     out = {"life": state["life"]}
     for field in ("valid_from", "until", "historical"):
@@ -453,6 +470,7 @@ CHECKPOINTS = [
     (39761, "302cb4a3dd61df98c54e2159d110f10ca89c636c0a3ea8bdf9642f23d1dcd5a0"),
     (53817, "76cc9f718680756928eadff03d93a7356c17bee15a339ce8e2daba596b85e144"),
     (56439, "02cf7836fca2b8ddae9da7b9a5a45fff075fbe3671d2eb6b405981c319611714"),
+    (56918, "103b54c9a10c5bd9cbb2f4b13fe1da97f3ef6689b0128da05463e4d20254865c"),
 ]
 
 

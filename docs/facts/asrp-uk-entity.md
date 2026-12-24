@@ -9,10 +9,11 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `asrp-uk-entity.mf15-uk`
 
-Original claim refuted. Correction — The UK entity was dissolved in 2019; it is not being reinstated.
+Original claim refuted. Correction — The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on 14 July 2026.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-07-14 · checked 2026-12-24 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23
-- **Say (EN):** Original claim refuted. Correction — The UK entity was dissolved in 2019; it is not being reinstated.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британская компания ликвидирована в 2019 году; восстановление не идёт.
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** Original claim refuted. Correction — The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on 14 July 2026.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — По канону британская компания ликвидирована в 2019 году. Заявление о её восстановлении опровергнуто 14.07.2026.
+- **Replaces:** `asrp-uk-entity.mf15-uk@2026-07-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

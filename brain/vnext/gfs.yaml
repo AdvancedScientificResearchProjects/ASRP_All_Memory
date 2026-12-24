@@ -22,6 +22,9 @@ sources:
   s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-238adb9e98d8f9e4d70815553911066b07f883d50fcce69b021a70c45ab6503e: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   s-b21f37771850eeace2277991c6d6dd6b25607cf30407c3c6ae9e5db66dfd3b7f: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
+  s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c: sources/research-hub/docs/studies/global-forecasting-system.md:34
+  s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66: sources/research-hub/docs/studies/global-forecasting-system.md:26
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
 - id: gfs.mf59-title
   revision: 60ee49600cc7b603d61fd4a04164f433d7b9b0825f9f1839ce3ea00acb90453a
@@ -239,7 +242,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: gfs.publication-chain-cites
-  revision: 2aa689c7b62c29d9a16fcd4b7a24e0c956100ecd8b4aa0a0b259ab5a232cc5c9
+  revision: 1d1320ee59706b27174c13e486b0f9e23df93f285a6dd5b1843f05f74929a63a
   order:
   - id
   - claim
@@ -262,14 +265,16 @@ statements:
       calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
     status: proven
     external: ok
-    say_en: Each later ASRP paper in the forecasting line cites the earlier ones.
-    say_ru: Каждая следующая статья линии прогнозирования цитирует предыдущие.
+    say_en: The 2024 forecasting paper cites three earlier ASRP works (lucid-dream induction, dream synchronisation, Banchenko-Market);
+      the 2025 white paper cites the 2023 Banchenko-Market paper.
+    say_ru: Статья 2024 года о прогнозировании ссылается на три ранние работы ASRP (индукция осознанных снов, синхронизация
+      снов, Banchenko-Market), а whitepaper 2025 года — на статью Banchenko-Market 2023 года.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: gfs.publication-chain-cites@2026-11-20
     derived_from:
     - pub-forecasting-banchenko-technology.doi
     - pub-dream-synchronisation.doi
@@ -303,7 +308,7 @@ statements:
   extensions:
     note: page numbers are PDF pages; verified by text extraction 2026-11-20
 - id: gfs.paper-2024-dream-count-breakdown
-  revision: 355e15f4ddff08a07d44288ba2d4e6c36989c0debf68a83c9fb49fb752853006
+  revision: 1aeea436b73f255d1cb5a1efe93f4c26db545c422835ab8b98ec303f8370dbd9
   order:
   - id
   - claim
@@ -324,14 +329,16 @@ statements:
       22. The dream-activity observations it describes run over three years from late 2017.
     status: proven
     external: caveat
-    say_en: The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
-    say_ru: В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
+    say_en: The 2024 paper assigns 16 of 158 dreams to the supposed near future. Its three categories account for 136 dreams,
+      leaving 22 unclassified.
+    say_ru: По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему. Три категории охватывают 136
+      снов, ещё 22 не классифицированы.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: gfs.paper-2024-dream-count-breakdown@2024-07-04
   measurement: {}
   evidence:
     source:
@@ -422,4 +429,57 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 76868bafdb1475c52efdddfcce4198b862ebc9c33dc434b4630ef4d166794cc7
+- id: gfs.current-status
+  revision: 0ae9b9ecc6adace4193412bee8210c4d00861141b60029b8091145f18c984e82
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+    say_ru: Research Hub описывает GFS как предложенную концепцию, не развёрнутую; сайт ставит метку Active.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: da77e5001728f79b7c9fd9cbad6152cab86845550f2866ba7da225aefea4d12e

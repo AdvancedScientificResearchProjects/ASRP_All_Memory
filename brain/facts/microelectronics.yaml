@@ -31,11 +31,10 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:31
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the
-    school site.
-  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.
+  say_en: "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page; the 9 July 2026 card showed 1 lesson); details and purchase on the school site."
+  say_ru: "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены; в карточке 09.07.2026 был 1 урок); подробности и покупка — на сайте школы."
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: microelectronics.public-catalog-entry-2026-12-21@2026-12-21
   note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

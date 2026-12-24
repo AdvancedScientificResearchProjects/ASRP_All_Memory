@@ -26,14 +26,16 @@ statements:
   - id: pub-chrono-regulatory.caveat-affiliation-proprietary#t3
     text_en: Independent replication is excluded by the authors' own words.
 - statement: pub-chrono-regulatory.caveat-p-0.027-multiplicity
-  revision: c61e71e9a0c1d78d7f11f5ee3527a364184a3d7334d29ea1558bb2c970ab011f
+  revision: 0e5cc6d26605ad9c620422cbce961ed702046950c59f25c92eb958d790fcc262
   theses:
   - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t1
-    text_en: The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction.
+    text_en: 'Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%).'
   - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t2
-    text_en: The authors call the result exploratory.
+    text_en: 'Article 003 says that the plasma result does not survive a multiplicity correction.'
   - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t3
-    text_en: The self-assessment is 'preliminary cross-system signal, not proof'.
+    text_en: 'Article 003 calls the plasma result exploratory.'
+  - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t4
+    text_en: 'The one-sided binomial test at 33.3% that article 003 names gives 0.024 for 11 of 19.'
 - statement: pub-chrono-regulatory.caveat-yeast-ch17
   revision: df188114e610c410e25ae9d6899249d327bf380a9b6fc72b5569e952febd050a
   theses:

@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-0dc39367231f14741ab3f8dab7c8aa43f21b8a30454ec440242c441f21fa8633: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183
+  s-69de9e9c6edda895b1c7a911368a1611353fe856844872b36930f650a8292484: https://www.facebook.com/asrp.tech/
 statements:
 - id: facebook-asrp-tech.crosspost
   revision: 56f95b812f3538f44d5dd8417042281fd1a35a3d622ada879084cee5d2e2177f
@@ -56,4 +57,54 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
     note: Line fixed 137->138. Source shows page listed Active; "cross-post, no unique content" is not stated there.; self-description
-checksum: 573bb131509022908923bf593adf25518f5b86736f23c151ac933735338a04d5
+- id: facebook-asrp-tech.current-status
+  revision: 9e3b014a1fa3b69a8249d7a03f36ef1744bdb31947f87882a739df11f312c2dc
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Activity not established: the channel inventory lists it as active, but the page returned an error to the automated
+      check.'
+    status: open
+    external: caveat
+    say_en: 'Activity not established: the channel inventory lists it as active, but the page returned an error to the automated
+      check.'
+    say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке
+      ошибку.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-0dc39367231f14741ab3f8dab7c8aa43f21b8a30454ec440242c441f21fa8633
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-69de9e9c6edda895b1c7a911368a1611353fe856844872b36930f650a8292484
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 4489de8900aa7ee15a33ae44ecc3c7e7d3fcdaf08c2549d22c499bfcb1611d0f

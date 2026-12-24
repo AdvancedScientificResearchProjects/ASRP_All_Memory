@@ -25,14 +25,12 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/11088215/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast
-    to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers.
-  say_ru: Расчёт физика показал, что квантовые состояния в мозге распадаются примерно в десять миллиардов раз быстрее, чем
-    нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.
-  supersedes: null
+  say_en: "Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. Hagan, Hameroff and Tuszynski disputed them in a 2002 reply."
+  say_ru: "По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Хаган, Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года."
+  supersedes: ref-tegmark-2000-decoherence.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-tegmark-2000-decoherence.reading
   claim: 'A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901);

@@ -22,14 +22,12 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/27337287/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or
-    more (Saunders et al., 2016, a meta-analysis of 50 years of surveys).
-  say_ru: Около половины людей сообщают хотя бы об одном осознанном сне за жизнь, примерно четверть — об одном в месяц и чаще
-    (Saunders и др., 2016, метаанализ опросов за 50 лет).
-  supersedes: null
+  say_en: "A meta-analysis (Saunders et al., 2016) estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous."
+  say_ru: "По метаанализу Saunders и др. (2016), хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны."
+  supersedes: ref-saunders-2016-incidence.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-saunders-2016-incidence.reading
   claim: Many surveyed samples in the meta-analysis were students, so the estimate should be written as 'about half of those

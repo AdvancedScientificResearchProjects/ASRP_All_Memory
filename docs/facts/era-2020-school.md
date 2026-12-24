@@ -12,7 +12,7 @@ Around these facts: [definition](../../pages/definitions.md#era-2020-2022-school
 Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье 2020 года основатель школы пишет от своего имени, что его артефакт Даат содержит частоты двух нумерованных каналов (17 и 15).
 - **Replaces:** `era-2020-school.channels-17-15-daat-artifact@2026-11-20`
@@ -26,7 +26,7 @@ Not for outside use (status: documented): A 2020 article by the school's founder
 Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 
 - **Status:** documented · **source support:** supports · **as of** 2020-10-09 · checked 2026-12-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Курсы 2020 года - короткие курсы выходного дня; в статье цены указаны в тройских унциях золота с эквивалентом в фунтах стерлингов.
 - **Replaces:** `era-2020-school.course-format-and-price@2026-11-20`
@@ -37,12 +37,13 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 
 ### `era-2020-school.covid-article-published-2020-10-09`
 
-The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the media archive metadata.
+The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the archive metadata. It is not the earliest school text on the hub: "Why am I so complicated" is dated 2020-09-18.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
-- **Say (EN):** The earliest school-era article in the archive is dated October 2020.
-- **Говорить (RU):** Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года.
+- **Status:** documented · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-24 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school text on the hub is 18 September 2020.
+- **Говорить (RU):** Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста на хабе — 18 сентября 2020 года.
+- **Replaces:** `era-2020-school.covid-article-published-2020-10-09@2020-10-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.daat-artifact-auction-2020"></a>
@@ -56,10 +57,26 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The earliest use of the name DAAT found in the memory's sources is a 2020 school-era auction post; no document ties that artifact to the later crystal study.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Самое раннее найденное в источниках памяти употребление названия DAAT - аукцион 2020 года в материалах школы; документов о связи этого артефакта с более поздним кристаллом нет.
 - **Replaces:** `era-2020-school.daat-artifact-auction-2020@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+
+<a id="f-era-2020-school.extrasensory-course-february-2020"></a>
+<a id="era-2020-school.extrasensory-course-february-2020"></a>
+
+### `era-2020-school.extrasensory-course-february-2020`
+
+A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.
+
+- **Status:** stated · **source support:** not checked · **as of** 2020-02-09 · checked 2026-12-24 · external: caveat
+- **Author:** Denis Banchenko
+- **Publisher:** Arcanum12th school
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.
+- **Говорить (RU):** Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие школы, найденное пока в этой памяти.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.first-gates-course-2020"></a>
@@ -69,10 +86,11 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 
 The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-08-08 (announced as a past event in later articles).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-08-08 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139
-- **Say (EN):** Banchenko ran his first dreaming course in summer 2020.
-- **Говорить (RU):** Банченко провёл первый курс по сновидениям летом 2020 года.
+- **Status:** documented · **source support:** supports in part · **as of** 2020-08-08 · checked 2026-12-24 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** Later articles date The Art of Dreaming course to 27 June–8 August 2020.
+- **Говорить (RU):** По позднейшим статьям, курс «Искусство сновидения» проходил с 27 июня по 8 августа 2020 года.
+- **Replaces:** `era-2020-school.first-gates-course-2020@2020-08-08`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.first-published-on-medium-facebook"></a>
@@ -80,12 +98,13 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 
 ### `era-2020-school.first-published-on-medium-facebook`
 
-The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles (for example "first publication of this material was on Medium on 14 November 2020"); the hub publish dates of that layer share an identical time of day, a sign of bulk import, so day-level dates are only approximate.
+One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is also its hub publish date; other lessons of that layer only name Medium or the author's Facebook profile as a source to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is not informative.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
-- **Say (EN):** The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site.
-- **Говорить (RU):** Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы.
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Other lessons only name Medium or Facebook as a source.
+- **Говорить (RU):** Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Другие уроки только называют Medium или Facebook источником.
+- **Replaces:** `era-2020-school.first-published-on-medium-facebook@2020-11-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.press-mentions-2021-2024"></a>
@@ -93,12 +112,13 @@ The 2020 lessons state that they were first published on Medium or in the author
 
 ### `era-2020-school.press-mentions-2021-2024`
 
-The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml, line 5).
+The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party coverage, but eight of the 28 items that were read are written or co-written by ASRP people.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L5
-- **Say (EN):** Press mentions of ASRP and its founders span 2021 to mid-2024.
-- **Говорить (RU):** Упоминания в прессе охватывают период с 2021 до середины 2024 года.
+- **Status:** documented · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight of the 28 read were written or co-written by ASRP people.
+- **Говорить (RU):** В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь из 28 прочитанных написаны людьми ASRP или при их участии.
+- **Replaces:** `era-2020-school.press-mentions-2021-2024@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.system-channels-are-arcana"></a>
@@ -109,7 +129,7 @@ The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (
 Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -122,7 +142,7 @@ Not for outside use (status: documented): The numbered-channel idea is older tha
 The same four ideas run from the 2020 school texts to the 2025-2026 research texts: a made object meant to have a "registrable" effect on a person (2020 artifact definition; 2026 DAAT study); a crystal grown in a device (2020 "DAAT Ver. 2.0 grown in the magic machine"; 2026 "crystals grown under conditions that generate complex morphology"); numbered channels (2020 system channels as arcana; later channel numbering in field experiments); the body's centres (2020 chakras "like computer ports"; 2025 chakras as neuro-endocrine nodes). The tone changes from assertion in 2020 to hypothesis with stated limits in 2025-2026.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-11 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP's crystal study did not appear from nowhere: its ideas were taught as doctrine in 2020 and rewritten as testable hypotheses in 2025-2026.
 - **Говорить (RU):** Исследование кристаллов ASRP возникло не на пустом месте: его идеи преподавались как доктрина в 2020 году и были переписаны как проверяемые гипотезы в 2025-2026 годах.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

@@ -11,13 +11,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and says he later regretted not observing and sketching it calmly.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
-- **Say (EN):** He found only broken branches afterwards and says he would now sketch it calmly.
-- **Говорить (RU):** Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект.
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** After a childhood sighting the author found only broken branches and recalls later regretting not having calmly observed and sketched the object.
+- **Говорить (RU):** После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел и не зарисовал объект.
+- **Replaces:** `jambyl-childhood-encounter.aftermath@2021-06-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.classification-p1"></a>
@@ -31,7 +32,7 @@ Not for outside use (status: stated): He classifies the object as type P1 in a p
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): He classifies the object as type P1 in a published UFO shape chart.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он относит объект к типу P1 в опубликованной классификации форм НЛО.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -47,7 +48,7 @@ Not for outside use (status: stated): The article equates the childhood object w
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L3
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The article equates the childhood object with the craft Lazar describes.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья отождествляет детский объект с аппаратом, о котором говорит Лазар.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -63,7 +64,7 @@ The author says the roughly 15-minute event divided his life into before and aft
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L21
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** He says that evening split his life into before and after.
 - **Говорить (RU):** Он говорит, что тот вечер разделил его жизнь на до и после.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -79,7 +80,7 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -95,7 +96,7 @@ The author says that while writing he tried to find the most rational earthly or
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** He says he looked for an earthly explanation first.
 - **Говорить (RU):** Он говорит, что сначала искал земное объяснение.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -111,7 +112,7 @@ The author says the event happened on one summer evening in the city of Jambul (
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L9
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** He describes a childhood encounter in Jambul one summer evening.
 - **Говорить (RU):** Он описывает детскую встречу в Джамбуле одним летним вечером.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

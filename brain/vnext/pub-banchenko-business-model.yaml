@@ -97,7 +97,7 @@ statements:
       publisher: osf.io
       archive: unknown
 - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27
-  revision: a2a9c8ffd757e11062f1ec5caa5b9e0790f6d5ef1ef3cb65e677e97124ad7efa
+  revision: e4af5771fdba77d0e7f1f06b6ded93e8fdda72c318efdcf9fb1b76fe95a60436
   order:
   - id
   - claim
@@ -118,14 +118,16 @@ statements:
       of fundamental academic research based on NFTs''. A preprint server does not review submissions.'
     status: proven
     external: caveat
-    say_en: A 2024 preprint on OSF; it has not been through peer review.
-    say_ru: Препринт 2024 года на OSF; рецензирования не проходил.
+    say_en: Crossref lists "The Banchenko Business Model" as an OSF preprint dated 27 June 2024. The server itself does not
+      conduct peer review.
+    say_ru: В Crossref работа «The Banchenko Business Model» зарегистрирована как препринт OSF от 27.06.2024. Сам сервер рецензирования
+      не проводит.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-business-model.osf-preprint-registered-2024-06-27@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -147,4 +149,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 027657d30ce88614bf5a83d2be5d57614146a96c32e512194208a472ae644296
+checksum: f586feb7ec2729f079e9b9bcebd8536c8dbb8d9c4c1a2be0bdd3af5200eb0a1c

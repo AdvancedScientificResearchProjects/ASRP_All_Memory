@@ -15,7 +15,7 @@ The series dates Lazar's public appearance to an interview with journalist Georg
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Lazar went public in a 1989 Las Vegas TV interview.
 - **Говорить (RU):** Лазар выступил публично в 1989 году в телеинтервью в Лас-Вегасе.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): The author says element 115 supports Lazar
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор считает элемент 115 подтверждением Лазара; это его аргумент.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ The author says Lazar changed the view that Area 51 had nothing to do with extra
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L85
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The author calls Lazar the turning point in the topic.
 - **Говорить (RU):** Автор называет Лазара переломным моментом темы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L11
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шестая и седьмая части пересказывают заявления Лазара.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -75,8 +75,9 @@ Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 
 Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144
 - **Say (EN):** Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.
+- **Replaces:** `bob-lazar.stable-115-claim@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.media**
 
-> Neuron `asrp-media` · kind `project` · 44 public facts (8 documented, 35 stated, 1 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-media` · kind `project` · 47 public facts (8 documented, 38 stated, 1 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpmedia--asrp-media) · [chronology](../chronology.md) (3 dated events)
 
@@ -24,12 +24,12 @@ visibility: public
 Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
 
 ## How it came to be (chronology)
-- **2023: lucid dreams.** 20 of 29 mirrored articles are dated 2023, all on lucid dreaming [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
+- **2023: lucid dreams.** 20 of the 29 mirrored articles that carry a date are from 2023, mostly on sleep and lucid dreams [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
 - **2024-10 to 2025-12: deep-tech.** forecasting idea [f:asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06); ASRPART interview
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18); hyperbolic fields [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12); UAP interview
   [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); BlockJam [f:asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10); Dubna [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09).
-- Dates are metadata; 24 of 29 share a time pattern, so months are approximate [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern).
-- **Live site, 2026-11-21:** the counter shows 31 articles by 12 writers, English only in the selector, the newest item dated
+- Dates are metadata; 24 of 29 share a time pattern, so the time of day means nothing; the owner confirmed the dates [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern).
+- **Live site, 2026-11-21:** the counter shows 31 articles by 12 writers, the newest item dated
   2025-12-09, and the title still promises "medical" brain research [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 ## External media activity, 2021-2026 (the whole picture)
@@ -56,7 +56,7 @@ tproger articles of December 2024 [f:press-2024-12-05-tproger-hr-neurointerfaces
 and two Astana Hub posts that could not be opened [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
 
 **Languages.** Outside items are all in Russian-language outlets; ASRP.media is EN and RU in the archive
-[f:asrp-media.repo-migrated-documents-29-en-ru-only-v2], English only on the live selector [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
+[f:asrp-media.repo-migrated-documents-29-en-ru-only-v2], 14 language versions listed on the live site (checked 2026-12-24) [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 **Tone.** The founder's voice grows more assertive over time while the outside experts quoted stay cautious
 [f:asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21) [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
@@ -68,8 +68,8 @@ two ASRP.media interviews, the insomnia explainer runs twice [f:asrp-media.repet
 coverage; much coverage (lamps, melatonin, crypto, lunar programme, Atlantis, extraterrestrials) has no ASRP research behind
 it [f:asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21).
 
-**Public claims.** 58 claims from these items are registered with their support status; 13 are contradicted and none of
-the 16 medical claims is supported. See the public claims register ([`views/claims.md`](../../views/claims.md))
+**Public claims.** The claims from these items are registered with their support status; none of the
+medical claims is supported. See the public claims register ([`views/claims.md`](../../views/claims.md))
 [f:public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026) [f:public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023).
 
 ## Built on
@@ -87,7 +87,7 @@ the 16 medical claims is supported. See the public claims register ([`views/clai
 - **Documented:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
 - **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims); asrpart's stale patent status
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18).
-- **Open:** exact publication dates [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern); journal DOI citation from media [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
+- **Open:** exact publication times of day [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern); journal DOI citation from media [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
 
 ## How to say it outside
 "ASRP.media publishes interviews and articles on lucid dreaming, consciousness and deep-tech" [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).

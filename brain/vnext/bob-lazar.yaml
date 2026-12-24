@@ -17,6 +17,7 @@ sources:
   s-8225ca29448855bafc1566f952cc44f2965d9f39df35e005f70334ef9aab7057: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
   s-14066b6bc8354cd59b5f292e6e84092de45d73fbe94e5dbc4f8c4115a691e6ce: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
   s-9549debce0acd2dd49a8d5d5c16d04fb08aadb42eae75a26c99d18fce90d3549: ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:144
+  s-76305254d58d293ad8e887834aacc71cdf95148b893f8e252bf508e4dfa52f4c: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:14
   s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
 statements:
 - id: bob-lazar.series-account
@@ -234,7 +235,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: bob-lazar.stable-115-claim
-  revision: 52e24b77c4bf31576368ba4cf8735fabaeeac1a71069558a4546c08bd60fa581
+  revision: e2fecfa78355e9841b54d1062418119627f7a3cff0afbe13c31c27cdc304ac15
   order:
   - id
   - claim
@@ -252,17 +253,18 @@ statements:
   assertion:
     claim: Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel
       ("115 is strictly an extraterrestrial material"); the claim rests on his testimony alone. Every measured isotope of
-      element 115 decays in under about one second and no stable isotope has been observed.
+      element 115 decays in under about one second and no stable isotope has been observed. Long-lived superheavy nuclei around
+      Z = 114 were expected in print from 1966, so that expectation was not new in 1989 (uap-literature-base.non-trivial-prediction-sentence).
     status: refuted
     external: caveat
     say_en: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
     say_ru: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: bob-lazar.stable-115-claim@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -273,6 +275,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-76305254d58d293ad8e887834aacc71cdf95148b893f8e252bf508e4dfa52f4c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0
       relation: cited
       support: unknown
@@ -284,4 +292,4 @@ statements:
   disputes: []
   extensions:
     basis: testimony, contradicted by measurement (NUBASE2020 full text)
-checksum: 5cba9030c63fdbcb44effc77ad1f8baee25ec04c503c096209094643dfcae47e
+checksum: cb4540063dbd53555ad556961f433a8ecf2068426bb52f2c44470d329bd8ab48

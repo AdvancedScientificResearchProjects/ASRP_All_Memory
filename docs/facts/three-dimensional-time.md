@@ -40,10 +40,11 @@ Kletetschka, 'Three-Dimensional Time: A Mathematical Framework for Fundamental P
 
 A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://www.eurekalert.org/news-releases/1088239
-- **Say (EN):** Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it.
-- **Говорить (RU):** Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил.
+- **Say (EN):** A search on 20 November 2026 found no published replication or independent confirmation of the particle-mass claims of the single-author "three-dimensional time" proposal.
+- **Говорить (RU):** Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели «трёхмерного времени» одного автора.
+- **Replaces:** `three-dimensional-time.kletetschka-reception@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-three-dimensional-time.kletetschka-record-2026-11-20"></a>

@@ -75,3 +75,21 @@ facts:
   supersedes: inspira-x.kz-2025-0914-1-filing-open@2026-12-19
   origin: agent:2026-12-21
   note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:655 -> 667'
+- id: inspira-x.current-status
+  claim: The Research Hub lists the study as planned, while the ecosystem map lists the product under active development;
+    one article is self-published under ASRP's own imprint and is not independently reviewed.
+  status: proven
+  source: sources/research-hub/docs/studies/inspira-x.md:34
+  also:
+  - sources/research-hub/docs/studies/inspira-x.md:26
+  - sources/ecosystem-map/README.md:304
+  - sources/ecosystem-map/README.md:293
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists the study as planned, while the ecosystem map lists the product under active development;
+    one article is self-published under ASRP's own imprint and is not independently reviewed.
+  say_ru: Research Hub числит исследование запланированным, а карта экосистемы относит продукт к активной разработке; одна
+    статья издана в собственном импринте ASRP, независимого рецензирования не было.
+  supersedes: null
+  origin: agent:2026-12-24

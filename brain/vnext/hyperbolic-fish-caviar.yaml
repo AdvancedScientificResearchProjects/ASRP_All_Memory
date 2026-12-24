@@ -12,6 +12,7 @@ sources:
   s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a: https://doi.org/10.17605/OSF.IO/JGT3H
   s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9: sources/research-hub/docs/families/hyperbolic-field.md:43
   s-c03fe03ee1d05248521e814e967217921eaf0bec19e3e60d17414374d0987678: sources/research-hub/metadata.yaml:108
+  s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4: sources/ecosystem-map/README.md:338
 statements:
 - id: hyperbolic-fish-caviar.osf-prereg-jgt3h
   revision: 42831d34e158cc6b5bd95b2d8627f4c7c4cb9ff0f71b395e267f8c67caeb66ce
@@ -118,4 +119,54 @@ statements:
     note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to
       the family page (old: README listed ''pre-registration on OSF declared for 2026-04-22''). pointer moved with repin 2026-12-21:
       sources/research-hub/metadata.yaml:96 -> 108'
-checksum: c8134d7423377e463b61c276ee019f6ab0e8cb9a9246ebedf1df92f6574c3c0b
+- id: hyperbolic-fish-caviar.current-status
+  revision: 4e367d7a13aa54e426d7d115fd0272613a67645a0f953d484b86851713838fc8
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
+      whether it was made.'
+    status: proven
+    external: caveat
+    say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
+      whether it was made.'
+    say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
+      ли она.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 959b092c590e25b99482a88b8955cfd040c7473a4ad5640136d78572621e52e6

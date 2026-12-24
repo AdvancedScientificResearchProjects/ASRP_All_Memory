@@ -10,11 +10,14 @@ metadata:
 sources:
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
+  s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+  s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+  s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513: sources/science-documents/guide/ETHICS.md:15
 statements:
 - id: pub-chrono-regulatory.doi-first-hyperbolic-pub
-  revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
+  revision: c16b31a3788f37a3b3a4eb344b623dc95ea4ebf66ab8c9d2aa55072fc44592ca
   order:
   - id
   - claim
@@ -38,13 +41,13 @@ statements:
       on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
     status: stated
     external: caveat
-    say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
-    say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
+    say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
+    say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано.
   qualifiers:
     as_of: '2026-07-19'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19
     derived_from:
     - doi:10.66082/asrp-2026-003
     independent_sources: 0
@@ -131,7 +134,7 @@ statements:
       -> 615'
     verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
-  revision: c61e71e9a0c1d78d7f11f5ee3527a364184a3d7334d29ea1558bb2c970ab011f
+  revision: 0e5cc6d26605ad9c620422cbce961ed702046950c59f25c92eb958d790fcc262
   order:
   - id
   - claim
@@ -149,17 +152,20 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors
-      call the result exploratory; self-assessment: ''preliminary cross-system signal, not proof''.'
+    claim: 'Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%),
+      says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published:
+      the one-sided binomial test at 33.3% that the article names gives 0.024.'
     status: proven
     external: caveat
-    say_en: The plasma result is exploratory and not corrected for multiple comparisons.
-    say_ru: Результат по плазме — предварительный, без поправки на множественные сравнения.
+    say_en: The plasma result is exploratory and does not survive correction for multiple comparisons. The article prints
+      p = 0.027; the one-sided binomial test it names gives 0.024 for 11 of 19 when recalculated.
+    say_ru: Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения. В статье напечатано
+      p = 0,027; названный в ней односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.caveat-p-0.027-multiplicity@2026-11-19
     derived_from:
     - series:plasma
     independent_sources: 1
@@ -169,10 +175,28 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
       support: unknown
@@ -183,11 +207,12 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+    verified_by: agent:facts-2026-12-24
+    note: '0.027 is the published number, 0.024 the recalculation: facts hyperbolic-blood-plasma.reanalysis-tail and hyperbolic-blood-plasma.comparative-llm-p-exact.
+      Both are below 0.05 before correction and above the threshold of about 0.008 that the article names after it. Re-sourced
+      2026-12-19 to the public record (ADR-0009 D4, A14).'
 - id: pub-chrono-regulatory.caveat-yeast-ch17
-  revision: df188114e610c410e25ae9d6899249d327bf380a9b6fc72b5569e952febd050a
+  revision: 1c475289d343cf88889c5998314173d47ef3978bb6aac0e552f92e9cb67795fa
   order:
   - id
   - claim
@@ -208,13 +233,13 @@ statements:
     claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
     status: proven
     external: caveat
-    say_en: The yeast effect appears in two of three cycles; the first cycle reverses it.
-    say_ru: Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
+    say_en: The yeast CH17 figure of +83% applies to two of three cycles. Cycle 1 reverses the order.
+    say_ru: Для дрожжей показатель CH17 +83% относится к двум из трёх циклов. В первом порядок обратный.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19
     derived_from:
     - series:yeast
     independent_sources: 1
@@ -927,4 +952,4 @@ statements:
       publisher: ASRP.science
       archive: unknown
     verified_by: agent:fable-audit-2026-12-22
-checksum: fffada3a0ab846170d71d5df7343ad1d6cbb911dff660553b55146fce1030b58
+checksum: 6196c6a1bdf43014362f2e029e822854201ee71f320bc8de5546d522cf769773

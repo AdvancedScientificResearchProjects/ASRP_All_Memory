@@ -1,0 +1,18 @@
+entity: youtube-asrpmedia
+visibility: public
+facts:
+- id: youtube-asrpmedia.current-status
+  claim: The channel is open; its newest video at the check was dated 2025-03-11, more than a year earlier.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: youtube.com
+    archive: unknown
+  source: https://www.youtube.com/@ASRPmedia
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The channel is open; its newest video at the check was dated 2025-03-11, more than a year earlier.
+  say_ru: Канал открыт; самое новое видео при проверке датировано 2025-03-11, больше года назад.
+  supersedes: null
+  origin: agent:2026-12-24

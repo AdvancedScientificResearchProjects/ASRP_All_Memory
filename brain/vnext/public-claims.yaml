@@ -8,11 +8,12 @@ metadata:
   entity: public-claims
   visibility: public
 sources:
-  s-34d2af709ab59c476d43428dcb4928596b173c592d850c5cb3a7c4c09579985c: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:13
-  s-3f59c9b8c3350983ca1beaed175999d824d3cd713b27d34a286ed9d8cab84bb6: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:37
+  s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:17
+  s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:41
   s-c5918fdf08e6fe84e709092c090780f962dd0fe35f677cfe0fe9fb1408c1bf35: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25-26
   s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
-  s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:27
+  s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
+  s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:15
   s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:11-13
   s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
   s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:56
@@ -33,6 +34,8 @@ sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
   s-b3a00afdcfb4387c124e1bc98e869c5e83301a4d24d315a1ceac3adf1308db40: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
+  s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
+  s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
@@ -51,6 +54,7 @@ sources:
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
+  s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34: https://theta-euro.com/block-jam/
   s-555cf9a50a873bcc395ee9b1a04f8cdd6d763396dc707c9d97936d2bde0748c8: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:127
   s-e22cb7f875482a7b9e093f80c03968558b4d9a2f1582713eb3275e5835874b77: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31
   s-9535cc30bff9bc3ee9abec887b50f19b2d1fcde7698751cb6449608f8d9e0e37: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:33
@@ -70,7 +74,7 @@ sources:
   s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:91-97
   s-a90448c87d652a9c44bb74cf5b67b1fcf003255b0f8a1a8f9d0ac7e5be43b204: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
-  s-8a44fe40d9df40910b260e960a93016ad03dc26aabe5c4e6742f4ce81ade6baf: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
+  s-1649616716de952d4a8b7531afb670c9e8a4cdc227671296177d276c4d124ee9: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:21
   s-6c9575f1081d7395bdeb0861d9ebe2d2cabde2cddf45d021d9a261619669567d: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:190-331
   s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-272
   s-2855a2e982c10efb27514fbb686fd1e6a804e95d4ff9961aff8d1ac6d9dadeb4: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
@@ -79,6 +83,7 @@ sources:
   s-d7ea765393ef159de9f4017fed088ea68e8cb551d40f51374fbaacf011280a50: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:29
   s-f0156ca5d94e5fa91b76959462dc3c309f0c79cb06c80f69b908d4f122c8c0fe: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:85
   s-b12c0e3423b693a189dc7ff98450afdd9bd2f99e30bebc62c885dd056f8f435d: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:75
+  s-2438a40f07fb407ff1cc06eede625962f054c0c860e22767425592af3560caef: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:123
   s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:17
   s-f9f45160becec04499d8d3486a5793690c199ce0457e99c41cd8ce7954fd44f5: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:26
   s-43d5b3392f737e21fbf34d76fc3138b40ddb0cc08dc50e23f30e31a3340a8f83: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:55
@@ -89,7 +94,7 @@ sources:
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: public-claims.lucid-rejuvenation-2021
-  revision: a2bb70b3f39f328d0f3441f0616f3e9381d2ec1ce971718a515f529a4c185e97
+  revision: 5fd96658c0536182c63e74d962e8e09f3a747f0f938b857d01fdb7d65acf8a7d
   order:
   - id
   - claim
@@ -111,24 +116,24 @@ statements:
       health, even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.'
     status: open
     external: 'no'
-    say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no
-      ASRP study measured rejuvenation or memory recovery; the two independent experts in the same article are cautious. Never
-      repeat.'
-    say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни
-      одно исследование ASRP не измеряло омоложение или восстановление памяти. Не повторять.'
+    say_en: 'ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical
+      evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Never repeat.'
+    say_ru: 'Материалы ASRP утверждают, что осознанный сон может омолодить тело или вернуть утраченную память; клинических
+      доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Не
+      повторять.'
   qualifiers:
     as_of: '2021-11-17'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.lucid-rejuvenation-2021@2021-11-17
   measurement: {}
   evidence:
     source:
-      source_id: s-34d2af709ab59c476d43428dcb4928596b173c592d850c5cb3a7c4c09579985c
+      source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -142,7 +147,7 @@ statements:
     - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
     - press-2021-11-17-aif-keys-to-subconscious.polyakov-caution
 - id: public-claims.all-dreams-prophetic-2021
-  revision: fc6deda2c572886645beccc90317136f4cb0cbd431050a5adfb7c3f29dc07644
+  revision: b42bb763fd7d18c4746720633f5c73a24325ab6b652f145e049ade688f1624c8
   order:
   - id
   - claim
@@ -163,21 +168,22 @@ statements:
     claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic".'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: ASRP has no forecast track record; the 2024 forecasting paper has ten rows and no significant coefficient.'
-    say_ru: 'НЕ НАЙДЕНО: у ASRP нет истории проверенных прогнозов.'
+    say_en: In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that
+      claim.
+    say_ru: В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено.
   qualifiers:
     as_of: '2021-11-17'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.all-dreams-prophetic-2021@2021-11-17
   measurement: {}
   evidence:
     source:
-      source_id: s-3f59c9b8c3350983ca1beaed175999d824d3cd713b27d34a286ed9d8cab84bb6
+      source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -298,7 +304,7 @@ statements:
     refs:
     - press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
 - id: public-claims.pineal-calcification-insomnia-2024
-  revision: 8fa0d12ed0d58172fdcaec318f31895fde445745ca32ad4a8fc4bf3aef46dde9
+  revision: bb1e7b66b0db1ec6bacf82290b1a05b6dcb3247e0325438de2a3c5fb43a46c4d
   order:
   - id
   - claim
@@ -322,26 +328,34 @@ statements:
       sleep-deprivation findings attributed to "a study conducted recently by our team". Not supported by clinical evidence.'
     status: open
     external: 'no'
-    say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no
-      ASRP sleep-deprivation or pineal study exists in memory; the 153-volunteer cold study quoted is a third-party study.'
-    say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований
-      ASRP о недосыпе или шишковидной железе в памяти нет.'
+    say_en: 'ASRP materials state that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly
+      people; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or
+      pineal study exists in memory.'
+    say_ru: 'Материалы ASRP утверждают, что кальцификация шишковидной железы — главная причина нарушений сна у относительно
+      здоровых пожилых людей; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP
+      о недосыпе или шишковидной железе в памяти нет.'
   qualifiers:
     as_of: '2024-01-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.pineal-calcification-insomnia-2024@2024-01-10
   measurement: {}
   evidence:
     source:
-      source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+      source_id: s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5
       relation: cited
       support: partial
@@ -969,7 +983,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  revision: b2dba7797e3061898786e83739cb3a2e1f212253292fd6fd420be589757d5bc3
+  revision: 10140cff0f4ec0c733a547d4998ac7728a09c5b19145d9f1fbcf458a7d158f2d
   order:
   - id
   - claim
@@ -987,41 +1001,60 @@ statements:
   - support
   - area
   - refs
+  - note
   assertion:
-    claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
-      hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
-      AI model "demonstrated a statistically significant increase in accuracy".'
-    status: refuted
+    claim: 'Not confirmed. Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The
+      first non-directional hypothesis was confirmed - dreams were indeed synchronized between participants, including cases
+      of lucid dreams"; the AI model "demonstrated a statistically significant increase in accuracy". ASRP''s own paper reports
+      no increase in lucid dreams, has no comparison group and gives no significance test for the model.'
+    status: open
     external: 'no'
-    say_en: 'Contradicted by ASRP''s own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say:
-      shared daytime topics showed up more often in the dream reports of seven people.'
-    say_ru: 'Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.'
+    say_en: 'NOT CONFIRMED: ASRP''s own paper (eight participants, no comparison group) reports that shared daytime topics
+      showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not
+      increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives
+      no accuracy figure or significance test for it.'
+    say_ru: 'НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные
+      темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника.
+      Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья называет ИИ-модель эффективной, но не
+      приводит ни показателя точности, ни проверки значимости.'
   qualifiers:
     as_of: '2023-09-05'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.dream-sync-confirmed-2023@2023-09-05
   measurement: {}
   evidence:
     source:
       source_id: s-b3a00afdcfb4387c124e1bc98e869c5e83301a4d24d315a1ceac3adf1308db40
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1029,12 +1062,16 @@ statements:
   disputes: []
   extensions:
     basis: press vs ASRP paper (full text)
-    support: contradicted
+    support: NOT FOUND
     area: science
     refs:
     - press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
     - pub-dream-synchronisation.lucid-dreams-did-not-rise
     - pub-dream-synchronisation.mechanism-is-hypothesis-only
+    note: 'Status changed from refuted to open 2026-12-24 after reading the paper: it does not contradict the synchronisation
+      claim (the abstract says the data "confirm the influence of synchronization during wakefulness on dreams"), but it does
+      not establish it either, and the significance claim about the model is not found in it. The number of participants in
+      say_en is corrected from seven to eight.'
 - id: public-claims.seven-person-sync-2024
   revision: 8ec737c47ba13af68e40baea6624a3b04ae347897eb6b877868681b95cf5e62e
   order:
@@ -1540,7 +1577,7 @@ statements:
     refs:
     - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  revision: bccdbc732c43b6f1fe9ec2bed611602018627485937c61aa9ea757a47f0e5655
+  revision: 18fd384c8fe54f01130e492237f3895c0fe99ffcfe9708bcd0dc737d8809acc2
   order:
   - id
   - claim
@@ -1558,18 +1595,22 @@ statements:
   - support
   - area
   - refs
+  - note
   assertion:
-    claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
-    status: refuted
+    claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon. Not confirmed:
+      no document in memory shows an award.'
+    status: open
     external: 'no'
-    say_en: The available report describes a presentation; this source contains no information about an award.
-    say_ru: В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
+    say_en: 'NOT FOUND: no document in memory shows an award. ASRP''s events page and the team''s own report describe a presentation;
+      the organiser''s page lists prizes but names no winners. Do not state a win, and do not state that there was none.'
+    say_ru: 'НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление;
+      на странице организатора перечислены призы, но победители не названы. Не утверждать ни победу, ни её отсутствие.'
   qualifiers:
     as_of: 2025-09
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.gfs-hackathon-win@2025-09
   measurement: {}
   evidence:
     source:
@@ -1582,8 +1623,14 @@ statements:
     also:
     - source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1591,11 +1638,13 @@ statements:
   disputes: []
   extensions:
     basis: web record
-    support: contradicted
+    support: NOT FOUND
     area: status
     refs:
     - theta-hackathon-berlin.c12-win
     - asrp-tech.events-page-gfs-hackathon-demonstration
+    note: 'Status changed from refuted to open 2026-12-24: the sources are silent about an award, and silence is not a refutation.
+      A list of results from the organiser would settle it.'
 - id: public-claims.hyperbolic-no-dark-matter-2025
   revision: 962abc2406068aa113d60220b40c89a67e8baa06ca000b2b520faec831af5fa7
   order:
@@ -1669,7 +1718,7 @@ statements:
     - asrp-media.giza-risky
     - asrp-media.giza-theory-unfinished
 - id: public-claims.chrono-reproducible-signal-2026
-  revision: 681e0d0763dd4058761fcafe45a5fc1e2f09f923310b68d17ea3ff4f0c6ee2ef
+  revision: f43f7e79e667763210f66e2372f94f5dbbced4c3b1d967fa5a4fd59027871efb
   order:
   - id
   - claim
@@ -1694,15 +1743,16 @@ statements:
       but preliminary cross-system signal, not proof".'
     status: stated
     external: caveat
-    say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive
-      multiplicity; plant RCT not run).'
-    say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
+    say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated
+      as 0.024, that does not survive multiplicity; plant RCT not run).'
+    say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное
+      p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён).'
   qualifiers:
     as_of: '2026-07-19'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.chrono-reproducible-signal-2026@2026-07-19
   measurement: {}
   evidence:
     source:
@@ -1847,7 +1897,7 @@ statements:
     - asrp-media.site-landing-medical-title
     - asrp-media.site-live-2026-11-21
 - id: public-claims.media-13-languages-100-articles
-  revision: 65936df7680f760bef50905472508ce099579ff02aa4f123a4f41f9779cbc4af
+  revision: 8eef2735d6eb8a5ec09b88341398283f5127d336044e5ef2b03aafa11807cc88
   order:
   - id
   - claim
@@ -1865,20 +1915,23 @@ statements:
   - support
   - area
   - refs
+  - note
   assertion:
     claim: 'Public claim (school landing cross-promotion block): ASRP.media has "13 languages, 100+ articles, 23+ authors".'
     status: refuted
     external: 'no'
-    say_en: The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector.
-      This is a dated observation of one site; current numbers and languages were not re-checked.
-    say_ru: Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное
-      наблюдение одного сайта; текущие числа и языки не перепроверялись.
+    say_en: 'The counts of articles and authors are wrong: on 2026-12-24 the site''s own counter showed 31 articles and 12
+      writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24.
+      How many articles are translated into each language was not counted.'
+    say_ru: 'Неверны числа статей и авторов: 2026-12-24 счётчик самого сайта показывал 31 статью и 12 авторов, как и 2026-11-21.
+      Число языков не опровергнуто: 2026-12-24 сайт открывался в 14 языковых версиях. Сколько статей переведено на каждый
+      язык, не подсчитано.'
   qualifiers:
-    as_of: '2026-11-21'
-    checked: '2026-11-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.media-13-languages-100-articles@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -1904,6 +1957,8 @@ statements:
     area: status
     refs:
     - asrp-media.site-live-2026-11-21
+    note: 'New version 2026-12-24: the earlier wording said that the language selector offered English only. The selector
+      shows the current language; the page header lists 14 language versions and each of them opened.'
 - id: public-claims.press-third-party-mentions
   revision: f6d2fea978377d19bed79e27429006b9a01d45d7a7e82677808bc5a176688f00
   order:
@@ -1980,7 +2035,7 @@ statements:
     - press-mentions-archive-2021-2024.typology
     - era-2020-school.press-mentions-2021-2024
 - id: public-claims.group-baikonur-kennedy-2025
-  revision: c7d6ed053562a0ad8cd5bfce78293444cd1043f0a0ec377dff45ae02e7bef704
+  revision: 7953a80116447d4565892b0667dc50a9f5690ccb5672d99e3c09db0ee2f4ab7c
   order:
   - id
   - claim
@@ -2002,14 +2057,16 @@ statements:
       Space Center", uniting AI, biomedicine, aerospace, journalism and science.'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: no document in memory places an ASRP entity or project at either site.'
-    say_ru: 'НЕ НАЙДЕНО: документов о присутствии ASRP на Байконуре или в Космическом центре Кеннеди нет.'
+    say_en: A 2025 Habr article claims an ASRP footprint from Baikonur to Kennedy Space Center. No supporting documents were
+      found in memory.
+    say_ru: В статье на Habr 2025 года заявлено присутствие ASRP от Байконура до Космического центра Кеннеди. Подтверждающих
+      документов в памяти не нашли.
   qualifiers:
     as_of: '2025-09-17'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.group-baikonur-kennedy-2025@2025-09-17
   measurement: {}
   evidence:
     source:
@@ -2079,7 +2136,7 @@ statements:
     - press-2022-01-25-fund-lucid-dream-research.ihna-joint-project
     - press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18
 - id: public-claims.padova-conference-2024
-  revision: 988fa18982dd9e3f1dc557a75ce65704e019329d9dc9ccbfe0d37594bb0b8c93
+  revision: 7d276f870924c1eeec53b91e6f4a7d5dfffac76670c3928093e7c92719c8e19d
   order:
   - id
   - claim
@@ -2103,16 +2160,16 @@ statements:
       for ways to combine our research" - a statement of the ASRP side only.'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement,
-      programme or joint output is in memory.'
-    say_ru: 'НЕ НАЙДЕНО: конференция в Падуе и план объединить исследования заявлены только стороной ASRP; ни соглашения,
-      ни программы, ни совместного результата в памяти нет.'
+    say_en: Only ASRP reports a conference with University of Padova colleagues and a plan to combine research. No agreement
+      or joint output was found in memory.
+    say_ru: Только сторона ASRP сообщает о конференции с коллегами из Университета Падуи и плане объединить исследования.
+      В памяти не найдено соглашения или совместного результата.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: public-claims.padova-conference-2024@2026-11-21
+    supersedes: public-claims.padova-conference-2024@2024-06-10
   measurement: {}
   evidence:
     source:
@@ -2134,7 +2191,7 @@ statements:
     refs:
     - press-2024-06-10-economy-of-dreams.padova-contact
 - id: public-claims.ions-conference-2024
-  revision: bee5490d32cce1446df848210f76b074ef26533b45b0f18d7f96b4633aa061a8
+  revision: e43c9c31f080582d05eca8c817ee56480a43f87c19a909bb6f1373dfb61901d3
   order:
   - id
   - claim
@@ -2156,14 +2213,16 @@ statements:
       influencing random number generators.'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: no date or document; the tooltip misdescribes the institute.'
-    say_ru: 'НЕ НАЙДЕНО: ни даты, ни документа.'
+    say_en: The ASRP.media conversation of 6 October 2024 mentions a conference with the Institute of Noetic Sciences. No
+      conference date or supporting document was found.
+    say_ru: В беседе ASRP.media от 06.10.2024 упомянута конференция с Institute of Noetic Sciences. Дата конференции и подтверждающий
+      документ не найдены.
   qualifiers:
     as_of: '2024-10-06'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.ions-conference-2024@2024-10-06
   measurement: {}
   evidence:
     source:
@@ -2232,7 +2291,7 @@ statements:
     refs:
     - asrp-media.asrpart-partner-logo-line
 - id: public-claims.darpa-tesla-accreditations
-  revision: 0acf40ca4428751d438a7afd3f2943095f85e85656743272f19d5fd3d372cb55
+  revision: 11e8157d28a22bec2e32707420fe3c8805fe4d9a62ec763ee5aa9430f25485b5
   order:
   - id
   - claim
@@ -2256,13 +2315,14 @@ statements:
     external: 'no'
     say_en: 'Stated only: DARPA is proposal-portal registration, not an award; the Tesla accreditation is stated, not documented
       here.'
-    say_ru: 'Только заявлено: DARPA — регистрация в портале заявок, не награда.'
+    say_ru: 'Только заявлено: DARPA — регистрация в портале заявок, не награда; аккредитация Tesla заявлена, документа здесь
+      нет.'
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.darpa-tesla-accreditations@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -2286,7 +2346,7 @@ statements:
     refs:
     - tesla-business-program.accredited-2025-08-22
 - id: public-claims.nft-price-increase-2022
-  revision: 47f632b0cc5b6eb6410c78882fc905744a88057d476fa17b7fb5bfeba6a824c1
+  revision: 0c1900010f6144258c6cd964b1e99b0375fe6e3e6313bb7f5a10dc296d95ba72
   order:
   - id
   - claim
@@ -2309,21 +2369,22 @@ statements:
       that ... the price of the token will increase significantly".'
     status: stated
     external: 'no'
-    say_en: 'Stated only: a promise of financial return; no token price history in memory. Never repeat.'
-    say_ru: 'Только заявлено: обещание финансового дохода. Не повторять.'
+    say_en: A 2022 essay promised NFT buyers a rise in the token's price. No token price history was found in memory. Do not
+      repeat the promise.
+    say_ru: В эссе 2022 года покупателям NFT обещан рост цены токена. История цены в памяти не найдена. Не повторять обещание.
   qualifiers:
     as_of: '2022-01-25'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.nft-price-increase-2022@2022-01-25
   measurement: {}
   evidence:
     source:
-      source_id: s-8a44fe40d9df40910b260e960a93016ad03dc26aabe5c4e6742f4ce81ade6baf
+      source_id: s-1649616716de952d4a8b7531afb670c9e8a4cdc227671296177d276c4d124ee9
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2341,7 +2402,7 @@ statements:
     - press-2022-01-25-fund-lucid-dream-research.nft-investor-wording
     - pub-forecasting-banchenko-technology.money-and-dominance-wording
 - id: public-claims.et-civilisations-fact-2025
-  revision: 536a1b73ab4f172125abad4b688974103d8767a5c9ec15338bdc9c09a6a5d102
+  revision: 0f9333956b1efbae4c48f9defae3462ce8e5a330a38bd36d31bd9465203da321
   order:
   - id
   - claim
@@ -2363,14 +2424,14 @@ statements:
       is "an established fact", with hidden bases, implants and a market for extraterrestrial artefacts.'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: no evidence; ASRP''s own UAP study separates testimony from measurement and has no such finding.'
-    say_ru: 'НЕ НАЙДЕНО: доказательств нет.'
+    say_en: The register found no support for the founder's 10 August 2025 claims about extraterrestrial civilisations.
+    say_ru: Реестр не нашёл подтверждений заявлениям основателя от 10.08.2025 о внеземных цивилизациях.
   qualifiers:
     as_of: '2025-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.et-civilisations-fact-2025@2025-08-10
   measurement: {}
   evidence:
     source:
@@ -2390,7 +2451,7 @@ statements:
     refs:
     - asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
 - id: public-claims.named-companies-uap-2025
-  revision: 6c016a32798bc03d086e8f9945d098eca054b17db6e89998f06489b00e391219
+  revision: 372f8afa85d54e6a3ce20f21bd24e56805bab3e0d34adfa81fb412c254cd54c5
   order:
   - id
   - claim
@@ -2408,26 +2469,27 @@ statements:
   - area
   - refs
   assertion:
-    claim: 'Public claim (ASRP.media founder interview, 2025-08-10): named living companies (successors of EG&G) "continue
-      reverse engineering UAP technologies".'
+    claim: 'Public claim (ASRP.media founder interview, 2025-08-10): named living companies (successors of EG&G) are said
+      to continue reverse engineering UAP technologies.'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: only the corporate lineage is public record. Statement about named organisations; editorial review
-      recommended.'
-    say_ru: 'НЕ НАЙДЕНО: публична только корпоративная история.'
+    say_en: A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate
+      lineage is public record; no support for that activity was found. Editorial review is recommended.
+    say_ru: В интервью ASRP.media 2025 года сказано, что названные компании продолжают обратную разработку технологий UAP.
+      Публична только корпоративная история; подтверждения этой деятельности не найдено. Рекомендуется редакционная проверка.
   qualifiers:
     as_of: '2025-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.named-companies-uap-2025@2025-08-10
   measurement: {}
   evidence:
     source:
       source_id: s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2490,7 +2552,7 @@ statements:
     refs:
     - asrp-media-dubna-interview-2025.intro-errors
 - id: public-claims.dubna-psycholinguistic-note-2025
-  revision: 2a7b2cc2cc5c12cd9925e4584f3562af57476a2eedae02ea137037d918cf83b5
+  revision: cc5b8ac90a6a79c0196793bc023cab9caa1ccb6ce9f53e54e00033bd2891e85f
   order:
   - id
   - claim
@@ -2512,14 +2574,16 @@ statements:
       the audio recording" reads the interviewee''s pause as non-verbal confirmation of secret work.'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: no examination report; statement about a named institution. Editorial review recommended.'
-    say_ru: 'НЕ НАЙДЕНО: заключения экспертизы нет.'
+    say_en: The editorial note to the December 2025 ASRP.media Dubna article interprets an interview pause as confirmation
+      of secret work. No examination report was found. Editorial review is recommended.
+    say_ru: В примечании к статье ASRP.media о Дубне (декабрь 2025) редакция истолковала паузу в интервью как подтверждение
+      секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка.
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.dubna-psycholinguistic-note-2025@2025-12-09
   measurement: {}
   evidence:
     source:
@@ -2637,7 +2701,7 @@ statements:
     refs:
     - press-2022-01-25-fund-lucid-dream-research.obe-claim
 - id: public-claims.asrpart-canvas-valuations-2024
-  revision: d305f5fad6adcc893ba44d9331278158ce88f018e3fe9c7b8515cfc758b914e2
+  revision: 1ab60c6d08c4803839a416e199c7a833b2e55c9cc08692ed0f65308109eb4ce7
   order:
   - id
   - claim
@@ -2661,14 +2725,14 @@ statements:
       of quantum entanglement".'
     status: open
     external: 'no'
-    say_en: 'NOT FOUND: no valuation basis and no EEG pricing study.'
-    say_ru: 'НЕ НАЙДЕНО: основания оценки нет.'
+    say_en: The 2024 ASRPART interview proposes a pricing principle for dream paintings. No valuation basis was found.
+    say_ru: В интервью ASRPART 2024 года предложен принцип оценки картин по снам. Основания оценки не найдены.
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.asrpart-canvas-valuations-2024@2024-12-18
   measurement: {}
   evidence:
     source:
@@ -2683,6 +2747,12 @@ statements:
       relation: cited
       support: partial
       availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2438a40f07fb407ff1cc06eede625962f054c0c860e22767425592af3560caef
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2992,4 +3062,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 0a91e14a22ffc1705481587a4ec46dae61a097b3313adf8098d6a1214c895609
+checksum: 9321b4532688e2c620ae370e7b2a37006e4d8b5f7f4233f119ffb5aa34248afa

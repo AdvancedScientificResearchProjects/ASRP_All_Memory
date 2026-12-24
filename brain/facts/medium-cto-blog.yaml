@@ -1,0 +1,14 @@
+entity: medium-cto-blog
+visibility: public
+facts:
+- id: medium-cto-blog.current-status
+  claim: 'Activity not established: the public memory records no address for this blog.'
+  status: open
+  source: null
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Activity not established: the public memory records no address for this blog.'
+  say_ru: 'Активность не установлена: адрес этого блога в публичной памяти не записан.'
+  supersedes: null
+  origin: agent:2026-12-24

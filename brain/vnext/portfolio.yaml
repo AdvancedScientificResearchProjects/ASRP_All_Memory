@@ -421,4 +421,48 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
       for asrp.fashion (platform family docs and the map only)
-checksum: 5c5b371f4fc310f22a26e79f0ed8f5a4c8c83eab9a4deb659a0cb7b5fdd54cdc
+- id: portfolio.current-status
+  revision: c036559d99b093613ca019fe44eca71952db202a5e3c96bc135a21e1a49d967c
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The project page of the site is online and opened at the check; each project in the list has its own state.
+    status: stated
+    external: caveat
+    say_en: The project page of the site is online and opened at the check; each project in the list has its own state.
+    say_ru: Страница проектов на сайте работает и при проверке открылась; у каждого проекта в списке своё состояние.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: asrp.tech
+      archive: unknown
+checksum: 39aa327ce30247780cfddd6e0e1ae55732f7a3a7e229b4ae1f2dd31a28ba28a6

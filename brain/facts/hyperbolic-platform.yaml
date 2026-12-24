@@ -1,0 +1,16 @@
+entity: hyperbolic-platform
+visibility: public
+facts:
+- id: hyperbolic-platform.current-status
+  claim: The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
+  status: proven
+  source: sources/research-hub/docs/studies/hyperbolic-platform.md:34
+  also:
+  - sources/research-hub/docs/studies/hyperbolic-platform.md:26
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
+  say_ru: Research Hub числит его запланированной теоретической рамкой над исследованиями поля, результаты не заявлены.
+  supersedes: null
+  origin: agent:2026-12-24

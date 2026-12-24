@@ -20,19 +20,17 @@ facts:
   - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:19
   - sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml:11
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in"
-    or "quoted by", not "covered by".
-  say_ru: Пресс-архив ASRP — в основном гостевые статьи и комментарии эксперта в русскоязычных изданиях; говорить «опубликовано
-    в» или «процитирован», а не «о нас писали».
+  say_en: "Of the 29 items ASRP's press archive held on 10 July 2026, 28 were read. ASRP contributors wrote or co-wrote eight; interviews, comments and announcements predominate among the rest. Say \"published in\" or \"quoted by\", not \"covered by\"."
+  say_ru: "Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, прочитали 28; в восьми авторы или соавторы связаны с ASRP, в остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали»."
   note: 'Verifier 2026-11-21: "about half are authored texts" was wrong: the eight listed authored items are 8 of 28; group
     sizes recounted from the media-press digest inventory (items 1-29). 2026-12-22: the index lines (42-70) list
     items, dates and outlets, not authorship; the eight authored items are located in `also`: seven item records carry
     `attribution: asrp-publication` with an `author` line, the eighth (AiF Samara 2022-02-22) is marked third-party
     in its record and counted as co-bylined per fact press-2022-02-22-future-belongs-to-dreams.what.'
-  supersedes: null
+  supersedes: press-mentions-archive-2021-2024.typology@2026-07-10
   origin: agent:2026-11-20
 - id: press-mentions-archive-2021-2024.2021-09-21-aif-yenisei
   claim: 'AiF Samara, 2021-09-21, "Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress": Denis Banchenko quoted

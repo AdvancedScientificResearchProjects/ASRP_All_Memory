@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: ai-agents.public-catalog-entry-2026-12-21
-  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  revision: 21a48e5d4c7d124274ed940728ecf59eb5325c8d1ba762b8f97050387cef135f
   order:
   - id
   - claim
@@ -92,15 +92,16 @@ statements:
       in them says "8 modules, 26 lessons"; the catalog lists 7 (checked 2026-12-21).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on
-      the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей); подробности и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules; the Russian description
+      says 8); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей; в русском описании указано 8); подробности
+      и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: ai-agents.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -152,4 +153,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: c8c639e010b27640733fad81f9edced87a727a628825aad4fac401230a002c7a
+checksum: 30aa226b7f142578efa3f6f9302bd2d7911d376252a4f40ab7095f09b49cf1fb

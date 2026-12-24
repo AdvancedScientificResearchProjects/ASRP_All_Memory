@@ -15,7 +15,7 @@ Not for outside use (status: stated): Temporal desynchronisation is a hypothesis
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L36
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Temporal desynchronisation is a hypothesis; no controlled trial supports medical effects.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Временная десинхронизация - гипотеза; контролируемых исследований, подтверждающих медицинский эффект, нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

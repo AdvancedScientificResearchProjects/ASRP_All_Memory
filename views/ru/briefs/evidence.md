@@ -33,16 +33,16 @@
 
 | направление | заявлено | задокументировано | измерено | повторено | открыто | опровергнуто |
 |---|---|---|---|---|---|---|
-| business-ip | 17 | 1 | 0 | 0 | 0 | 0 |
-| commerce | 3 | 4 | 0 | 0 | 0 | 0 |
-| consciousness | 5 | 2 | 0 | 0 | 0 | 0 |
-| consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
-| education | 13 | 66 | 0 | 0 | 0 | 0 |
-| hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
-| media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 65 | 87 | 5 | 0 | 5 | 3 |
-| school-media-journal | 18 | 9 | 0 | 0 | 2 | 2 |
-| science | 13 | 18 | 3 | 0 | 0 | 1 |
+| business-ip | 20 | 1 | 0 | 0 | 0 | 0 |
+| commerce | 9 | 4 | 0 | 0 | 0 | 0 |
+| consciousness | 10 | 4 | 0 | 0 | 1 | 0 |
+| consciousness-dreams | 44 | 16 | 0 | 0 | 0 | 0 |
+| education | 19 | 66 | 0 | 0 | 2 | 0 |
+| hyperbolic-field | 6 | 8 | 0 | 0 | 1 | 2 |
+| media | 54 | 11 | 0 | 0 | 5 | 0 |
+| rnd | 66 | 97 | 5 | 0 | 5 | 3 |
+| school-media-journal | 27 | 12 | 0 | 0 | 2 | 2 |
+| science | 15 | 21 | 3 | 0 | 1 | 1 |
 
 ## business-ip
 
@@ -60,9 +60,9 @@
 Фактов: 1; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (17)
+### заявлено (20)
 
-Фактов: 17; строки — на страницах нейронов и в справках по ролям.
+Фактов: 20; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
@@ -92,9 +92,9 @@
 Фактов: 4; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (3)
+### заявлено (9)
 
-Фактов: 3; строки — на страницах нейронов и в справках по ролям.
+Фактов: 9; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
@@ -119,17 +119,23 @@
 ### измерено (0)
 
 
-### задокументировано (2)
+### задокументировано (4)
 
-Фактов: 2; строки — на страницах нейронов и в справках по ролям.
-
-
-### заявлено (5)
-
-Фактов: 5; строки — на страницах нейронов и в справках по ролям.
+Фактов: 4; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (0)
+### заявлено (10)
+
+Фактов: 10; строки — на страницах нейронов и в справках по ролям.
+
+
+### открыто (1)
+
+<details><summary><b>DAAT Crystal — кристалл (название продукта)</b> (1)</summary>
+
+- Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено); поставка не задокументирована. (с оговоркой) <sub>[daat-crystal.current-status](../../../docs/facts/daat-crystal.md#daat-crystal.current-status)</sub>
+
+</details>
 
 
 ### Опровергнутые утверждения - дана поправка (0)
@@ -156,9 +162,9 @@
 Фактов: 16; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (43)
+### заявлено (44)
 
-Фактов: 43; строки — на страницах нейронов и в справках по ролям.
+Фактов: 44; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
@@ -188,12 +194,24 @@
 Фактов: 66; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (13)
+### заявлено (19)
 
-Фактов: 13; строки — на страницах нейронов и в справках по ролям.
+Фактов: 19; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (0)
+### открыто (2)
+
+<details><summary><b>TARO — справочник по картам Таро, приложение для Android</b> (1)</summary>
+
+- Доступность не установлена: страница Google Play по имени пакета tech.asrp.tarot не открывается (404 при проверке), адрес в другом магазине не записан. (с оговоркой) <sub>[taro-app.current-status](../../../docs/facts/taro-app.md#taro-app.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
 
 
 ### Опровергнутые утверждения - дана поправка (0)
@@ -225,14 +243,20 @@
 Фактов: 6; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (0)
+### открыто (1)
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название и семейство, неопубликованный репозиторий и отсутствие заявленных результатов. (с оговоркой) <sub>[hyperbolic-daat-crystal.current-status](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
+
+</details>
 
 
 ### Опровергнутые утверждения - дана поправка (2)
 
 <details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контрольного предмета, имитации и ослепления: из 20 мужчин энергия волн после касания кристалла стала больше у 11, меньше у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+- Исходное утверждение опровергнуто. Поправка — Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом. В самой работе (Lai и др., 2012, с. 143-144) после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и статистический тест не описаны. Её авторы делают вывод, что кристалл действует; такая постановка опыта этого не показывает. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
@@ -264,12 +288,42 @@
 Фактов: 11; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (38)
+### заявлено (54)
 
-Фактов: 38; строки — на страницах нейронов и в справках по ролям.
+Фактов: 54; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (0)
+### открыто (5)
+
+<details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
+
+- Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+
+</details>
+
+<details><summary><b>Instagram @asrp.media</b> (1)</summary>
+
+- Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+
+</details>
+
+<details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
+
+- Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде не записаны. (с оговоркой) <sub>[linkedin-asrp-llc.current-status](../../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+
+</details>
+
+<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
+
+- Активность не установлена: адрес этого блога в публичной памяти не записан. (с оговоркой) <sub>[medium-cto-blog.current-status](../../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+
+</details>
+
+<details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
+
+- Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[x-asrptech.current-status](../../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+
+</details>
 
 
 ### Опровергнутые утверждения - дана поправка (0)
@@ -301,14 +355,14 @@
 </details>
 
 
-### задокументировано (87)
+### задокументировано (97)
 
-Фактов: 87; строки — на страницах нейронов и в справках по ролям.
+Фактов: 97; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (65)
+### заявлено (66)
 
-Фактов: 65; строки — на страницах нейронов и в справках по ролям.
+Фактов: 66; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (5)
@@ -333,7 +387,7 @@
 
 <details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
 
-- Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил. (с оговоркой) <sub>[three-dimensional-time.kletetschka-reception](../../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
+- Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели «трёхмерного времени» одного автора. (с оговоркой) <sub>[three-dimensional-time.kletetschka-reception](../../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
 </details>
 
@@ -397,21 +451,21 @@
 ### измерено (0)
 
 
-### задокументировано (9)
+### задокументировано (12)
 
-Фактов: 9; строки — на страницах нейронов и в справках по ролям.
+Фактов: 12; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (18)
+### заявлено (27)
 
-Фактов: 18; строки — на страницах нейронов и в справках по ролям.
+Фактов: 27; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (2)
 
 <details><summary><b>Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)</b> (1)</summary>
 
-- ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены. (с оговоркой) <sub>[astanahub-asrp-blog-posts.what](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
+- 21.11.2026 поиск показал два поста Astana Hub, связанных с ASRP. Обе страницы вернули 403, авторы, даты и тексты не проверены. (с оговоркой) <sub>[astanahub-asrp-blog-posts.what](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
 
 </details>
 
@@ -461,17 +515,23 @@
 </details>
 
 
-### задокументировано (18)
+### задокументировано (21)
 
-Фактов: 18; строки — на страницах нейронов и в справках по ролям.
-
-
-### заявлено (13)
-
-Фактов: 13; строки — на страницах нейронов и в справках по ролям.
+Фактов: 21; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (0)
+### заявлено (15)
+
+Фактов: 15; строки — на страницах нейронов и в справках по ролям.
+
+
+### открыто (1)
+
+<details><summary><b>ResearchGate Lab</b> (1)</summary>
+
+- Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено. (с оговоркой) <sub>[researchgate-lab.current-status](../../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+
+</details>
 
 
 ### Опровергнутые утверждения - дана поправка (1)
@@ -491,7 +551,7 @@
 
 <details><summary><b>ASRP.science — журнал (self-published; peer review не задокументирован)</b> (2)</summary>
 
-- ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
+- 20.11.2026 три DOI ASRP в Crossref имели тип dataset. Это самостоятельные публикации: регистрация DOI не означает рецензирования, и рецензирование не задокументировано. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
 - В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 
 </details>
@@ -504,7 +564,7 @@
 <details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
 - Число из Aspy всегда приводить вместе с условием будильника. (с оговоркой) <sub>[ref-aspy-2020-ildis.asrp-use](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.asrp-use)</sub>
-- В исследовании с 355 добровольцами практика MILD после будильника через пять часов сна давала осознанный сон примерно в одну ночь из шести (Aspy, 2020); данные основаны на самоотчётах, контрольной группы не было. (с оговоркой) <sub>[ref-aspy-2020-ildis.finding](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
+- В работе с 355 добровольцами (Aspy, 2020) в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Данные — самоотчёты, группы без вмешательства не было. (с оговоркой) <sub>[ref-aspy-2020-ildis.finding](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
 - Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746. (с оговоркой) <sub>[ref-aspy-2020-ildis.record](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.record)</sub>
 
 </details>
@@ -526,7 +586,7 @@
 
 <details><summary><b>Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013</b> (2)</summary>
 
-- Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки. (с оговоркой) <sub>[ref-button-2013-power-failure.reading](../../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.reading)</sub>
+- По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта могут быть завышены. Это относится и к малым пилотам ASRP. (с оговоркой) <sub>[ref-button-2013-power-failure.reading](../../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.reading)</sub>
 - Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci. (с оговоркой) <sub>[ref-button-2013-power-failure.record](../../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.record)</sub>
 
 </details>
@@ -546,7 +606,7 @@
 
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
-- В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении, около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020). (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
+- В лабораторном исследовании сна (Erlacher & Stumbrys, 2020) после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
 - Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
@@ -563,7 +623,7 @@
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (2)</summary>
 
-- В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции). (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- По рассказу Кристофера Френча, первого автора опытов с кристаллами (80 добровольцев в каждом, опыт 2001 года — двойной слепой), оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью. (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
 - Работа French и коллег доложена на конференции Британского психологического общества в 2001 году; журнальной статьи нет. (с оговоркой) <sub>[ref-french-2001-crystal-power.record](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.record)</sub>
 
 </details>
@@ -585,7 +645,7 @@
 <details><summary><b>Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010</b> (2)</summary>
 
 - Обзор Jain, Mills — о практиках целителей, а не о кристаллах или устройствах. (с оговоркой) <sub>[ref-jain-mills-2010-biofield.reading](../../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.reading)</sub>
-- Внешняя работа: Jain & Mills, 2010. (с оговоркой) <sub>[ref-jain-mills-2010-biofield.record](../../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)</sub>
+- Внешняя работа: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (онлайн 24.10.2009). В PubMed указано исправление 2011 года. (с оговоркой) <sub>[ref-jain-mills-2010-biofield.record](../../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)</sub>
 
 </details>
 
@@ -598,7 +658,7 @@
 
 <details><summary><b>Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010</b> (3)</summary>
 
-- В исследовании с 80 пациентами таблетки, открыто названные плацебо, всё равно улучшали симптомы по сравнению с отсутствием лечения (Kaptchuk и др., 2010). (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
+- По аннотации Kaptchuk и др. (2010), в трёхнедельном рандомизированном исследовании 80 пациентов с синдромом раздражённого кишечника на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
 - Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание для обещаний здоровья. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.reading](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.reading)</sub>
 - Внешняя работа: Kaptchuk и др., 2010, PLoS ONE. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.record](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.record)</sub>
 
@@ -607,7 +667,7 @@
 <details><summary><b>Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021</b> (3)</summary>
 
 - Показана связь спящего с экспериментатором, а не двух спящих между собой. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.asrp-use](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.asrp-use)</sub>
-- Четыре лаборатории показали, что человек в подтверждённом осознанном сне может услышать вопрос и ответить условными сигналами глаз (Konkoly и др., 2021, 36 участников). (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
+- По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
 - Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.record](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.record)</sub>
 
 </details>
@@ -647,7 +707,7 @@
 
 <details><summary><b>Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125</b> (3)</summary>
 
-- Авторы идеи гиперболического поля опубликовали в 2020 году один поисковый эксперимент на ускорителе; результаты названы предварительными, механизм открыт, в Crossref нет цитирующих её работ. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
+- Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» называют результаты предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21», которые она воспроизводит, в этом обзоре независимо не проверяли. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
 - Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.reading](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.reading)</sub>
 - Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.record](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.record)</sub>
 
@@ -670,7 +730,7 @@
 
 <details><summary><b>Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016</b> (3)</summary>
 
-- Около половины людей сообщают хотя бы об одном осознанном сне за жизнь, примерно четверть — об одном в месяц и чаще (Saunders и др., 2016, метаанализ опросов за 50 лет). (с оговоркой) <sub>[ref-saunders-2016-incidence.finding](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
+- По метаанализу Saunders и др. (2016), хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны. (с оговоркой) <sub>[ref-saunders-2016-incidence.finding](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
 - Около половины опрошенных сообщают хотя бы об одном осознанном сне (Saunders и др., 2016). (с оговоркой) <sub>[ref-saunders-2016-incidence.reading](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.reading)</sub>
 - Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197. (с оговоркой) <sub>[ref-saunders-2016-incidence.record](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.record)</sub>
 
@@ -693,7 +753,7 @@
 
 <details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (3)</summary>
 
-- Расчёт физика показал, что квантовые состояния в мозге распадаются примерно в десять миллиардов раз быстрее, чем нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают. (с оговоркой) <sub>[ref-tegmark-2000-decoherence.finding](../../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Хаган, Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года. (с оговоркой) <sub>[ref-tegmark-2000-decoherence.finding](../../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
 - Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили. (с оговоркой) <sub>[ref-tegmark-2000-decoherence.reading](../../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.reading)</sub>
 - Внешняя работа: Tegmark, 2000, Phys. Rev. E. (с оговоркой) <sub>[ref-tegmark-2000-decoherence.record](../../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.record)</sub>
 
@@ -721,18 +781,18 @@
 
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (7)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118: для ²⁸⁹Fl указано около 2,1 с. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
 - Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
-- Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался. (с оговоркой) <sub>[uap-literature-base.moscovium-half-lives](../../../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)</sub>
+- Измеренные периоды полураспада пяти известных изотопов московия меньше секунды. Стабильный изотоп не наблюдался. (с оговоркой) <sub>[uap-literature-base.moscovium-half-lives](../../../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)</sub>
 - NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35). (с оговоркой) <sub>[uap-literature-base.nasa-2023-no-et-source](../../../docs/facts/uap-literature-base.md#uap-literature-base.nasa-2023-no-et-source)</sub>
 - Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
-- Разведка США насчитала 144 сообщения об UAP в 2021 году и 510 к августу 2022-го; большинство охарактеризованных оказались обыденными. (с оговоркой) <sub>[uap-literature-base.odni-report-counts](../../../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)</sub>
+- Оценка разведки США (ODNI) 2021 года охватывала 144 сообщения об UAP. К 30 августа 2022 года их было 510; из 366 новых 163 отнесены к шарам или похожим объектам. (с оговоркой) <sub>[uap-literature-base.odni-report-counts](../../../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)</sub>
 - Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две профильные лаборатории. (с оговоркой) <sub>[uap-literature-base.ubatuba-precedent](../../../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent)</sub>
 
 </details>
 
 
-Нейроны без направления: фактов 132, не оцениваются.
+Нейроны без направления: фактов 143, не оцениваются.
 
 <a id="arithmetic-checks"></a>
 
@@ -748,7 +808,7 @@
 - **[да](../../../tools/reproductions/agro/sensitivity.tsv#L3)** · Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений. [`hyperbolic-agricultural.reanalysis-density`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density) · [код](../../../tools/reproductions/agro/reproduce.py)
 - **[да](../../../tools/reproductions/agro/results.tsv#L4)** · Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять. [`hyperbolic-agricultural.reanalysis-panel`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel) · [код](../../../tools/reproductions/agro/reproduce.py)
 - **[зависит от расчёта](../../../tools/reproductions/aggregate/diagnostics.tsv#L2)** · Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен. [`hyperbolic-blood-plasma.reanalysis-selection`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection) · [код](../../../tools/reproductions/aggregate/reproduce.py)
-- **[нет](../../../tools/reproductions/aggregate/results.tsv#L8)** · Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась. [`hyperbolic-blood-plasma.reanalysis-tail`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [код](../../../tools/reproductions/aggregate/reproduce.py)
+- **[нет](../../../tools/reproductions/aggregate/results.tsv#L8)** · Опубликовано p = 0,027. Названный авторами односторонний биномиальный тест для 11 из 19 при вероятности 1/3 даёт 0,024072. Причина расхождения неизвестна. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась. [`hyperbolic-blood-plasma.reanalysis-tail`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [код](../../../tools/reproductions/aggregate/reproduce.py)
 - **[да](../../../tools/reproductions/yeast/dependence.tsv#L3)** · Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. [`hyperbolic-saccharomyces.reanalysis-correlation`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [код](../../../tools/reproductions/yeast/reproduce.py)
 - **[зависит от расчёта](../../../tools/reproductions/yeast/results.tsv#L19)** · Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. [`hyperbolic-saccharomyces.reanalysis-count`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [код](../../../tools/reproductions/yeast/reproduce.py)
 - **[зависит от расчёта](../../../tools/reproductions/yeast/mix.tsv#L2-L4)** · Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. [`hyperbolic-saccharomyces.reanalysis-mix`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [код](../../../tools/reproductions/yeast/reproduce.py)

@@ -35,12 +35,13 @@ Not for outside use (status: documented): The UAP study graph has a new, unpubli
 
 ### `uap-literature-base.gsi-cause-overstated`
 
-Not for outside use (status: open): Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
+Not for outside use (status: open): For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked.
 
-- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L25
-- **Say (EN):** Not for outside use (status: open): Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не писать, что ИЮПАК признал 115-й элемент из-за повторения в GSI; писать, что он признан 30 декабря 2015 года.
+- **Say (EN):** Not for outside use (status: open): For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В аннотации и заявлении IUPAC по элементу 115 нет указания, что признание вызвано повторением в GSI. Полный текст отчёта не проверен.
+- **Replaces:** `uap-literature-base.gsi-cause-overstated@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.half-life-range-sentence"></a>
@@ -48,12 +49,13 @@ Not for outside use (status: open): Do not say IUPAC accepted element 115 becaus
 
 ### `uap-literature-base.half-life-range-sentence`
 
-Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
+Original claim refuted. Correction — The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s.
 
-- **Status:** refuted · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L65
-- **Say (EN):** Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд.
+- **Say (EN):** Original claim refuted. Correction — The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118: для ²⁸⁹Fl указано около 2,1 с.
+- **Replaces:** `uap-literature-base.half-life-range-sentence@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.iupac-credit-sentence"></a>
@@ -76,10 +78,11 @@ Original claim refuted. Correction — IUPAC recognised element 115 on 30 Decemb
 
 Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measured half-lives run from 20 ms (286Mc, 2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020). No stable isotope has been observed.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L54
-- **Say (EN):** Every known isotope of element 115 decays in under about one second; no stable isotope has been observed.
-- **Говорить (RU):** Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался.
+- **Say (EN):** The five known moscovium isotopes have measured half-lives below one second. No stable isotope has been observed.
+- **Говорить (RU):** Измеренные периоды полураспада пяти известных изотопов московия меньше секунды. Стабильный изотоп не наблюдался.
+- **Replaces:** `uap-literature-base.moscovium-half-lives@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.nasa-2023-no-et-source"></a>
@@ -115,10 +118,11 @@ Original claim refuted. Correction — The 1989 claim repeated an expectation pu
 
 ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US government sources, 80 with multiple sensors, one identified as a deflating balloon; the 2022 annual report counted 510 reports as of 30 Aug 2022, of which 163 of the 366 newly identified were characterised as balloon or balloon-like.
 
-- **Status:** documented · **source support:** supports · **as of** 2023-01-12 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2023-01-12 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/odni2021.md#L15
-- **Say (EN):** US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane.
-- **Говорить (RU):** Разведка США насчитала 144 сообщения об UAP в 2021 году и 510 к августу 2022-го; большинство охарактеризованных оказались обыденными.
+- **Say (EN):** The 2021 ODNI assessment covered 144 UAP reports. By 30 August 2022 the total was 510, with 163 of 366 newly identified reports characterised as balloons or balloon-like.
+- **Говорить (RU):** Оценка разведки США (ODNI) 2021 года охватывала 144 сообщения об UAP. К 30 августа 2022 года их было 510; из 366 новых 163 отнесены к шарам или похожим объектам.
+- **Replaces:** `uap-literature-base.odni-report-counts@2023-01-12`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.track9-card-errors"></a>

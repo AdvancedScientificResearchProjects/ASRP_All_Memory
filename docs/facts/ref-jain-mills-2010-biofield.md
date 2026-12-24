@@ -38,8 +38,9 @@ The review covers practitioner-delivered biofield therapies (Reiki, therapeutic 
 
 Crossref and PubMed (PMID 19856109): International Journal of Behavioral Medicine 17(1):1-16, online 24 Oct 2009; PubMed lists an erratum (Int J Behav Med 2011;18(1):79-82).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
-- **Say (EN):** External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1.
-- **Говорить (RU):** Внешняя работа: Jain & Mills, 2010.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** External reference: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (online 24 October 2009). PubMed lists a 2011 erratum.
+- **Говорить (RU):** Внешняя работа: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (онлайн 24.10.2009). В PubMed указано исправление 2011 года.
+- **Replaces:** `ref-jain-mills-2010-biofield.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24

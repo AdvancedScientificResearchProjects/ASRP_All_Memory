@@ -15,7 +15,7 @@ sources:
   s-1cefe846d6434746706ceb73be03c0c4e38ec5e3207d18386a4b417d442d7c04: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:37
   s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:69
   s-66d4d90895a1c560dec42a93ec6a38fa69b7171bfeaf71366600595879beb19b: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
-  s-456cc5b155b0b0e43d45ecd5eb08f2a973261e321b4afa6be8613f839dc2f1f8: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109
+  s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
   s-8e7ef7c94e0668c13d0025ae4694bd1707a9e93c686fead5c04bd48473e81d23: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:111
   s-b2e3a03b62433274518b041dfbe907b7e2ac0fd55c122a13db997934f40ae774: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
   s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
@@ -192,7 +192,7 @@ statements:
       4 narrowing): "says cocoa induces lucid dreams" narrowed to the interview''s "confirmation of our hypothesis about the
       influence of cacao on induction".'
 - id: press-2024-06-10-economy-of-dreams.tdi-advertising
-  revision: 26a3366c74f083081763e369b83e5e4dbf031112a5f771772fe4c72e0be28878
+  revision: 681060a133c180ac1c607e9f14bc90f66cf157472d83b7a027ac04f4e7d2216d
   order:
   - id
   - claim
@@ -214,17 +214,16 @@ statements:
       product".
     status: stated
     external: caveat
-    say_en: The interview cites an essay by sleep scientists (MIT, Harvard, McGill) on dream-incubation advertising and says
-      an American company reported that 5 of 18 test subjects dreamed of the advertised product; no source for that test is
-      given.
-    say_ru: 'В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская
-      компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан.'
+    say_en: The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised
+      product; it gives no source for the test.
+    say_ru: В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых;
+      источник теста не указан.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2026-11-21
+    supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10
   measurement: {}
   evidence:
     source:
@@ -247,7 +246,7 @@ statements:
       narrowing): "2021 open letter" removed (the interview says "essay" and gives no year); the brand test is the company''s
       report.'
 - id: press-2024-06-10-economy-of-dreams.seven-person-sync
-  revision: dc9f97c5d826692ac781fb74d7de94221571d03afa39f23fa90c1791af21945b
+  revision: 58832bdac2f44b446e2793826f57b2ce81e229eebe534b9288ae2ff0c55ab4e1
   order:
   - id
   - claim
@@ -267,20 +266,20 @@ statements:
       a group of seven people. Using AI ... we were able to identify common elements in the dreams of the entire group."'
     status: stated
     external: 'no'
-    say_en: 'Say only: in a seven-person self-published study, an AI text model found shared elements in dream reports after
-      shared daytime activities; no control group is described in the press text.'
-    say_ru: 'Говорить только так: в самоизданном исследовании с семью участниками ИИ-модель нашла общие элементы в описаниях
-      снов после общих дневных занятий; контрольная группа в тексте прессы не описана.'
+    say_en: In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the
+      interviewee's statement; the press text describes no control group.
+    say_ru: В интервью 2024 года Банченко заявил, что ИИ выявил общие элементы в снах группы из семи человек. Это слова собеседника;
+      контрольная группа в тексте прессы не описана.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2024-06-10-economy-of-dreams.seven-person-sync@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-456cc5b155b0b0e43d45ecd5eb08f2a973261e321b4afa6be8613f839dc2f1f8
+      source_id: s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621
       relation: cited
       support: unknown
       availability: unknown
@@ -495,4 +494,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: ac5af0a4b46dcee5b9011c42fbb82be8f631e3b8ed1531a28f0d79678f94d170
+checksum: 5bed2684897c262de6b587eae252029033eac1a2b78de122d07a92986bcbb558

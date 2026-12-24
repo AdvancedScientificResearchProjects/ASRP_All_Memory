@@ -30,12 +30,12 @@ facts:
   status: proven
   source: sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34
   as_of: '2026-05-12'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.
-  say_ru: Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года.
+  say_en: "The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026."
+  say_ru: "По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration."
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: kazpatent.pct-deemed-withdrawn-2026-05-12@2026-05-12
 - id: kazpatent.filed-by-individuals-no-assignment
   claim: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment
     of the applications to the company is documented (as of 2026-06-06).

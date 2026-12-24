@@ -9,9 +9,9 @@
 
 [Evidence history](../evolution.md)
 
-Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.
+Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper's abstract describes the frequency as stable.
 
-Fact as of (`as_of`) 2026-11-20 · Source checked 2026-11-21 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-11-20 · Source checked 2026-12-24 · Journal cutoff 2026-12-24
 
 E1 · supports · caveat · normal
 

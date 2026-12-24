@@ -8,12 +8,17 @@ metadata:
   entity: era-2020-school
   visibility: public
 sources:
+  s-1a4ca218e38cb6d2e79cc12f3e61f8ac4f39870f41eb6f5b612ff5171421d082: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md:123
+  s-dfce6344bea5ab03bc7a1b0c0afd44be0ee9fde0fa2756bb7b1b807edf40e92e: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml:8
   s-f899f88bea0f3f1b29a25007972a32f6299f0624c2eba41fa8c2d0b68be4aeff: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:139
   s-90bb7743c84d29b221fd3a9fe5f2bb73bee266bc1234de7dc1b2f6b33a6f486c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
   s-050ba142c534b7d63d58e8222b0ea83c96671248cc82b54da844636a59c45046: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:165
   s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
   s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
+  s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
+  s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:5
+  s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1: sources/press/archive/README_pre-showcase_52b5a7a.md:52
   s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:135
   s-e674de348c47a10f2342d52cf4abaaf588ee85f991ae4122e95c8c234e798287: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
   s-02e791ec8546a96b7d92f6e8ea7f64e31c2bf765d13087625b957d2fd2e7e215: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
@@ -28,8 +33,66 @@ sources:
   s-8dd17c4fe3a29af0d9bc95f99b43d13d9f2cd9e0f5d64f00f49cfeb0c4ebe9ac: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:117
   s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
 statements:
+- id: era-2020-school.extrasensory-course-february-2020
+  revision: 2d5dad63ce697f29737a908abfecec801dd47a52a9aada5a0deb7917b4c853f5
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past
+      course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event
+      found in this memory so far.
+    status: stated
+    external: caveat
+    say_en: A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past
+      course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event
+      found in this memory so far.
+    say_ru: Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет
+      прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие
+      школы, найденное пока в этой памяти.
+  qualifiers:
+    as_of: '2020-02-09'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-1a4ca218e38cb6d2e79cc12f3e61f8ac4f39870f41eb6f5b612ff5171421d082
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-dfce6344bea5ab03bc7a1b0c0afd44be0ee9fde0fa2756bb7b1b807edf40e92e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Denis Banchenko
+      publisher: Arcanum12th school
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: era-2020-school.first-gates-course-2020
-  revision: 00b4031df7457d4451b45e40bd4a88e6b501b207ec69cba1f74b9aaeb0eeeb31
+  revision: 9c5536725e864460406de6d60879718dbc227e944d259fa7800b1e295b9938ad
   order:
   - id
   - claim
@@ -48,14 +111,14 @@ statements:
       in later articles).
     status: proven
     external: caveat
-    say_en: Banchenko ran his first dreaming course in summer 2020.
-    say_ru: Банченко провёл первый курс по сновидениям летом 2020 года.
+    say_en: Later articles date The Art of Dreaming course to 27 June–8 August 2020.
+    say_ru: По позднейшим статьям, курс «Искусство сновидения» проходил с 27 июня по 8 августа 2020 года.
   qualifiers:
     as_of: '2020-08-08'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: era-2020-school.first-gates-course-2020@2020-08-08
   measurement: {}
   evidence:
     source:
@@ -180,12 +243,13 @@ statements:
       4 narrowing): "first appears" replaced by "earliest found in these sources".'
     verified_by: provenance-auditor
 - id: era-2020-school.covid-article-published-2020-10-09
-  revision: 32a521c994778640f791cb8acc0b4dea8c35ce87034bba01badfcea0ee9f5e3d
+  revision: 2a10cf13f52c06e03837c1a67eeecc123b5e86c5749f66e9bcbed4755111206b
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - external
@@ -195,22 +259,31 @@ statements:
   - origin
   - verified_by
   assertion:
-    claim: The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09
-      in the media archive metadata.
+    claim: 'The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09
+      in the archive metadata. It is not the earliest school text on the hub: "Why am I so complicated" is dated 2020-09-18.'
     status: proven
     external: caveat
-    say_en: The earliest school-era article in the archive is dated October 2020.
-    say_ru: Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года.
+    say_en: The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school
+      text on the hub is 18 September 2020.
+    say_ru: Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста
+      на хабе — 18 сентября 2020 года.
   qualifiers:
     as_of: '2020-10-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: era-2020-school.covid-article-published-2020-10-09@2020-10-09
   measurement: {}
   evidence:
     source:
       source_id: s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
       relation: cited
       support: unknown
       availability: unknown
@@ -222,7 +295,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: era-2020-school.press-mentions-2021-2024
-  revision: c9d9c22220224df73bb0a5b6512146570fa7069ca85aede288f6155961d9b734
+  revision: 632b2abfca7929d52bbdfa5654c51c1f85f599e2f251faff0229b13121495ce4
   order:
   - id
   - claim
@@ -236,23 +309,40 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml,
-      line 5).
+    claim: The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party
+      coverage, but eight of the 28 items that were read are written or co-written by ASRP people.
     status: proven
     external: caveat
-    say_en: Press mentions of ASRP and its founders span 2021 to mid-2024.
-    say_ru: Упоминания в прессе охватывают период с 2021 до середины 2024 года.
+    say_en: ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight
+      of the 28 read were written or co-written by ASRP people.
+    say_ru: В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь
+      из 28 прочитанных написаны людьми ASRP или при их участии.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: era-2020-school.press-mentions-2021-2024@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a
+      source_id: s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1
       relation: cited
       support: unknown
       availability: unknown
@@ -262,7 +352,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:facts-2026-12-24
+    note: 'New version 2026-12-24: "third-party" removed from the claim. The eight items are located in press-mentions-archive-2021-2024.typology;
+      one of them, the AiF item of 2022-02-22, is co-bylined.'
 - id: era-2020-school.channels-17-15-daat-artifact
   revision: 3c1510b4048f1a1646f9435f69e830f44a965ab625d174937ab01b7b34edd992
   order:
@@ -386,7 +478,7 @@ statements:
   disputes: []
   extensions: {}
 - id: era-2020-school.first-published-on-medium-facebook
-  revision: b416fb4b89455f3d6642a10dbfa5afcb3231cc2f732ab4d94b38ba05403b94de
+  revision: 7a543b81e572bc4d9f9f3fe68d84a9b74455dc7a76bcba7e65ba5eb1faada1b6
   order:
   - id
   - claim
@@ -402,19 +494,22 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles (for example
-      "first publication of this material was on Medium on 14 November 2020"); the hub publish dates of that layer share an
-      identical time of day, a sign of bulk import, so day-level dates are only approximate.
+    claim: 'One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is
+      also its hub publish date; other lessons of that layer only name Medium or the author''s Facebook profile as a source
+      to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is
+      not informative.'
     status: proven
     external: caveat
-    say_en: The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site.
-    say_ru: Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы.
+    say_en: One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Other
+      lessons only name Medium or Facebook as a source.
+    say_ru: Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Другие
+      уроки только называют Medium или Facebook источником.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: era-2020-school.first-published-on-medium-facebook@2020-11-14
   measurement: {}
   evidence:
     source:
@@ -516,4 +611,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 8abc9a781d2f772b1b206e83eb0bc897fd8063bd55e7b7f06ccfc89949e96d39
+checksum: e368af0c731baa4223469807ee12b20036e2c9ebc5844c3c590d5b85a014d9f5

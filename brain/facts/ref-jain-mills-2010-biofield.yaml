@@ -9,12 +9,12 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1.'
-  say_ru: 'Внешняя работа: Jain & Mills, 2010.'
-  supersedes: null
+  say_en: "External reference: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (online 24 October 2009). PubMed lists a 2011 erratum."
+  say_ru: "Внешняя работа: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (онлайн 24.10.2009). В PubMed указано исправление 2011 года."
+  supersedes: ref-jain-mills-2010-biofield.record@2026-11-20
   origin: agent:2026-11-20
 - id: ref-jain-mills-2010-biofield.finding
   claim: 'The abstract reports a systematic review of 66 clinical studies of biofield therapies (Reiki, therapeutic touch,

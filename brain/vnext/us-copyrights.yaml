@@ -130,7 +130,7 @@ statements:
       archive: unknown
     note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
 - id: us-copyrights.hub-three-related
-  revision: 63a6911313fec9a8d4dee963650ec8c0cbb1f8b4f3cdfa4752ac188ddaaca231
+  revision: 7a51e0714c51807da6f4018473c060942590f544425cdaf66ecca0485670a1b6
   order:
   - id
   - claim
@@ -152,14 +152,16 @@ statements:
       course), which the hub does not link to a family.
     status: proven
     external: caveat
-    say_en: 3 related US copyright registrations - records of works, not patents.
-    say_ru: 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
+    say_en: The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for
+      the tarot course. These registrations cover works, not patents or patent applications.
+    say_ru: Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть
+      четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: us-copyrights.hub-three-related@2026-12-21
   measurement:
     value: 3
     unit: count
@@ -175,4 +177,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e0b7479d9d72438628abcbd3d14ea29d75c18094c3bec212340e15bf63c6c921
+checksum: eb8a4ba6d3ec56dc96d5cae5ace2ce1c3acaca72401172f1531010d69e13dd8e

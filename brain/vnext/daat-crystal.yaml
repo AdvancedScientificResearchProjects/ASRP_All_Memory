@@ -9,6 +9,8 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f: sources/ecosystem-map/docs/VALUATION.md:46
+  s-523857b7b732697d2896b0bb68c32235a27f84afd48193091bbaa18b3a50dee3: sources/ecosystem-map/README.md:307
 statements:
 - id: daat-crystal.definition
   revision: ea2e5a72a3b062a0232fb687272b720d294726685c2c6a1ecb563d30202be40e
@@ -53,4 +55,54 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: c276104fd64d42976dbea24d71abcf1b665d2991879e6e43de4c03e90eec42bb
+- id: daat-crystal.current-status
+  revision: c1c390bcca00437885f7eee5ba9b05b53d1490421079cc27b4951462f641845d
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no
+      delivery is documented.'
+    status: open
+    external: caveat
+    say_en: 'No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no
+      delivery is documented.'
+    say_ru: 'Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не
+      проверено); поставка не задокументирована.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-523857b7b732697d2896b0bb68c32235a27f84afd48193091bbaa18b3a50dee3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 6953776f5f84e48cc0abd0dd5c469d8625d8ec25d71899b6cf7e1fa484149c9b

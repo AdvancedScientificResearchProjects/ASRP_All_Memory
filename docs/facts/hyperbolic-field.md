@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/directions/hyperbolic-field.md) · 
 The only publication on the field is the self-published article with DOI 10.66082/asrp-2026-003; its authors call the conclusions preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter is proprietary so external replication is not possible.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Results so far are preliminary, self-published, and not independently replicated.
 - **Говорить (RU):** Результаты предварительные, самоопубликованные и независимо не воспроизведены.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

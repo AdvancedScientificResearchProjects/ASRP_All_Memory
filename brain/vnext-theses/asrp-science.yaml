@@ -30,14 +30,14 @@ statements:
   - id: asrp-science.s-jrn-3#t5
     text_en: 5 of 12 percentages in article 001 do not recompute from their own before/after.
 - statement: asrp-science.s-jrn-4
-  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
+  revision: 5b7f689fdfc2ce0d9858e149e5344e503a771d4b4c43864e59a66ec9ae32a808
   theses:
   - id: asrp-science.s-jrn-4#t1
     text_en: 'The claim for article 003 (hyperbolic field) reads: ''confirmed, though preliminary, empirical line''; patent.'
   - id: asrp-science.s-jrn-4#t2
     text_en: The article's text itself says it is not proof.
   - id: asrp-science.s-jrn-4#t3
-    text_en: The only significant blind detector has p=0.027, which does not survive Bonferroni.
+    text_en: The only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni.
   - id: asrp-science.s-jrn-4#t4
     text_en: External replication is excluded.
   - id: asrp-science.s-jrn-4#t5
@@ -45,7 +45,7 @@ statements:
   - id: asrp-science.s-jrn-4#t6
     text_en: The patent is an application not granted.
   - id: asrp-science.s-jrn-4#t7
-    text_en: OSF yeast is unavailable (HTTP 401).
+    text_en: The yeast registration on OSF is not public (HTTP 401).
 - statement: asrp-science.s-jrn-5
   revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
   theses:

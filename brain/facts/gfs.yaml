@@ -80,11 +80,11 @@ facts:
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p18
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: ok
-  say_en: Each later ASRP paper in the forecasting line cites the earlier ones.
-  say_ru: Каждая следующая статья линии прогнозирования цитирует предыдущие.
-  supersedes: null
+  say_en: "The 2024 forecasting paper cites three earlier ASRP works (lucid-dream induction, dream synchronisation, Banchenko-Market); the 2025 white paper cites the 2023 Banchenko-Market paper."
+  say_ru: "Статья 2024 года о прогнозировании ссылается на три ранние работы ASRP (индукция осознанных снов, синхронизация снов, Banchenko-Market), а whitepaper 2025 года — на статью Banchenko-Market 2023 года."
+  supersedes: gfs.publication-chain-cites@2026-11-20
   origin: agent:2026-11-20
   note: page numbers are PDF pages; verified by text extraction 2026-11-20
 - id: gfs.paper-2024-dream-count-breakdown
@@ -97,11 +97,11 @@ facts:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   - closed ASRP materials
   as_of: '2024-07-04'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
-  say_ru: В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
-  supersedes: null
+  say_en: "The 2024 paper assigns 16 of 158 dreams to the supposed near future. Its three categories account for 136 dreams, leaving 22 unclassified."
+  say_ru: "По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему. Три категории охватывают 136 снов, ещё 22 не классифицированы."
+  supersedes: gfs.paper-2024-dream-count-breakdown@2024-07-04
   origin: agent:2026-11-20
   note: Arithmetic gap (136 vs 158) found by the writing agent on 2026-11-20.
 - id: gfs.paper-2024-self-critique
@@ -125,3 +125,17 @@ facts:
     собственная регрессия на десяти строках значимого эффекта не показывает.'
   supersedes: null
   origin: agent:2026-11-20
+- id: gfs.current-status
+  claim: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+  status: proven
+  source: sources/research-hub/docs/studies/global-forecasting-system.md:34
+  also:
+  - sources/research-hub/docs/studies/global-forecasting-system.md:26
+  - https://asrp.tech/en/researches
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+  say_ru: Research Hub описывает GFS как предложенную концепцию, не развёрнутую; сайт ставит метку Active.
+  supersedes: null
+  origin: agent:2026-12-24

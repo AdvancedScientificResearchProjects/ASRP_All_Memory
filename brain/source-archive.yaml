@@ -217,6 +217,42 @@
     - title
     - type
   wayback: null
+- url: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: crossref
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    authors:
+    - Denis Banchenko
+    - Grivtcova Irina
+    - Mykhailo Mykhailovich Kapustin
+    - Ivan Savelev
+    - Sofya Reshetnyak
+    published: '2024-07-27'
+    publisher: Center for Open Science
+    type: posted-content
+    doi: 10.31219/osf.io/trbq5_v1
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 10f70137f0480b304b6be6987c58733475c82344517b27bac3ecd749a75341c4
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://api.crossref.org/works/10.31219/osf.io/yq5wt
   class: registry
   state: live
@@ -1003,6 +1039,35 @@
     - type
     - withdrawn
   wayback: null
+- url: https://api.osf.io/v2/preprints/trbq5/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: osf
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    type: preprints
+    id: trbq5_v1
+    published: '2024-07-27'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://api.osf.io/v2/preprints/trbq5/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: fbdbef5e3af7f40bfdb83006951c4eaebb063b7bb1b43a441259b85f877d17c4
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
 - url: https://api.osf.io/v2/preprints/yq5wt/
   class: registry
   state: live
@@ -1124,6 +1189,21 @@
     - status
     - types
   wayback: null
+- url: https://asrp.art/en
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://asrp.art/en
+    http: 200
+    media_type: text/html
+    bytes: 72805
+    text_sha256: c1f4982dcd509271f2c589d6d62d65f6aa84653ba86af006c4db12c58c8b0762
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   class: page
   state: refused
@@ -6107,6 +6187,42 @@
     text_recipe: null
     fields: null
   wayback: []
+- url: https://doi.org/10.31219/osf.io/trbq5_v1
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: crossref
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    authors:
+    - Denis Banchenko
+    - Grivtcova Irina
+    - Mykhailo Mykhailovich Kapustin
+    - Ivan Savelev
+    - Sofya Reshetnyak
+    published: '2024-07-27'
+    publisher: Center for Open Science
+    type: posted-content
+    doi: 10.31219/osf.io/trbq5_v1
+  checks:
+  - taken: '2026-12-24T18:16:47Z'
+    final_url: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 10f70137f0480b304b6be6987c58733475c82344517b27bac3ecd749a75341c4
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.31275/20222415
   class: doi
   state: live
@@ -7071,6 +7187,35 @@
     - type
     - withdrawn
   wayback: null
+- url: https://osf.io/trbq5
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  via: osf
+  record:
+    title: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation
+      for inducing lucid dreams within the framework of the “Bancheko Extended Algorithm,” and its application in the “Global Forecasting
+      System,” serves as a means of transferring transcendental states of consciousness within the “Bancheko-Technology Set”
+    type: preprints
+    id: trbq5_v1
+    published: '2024-07-27'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-24T18:16:47Z'
+    final_url: https://api.osf.io/v2/guids/trbq5/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: fbdbef5e3af7f40bfdb83006951c4eaebb063b7bb1b43a441259b85f877d17c4
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
 - url: https://osf.io/vxkum
   class: registry
   state: refused
@@ -7086,6 +7231,22 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://play.google.com/store/apps/details?id=tech.asrp.tarot
+  class: page
+  state: not_checked
+  pending: retry
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://play.google.com/store/apps/details?id=tech.asrp.tarot
+    http: 404
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
 - url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   class: registry
   state: live
@@ -7850,6 +8011,23 @@
     text_recipe: null
     fields: null
   wayback: []
+- url: https://theta-euro.com/block-jam/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://theta-euro.com/block-jam/
+    http: 200
+    media_type: text/html
+    bytes: 159073
+    text_sha256: be94aaaa0eaa91df85e192a8e941e2b6348122faf474893436e87ed944fecd95
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260515050328
+  - 20260818145222
 - url: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   class: page
   state: live
@@ -7910,6 +8088,66 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:17Z'
+    final_url: https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+    http: 200
+    media_type: text/html
+    bytes: 297124
+    text_sha256: 55a08775bff62ce7cd77961615b7e7adf35d8bd05b3c54cffafbb847b46f160c
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:27Z'
+    final_url: https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
+    http: 200
+    media_type: text/html
+    bytes: 459480
+    text_sha256: aa04f773d08a6e635618e242011e8f0c08013d03b21e5155c4473282dd9a30fe
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:38Z'
+    final_url: https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/
+    http: 200
+    media_type: text/html
+    bytes: 157133
+    text_sha256: c55b3e2f3baebf4350f1a6786e14ccb1a0baf6bc52a9f737dc9859c1cdbe5938
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:47Z'
+    final_url: https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html
+    http: 200
+    media_type: text/html
+    bytes: 299841
+    text_sha256: 2bfe7cd205012b31975f15121f5750ba1730fcda1b07c2f60aad653529b4a672
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
   class: page
   state: live
@@ -7941,6 +8179,13 @@
     text_sha256: 93320f4c2ceba07ca34e52c9f0fe4a26c4c84c08d80d9cb9fba78549aba4d617
     text_recipe: t1
     fields: null
+  wayback: []
+- url: https://www.facebook.com/asrp.tech/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
   wayback: []
 - url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full
   class: page
@@ -7976,6 +8221,20 @@
   wayback:
   - 20240629063844
   - 20261208130205
+- url: https://www.instagram.com/asrp.media/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: null
 - url: https://www.researchgate.net/publication/370913525
   class: page
   state: not_checked
@@ -8047,6 +8306,83 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://www.tiktok.com/@arcanum12th
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://www.tiktok.com/@arcanum12th
+    http: 200
+    media_type: text/html
+    bytes: 410462
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
+- url: https://www.tiktok.com/@asrp.art
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:06Z'
+    final_url: https://www.tiktok.com/@asrp.art
+    http: 200
+    media_type: text/html
+    bytes: 410295
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
+- url: https://www.tiktok.com/@asrp.media
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:07Z'
+    final_url: https://www.tiktok.com/@asrp.media
+    http: 200
+    media_type: text/html
+    bytes: 412788
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback:
+  - 20240704131738
+- url: https://www.tiktok.com/@asrp.science
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:09Z'
+    final_url: https://www.tiktok.com/@asrp.science
+    http: 200
+    media_type: text/html
+    bytes: 409327
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback:
+  - 20260305131426
+- url: https://www.tiktok.com/@asrp.tech
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:10Z'
+    final_url: https://www.tiktok.com/@asrp.tech
+    http: 200
+    media_type: text/html
+    bytes: 414044
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
 - url: https://www.udemy.com/user/denis-banchenko/
   class: page
   state: not_checked
@@ -8054,3 +8390,103 @@
   checked: null
   checks: []
   wayback: null
+- url: https://www.youtube.com/@ASRPart
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:04Z'
+    final_url: https://www.youtube.com/@ASRPart?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 936913
+    text_sha256: f3409dc23a9fc139fd00c30c8e8db81a94d450f84a0761846b96cbfaeaa27969
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://www.youtube.com/@ASRPfashion
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:07Z'
+    final_url: https://www.youtube.com/@ASRPfashion?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 918424
+    text_sha256: daa9167a37bb56e06aba7d2eafb74ff326acf42c4f33c8b121f7dc086051ea9f
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://www.youtube.com/@ASRPmedia
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:09Z'
+    final_url: https://www.youtube.com/@ASRPmedia?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 1019985
+    text_sha256: fa5fc7dc2c6266ab873f14e246ca62842ebae9428fd2dc09848ce355b2c19650
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250701223606
+- url: https://www.youtube.com/@ASRPtech
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:11Z'
+    final_url: https://www.youtube.com/@ASRPtech?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 991107
+    text_sha256: 4ae6cb1bc72c40cd869d8b407dfcf091880635a36e75521ecf5f51aaf4e0c8ea
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251009001713
+- url: https://www.youtube.com/@Arcanum12th
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:46:14Z'
+    final_url: https://www.youtube.com/@Arcanum12th?cbrd=1&ucbcb=1
+    http: 200
+    media_type: text/html
+    bytes: 917234
+    text_sha256: 58ca08bf83f83d27daf478b254c8945055112287dd73770efbae0ec4f24b6a4c
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:16:46Z'
+    final_url: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
+    http: 200
+    media_type: application/pdf
+    bytes: 464014
+    text_sha256: 90eb553af48b351829a7573b7d042fd2c0a76803cbf2ddb29505b940a4de8165
+    text_recipe: file
+    fields: null
+  wayback:
+  - 20251008195435
+- url: https://x.com/ASRPtech
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []

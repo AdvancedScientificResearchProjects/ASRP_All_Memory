@@ -12,6 +12,8 @@ sources:
   s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a: https://doi.org/10.17605/OSF.IO/JGT3H
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-7cbc85af5fc4ec6b0f6f9520f9e24542791b1a4624e8c3b3cbbff048c08069ab: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:17
+  s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246: sources/research-hub/docs/families/hyperbolic-field.md:42
+  s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754: sources/ecosystem-map/README.md:337
 statements:
 - id: hyperbolic-plants.osf-prereg-jgt3h
   revision: b9d05b704edef8e1acbc04854b2a23acdde5cd95117bf24d9c8fd74ca283bc17
@@ -75,7 +77,7 @@ statements:
       2026-04-10 (DataCite), which does not certify a pre-registration of the plants study. Matches the astra edit, no wording
       change.'
 - id: hyperbolic-plants.pilot-data-lives-in-agricultural
-  revision: 6c3d80baac856a3dc69bac60790ea697f4561b7b3064aaa4936919a827aca045
+  revision: f066859261dff8c7af88473d2029bda38210b595cb1d1d0c24721a9e8837bda5
   order:
   - id
   - claim
@@ -98,14 +100,16 @@ statements:
       mean one study is recorded as open elsewhere in the memory.
     status: stated
     external: caveat
-    say_en: The only plant data so far belong to the agricultural study's pilot.
-    say_ru: Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.
+    say_en: On 20 November 2026 all plant material found in memory was in the agricultural study repository. Whether that
+      study and the "Plants Study" are the same remains open.
+    say_ru: На 20.11.2026 все найденные в памяти материалы о растениях лежали в репозитории аграрного исследования. Одно ли
+      это исследование с «Plants Study», не установлено.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-plants.pilot-data-lives-in-agricultural@2026-11-20
     derived_from:
     - hyperbolic-agricultural.c21-pilot
     independent_sources: 1
@@ -127,4 +131,54 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     verified_by: agent:memory-verify-2026-11-21
-checksum: 7721ad2b7f4e696ac917545706c2c23ba9defccd813117dc7c62002086344659
+- id: hyperbolic-plants.current-status
+  revision: c4e9d3eb4d9cd543d0997dbed6619e175bebc74186e2569771bb8707c6b2fbe8
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
+      whether it was made.'
+    status: proven
+    external: caveat
+    say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
+      whether it was made.'
+    say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
+      ли она.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 8d31dc94bdcd2b6fa94a3ed87ebace0387789615bfc8bb27777d7e7216663fa3

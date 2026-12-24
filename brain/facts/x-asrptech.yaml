@@ -2,15 +2,33 @@ entity: x-asrptech
 visibility: public
 facts:
 - id: x-asrptech.announcements
-  claim: X (Twitter) @ASRPtech is active; announcements.
+  claim: The channel inventory lists X (Twitter) @ASRPtech as active, for announcements; the inventory gives no post dates.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184
-  as_of: '2026-11-19'
-  checked: '2026-12-21'
-  external: ok
-  say_en: ASRP posts announcements on X.
-  say_ru: ASRP публикует анонсы в X.
-  supersedes: null
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: ASRP has an X account meant for announcements; whether it is active is not established.
+  say_ru: У ASRP есть аккаунт в X для анонсов; активен ли он, не установлено.
+  supersedes: x-asrptech.announcements@2026-11-19
   verified_by: provenance-auditor
   note: self-description
+- id: x-asrptech.current-status
+  claim: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.'
+  status: open
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184
+  also:
+  - https://x.com/ASRPtech
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+    dates.'
+  say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей,
+    ни дат.'
+  supersedes: null
+  origin: agent:2026-12-24

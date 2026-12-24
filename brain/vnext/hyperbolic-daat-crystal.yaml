@@ -11,9 +11,11 @@ sources:
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
+  s-fec57c2b3a4cb4e9025f0523b007953c840049527de1fb5d73b479253bbf7024: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:34
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
 - id: hyperbolic-daat-crystal.osf-m9h6g
-  revision: dfb482811462d6816f9bf1173e8546516610bf280ea69deab4908dde96a765ad
+  revision: 305cf979c6ff9eb4dfe113e8ac726a6e525043fe1bb2541261d5d131e56c641e
   order:
   - id
   - claim
@@ -27,7 +29,8 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
+    claim: 'Claim: ''osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026)''. The OSF API returns a user account for
+      m9h6g, not a protocol or a registration.'
     status: refuted
     external: caveat
     say_en: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration,
@@ -36,7 +39,7 @@ statements:
       версию или дату протокола.
   qualifiers:
     as_of: 2026-03
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-daat-crystal.osf-m9h6g@2026-12-20
   measurement: {}
@@ -110,4 +113,54 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e0be4eac9f29fc6603a8e5285d74abf475029f29cff9162d839c421877e4b8cc
+- id: hyperbolic-daat-crystal.current-status
+  revision: 620750d5120bcfd3bf51958231924be793f9a403e747d1493b171886157a821e
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
+      an unpublished repository and no results claimed.'
+    status: open
+    external: caveat
+    say_en: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
+      an unpublished repository and no results claimed.'
+    say_ru: 'Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название
+      и семейство, неопубликованный репозиторий и отсутствие заявленных результатов.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-fec57c2b3a4cb4e9025f0523b007953c840049527de1fb5d73b479253bbf7024
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 6a69fa71f9e15755b12d49376235e2ccbb2d45683af929325eaa50f1c34059db

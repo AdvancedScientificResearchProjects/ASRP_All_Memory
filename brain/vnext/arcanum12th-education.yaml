@@ -8,6 +8,8 @@ metadata:
   entity: arcanum12th-education
   visibility: public
 sources:
+  s-7ce7fa74825a954a762affc82bfc139831963440cd55c3a5986ab3c087b8fa4f: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md:51
+  s-f91538d5588aa253e9e44de2eb24079c61811fa42905b824b2750f6e525f9d30: sources/press/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml:5
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1: https://arcanum12th.education/en
   s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d: sources/knowledge/arcanum12th-documents/metadata.yaml:31-34
@@ -15,7 +17,7 @@ sources:
   s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba: sources/knowledge/arcanum12th-documents/documents/README.md:19-22
   s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b: sources/knowledge/arcanum12th-documents/documents/README.md:46-113
   s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:52-56
-  s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:151-153
+  s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:152-154
   s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:72-73
   s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7: sources/knowledge/arcanum12th-documents/topics/README.md:7
   s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514: sources/knowledge/arcanum12th-documents/topics/README.md:11
@@ -75,9 +77,65 @@ sources:
   s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49: ext/ASRP_Courses_Catalog/metadata.yaml:28
   s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868: ext/ASRP_Courses_Catalog/metadata.yaml:26
   s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6: ext/ASRP_Courses_Catalog/metadata.yaml:27
+  s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482: https://arcanum12th.education/en/courses
 statements:
+- id: arcanum12th-education.cto-says-llm-agents-in-platform
+  revision: 0a423cfc4958b7f7c7c66d7c12f7aae6a3bc7e4c7d92a42b0bc04efe899e71de
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments,
+      tests and dialogues. The article gives no launch date, number of students or evaluation.
+    status: stated
+    external: caveat
+    say_en: In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments,
+      tests and dialogues. The article gives no launch date, number of students or evaluation.
+    say_ru: В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th
+      с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет.
+  qualifiers:
+    as_of: '2025-09-01'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-7ce7fa74825a954a762affc82bfc139831963440cd55c3a5986ab3c087b8fa4f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f91538d5588aa253e9e44de2eb24079c61811fa42905b824b2750f6e525f9d30
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP's CTO
+      publisher: habr.com
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-education.catalogue-14-courses
-  revision: 483344932c73b5ae5526471db52a9cb76e2f63834bcf94d9a9f6e3112aeb5607
+  revision: c5c0d6b4c534840fb04466d6a9678c85f70e3a12362755a5746305622358be8e
   order:
   - id
   - claim
@@ -95,14 +153,14 @@ statements:
     claim: The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
     status: proven
     external: ok
-    say_en: The platform catalogue has 14 courses.
-    say_ru: В каталоге платформы 14 курсов.
+    say_en: The catalogue showed 14 courses on 9 July 2026.
+    say_ru: 09.07.2026 каталог показывал 14 курсов.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: arcanum12th-education.catalogue-14-courses@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -118,7 +176,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.lessons-zero-8-of-14
-  revision: 56f5128edfce7f5464ee772faa43c91e84dbf2525cb8128f453a78bffc91fd1a
+  revision: 8a78550d1c07eb793b63425911692941cd9a3a1dde8f4018baf49a51827a3654
   order:
   - id
   - claim
@@ -136,14 +194,14 @@ statements:
     claim: 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
     status: proven
     external: caveat
-    say_en: Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction.
-    say_ru: У половины курсов каталога на 2026-07-09 не было видимых уроков.
+    say_en: In the 9 July 2026 extract, 8 of 14 courses showed zero lessons.
+    say_ru: В выгрузке от 09.07.2026 у 8 из 14 курсов было видно 0 уроков.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: arcanum12th-education.lessons-zero-8-of-14@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -208,7 +266,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.hub-article-counts-disagree
-  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  revision: b299d53162aff7dc53b1863971e2094f5192e21007fb62b440ebd590a5e710b8
   order:
   - id
   - claim
@@ -273,7 +331,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+    - source_id: s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2
       relation: cited
       support: unknown
       availability: unknown
@@ -356,7 +414,7 @@ statements:
     note: 'Verifier 2026-11-21: the writer''s layer counts (14+21+11+2+21) summed to 69, not 68; approximate counts marked
       "about"; the topic index rows sum to 65.'
 - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts
-  revision: d28c3c4e166b421422f97f17aad9a394d15c1337d6711dd3d786d00b5d56c3e4
+  revision: 818e5bc37775bef9cc29939a529078171ee8f4fdf873c1ed00cccb22394b2a59
   order:
   - id
   - claim
@@ -379,14 +437,14 @@ statements:
       Student counters shown beside them are site-reported and unverified.
     status: proven
     external: caveat
-    say_en: The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course.
-    say_ru: На сайте школы есть курс осознанных сновидений из 33 уроков и курс таро из 25 уроков.
+    say_en: On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons.
+    say_ru: 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -478,7 +536,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: arcanum12th-education.catalogue-lessons-62-of-14
-  revision: 4e548eb0e3f04a7cc7559af9f839f8e60806ff6cf2fc926eaea0a4297d814003
+  revision: 5255a0c0d1c5e1fac31bfc806c3ec141ba8f0b7c2a9f8cf961f23ac3bef1ba25
   order:
   - id
   - claim
@@ -499,14 +557,14 @@ statements:
       no card.'
     status: proven
     external: caveat
-    say_en: On the live platform two courses (lucid dreams, tarot) carry most of the lessons.
-    say_ru: На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро).
+    say_en: On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons.
+    say_ru: 09.07.2026 на курсы по осознанным снам и таро приходилось 58 из 62 видимых уроков.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09
   measurement: {}
   evidence:
     source:
@@ -1190,4 +1248,49 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e7f34ef115e00c3fd3bd65a99537288a90da826f269397683a8676cda741ffd1
+- id: arcanum12th-education.current-status
+  revision: 05f49a9b1f88153398312d1b1032c1619364f53e4d95817cc7f135e7a00a45e6
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+    status: stated
+    external: caveat
+    say_en: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no
+      lessons.
+    say_ru: Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: arcanum12th.education
+      archive: unknown
+checksum: 32f34b580d7289c9eb6aaf715e4782d2f3df8a2966a534918a917d93825b595e

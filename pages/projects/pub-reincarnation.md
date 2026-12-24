@@ -36,7 +36,7 @@ A theoretical article by 7 authors, dated 2026-05-17, with the self-published DO
 | Raw data public | Not applicable; no data of its own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 | Code public | Not applicable |
 | Independent replication | Not applicable; no experiment [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
-| Publication | DOI 10.66082/asrp-2026-002, self-published by ASRP, dated 2026-05-17, not independently peer-reviewed [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17). ASRP.science is ASRP's own journal; peer review is stated but no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
+| Publication | DOI 10.66082/asrp-2026-002, self-published by ASRP, dated 2026-05-17, no independent peer review documented [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17). ASRP.science is ASRP's own journal; peer review is stated but no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
 | State | Published theoretical article; the journal DOI list holds three articles with ASRP DOIs [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles) |
 
 ## Reported numbers
@@ -51,7 +51,7 @@ A theoretical article by 7 authors, dated 2026-05-17, with the self-published DO
 - The fifth aspect is boxed as "not an empirically confirmed scientific theory", with no direct experimental verification, treated as a philosophical-metaphysical ontology; every subsection of section 7 is headed as speculative [f:pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.md#pub-reincarnation.speculative-disclaimer).
 - The tarot section states that no independent claims about predictive power or empirical verifiability are made [f:pub-reincarnation.tarot-section-no-predictive-claim](../../docs/facts/pub-reincarnation.md#pub-reincarnation.tarot-section-no-predictive-claim).
 - The article builds on ASRP's three earlier dream papers as its hypotheses [f:pub-reincarnation.cites-own-papers](../../docs/facts/pub-reincarnation.md#pub-reincarnation.cites-own-papers).
-- The journal's article is self-published; it is not independently peer-reviewed [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17).
+- The journal's article is self-published; no independent peer review is documented [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17).
 - The ASRP.science claim of peer review is stated only; do not read it as peer-reviewed [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
 
 ## What it does not show

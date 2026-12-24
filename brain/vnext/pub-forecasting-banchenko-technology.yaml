@@ -11,6 +11,8 @@ sources:
   s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43: https://doi.org/10.33425/2690-8077.1119
   s-be98424c9b50b26d44654b44fe4a133d7434a2c8ab91ff0b1bdbcd1b436473ef: sources/research-hub/metadata.yaml:553-554
   s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a: sources/research-hub/metadata.yaml:553
+  s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  s-ddf8c15e153de0c952e1b2833ea70831fab52d4e90a2efd273c8bd314b4169b8: https://api.crossref.org/works/10.33425/2690-8077.1119
   s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-238adb9e98d8f9e4d70815553911066b07f883d50fcce69b021a70c45ab6503e: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   s-b21f37771850eeace2277991c6d6dd6b25607cf30407c3c6ae9e5db66dfd3b7f: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
@@ -22,10 +24,8 @@ sources:
   s-493f6c50eec047055423e42269857b7a050574db034b57eebaf4e33aeaf80d06: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
   s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
-  s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
   s-ae4cbd1551b212fe30a2ca683e924a391a0cfcade328b966da2414dc0e2b11f5: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:4
   s-3f1c79fea91ef51c1f27b8fc3e38f3d7c7a2e805f13677faeb65ba305b20caab: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3
-  s-ddf8c15e153de0c952e1b2833ea70831fab52d4e90a2efd273c8bd314b4169b8: https://api.crossref.org/works/10.33425/2690-8077.1119
   s-8b9c55dfffa834e71481a197bf8794395597fc8ec44a2abe7cca9dcc1a56b155: https://portal.issn.org/resource/ISSN/2690-8077
   s-1f66f234bc4e6c455542bbcf0f5f8909263ea50891176ab41bbbdd7a450ac79a: https://api.openalex.org/sources/issn:2690-8077
 statements:
@@ -192,7 +192,7 @@ statements:
       publisher: SciVision Publishers LLC
       archive: unknown
 - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024
-  revision: 8fb845f70dccbae3b495f541d2f44494931bc7bc726606065b0880b4922c0504
+  revision: 26a39f4d2dc1daf7496f46bce6b16acb3b9d653c07803ee7e9a6c0ef785b665d
   order:
   - id
   - claim
@@ -208,26 +208,42 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: 'Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.'
+    claim: 'The first page of the forecasting paper (publisher PDF) prints: received 21 June 2024, accepted 30 June 2024,
+      publication date 4 July 2024. Crossref gives 2024-06-30 as the date of online publication, the same day as the printed
+      acceptance; its record was created on 2024-07-05.'
     status: stated
     external: caveat
-    say_en: The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024.
-    say_ru: Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.
+    say_en: The forecasting methodology paper was received on 21 June 2024, accepted on 30 June and published on 4 July 2024,
+      as printed in the paper. Crossref lists 30 June 2024 as the online date; cite 4 July 2024 as the publication date.
+    say_ru: Статья о методологии прогнозирования получена 21 июня 2024, принята 30 июня и опубликована 4 июля 2024 — так напечатано
+      в самой статье. В Crossref датой онлайн-публикации указано 30 июня 2024; датой публикации называть 4 июля 2024.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-forecasting-banchenko-technology.submit-accept-publish-2024@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ddf8c15e153de0c952e1b2833ea70831fab52d4e90a2efd273c8bd314b4169b8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
       relation: cited
       support: unknown
@@ -242,8 +258,8 @@ statements:
       author: unknown
       publisher: SciVision Publishers LLC
       archive: unknown
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
+    note: 'New version 2026-12-24: the two dates are kept apart. Why the publisher sent Crossref the acceptance date is not
+      known. Re-sourced 2026-12-19 to the public record (ADR-0009 D4, A14).'
 - id: pub-forecasting-banchenko-technology.regression-tables-values
   revision: 7c20855593b6625f63ccb9007ee455a916bf1e3cd6a37a827f66a06276b4f9b1
   order:
@@ -760,7 +776,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-forecasting-banchenko-technology.venue-status-2026-11-20
-  revision: fddfc4b7e021496d165566203bf40470ba3a2ace2dbd5881bf8073569d8f48e6
+  revision: d222734ae4d876c4537bf905439d8d73994bc079e75429788a9977cf9bb6819f
   order:
   - id
   - claim
@@ -775,12 +791,13 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Web check 2026-11-20: the DOI is registered in Crossref by SciVision Publishers LLC (''Japan Journal of Research'',
-      ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30, cited-by
-      0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). Receipt to acceptance took
-      9 days (21 to 30 June 2024). The fee charged was not found. The title suggests a Japanese journal; the registered publisher
-      is a US company.'
+      ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30 (the
+      paper itself prints 4 July 2024 as its publication date), cited-by 0. The journal is not in DOAJ and has no NLM Catalog
+      record (not PubMed/MEDLINE-indexed). Receipt to acceptance took 9 days (21 to 30 June 2024). The fee charged was not
+      found. The title suggests a Japanese journal; the registered publisher is a US company.'
     status: proven
     external: caveat
     say_en: Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed
@@ -789,36 +806,36 @@ statements:
       индексируемом в PubMed и DOAJ.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-forecasting-banchenko-technology.venue-status-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ddf8c15e153de0c952e1b2833ea70831fab52d4e90a2efd273c8bd314b4169b8
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-8b9c55dfffa834e71481a197bf8794395597fc8ec44a2abe7cca9dcc1a56b155
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-1f66f234bc4e6c455542bbcf0f5f8909263ea50891176ab41bbbdd7a450ac79a
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -826,6 +843,7 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24: the publication date printed in the paper added; only the dates were rechecked.'
 - id: pub-forecasting-banchenko-technology.figure7-r2-not-reproduced
   revision: 7548f60726e50a2e97fb2005dd906f77bb40aff737101e05b94a1cae7d7aa28e
   order:
@@ -887,4 +905,4 @@ statements:
       the ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
       to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: 3a2b8e72d1990aeeb1ad4fe6a6ddde232bbd0812d1c0ced8bc12ff41a9b54a89
+checksum: 1a24239c36465e44b9f2af4744f9174486c7a95d2d8bb43b46a6f989bc7aef36

@@ -418,7 +418,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.dream-dictionary-bot
-  revision: 0fcc871246a88c92e1ba6ee8cdd7064962602aad33969cc59a9e6e2efabbe214
+  revision: 6cb4f42bd5ddba8f6c9e1ac28727cf9212721b81acd9c775da7f5ce8fc2b7402
   order:
   - id
   - claim
@@ -442,16 +442,14 @@ statements:
       manipulation devices".
     status: stated
     external: caveat
-    say_en: In 2023 ASRP released a Telegram dream-diary bot that stores dreams, keeps statistics and finds matches between
-      users' dreams.
-    say_ru: В 2023 году ASRP выпустило Telegram-бота — дневник снов, который хранит сны, ведёт статистику и ищет совпадения
-      между снами пользователей.
+    say_en: According to the explainers, the 2023 Telegram bot stores dreams and shows symbols shared across users.
+    say_ru: По материалам медиа, Telegram-бот 2023 года хранит сны и показывает общие символы у разных пользователей.
   qualifiers:
     as_of: '2023-09-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.dream-dictionary-bot@2023-09-20
   measurement: {}
   evidence:
     source:
@@ -587,7 +585,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
-  revision: b7fb9ced0f2717e277ebdd7968b540aca8c6d0f3521beacd9b83a99ada9cd7dd
+  revision: 76777a0d1bd26516847286ab300fbacf70a8903072822c1fd3b135694a6d739a
   order:
   - id
   - claim
@@ -608,14 +606,16 @@ statements:
       gives no reference.
     status: open
     external: 'no'
-    say_en: 'Do not reuse: the claim that Ibn al-Haytham described lucid dreams in the Book of Optics has no source.'
-    say_ru: 'Не использовать: утверждение, что Ибн аль-Хайсам описал осознанные сны в «Книге оптики», не имеет источника.'
+    say_en: 'Do not reuse the claim that Ibn al-Haytham described lucid dreams: the explainer gives no reference, and no such
+      section of the Book of Optics is known in the scholarly literature.'
+    say_ru: 'Не использовать утверждение, что Ибн аль-Хайсам описал осознанные сны: статья не даёт ссылки, а такой раздел
+      «Книги оптики» в научной литературе не известен.'
   qualifiers:
     as_of: '2023-09-21'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified@2023-09-21
   measurement: {}
   evidence:
     source:
@@ -734,7 +734,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.bylines
-  revision: 603d1947a8e5a181eb304f76fc4633856e8560603feb14798cd050b170bab9c0
+  revision: f125fea9da35d1bb436198766c524b65070cfa00127df3fea3c65fcb1b07c6ba
   order:
   - id
   - claim
@@ -755,14 +755,16 @@ statements:
       and the dream-dictionary explainer carries no translator line.'
     status: proven
     external: caveat
-    say_en: The 2023 articles carry named author bylines and a named translator-editor.
-    say_ru: Статьи 2023 года подписаны авторами и переводчиком-редактором.
+    say_en: Of 20 pieces in 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview credits Mikhail
+      Kapustin and the dream dictionary has no translator credit.
+    say_ru: В 18 из 20 текстов 2023 года перевод и редактура подписаны Mykhailo Kapustin, в интервью Радуги — Mikhail Kapustin,
+      в статье о соннике подписи переводчика нет.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.bylines@2023-11-06
   measurement: {}
   evidence:
     source:
@@ -779,4 +781,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the
       dream-dictionary explainer has no translator line (counted over the 20 2023 folders).'
-checksum: 4464167773b9a1dbef5c165efc1a3370897a1f1a6ec6119b496e5362c0d953ee
+checksum: 33da225ec0ded548052a7931833d5ccc933ffa4c9a3e9b90d0b7547cfb4657d1

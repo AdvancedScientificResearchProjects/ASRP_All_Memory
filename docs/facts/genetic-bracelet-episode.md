@@ -15,7 +15,7 @@ Not for outside use (status: stated): The author claims such technologies are tr
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The author claims such technologies are traded in a closed market.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор утверждает, что такие технологии торгуются на закрытом рынке.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -31,7 +31,7 @@ Not for outside use (status: stated): He describes the bracelet as a high-tech s
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): He describes the bracelet as a high-tech sequence data carrier.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает браслет как высокотехнологичный носитель последовательностей.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -47,7 +47,7 @@ The author says two screen works (District 9 and the series Taken) and a former 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L33
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** He cites two films as helping him connect his stories.
 - **Говорить (RU):** Он называет два фильма, помогшие ему связать свои истории.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): He says he was given a device called a gen
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): He says he was given a device called a genetic bracelet.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что получил устройство под названием «генетический браслет».
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -79,7 +79,7 @@ Not for outside use (status: stated): The bracelet's stated purpose was activati
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L21
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The bracelet's stated purpose was activating control of a vimana.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Заявленная цель браслета — активация управления виманой.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -95,7 +95,7 @@ Not for outside use (status: stated): He says he wore the bracelet for about a y
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): He says he wore the bracelet for about a year.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что носил браслет около года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
@@ -111,7 +111,7 @@ Not for outside use (status: stated): He says one sequence was attributed to Zet
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L15
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): He says one sequence was attributed to Zeta Reticuli.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что одна последовательность приписывалась Зета Ретикули.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

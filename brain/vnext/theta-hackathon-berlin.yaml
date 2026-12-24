@@ -8,12 +8,86 @@ metadata:
   entity: theta-hackathon-berlin
   visibility: public
 sources:
+  s-53b2c5bd78ae631912bc8a566667d1a00dd2ca3193809f93105ab1dbe21dd5e5: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:18
+  s-f50f31b2ebd966ae3db228716b281d98bf6e0d6d21ed6206098e802765d5ca3c: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:13
+  s-017b8e86b1134062bf326ef70a70eda33eda224c706971eabd1c0a6ac43da67c: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:16
+  s-0d6103ab6b5bbf84f301d352c661f4359b7f1ffcf7b62c122b69cc3fa634d8c2: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:14
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
+- id: theta-hackathon-berlin.linkedin-post-third-place-wording
+  revision: 0836af36de1adb2258090b6df02690c53c83918f302784c20e1ce9789dbce55a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place
+      winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place
+      for GFS.
+    status: stated
+    external: caveat
+    say_en: ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place
+      winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place
+      for GFS.
+    say_ru: Пост ASRP в LinkedIn (около 14 сентября 2025) сообщает, что команда представила GFS в Берлине и что 12 сентября
+      объявили обладателя третьего места. В сохранённых цитатах не сказано, кто его занял; независимых подтверждений места
+      для GFS нет.
+  qualifiers:
+    as_of: '2025-09-14'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-53b2c5bd78ae631912bc8a566667d1a00dd2ca3193809f93105ab1dbe21dd5e5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f50f31b2ebd966ae3db228716b281d98bf6e0d6d21ed6206098e802765d5ca3c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-017b8e86b1134062bf326ef70a70eda33eda224c706971eabd1c0a6ac43da67c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0d6103ab6b5bbf84f301d352c661f4359b7f1ffcf7b62c122b69cc3fa634d8c2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: linkedin.com
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: theta-hackathon-berlin.c12-win
-  revision: 4f335df21006ecba383a7559d04d6f6995d0f03fb540968f70b76b4334975976
+  revision: 28a34a06de2937b7a7e60b848ef79abfbd148f10b3baa9b33b0bab85f8dab5a8
   order:
   - id
   - claim
@@ -28,25 +102,27 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
-      shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
-      was 7-11 September); the GFS study never claimed a win.'
-    status: refuted
+    claim: 'Not confirmed. Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof).
+      The Devpost page shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated
+      2025-10-19 (EuroCon was 7-11 September); the GFS study never claimed a win.'
+    status: open
     external: 'no'
-    say_en: GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
-    say_ru: По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
+    say_en: No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither
+      a win nor its absence.
+    say_ru: В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни
+      победу, ни её отсутствие.
   qualifiers:
     as_of: 2026-08-11
-    checked: 2026-08-11
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: theta-hackathon-berlin.c12-win@2026-08-11
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -54,7 +130,8 @@ statements:
   disputes: []
   extensions:
     ledger: C12
-    note: no primary source found
+    note: 'Status changed from refuted to open 2026-12-24: a Devpost page without an award does not show that there was none.
+      The Devpost page refused automated access on 2026-12-24 and was not re-read; the details in the claim are from 2026-08-11.'
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   revision: f1c3f5d40445e269e56f2b68cdcd59311735afc905344ab8bb793611e7d1876a
   order:
@@ -111,4 +188,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: d59b768ccd2adb80f0143d28e205da55b1f1659d58a8987ea498accf217aa6e6
+checksum: 8f129a87bd975ddb0b5d11377dcae9259ec3bcfffbcd426bc74dbc611d2224d4

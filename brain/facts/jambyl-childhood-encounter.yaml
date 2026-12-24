@@ -60,11 +60,11 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
   as_of: '2021-06-18'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: He found only broken branches afterwards and says he would now sketch it calmly.
-  say_ru: Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект.
-  supersedes: null
+  say_en: "After a childhood sighting the author found only broken branches and recalls later regretting not having calmly observed and sketched the object."
+  say_ru: "После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел и не зарисовал объект."
+  supersedes: jambyl-childhood-encounter.aftermath@2021-06-18
   origin: agent:bio-2026-11-20
 - id: jambyl-childhood-encounter.lazar-caption
   claim: A figure caption in part five says the object in the photo is identical to the one that flew close to the author

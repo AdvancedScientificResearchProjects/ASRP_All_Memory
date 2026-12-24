@@ -11,34 +11,37 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 10 facts with health wording are left out.
 
-## Courses and status (facts: 62)
+## Courses and status (facts: 68)
 
-<details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
+<details><summary><b>Arcanum12th school documents (texts of the school; knowledge corner)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the school site. (caveat) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
+- The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence. (caveat) <sub>[arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence)</sub>
 
 </details>
 
-<details><summary><b>Arcanum12th.education</b> (13)</summary>
+<details><summary><b>Arcanum12th.education</b> (15)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
-- The platform catalogue has 14 courses. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
-- On the live platform two courses (lucid dreams, tarot) carry most of the lessons. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- The catalogue showed 14 courses on 9 July 2026. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
+- On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
 - As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
 - Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
 - Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
 - The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
 - The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation. (caveat) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
+- The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
-- Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction. (caveat) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
+- In the 9 July 2026 extract, 8 of 14 courses showed zero lessons. (caveat) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
 
 </details>
 
-<details><summary><b>Arcanum12th BOT</b> (2)</summary>
+<details><summary><b>Arcanum12th BOT</b> (3)</summary>
 
+- The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested. (caveat) <sub>[arcanum12th-bot.current-status](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
 - ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>[arcanum12th-bot.media-chain](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>[arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
@@ -46,14 +49,14 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 <details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (10)</summary>
 
-- In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>[artifacts.artifact-definition-2020](../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
+- The first lecture (2020) defines an artifact as a made device that, the lecturer says, can have a registrable effect on a person. (caveat) <sub>[artifacts.artifact-definition-2020](../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
 - The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
-- The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
+- The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>[artifacts.course-shape](../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
 - A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
 - The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
 - In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>[artifacts.link-object-to-person-ar-analogy](../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[artifacts.public-catalog-entry-2026-12-21](../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[artifacts.public-catalog-entry-2026-12-21](../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
 - The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>[artifacts.seven-base-courses](../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
 - Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck. (caveat) <sub>[artifacts.tarot-as-tuning-glyphs](../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
 
@@ -72,7 +75,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 <details><summary><b>Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)</b> (5)</summary>
 
 - The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope. (caveat) <sub>[school-essays-magic-worldview-2020-2023.does-magic-exist-2023](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.does-magic-exist-2023)</sub>
-- The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. (caveat) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
+- The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding and started group experiments. (caveat) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
 - The school’s essay describes each tarot card as having a subtle structure that links the physical card to one of the “system channels of Gaia”. (caveat) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
 - A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
 - About twenty essays from the 2020-2023 school years are kept on the school site as an archive. (caveat) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
@@ -81,19 +84,19 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 <details><summary><b>Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>[body-building.public-catalog-entry-2026-12-21](../../docs/facts/body-building.md#body-building.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules, no lessons listed on the page); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>[body-building.public-catalog-entry-2026-12-21](../../docs/facts/body-building.md#body-building.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Breathing practices (course repo breathing-practices-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>[breathing-practices.public-catalog-entry-2026-12-21](../../docs/facts/breathing-practices.md#breathing-practices.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>[breathing-practices.public-catalog-entry-2026-12-21](../../docs/facts/breathing-practices.md#breathing-practices.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[communication-protocols.public-catalog-entry-2026-12-21](../../docs/facts/communication-protocols.md#communication-protocols.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site. (caveat) <sub>[communication-protocols.public-catalog-entry-2026-12-21](../../docs/facts/communication-protocols.md#communication-protocols.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -103,7 +106,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 - The school's lecture explains the "assembly point" with a camera obscura: we see only the part of the world our viewpoint lets through. (caveat) <sub>[art-of-dreaming-first-gates-2020.assembly-point-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-thesis)</sub>
 - The dreaming course shares its model of the person with the school's tarot course. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies)</sub>
 - In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
 - Six lecture fragments of the 2020 dreaming course are published on the school site. (caveat) <sub>[art-of-dreaming-first-gates-2020.fragments-on-hub](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.fragments-on-hub)</sub>
 
 </details>
@@ -116,13 +119,13 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 <details><summary><b>Finsler geometry (course repo finsler-geometry-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules); details and purchase on the school site. (caveat) <sub>[finsler-geometry.public-catalog-entry-2026-12-21](../../docs/facts/finsler-geometry.md#finsler-geometry.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules, no lessons listed on the page); details and purchase on the school site. (caveat) <sub>[finsler-geometry.public-catalog-entry-2026-12-21](../../docs/facts/finsler-geometry.md#finsler-geometry.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[microelectronics.public-catalog-entry-2026-12-21](../../docs/facts/microelectronics.md#microelectronics.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page; the 9 July 2026 card showed 1 lesson); details and purchase on the school site. (caveat) <sub>[microelectronics.public-catalog-entry-2026-12-21](../../docs/facts/microelectronics.md#microelectronics.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -134,19 +137,19 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 <details><summary><b>Robotics: systems design of robots (course repo robotics-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[robotics.public-catalog-entry-2026-12-21](../../docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site. (caveat) <sub>[robotics.public-catalog-entry-2026-12-21](../../docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[rtos-embedded-os.public-catalog-entry-2026-12-21](../../docs/facts/rtos-embedded-os.md#rtos-embedded-os.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site. (caveat) <sub>[rtos-embedded-os.public-catalog-entry-2026-12-21](../../docs/facts/rtos-embedded-os.md#rtos-embedded-os.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Security, SSH and debugging (course repo security-ssh-debugging-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[security-ssh-debugging.public-catalog-entry-2026-12-21](../../docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site. (caveat) <sub>[security-ssh-debugging.public-catalog-entry-2026-12-21](../../docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -158,17 +161,24 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 <details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (6)</summary>
 
-- ASRP tested LLM agents inside its own school platform. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
-- ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
+- ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
+- A school article says Docling was explored while automating manuscript submissions for ASRP.science. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
 - ASRP's engineering articles name dream analysis among its research fields. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
 - ASRP's CTO publishes practical engineering articles on the school site. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.kapustin-authored](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.kapustin-authored)</sub>
-- A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
+- A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
 - Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.what-it-is](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.what-it-is)</sub>
 
 </details>
 
-<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+<details><summary><b>TikTok @arcanum12th</b> (1)</summary>
 
+- The account exists; it showed no videos at the check. (caveat) <sub>[tiktok-arcanum12th.current-status](../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (2)</summary>
+
+- Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 - Banchenko has two courses on Udemy (self-reported figures). (caveat) <sub>[udemy-denis-banchenko.profile](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.profile)</sub>
 
 </details>
@@ -179,6 +189,12 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
+<details><summary><b>YouTube @Arcanum12th</b> (1)</summary>
+
+- The channel exists and shows no content: nothing is published there. The channel inventory calls it active. (caveat) <sub>[youtube-arcanum12th.current-status](../../docs/facts/youtube-arcanum12th.md#youtube-arcanum12th.current-status)</sub>
+
+</details>
+
 <details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
 
 - As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method, and is not medical advice. (caveat) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
@@ -186,7 +202,13 @@ This brief makes no medical or health claim and is not medical advice; course de
 </details>
 
 
-## Language (facts: 1)
+## Language (facts: 2)
+
+<details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules; the Russian description says 8); details and purchase on the school site. (caveat) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
+
+</details>
 
 <details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (1)</summary>
 

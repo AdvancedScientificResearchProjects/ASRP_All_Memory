@@ -9,9 +9,9 @@
 
 [Evidence history](../evolution.md)
 
-The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken.
+The ECP session gave descriptive matches only: of 10 parameters, 7 exact, 2 partial, 1 miss. Blinding was broken for two percipients, and the first had seen the object. No chance baseline was given; the report rejects independent convergence.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-24 · Journal cutoff 2026-12-24
 
 E1 · partial · ok · normal
 

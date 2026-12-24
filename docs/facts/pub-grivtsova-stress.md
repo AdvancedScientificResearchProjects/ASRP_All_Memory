@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/pub-grivtsova-stress.md) �
 American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9: received 15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024 (ten days from receipt to acceptance). The citation line gives pages 1-11; the PDF has 15 pages. Five authors.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
 - **Говорить (RU):** Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
@@ -42,7 +42,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
@@ -52,16 +52,15 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
+Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers HTTP 404); its earlier state is not known.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-21 · external: no
-- **Source:** https://doi.org/10.31219/osf.io/trbq5
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Source:** https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
 - **State of the source** https://doi.org/10.31219/osf.io/trbq5: source no longer opens (checked 2026-12-24)
-- **State of the source** https://api.datacite.org/dois/10.31219/osf.io/trbq5: source no longer opens (checked 2026-12-24)
-- **Say (EN):** Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был ошибочным во все даты.
-- **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
+- **Say (EN):** Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers HTTP 404); its earlier state is not known.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref, размещён 2024-07-27). На 2026-12-24 не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5 (doi.org отвечает HTTP 404); её прежнее состояние неизвестно.
+- **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-21`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-grivtsova-stress.published-2024"></a>
 <a id="pub-grivtsova-stress.published-2024"></a>
@@ -88,7 +87,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
@@ -100,8 +99,9 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 Web check 2026-11-20: the DOI is registered in Crossref with the journal itself as publisher ('American Journal of Medical and Clinical Research & Reviews', ISSN 2835-6276, first volume October 2022), cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed); its site names no separate publisher. The fee charged was not found.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.58372/2835-6276.1206
-- **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ.
-- **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
+- **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews'. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
+- **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog.
+- **Replaces:** `pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

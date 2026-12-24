@@ -108,10 +108,13 @@ class RealFiles(unittest.TestCase):
     def test_facts_path_replaces_generated_and_keeps_registry(self):
         cp = self.d / "research-hub.yaml"
         ent, items = self.plan[cp]
+        gen = {x["id"] for x in items}
+        hand = [x for x in yaml.safe_load(cp.read_text(encoding="utf-8"))["facts"] if x["id"] not in gen]
+        self.assertGreaterEqual(len([x for x in hand if x["id"].startswith("research-hub.registry-")]), 4)
         IC.write_blocks({cp: (ent, items[:3])})
-        ids = [x["id"] for x in yaml.safe_load(cp.read_text(encoding="utf-8"))["facts"]]
-        self.assertEqual(len(ids), 3 + 4)
-        self.assertTrue(all(i.startswith("research-hub.registry-") for i in ids[3:]))
+        after = yaml.safe_load(cp.read_text(encoding="utf-8"))["facts"]
+        self.assertEqual([x["id"] for x in after if x["id"] in gen], [x["id"] for x in items[:3]])
+        self.assertEqual([x for x in after if x["id"] not in gen], hand)   # hand-kept facts: all there, unchanged
 
     def test_links_block_covers_all_hub_claims_links_and_is_byte_identical(self):
         src = ROOT / "brain/links/strong.yaml"
@@ -125,7 +128,7 @@ class RealFiles(unittest.TestCase):
         cp.write_text(t, encoding="utf-8")
         IC.put_block(cp, IC.LINK_MARK, block)
         self.assertEqual(cp.read_text(encoding="utf-8"), t)
-        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 234)  # 252 before 7 science-documents links got public sources, 245 before 11 more (#247)
+        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 235)  # 252 before 7 science-documents links got public sources, 245 before 11 more (#247), 234 before blood plasma contradicts saccharomyces lost its last public hub claim (#275)
 
     def test_no_partial_write_when_one_file_lacks_marker(self):
         bad = self.d / "bad.yaml"

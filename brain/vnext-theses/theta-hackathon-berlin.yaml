@@ -2,10 +2,10 @@ format: asrp.memory/vnext-theses-1
 entity: theta-hackathon-berlin
 statements:
 - statement: theta-hackathon-berlin.c12-win
-  revision: 4f335df21006ecba383a7559d04d6f6995d0f03fb540968f70b76b4334975976
+  revision: 28a34a06de2937b7a7e60b848ef79abfbd148f10b3baa9b33b0bab85f8dab5a8
   theses:
   - id: theta-hackathon-berlin.c12-win#t1
-    text_en: It is claimed that GFS won the Theta EuroCon 2025 hackathon.
+    text_en: An unconfirmed claim says that GFS won the Theta EuroCon 2025 hackathon.
   - id: theta-hackathon-berlin.c12-win#t2
     text_en: The org-profile badge links to Devpost as proof.
   - id: theta-hackathon-berlin.c12-win#t3

@@ -117,16 +117,6 @@ def status_words(x, ru=False):
     return f"{word}; {'источник' if ru else 'source'}: {support}"
 
 
-def timeline_attribution(x, ru=False):
-    # This source attribution appeared only in the English timeline. Keep the
-    # introductory credit from the original record without repeating the claim.
-    if not ru and x["id"] == "public-claims.dream-sync-confirmed-2023":
-        credit, sep, _ = x["claim"].partition("): ")
-        if sep and credit.startswith("Public claim ("):
-            return esc(credit + ")") + " · "
-    return ""
-
-
 def open_item(body, external, ru=False):
     """Keep the unresolved status and usage limit with a standalone list item."""
     labels = {
@@ -291,6 +281,9 @@ def render(*, check_export=False):
         import hypotheses  # ADR-0019 D4
         write(out / "hypotheses.md", hypotheses.render(ROOT, T, "../../" if ru else "../"))
         write(out / "corrections.md", release_diff.corrections_page(ROOT, T, "../../" if ru else "../"))
+        import current_state
+        write(out / "current-state.md", current_state.render(
+            ents, facts, T, esc, lambda e: link(e, ru), lambda x, text: card(x, out, text), lambda x: status_words(x, ru)))
         # catalog
         kinds = defaultdict(list)
         for e in ents.values():
@@ -321,7 +314,7 @@ def render(*, check_export=False):
             txt = index_text(x, ru)
             if x.get("status") == "refuted":
                 # Put the verdict before a long title or URL so that short snippets retain it.
-                lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {timeline_attribution(x, ru)}{link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
+                lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
             else:
                 lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({status_words(x, ru)})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")

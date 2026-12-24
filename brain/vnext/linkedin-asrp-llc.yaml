@@ -82,4 +82,46 @@ statements:
     note: Source (l.111, l.174) gives highest-yield claim and "50+ followers", marked NOT VERIFIED; "8 employees", "St. Petersburg
       FL" and "50-65" not found in this file.
     verified_by: provenance-auditor
-checksum: 00e75aa4c0336d7dff5e4f84c15e97d9d1e2fba4ab4f1901204ad8367f5790c6
+- id: linkedin-asrp-llc.current-status
+  revision: 7b4709e149954614c601d235d843132fe170d5b82b0bba6b2202a97437555fcc
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Activity not established: the channel inventory names the company page but gives no address, and no post date
+      is recorded.'
+    status: open
+    external: caveat
+    say_en: 'Activity not established: the channel inventory names the company page but gives no address, and no post date
+      is recorded.'
+    say_ru: 'Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде
+      не записаны.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 513fd27daf62d2603c5565d03ca8434d4befe35710218f0d9b74d590af5e8429

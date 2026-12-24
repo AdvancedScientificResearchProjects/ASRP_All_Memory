@@ -1,0 +1,18 @@
+entity: tiktok-arcanum12th
+visibility: public
+facts:
+- id: tiktok-arcanum12th.current-status
+  claim: The account exists; it showed no videos at the check.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: tiktok.com
+    archive: unknown
+  source: https://www.tiktok.com/@arcanum12th
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The account exists; it showed no videos at the check.
+  say_ru: Аккаунт существует; при проверке видео в нём не было.
+  supersedes: null
+  origin: agent:2026-12-24

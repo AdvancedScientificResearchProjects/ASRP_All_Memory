@@ -15,6 +15,7 @@ import check_visibility as cv
 
 CLOSED = "https://github.com/AdvancedScientificResearchProjects/" + "Some_Closed_Repo/blob/main/x.md"
 MAIL = "jane.doe" + "@" + "example.com"
+SUM = "USD " + "9,000,000"
 # one per file named in ADR-0020 D5, plus a name nobody has thought of yet
 FILES = ["brain/source-archive.yaml", "brain/changes/2026.12.1.yaml", "brain/eval/questions.yaml", "brain/hypotheses.yaml",
          "brain/evidence.yaml", "brain/evidence-events.jsonl", "brain/some-new-file.yaml", "brain/eval/results/run.json",
@@ -137,6 +138,62 @@ class T(Base):
                 write(p, MAIL)
                 self.assertTrue(any("email" in e for e in cv.check_files([p], self.root)))
         self.assertTrue(cv.check_files([self.root / "absent"], self.root))
+
+
+class Records(Base):
+    """Files with their own reader: nothing in them may stay unread."""
+    FACT = "facts:\n  - {id: e.a, visibility: public, claim: x, source: example.org}\n"
+
+    def hit(self, rule, **files):
+        for f, body in files.items():
+            p = self.root / f
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(body)
+        e = self.errs()
+        for f in files:
+            (self.root / f).unlink()
+        self.assertTrue(any(x.startswith(rule) for x in e), (rule, files, e))
+        self.assertFalse(any(MAIL in x or CLOSED in x for x in e))
+
+    def test_clean(self):
+        for f, body in (("brain/facts/e.yaml", self.FACT), ("README.md", "The folders `sources/<x>` and `private/`.\n"),
+                        ("docs/a.md", "`sources/legal/...`\n"), ("docs/a.tsv", "a\tb\n")):
+            (self.root / f).parent.mkdir(exist_ok=True)
+            (self.root / f).write_text(body)
+        self.assertEqual(self.errs(), [])
+
+    def test_visibility_on_the_fact_itself(self):
+        self.hit("V7", **{"brain/facts/e.yaml": self.FACT.replace("example.org", f"'{CLOSED}'")})
+
+    def test_everything_written_in_a_record_file(self):
+        twice = f"facts:\n  - id: e.a\n    visibility: public\n    source: {CLOSED}\n    source: ok\n"
+        for body in (twice, self.FACT + f"# {CLOSED}\n", f"about: {CLOSED}\n" + self.FACT):
+            self.hit("V7", **{"brain/facts/e.yaml": body})
+            self.hit("V4", **{"brain/facts/e.yaml": body.replace(CLOSED, MAIL)})
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT.replace("example.org", f"'{MAIL}'")})
+        for f, body in (("brain/conflicts.yaml", "a: {}\n"), ("brain/usage/log.jsonl", '{{"q": "{}"}}\n'),
+                        ("brain/links/strong.yaml", "[] # {}\n"), ("brain/vnext-theses/e.yaml", "a: 1 # {}\n")):
+            self.hit("V7", **{f: body.replace("{{", "{").replace("}}", "}").replace("{}", CLOSED)})
+        self.hit("V4", **{"brain/vnext-edge-events.jsonl": '{"note": "a", "note": "b"}\n'})
+
+    def test_amount_in_a_comment_or_under_a_repeated_key(self):
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT + f"# paid {SUM}\n"})
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT.replace("claim: x", f"claim: '{SUM}', claim: x")})
+
+    def test_file_name_is_masked(self):
+        self.hit("V4", **{f"brain/facts/{MAIL}.yaml": self.FACT})
+
+    def test_two_records_with_one_id(self):
+        self.hit("V1", **{"brain/facts/a.yaml": self.FACT, "brain/facts/b.yaml": self.FACT})
+        self.hit("V1", **{"brain/facts/a.yaml": self.FACT.replace("id: e.a, ", "")})
+
+    def test_pages_texts_and_tables(self):
+        for f in ("README.md", "docs/a.md", "views/a.md", "decisions/a.md", "llms.txt"):
+            self.hit("V7", **{f: CLOSED + "\n"})
+        for f in ("views/a.md", "docs/facts/e.md", "docs/data/a.json", "graph/g.json"):
+            self.hit("V7", **{f: "sources/closed/x.md\n"})
+        for f in ("docs/a.tsv", "docs/a.csv", "tools/a.tsv", "docs/a.py"):
+            self.hit("V4", **{f: MAIL + "\n"})
 
 
 class Amounts(Base):
