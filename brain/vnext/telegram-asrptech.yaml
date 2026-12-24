@@ -8,10 +8,10 @@ metadata:
   entity: telegram-asrptech
   visibility: public
 sources:
-  s-473a85577479be6edb950da544f6f150926034e72034c3598b199d04a43df4c4: https://t.me/s/ASRPtech
+  s-6ad64931c2b77e5435864652cb31781f7f94734950ee987628c16140d6eb93c9: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:179
 statements:
 - id: telegram-asrptech.current-status
-  revision: e0cf83883c3cac0555edfb72b2faed35db5030ec61a7ba801f99bfadb38978b7
+  revision: 0d3633b0d8f13953c5eb16aae5270707a976e693c1560eca0e31967a3a8bb133
   order:
   - id
   - claim
@@ -25,6 +25,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The channel is open; its last post at the check was dated 2025-11-26, more than a year earlier.
     status: stated
@@ -40,7 +41,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-473a85577479be6edb950da544f6f150926034e72034c3598b199d04a43df4c4
+      source_id: s-6ad64931c2b77e5435864652cb31781f7f94734950ee987628c16140d6eb93c9
       relation: cited
       support: unknown
       availability: unknown
@@ -52,6 +53,7 @@ statements:
   extensions:
     provenance:
       author: unknown
-      publisher: t.me
-      archive: unknown
-checksum: 793f279075242095c7c509162a39e1bb137baefa8aa25a232a51077e1059fe69
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+    note: The source gives the public address; the date was read on the public web page of the channel at the check.
+checksum: 28a48089927da25f24dc0fcf084622a951516b36c1a1d048acda7689e9e180d9

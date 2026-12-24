@@ -75,7 +75,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 </details>
 
 
-## open (25)
+## open (23)
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (1)</summary>
 
@@ -83,27 +83,9 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 </details>
 
-<details><summary><b>ASRP.art</b> (1)</summary>
-
-- Claim: No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results. - Open: No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results. (caveat) <sub>[asrp-art.current-status](../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
-
-</details>
-
-<details><summary><b>ASRP.fashion</b> (1)</summary>
-
-- Claim: No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources. - Open: No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources. (caveat) <sub>[asrp-fashion.current-status](../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
-
-</details>
-
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 
 - Claim: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Open: ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
-
-</details>
-
-<details><summary><b>Body Food System</b> (1)</summary>
-
-- Claim: No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service or data set is in the sources. - Open: No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service or data set is in the sources. (caveat) <sub>[body-food-system.current-status](../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
 
 </details>
 
@@ -121,7 +103,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- Claim: Activity not established: the channel inventory lists the page as active, but the date of the last post could not be read without signing in. - Open: Activity not established: the channel inventory lists the page as active, but the date of the last post could not be read without signing in. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+- Claim: Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. - Open: Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
@@ -163,7 +145,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>Instagram @asrp.media</b> (1)</summary>
 
-- Claim: Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. - Open: Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+- Claim: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Open: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
 
 </details>
 
@@ -216,9 +198,15 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 </details>
 
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Claim: Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. - Open: Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
+
 <details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
 
-- Claim: Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. - Open: Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+- Claim: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Open: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
 
 </details>
 

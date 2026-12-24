@@ -11,7 +11,7 @@ sources:
   s-290a85bc8d6278d770fa8582e9e5c04758bf924f2fb361dd9c8242f6a5f45304: https://www.tiktok.com/@arcanum12th
 statements:
 - id: tiktok-arcanum12th.current-status
-  revision: 220139f451fd86ba00f11d44d20ea83eeb80979e2489bfc2aed2e2826724aa3a
+  revision: 2d401b7bb1cfb791239f4eafa3a087cf7900dd6e3700c603a42463303b59d492
   order:
   - id
   - claim
@@ -26,11 +26,11 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'The account exists and shows no videos: nothing has been published yet.'
+    claim: The account exists; it showed no videos at the check.
     status: stated
     external: caveat
-    say_en: 'The account exists and shows no videos: nothing has been published yet.'
-    say_ru: 'Аккаунт существует, видео в нём нет: пока ничего не опубликовано.'
+    say_en: The account exists; it showed no videos at the check.
+    say_ru: Аккаунт существует; при проверке видео в нём не было.
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -54,4 +54,4 @@ statements:
       author: unknown
       publisher: tiktok.com
       archive: unknown
-checksum: dcb9969c4a801019a68feefbdda6a18cacc94a94100d51bc157fcce9ec123410
+checksum: d24599693750bea908699fc708052aa5d63a29e9aa8d8456f0911355570494e5

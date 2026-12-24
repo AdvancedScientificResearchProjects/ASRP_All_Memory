@@ -9,17 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `udemy-denis-banchenko.current-status`
 
-The instructor profile was open with two courses when last read; at the latest check it refused an automated request (403).
+Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
-- **Author:** unknown
-- **Publisher:** udemy.com
-- **Archive:** unknown
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://www.udemy.com/user/denis-banchenko/
 - **State of the source** https://www.udemy.com/user/denis-banchenko/: not checked automatically
-- **Say (EN):** The instructor profile was open with two courses when last read; at the latest check it refused an automated request (403).
-- **Говорить (RU):** При последнем прочтении профиль преподавателя был открыт, в нём два курса; при последней проверке он отклонил автоматический запрос (403).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-18
+- **Say (EN):** Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses.
+- **Говорить (RU):** Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-udemy-denis-banchenko.profile"></a>
 <a id="udemy-denis-banchenko.profile"></a>

@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/gms.md) · [definition](..
 The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/gms.md#L34
 - **Say (EN):** The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development.
 - **Говорить (RU):** Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит метку Development.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

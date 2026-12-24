@@ -32,10 +32,10 @@
 | направление | заявлено | задокументировано | измерено | повторено | открыто | опровергнуто |
 |---|---|---|---|---|---|---|
 | business-ip | 17 | 1 | 0 | 0 | 0 | 0 |
-| commerce | 7 | 4 | 0 | 0 | 2 | 0 |
-| consciousness | 7 | 4 | 0 | 0 | 2 | 0 |
+| commerce | 9 | 4 | 0 | 0 | 0 | 0 |
+| consciousness | 8 | 4 | 0 | 0 | 1 | 0 |
 | consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
-| education | 18 | 66 | 0 | 0 | 1 | 0 |
+| education | 17 | 66 | 0 | 0 | 2 | 0 |
 | hyperbolic-field | 6 | 8 | 0 | 0 | 1 | 2 |
 | media | 51 | 11 | 0 | 0 | 5 | 0 |
 | rnd | 65 | 97 | 5 | 0 | 5 | 3 |
@@ -90,24 +90,12 @@
 Фактов: 4; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (7)
+### заявлено (9)
 
-Фактов: 7; строки — на страницах нейронов и в справках по ролям.
+Фактов: 9; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (2)
-
-<details><summary><b>ASRP.fashion — живые биосовместимые ткани</b> (1)</summary>
-
-- Состояние не задокументировано: карта экосистемы относит ASRP.fashion к активной разработке, но ни прототипа, ни эксперимента, ни документа на продукт в источниках нет. (с оговоркой) <sub>[asrp-fashion.current-status](../../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
-
-</details>
-
-<details><summary><b>Body Food System — персональное питание по генетике</b> (1)</summary>
-
-- Состояние не задокументировано: карта экосистемы относит концепцию питания к активной разработке, но ни продукта, ни сервиса, ни набора данных в источниках нет. (с оговоркой) <sub>[body-food-system.current-status](../../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
-
-</details>
+### открыто (0)
 
 
 ### Опровергнутые утверждения - дана поправка (0)
@@ -134,18 +122,12 @@
 Фактов: 4; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (7)
+### заявлено (8)
 
-Фактов: 7; строки — на страницах нейронов и в справках по ролям.
+Фактов: 8; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (2)
-
-<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (1)</summary>
-
-- Состояние не задокументировано: сайт ставит ASRP.art метку Active, а Research Hub записывает только, что репозиторий исследования не опубликован, и результатов не заявляет. (с оговоркой) <sub>[asrp-art.current-status](../../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
-
-</details>
+### открыто (1)
 
 <details><summary><b>DAAT Crystal — кристалл (название продукта)</b> (1)</summary>
 
@@ -210,16 +192,22 @@
 Фактов: 66; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (18)
+### заявлено (17)
 
-Фактов: 18; строки — на страницах нейронов и в справках по ролям.
+Фактов: 17; строки — на страницах нейронов и в справках по ролям.
 
 
-### открыто (1)
+### открыто (2)
 
 <details><summary><b>TARO — справочник по картам Таро, приложение для Android</b> (1)</summary>
 
 - Доступность не установлена: страница Google Play по имени пакета tech.asrp.tarot не открывается (404 при проверке), адрес в другом магазине не записан. (с оговоркой) <sub>[taro-app.current-status](../../../docs/facts/taro-app.md#taro-app.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 
 </details>
 
@@ -307,13 +295,13 @@
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- Активность не установлена: в перечне каналов есть страница с пометкой Active, но дату последней записи без входа прочитать не удалось. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+- Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
 <details><summary><b>Instagram @asrp.media</b> (1)</summary>
 
-- Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа прочитать не удалось. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+- Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
 
 </details>
 
@@ -331,7 +319,7 @@
 
 <details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
 
-- Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа прочитать не удалось. (с оговоркой) <sub>[x-asrptech.current-status](../../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+- Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[x-asrptech.current-status](../../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
 
 </details>
 

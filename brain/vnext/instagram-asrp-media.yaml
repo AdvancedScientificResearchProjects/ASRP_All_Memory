@@ -58,7 +58,7 @@ statements:
     verified_by: provenance-auditor
     note: self-description
 - id: instagram-asrp-media.current-status
-  revision: 3221c7c46524a3f403fc39681772a31b77ff07ff40ddb3703d76206489fe4691
+  revision: a5e57a710b49ee08e3d2e0ab93dfdb91d491e331f7d5dd9eb56f089f1645a299
   order:
   - id
   - claim
@@ -73,14 +73,14 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
-      not be read without signing in.'
+    claim: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+      dates.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
-      not be read without signing in.'
-    say_ru: 'Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа
-      прочитать не удалось.'
+    say_en: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+      dates.'
+    say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни
+      записей, ни дат.'
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -107,4 +107,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 1ad4d307dce9e690fa415b285d77e9556cb5aaee6299b80c071c38fc81ff51fb
+checksum: 7716b6d430b88dec3a6d1bfd4e1a8aa9504f2ce453ce2e0723a155d1a5fb49bb

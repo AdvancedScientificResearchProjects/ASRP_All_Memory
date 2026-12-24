@@ -116,7 +116,7 @@
   kind: project
   v1_type: project
   direction: consciousness
-  status: unknown
+  status: active
   v1_status: verified
   folded:
   - axionetic-art
@@ -176,7 +176,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: asrp-journal-first-record-2026-04
@@ -211,7 +211,7 @@
   kind: project
   v1_type: project
   direction: media
-  status: active
+  status: dormant
   v1_status: verified
   home: pages/projects/asrp-media.md
   folded:
@@ -590,7 +590,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   folded:
   - body-food-patent
@@ -2664,7 +2664,7 @@
   name: Udemy instructor profile denis-banchenko
   kind: channel
   direction: education
-  status: active
+  status: unknown
   ids: {}
   since: null
   visibility: public

@@ -10,6 +10,7 @@ metadata:
 sources:
   s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-72a71446896929e6c29cdbe90c29e08d55431dcd26e30ab4da632a167750edff: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:220
 statements:
 - id: pinterest-boards-planned.planned
   revision: bd82c9bb3fe1757aaa65429415b82a0eaeab9fe8d9669bf68167dff60824b04b
@@ -67,13 +68,14 @@ statements:
     verified_by: provenance-auditor
     note: self-description
 - id: pinterest-boards-planned.current-status
-  revision: af526c4238ac143beae63bda7f6ea3f3dc28d6d06853dfa92d4b7cce3121a88c
+  revision: f276fd36699db073c19b2eaa65d2f6ac93a1168fde5afd59660df7ffdef3b781
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -105,6 +107,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-72a71446896929e6c29cdbe90c29e08d55431dcd26e30ab4da632a167750edff
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -113,4 +122,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: 6a70a62cf3fbda516afb61398cd3fb5533bb21729933bbd2463874b3c184cfd2
+checksum: 7ce154b82728143dea676380c5821101084df97fa81ed7acd2dc69617ea275c1

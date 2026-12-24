@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.art**
 
-> Neuron `asrp-art` · kind `project` · 2 public facts (0 documented, 1 stated, 1 open, 0 refuted) in [`brain/facts/asrp-art.yaml`](../../brain/facts/asrp-art.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-art` · kind `project` · 2 public facts (0 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/asrp-art.yaml`](../../brain/facts/asrp-art.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpart--asrp-art) · [research context](#research-context)
 

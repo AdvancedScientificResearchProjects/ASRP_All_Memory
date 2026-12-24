@@ -30,7 +30,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 - The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
 - The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
-- The school site is online; its course page listed 14 courses at the check. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
+- The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -171,13 +171,13 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 <details><summary><b>TikTok @arcanum12th</b> (1)</summary>
 
-- The account exists and shows no videos: nothing has been published yet. (caveat) <sub>[tiktok-arcanum12th.current-status](../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
+- The account exists; it showed no videos at the check. (caveat) <sub>[tiktok-arcanum12th.current-status](../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
 
 </details>
 
 <details><summary><b>Udemy instructor profile denis-banchenko</b> (2)</summary>
 
-- The instructor profile was open with two courses when last read; at the latest check it refused an automated request (403). (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+- Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 - Banchenko has two courses on Udemy (self-reported figures). (caveat) <sub>[udemy-denis-banchenko.profile](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.profile)</sub>
 
 </details>

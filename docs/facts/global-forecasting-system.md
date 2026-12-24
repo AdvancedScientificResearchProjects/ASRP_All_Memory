@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/global-forecasting-system.
 The Research Hub lists the GFS study as planned; its repository is not published.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/global-forecasting-system.md#L34
 - **Say (EN):** The Research Hub lists the GFS study as planned; its repository is not published.
 - **Говорить (RU):** Research Hub числит исследование GFS запланированным; его репозиторий не опубликован.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -48,12 +48,12 @@ Pilot reports are proxies, not an RCT: the 03.07 report is a 'Preliminary signal
 
 ### `hyperbolic-agricultural.current-status`
 
-The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment without a result.
+The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment without a result.
-- **Говорить (RU):** Рандомизированное испытание запланировано, результатов нет; предварительные пилотные материалы включают один опыт по всхожести без результата.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/hyperbolic-agricultural.md#L34
+- **Say (EN):** The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.
+- **Говорить (RU):** Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков, они предварительные; у одного опыта по всхожести результата пока нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-hyperbolic-agricultural.exp29-design"></a>

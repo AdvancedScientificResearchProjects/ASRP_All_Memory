@@ -17,14 +17,21 @@
 
 </details>
 
+<details><summary><b>ASRP.fashion — живые биосовместимые ткани</b> (1)</summary>
+
+- Продуктовая идея: карта экосистемы относит её к активной разработке; ни прототип, ни эксперимент не задокументированы. (с оговоркой) <sub>[asrp-fashion.current-status](../../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
+
+</details>
+
 <details><summary><b>ASRPshop — B2C-витрина</b> (1)</summary>
 
 - Карта экосистемы числит магазин запланированным, технический запуск впереди. (с оговоркой) <sub>[asrp-shop.current-status](../../../docs/facts/asrp-shop.md#asrp-shop.current-status)</sub>
 
 </details>
 
-<details><summary><b>Body Food System — персональное питание по генетике</b> (2)</summary>
+<details><summary><b>Body Food System — персональное питание по генетике</b> (3)</summary>
 
+- Концепция питания: карта экосистемы относит её к активной разработке, а дорожная карта ставит первую версию в более позднюю фазу; ни продукт, ни сервис, ни набор данных не задокументированы. (с оговоркой) <sub>[body-food-system.current-status](../../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
 - Body Food System датируется 2018 годом, публично описана в 2021. (с оговоркой) <sub>[body-food-system.first-appearance](../../../docs/facts/body-food-system.md#body-food-system.first-appearance)</sub>
 - Body Food System - концепция питания ASRP 2018 года, отдельная от GFS. (с оговоркой) <sub>[body-food-system.origin-answers-open-question](../../../docs/facts/body-food-system.md#body-food-system.origin-answers-open-question)</sub>
 
@@ -38,7 +45,7 @@
 
 <details><summary><b>Kapusta.money — субстрат рейтинговой системы</b> (2)</summary>
 
-- Система рейтинга и расчётов описана как замысел; существующим записан только внутренний счётчик активности. (с оговоркой) <sub>[kapusta-money.current-status](../../../docs/facts/kapusta-money.md#kapusta-money.current-status)</sub>
+- Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только внутренний счётчик активности. (с оговоркой) <sub>[kapusta-money.current-status](../../../docs/facts/kapusta-money.md#kapusta-money.current-status)</sub>
 - Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. (с оговоркой) <sub>[kapusta-money.definition](../../../docs/facts/kapusta-money.md#kapusta-money.definition)</sub>
 
 </details>
@@ -112,8 +119,9 @@
 
 ## consciousness
 
-<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (1)</summary>
+<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (2)</summary>
 
+- Публичный сайт открыт: в каталоге три работы, записей создания нет; часть профилей авторов и экспертов тестовые. Research Hub результатов исследования не заявляет. (с оговоркой) <sub>[asrp-art.current-status](../../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
 - Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69. (с оговоркой) <sub>[asrp-art.printed-mention-2024](../../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
 
 </details>
@@ -152,7 +160,7 @@
 - Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-groups](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
 - Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-repo-public](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
-- Сайт школы работает; страница курсов при проверке показала 14 курсов. (с оговоркой) <sub>[arcanum12th-education.current-status](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
+- Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет. (с оговоркой) <sub>[arcanum12th-education.current-status](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - Лендинг школы продвигает ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -201,7 +209,7 @@
 - Архив медиа включает BlockJam 2025. (с оговоркой) <sub>[asrp-media.blockjam-2025-09-10](../../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
 - Статьи медиа ведут читателя к боту-дневнику снов. <sub>[asrp-media.bot-cta-in-articles](../../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
 - Внешние публикации закончились до исследований 2026 года; ни гиперболическое поле, ни DAAT, ни Inspira-X, ни UAP никто не освещал. (с оговоркой) <sub>[asrp-media.coverage-gaps-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
-- Сайт работает, на нём 31 статья; самая новая из показанных при проверке датирована 2025-12-09. (с оговоркой) <sub>[asrp-media.current-status](../../../docs/facts/asrp-media.md#asrp-media.current-status)</sub>
+- Сайт открыт, на нём 31 статья, но самая новая датирована 2025-12-09, больше чем за год до проверки. (с оговоркой) <sub>[asrp-media.current-status](../../../docs/facts/asrp-media.md#asrp-media.current-status)</sub>
 - Последний датированный материал в зеркале — 2025-12. (с оговоркой) <sub>[asrp-media.dubna-2025-12-09](../../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)</sub>
 - ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах. (с оговоркой) <sub>[asrp-media.first-articles-2023-03-10](../../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)</sub>
 - Описывать лестницу как собственный план ASRP о совместной работе каналов. (с оговоркой) <sub>[asrp-media.frequency-ladder](../../../docs/facts/asrp-media.md#asrp-media.frequency-ladder)</sub>
@@ -277,7 +285,7 @@
 
 - В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет. <sub>[hyperbolic-agricultural.c21-no-results](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Пилотные отчёты по агро не доказывают эффекта обработки. <sub>[hyperbolic-agricultural.c21-pilot](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
-- Рандомизированное испытание запланировано, результатов нет; предварительные пилотные материалы включают один опыт по всхожести без результата. (с оговоркой) <sub>[hyperbolic-agricultural.current-status](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status)</sub>
+- Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков, они предварительные; у одного опыта по всхожести результата пока нет. (с оговоркой) <sub>[hyperbolic-agricultural.current-status](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status)</sub>
 - Эксперимент 29 сочетает облучённые или обычные семена с облучённой или обычной водой; результат не записан. (с оговоркой) <sub>[hyperbolic-agricultural.exp29-design](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.exp29-design)</sub>
 - Более поздняя партия фото растений, включая два намеренно неподписанных тестовых кадра, ждёт анализа. (с оговоркой) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
 - Репозиторий сельскохозяйственного исследования открыт на GitHub. (с оговоркой) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
@@ -371,7 +379,7 @@
 
 <details><summary><b>Inspira-X — двухканальный пневмограф + ЭКГ</b> (2)</summary>
 
-- Research Hub числит исследование запланированным; одна статья издана в собственном импринте ASRP, независимого рецензирования не было. (с оговоркой) <sub>[inspira-x.current-status](../../../docs/facts/inspira-x.md#inspira-x.current-status)</sub>
+- Research Hub числит исследование запланированным, а карта экосистемы относит продукт к активной разработке; одна статья издана в собственном импринте ASRP, независимого рецензирования не было. (с оговоркой) <sub>[inspira-x.current-status](../../../docs/facts/inspira-x.md#inspira-x.current-status)</sub>
 - У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены. (с оговоркой) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
@@ -402,7 +410,7 @@
 - Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99). (с оговоркой) <sub>[uap-reverse-engineering.control-test-numbers](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
 - Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами. (с оговоркой) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
-- Репозиторий исследования помечен как активный; одна сессия и один контрольный тест ИИ (2026-04-09) дали только описательные результаты, это не валидация. (с оговоркой) <sub>[uap-reverse-engineering.current-status](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.current-status)</sub>
+- Репозиторий исследования помечен как активный, а Research Hub числит исследование запланированным, без результатов. Единственная сессия с перципиентами описательная, а контрольный тест ИИ 2026-04-09 не отличил объект от окаменелостей. (с оговоркой) <sub>[uap-reverse-engineering.current-status](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.current-status)</sub>
 - В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста). (с оговоркой) <sub>[uap-reverse-engineering.own-experiment-inventory](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
 - Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано. (с оговоркой) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
 - В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску. (с оговоркой) <sub>[uap-reverse-engineering.pursue-disk-counts](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>

@@ -157,15 +157,15 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 
 ### `arcanum12th-education.current-status`
 
-The school site is online; its course page listed 14 courses at the check.
+The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** arcanum12th.education
 - **Archive:** unknown
 - **Source:** https://arcanum12th.education/en/courses
-- **Say (EN):** The school site is online; its course page listed 14 courses at the check.
-- **Говорить (RU):** Сайт школы работает; страница курсов при проверке показала 14 курсов.
+- **Say (EN):** The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+- **Говорить (RU):** Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-arcanum12th-education.hub-article-counts-disagree"></a>

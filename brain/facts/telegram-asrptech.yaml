@@ -6,9 +6,9 @@ facts:
   status: stated
   provenance:
     author: unknown
-    publisher: t.me
-    archive: unknown
-  source: https://t.me/s/ASRPtech
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:179
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
@@ -16,3 +16,4 @@ facts:
   say_ru: Канал открыт; последняя запись при проверке датирована 2025-11-26, больше года назад.
   supersedes: null
   origin: agent:2026-12-24
+  note: The source gives the public address; the date was read on the public web page of the channel at the check.

@@ -9,13 +9,13 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `tiktok-arcanum12th.current-status`
 
-The account exists and shows no videos: nothing has been published yet.
+The account exists; it showed no videos at the check.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** tiktok.com
 - **Archive:** unknown
 - **Source:** https://www.tiktok.com/@arcanum12th
-- **Say (EN):** The account exists and shows no videos: nothing has been published yet.
-- **Говорить (RU):** Аккаунт существует, видео в нём нет: пока ничего не опубликовано.
+- **Say (EN):** The account exists; it showed no videos at the check.
+- **Говорить (RU):** Аккаунт существует; при проверке видео в нём не было.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -9,10 +9,13 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `asrp-fashion.current-status`
 
-No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources.
+A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** unknown
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L306
-- **Say (EN):** No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources.
-- **Говорить (RU):** Состояние не задокументировано: карта экосистемы относит ASRP.fashion к активной разработке, но ни прототипа, ни эксперимента, ни документа на продукт в источниках нет.
+- **Say (EN):** A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.
+- **Говорить (RU):** Продуктовая идея: карта экосистемы относит её к активной разработке; ни прототип, ни эксперимент не задокументированы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -58,7 +58,7 @@ statements:
     verified_by: provenance-auditor
     note: self-description
 - id: x-asrptech.current-status
-  revision: 3266cfe8a4e81c9bd205d9355e94782beadf6e4cd3ccdce5a737210c918786ec
+  revision: e5dfa3a7b3135e36decc317288f99d1f25849ee305489d9d00298d7faf55cef4
   order:
   - id
   - claim
@@ -73,14 +73,14 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
-      not be read without signing in.'
+    claim: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+      dates.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
-      not be read without signing in.'
-    say_ru: 'Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа
-      прочитать не удалось.'
+    say_en: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
+      dates.'
+    say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни
+      записей, ни дат.'
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -107,4 +107,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: acc11d5893fee37483b2824df821b31e6ffa276b013a83a312673d64b226f336
+checksum: a94cc6d1bc8d12c83957cdfe7e54a058146029021945006826d961a73fd2099d

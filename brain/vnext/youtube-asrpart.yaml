@@ -9,15 +9,17 @@ metadata:
   visibility: public
 sources:
   s-e102cad19f3622183732e64f07bb02428a619c61fe66d63aef102d39921a54eb: https://www.youtube.com/@ASRPart
+  s-7728d8f4318257eb922da0d9f3a3ba1218ce7e518e26a8cd2f49dce8d3d46bc6: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:175
 statements:
 - id: youtube-asrpart.current-status
-  revision: 9f3e63b2f0ede9e1fd5eea9cd194486a25b9d974efc14b9d6af5204d69a83607
+  revision: 3a33df39abcdb27a37b7ba1cd1ea2a37f1fe686bac231f64e401616abf9eb85d
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -46,6 +48,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-7728d8f4318257eb922da0d9f3a3ba1218ce7e518e26a8cd2f49dce8d3d46bc6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -54,4 +63,4 @@ statements:
       author: unknown
       publisher: youtube.com
       archive: unknown
-checksum: 9297c6bf5949f847d5477be2ba7ebfc3e6cd6b4b736a247ba959cd9b831205b2
+checksum: e47a7410c10fbfcafe6103fa79afaa5bda7eae20bafd33a38d8f0cf54d10ef1c

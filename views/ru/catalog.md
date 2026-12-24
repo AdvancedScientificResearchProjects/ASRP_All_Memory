@@ -29,7 +29,7 @@
 | `tiktok-asrp-media` | TikTok @asrp.media | 1 | dormant |
 | `tiktok-asrp-science` | TikTok @asrp.science | 1 | dormant |
 | `tiktok-asrp-tech` | TikTok @asrp.tech | 3 | active |
-| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | active |
+| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | unknown |
 | `vk-planned` | VK (planned) | 1 | planned |
 | `x-asrptech` | X (Twitter) @ASRPtech | 2 | unknown |
 | `youtube-arcanum12th` | YouTube @Arcanum12th | 1 | planned |
@@ -203,16 +203,16 @@
 |---|---|---|---|
 | `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 17 | active |
 | `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | active |
-| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 2 | unknown |
+| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 2 | active |
 | `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 1 | planned |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 1 | planned |
-| `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 1 | unknown |
-| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 45 | active |
+| `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 1 | planned |
+| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 45 | dormant |
 | `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 15 | active |
 | `asrp-tech` | asrp.tech — портфолио проектов и патентов | 9 | active |
 | `asrp-shop` | ASRPshop — B2C-витрина | 1 | planned |
 | `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 11 | planned |
-| `body-food-system` | Body Food System — персональное питание по генетике | 3 | unknown |
+| `body-food-system` | Body Food System — персональное питание по генетике | 3 | planned |
 | `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 2 | unknown |
 | `gfs` | GFS — Глобальная система прогнозирования | 8 | planned |
 | `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 3 | planned |

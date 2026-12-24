@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-daat-crystal.md
 No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed.
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/hyperbolic-daat-crystal.md#L34
 - **Say (EN):** No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed.
 - **Говорить (RU):** Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название и семейство, неопубликованный репозиторий и отсутствие заявленных результатов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

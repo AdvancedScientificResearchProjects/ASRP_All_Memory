@@ -11513,7 +11513,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-udemy-denis-banchenko.current-status"
      },
-     "value": "2027-05-18"
+     "value": "2027-06-22"
     },
     {
      "@type": "PropertyValue",
@@ -14728,7 +14728,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-bot"
    },
-   "citation": "https://t.me/Arcanum12th_BOT",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L286",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/arcanum12th-bot.current-status",
@@ -16074,7 +16074,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.current-status"
    },
    "identifier": "arcanum12th-education.current-status",
-   "text": "The school site is online; its course page listed 14 courses at the check.",
+   "text": "The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
    },
@@ -17424,11 +17424,11 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-art.md#asrp-art.current-status"
    },
    "identifier": "asrp-art.current-status",
-   "text": "No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results.",
+   "text": "A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles are test entries. The Research Hub claims no results for the study.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-art"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.art/en",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-art.current-status",
@@ -17437,7 +17437,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: open",
+    "status: stated",
     "source support: not checked",
     "external use: caveat"
    ]
@@ -17482,7 +17482,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/asrp-drift.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-drift.current-status",
@@ -18855,7 +18855,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-fashion.md#asrp-fashion.current-status"
    },
    "identifier": "asrp-fashion.current-status",
-   "text": "No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources.",
+   "text": "A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-fashion"
    },
@@ -18868,7 +18868,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: open",
+    "status: stated",
     "source support: not checked",
     "external use: caveat"
    ]
@@ -21690,7 +21690,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.current-status"
    },
    "identifier": "asrp-media.current-status",
-   "text": "The site is online with 31 articles; the newest one shown at the check is dated 2025-12-09.",
+   "text": "The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
@@ -24259,7 +24259,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/banchenko-dream-research.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/banchenko-dream-research.current-status",
@@ -24849,11 +24849,11 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/body-food-system.md#body-food-system.current-status"
    },
    "identifier": "body-food-system.current-status",
-   "text": "No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service or data set is in the sources.",
+   "text": "A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in a later phase; no product, service or data set is documented.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-food-system"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L303",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ROADMAP.md#L49",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/body-food-system.current-status",
@@ -24862,7 +24862,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: open",
+    "status: stated",
     "source support: not checked",
     "external use: caveat"
    ]
@@ -26685,7 +26685,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status"
    },
    "identifier": "facebook-asrp-tech.current-status",
-   "text": "Activity not established: the channel inventory lists the page as active, but the date of the last post could not be read without signing in.",
+   "text": "Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-facebook-asrp-tech"
    },
@@ -26959,7 +26959,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/global-forecasting-system.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/gfs.current-status",
@@ -27175,7 +27175,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-global-forecasting-system"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/global-forecasting-system.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/global-forecasting-system.current-status",
@@ -27229,7 +27229,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/gms.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/gms.current-status",
@@ -27414,11 +27414,11 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status"
    },
    "identifier": "hyperbolic-agricultural.current-status",
-   "text": "The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment without a result.",
+   "text": "The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/hyperbolic-agricultural.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-agricultural.current-status",
@@ -28606,7 +28606,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/6f4f4b695fd7a26796eb9503bc2f215ab5f899f2/README.md#L13",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.current-status",
@@ -29524,7 +29524,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-daat-crystal"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/hyperbolic-daat-crystal.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-daat-crystal.current-status",
@@ -29929,7 +29929,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-platform"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/hyperbolic-platform.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-platform.current-status",
@@ -30118,7 +30118,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/README.md#L13",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.current-status",
@@ -31275,11 +31275,11 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.current-status"
    },
    "identifier": "inspira-x.current-status",
-   "text": "The Research Hub lists the study as planned; one article is self-published under ASRP's own imprint and is not independently reviewed.",
+   "text": "The Research Hub lists the study as planned, while the ecosystem map lists the product under active development; one article is self-published under ASRP's own imprint and is not independently reviewed.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/inspira-x.md#L34",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/inspira-x.current-status",
@@ -31410,7 +31410,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status"
    },
    "identifier": "instagram-asrp-media.current-status",
-   "text": "Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in.",
+   "text": "Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-instagram-asrp-media"
    },
@@ -31626,7 +31626,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kapusta-money.md#kapusta-money.current-status"
    },
    "identifier": "kapusta-money.current-status",
-   "text": "The rating and settlement system is described as a design; what is recorded as existing is an internal activity counter.",
+   "text": "The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kapusta-money"
    },
@@ -39865,7 +39865,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/README.md#L75",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/qtdsa.current-status",
@@ -44887,7 +44887,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-telegram-asrpmedia"
    },
-   "citation": "https://t.me/s/asrpmedia",
+   "citation": "https://asrp.media/en",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/telegram-asrpmedia.current-status",
@@ -44914,7 +44914,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-telegram-asrptech"
    },
-   "citation": "https://t.me/s/ASRPtech",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L179",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/telegram-asrptech.current-status",
@@ -44941,7 +44941,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-telegram-electronics-md"
    },
-   "citation": "https://t.me/s/electronics_MD",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L180",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/telegram-electronics-md.current-status",
@@ -45207,7 +45207,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status"
    },
    "identifier": "tiktok-arcanum12th.current-status",
-   "text": "The account exists and shows no videos: nothing has been published yet.",
+   "text": "The account exists; it showed no videos at the check.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tiktok-arcanum12th"
    },
@@ -45828,7 +45828,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.current-status"
    },
    "identifier": "uap-reverse-engineering.current-status",
-   "text": "The study repository labels itself active; one session and one AI control test (2026-04-09) gave descriptive results only, not a validation.",
+   "text": "The study repository labels itself active, while the Research Hub lists the study as planned, no results. One percipient session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
@@ -46692,20 +46692,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status"
    },
    "identifier": "udemy-denis-banchenko.current-status",
-   "text": "The instructor profile was open with two courses when last read; at the latest check it refused an automated request (403).",
+   "text": "Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-udemy-denis-banchenko"
    },
    "citation": "https://www.udemy.com/user/denis-banchenko/",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/udemy-denis-banchenko.current-status",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: stated",
+    "status: open",
     "source support: not checked",
     "external use: caveat"
    ]
@@ -47367,7 +47367,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/x-asrptech.md#x-asrptech.current-status"
    },
    "identifier": "x-asrptech.current-status",
-   "text": "Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in.",
+   "text": "Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-x-asrptech"
    },

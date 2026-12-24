@@ -93,7 +93,7 @@ Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94
 The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and viability are not shown, and the effect is not yet reproducible.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/README.md#L13
 - **Say (EN):** The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and viability are not shown, and the effect is not yet reproducible.
 - **Говорить (RU):** Исследование помечено как «предварительные результаты»: плотность клеток проанализирована (отчёт 2026-06-09), брожение и жизнеспособность не показаны, эффект пока не воспроизводим.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

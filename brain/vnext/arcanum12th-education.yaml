@@ -1192,7 +1192,7 @@ statements:
   disputes: []
   extensions: {}
 - id: arcanum12th-education.current-status
-  revision: 8ed27e58202b45feaa22d46af508f3928e6905be7bfdf1ce2abb5f301d1fc16a
+  revision: 05f49a9b1f88153398312d1b1032c1619364f53e4d95817cc7f135e7a00a45e6
   order:
   - id
   - claim
@@ -1207,11 +1207,12 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The school site is online; its course page listed 14 courses at the check.
+    claim: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
     status: stated
     external: caveat
-    say_en: The school site is online; its course page listed 14 courses at the check.
-    say_ru: Сайт школы работает; страница курсов при проверке показала 14 курсов.
+    say_en: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no
+      lessons.
+    say_ru: Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -1235,4 +1236,4 @@ statements:
       author: unknown
       publisher: arcanum12th.education
       archive: unknown
-checksum: f956196ad3e2b01f844cab3ea71f0b8fdbb642adf3bf6abf07ce8695ca5215ab
+checksum: e0707d429abb265e8e58bef52885e2a026b9199720ffd616e24fa01fe12fc677

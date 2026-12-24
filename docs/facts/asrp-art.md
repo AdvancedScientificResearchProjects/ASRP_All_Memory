@@ -9,12 +9,15 @@ Around these facts: [story page](../../pages/projects/asrp-art.md) · [definitio
 
 ### `asrp-art.current-status`
 
-No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results.
+A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles are test entries. The Research Hub claims no results for the study.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results.
-- **Говорить (RU):** Состояние не задокументировано: сайт ставит ASRP.art метку Active, а Research Hub записывает только, что репозиторий исследования не опубликован, и результатов не заявляет.
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** asrp.art
+- **Archive:** unknown
+- **Source:** https://asrp.art/en
+- **Say (EN):** A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles are test entries. The Research Hub claims no results for the study.
+- **Говорить (RU):** Публичный сайт открыт: в каталоге три работы, записей создания нет; часть профилей авторов и экспертов тестовые. Research Hub результатов исследования не заявляет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-asrp-art.printed-mention-2024"></a>

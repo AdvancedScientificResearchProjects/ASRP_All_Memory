@@ -30,18 +30,23 @@ facts:
   supersedes: null
   origin: sleep:B1
 - id: body-food-system.current-status
-  claim: 'No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service
-    or data set is in the sources.'
-  status: open
-  source: sources/ecosystem-map/README.md:303
+  claim: 'A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in
+    a later phase; no product, service or data set is documented.'
+  status: stated
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/ROADMAP.md:49
   also:
-  - https://asrp.tech/en/projects/body_food_system
+  - sources/ecosystem-map/README.md:303
+  - sources/ecosystem-map/README.md:293
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
-  say_en: 'No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service
-    or data set is in the sources.'
-  say_ru: 'Состояние не задокументировано: карта экосистемы относит концепцию питания к активной разработке, но ни продукта,
-    ни сервиса, ни набора данных в источниках нет.'
+  say_en: 'A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in
+    a later phase; no product, service or data set is documented.'
+  say_ru: 'Концепция питания: карта экосистемы относит её к активной разработке, а дорожная карта ставит первую версию в более
+    позднюю фазу; ни продукт, ни сервис, ни набор данных не задокументированы.'
   supersedes: null
   origin: agent:2026-12-24

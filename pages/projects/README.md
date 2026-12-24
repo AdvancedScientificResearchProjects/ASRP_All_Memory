@@ -28,16 +28,16 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Arcanum12th.education<br>`active` | 17 | ■ 16 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP project portfolio<br>`active` | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | ASRP research hub<br>`active` | 21 | ■ 4 · □ 17 · ┄ 0 · ✕ 0 |
-| [ASRP.art](asrp-art.md)<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| [ASRP.art](asrp-art.md)<br>`active` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | [ASRP.drift (PlayOne)](asrp-drift.md)<br>`planned` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| ASRP.fashion<br>`unknown` | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
-| [ASRP.media](asrp-media.md)<br>`active` | 45 | ■ 8 · □ 36 · ┄ 1 · ✕ 0 |
+| ASRP.fashion<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [ASRP.media](asrp-media.md)<br>`dormant` | 45 | ■ 8 · □ 36 · ┄ 1 · ✕ 0 |
 | [ASRP.science (ASRP's own imprint)](asrp-science-journal.md)<br>`active` | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
 | asrp.tech<br>`active` | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | ASRPshop<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md)<br>`planned` | 11 | ■ 8 · □ 3 · ┄ 0 · ✕ 0 |
-| Body Food System<br>`unknown` | 3 | ■ 2 · □ 0 · ┄ 1 · ✕ 0 |
+| Body Food System<br>`planned` | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
 | DAAT Crystal<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Global Forecasting System (project)<br>`planned` | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
 | [Global Mental System](gms.md)<br>`planned` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
@@ -91,7 +91,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | TikTok @asrp.media<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.science (ASRP's own imprint)<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.tech<br>`active` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Udemy instructor profile denis-banchenko<br>`active` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Udemy instructor profile denis-banchenko<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | VK (planned)<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | X (Twitter) @ASRPtech<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | YouTube @Arcanum12th<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |

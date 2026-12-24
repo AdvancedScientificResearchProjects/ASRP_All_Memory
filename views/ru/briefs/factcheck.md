@@ -75,29 +75,11 @@
 </details>
 
 
-## открыто (25)
+## открыто (23)
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (1)</summary>
 
 - Утверждение (англ.): ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Открыто: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец. (с оговоркой) <sub>[asrp.ror-location-review](../../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
-
-</details>
-
-<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (1)</summary>
-
-- Утверждение (англ.): No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results. - Открыто: Состояние не задокументировано: сайт ставит ASRP.art метку Active, а Research Hub записывает только, что репозиторий исследования не опубликован, и результатов не заявляет. (с оговоркой) <sub>[asrp-art.current-status](../../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
-
-</details>
-
-<details><summary><b>ASRP.fashion — живые биосовместимые ткани</b> (1)</summary>
-
-- Утверждение (англ.): No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources. - Открыто: Состояние не задокументировано: карта экосистемы относит ASRP.fashion к активной разработке, но ни прототипа, ни эксперимента, ни документа на продукт в источниках нет. (с оговоркой) <sub>[asrp-fashion.current-status](../../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
-
-</details>
-
-<details><summary><b>Body Food System — персональное питание по генетике</b> (1)</summary>
-
-- Утверждение (англ.): No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service or data set is in the sources. - Открыто: Состояние не задокументировано: карта экосистемы относит концепцию питания к активной разработке, но ни продукта, ни сервиса, ни набора данных в источниках нет. (с оговоркой) <sub>[body-food-system.current-status](../../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
 
 </details>
 
@@ -115,7 +97,7 @@
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the channel inventory lists the page as active, but the date of the last post could not be read without signing in. - Открыто: Активность не установлена: в перечне каналов есть страница с пометкой Active, но дату последней записи без входа прочитать не удалось. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
@@ -139,7 +121,7 @@
 
 <details><summary><b>Instagram @asrp.media</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. - Открыто: Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа прочитать не удалось. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
 
 </details>
 
@@ -185,9 +167,15 @@
 
 </details>
 
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Утверждение (англ.): Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. - Открыто: Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
+
 <details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. - Открыто: Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа прочитать не удалось. (с оговоркой) <sub>[x-asrptech.current-status](../../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[x-asrptech.current-status](../../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
 
 </details>
 

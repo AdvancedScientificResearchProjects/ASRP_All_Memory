@@ -14,18 +14,22 @@ facts:
   say_ru: Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
   supersedes: null
 - id: asrp-art.current-status
-  claim: 'No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository
-    is not published and claims no results.'
-  status: open
-  source: sources/research-hub/docs/studies/axionetic-art.md:34
+  claim: A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles
+    are test entries. The Research Hub claims no results for the study.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: asrp.art
+    archive: unknown
+  source: https://asrp.art/en
   also:
-  - https://asrp.tech/en/researches
+  - sources/research-hub/docs/studies/axionetic-art.md:34
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
-  say_en: 'No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository
-    is not published and claims no results.'
-  say_ru: 'Состояние не задокументировано: сайт ставит ASRP.art метку Active, а Research Hub записывает только, что репозиторий
-    исследования не опубликован, и результатов не заявляет.'
+  say_en: A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles
+    are test entries. The Research Hub claims no results for the study.
+  say_ru: 'Публичный сайт открыт: в каталоге три работы, записей создания нет; часть профилей авторов и экспертов тестовые.
+    Research Hub результатов исследования не заявляет.'
   supersedes: null
   origin: agent:2026-12-24

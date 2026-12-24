@@ -13,9 +13,9 @@ The channel is open; its last post at the check was dated 2025-08-10, more than 
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
-- **Publisher:** t.me
+- **Publisher:** asrp.media
 - **Archive:** unknown
-- **Source:** https://t.me/s/asrpmedia
+- **Source:** https://asrp.media/en
 - **Say (EN):** The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
 - **Говорить (RU):** Канал открыт; последняя запись при проверке датирована 2025-08-10, больше года назад.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

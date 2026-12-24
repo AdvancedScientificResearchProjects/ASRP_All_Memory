@@ -29,7 +29,7 @@
 | `tiktok-asrp-media` | TikTok @asrp.media | 1 | dormant |
 | `tiktok-asrp-science` | TikTok @asrp.science | 1 | dormant |
 | `tiktok-asrp-tech` | TikTok @asrp.tech | 3 | active |
-| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | active |
+| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | unknown |
 | `vk-planned` | VK (planned) | 1 | planned |
 | `x-asrptech` | X (Twitter) @ASRPtech | 2 | unknown |
 | `youtube-arcanum12th` | YouTube @Arcanum12th | 1 | planned |
@@ -205,16 +205,16 @@
 | `arcanum12th-bot` | Arcanum12th_BOT | 3 | active |
 | `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 9 | active |
 | `research-hub` | ASRP research hub (studies + reports) | 21 | active |
-| `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 2 | unknown |
+| `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 2 | active |
 | `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 1 | planned |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 1 | planned |
-| `asrp-fashion` | ASRP.fashion | 1 | unknown |
-| `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 45 | active |
+| `asrp-fashion` | ASRP.fashion | 1 | planned |
+| `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 45 | dormant |
 | `asrp-science` | [ASRP.science](../pages/projects/asrp-science-journal.md) | 15 | active |
 | `asrp-tech` | asrp.tech | 9 | active |
 | `asrp-shop` | ASRPshop | 1 | planned |
 | `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 11 | planned |
-| `body-food-system` | Body Food System | 3 | unknown |
+| `body-food-system` | Body Food System | 3 | planned |
 | `daat-crystal` | DAAT Crystal | 2 | unknown |
 | `gfs` | GFS — Global Forecasting System | 8 | planned |
 | `gms` | [Global Mental System (GMS)](../pages/projects/gms.md) | 3 | planned |

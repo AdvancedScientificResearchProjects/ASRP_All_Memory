@@ -45,16 +45,16 @@ def render(ents, facts, T, esc, name, card, words):
     L = [f"# {T('Current state of projects and channels', 'Текущее состояние проектов и каналов')} ({len(mem)})\n",
          " · ".join(f"{w(v)}: {count[v]}" for v in VALUES if count[v]) + "\n",
          T("How to read a state:", "Как читать состояние:"), "",
-         T("- **active**: a service or channel that opened at the check and, for a channel, posted within a year; or a study with its own work dated within a year. It does not mean that an effect or a benefit is shown.",
-           "- **действует**: сервис или канал, который открылся при проверке, а канал ещё и публиковал в течение года; или исследование, чья собственная работа датирована последним годом. Это не значит, что эффект или польза показаны."),
-         T("- **planned**: a plan, a concept or an empty account; nothing launched is documented.",
-           "- **запланировано**: план, концепция или пустой аккаунт; запуск не задокументирован."),
+         T("- **active**: a service that is online or listed as live, a channel or media outlet that published within a year, or a study whose repository calls itself under way and has work dated within a year. It does not mean that an effect or a benefit is shown.",
+           "- **действует**: сервис, который открыт или указан как работающий; канал или издание, где публиковали в течение года; исследование, чей репозиторий называет себя идущим и содержит работу за последний год. Это не значит, что эффект или польза показаны."),
+         T("- **planned**: a plan, a concept or an empty account; the launch or the main study has not started, though pilot material may exist.",
+           "- **запланировано**: план, концепция или пустой аккаунт; запуска или основного исследования ещё не было, пилотные материалы возможны."),
          T("- **dormant**: exists, but published nothing for more than a year.",
            "- **затихло**: существует, но больше года ничего не публиковало."),
          T("- **not established**: the sources do not document a state, or only a label says so.",
            "- **не установлено**: источники не документируют состояние, или о нём говорит только метка."), "",
-         T("*Documented* and *stated* say what the sentence rests on: a document of the owning hub, or a web page or the project's own list. Quote the state with its date.",
-           "Слова «задокументировано» и «заявлено» говорят, на чём держится фраза: на документе профильного хаба либо на веб-странице или собственном списке проекта. Приводите состояние вместе с датой.")]
+         T("*Documented* and *stated* say what the sentence rests on: a document of the owning hub, or a web page or the project's own list. \"Source: not checked\" means that a second, separate check of the source is not recorded. Quote the state with its date.",
+           "Слова «задокументировано» и «заявлено» говорят, на чём держится фраза: на документе профильного хаба либо на веб-странице или собственном списке проекта. Пометка «источник: не проверено» значит, что вторая, отдельная сверка с источником не записана. Приводите состояние вместе с датой.")]
     for k in KINDS:
         rows = sorted((e for e in mem if e["kind"] == k), key=lambda e: name(e).lower())
         if not rows:

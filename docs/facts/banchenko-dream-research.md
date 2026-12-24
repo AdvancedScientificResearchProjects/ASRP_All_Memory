@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/banchenko-dream-research.m
 The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/banchenko-dream-research.md#L34
 - **Say (EN):** The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
 - **Говорить (RU):** Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

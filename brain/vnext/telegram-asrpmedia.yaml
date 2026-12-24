@@ -8,10 +8,10 @@ metadata:
   entity: telegram-asrpmedia
   visibility: public
 sources:
-  s-e42d4730ac428b136355c6a86305406e1fd29a194465dee14793a7e2458ecc87: https://t.me/s/asrpmedia
+  s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc: https://asrp.media/en
 statements:
 - id: telegram-asrpmedia.current-status
-  revision: 75207ef59a7e5609285f1875a062620c21bd6c580dd7fb37bace30386932e6b9
+  revision: bb75dfd21a243937e85442eff4f07092f6d4741fd5a9012211805a37db8c3d60
   order:
   - id
   - claim
@@ -25,6 +25,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
     status: stated
@@ -40,7 +41,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-e42d4730ac428b136355c6a86305406e1fd29a194465dee14793a7e2458ecc87
+      source_id: s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc
       relation: cited
       support: unknown
       availability: unknown
@@ -52,6 +53,7 @@ statements:
   extensions:
     provenance:
       author: unknown
-      publisher: t.me
+      publisher: asrp.media
       archive: unknown
-checksum: 7bbaa269f5e9ae186d78ddebac2ece869f4f470e48567b4fde4e1caeb0983c2d
+    note: The source gives the public address; the date was read on the public web page of the channel at the check.
+checksum: 122feaa019998ac63da2e06d29643cdf37d23d874778dee8906cd43eb29b7702

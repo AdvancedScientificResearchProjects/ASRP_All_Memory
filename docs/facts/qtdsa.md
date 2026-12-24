@@ -39,7 +39,7 @@ The repo is a single README (409 lines of spec); no hardware, firmware, data, pa
 Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/README.md#L75
 - **Say (EN):** Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.
 - **Говорить (RU):** Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

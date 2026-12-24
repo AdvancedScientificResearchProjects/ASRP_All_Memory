@@ -6,9 +6,9 @@ facts:
   status: stated
   provenance:
     author: unknown
-    publisher: t.me
+    publisher: asrp.media
     archive: unknown
-  source: https://t.me/s/asrpmedia
+  source: https://asrp.media/en
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
@@ -16,3 +16,4 @@ facts:
   say_ru: Канал открыт; последняя запись при проверке датирована 2025-08-10, больше года назад.
   supersedes: null
   origin: agent:2026-12-24
+  note: The source gives the public address; the date was read on the public web page of the channel at the check.

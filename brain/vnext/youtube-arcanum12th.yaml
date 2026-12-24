@@ -9,15 +9,17 @@ metadata:
   visibility: public
 sources:
   s-2aeb303efbd62aec6680187f1b41e5c36af986ed44e10760e8431f765d1258fc: https://www.youtube.com/@Arcanum12th
+  s-7a6424217791b8a6fde0e8e3a1771caa93836dade44f7bac8a08c3330ac5a904: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:178
 statements:
 - id: youtube-arcanum12th.current-status
-  revision: e0a416ee158abab05e74176d6bab2a03ece7dec76f24cfceb6c636b39a0b9a54
+  revision: 63447a66511c2befc8df55e3a1ff4775332c9f7949caeb9acf3b8e6f0cac1a30
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -46,6 +48,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-7a6424217791b8a6fde0e8e3a1771caa93836dade44f7bac8a08c3330ac5a904
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -54,4 +63,4 @@ statements:
       author: unknown
       publisher: youtube.com
       archive: unknown
-checksum: 9273c7f16bd9ef67efa739e4f395c650bed907fc26046d1e1c1b5f889640e435
+checksum: 3a5246322a693260056ab0293bf6f93d1908a275646d92b430add7532cb41218

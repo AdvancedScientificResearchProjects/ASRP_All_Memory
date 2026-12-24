@@ -730,19 +730,20 @@ facts:
     result: results.tsv:39
     metric: U10
 - id: uap-reverse-engineering.current-status
-  claim: The study repository labels itself active; one session and one AI control test (2026-04-09) gave descriptive results
-    only, not a validation.
+  claim: The study repository labels itself active, while the Research Hub lists the study as planned, no results. One percipient
+    session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
   status: proven
   source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:13
   also:
   - sources/research-hub/docs/studies/uap-reverse-engineering.md:34
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234
+  - sources/research-hub/docs/studies/uap-reverse-engineering.md:26
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
-  say_en: The study repository labels itself active; one session and one AI control test (2026-04-09) gave descriptive results
-    only, not a validation.
-  say_ru: Репозиторий исследования помечен как активный; одна сессия и один контрольный тест ИИ (2026-04-09) дали только описательные
-    результаты, это не валидация.
+  say_en: The study repository labels itself active, while the Research Hub lists the study as planned, no results. One percipient
+    session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
+  say_ru: Репозиторий исследования помечен как активный, а Research Hub числит исследование запланированным, без результатов.
+    Единственная сессия с перципиентами описательная, а контрольный тест ИИ 2026-04-09 не отличил объект от окаменелостей.
   supersedes: null
   origin: agent:2026-12-24

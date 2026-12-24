@@ -13,9 +13,9 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
-- **Publisher:** t.me
-- **Archive:** unknown
-- **Source:** https://t.me/Arcanum12th_BOT
+- **Publisher:** unknown
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L286
 - **Say (EN):** The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested.
 - **Говорить (RU):** Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -13,9 +13,9 @@ The channel posts: the last entry at the check was dated 2026-09-24. The channel
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
-- **Publisher:** t.me
-- **Archive:** unknown
-- **Source:** https://t.me/s/electronics_MD
+- **Publisher:** unknown
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L180
 - **Say (EN):** The channel posts: the last entry at the check was dated 2026-09-24. The channel's own title is Enigma.
 - **Говорить (RU):** Канал публикует: последняя запись при проверке датирована 2026-09-24. Собственное название канала — Enigma.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -2072,7 +2072,7 @@ statements:
       result: results.tsv:41
       metric: logreg.BA
 - id: hyperbolic-agricultural.current-status
-  revision: bda365d8c5b68d776a33d1ac819b499cf35d11dc0f8ef4f18bb29732ffdaeb8a
+  revision: f00c483ccfa3d1de95bd64c6818a8fbd35148a1b403e52637a8db0353d71bcb4
   order:
   - id
   - claim
@@ -2087,14 +2087,14 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment
-      without a result.
+    claim: The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary;
+      one germination experiment has no result yet.
     status: proven
     external: caveat
-    say_en: The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment
-      without a result.
-    say_ru: Рандомизированное испытание запланировано, результатов нет; предварительные пилотные материалы включают один опыт
-      по всхожести без результата.
+    say_en: The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are
+      preliminary; one germination experiment has no result yet.
+    say_ru: Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков,
+      они предварительные; у одного опыта по всхожести результата пока нет.
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -2117,8 +2117,14 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-7b53a8dba5678b743af78c61a5a9f5389e3a62f2c4c96b85ec8e7b29c10dcd8b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 93471603a43ee1f4e4a5014649a1b086054b65b2e512210bd86f115d5c1b038f
+checksum: da7086ddf082b2f926ca1832e48fc10ffb7686df64a4bf2e18a18623a6dabad1

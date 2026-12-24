@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-platform.md) ·
 The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/hyperbolic-platform.md#L34
 - **Say (EN):** The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
 - **Говорить (RU):** Research Hub числит его запланированной теоретической рамкой над исследованиями поля, результаты не заявлены.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

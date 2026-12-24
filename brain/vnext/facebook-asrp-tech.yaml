@@ -58,7 +58,7 @@ statements:
     verified_by: provenance-auditor
     note: Line fixed 137->138. Source shows page listed Active; "cross-post, no unique content" is not stated there.; self-description
 - id: facebook-asrp-tech.current-status
-  revision: d98bfb05a2ced467890c10f252c9f5aa84f7b671e88efa9f2ba6a52e39e64105
+  revision: 9e3b014a1fa3b69a8249d7a03f36ef1744bdb31947f87882a739df11f312c2dc
   order:
   - id
   - claim
@@ -73,14 +73,14 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Activity not established: the channel inventory lists the page as active, but the date of the last post could
-      not be read without signing in.'
+    claim: 'Activity not established: the channel inventory lists it as active, but the page returned an error to the automated
+      check.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the channel inventory lists the page as active, but the date of the last post could
-      not be read without signing in.'
-    say_ru: 'Активность не установлена: в перечне каналов есть страница с пометкой Active, но дату последней записи без входа
-      прочитать не удалось.'
+    say_en: 'Activity not established: the channel inventory lists it as active, but the page returned an error to the automated
+      check.'
+    say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке
+      ошибку.'
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -107,4 +107,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: dfdc9732bbe8ffdf11e424e1e22ad37a12afa457625514a91a5b7c280efff910
+checksum: 4489de8900aa7ee15a33ae44ecc3c7e7d3fcdaf08c2549d22c499bfcb1611d0f

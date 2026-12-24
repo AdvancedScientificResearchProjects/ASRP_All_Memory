@@ -9,14 +9,16 @@ metadata:
   visibility: public
 sources:
   s-3689d4c9ab094c65062ff220ed3256bf6f0305b230f4b287c598fed840dbeb8b: sources/ecosystem-map/README.md:306
+  s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
   s-f99d8a8de45658d1747fba822095dbd7c6921839e71826b3050e73ceec4317e3: https://asrp.tech/en/projects/asrp.fashion
 statements:
 - id: asrp-fashion.current-status
-  revision: 553750d13c2f9e430bda91fbb58ca00af529708552e30984875ebf882700e0fb
+  revision: d012dfc538f3c922611f3bf3c518b362ebb2b7163b54ac0d9f4b909a1377c566
   order:
   - id
   - claim
   - status
+  - provenance
   - source
   - also
   - as_of
@@ -27,14 +29,11 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment
-      or product document is in the sources.'
-    status: open
+    claim: 'A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.'
+    status: stated
     external: caveat
-    say_en: 'No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment
-      or product document is in the sources.'
-    say_ru: 'Состояние не задокументировано: карта экосистемы относит ASRP.fashion к активной разработке, но ни прототипа,
-      ни эксперимента, ни документа на продукт в источниках нет.'
+    say_en: 'A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.'
+    say_ru: 'Продуктовая идея: карта экосистемы относит её к активной разработке; ни прототип, ни эксперимент не задокументированы.'
   qualifiers:
     as_of: '2026-12-24'
     checked: '2026-12-24'
@@ -51,6 +50,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-f99d8a8de45658d1747fba822095dbd7c6921839e71826b3050e73ceec4317e3
       relation: cited
       support: unknown
@@ -60,5 +65,9 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: d09705815bb1e6c780467311117835aa7a1b9bf83175af6863556048267e9173
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+checksum: 66f696fdd3c6ad31743fac74642c6d416109ee6b65c5959f01476b256d80e956

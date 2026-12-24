@@ -9,15 +9,17 @@ metadata:
   visibility: public
 sources:
   s-339530ce4c82cabfca80e600e1b186ef25ef90c7d6a2a2b125009b5c53218fbb: https://www.youtube.com/@ASRPfashion
+  s-5fd7fb53fdf344a51dca1c59b9e98881f62794d2ebbab8f713a35f900bace7e3: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:177
 statements:
 - id: youtube-asrpfashion.current-status
-  revision: a243f20f529792aa5fe40b589821cc1981fbab97e46d984eafdfec60dae3bb0f
+  revision: f8aeb6907726c578c73f5132960c51377297056a9e26a1f41f0554191bb88c32
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -46,6 +48,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-5fd7fb53fdf344a51dca1c59b9e98881f62794d2ebbab8f713a35f900bace7e3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -54,4 +63,4 @@ statements:
       author: unknown
       publisher: youtube.com
       archive: unknown
-checksum: b448e8ad38638b17af23812a521e32d8a3dceeade6a4fbbac20e95b43aaa46bc
+checksum: ac6086d3440c25c47dacfc66424dc22d79d3fde6e4c304e10007e06da059001a

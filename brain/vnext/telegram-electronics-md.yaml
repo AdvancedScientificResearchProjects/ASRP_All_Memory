@@ -8,10 +8,10 @@ metadata:
   entity: telegram-electronics-md
   visibility: public
 sources:
-  s-aacc129451c64e80a74f1738c25aaeb163641aa54f88f247ca2e58307ebed735: https://t.me/s/electronics_MD
+  s-e14d1b027ed16a4651b3fad9ea7467cdfdb52db1d5c102e1225b68603f4d34bc: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:180
 statements:
 - id: telegram-electronics-md.current-status
-  revision: f421ca833b7c10205805e44b13e43c775104c943a6e3e4b7cf9ec476093981e1
+  revision: 9a4dc4aedce0024a58b18bb876ac5ad40a6d6b3787d501c282b3fe5fffb1c476
   order:
   - id
   - claim
@@ -25,6 +25,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The channel posts: the last entry at the check was dated 2026-09-24. The channel''s own title is Enigma.'
     status: stated
@@ -40,7 +41,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-aacc129451c64e80a74f1738c25aaeb163641aa54f88f247ca2e58307ebed735
+      source_id: s-e14d1b027ed16a4651b3fad9ea7467cdfdb52db1d5c102e1225b68603f4d34bc
       relation: cited
       support: unknown
       availability: unknown
@@ -52,6 +53,7 @@ statements:
   extensions:
     provenance:
       author: unknown
-      publisher: t.me
-      archive: unknown
-checksum: 19517c93e793ece2109056696fd5afd9608a2dfcfd19a5b865866679502db846
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+    note: The source gives the public address; the date was read on the public web page of the channel at the check.
+checksum: 58a6fc8894a568b033e9d83336d5d76761e67789debd401196770db43d9905b6

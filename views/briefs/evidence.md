@@ -32,10 +32,10 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|
 | business-ip | 17 | 1 | 0 | 0 | 0 | 0 |
-| commerce | 7 | 4 | 0 | 0 | 2 | 0 |
-| consciousness | 7 | 4 | 0 | 0 | 2 | 0 |
+| commerce | 9 | 4 | 0 | 0 | 0 | 0 |
+| consciousness | 8 | 4 | 0 | 0 | 1 | 0 |
 | consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
-| education | 18 | 66 | 0 | 0 | 1 | 0 |
+| education | 17 | 66 | 0 | 0 | 2 | 0 |
 | hyperbolic-field | 6 | 8 | 0 | 0 | 1 | 2 |
 | media | 51 | 11 | 0 | 0 | 5 | 0 |
 | rnd | 65 | 97 | 5 | 0 | 5 | 3 |
@@ -90,24 +90,12 @@ No fact documents independent replication.
 4 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (7)
+### claimed (stated) (9)
 
-7 facts; see the neuron pages and the role briefs for the lines.
+9 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (2)
-
-<details><summary><b>ASRP.fashion</b> (1)</summary>
-
-- No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment or product document is in the sources. (caveat) <sub>[asrp-fashion.current-status](../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
-
-</details>
-
-<details><summary><b>Body Food System</b> (1)</summary>
-
-- No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service or data set is in the sources. (caveat) <sub>[body-food-system.current-status](../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
-
-</details>
+### open (0)
 
 
 ### Refuted claims - correction shown (0)
@@ -134,18 +122,12 @@ No fact documents independent replication.
 4 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (7)
+### claimed (stated) (8)
 
-7 facts; see the neuron pages and the role briefs for the lines.
+8 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (2)
-
-<details><summary><b>ASRP.art</b> (1)</summary>
-
-- No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository is not published and claims no results. (caveat) <sub>[asrp-art.current-status](../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
-
-</details>
+### open (1)
 
 <details><summary><b>DAAT Crystal</b> (1)</summary>
 
@@ -210,16 +192,22 @@ No fact documents independent replication.
 66 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (18)
+### claimed (stated) (17)
 
-18 facts; see the neuron pages and the role briefs for the lines.
+17 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (1)
+### open (2)
 
 <details><summary><b>TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)</b> (1)</summary>
 
 - Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. (caveat) <sub>[taro-app.current-status](../../docs/facts/taro-app.md#taro-app.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 
 </details>
 
@@ -307,13 +295,13 @@ No fact documents independent replication.
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- Activity not established: the channel inventory lists the page as active, but the date of the last post could not be read without signing in. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+- Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
 <details><summary><b>Instagram @asrp.media</b> (1)</summary>
 
-- Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
 
 </details>
 
@@ -331,7 +319,7 @@ No fact documents independent replication.
 
 <details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
 
-- Activity not established: the channel inventory lists the account as active, but the date of the last post could not be read without signing in. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
 
 </details>
 

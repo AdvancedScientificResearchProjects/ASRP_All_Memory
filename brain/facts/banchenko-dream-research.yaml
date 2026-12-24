@@ -212,6 +212,8 @@ facts:
   source: sources/research-hub/docs/studies/banchenko-dream-research.md:34
   also:
   - sources/research-hub/docs/studies/banchenko-dream-research.md:26
+  - sources/research-hub/docs/studies/banchenko-dream-research.md:38
+  - sources/research-hub/docs/studies/banchenko-dream-research.md:40
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat

@@ -28,16 +28,16 @@ generated: tools/build_public.py
 | Arcanum12th.education — образовательная платформа<br>`active` | 17 | ■ 16 · □ 1 · ┄ 0 · ✕ 0 |
 | Портфолио проектов ASRP<br>`active` | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | Хаб исследований ASRP<br>`active` | 21 | ■ 4 · □ 17 · ┄ 0 · ✕ 0 |
-| [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>`active` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>`planned` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| ASRP.fashion — живые биосовместимые ткани<br>`unknown` | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
-| [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>`active` | 45 | ■ 8 · □ 36 · ┄ 1 · ✕ 0 |
+| ASRP.fashion — живые биосовместимые ткани<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>`dormant` | 45 | ■ 8 · □ 36 · ┄ 1 · ✕ 0 |
 | [ASRP.science — журнал (собственный импринт ASRP)](asrp-science-journal.md) (EN)<br>`active` | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
 | asrp.tech — портфолио проектов и патентов<br>`active` | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | ASRPshop — B2C-витрина<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md) (EN)<br>`planned` | 11 | ■ 8 · □ 3 · ┄ 0 · ✕ 0 |
-| Body Food System<br>`unknown` | 3 | ■ 2 · □ 0 · ┄ 1 · ✕ 0 |
+| Body Food System<br>`planned` | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
 | DAAT Crystal<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Глобальная система прогнозирования<br>`planned` | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
 | [Global Mental System](gms.md) (EN)<br>`planned` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
@@ -91,7 +91,7 @@ generated: tools/build_public.py
 | TikTok @asrp.media<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.science (собственный импринт ASRP)<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.tech<br>`active` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Udemy instructor profile denis-banchenko<br>`active` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Udemy instructor profile denis-banchenko<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | VK (planned)<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | X (Twitter) @ASRPtech<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | YouTube @Arcanum12th<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
