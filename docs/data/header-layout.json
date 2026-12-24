@@ -1,0 +1,1261 @@
+{
+ "about": "Node places of the header picture (tools/brain_header.py), brain units. Written by tools/build_public.py; known neurons do not move.",
+ "cuts": [
+  0.0,
+  1.6538,
+  1.8116,
+  2.4169,
+  2.6424,
+  3.2841,
+  3.5119,
+  4.1803,
+  4.5817
+ ],
+ "nodes": {
+  "ai-agents": {
+   "lobe": "education",
+   "x": -0.5125,
+   "y": -0.3456
+  },
+  "arcanum12th-bot": {
+   "lobe": "education",
+   "x": -0.5938,
+   "y": -0.2916
+  },
+  "arcanum12th-documents": {
+   "lobe": "journal",
+   "x": 0.1188,
+   "y": 0.3348
+  },
+  "arcanum12th-education": {
+   "lobe": "education",
+   "x": -0.4188,
+   "y": -0.2052
+  },
+  "arecibo-response-claim": {
+   "lobe": "none",
+   "x": 0.2438,
+   "y": 0.702
+  },
+  "art-of-dreaming-first-gates-2020": {
+   "lobe": "education",
+   "x": -0.3375,
+   "y": -0.3024
+  },
+  "artifacts": {
+   "lobe": "education",
+   "x": -0.425,
+   "y": -0.3024
+  },
+  "artifacts-lecture-2020-03-22": {
+   "lobe": "education",
+   "x": -0.8688,
+   "y": -0.2916
+  },
+  "asrp": {
+   "lobe": "none",
+   "x": 0.3563,
+   "y": 0.6372
+  },
+  "asrp-art": {
+   "lobe": "dreams",
+   "x": 0.5625,
+   "y": -0.0216
+  },
+  "asrp-drift": {
+   "lobe": "dreams",
+   "x": 0.4125,
+   "y": -0.1512
+  },
+  "asrp-ecosystem-map": {
+   "lobe": "business",
+   "x": -0.7,
+   "y": -0.1296
+  },
+  "asrp-exchange": {
+   "lobe": "commerce",
+   "x": -0.0875,
+   "y": -0.324
+  },
+  "asrp-fashion": {
+   "lobe": "commerce",
+   "x": -0.1438,
+   "y": -0.4428
+  },
+  "asrp-journal-first-record-2026-04": {
+   "lobe": "none",
+   "x": 0.7063,
+   "y": 0.8316
+  },
+  "asrp-llc-florida": {
+   "lobe": "none",
+   "x": 0.2313,
+   "y": 0.486
+  },
+  "asrp-media": {
+   "lobe": "media",
+   "x": 0.0875,
+   "y": -0.3456
+  },
+  "asrp-media-2023-lucid-wave": {
+   "lobe": "journal",
+   "x": 0.525,
+   "y": 0.3024
+  },
+  "asrp-media-banchenko-uap-interview-2025": {
+   "lobe": "rnd",
+   "x": -0.6813,
+   "y": 0.2484
+  },
+  "asrp-media-blockjam-interviews-2025": {
+   "lobe": "rnd",
+   "x": -0.7438,
+   "y": 0.0324
+  },
+  "asrp-media-dubna-interview-2025": {
+   "lobe": "rnd",
+   "x": -0.375,
+   "y": 0.1296
+  },
+  "asrp-media-grivtsova-stress-interview-2024": {
+   "lobe": "dreams",
+   "x": 0.375,
+   "y": 0.0216
+  },
+  "asrp-media-interview-2023-blokhin": {
+   "lobe": "dreams",
+   "x": 0.5938,
+   "y": -0.3348
+  },
+  "asrp-media-interview-2023-dorokhov": {
+   "lobe": "dreams",
+   "x": 0.4562,
+   "y": -0.2052
+  },
+  "asrp-media-interview-2023-erlacher": {
+   "lobe": "dreams",
+   "x": 0.325,
+   "y": -0.0432
+  },
+  "asrp-media-interview-2023-gorelik": {
+   "lobe": "dreams",
+   "x": 0.5188,
+   "y": -0.162
+  },
+  "asrp-media-interview-2023-karkotis": {
+   "lobe": "dreams",
+   "x": 0.4,
+   "y": -0.0864
+  },
+  "asrp-media-interview-2023-raduga": {
+   "lobe": "dreams",
+   "x": 0.5125,
+   "y": -0.3672
+  },
+  "asrp-media-interview-2023-schredl": {
+   "lobe": "dreams",
+   "x": 0.4938,
+   "y": -0.2916
+  },
+  "asrp-media-you-have-match-interview-2024": {
+   "lobe": "dreams",
+   "x": 0.2938,
+   "y": 0.0324
+  },
+  "asrp-press": {
+   "lobe": "journal",
+   "x": 0.3,
+   "y": 0.3456
+  },
+  "asrp-science": {
+   "lobe": "science",
+   "x": 0.45,
+   "y": 0.1512
+  },
+  "asrp-shop": {
+   "lobe": "commerce",
+   "x": -0.0688,
+   "y": -0.27
+  },
+  "asrp-tech": {
+   "lobe": "media",
+   "x": 0.0625,
+   "y": -0.2592
+  },
+  "asrp-too-pnir-kazakhstan": {
+   "lobe": "none",
+   "x": 0.3937,
+   "y": 0.594
+  },
+  "asrp-trademark-kz-94456": {
+   "lobe": "commerce",
+   "x": -0.1125,
+   "y": -0.3888
+  },
+  "asrp-uk-entity": {
+   "lobe": "none",
+   "x": 0.7938,
+   "y": 0.6372
+  },
+  "asrpart-interview-2024-12": {
+   "lobe": "media",
+   "x": -0.0563,
+   "y": -0.6156
+  },
+  "assembly-point-lecture-2020": {
+   "lobe": "education",
+   "x": -0.3813,
+   "y": -0.4644
+  },
+  "astanahub-asrp-blog-posts": {
+   "lobe": "journal",
+   "x": 0.1375,
+   "y": 0.2592
+  },
+  "banchenko-algorithm": {
+   "lobe": "science",
+   "x": 0.8938,
+   "y": -0.1188
+  },
+  "banchenko-dream-research": {
+   "lobe": "science",
+   "x": 0.6375,
+   "y": 0.108
+  },
+  "banchenko-market": {
+   "lobe": "none",
+   "x": 0.675,
+   "y": 0.3888
+  },
+  "banchenko-tarot-book-2018": {
+   "lobe": "education",
+   "x": -0.175,
+   "y": -0.216
+  },
+  "banchenko-tarot-copyright": {
+   "lobe": "education",
+   "x": -0.7938,
+   "y": -0.2916
+  },
+  "blokhin-dreaming-cell": {
+   "lobe": "science",
+   "x": 0.8125,
+   "y": -0.0216
+  },
+  "bob-lazar": {
+   "lobe": "rnd",
+   "x": -0.3688,
+   "y": 0.3348
+  },
+  "body-building": {
+   "lobe": "education",
+   "x": -0.3938,
+   "y": -0.378
+  },
+  "body-food-system": {
+   "lobe": "commerce",
+   "x": -0.1938,
+   "y": -0.486
+  },
+  "brain-h-field-antenna": {
+   "lobe": "dreams",
+   "x": 0.2313,
+   "y": 0.054
+  },
+  "breathing-practices": {
+   "lobe": "education",
+   "x": -0.2563,
+   "y": -0.3348
+  },
+  "channel-19-21-taxonomy": {
+   "lobe": "rnd",
+   "x": -0.4875,
+   "y": 0.324
+  },
+  "communication-protocols": {
+   "lobe": "education",
+   "x": -0.4438,
+   "y": -0.4428
+  },
+  "consciousness-dreams": {
+   "lobe": "none",
+   "x": 0.7562,
+   "y": 0.486
+  },
+  "copyright-txu002114560": {
+   "lobe": "none",
+   "x": 0.5,
+   "y": 0.6264
+  },
+  "copyright-txu002116250": {
+   "lobe": "none",
+   "x": 0.3187,
+   "y": 0.4644
+  },
+  "copyright-vau001586295": {
+   "lobe": "none",
+   "x": 0.6875,
+   "y": 0.5832
+  },
+  "creative-awakening-article-2024": {
+   "lobe": "dreams",
+   "x": 0.675,
+   "y": -0.2592
+  },
+  "crystals-chakras-article-2025": {
+   "lobe": "hyperbolic",
+   "x": 0.3688,
+   "y": -0.594
+  },
+  "daat-crystal": {
+   "lobe": "dreams",
+   "x": 0.6875,
+   "y": -0.432
+  },
+  "denis-banchenko": {
+   "lobe": "none",
+   "x": 0.2812,
+   "y": 0.5292
+  },
+  "direct-sales-daat": {
+   "lobe": "commerce",
+   "x": -0.4188,
+   "y": -0.6156
+  },
+  "doe-los-alamos": {
+   "lobe": "rnd",
+   "x": -0.3375,
+   "y": 0.2376
+  },
+  "dohoo": {
+   "lobe": "media",
+   "x": 0.075,
+   "y": -0.648
+  },
+  "drift-patent": {
+   "lobe": "rnd",
+   "x": -0.1875,
+   "y": 0.324
+  },
+  "ecp-2026-04-04-session": {
+   "lobe": "rnd",
+   "x": -0.6938,
+   "y": 0.0972
+  },
+  "ecp-protocol": {
+   "lobe": "none",
+   "x": 0.9813,
+   "y": 0.594
+  },
+  "embedded-systems": {
+   "lobe": "education",
+   "x": -0.3188,
+   "y": -0.3996
+  },
+  "engineering-portfolio": {
+   "lobe": "none",
+   "x": 0.15,
+   "y": 0.5184
+  },
+  "era-2017-founding": {
+   "lobe": "none",
+   "x": 0.4313,
+   "y": 0.7452
+  },
+  "era-2020-school": {
+   "lobe": "education",
+   "x": -0.2375,
+   "y": -0.2376
+  },
+  "era-2023-dream-publications": {
+   "lobe": "none",
+   "x": 0.55,
+   "y": 0.8208
+  },
+  "era-2024-kz": {
+   "lobe": "none",
+   "x": 0.4688,
+   "y": 0.5292
+  },
+  "era-2025-patents": {
+   "lobe": "none",
+   "x": 0.75,
+   "y": 0.6696
+  },
+  "era-2026-studies": {
+   "lobe": "none",
+   "x": 0.6875,
+   "y": 0.756
+  },
+  "extrasensory": {
+   "lobe": "education",
+   "x": -0.6625,
+   "y": -0.3456
+  },
+  "facebook-asrp-tech": {
+   "lobe": "media",
+   "x": 0.1563,
+   "y": -0.2268
+  },
+  "finsler-geometry": {
+   "lobe": "education",
+   "x": -0.3188,
+   "y": -0.1404
+  },
+  "garry-nolan": {
+   "lobe": "none",
+   "x": 0.1375,
+   "y": 0.648
+  },
+  "genetic-bracelet-episode": {
+   "lobe": "none",
+   "x": 0.1875,
+   "y": 0.648
+  },
+  "gfs": {
+   "lobe": "rnd",
+   "x": -0.2813,
+   "y": 0.3348
+  },
+  "gfs-patent": {
+   "lobe": "rnd",
+   "x": -0.125,
+   "y": 0.3672
+  },
+  "gitex-ai-central-asia-2026": {
+   "lobe": "media",
+   "x": 0.1438,
+   "y": -0.6588
+  },
+  "global-forecasting-system": {
+   "lobe": "none",
+   "x": 0.8938,
+   "y": 0.4644
+  },
+  "gms": {
+   "lobe": "dreams",
+   "x": 0.5062,
+   "y": -0.0756
+  },
+  "grivtsova-method": {
+   "lobe": "rnd",
+   "x": -0.15,
+   "y": 0.1944
+  },
+  "hyperbolic-agricultural": {
+   "lobe": "rnd",
+   "x": -0.5813,
+   "y": 0.27
+  },
+  "hyperbolic-blood-plasma": {
+   "lobe": "rnd",
+   "x": -0.5125,
+   "y": 0.1728
+  },
+  "hyperbolic-daat-crystal": {
+   "lobe": "hyperbolic",
+   "x": 0.3875,
+   "y": -0.4968
+  },
+  "hyperbolic-field": {
+   "lobe": "none",
+   "x": 0.4437,
+   "y": 0.6156
+  },
+  "hyperbolic-field-theory": {
+   "lobe": "rnd",
+   "x": -0.4938,
+   "y": 0.0324
+  },
+  "hyperbolic-fish-caviar": {
+   "lobe": "rnd",
+   "x": -0.7313,
+   "y": 0.1836
+  },
+  "hyperbolic-plants": {
+   "lobe": "rnd",
+   "x": -0.0563,
+   "y": 0.3564
+  },
+  "hyperbolic-platform": {
+   "lobe": "rnd",
+   "x": -0.425,
+   "y": 0.1728
+  },
+  "hyperbolic-saccharomyces": {
+   "lobe": "rnd",
+   "x": -0.575,
+   "y": 0.0864
+  },
+  "hypercomplex-hyperbolic-math": {
+   "lobe": "hyperbolic",
+   "x": 0.3312,
+   "y": -0.2484
+  },
+  "ihna-ras": {
+   "lobe": "science",
+   "x": 0.6875,
+   "y": 0.1512
+  },
+  "ilya-blokhin": {
+   "lobe": "science",
+   "x": 0.8438,
+   "y": -0.0756
+  },
+  "inspira-x": {
+   "lobe": "rnd",
+   "x": -0.45,
+   "y": 0.108
+  },
+  "instagram-asrp-media": {
+   "lobe": "media",
+   "x": 0.025,
+   "y": -0.4104
+  },
+  "irina-grivtsova": {
+   "lobe": "none",
+   "x": 0.7688,
+   "y": 0.7452
+  },
+  "jambyl-childhood-encounter": {
+   "lobe": "none",
+   "x": 0.2812,
+   "y": 0.6156
+  },
+  "jinr-dubna": {
+   "lobe": "rnd",
+   "x": -0.5563,
+   "y": -0.0108
+  },
+  "kapusta-money": {
+   "lobe": "commerce",
+   "x": -0.2688,
+   "y": -0.5508
+  },
+  "kapustin-dream-match-search": {
+   "lobe": "none",
+   "x": 0.5188,
+   "y": 0.4428
+  },
+  "kazpatent": {
+   "lobe": "science",
+   "x": 0.8688,
+   "y": 0.0324
+  },
+  "kokarev-pavlov-book": {
+   "lobe": "hyperbolic",
+   "x": 0.3625,
+   "y": -0.3024
+  },
+  "kz-media-license": {
+   "lobe": "commerce",
+   "x": -0.05,
+   "y": -0.216
+  },
+  "linkedin-asrp-llc": {
+   "lobe": "media",
+   "x": 0.0813,
+   "y": -0.5724
+  },
+  "lucid-dreams": {
+   "lobe": "education",
+   "x": -0.5125,
+   "y": -0.4752
+  },
+  "market-of-magic-lecture-2020": {
+   "lobe": "education",
+   "x": -0.1938,
+   "y": -0.2916
+  },
+  "media-documents": {
+   "lobe": "journal",
+   "x": 0.3937,
+   "y": 0.3132
+  },
+  "media-to-journal": {
+   "lobe": "journal",
+   "x": 0.7313,
+   "y": 0.2484
+  },
+  "media-to-school-to-journal": {
+   "lobe": "journal",
+   "x": 0.6688,
+   "y": 0.27
+  },
+  "medium-cto-blog": {
+   "lobe": "media",
+   "x": 0.2438,
+   "y": -0.5508
+  },
+  "medium-lorddenisbanchenko": {
+   "lobe": "media",
+   "x": 0.175,
+   "y": -0.54
+  },
+  "medium-planned": {
+   "lobe": "media",
+   "x": 0.0063,
+   "y": -0.594
+  },
+  "mental-object": {
+   "lobe": "dreams",
+   "x": 0.525,
+   "y": -0.4752
+  },
+  "microelectronics": {
+   "lobe": "education",
+   "x": -0.5813,
+   "y": -0.378
+  },
+  "mnemonic-dream-synchronization": {
+   "lobe": "science",
+   "x": 0.9062,
+   "y": -0.0324
+  },
+  "mykhailo-kapustin": {
+   "lobe": "none",
+   "x": 0.5,
+   "y": 0.756
+  },
+  "neurointerface": {
+   "lobe": "none",
+   "x": 0.6875,
+   "y": 0.6696
+  },
+  "neurosputnik": {
+   "lobe": "none",
+   "x": 0.1875,
+   "y": 0.7128
+  },
+  "nswc-ihd-outreach": {
+   "lobe": "rnd",
+   "x": -0.9,
+   "y": 0.108
+  },
+  "osf": {
+   "lobe": "science",
+   "x": 0.7562,
+   "y": 0.0108
+  },
+  "patrons": {
+   "lobe": "commerce",
+   "x": -0.3313,
+   "y": -0.594
+  },
+  "pavlov-hyperbolic-fields-interview-2025": {
+   "lobe": "hyperbolic",
+   "x": 0.3312,
+   "y": -0.6588
+  },
+  "pavlov-kokarev-2012-h-field-article": {
+   "lobe": "hyperbolic",
+   "x": 0.4062,
+   "y": -0.4428
+  },
+  "pinterest-boards-planned": {
+   "lobe": "media",
+   "x": 0.2375,
+   "y": -0.3888
+  },
+  "pinterest-hourly-automation": {
+   "lobe": "media",
+   "x": -0.1438,
+   "y": -0.6156
+  },
+  "portfolio": {
+   "lobe": "none",
+   "x": 0.4,
+   "y": 0.7992
+  },
+  "press-2021-08-10-aif-neurorevolution": {
+   "lobe": "rnd",
+   "x": -0.225,
+   "y": 0.2592
+  },
+  "press-2021-10-07-genetic-nutrition": {
+   "lobe": "journal",
+   "x": 0.45,
+   "y": 0.2808
+  },
+  "press-2021-11-17-aif-keys-to-subconscious": {
+   "lobe": "dreams",
+   "x": 0.7562,
+   "y": -0.27
+  },
+  "press-2022-01-25-fund-lucid-dream-research": {
+   "lobe": "dreams",
+   "x": 0.8187,
+   "y": -0.3564
+  },
+  "press-2022-02-22-future-belongs-to-dreams": {
+   "lobe": "dreams",
+   "x": 0.5938,
+   "y": -0.4212
+  },
+  "press-2022-12-21-mospravda-insomnia": {
+   "lobe": "dreams",
+   "x": 0.4375,
+   "y": -0.0216
+  },
+  "press-2023-06-16-tproger-ai-lucid-dreams": {
+   "lobe": "dreams",
+   "x": 0.65,
+   "y": -0.1512
+  },
+  "press-2024-06-10-economy-of-dreams": {
+   "lobe": "dreams",
+   "x": 0.6688,
+   "y": -0.3348
+  },
+  "press-2024-12-05-tproger-hr-neurointerfaces": {
+   "lobe": "journal",
+   "x": 0.5938,
+   "y": 0.2916
+  },
+  "press-2024-12-09-tproger-vr-lucid-athletes": {
+   "lobe": "dreams",
+   "x": 0.55,
+   "y": -0.2376
+  },
+  "press-2025-09-17-habr-gfs-hackathon": {
+   "lobe": "dreams",
+   "x": 0.575,
+   "y": -0.108
+  },
+  "press-mentions-archive-2021-2024": {
+   "lobe": "journal",
+   "x": 0.2,
+   "y": 0.3672
+  },
+  "progressive-aerospace-transport": {
+   "lobe": "none",
+   "x": 0.4125,
+   "y": 0.6912
+  },
+  "pub-banchenko-business-model": {
+   "lobe": "science",
+   "x": 0.8,
+   "y": 0.0648
+  },
+  "pub-banchenko-market": {
+   "lobe": "none",
+   "x": 0.7188,
+   "y": 0.5292
+  },
+  "pub-bci-neural-review": {
+   "lobe": "none",
+   "x": 0.5125,
+   "y": 0.5616
+  },
+  "pub-chrono-regulatory": {
+   "lobe": "rnd",
+   "x": -0.2625,
+   "y": 0.1728
+  },
+  "pub-dream-synchronisation": {
+   "lobe": "none",
+   "x": 0.5875,
+   "y": 0.4752
+  },
+  "pub-forecasting-banchenko-technology": {
+   "lobe": "none",
+   "x": 0.6688,
+   "y": 0.4644
+  },
+  "pub-gms-gfs-whitepaper": {
+   "lobe": "none",
+   "x": 0.7313,
+   "y": 0.6156
+  },
+  "pub-grivtsova-stress": {
+   "lobe": "none",
+   "x": 0.6438,
+   "y": 0.5508
+  },
+  "pub-inspira-x-validation": {
+   "lobe": "none",
+   "x": 0.3563,
+   "y": 0.5076
+  },
+  "pub-lucid-dreaming-induction": {
+   "lobe": "none",
+   "x": 0.7438,
+   "y": 0.4212
+  },
+  "pub-reincarnation": {
+   "lobe": "science",
+   "x": 0.7125,
+   "y": 0.0864
+  },
+  "public-claims": {
+   "lobe": "journal",
+   "x": 0.2188,
+   "y": 0.27
+  },
+  "qtdsa": {
+   "lobe": "rnd",
+   "x": -0.45,
+   "y": 0.2592
+  },
+  "quantum-resistant-ledger": {
+   "lobe": "rnd",
+   "x": -0.7563,
+   "y": 0.1188
+  },
+  "rebis": {
+   "lobe": "rnd",
+   "x": -0.8125,
+   "y": 0.1728
+  },
+  "ref-aspy-2020-ildis": {
+   "lobe": "none",
+   "x": 0.6312,
+   "y": 0.6372
+  },
+  "ref-babcock-2024-superradiance": {
+   "lobe": "none",
+   "x": 0.9062,
+   "y": 0.6804
+  },
+  "ref-beevers-lipson-1934-cuso4": {
+   "lobe": "none",
+   "x": 0.4188,
+   "y": 0.5508
+  },
+  "ref-button-2013-power-failure": {
+   "lobe": "none",
+   "x": 0.4813,
+   "y": 0.6804
+  },
+  "ref-derakhshani-2022-orch-or-bounds": {
+   "lobe": "none",
+   "x": 0.8125,
+   "y": 0.7776
+  },
+  "ref-erlacher-stumbrys-2020-wbtb-mild": {
+   "lobe": "none",
+   "x": 0.5625,
+   "y": 0.6696
+  },
+  "ref-escola-gascon-2025-crystal-placebo": {
+   "lobe": "none",
+   "x": 0.8125,
+   "y": 0.4968
+  },
+  "ref-french-2001-crystal-power": {
+   "lobe": "none",
+   "x": 0.3312,
+   "y": 0.7884
+  },
+  "ref-garfinkel-2015-interoception": {
+   "lobe": "none",
+   "x": 0.475,
+   "y": 0.8208
+  },
+  "ref-hameroff-penrose-2014-orch-or": {
+   "lobe": "none",
+   "x": 0.8375,
+   "y": 0.432
+  },
+  "ref-jain-mills-2010-biofield": {
+   "lobe": "none",
+   "x": 0.8125,
+   "y": 0.5832
+  },
+  "ref-jorgensen-tyers-2004-growth-division": {
+   "lobe": "none",
+   "x": 0.8563,
+   "y": 0.6372
+  },
+  "ref-kaptchuk-2010-open-label-placebo": {
+   "lobe": "none",
+   "x": 0.8063,
+   "y": 0.702
+  },
+  "ref-kekecs-2023-transparent-psi": {
+   "lobe": "none",
+   "x": 0.5125,
+   "y": 0.4968
+  },
+  "ref-kokarev-pavlov-2024-two-dim-algebras": {
+   "lobe": "none",
+   "x": 0.5625,
+   "y": 0.4104
+  },
+  "ref-konkoly-2021-dream-dialogue": {
+   "lobe": "none",
+   "x": 0.7313,
+   "y": 0.7884
+  },
+  "ref-laberge-1981-volitional-communication": {
+   "lobe": "none",
+   "x": 0.6125,
+   "y": 0.4104
+  },
+  "ref-laberge-2000-lucid-dreaming": {
+   "lobe": "none",
+   "x": 0.95,
+   "y": 0.54
+  },
+  "ref-lai-2012-crystal-eeg": {
+   "lobe": "none",
+   "x": 0.225,
+   "y": 0.6048
+  },
+  "ref-lakens-2017-equivalence-tests": {
+   "lobe": "none",
+   "x": 0.5625,
+   "y": 0.6048
+  },
+  "ref-montagnier-2009-dna-em": {
+   "lobe": "none",
+   "x": 0.3875,
+   "y": 0.4536
+  },
+  "ref-pavlov-2020-vacuum-diode": {
+   "lobe": "none",
+   "x": 0.5875,
+   "y": 0.756
+  },
+  "ref-radin-2006-water-crystals": {
+   "lobe": "none",
+   "x": 0.6562,
+   "y": 0.81
+  },
+  "ref-ritchie-2012-failing-the-future": {
+   "lobe": "none",
+   "x": 0.2875,
+   "y": 0.6696
+  },
+  "ref-rosa-1998-therapeutic-touch": {
+   "lobe": "none",
+   "x": 0.9188,
+   "y": 0.594
+  },
+  "ref-saunders-2016-incidence": {
+   "lobe": "none",
+   "x": 0.725,
+   "y": 0.7128
+  },
+  "ref-storm-2017-dream-esp-meta": {
+   "lobe": "none",
+   "x": 0.6063,
+   "y": 0.8316
+  },
+  "ref-stumbrys-2012-induction-review": {
+   "lobe": "none",
+   "x": 0.65,
+   "y": 0.7128
+  },
+  "ref-task-force-1996-hrv": {
+   "lobe": "none",
+   "x": 0.8625,
+   "y": 0.7344
+  },
+  "ref-tegmark-2000-decoherence": {
+   "lobe": "none",
+   "x": 0.8812,
+   "y": 0.5292
+  },
+  "ref-tononi-2008-iit": {
+   "lobe": "none",
+   "x": 0.1563,
+   "y": 0.594
+  },
+  "ref-voss-2009-lucid-dreaming": {
+   "lobe": "none",
+   "x": 0.5437,
+   "y": 0.7236
+  },
+  "ref-wager-atlas-2015-placebo": {
+   "lobe": "none",
+   "x": 0.3312,
+   "y": 0.5724
+  },
+  "research-hub": {
+   "lobe": "none",
+   "x": 0.45,
+   "y": 0.4752
+  },
+  "research-to-journal": {
+   "lobe": "journal",
+   "x": 0.7812,
+   "y": 0.2268
+  },
+  "researchgate-lab": {
+   "lobe": "science",
+   "x": 0.375,
+   "y": 0.1512
+  },
+  "robotics": {
+   "lobe": "education",
+   "x": -0.6688,
+   "y": -0.27
+  },
+  "rtos-embedded-os": {
+   "lobe": "education",
+   "x": -0.5875,
+   "y": -0.4536
+  },
+  "school-essays-magic-worldview-2020-2023": {
+   "lobe": "education",
+   "x": -0.3375,
+   "y": -0.216
+  },
+  "school-hub-tech-and-research-articles-2025-2026": {
+   "lobe": "education",
+   "x": -0.5063,
+   "y": -0.2484
+  },
+  "school-media-journal": {
+   "lobe": "none",
+   "x": 0.275,
+   "y": 0.756
+  },
+  "school-to-research-participants": {
+   "lobe": "journal",
+   "x": 0.3125,
+   "y": 0.2592
+  },
+  "science-documents": {
+   "lobe": "science",
+   "x": 0.5563,
+   "y": 0.162
+  },
+  "sealed-log": {
+   "lobe": "dreams",
+   "x": 0.75,
+   "y": -0.4104
+  },
+  "security-ssh-debugging": {
+   "lobe": "education",
+   "x": -0.1625,
+   "y": -0.0432
+  },
+  "sixth-channel-tarot-spread-article-2020": {
+   "lobe": "education",
+   "x": -0.2375,
+   "y": -0.1512
+  },
+  "spr-sensing-platform": {
+   "lobe": "dreams",
+   "x": 0.7313,
+   "y": -0.1404
+  },
+  "stanford-nolan": {
+   "lobe": "rnd",
+   "x": -0.025,
+   "y": 0.216
+  },
+  "strategy-medical-center": {
+   "lobe": "rnd",
+   "x": -0.625,
+   "y": 0.0
+  },
+  "study-hub": {
+   "lobe": "none",
+   "x": 0.1813,
+   "y": 0.486
+  },
+  "study-repo": {
+   "lobe": "none",
+   "x": 0.9437,
+   "y": 0.486
+  },
+  "study-toolchain": {
+   "lobe": "hyperbolic",
+   "x": 0.3875,
+   "y": -0.3888
+  },
+  "taraz-sighting-1998": {
+   "lobe": "none",
+   "x": 0.325,
+   "y": 0.7128
+  },
+  "taro-app": {
+   "lobe": "education",
+   "x": -0.225,
+   "y": -0.0648
+  },
+  "tarot": {
+   "lobe": "education",
+   "x": -0.1562,
+   "y": -0.1404
+  },
+  "telegram-asrpmedia": {
+   "lobe": "media",
+   "x": 0.1563,
+   "y": -0.3996
+  },
+  "telegram-asrptech": {
+   "lobe": "media",
+   "x": 0.1563,
+   "y": -0.4644
+  },
+  "telegram-electronics-md": {
+   "lobe": "media",
+   "x": -0.2,
+   "y": -0.6696
+  },
+  "temporal-desynchronization": {
+   "lobe": "rnd",
+   "x": -0.3063,
+   "y": 0.0972
+  },
+  "tesla-business-program": {
+   "lobe": "none",
+   "x": 0.9625,
+   "y": 0.648
+  },
+  "theta-hackathon-berlin": {
+   "lobe": "rnd",
+   "x": -0.8313,
+   "y": 0.0972
+  },
+  "three-dimensional-time": {
+   "lobe": "rnd",
+   "x": -0.0813,
+   "y": 0.27
+  },
+  "tiktok-arcanum12th": {
+   "lobe": "education",
+   "x": -0.5125,
+   "y": -0.4104
+  },
+  "tiktok-asrp-art": {
+   "lobe": "dreams",
+   "x": 0.6438,
+   "y": -0.0756
+  },
+  "tiktok-asrp-media": {
+   "lobe": "media",
+   "x": 0.1563,
+   "y": -0.2916
+  },
+  "tiktok-asrp-science": {
+   "lobe": "science",
+   "x": 0.5062,
+   "y": 0.1188
+  },
+  "tiktok-asrp-tech": {
+   "lobe": "media",
+   "x": 0.075,
+   "y": -0.1728
+  },
+  "time-as-medicine-article-2026": {
+   "lobe": "hyperbolic",
+   "x": 0.3937,
+   "y": -0.3348
+  },
+  "traktor-camp-6": {
+   "lobe": "media",
+   "x": -0.075,
+   "y": -0.54
+  },
+  "uap": {
+   "lobe": "none",
+   "x": 0.775,
+   "y": 0.54
+  },
+  "uap-literature-base": {
+   "lobe": "business",
+   "x": -0.8063,
+   "y": -0.0972
+  },
+  "uap-media-to-study": {
+   "lobe": "journal",
+   "x": 0.4625,
+   "y": 0.324
+  },
+  "uap-proof-of-concept-berlin-2026": {
+   "lobe": "media",
+   "x": 0.2188,
+   "y": -0.3132
+  },
+  "uap-reverse-engineering": {
+   "lobe": "rnd",
+   "x": -0.6375,
+   "y": 0.1728
+  },
+  "udemy-denis-banchenko": {
+   "lobe": "education",
+   "x": -0.8625,
+   "y": -0.216
+  },
+  "us-copyrights": {
+   "lobe": "business",
+   "x": -0.9063,
+   "y": -0.054
+  },
+  "uspto-copyright-office": {
+   "lobe": "science",
+   "x": 0.7688,
+   "y": 0.1188
+  },
+  "vadim-chernobrov": {
+   "lobe": "rnd",
+   "x": -0.3938,
+   "y": 0.054
+  },
+  "valeria-ovseannicova": {
+   "lobe": "none",
+   "x": 0.575,
+   "y": 0.54
+  },
+  "vidrush": {
+   "lobe": "media",
+   "x": 0.0125,
+   "y": -0.4968
+  },
+  "vk-planned": {
+   "lobe": "media",
+   "x": 0.0813,
+   "y": -0.0324
+  },
+  "waverox": {
+   "lobe": "none",
+   "x": 0.3688,
+   "y": 0.7452
+  },
+  "way-home-series": {
+   "lobe": "none",
+   "x": 0.2,
+   "y": 0.54
+  },
+  "woolf-university": {
+   "lobe": "education",
+   "x": -0.7188,
+   "y": -0.3996
+  },
+  "x-asrptech": {
+   "lobe": "media",
+   "x": 0.0938,
+   "y": -0.4428
+  },
+  "youtube-arcanum12th": {
+   "lobe": "education",
+   "x": -0.7438,
+   "y": -0.3348
+  },
+  "youtube-asrpart": {
+   "lobe": "dreams",
+   "x": 0.5,
+   "y": 0.0
+  },
+  "youtube-asrpfashion": {
+   "lobe": "commerce",
+   "x": -0.3688,
+   "y": -0.6372
+  },
+  "youtube-asrpmedia": {
+   "lobe": "media",
+   "x": 0.2313,
+   "y": -0.4644
+  },
+  "youtube-asrptech": {
+   "lobe": "media",
+   "x": 0.1063,
+   "y": -0.0972
+  }
+ }
+}
