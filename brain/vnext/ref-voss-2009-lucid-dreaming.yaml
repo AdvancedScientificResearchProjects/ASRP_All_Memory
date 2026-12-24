@@ -43,7 +43,7 @@ statements:
       source_id: s-703151ed38918ab16a7791b1d25f9141beebdc9f67d9eb1cf745e8aa92a56ee3
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -51,4 +51,4 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: f7ea6ecc12af895639900a89983edb9ea211a7e47e0808ea1f992f5bf796cdc5
+checksum: 99934c7da8c43c4ce251d2fa0c5dfb5d27af6a0cf6009610179966b99d9af289

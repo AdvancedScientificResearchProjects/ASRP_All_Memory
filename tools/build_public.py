@@ -35,6 +35,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_quotations as quotations  # noqa: E402
 import gen_views  # noqa: E402
+import grounds_state  # noqa: E402
 import brain_header  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
@@ -366,7 +367,7 @@ def derive(D: dict) -> None:
         deg[b] += 1
     D["degree"] = {i: deg[i] for i in E}
     # ONE definition of the drawn graph (link map, viewer, index text): neurons with >= 1 public fact, plus the patent
-    # applications (always drawn as ▲); links and hypotheses whose two ends are drawn (tools/linkmap.py: the same rule)
+    # applications (always drawn as ▲); links and suggested links whose two ends are drawn (tools/linkmap.py: the same rule)
     lm = sorted(i for i, e in E.items() if e["nf"] >= 1 or e["kind"] == "patent-application")
     lms = set(lm)
     pairs = [((a, b), False) for a, b in D["strong_e"] if a in lms and b in lms and a != b] + \
@@ -555,9 +556,9 @@ def alt_main(D: dict, lang: str, what: str | None = None) -> str:
     n = D["n"]
     if lang == "en":
         return (f"{what or 'ASRP memory map'}: {n['neurons']} neurons; {n['facts']} facts ({n['proven']} documented, {n['stated']} stated, "
-                f"{n['open']} open, {n['refuted']} refuted); {n['strong']} links, {n['weak']} hypotheses; {D['as_of']}")
+                f"{n['open']} open, {n['refuted']} refuted); {n['strong']} links, {n['weak']} suggested links; {D['as_of']}")
     return (f"{what or 'Карта памяти ASRP'}: нейронов {n['neurons']}; фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, "
-            f"открыто {n['open']}, опровергнуто {n['refuted']}); связей {n['strong']}, гипотез {n['weak']}; {D['as_of']}")
+            f"открыто {n['open']}, опровергнуто {n['refuted']}); связей {n['strong']}, предполагаемых связей {n['weak']}; {D['as_of']}")
 
 
 def fref(x, frm: str) -> str:
@@ -616,19 +617,19 @@ def readme(D: dict, lang: str) -> str:
     out.append(T(
         f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} neurons, "
         f"{n['facts']} facts ({n['proven']} documented, {n['stated']} stated, {n['open']} open, {n['refuted']} refuted), "
-        f"{n['strong']} curated links and {n['weak']} hypotheses.** Every fact names its source document (path:line) and "
+        f"{n['strong']} curated links and {n['weak']} suggested links.** Every fact names its source document (path:line) and "
         f"its status, and every story page links each number to the fact it comes from.",
         f"**Карта памяти ASRP — публичная запись о ПНИР (Перспективные научно-исследовательские разработки, ASRP): "
         f"нейронов {n['neurons']}, фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
-        f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и гипотез {n['weak']}.** У каждого факта есть "
+        f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и предполагаемых связей {n['weak']}.** У каждого факта есть "
         f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом."))
     out += ["", T(
         "> **How to read it.** *documented* means a primary document says so (path:line), not that the claim is true "
         "(the data stores it as `proven`; the rename waits for the owner, ADR-0010). *stated* = someone says so.\n"
-        f"> Weak links are hypotheses. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_EN}.",
+        f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_EN}.",
         "> **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка), а не что "
         "утверждение верно (в данных хранится как `proven`; переименование ждёт владельца, ADR-0010). *заявлено* — так кто-то говорит.\n"
-        f"> Слабые связи — гипотезы. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_RU}."), ""]
+        f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_RU}."), ""]
     out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out.append("<!-- asrp.memory:passport -->")
     out.append(T(
@@ -700,7 +701,7 @@ def readme(D: dict, lang: str) -> str:
         f"`source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. {D['held']} repository inventory records "
         f"(name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).\n"
         f"- **Curated links** ({n['strong']}): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
-        f"- **Hypotheses** ({n['weak']}): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.\n"
+        f"- **Suggested links** ({n['weak']}): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.\n"
         f"- **Story pages** ({n['pages']}): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. "
         f"Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md), [research context](pages/context/README.md).",
         f"- **Нейроны** ({n['neurons']}): то, о чём знает память, — компания, проекты, работы, люди в публичных ролях, "
@@ -709,7 +710,7 @@ def readme(D: dict, lang: str) -> str:
         f"`status`, `source` (путь:строка), `as_of` и честной формулировкой `say_en`/`say_ru`. Записи об устройстве "
         f"репозиториев ({D['held']}: имя, дата push, содержимое) остаются в `brain/facts/`, но не выгружаются, не рисуются и не считаются здесь (ADR-0009 D1).\n"
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
-        f"- **Гипотезы** ({n['weak']}): слабые связи с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
+        f"- **Предполагаемые связи** ({n['weak']}): слабые, с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
         f"Справочные страницы: [глоссарий (EN+RU)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
     # Directions
@@ -800,7 +801,7 @@ def readme(D: dict, lang: str) -> str:
             T("├── README.md, README.ru.md   this page (generated)", "├── README.md, README.ru.md   эта страница (генерируется)"),
             T("├── START.md, AGENTS.md       entry for agents; the contract", "├── START.md, AGENTS.md       вход для агентов; контракт"),
             T("├── brain/                    neurons, facts, links, usage log (source of truth)", "├── brain/                    нейроны, факты, связи, журнал использования (источник истины)"),
-            T("│   └── vnext/                generated v-next copy of the facts (ADR-0014); do not edit", "│   └── vnext/                сгенерированная копия фактов v-next (ADR-0014); не править"),
+            T("│   └── vnext/                generated v-next copy of the facts with edge verdicts from vnext-edge-events.jsonl (ADR-0014); do not edit", "│   └── vnext/                сгенерированная копия фактов v-next с вердиктами связей из vnext-edge-events.jsonl (ADR-0014); не править"),
             T("├── pages/                    story pages (EN) + generated index pages", "├── pages/                    страницы-рассказы (EN) + генерируемые оглавления"),
             T("├── publications/             works with a DOI and patent applications (generated)", "├── publications/             работы с DOI и патентные заявки (генерируется)"),
             T("├── views/                    generated views EN + views/ru/", "├── views/                    генерируемые представления EN + views/ru/"),
@@ -814,19 +815,19 @@ def readme(D: dict, lang: str) -> str:
     # Build
     out += [T("## How it is built", "## Как это собрано"), ""]
     if "howbuilt" in PF.PLUGGED:
-        out += [picture(frm, "howbuilt", lang, T(f"How the memory is built: {n['neurons']} neurons, {n['facts']} facts, {n['strong']} links, {n['weak']} hypotheses, {n['pages']} pages",
-                                                 f"Как устроена память: нейронов {n['neurons']}, фактов {n['facts']}, связей {n['strong']}, гипотез {n['weak']}, страниц {n['pages']}"), D), ""]
+        out += [picture(frm, "howbuilt", lang, T(f"How the memory is built: {n['neurons']} neurons, {n['facts']} facts, {n['strong']} links, {n['weak']} suggested links, {n['pages']} pages",
+                                                 f"Как устроена память: нейронов {n['neurons']}, фактов {n['facts']}, связей {n['strong']}, предполагаемых связей {n['weak']}, страниц {n['pages']}"), D), ""]
     if "howbuilt-rules" in PF.PLUGGED:
         out += [picture(frm, "howbuilt-rules", lang, T(f"What may be shown and said: of {n['facts']} public facts, external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}",
                                                        f"Что можно показывать и говорить: из {n['facts']} публичных фактов external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}"), D), ""]
     out += [f"<details><summary>{T('The generator and its checks', 'Генератор и его проверки')}</summary>", "", T(
-        "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` (and, inside `brain/`, the copy `brain/vnext/`) is generated by "
+        "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` (and, inside `brain/`, the copy `brain/vnext/`, whose edge verdicts come from the journal `brain/vnext-edge-events.jsonl`) is generated by "
         "[`tools/build_public.py`](tools/build_public.py) from the public tree only (it wraps `tools/gen_views.py`). "
         "`python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical "
         "and parses the JSON-LD. Figures are drawn by `tools/public_figures.py` (the header by `tools/brain_header.py`) on the hub's engine (`tools/svg_engine.py`, "
         "theme `tools/theme/`); the build aborts on text overflow or text below the size floor. CI steps: `tools/ci/`. "
         "Decision: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).",
-        "Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/` (и, внутри `brain/`, копии `brain/vnext/`), генерирует "
+        "Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/` (и, внутри `brain/`, копии `brain/vnext/`, вердикты связей в которой берутся из журнала `brain/vnext-edge-events.jsonl`), генерирует "
         "[`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). "
         "`python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска "
         "дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` (шапку — `tools/brain_header.py`) на движке хаба "
@@ -1043,25 +1044,25 @@ def index_page(D: dict, key: str, lang: str) -> str:
     elif key == "linkmap":
         n = D["n"]
         out += [picture(frm, "link-map", lang, T(
-            f"Link map: {len(D['lm_nodes'])} neurons, {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} hypotheses, as of {D['as_of']}",
-            f"Карта связей: нейронов {len(D['lm_nodes'])}, курируемых связей {sum(1 for w in D['lm_edge_weak'] if not w)}, гипотез {sum(D['lm_edge_weak'])}, на {D['as_of']}"), D), "",
+            f"Link map: {len(D['lm_nodes'])} neurons, {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} suggested links, as of {D['as_of']}",
+            f"Карта связей: нейронов {len(D['lm_nodes'])}, курируемых связей {sum(1 for w in D['lm_edge_weak'] if not w)}, предполагаемых связей {sum(D['lm_edge_weak'])}, на {D['as_of']}"), D), "",
             T(f"**What is drawn** (the same in the map and the viewer): the {len(D['lm_nodes'])} neurons that have at least one public fact, "
               f"plus the patent applications; the {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} "
-              f"hypotheses whose two ends are drawn. The other links touch neurons without public facts.",
+              f"suggested links whose two ends are drawn. The other links touch neurons without public facts.",
               f"**Что нарисовано** (одинаково на карте и в просмотрщике): {len(D['lm_nodes'])} нейронов, у которых есть хотя бы один "
               f"публичный факт, и патентные заявки; {sum(1 for w in D['lm_edge_weak'] if not w)} курируемых связей и {sum(D['lm_edge_weak'])} "
-              f"гипотез, оба конца которых нарисованы. Остальные связи касаются нейронов без публичных фактов."), "",
+              f"предполагаемых связей, оба конца которых нарисованы. Остальные связи касаются нейронов без публичных фактов."), "",
             T(f"**Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs "
               f"no network and no CDN (Cytoscape from `graph/libs/`). It shows the same {len(D['lm_nodes'])} neurons and "
-              f"{len(D['lm_edges'])} links, the same legend and the same dashing for hypotheses. It works with the keyboard "
+              f"{len(D['lm_edges'])} links, the same legend and the same dashing for suggested links. It works with the keyboard "
               f"(Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.",
               f"**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html) — откройте его из клона (двойной щелчок); "
               f"сеть и CDN не нужны (Cytoscape из `graph/libs/`). В нём те же {len(D['lm_nodes'])} нейронов и {len(D['lm_edges'])} связей, "
-              f"та же легенда и тот же пунктир для гипотез. GitHub не запускает HTML, поэтому главная карта — SVG выше."), "",
+              f"та же легенда и тот же пунктир для предполагаемых связей. GitHub не запускает HTML, поэтому главная карта — SVG выше."), "",
             T(f"**Data:** [`docs/data/memory.json`](../data/memory.json) (all {n['neurons']} neurons, {n['facts']} facts, "
-              f"{n['strong']} curated links, {n['weak']} hypotheses) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org).",
+              f"{n['strong']} curated links, {n['weak']} suggested links) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org).",
               f"**Данные:** [`docs/data/memory.json`](../data/memory.json) (все нейроны: {n['neurons']}, факты: {n['facts']}, "
-              f"курируемые связи: {n['strong']}, гипотезы: {n['weak']}) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org)."), "",
+              f"курируемые связи: {n['strong']}, предполагаемые связи: {n['weak']}) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org)."), "",
             T("## Links by kind", "## Связи по видам"), "", picture(frm, "memory-overview", lang, T(
                 f"Links between kinds of neuron: {n['strong']} curated links, as of {D['as_of']}",
                 f"Связи между видами нейронов: курируемых связей {n['strong']}, данные на {D['as_of']}"), D)]
@@ -1235,7 +1236,7 @@ def memory_json(D: dict) -> dict:
                      "schema_version": SCHEMA_VERSION, "provenance_coverage": provenance_coverage(facts), "review_as_of": D["review_as_of"],
                      "licence": "CC-BY-4.0", "url": GH, "visibility": "public", "fingerprint": D["fp"],
                      "counts": D["n"], "note": "status `proven` is shown as 'documented': a document says so (path:line), not "
-                                               "that the claim is true; hypotheses are weak links, never evidence; patents are "
+                                               "that the claim is true; suggested links (key `hypotheses`) are hints where to look, never evidence; patents are "
                                                "applications; facts that only list a private repository are not exported.",
                      "fact_url": BLOB + "docs/facts/<neuron>.md#<fact-id>",
                      "fact_fields": FACT_FIELDS},
@@ -1346,7 +1347,7 @@ def memory_jsonld(D: dict) -> dict:
     nid = lambda i: f"{GH}#n-{i}"
     g = [org, {"@type": "Dataset", "@id": f"{GH}#memory-map", "name": "ASRP memory map", "alternateName": "Карта памяти ASRP",
                "description": ("Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source "
-                               "and status, curated links and hypotheses. Status 'documented' (stored as proven) means a "
+                               "and status, curated links and suggested links. Status 'documented' (stored as proven) means a "
                                "document says so, not that the claim is true; patents are applications; asrp.science is "
                                f"ASRP's own imprint and {JOURNAL_EN}."),
                "keywords": ["knowledge graph", "provenance", "research organisation", "ASRP"], "isAccessibleForFree": True,
@@ -1466,7 +1467,7 @@ def llms(D: dict, sizes: dict) -> str:
     b = lambda p, lab, d: f"- [{lab}]({BLOB}{p}): {d}"
     out = ["# ASRP memory map", "",
            f"> Public memory map of Advanced Scientific Research Projects LLC (ASRP): {n['neurons']} neurons, {n['facts']} facts",
-           f"> with source (path:line) and status, {n['strong']} curated links and {n['weak']} hypotheses. documented means a",
+           f"> with source (path:line) and status, {n['strong']} curated links and {n['weak']} suggested links. documented means a",
            f"> document says so, not that the claim is true. Machine-readable data (raw JSON): {RAW}docs/data/memory.json", "",
            "## Read first",
            f"- [START]({RAW}START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump",
@@ -1489,7 +1490,7 @@ def llms(D: dict, sizes: dict) -> str:
         "- " + q + " → " + " · ".join(f"[{x[0]}]({BLOB}{x[2]})" for x in links) for q, _ru, links in ROUTE] + [
            "- " + ROUTE_END[0],
            "", "## Optional",
-           f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
+           f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links ({sizes['json']}, raw file)",
            f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
            "", "## Topic pages"]
     for k, d in (("directions", "research directions, direction tags, flows"), ("projects", "projects, products, studies, channels"),
@@ -1531,7 +1532,7 @@ def llms(D: dict, sizes: dict) -> str:
             "  | E4 | independent replication or documented external peer review |",
             "",
             f"  Standard: {BLOB}rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4",
-            "- Weak links are hypotheses, never evidence.",
+            "- Suggested links are weak links: hints where to look, never evidence.",
             "- Patent entries are applications, not granted patents; the applicants are individuals; the stage is printed with "
             "the date after which it is not confirmed.",
             f"- Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; {JOURNAL_EN}.",
@@ -1575,7 +1576,7 @@ keywords:
   - ASRP
 abstract: >-
   The public memory map of ASRP, in total: {D['n']['neurons']} neurons, {D['n']['facts']} public facts with source and
-  status, {D['n']['strong']} curated links and {D['n']['weak']} hypotheses (the link map draws the {len(D['lm_nodes'])}
+  status, {D['n']['strong']} curated links and {D['n']['weak']} suggested links (the link map draws the {len(D['lm_nodes'])}
   neurons that have public facts). documented (stored as proven) means a primary document says so, not that the
   claim is true; patents are applications, not grants; asrp.science is ASRP's own imprint and {JOURNAL_EN}.
   Texts and data CC-BY-4.0; code MIT.
@@ -1595,7 +1596,7 @@ project:
   repository_id: {REPO}
   github: {GH}
   level: memory
-  role: public memory map of ASRP - neurons, facts with source and status, curated links and hypotheses; holds no study code
+  role: public memory map of ASRP - neurons, facts with source and status, curated links and suggested links; holds no study code
   status: active
   visibility: public
   as_of: '{D['as_of']}'
@@ -1675,6 +1676,7 @@ def render(review_as_of=None) -> dict[Path, str]:
     mj = memory_json(D)
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
+    out.update(grounds_state.public_files(ROOT))  # ADR-0018 D8: docs/data/grounds.json follows from the committed snapshot
     out.update(fact_pages(D))
     out.update(research_agenda.render(ROOT))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)

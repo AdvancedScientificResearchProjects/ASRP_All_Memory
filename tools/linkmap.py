@@ -9,7 +9,7 @@ return an SVG string. Pure stdlib, deterministic (fixed sunflower start, fixed i
 each step, ties broken by id), colours only by token name from tools/theme/asrp-dark.json.
 
 Method (desktop, 1200 wide):
-  1. Scope: neurons with >= 1 public fact; links and hypotheses whose two ends (a fact counts for its neuron) are drawn.
+  1. Scope: neurons with >= 1 public fact; links and suggested links whose two ends (a fact counts for its neuron) are drawn.
   2. Clusters = the corners in data["clusters"], on panels in two rows around a central channel (bus). Every order x
      split is scored (bus length weighted by links + shape + row balance) under a required width per panel.
   3. Inside a panel: Fruchterman-Reingold from a sunflower start, a pull toward the panel's root, then rank-normalised
@@ -18,7 +18,7 @@ Method (desktop, 1200 wide):
      neuron; one lane per pair of panels and link kind, lanes by interval colouring; never through a header.
   5. Labels: the top 28 neurons by degree. Panels with >= 3 of them get side label columns (excentric labelling,
      1-D stacking, leaders); others place locally (16 directions x 10 distances, then any free spot, with a leader).
-  6. Edges: curated solid violet, hypotheses dashed grey; opacity = lowest giving >= 3:1 on bg/bg2/panel/panel_hi.
+  6. Edges: curated solid violet, suggested links dashed grey; opacity = lowest giving >= 3:1 on bg/bg2/panel/panel_hi.
 Phone (390 wide): one card per corner (dot strip, inside/outside link counts, top hubs): a summary, not a hairball.
 Run: python3 linkmap.py [--ru]   -> writes the SVGs next to this file and prints the metrics (JSON).
 """
@@ -48,16 +48,16 @@ FS, LH = 14, 18  # desktop label size and line step
 T = {
     "en": {
         "kicker": "ASRP MEMORY MAP · LINK MAP",
-        "title": lambda n, s, w: f"{n} neurons on the map · {s} curated links · {w} hypotheses",
+        "title": lambda n, s, w: f"{n} neurons on the map · {s} curated links · {w} suggested links",
         "sub": ("Each panel is one corner of the memory. Inside a panel every link is drawn; links between panels run "
                 "as bundles through the channel between the two rows. Node area grows with public facts; position is layout only, distance means "
                 "nothing. The best-linked neurons are labelled: name · public facts."),
         "sub_m": "One card per corner of the memory: its neurons as dots (area = public facts), its links and its hubs. "
                  "Full graph: docs/graph/.",
         "asof": lambda d: f"As of {d}.",
-        "count": lambda n, s, w: f"{n} {'neuron' if n == 1 else 'neurons'} · inside: {s} curated, {w} {'hypothesis' if w == 1 else 'hypotheses'}",
+        "count": lambda n, s, w: f"{n} {'neuron' if n == 1 else 'neurons'} · inside: {s} curated, {w} {'suggested link' if w == 1 else 'suggested links'}",
         "count_m": lambda n, N: f"{n} of {N} neurons have public facts and are drawn",
-        "inside_m": lambda s, w: f"Inside: {s} curated {'link' if s == 1 else 'links'} · {w} {'hypothesis' if w == 1 else 'hypotheses'}",
+        "inside_m": lambda s, w: f"Inside: {s} curated {'link' if s == 1 else 'links'} · {w} {'suggested link' if w == 1 else 'suggested links'}",
         "out_m": "To other corners: ",
         "hubs_m": "Hubs (links): ",
         "nohub_m": "No links among its drawn neurons.",
@@ -65,13 +65,13 @@ T = {
                               "between two corners is listed on both cards."),
         "facts": lambda n: f"{n} {'fact' if n == 1 else 'facts'}",
         "more": lambda n: f"{n} more neurons are drawn without a label; every neuron is named in the figure description.",
-        "recon": lambda s, S, w, W: (f"{s} of the {S} curated links and {w} of the {W} hypotheses join two drawn neurons; "
+        "recon": lambda s, S, w, W: (f"{s} of the {S} curated links and {w} of the {W} suggested links join two drawn neurons; "
                                      f"the other {S - s} and {W - w} touch a neuron without public facts. "),
         "scope": lambda z: (f"Only neurons with at least one public fact, and the patent applications, are drawn; {z} neurons are left out. "
                             "Each link is counted once."),
         "glyph": {"page": "neuron with a story page", "nopage": "neuron without a page", "own": "ASRP's own imprint",
                   "doi": "journal DOI", "preprint": "preprint", "patent": "patent application — not granted",
-                  "strong": "curated link", "weak": "hypothesis"},
+                  "strong": "curated link", "weak": "suggested link"},
         "src": "Source: docs/data/memory.json (public tree) · tools/build_public.py",
         "own_note": " (ASRP's own imprint)",
         "key": "Numbered neurons: ",
@@ -81,20 +81,20 @@ T = {
                 "from its neuron to one gathering point on the channel side, then into the bundle."),
         "desc_n": "Neurons by corner (public facts, links): ",
         "desc_b": "Bundles between corners (links carried): ",
-        "bun": lambda s_, w_: f"{s_} curated, {w_} {'hypothesis' if w_ == 1 else 'hypotheses'}",
+        "bun": lambda s_, w_: f"{s_} curated, {w_} {'suggested link' if w_ == 1 else 'suggested links'}",
     },
     "ru": {
         "kicker": "КАРТА ПАМЯТИ ASRP · КАРТА СВЯЗЕЙ",
-        "title": lambda n, s, w: f"Нейронов на карте: {n} · курируемых связей: {s} · гипотез: {w}",
+        "title": lambda n, s, w: f"Нейронов на карте: {n} · курируемых связей: {s} · предполагаемых связей: {w}",
         "sub": ("Панель — один угол памяти. Внутри панели нарисована каждая связь; связи между панелями идут пучками "
                 "через канал между рядами. Площадь узла — число публичных фактов; положение — только раскладка. "
                 "Подписаны самые связанные нейроны: имя · фактов."),
         "sub_m": "Одна карточка на угол памяти: нейроны точками (площадь = публичные факты), связи и узлы-хабы. "
                  "Полный граф: docs/graph/.",
         "asof": lambda d: f"Данные на {d}.",
-        "count": lambda n, s, w: f"нейронов: {n} · внутри: курируемых {s}, гипотез {w}",
+        "count": lambda n, s, w: f"нейронов: {n} · внутри: курируемых {s}, предполагаемых {w}",
         "count_m": lambda n, N: f"с публичными фактами и нарисовано: {n} из {N} нейронов",
-        "inside_m": lambda s, w: f"Внутри: курируемых связей {s} · гипотез {w}",
+        "inside_m": lambda s, w: f"Внутри: курируемых связей {s} · предполагаемых связей {w}",
         "out_m": "К другим углам: ",
         "hubs_m": "Хабы (связей): ",
         "nohub_m": "Связей между нарисованными нейронами нет.",
@@ -102,13 +102,13 @@ T = {
                               "фактов нет. Связь между двумя углами указана в обеих карточках."),
         "facts": lambda n: f"фактов: {n}",
         "more": lambda n: f"Ещё {n} нейронов без подписи; все нейроны названы в описании рисунка.",
-        "recon": lambda s, S, w, W: (f"Курируемых связей между нарисованными нейронами {s} из {S}, гипотез {w} из {W}; "
+        "recon": lambda s, S, w, W: (f"Курируемых связей между нарисованными нейронами {s} из {S}, предполагаемых связей {w} из {W}; "
                                      f"остальные {S - s} и {W - w} касаются нейронов без публичных фактов. "),
         "scope": lambda z: (f"Нарисованы только нейроны, у которых есть хотя бы один публичный факт, и патентные заявки; "
                             f"не нарисовано нейронов: {z}. Каждая связь считается один раз."),
         "glyph": {"page": "нейрон со страницей", "nopage": "нейрон без страницы", "own": "собственный импринт ASRP",
                   "doi": "DOI журнала", "preprint": "препринт", "patent": "заявка — патент не выдан",
-                  "strong": "курируемая связь", "weak": "гипотеза"},
+                  "strong": "курируемая связь", "weak": "предполагаемая связь"},
         "src": "Источник: docs/data/memory.json (публичное дерево) · tools/build_public.py",
         "own_note": " (собственный импринт ASRP)",
         "key": "Нейроны под номерами: ",
@@ -117,7 +117,7 @@ T = {
                 "рисунка). Связь, уходящая из панели, идёт от нейрона к точке сбора у канала, а оттуда в пучок."),
         "desc_n": "Нейроны по углам (публичные факты, связи): ",
         "desc_b": "Пучки между углами (сколько связей несут): ",
-        "bun": lambda s_, w_: f"курируемых {s_}, гипотез {w_}",
+        "bun": lambda s_, w_: f"курируемых {s_}, предполагаемых {w_}",
     },
 }
 
@@ -600,7 +600,7 @@ def layout(P: dict, inner: dict, anchors: dict) -> dict:
 def route(P, rows, rects, inner, bus_y0, bus_h):
     """Hierarchical bundling. Each panel has one root on its bus side (centre of its node area): every link that
     leaves the panel runs neuron -> root, so spokes never cross each other. From the root two trunks drop into the
-    bus (curated left, hypotheses right); each pair of panels is one lane, and lanes are assigned by interval
+    bus (curated left, suggested links right); each pair of panels is one lane, and lanes are assigned by interval
     colouring (greedy by left end), so bundles that do not overlap in x share a lane."""
     row_of = {c: r for r, row in enumerate(rows) for c in row}
     pr = _pairs(P)
@@ -883,7 +883,7 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
             sv.text(x + 14, ly - 1, ln, FS, fill=C["muted"], maxw=w - 28)
             ly += 19
     polys = [edge_poly(P, pos, ports, anchors, lane_y, a, b, wk) for a, b, wk in P["edges"]]
-    # intra-panel edges and node->anchor spokes, hypotheses under curated
+    # intra-panel edges and node->anchor spokes, suggested links under curated
     for weak in (True, False):
         style = (f'stroke="{C["planned"]}" stroke-opacity="{op_w}" stroke-width="1.1" stroke-dasharray="4 3"' if weak else
                  f'stroke="{C["accent2"]}" stroke-opacity="{op_s}" stroke-width="1.2"')

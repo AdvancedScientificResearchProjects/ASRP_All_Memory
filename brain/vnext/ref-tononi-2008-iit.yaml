@@ -45,7 +45,7 @@ statements:
       source_id: s-e357355e52b2d80f8f50796815d386af676a37e45c2dadbcd1341e406de75ece
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -88,7 +88,7 @@ statements:
       source_id: s-e357355e52b2d80f8f50796815d386af676a37e45c2dadbcd1341e406de75ece
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -96,4 +96,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 665cdb5bb5932cccfbb0ed46797c6900c03d9c57c9596fb4ff514013ca6d1130
+checksum: e08bd2b29288e68249cce864a38c7ff2c648d09fcf3cfd0bbd07e1a5f651cefc

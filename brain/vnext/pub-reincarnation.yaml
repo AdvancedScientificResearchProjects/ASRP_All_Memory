@@ -46,7 +46,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -102,7 +102,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -152,7 +152,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -208,7 +208,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -265,7 +265,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -319,14 +319,14 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_applicable
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -374,7 +374,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -428,7 +428,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -445,4 +445,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
-checksum: 7fe82082698581c1a957f18f91f67e714a9aaed9f80f0af91a4566e8a093b75a
+checksum: b26b852ba6be2f4af48f0c744ef2c12ea7fa86e1d0fb2e7aeba0f9301f3c4f5a

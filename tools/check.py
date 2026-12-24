@@ -665,7 +665,11 @@ def schema():
     gerr, gwarn = grounds.memory_part(ROOT)
     err.extend(gerr)
     warn.extend(gwarn)
-    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_grounds.py"], cwd=ROOT).returncode:
+    import grounds_state  # ADR-0018 C3: the committed snapshot, its journal and docs/data/grounds.json; offline
+    gerr, gwarn = grounds_state.verify(ROOT)
+    err.extend(gerr)
+    warn.extend(gwarn)
+    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_grounds*.py"], cwd=ROOT).returncode:
         err.append("grounds graph checks failed")
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))

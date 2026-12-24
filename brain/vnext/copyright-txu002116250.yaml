@@ -48,20 +48,20 @@ statements:
       source_id: s-24587d6b4c2e4d50e71cb5c26cce7f2b69ed45148a44c0c9f6bfd58dfa4936b1
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-1aa18f780ff331021a21004d086321bd34c063f804cb86dec9ff6e9263c2ae19
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_supported
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -74,4 +74,4 @@ statements:
       archive: unknown
     note: Re-sourced to the public registry record and the public press archive (ADR-0009 red-team fixes); the registry page
       itself was not opened (network not used); the press README line is from the press repo as of 2026-12-19 (commit 874b695).
-checksum: ca5957251ba171b980db1479cb17a8fcbccc8c944f3290eb6ed35bc743bae613
+checksum: 92fb9700d57b508d39346a275571acfa4a946e86689e1edc8d1d5aaaa1641e01
