@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import yaml
 
@@ -32,7 +33,7 @@ class Repo(unittest.TestCase):
         git(self.root, "init", "-q", "-b", "main")
         self.put("a.txt", "one\n")
         self.put("dir/имя файла.md", "two\n")
-        self.put("changelog.yaml", yaml.safe_dump([{"version": V}]))
+        self.put("changelog.yaml", yaml.safe_dump([{"version": V}, {"version": "2026.12"}]))
         self.put("CITATION.cff", f'version: "{V}"\n')
         self.put("brain/facts/e.yaml", yaml.safe_dump({"visibility": "public", "facts": [{"id": "e.a"}, {"id": "e.b"}]}))
         self.first = self.commit()
@@ -104,26 +105,88 @@ class Refusals(Repo):
         self.refused("not part of this release", self.check, self.result(candidate="1" * 40))
 
     def test_version_named_everywhere(self):
-        R.check_version(self.root, V)
+        self.assertEqual(R.check_version(self.root, V), "2026.12")
         self.put("CITATION.cff", 'version: "2026.12"\n')
         self.refused("CITATION.cff names 2026.12", R.check_version, self.root, V)
 
     def test_no_closed_module_no_release(self):
-        self.refused("closed module", R.closed_module, self.root, self.dir / "t", self.first)
+        self.refused("closed module", R.closed_module, self.root, self.root, self.first)
 
-    def test_unpushed_commit_and_bad_version(self):
-        self.refused("not pushed", R.prepare, V, self.dir / "out", self.first, self.root)
-        self.refused("YYYY.MM.N", R.prepare, "2026.12", self.dir / "out", self.first, self.root)
+    def test_bad_version_and_full_folder(self):
+        self.refused("YYYY.MM.N", R.prepare, "2026.12", self.dir / "out", self.root)
+        self.refused("YYYY.MM.N", R.draft, "2026.12", self.dir / "out", self.root)
+        self.refused("not an empty folder", R.prepare, V, self.root, self.root)
 
-    def test_changed_after_prepare(self):
-        out = self.dir / "out"
-        out.mkdir()
-        (out / "RELEASE.json").write_text(json.dumps({"version": V}))
-        (out / "fact-versions.jsonl").write_text("{}\n")
-        (out / "SHA256SUMS").write_text(R.sums_text({n: R.file_hash(out / n) for n in R.ATTACHED[1:]}))
-        self.assertEqual(R.ready_to_upload(V, out)["version"], V)
-        (out / "fact-versions.jsonl").write_text("{} \n")
-        self.refused("changed after prepare", R.ready_to_upload, V, out)
+    def test_list_starts_at_the_previous_release(self):
+        first = R.FIRST_COMMIT["2026.12"]
+        ok = {"previous": "2026.12", "from": first}
+        self.assertEqual(R.check_start(ok, "2026.12", None), {"version": "2026.12", "tag": None, "commit": first})
+        self.assertEqual(R.check_start({"previous": V, "from": "2" * 40}, V, "2" * 40)["tag"], "memory-" + V)
+        for doc, prev, tag in (({**ok, "from": self.first}, "2026.12", None), ({**ok, "previous": "2026.11"}, "2026.12", None), (None, "2026.12", None),
+                               ({"previous": V, "from": "3" * 40}, V, "2" * 40)):
+            self.refused("must start at release", R.check_start, doc, prev, tag)
+        self.refused("has no tag", R.check_start, {"previous": V, "from": "2" * 40}, V, None)
+
+
+class Build(Repo):
+    """The clean copy, and what a refusal leaves behind."""
+
+    def setUp(self):
+        super().setUp()
+        git(self.dir, "init", "-q", "--bare", "origin.git")
+        git(self.root, "remote", "add", "origin", str(self.dir / "origin.git"))
+        git(self.root, "push", "-q", "origin", f"main:refs/heads/release/{V}", "main")
+
+    def test_only_what_is_on_github(self):
+        git(self.root, "tag", "memory-2026.11.1")
+        git(self.root, "branch", "release/2026.11.9")
+        git(self.root, "update-ref", "refs/remotes/origin/release/2026.11.8", self.first)
+        self.put("a.txt", "local\n")
+        self.commit()
+        tree = R.clean_copy(self.root, self.dir)
+        self.assertEqual(git(tree, "for-each-ref", "--format=%(refname)").split(), ["refs/remotes/origin/main", f"refs/remotes/origin/release/{V}"])
+        self.assertEqual(R.commit_of(tree, f"refs/remotes/origin/release/{V}"), self.first)
+
+    def test_no_branch(self):
+        with self.assertRaisesRegex(R.Refused, "no branch release/2026.12.2"):
+            R.prepare("2026.12.2", self.dir / "out", self.root)
+
+    def test_existing_tag(self):
+        git(self.root, "push", "-q", "origin", f"main:refs/tags/memory-{V}")
+        with self.assertRaisesRegex(R.Refused, "exists already"):
+            R.prepare(V, self.dir / "out", self.root)
+
+    def test_a_refusal_leaves_no_files(self):
+        def build(version, out, repo):
+            (out / "NOTES.md").write_text("x")
+            raise R.Refused("late check")
+        with mock.patch.object(R, "build", build), self.assertRaises(R.Refused):
+            R.prepare(V, self.dir / "out", self.root)
+        self.assertFalse((self.dir / "out").exists())
+
+    def test_draft_uploads_only_a_fresh_build_that_the_owner_read(self):
+        def build(version, out, repo):
+            for n in (*R.UPLOADED, "OWNER-SUMMARY.md"):
+                (out / n).write_text(n)
+            return {"commit": self.first}
+        calls = []
+        gone = mock.Mock(returncode=1)
+        with mock.patch.object(R, "build", build), mock.patch.object(R, "run", lambda c, cwd=None: calls.append([str(x) for x in c]) or ""), \
+                mock.patch.object(R.subprocess, "run", return_value=gone):
+            out = self.dir / "out"
+            R.prepare(V, out, self.root)
+            (out / "NOTES.md").write_text((out / "OWNER-SUMMARY.md").read_text())
+            with self.assertRaisesRegex(R.Refused, "NOTES.md"):
+                R.draft(V, out, self.root)
+            self.assertEqual(calls, [])
+            (out / "NOTES.md").write_text("NOTES.md")
+            R.draft(V, out, self.root)
+            gone.returncode = 0
+            with self.assertRaisesRegex(R.Refused, "draft"):
+                R.draft(V, out, self.root)
+        self.assertEqual(len(calls), 1)
+        self.assertIn("--draft", calls[0])
+        self.assertFalse(any("OWNER" in x or str(out) in x for x in calls[0]))
 
 
 class Texts(Repo):
@@ -134,9 +197,13 @@ class Texts(Repo):
         doc = {"entries": [{"id": "e.a", "class": "refuted", "new_en": "Not so.", "new_ru": "Не так."}]}
         res = {"verdict": "passed", "counts": {"total": 30}, "candidate": "c", "question_set": "q"}
         self.assertIn("e.b", R.owner_summary(V, "c", doc, res, gone, self.root))
-        public = R.notes(V, "c", doc, res) + json.dumps(R.release_json(V, "c", "t", None, res, {}))
-        self.assertIn("Not so.", public)
-        self.assertNotIn("e.b", public)
+        with self.assertRaises(R.Refused):
+            R.notes(V, "c", self.root)
+        self.put(f"docs/data/changes/{V}.json", "{}")
+        self.put("docs/data/feed.json", json.dumps({"items": [{"id": f"asrp-memory:{V}", "content_text": "Refuted: Not *so* (e.a)\n1 more."}]}))
+        text = R.notes(V, "c", self.root)
+        self.assertIn("- Refuted: Not \\*so\\* (e.a)\n- 1 more.", text)
+        self.assertNotIn("e.b", text + json.dumps(R.release_json(V, "c", "t", None, res, {})))
 
 
 if __name__ == "__main__":

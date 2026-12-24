@@ -12,19 +12,21 @@
 
 ## Шаги
 
-Нужны [GitHub CLI](https://cli.github.com/) и `git`. В Linux вместо `shasum -a 256` используйте `sha256sum`.
+Нужны [GitHub CLI](https://cli.github.com/) и `git`. В Linux вместо `shasum -a 256` используйте `sha256sum`. По порядку: заявление
+GitHub о теге, коммите и файлах; список хешей; доказательство, что список из этого выпуска; файлы; все файлы; один файл.
 
 ```sh
 R=AdvancedScientificResearchProjects/ASRP_All_Memory; T=memory-2026.12.1
-gh release verify $T -R $R                              # заявление GitHub о теге, коммите и файлах
+gh release verify $T -R $R
 gh release download $T -R $R -p SHA256SUMS
-gh release verify-asset $T SHA256SUMS -R $R             # сам список принадлежит этому выпуску
+gh release verify-asset $T SHA256SUMS -R $R
 git clone --branch $T https://github.com/$R && cd ASRP_All_Memory
-shasum -a 256 -c --ignore-missing ../SHA256SUMS         # все файлы
-grep ' docs/data/memory.json$' ../SHA256SUMS | shasum -a 256 -c   # один файл
+shasum -a 256 -c --ignore-missing ../SHA256SUMS
+grep ' docs/data/memory.json$' ../SHA256SUMS | shasum -a 256 -c
 ```
 
-`python3 tools/release.py verify 2026.12.1` делает всё это и ещё сообщает о файлах, которых нет в списке.
+Предпоследняя команда проверяет те файлы из списка, которые есть на месте. `python3 tools/release.py verify 2026.12.1` делает
+всё это и ещё сообщает о файлах, которых не хватает в выпуске или в списке.
 
 ## Файлы выпуска
 
@@ -53,4 +55,5 @@ grep ' docs/data/memory.json$' ../SHA256SUMS | shasum -a 256 -c   # один ф�
 ## Как ссылаться
 
 Id факта и номер выпуска, например `asrp.ror-id`, память ASRP 2026.12.1. Ошибку в выпуске исправляет следующий номер; старый
-выпуск остаётся, с пометкой в описании.
+выпуск остаётся, с пометкой в описании. Отзывают только выпуск, в который попало закрытое или которого касается решение суда;
+тогда об этом говорит лента.

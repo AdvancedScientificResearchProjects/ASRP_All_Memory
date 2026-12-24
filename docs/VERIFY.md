@@ -12,19 +12,21 @@ source and status, not for a hash.
 
 ## Steps
 
-You need [GitHub CLI](https://cli.github.com/) and `git`. On Linux use `sha256sum` instead of `shasum -a 256`.
+You need [GitHub CLI](https://cli.github.com/) and `git`. On Linux use `sha256sum` instead of `shasum -a 256`. In order: GitHub's statement on tag, commit and files; the
+list of hashes; proof that the list belongs to the release; the files; all files; a single file.
 
 ```sh
 R=AdvancedScientificResearchProjects/ASRP_All_Memory; T=memory-2026.12.1
-gh release verify $T -R $R                              # GitHub's statement on tag, commit and files
+gh release verify $T -R $R
 gh release download $T -R $R -p SHA256SUMS
-gh release verify-asset $T SHA256SUMS -R $R             # the list itself belongs to the release
+gh release verify-asset $T SHA256SUMS -R $R
 git clone --branch $T https://github.com/$R && cd ASRP_All_Memory
-shasum -a 256 -c --ignore-missing ../SHA256SUMS         # all files
-grep ' docs/data/memory.json$' ../SHA256SUMS | shasum -a 256 -c   # a single file
+shasum -a 256 -c --ignore-missing ../SHA256SUMS
+grep ' docs/data/memory.json$' ../SHA256SUMS | shasum -a 256 -c
 ```
 
-`python3 tools/release.py verify 2026.12.1` does all of this and also reports files that are missing from the list.
+The last but one command checks every listed file that is present. `python3 tools/release.py verify 2026.12.1` does all of this
+and also reports files that are missing from the release or from the list.
 
 ## Files of a release
 
@@ -54,4 +56,5 @@ approved it.
 ## How to cite
 
 Fact id and release number, for example `asrp.ror-id`, ASRP memory 2026.12.1. An error in a release is corrected in the next
-number; the old release stays, with a notice in its description.
+number; the old release stays, with a notice in its description. Only a release that held something closed, or that a court
+decision concerns, is withdrawn; the feed then says so.

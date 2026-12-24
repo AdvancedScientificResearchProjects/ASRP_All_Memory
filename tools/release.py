@@ -3,13 +3,14 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """release — prepare a verifiable release of the memory, and check a published one (ADR-0020 D6–D10).
 
-    python3 tools/release.py prepare VERSION --out DIR [--commit REF]   # REF: origin/release/VERSION by default
-    python3 tools/release.py draft VERSION --out DIR                    # upload the prepared files as a DRAFT release
-    python3 tools/release.py verify VERSION                             # check the published release like an outsider
+    python3 tools/release.py prepare VERSION --out DIR   # from the head of the branch release/VERSION on GitHub
+    python3 tools/release.py draft VERSION --out DIR     # build the files again, compare with DIR, upload a DRAFT release
+    python3 tools/release.py verify VERSION              # check the published release like an outsider
 
-`prepare` works in a clean copy of the commit and refuses if the reader test, the list of changes or the visibility check
-(with the closed module at hand) does not pass. It writes to DIR: SHA256SUMS, RELEASE.json, fact-versions.jsonl (attached to
-the release), NOTES.md (public text of the release) and OWNER-SUMMARY.md (for the owner only, never uploaded).
+`prepare` works in a clean copy and refuses if check.py, the generated files, the reader test, the list of changes or the
+visibility check (with the closed module at hand) does not pass. Only then it writes to DIR: SHA256SUMS, RELEASE.json,
+fact-versions.jsonl (attached to the release), NOTES.md (public text of the release) and OWNER-SUMMARY.md (for the owner only,
+never uploaded). `draft` never uploads a file from DIR: it uploads its own fresh build, if that equals what the owner read.
 Nothing here publishes: the owner presses "Publish" on GitHub. Files cannot be added after that.
 """
 import argparse
@@ -29,6 +30,8 @@ REPO = "AdvancedScientificResearchProjects/ASRP_All_Memory"
 GH = f"https://github.com/{REPO}"
 VERSION = re.compile(r"\d{4}\.\d{2}\.[1-9]\d*")
 ATTACHED = ("SHA256SUMS", "RELEASE.json", "fact-versions.jsonl")
+UPLOADED = (*ATTACHED, "NOTES.md")
+FIRST_COMMIT = {"2026.12": "a032b19a7af5fde62f09e7c7c6559fc18f974ac3"}  # published before releases had tags
 LOUD = ("refuted", "value_fixed", "weakened")  # the owner reads these in full
 
 
@@ -129,22 +132,37 @@ def check_result(tree, repo, version, commit):
 
 
 def check_version(tree, version):
-    """changelog.yaml and CITATION.cff name this release."""
-    top = str((load(tree / "changelog.yaml") or [{}])[0].get("version"))
+    """changelog.yaml and CITATION.cff name this release. -> the version before it."""
+    log = [str(r.get("version")) for r in load(tree / "changelog.yaml") or []]
     cited = str((load(tree / "CITATION.cff") or {}).get("version"))
-    if (top, cited) != (version, version):
-        raise Refused(f"changelog.yaml names {top}, CITATION.cff names {cited}, expected {version}")
+    if (log[:1], cited) != ([version], version):
+        raise Refused(f"changelog.yaml names {log[:1]}, CITATION.cff names {cited}, expected {version}")
+    if len(log) < 2:
+        raise Refused("changelog.yaml names no previous release")
+    return log[1]
+
+
+def check_start(doc, prev, tag_commit):
+    """The list of changes starts at the previous release, not somewhere later: nothing can be left out of it. `tag_commit`: of its tag."""
+    start = tag_commit or FIRST_COMMIT.get(prev)
+    if not start:
+        raise Refused(f"the previous release {prev} has no tag {tag_of(prev)}")
+    if (str((doc or {}).get("previous")), str((doc or {}).get("from"))) != (prev, start):
+        raise Refused(f"the list of changes must start at release {prev}, commit {start[:12]}; it names {(doc or {}).get('previous')}, {str((doc or {}).get('from'))[:12]}")
+    return {"version": prev, "tag": tag_of(prev) if tag_commit else None, "commit": start}
 
 
 def closed_module(repo, tree, commit):
     """Check out the closed module, at the commit the release points to, into the clean copy."""
     src = Path(repo) / "private"
-    if not (src / ".git").exists() or not (src / "brain/closed-sources.yaml").exists():
+    if not (src / ".git").exists():
         raise Refused("the closed module private/ is not checked out: without it the search for closed references (V7) is incomplete")
-    pin = git("rev-parse", f"{commit}:private", cwd=repo).strip()
+    pin = git("rev-parse", f"{commit}:private", cwd=tree).strip()
     shutil.rmtree(tree / "private", ignore_errors=True)
     git("clone", "-q", "--shared", "--no-checkout", src, tree / "private")
     git("checkout", "-q", "--detach", pin, cwd=tree / "private")
+    if not (tree / "private/brain/closed-sources.yaml").exists():
+        raise Refused("the closed module at this commit has no list of closed sources (V7)")
 
 
 def gone_ids(repo, tree, since):
@@ -176,17 +194,19 @@ def entries(doc, cls):
     return [e for e in (doc or {}).get("entries") or [] if e.get("class") == cls]
 
 
-def notes(version, commit, doc, result):
-    """The public text of the release."""
-    lines = [f"ASRP memory {version}: public facts with source and status.", ""]
-    if result.get("exception"):
-        lines += ["The reader test did not pass. Published because of an urgent correction.", ""]
-    for cls, label in zip(LOUD, ("Refuted", "Value corrected", "Weakened")):
-        lines += [f"- **{label}:** {e['new_en']} (`{e['id']}`)" for e in entries(doc, cls)]
-    lines += ["", f"All changes: [{tag_of(version)}/docs/data/changes/{version}.json]({GH}/blob/{tag_of(version)}/docs/data/changes/{version}.json)",
-              f"How to check these files: [docs/VERIFY.md]({GH}/blob/{tag_of(version)}/docs/VERIFY.md)", "",
-              "A verified file is unchanged since the release. That does not mean that its content is true.", "", f"Commit: `{commit}`"]
-    return "\n".join(lines) + "\n"
+def notes(version, commit, tree):
+    """The public text of the release: the item of the feed (ADR-0019 D5), so both say the same."""
+    path = tree / "docs/data/feed.json"
+    feed = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"items": []}
+    item = next((i for i in feed["items"] if i["id"] == f"asrp-memory:{version}"), None)
+    if not item or not (tree / f"docs/data/changes/{version}.json").exists():
+        raise Refused(f"docs/data has no feed item or list of changes for {version}: run tools/build_public.py")
+    text = "\n".join("- " + re.sub(r"([\\`*_\[\]<>|~@#])", r"\\\1", line) for line in item["content_text"].splitlines())
+    here = f"{GH}/blob/{tag_of(version)}"
+    return "\n".join([f"ASRP memory {version}: public facts with source and status.", "", text, "",
+                      f"All changes: [docs/data/changes/{version}.json]({here}/docs/data/changes/{version}.json)",
+                      f"How to check these files: [docs/VERIFY.md]({here}/docs/VERIFY.md)", "",
+                      "A verified file is unchanged since the release. That does not mean that its content is true.", "", f"Commit: `{commit}`"]) + "\n"
 
 
 def owner_summary(version, commit, doc, result, gone, tree):
@@ -197,7 +217,8 @@ def owner_summary(version, commit, doc, result, gone, tree):
         lines.append(f"- **Исключение:** {result['exception'].get('reason')}")
     for cls in LOUD:
         es = entries(doc, cls)
-        lines += ["", f"## {ru[cls]}: {len(es)}"] + [f"- `{e['id']}`: {e.get('new_ru') or e['new_en']}" for e in es]
+        lines += ["", f"## {ru[cls]}: {len(es)}"] + [f"- `{e['id']}`: {e.get('new_ru') or e.get('new_en')}" + (f" (чужая работа: {e['others'].get('word')})" if e.get("others") else "")
+                                                     for e in es]
     lines += ["", f"## Факты, которых больше нет в публичной памяти: {len(gone)}"] + [f"- `{i}`" for i in gone]
     dead = [r for r in load(tree / "brain/source-archive.yaml") or [] if r["state"].startswith("gone")]
     lines += ["", f"## Источники, которые больше не открываются: {len(dead)}"] + [f"- {r['url']} ({r['state']})" for r in dead]
@@ -207,40 +228,45 @@ def owner_summary(version, commit, doc, result, gone, tree):
 
 # ---- commands --------------------------------------------------------------------------------------------------------
 
-def previous_release(tree, repo, version, doc):
-    prev = str(doc["previous"])
-    r = subprocess.run(["git", "rev-parse", "--verify", "--quiet", f"refs/tags/{tag_of(prev)}^{{commit}}"], cwd=repo, capture_output=True, text=True)
-    return {"version": prev, "tag": tag_of(prev), "commit": r.stdout.strip()} if r.returncode == 0 else {"version": prev, "tag": None, "commit": doc["from"]}
+def clean_copy(repo, d):
+    """A clone that holds only what is on GitHub: no local branch, tag or edit of `repo` can get in."""
+    tree = Path(d) / "tree"
+    url = git("remote", "get-url", "origin", cwd=repo).strip()
+    git("clone", "-q", "--shared", "--no-checkout", repo, tree, cwd=d)
+    git("checkout", "-q", "--detach", cwd=tree)
+    for name in git("for-each-ref", "--format=%(refname)", cwd=tree).split():
+        git("update-ref", "--no-deref", "-d", name, cwd=tree)
+    git("remote", "set-url", "origin", url, cwd=tree)
+    git("fetch", "-q", "--no-tags", "origin", "+refs/heads/*:refs/remotes/origin/*", "+refs/tags/memory-*:refs/tags/memory-*", cwd=tree)
+    return tree
 
 
-def prepare(version, out, ref=None, repo=ROOT):
-    if not VERSION.fullmatch(version):
-        raise Refused("version must be YYYY.MM.N")
-    commit = git("rev-parse", "--verify", (ref or f"origin/release/{version}") + "^{commit}", cwd=repo).strip()
-    if not git("branch", "-r", "--contains", commit, cwd=repo).strip():
-        raise Refused(f"commit {commit[:12]} is not pushed")
-    out = Path(out).resolve()
-    if out.exists() and any(out.iterdir()):
-        raise Refused(f"{out} is not empty")
+def commit_of(tree, ref):
+    r = subprocess.run(["git", "rev-parse", "--verify", "--quiet", ref + "^{commit}"], cwd=tree, capture_output=True, text=True)
+    return r.stdout.strip() or None
+
+
+def build(version, out, repo):
+    """Every check, then every file, into the empty folder `out`."""
     with tempfile.TemporaryDirectory() as d:
-        tree = Path(d) / "tree"
-        git("clone", "-q", "--shared", "--no-checkout", repo, tree)
+        tree = clean_copy(repo, d)
+        commit = commit_of(tree, f"refs/remotes/origin/release/{version}")
+        if not commit:
+            raise Refused(f"there is no branch release/{version} on GitHub")
+        if commit_of(tree, f"refs/tags/{tag_of(version)}"):
+            raise Refused(f"tag {tag_of(version)} exists already")
         git("checkout", "-q", "--detach", commit, cwd=tree)
-        for ref_ in git("for-each-ref", "--format=%(refname) %(objectname)", "refs/remotes/origin", "refs/tags", cwd=repo).splitlines():
-            name, obj = ref_.split()
-            if not name.endswith("/HEAD"):
-                git("update-ref", name, obj, cwd=tree)  # the history tools read release branches and tags
-        check_version(tree, version)
+        prev = check_version(tree, version)
         result = check_result(tree, tree, version, commit)
+        doc = load(tree / f"brain/changes/{version}.yaml")
+        previous = check_start(doc, prev, commit_of(tree, f"refs/tags/{tag_of(prev)}"))
         closed_module(repo, tree, commit)
         py = sys.executable
-        run([py, "tools/release_gate.py"], tree)
-        run([py, "tools/release_diff.py", "--verify", version], tree)
-        run([py, "tools/check_visibility.py", "--enforce"], tree)
-        doc = load(tree / f"brain/changes/{version}.yaml")
-        out.mkdir(parents=True, exist_ok=True)
+        for cmd in (["tools/release_gate.py"], ["tools/release_diff.py", "--verify", version], ["tools/check_visibility.py", "--enforce"],
+                    ["tools/check.py", "--schema"], ["tools/build_public.py", "--check"]):
+            run([py, *cmd], tree)
         run([py, "tools/fact_versions.py", "--ref", commit, "--out", out / "fact-versions.jsonl"], tree)
-        meta = release_json(version, commit, git("rev-parse", commit + "^{tree}", cwd=tree).strip(), previous_release(tree, repo, version, doc), result, source_states(tree))
+        meta = release_json(version, commit, git("rev-parse", commit + "^{tree}", cwd=tree).strip(), previous, result, source_states(tree))
         (out / "RELEASE.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         hashes = blob_hashes(tree, tracked(tree, commit))
         for n in ATTACHED[1:]:
@@ -248,31 +274,44 @@ def prepare(version, out, ref=None, repo=ROOT):
                 raise Refused(f"{n} is also a tracked file: the list of hashes would name it twice")
             hashes[n] = file_hash(out / n)
         (out / "SHA256SUMS").write_text(sums_text(hashes), encoding="utf-8")
-        (out / "NOTES.md").write_text(notes(version, commit, doc, result), encoding="utf-8")
-        run([py, "tools/check_visibility.py", "--files", *(out / n for n in (*ATTACHED, "NOTES.md"))], tree)
+        (out / "NOTES.md").write_text(notes(version, commit, tree), encoding="utf-8")
+        run([py, "tools/check_visibility.py", "--files", *(out / n for n in UPLOADED)], tree)
         (out / "OWNER-SUMMARY.md").write_text(owner_summary(version, commit, doc, result, gone_ids(tree, tree, doc["from"]), tree), encoding="utf-8")
     return meta
 
 
-def ready_to_upload(version, out):
-    """The files in DIR are the ones `prepare` wrote, for this version."""
-    out = Path(out)
-    meta, sums = json.loads((out / "RELEASE.json").read_text()), parse_sums((out / "SHA256SUMS").read_text())
-    if meta["version"] != version:
-        raise Refused(f"{out} holds release {meta['version']}")
-    for n in ATTACHED[1:]:
-        if sums.get(n) != file_hash(out / n):
-            raise Refused(f"{n} was changed after prepare")
+def prepare(version, out, repo=ROOT):
+    out = Path(out).resolve()
+    if not VERSION.fullmatch(version):
+        raise Refused("version must be YYYY.MM.N")
+    if out.exists() and (not out.is_dir() or any(out.iterdir())):
+        raise Refused(f"{out} is not an empty folder")
+    with tempfile.TemporaryDirectory() as d:  # nothing is written to `out` unless every check passed
+        meta = build(version, Path(d), repo)
+        out.mkdir(parents=True, exist_ok=True)
+        for n in (*UPLOADED, "OWNER-SUMMARY.md"):
+            shutil.copyfile(Path(d) / n, out / n)
     return meta
 
 
-def draft(version, out):
-    meta = ready_to_upload(version, out)
-    tag = meta["tag"]
-    if git("ls-remote", "origin", f"refs/tags/{tag}").strip():
-        raise Refused(f"tag {tag} exists already")
-    print(run(["gh", "release", "create", tag, "-R", REPO, "--draft", "--target", meta["commit"], "--title", f"ASRP memory {version}",
-               "--notes-file", Path(out) / "NOTES.md", *(Path(out) / n for n in ATTACHED)]).strip())
+def differs(fresh, read):
+    return [n for n in (*UPLOADED, "OWNER-SUMMARY.md") if not (Path(read) / n).is_file() or file_hash(Path(fresh) / n) != file_hash(Path(read) / n)]
+
+
+def draft(version, out, repo=ROOT):
+    tag = tag_of(version)
+    if not VERSION.fullmatch(version):
+        raise Refused("version must be YYYY.MM.N")
+    if subprocess.run(["gh", "release", "view", tag, "-R", REPO], capture_output=True).returncode == 0:
+        raise Refused(f"a release or draft {tag} exists already")
+    with tempfile.TemporaryDirectory() as d:
+        fresh = Path(d)
+        meta = build(version, fresh, repo)
+        changed = differs(fresh, out)
+        if changed:
+            raise Refused(f"{', '.join(changed)} in {out} differs from a fresh build: prepare again, and let the owner read the new summary")
+        print(run(["gh", "release", "create", tag, "-R", REPO, "--draft", "--target", meta["commit"], "--title", f"ASRP memory {version}",
+                   "--notes-file", fresh / "NOTES.md", *(fresh / n for n in ATTACHED)]).strip())
     print("Draft only. The owner reads OWNER-SUMMARY.md and publishes.")
 
 
@@ -293,6 +332,8 @@ def verify(version):
     names = sorted(a["name"] for a in view["assets"])
     if names != sorted(ATTACHED):
         bad.append(f"attached files: {names}")
+    if not {"SHA256SUMS", "RELEASE.json"} <= set(names):
+        return bad
     with tempfile.TemporaryDirectory() as d:
         run(["gh", "release", "download", tag, "-R", REPO, "-D", d])
         for cmd in (["gh", "release", "verify", tag, "-R", REPO], *(["gh", "release", "verify-asset", tag, f"{d}/{n}", "-R", REPO] for n in names)):
@@ -319,8 +360,6 @@ def main(argv):
         q.add_argument("version")
         if name != "verify":
             q.add_argument("--out", required=True)
-        if name == "prepare":
-            q.add_argument("--commit")
     a = p.parse_args(argv)
     try:
         if a.cmd == "verify":
@@ -331,7 +370,7 @@ def main(argv):
         if a.cmd == "draft":
             draft(a.version, a.out)
         else:
-            meta = prepare(a.version, a.out, a.commit)
+            meta = prepare(a.version, a.out)
             print(f"prepared {meta['tag']} at {meta['commit']} in {a.out}")
         return 0
     except Refused as e:
