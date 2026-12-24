@@ -26,6 +26,7 @@ Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
+- **State of the source** https://api.osf.io/v2/guids/vxkum/: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

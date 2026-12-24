@@ -9,7 +9,7 @@
 
 [Evidence history](../evolution.md) · [Research agenda](../../pages/research-agenda.md) · [Draft](../../docs/preregistration/field.md)
 
-Recorded through 2026-12-22 · Draft history only
+Recorded through 2026-12-24 · Draft history only
 
 Current draft · unknown · No evidence level is recorded for this revision.
 
@@ -19,6 +19,7 @@ The dates below track edits to the draft. No registration or test outcome follow
 |---|---|---|
 | 2026-12-21 | First draft in memory | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L2) |
 | 2026-12-21 | Revised draft | [`f801687`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/f801687b94a58936457b5f8a7c6d08f097487c85/tools/research_agenda.json#L2) |
+| 2026-12-24 | Revised draft | [`d8c7581`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/d8c7581f1c719763a41e43ea2dfa2e515e8da183/tools/research_agenda.json#L2) |
 
 ## History of cited statements
 

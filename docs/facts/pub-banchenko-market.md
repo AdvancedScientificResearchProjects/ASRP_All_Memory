@@ -65,6 +65,7 @@ For the case that researchers need other funding routes the article cites Herber
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **State of the source** https://bmjopen.bmj.com/content/3/5/e002800: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average.
 - **Говорить (RU):** По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем 38 рабочих дней.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

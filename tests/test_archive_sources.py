@@ -250,5 +250,24 @@ class File(Base):
         self.assertTrue(any("no_fetch" in e for e in A.check(self.root)[0]))
 
 
+class Reader(Base):
+    def test_notes(self):
+        r = self.go(PAGE, None, {PAGE: {"body": html(LONG)}})
+        self.assertIsNone(A.reader_note(r))
+        gone = self.go(PAGE, self.go(PAGE, r, {}), {})
+        self.assertIn("SHA-256 of the text we saw: " + r["checks"][0]["text_sha256"], A.reader_note(A.confirm_gone(gone)))
+        note = A.reader_note(A.confirm_gone({**gone, "wayback": [20240101000000, 20250921015906]}))
+        self.assertIn("archived capture of 2025-09-21: https://web.archive.org/web/20250921015906/" + PAGE, note)
+        self.assertIn("not checked automatically (last visit", A.reader_note(self.go(PAGE, r, {PAGE: 403})))
+        self.assertEqual(A.reader_note(A.new_record("https://www.researchgate.net/publication/1")), "not checked automatically")
+
+        self.assertEqual(A.reader_note(self.go(PAGE, None, {})), "not yet checked")
+        self.assertIn("of the record we saw", A.reader_note({"class": "doi", "state": "gone", "checked": "2026-12-24", "checks": r["checks"]}))
+
+    def test_of_fact(self):
+        recs = {PAGE: {"url": PAGE}, DOI: {"url": DOI}}
+        self.assertEqual(A.of_fact({"source": PAGE + "#p2", "also": [DOI, "sources/x.md:1", PAGE]}, recs), [recs[PAGE], recs[DOI]])
+
+
 if __name__ == "__main__":
     unittest.main()
