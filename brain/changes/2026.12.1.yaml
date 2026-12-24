@@ -1,11 +1,11 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: f2096963839b17ce7a348cc43fa4be86d85f01fa
+to: 5686d1efdbb3ff8fd5a47004d30855ea679366cf
 scope: full
 counted:
-  source_changed: 229
-  metadata: 486
+  source_changed: 241
+  metadata: 473
 entries:
 - id: ai-agents.public-catalog-entry-2026-12-21
   class: added
@@ -463,6 +463,21 @@ entries:
   new_en: The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private.
   new_ru: На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты.
   source: sources/ecosystem-map/README.md:269
+- id: asrp-media-2023-lucid-wave.composition
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: f5341580832d383e816fc388cb3d09c0546c9c2f5e7af44a33490408338e4d56
+  new_en: 'In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers,
+    and ten short explainers.'
+  new_ru: 'В 2023 году ASRP.media опубликовало двадцать материалов об осознанных снах: десять интервью, из них семь со сторонними
+    исследователями, и десять коротких объяснительных статей.'
+  source: sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25
+  reason_en: Two of the ten explainers call the reader to the school bot or channel; the record said that all of them do.
+  reason_ru: К боту или каналу школы зовут две из десяти статей; в записи говорилось, что все.
 - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
   class: weakened
   by: editor
@@ -1069,6 +1084,17 @@ entries:
   new_ru: По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной
     цены или на условиях предоплаты), ещё не отгружены; независимо не проверено.
   source: sources/ecosystem-map/docs/VALUATION.md:44
+- id: doe-los-alamos.c22-first-reader
+  class: clarified
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 6c51dc5aeb424c1776eadffcb4047b522cf2b24cabfd686650d967ebac88bf29
+  new_en: 'Not for outside use (status: stated): No evidence supports the claim that DoE/LANL was a first reader of the repo.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Подтверждений того, что DoE/LANL был первым читателем репо, нет.'
+  source: sources/research-hub/studies/uap-reverse-engineering/README.md:112
 - id: drift-patent.application-number
   class: added
   by: script
@@ -1419,6 +1445,25 @@ entries:
     pairs.
   new_ru: Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
+- id: hyperbolic-agricultural.s-agr-6
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: e1829c7e05a9271ff087bcee1cb0aa590128c3c9b426b4f11edacc0d1d679d83
+  old_en: Percipient impressions on plant trays have no evidential value by the repo's own assessment.
+  old_ru: Субъективно, пост-хок коды; не слепые, «zero evidential value»
+  new_en: Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective,
+    coded afterwards, and by the study's own summary good for hypotheses, not for proof.
+  new_ru: Впечатления перципиента по трём лоткам с растениями получены в одном сеансе, слепом для перципиента; они субъективны,
+    коды добавлены позже, и по сводке самого исследования годятся для гипотез, а не для доказательства.
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:17
+  reason_en: The plant session was blind to the percipient; the source says “not blind, zero evidential value” of other sessions,
+    with fractals. The impressions still do not prove any effect.
+  reason_ru: Сеанс с растениями был слепым для перципиента; слова «не слепые, нулевая доказательная ценность» источник относит
+    к другим сеансам, с фракталами. Эффекта эти впечатления по-прежнему не доказывают.
 - id: hyperbolic-agricultural.s-agr-7
   class: weakened
   by: editor
@@ -2247,6 +2292,19 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла
     и продукты питания, которые якобы помогают осознанности, и сам содержит медицинскую оговорку; не подавать как совет.'
   source: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:9-13
+- id: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - stated
+  - stated
+  key: 0a28abcd1597a3fc3b46d4402e7a2ed5660a1897b34bd13047c929f02ea58d32
+  new_en: 'Not for outside use (status: stated): A 2023 guest article says programmers led the lucid-dream induction study
+    by profession; unverified against the paper.'
+  new_ru: 'Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года говорит, что программисты лидировали
+    в исследовании индукции осознанных снов; по статье не проверено.'
+  source: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
 - id: pub-chrono-regulatory.caveat-no-ethics
   class: weakened
   by: editor
@@ -2300,6 +2358,24 @@ entries:
   source: https://doi.org/10.33140/iimj.02.01.06
   reason_en: The wording now adds a Crossref link from the preprint to another DOI and says the article version link is unverified.
   reason_ru: Добавлена связь препринта с другим DOI по Crossref и сказано, что связь версии с журнальной статьёй не подтверждена.
+- id: pub-forecasting-banchenko-technology.cites-own-media-and-school
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - proven
+  - proven
+  key: 4f31f28d2c2efa09e4ddbf90cdc9787e69d2d5051a1accde063d05e0dcf58d25
+  old_en: The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023.
+  old_ru: Статья 2024 года ссылается на десять интервью, которые собственное медиа ASRP записало с исследователями сна в 2023
+    году.
+  new_en: 'The 2024 paper cites ten 2023 pieces of ASRP''s own media outlet: nine interviews on sleep and dreams and one biographical
+    article.'
+  new_ru: 'Статья 2024 года ссылается на десять материалов собственного медиа ASRP за 2023 год: девять интервью о сне и сновидениях
+    и одну биографическую статью.'
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  reason_en: One of the ten cited pieces is a biographical article, not an interview.
+  reason_ru: Один из десяти материалов — биографическая статья, а не интервью.
 - id: pub-gms-gfs-whitepaper.doi
   class: clarified
   by: editor
@@ -2337,7 +2413,7 @@ entries:
   status:
   - refuted
   - refuted
-  key: d0461c6e05c7d37a2676730f8084269bbf6180247001f8e39107197d24a2c649
+  key: 39f1da21a629a090874c06e259f8973897188a622f92cdaadd785d9be8e339ab
   new_en: Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records,
     checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref
     record).
@@ -2702,6 +2778,17 @@ entries:
   new_ru: 'Не для внешнего использования (статус: заявлено): Только заявлено: статья в журнале Brain and Nerves (OAText, DOI
     10.15761/JBN.1000134). «Престижный» — оценка самой ASRP.'
   source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
+- id: public-claims.programmers-led-induction-2023
+  class: value_fixed
+  by: editor
+  external: 'no'
+  status:
+  - open
+  - open
+  key: 6caaa3da7eecf55570acf62c3594447304a915cf54c54f6e0db3a069ccc2f042
+  new_en: 'Not for outside use (status: open): NOT FOUND: no breakdown by profession has been located in the paper.'
+  new_ru: 'Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: разбивки по профессиям в статье не найдено.'
+  source: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
 - id: public-claims.rhythms-predict-disease-2022
   class: weakened
   by: editor
@@ -3012,7 +3099,7 @@ entries:
   key: 7c64998bbe0286b602200c1a337e4696ae916ae19f40f8f2a34aaba76efa5c4d
   new_en: The ASRP Research Hub lists 14 studies.
   new_ru: В научном хабе ASRP перечислено 14 исследований.
-  source: sources/research-hub/metadata.yaml:192
+  source: sources/research-hub/metadata.yaml:192-483
 - id: research-hub.registry-5-public-studies
   class: added
   by: script
@@ -3034,7 +3121,7 @@ entries:
   key: e6c39ea4a51f5f910d54fa162ca809f68e06d268309108e91076ae32c9ec290d
   new_en: The studies fall into 8 study families.
   new_ru: Исследования сгруппированы в 8 семейств.
-  source: sources/research-hub/metadata.yaml:96
+  source: sources/research-hub/metadata.yaml:96-191
 - id: robotics.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -3622,6 +3709,23 @@ entries:
     account.
   reason_ru: Из русской формулировки убраны десять стадий, их сохранённые результаты и проверка рассказа Лазара по открытым
     источникам.
+- id: uap-reverse-engineering.s-uap-5
+  class: value_fixed
+  by: editor
+  external: caveat
+  status:
+  - stated
+  - stated
+  key: ef2d51bb931cfb135b6a91eb84b0a884f4a67ddc9ec45cf30cb8b797ccd3611c
+  old_en: UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.
+  old_ru: Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет
+  new_en: UAP outreach and funding-target claims are graph nodes without a source; no letters or replies are documented. Three
+    of the four outreach nodes name a time (February 2026, 2025-10-01, 2026-Q2), without a document for it.
+  new_ru: Только узлы `graph/uap_kumu.json` без поля source; писем и ответов нет. В описаниях трёх из четырёх узлов названо
+    время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.
+  source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
+  reason_en: Three of the four outreach nodes do name a time; there is still no document for it.
+  reason_ru: В трёх из четырёх узлов время всё же названо; документа к нему по-прежнему нет.
 - id: uap-reverse-engineering.s-uap-7
   class: weakened
   by: editor
