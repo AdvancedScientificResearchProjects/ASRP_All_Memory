@@ -271,6 +271,8 @@ def render(*, check_export=False):
         import evolution
         evolution.render(ROOT, facts, PUBLIC, out, write, T)
         import release_diff  # ADR-0019 D5: corrections of all releases
+        import hypotheses  # ADR-0019 D4
+        write(out / "hypotheses.md", hypotheses.render(ROOT, T, "../../" if ru else "../"))
         write(out / "corrections.md", release_diff.corrections_page(ROOT, T, "../../" if ru else "../"))
         # catalog
         kinds = defaultdict(list)

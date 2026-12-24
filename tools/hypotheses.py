@@ -230,6 +230,12 @@ def page(registry, cards, rows, releases, tr, prefix):
     return "\n".join(lines).rstrip() + "\n"
 
 
+def render(root, tr, prefix):
+    cards, rows, _ = context(root)
+    releases = [r["date"] for r in yaml.safe_load((Path(root) / "changelog.yaml").read_text(encoding="utf-8"))]
+    return page(load(root) or {}, cards, rows, releases, tr, prefix)
+
+
 def main(argv):
     if len(argv) == 2 and argv[0] == "--sha":
         row = (load(ROOT) or {})[argv[1]]

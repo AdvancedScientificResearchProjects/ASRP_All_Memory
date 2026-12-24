@@ -424,6 +424,12 @@ def release_check(warn):
     return [f"release: {m}" for m in errs or release_gate.check(ROOT)]
 
 
+def hypotheses_check():
+    """ADR-0019 D4: registry brain/hypotheses.yaml against the agenda cards and the journal."""
+    import hypotheses
+    return hypotheses.check(ROOT)
+
+
 def vnext_theses_check(warn):
     """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
     import vnext_theses
@@ -659,6 +665,7 @@ def schema():
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     err.extend(evidence_events_check(warn))
     err.extend(release_check(warn))
+    err.extend(hypotheses_check())
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
