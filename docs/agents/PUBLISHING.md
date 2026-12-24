@@ -29,6 +29,7 @@ repository that has a closed module (ASRP_Research_Hub, ASRP_Courses_Catalog, AS
 | Third-party texts under NC, ND or an unclear licence; images with unclear rights | | yes | |
 | Names of private repositories | name only, no link | | |
 | Exact paths and links to files in private repositories | shown as "closed ASRP materials" | exact reference | |
+| Ids of closed claims and of findings in private studies (`research-hub:c-…`, `<study>:f-…`): the id is a sentence that states the finding. The name of the study itself is public | `<study>:(closed ASRP materials)` | exact id | |
 | Personal data of third parties (clients, partners' staff, students) | | only if needed, minimised | preferred |
 | The owner's personal notes, logs, local machine paths, computer names | | | yes |
 

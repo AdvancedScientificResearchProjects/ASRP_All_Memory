@@ -149,8 +149,7 @@ facts:
   say_ru: В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации
     с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55,
     а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
-  note: 'Global id banchenko-dream-research:p-content-change; supports: banchenko-dream-research:f-p1-dream-sync-result-group-dreams,
-    banchenko-dream-research:f-p1-dream-sync-result-dream-count, banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content
+  note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
     D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
     pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
@@ -177,8 +176,7 @@ facts:
     30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных
     её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные
     сновидения.
-  note: 'Global id banchenko-dream-research:p-lucid-not-raised; supports: banchenko-dream-research:f-p1-dream-sync-result-ld-count,
-    banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased, banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop
+  note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
     D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
     pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
@@ -203,11 +201,9 @@ facts:
   say_ru: В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В исследовании
     сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации
     нельзя.
-  note: 'Global id banchenko-dream-research:p-pilot-small-uncontrolled; supports: banchenko-dream-research:f-p1-dream-sync-participants,
-    banchenko-dream-research:f-p1-dream-sync-limitation-subjects, banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit,
-    banchenko-dream-research:f-p3-readme-guide-t2-causal-not-shown Re-sourced 2026-12-19 to the public record (DOI / hub registry);
-    the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
-    state the verdict instead of the "Critical premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553
-    -> 565'
+  note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
+    Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
+    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
   supersedes: banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07
   origin: corner:banchenko-dream-research:p-pilot-small-uncontrolled
