@@ -53,8 +53,8 @@ statements:
     source:
       source_id: s-9aa17da1f56170e68899bb12bdbab51a556b116bfc7bd76e17e991b31928edec
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -112,15 +112,15 @@ statements:
     source:
       source_id: s-7da888e3c6db5c2c6daaf164891a7c779ab27a528567e05e9cde0ea551f17086
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -134,4 +134,4 @@ statements:
     amount_public: true
     note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:44; values unchanged. README.md:639 now says the DAAT total
       is at most 35,000 USD because 3 of 10 were below full price; owner statement dated 2026-12-01.
-checksum: c201930f9f02b186d1d0713f2258e44ae047a21eebaccc44c75d4a5abdd732ee
+checksum: 8497e8cb3f5da415a5de95b6b834b865890db53c6efad944580269a350779720

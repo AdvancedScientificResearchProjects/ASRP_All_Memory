@@ -61,7 +61,7 @@ statements:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -191,14 +191,14 @@ statements:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -243,7 +243,7 @@ statements:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -300,21 +300,21 @@ statements:
     source:
       source_id: s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -325,4 +325,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: 5185c4be531bcd4e00e22c5cfc2cedafcae4b5cee033dbdebecedd7cbe51d1fb
+checksum: b26f60ac4ae7f258075b7d2f59907ed2678140ebd2dcf313ef2d5c6ef67cb4ff

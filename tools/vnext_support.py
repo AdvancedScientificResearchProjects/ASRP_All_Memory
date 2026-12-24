@@ -198,8 +198,21 @@ def check_file(root, path, today=None):
     return errs, warns
 
 
+IMPORT_CMD = "python3 tools/vnext_switch.py --import-sidecar FILE"
+
+
 def check(root=ROOT, files=None, today=None):
+    """After the switch (rules/vnext-switch.yaml: canonical: vnext) brain/vnext-support/ must be empty: verdicts live in the journal.
+    Before it, behaviour is unchanged."""
     root = Path(root)
+    import vnext_corpus
+    if vnext_corpus.switch(root)[0] == "vnext":
+        d = root / DIR
+        found = sorted(p for p in d.rglob("*") if p.is_file()) if d.is_dir() else []
+        if files:
+            found = sorted({*found, *(Path(f) for f in files if Path(f).is_file() and d.resolve() in Path(f).resolve().parents)})
+        return [f"{p.relative_to(root).as_posix() if root in p.parents else p}: verdict sidecars are retired (canonical: vnext), the verdicts are "
+                f"events in brain/vnext-edge-events.jsonl; append this file with `{IMPORT_CMD}` and delete it" for p in found], []
     if files is None:
         d = root / DIR
         files = sorted(d.glob("*.yaml")) if d.is_dir() else []

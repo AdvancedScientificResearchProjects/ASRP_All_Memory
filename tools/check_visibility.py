@@ -76,13 +76,15 @@ def walk_strings(o):
     elif o is not None and not isinstance(o, bool):
         yield str(o)
 
-# vnext public sidecars (ADR-0014): free text of verdicts, theses and the edge journal is public text too.
+# vnext public sidecars (ADR-0014): free text of verdicts, theses, the edge journal and the generated copy brain/vnext is public text too.
+COPY_DIR = "brain/vnext"
 SIDECAR_GLOBS = ("brain/vnext-support/*.yaml", "brain/vnext-theses/*.yaml", "brain/vnext-edge-events*.jsonl")
 SIDECAR_DIRS = ("brain/vnext-support", "brain/vnext-theses")
 _FACT_ID = r"[a-z0-9][a-z0-9._-]{0,200}"
 # An id/enum key is skipped only when its value has the key's shape; anything else is scanned like free text.
 SIDECAR_SHAPES = {
     "revision": re.compile(r"[0-9a-f]{64}"),
+    "checksum": re.compile(r"[0-9a-f]{64}"),
     "source_id": re.compile(r"s-[0-9a-f]{64}"),
     "id": re.compile(_FACT_ID + r"(#t\d{1,4})?"),
     "statement": re.compile(_FACT_ID),
@@ -97,22 +99,63 @@ SIDECAR_SHAPES = {
 }
 
 
+def shape_walk(o, key=None):
+    """(key, text) of every scalar, key names included; a pure identifier/enum of the key's shape (SIDECAR_SHAPES) is skipped."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield "(key name)", str(k)
+            yield from shape_walk(v, str(k))
+    elif isinstance(o, list):
+        for v in o:
+            yield from shape_walk(v, key)
+    elif o is not None and not isinstance(o, bool):
+        sv = str(o)
+        rx = SIDECAR_SHAPES.get(key)
+        if not (rx and rx.fullmatch(sv)):
+            yield key, sv
+
+
+def copy_strings(root):
+    """The generated copy brain/vnext/*.yaml (ADR-0014): yield (where, key, text, amount_ok, closed_check).
+    Same value-shape rules as the sidecars. A statement with extensions.amount_public: true may carry amounts, as in brain/facts.
+    The closed-source-tree check applies to the locators in `sources` only (as for brain/facts, claim text may name `private/` in prose).
+    Problems are yielded as (where, None, message, False, False)."""
+    root = Path(root)
+    base = root / COPY_DIR
+    if not base.is_dir():
+        return
+    for f in sorted(base.rglob("*")):
+        if f.is_file() and not (f.parent == base and f.suffix == ".yaml"):
+            yield str(f.relative_to(root)), None, "not a depth-1 *.yaml file (cannot be scanned)", False, False
+    for f in sorted(base.glob("*.yaml")):
+        rel = str(f.relative_to(root))
+        try:
+            d = yaml.safe_load(f.read_text())
+        except (ValueError, yaml.YAMLError, UnicodeDecodeError):
+            yield rel, None, "unparseable sidecar (cannot be scanned)", False, False
+            continue
+        if not isinstance(d, dict):
+            yield rel, None, "not a mapping (scanned as text)", False, False
+            d = {"value": d}
+        recs = [("header", {k: v for k, v in d.items() if k not in ("statements", "sources")}, False, False),
+                ("sources", d.get("sources"), False, True)]
+        sts = d.get("statements") or []
+        for n, st in enumerate(sts if isinstance(sts, list) else [sts], 1):
+            ok = isinstance(st, dict) and isinstance(st.get("extensions"), dict) and st["extensions"].get("amount_public") is True
+            recs.append((f"statement {n}", st, ok, False))
+        for n, r, amount_ok, closed in recs:
+            if not isinstance(r, dict):
+                if r is not None:
+                    yield f"{rel}:{n}", None, "not a mapping (scanned as text)", False, False
+                continue
+            for k, sv in shape_walk(r):
+                yield f"{rel}:{n}", k, sv, amount_ok, closed
+
+
 def sidecar_strings(root):
     """Yield (where, key, text) for the text of the sidecar files, including key names and non-string scalars.
     A skipped value is a pure identifier/enum of the right shape. Problems are yielded as (where, None, message)."""
-    def walk(o, key=None):
-        if isinstance(o, dict):
-            for k, v in o.items():
-                yield "(key name)", str(k)
-                yield from walk(v, str(k))
-        elif isinstance(o, list):
-            for v in o:
-                yield from walk(v, key)
-        elif o is not None and not isinstance(o, bool):
-            sv = str(o)
-            rx = SIDECAR_SHAPES.get(key)
-            if not (rx and rx.fullmatch(sv)):
-                yield key, sv
+    walk = shape_walk
     root = Path(root)
     for d in SIDECAR_DIRS:
         base = root / d
@@ -377,12 +420,13 @@ def check(root, deny=None, key=None):
             # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
             export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
             texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
-    for where, k, sv in sidecar_strings(t.root):
+    scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
+    for where, k, sv, amount_ok, closed in scanned:
         if k is None:
             err.append(f"V4 {where}: {sv}")
             continue
-        texts.append((f"{where}:{k}", sv, False))
-        if CLOSED_SRC.search(sv):
+        texts.append((f"{where}:{k}", sv, amount_ok))
+        if closed and CLOSED_SRC.search(sv):
             err.append(f"V4 {where}:{k}: cites a closed source tree")
     for name in ("strong", "weak"):
         for n, l in enumerate(ld(t.root / "brain/links" / f"{name}.yaml") or [], 1):
@@ -408,7 +452,7 @@ def check(root, deny=None, key=None):
         recs += [(f"entities:{i}", e) for i, e in t.ents.items() if e.get("visibility", "public") == "public"]
         for name in ("strong", "weak"):
             recs += [(f"brain/links/{name}:{l.get('from')}->{l.get('to')}", l) for l in ld(t.root / "brain/links" / f"{name}.yaml") or []]
-        recs += [(f"{w}:{k}", sv) for w, k, sv in sidecar_strings(t.root) if k is not None]
+        recs += [(f"{w}:{k}", sv) for w, k, sv, _, _ in scanned if k is not None]
         for where, rec in recs:
             for s in (walk_strings(rec) if isinstance(rec, dict) else [rec]):
                 for r in cl.refs(s):

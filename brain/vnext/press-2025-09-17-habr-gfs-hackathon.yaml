@@ -58,8 +58,8 @@ statements:
     source:
       source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -74,4 +74,4 @@ statements:
     format: article
     language: ru
     paid: no label
-checksum: 6a82f886b9d8d02eede6338fb3e98ea0af69866dbdf4ce2f563048099bb0da0c
+checksum: 8c10062c88f5127e5be1299d91a7589f89f73aa4cad95234d8b634d8088bce8b
