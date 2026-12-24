@@ -15,3 +15,10 @@
 {"id":"ge-000015","event":"changed","date":"2026-12-24","commit":"a9484a5d3ec3d83a6d9c304a6ed4d4051e107893","target":"memory:crystals-chakras-article-2025.lai-2012-checked-against-primary","what":["text"],"human":["health"]}
 {"id":"ge-000016","event":"changed","date":"2026-12-24","commit":"a9484a5d3ec3d83a6d9c304a6ed4d4051e107893","target":"memory:pub-grivtsova-stress.osf-trbq5-dead","what":["text"],"human":["health"]}
 {"id":"ge-000017","event":"changed","date":"2026-12-24","commit":"a9484a5d3ec3d83a6d9c304a6ed4d4051e107893","target":"memory:public-claims.dream-sync-confirmed-2023","what":["text","standing"],"from":"weak","to":"unsettled"}
+{"id":"ge-000018","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:asrp-science.s-jrn-4","what":["text"],"human":["health","patents"]}
+{"id":"ge-000019","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:hyperbolic-blood-plasma.c19-pvalue","what":["text"],"human":["health"]}
+{"id":"ge-000020","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:hyperbolic-blood-plasma.comparative-llm-p-exact","what":["text"],"human":["health"]}
+{"id":"ge-000021","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:hyperbolic-blood-plasma.oq-blp-3","what":["text"],"human":["health"]}
+{"id":"ge-000022","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:hyperbolic-blood-plasma.reanalysis-tail","what":["text"],"human":["health"]}
+{"id":"ge-000023","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:pub-forecasting-banchenko-technology.submit-accept-publish-2024","what":["text"]}
+{"id":"ge-000024","event":"changed","date":"2026-12-24","commit":"3a87ac612c520498f6e81dbd930325ce020ad16c","target":"memory:pub-forecasting-banchenko-technology.venue-status-2026-11-20","what":["text"],"human":["money"]}
