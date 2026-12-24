@@ -294,7 +294,7 @@ class Net:
         self.sites, self.last, self.robots = sites, {}, {}
 
     def hop(self, url):
-        """-> {http, next, media_type, body}; http None: no answer. `next`: where a redirect points."""
+        """-> {http, next, media_type, robots_tag, body}; http None: no answer. `next`: where a redirect points."""
         host = urlsplit(url).hostname
         gap = self.sites.pause(url) or self.FAST.get(host, self.PAUSE)
         wait = self.last.get(host, -1e9) + gap - time.monotonic()
@@ -303,13 +303,13 @@ class Net:
         try:
             with tempfile.TemporaryDirectory() as d:
                 p = subprocess.run(["curl", "-q", "-sS", "--compressed", "--proto", "=http,https", "-m", "40", "--max-filesize", "60000000", "-A", AGENT,
-                                    "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}", "--url", url],
+                                    "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}\n%header{x-robots-tag}", "--url", url],
                                    capture_output=True, text=True, timeout=60)
-                code, to, media = (p.stdout.split("\n") + ["", "", ""])[:3]
+                code, to, media, tag = (p.stdout.split("\n") + [""] * 4)[:4]
                 if p.returncode or not code.isdigit() or code == "000":
                     return {"http": None}
                 body = Path(f"{d}/b").read_bytes() if Path(f"{d}/b").exists() else b""
-                return {"http": int(code), "next": to or None, "media_type": media.split(";")[0].strip().lower() or None, "body": body}
+                return {"http": int(code), "next": to or None, "media_type": media.split(";")[0].strip().lower() or None, "robots_tag": tag, "body": body}
         except (OSError, subprocess.TimeoutExpired):
             return {"http": None}
         finally:
