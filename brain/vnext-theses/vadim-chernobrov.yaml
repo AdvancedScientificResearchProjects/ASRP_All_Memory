@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: vadim-chernobrov
+statements:
+- statement: vadim-chernobrov.ru-patent-2003110067
+  revision: 3b0e827a5865fd4fc79495508e80280b1681181cccfac268becf5b329c9d4075
+  theses:
+  - id: vadim-chernobrov.ru-patent-2003110067#t1
+    text_en: According to the archive, Chernobrov RU patent application 2003110067 was discontinued (2005).
+  - id: vadim-chernobrov.ru-patent-2003110067#t2
+    text_en: According to the archive, Chernobrov RU patent application 2003110067 was not granted.
+  - id: vadim-chernobrov.ru-patent-2003110067#t3
+    text_en: The statement about Chernobrov RU patent application 2003110067 is an archive statement.

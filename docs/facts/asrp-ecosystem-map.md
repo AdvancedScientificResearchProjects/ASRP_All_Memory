@@ -614,8 +614,8 @@ Model scenario in the ecosystem valuation page: the ecosystem aggregate, base sc
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L34
-- **Say (EN):** The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal.
-- **Говорить (RU):** Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка.
+- **Say (EN):** The project's own valuation model gives a base scenario of $4-6M - a judgement range, not a transaction price and not an independent valuation.
+- **Говорить (RU):** Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не цена сделки и не независимая оценка.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-repo-portfolio-1-81m"></a>
@@ -647,8 +647,8 @@ Conditional model scenario in the ecosystem valuation page: an upside aggregate 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L35
-- **Say (EN):** An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast.
-- **Говорить (RU):** Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз.
+- **Say (EN):** An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast, not a transaction price and not an independent valuation.
+- **Говорить (RU):** Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз, не цена сделки и не независимая оценка.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-web-properties-140-7k"></a>
@@ -763,8 +763,8 @@ The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 38240 USD
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L32
-- **Say (EN):** The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified.
-- **Говорить (RU):** По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+- **Say (EN):** The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised revenue is not confirmed here.
+- **Говорить (RU):** По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
 - **Replaces:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 

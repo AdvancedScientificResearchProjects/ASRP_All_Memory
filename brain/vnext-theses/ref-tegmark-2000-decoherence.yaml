@@ -1,0 +1,28 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-tegmark-2000-decoherence
+statements:
+- statement: ref-tegmark-2000-decoherence.record
+  revision: 9c27c384fee853a17c86cedc698769c2cb634e42edc06a4d749179d37df0ed78
+  theses:
+  - id: ref-tegmark-2000-decoherence.record#t1
+    text_en: Crossref and PubMed (PMID 11088215) list the article in Physical Review E 61(4):4194-4206.
+  - id: ref-tegmark-2000-decoherence.record#t2
+    text_en: Crossref and PubMed (PMID 11088215) give April 2000 as the article's publication date.
+  - id: ref-tegmark-2000-decoherence.record#t3
+    text_en: Crossref listed 502 citing works for the article in Physical Review E 61(4):4194-4206 on 2026-11-20.
+- statement: ref-tegmark-2000-decoherence.finding
+  revision: 62a31a0d8f81cbab97a4a2f8bd205784a5184f128bc71876e4ea5f1a6f06aed2
+  theses:
+  - id: ref-tegmark-2000-decoherence.finding#t1
+    text_en: For neuron firing and microtubule excitations, the abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain.
+  - id: ref-tegmark-2000-decoherence.finding#t2
+    text_en: For neuron firing and microtubule excitations, the abstract reports dynamical time scales of about 10^-3 to 10^-1 s for comparison with the calculated decoherence times.
+  - id: ref-tegmark-2000-decoherence.finding#t3
+    text_en: The abstract concludes that the comparison of calculated decoherence times with dynamical time scales "disagrees with suggestions by Penrose and others that the brain acts as a quantum computer".
+- statement: ref-tegmark-2000-decoherence.reading
+  revision: 6fa51446a9b0a713170776a0b30554eea11405d81ea9406c3e3cdadd7ba59454
+  theses:
+  - id: ref-tegmark-2000-decoherence.reading#t1
+    text_en: Hagan, Hameroff and Tuszynski 2002 published a reply in Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901).
+  - id: ref-tegmark-2000-decoherence.reading#t2
+    text_en: 'RULE: Present both sides of the dispute addressed by the published reply from Hagan, Hameroff and Tuszynski 2002.'

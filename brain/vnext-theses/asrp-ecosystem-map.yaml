@@ -1,0 +1,538 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-ecosystem-map
+statements:
+- statement: asrp-ecosystem-map.claims-vs-evidence-count
+  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  theses:
+  - id: asrp-ecosystem-map.claims-vs-evidence-count#t1
+    text_en: Thirteen detail pages each end with an evidence-status table.
+  - id: asrp-ecosystem-map.claims-vs-evidence-count#t2
+    text_en: 121 rows are marked NOT VERIFIED across these tables.
+  - id: asrp-ecosystem-map.claims-vs-evidence-count#t3
+    text_en: The largest NOT VERIFIED counts are TRACK_RECORD 15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10.
+  - id: asrp-ecosystem-map.claims-vs-evidence-count#t4
+    text_en: The pages carry the note 'as of 2026-Q2, stated by the project'.
+- statement: asrp-ecosystem-map.uk-reinstatement-claim
+  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  theses:
+  - id: asrp-ecosystem-map.uk-reinstatement-claim#t1
+    text_en: The map says a UK entity is under corporate-status reinstatement.
+  - id: asrp-ecosystem-map.uk-reinstatement-claim#t2
+    text_en: The reinstatement claim is marked NOT VERIFIED on the page.
+  - id: asrp-ecosystem-map.uk-reinstatement-claim#t3
+    text_en: Companies House shows the entity dissolved on 2019-03-26.
+- statement: asrp-ecosystem-map.patron-figure
+  revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
+  theses:
+  - id: asrp-ecosystem-map.patron-figure#t1
+    text_en: The map's 22 named patron amounts re-add to about 164.1 thousand USD.
+  - id: asrp-ecosystem-map.patron-figure#t2
+    text_en: The re-added total is rounded to about 165 thousand USD.
+  - id: asrp-ecosystem-map.patron-figure#t3
+    text_en: That the patrons actually paid is STATED only.
+  - id: asrp-ecosystem-map.patron-figure#t4
+    text_en: The repository holds no payment records for the patron amounts.
+- statement: asrp-ecosystem-map.accreditation-framing
+  revision: 9e2100d86b8e93359d654209d140665c5c619de2cc30c722c019a1299380832e
+  theses:
+  - id: asrp-ecosystem-map.accreditation-framing#t1
+    text_en: The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'.
+  - id: asrp-ecosystem-map.accreditation-framing#t2
+    text_en: DARPA BAA proposal-portal access is registration in a submission portal, not an award.
+- statement: asrp-ecosystem-map.six-clusters
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
+  theses:
+  - id: asrp-ecosystem-map.six-clusters#t1
+    text_en: The ecosystem map names six core clusters.
+  - id: asrp-ecosystem-map.six-clusters#t2
+    text_en: 'The ecosystem map names an Education cluster: Arcanum12th platform, Telegram bot, courses.'
+  - id: asrp-ecosystem-map.six-clusters#t3
+    text_en: 'The ecosystem map names a Science cluster: journal, research repositories, IP portfolio.'
+  - id: asrp-ecosystem-map.six-clusters#t4
+    text_en: 'The ecosystem map names a Media cluster: official outlet.'
+  - id: asrp-ecosystem-map.six-clusters#t5
+    text_en: 'The ecosystem map names an R&D / Deep Tech cluster: UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI.'
+  - id: asrp-ecosystem-map.six-clusters#t6
+    text_en: 'The ecosystem map names a Consciousness Technology cluster: ASRP.art, ASRP.drift, Global Mental System, ASRP.dance.'
+  - id: asrp-ecosystem-map.six-clusters#t7
+    text_en: 'The ecosystem map names a Commerce & Lifestyle cluster: ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.'
+- statement: asrp-ecosystem-map.designed-data-flow
+  revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
+  theses:
+  - id: asrp-ecosystem-map.designed-data-flow#t1
+    text_en: The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer.
+  - id: asrp-ecosystem-map.designed-data-flow#t2
+    text_en: The map says the analytical layer produces publications, GFS forecasts and GMS consciousness-state tokens.
+  - id: asrp-ecosystem-map.designed-data-flow#t3
+    text_en: The map says Kapusta closes the loop as a rating substrate.
+  - id: asrp-ecosystem-map.designed-data-flow#t4
+    text_en: The map's own evidence table marks the student raw-data claim NOT VERIFIED.
+  - id: asrp-ecosystem-map.designed-data-flow#t5
+    text_en: The map's own evidence table marks the Kapusta mechanism NOT VERIFIED.
+- statement: asrp-ecosystem-map.inspira-in-daat-stack
+  revision: 229b737076709b64af963331c95cf57b3dc8cb7be635b56a8735df711e32e737
+  theses:
+  - id: asrp-ecosystem-map.inspira-in-daat-stack#t1
+    text_en: The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal stack (crystal + Inspira-X + neurointerface).
+  - id: asrp-ecosystem-map.inspira-in-daat-stack#t2
+    text_en: The map names Inspira-X as an ASRP.drift module.
+  - id: asrp-ecosystem-map.inspira-in-daat-stack#t3
+    text_en: The DAAT study does not combine crystal, Inspira-X and neurointerface.
+- statement: asrp-ecosystem-map.gms-meta-cluster
+  revision: 02c9bc0459b9aa6cb25aa123d8f0d9a1ff1df5c9c48528604e6edc1788f2ec47
+  theses:
+  - id: asrp-ecosystem-map.gms-meta-cluster#t1
+    text_en: The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
+  - id: asrp-ecosystem-map.gms-meta-cluster#t2
+    text_en: The map lists the Mental Objects database as a planned /stock subdomain.
+- statement: asrp-ecosystem-map.one-account-claim
+  revision: 19ca641e605d28b3c3c633c91986931f6cf6874e8ec45f84eba695d25a1212e4
+  theses:
+  - id: asrp-ecosystem-map.one-account-claim#t1
+    text_en: The map claims one account gives access to every service (media, journal, school, bot, marketplace layer).
+  - id: asrp-ecosystem-map.one-account-claim#t2
+    text_en: The map's evidence table marks the one-account claim NOT VERIFIED.
+- statement: asrp-ecosystem-map.k-corpus-2026-12-12
+  revision: b744f5786574e80161770a78b210509ab874ed4c42a4aa7471f5957658cbee35
+  theses:
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t1
+    text_en: Knowledge corner ecosystem-map (standard 1.2, content hub) has 9 document records.
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t2
+    text_en: 'The corner has 235 findings: core 66, raw 169.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t3
+    text_en: 'Record status of the 235 findings: proven 120, stated 100, open 15.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t4
+    text_en: 'Basis of the 235 findings: own-text 135, study-text 100.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t5
+    text_en: 'The corner has 50 sources: resolved 15, probable 34, unresolved 1.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t6
+    text_en: The corner had 52 sources before merging duplicates.
+  - id: asrp-ecosystem-map.k-corpus-2026-12-12#t7
+    text_en: The corner has 5 run records.
+- statement: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
+  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  theses:
+  - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t1
+    text_en: The ecosystem roadmap ticks the Hyperbolic Field Blood Plasma study as published.
+  - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t2
+    text_en: The roadmap's own evidence list grades that tick STATED.
+  - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t3
+    text_en: The roadmap's evidence list notes that whitepaper/README.md lists no plasma-study journal article or preprint.
+  - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t4
+    text_en: 'The roadmap''s evidence list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED.'
+  - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status#t5
+    text_en: The roadmap's evidence list gives no evidence on the page for the agricultural field trials entry.
+- statement: asrp-ecosystem-map.k-corpus-2026-12-13
+  revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
+  theses:
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t1
+    text_en: Knowledge corner ecosystem-map (standard 1.2, content hub) has 9 document records.
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t2
+    text_en: 'The corner has 244 findings: core 66, raw 178.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t3
+    text_en: 'Record status of the 244 findings: proven 120, stated 109, open 15.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t4
+    text_en: 'Basis of the 244 findings: own-text 135, study-text 109.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t5
+    text_en: 'The corner has 50 sources: resolved 15, probable 34, unresolved 1.'
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t6
+    text_en: The corner had 52 sources before merging duplicates.
+  - id: asrp-ecosystem-map.k-corpus-2026-12-13#t7
+    text_en: The corner has 5 run records.
+- statement: asrp-ecosystem-map.k-evidence-2026-12-13
+  revision: b4b5ecc7da75a69c0c6ca0f9a08ed91d37c9a240bfe4db709597d96f236a74b6
+  theses:
+  - id: asrp-ecosystem-map.k-evidence-2026-12-13#t1
+    text_en: 'Findings of ecosystem-map by evidence level: E0 107, E1 137.'
+  - id: asrp-ecosystem-map.k-evidence-2026-12-13#t2
+    text_en: 'Core findings (66) by evidence level: E0 30, E1 36.'
+  - id: asrp-ecosystem-map.k-evidence-2026-12-13#t3
+    text_en: 'Core findings (66) by basis: own-text 39, study-text 27.'
+  - id: asrp-ecosystem-map.k-evidence-2026-12-13#t4
+    text_en: In a content hub, 'proven' on own-text means only that the document says it.
+- statement: asrp-ecosystem-map.k-checks-2026-12-13
+  revision: f857e441b476773f6cadebebe41247f425928f6d1d595f342d6d6fafee4924b7
+  theses:
+  - id: asrp-ecosystem-map.k-checks-2026-12-13#t1
+    text_en: ecosystem-map checks the repository's own statements against outside sources in 48 findings.
+  - id: asrp-ecosystem-map.k-checks-2026-12-13#t2
+    text_en: 'The 48 findings of ecosystem-map are: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11).'
+  - id: asrp-ecosystem-map.k-checks-2026-12-13#t3
+    text_en: Money and legal-entity statements of the repository are not recorded in the ecosystem-map findings.
+- statement: asrp-ecosystem-map.k-corpus
+  revision: f30ae49daf19cd9bba7ba2436560347901116b81f1a0ae9ff9d3defbbe676055
+  theses:
+  - id: asrp-ecosystem-map.k-corpus#t1
+    text_en: Knowledge corner ecosystem-map (standard 1.2, content hub) has 9 document records.
+  - id: asrp-ecosystem-map.k-corpus#t2
+    text_en: 'The corner has 244 findings: core 66, raw 178.'
+  - id: asrp-ecosystem-map.k-corpus#t3
+    text_en: 'Record status of the 244 findings: proven 120, stated 109, open 15.'
+  - id: asrp-ecosystem-map.k-corpus#t4
+    text_en: 'Basis of the 244 findings: own-text 135, study-text 109.'
+  - id: asrp-ecosystem-map.k-corpus#t5
+    text_en: 'The corner has 50 sources: resolved 15, probable 35, unresolved 0.'
+  - id: asrp-ecosystem-map.k-corpus#t6
+    text_en: The corner had 52 sources before merging duplicates.
+  - id: asrp-ecosystem-map.k-corpus#t7
+    text_en: The corner has 5 run records.
+- statement: asrp-ecosystem-map.k-evidence
+  revision: 50e72681c5903ccc10bcf21ccdcfc4d4200b63eecf52a7875236fe72f0479403
+  theses:
+  - id: asrp-ecosystem-map.k-evidence#t1
+    text_en: 'Findings of ecosystem-map by evidence level: E0 107, E1 137.'
+  - id: asrp-ecosystem-map.k-evidence#t2
+    text_en: 'The core has 66 findings; by evidence level: E0 30, E1 36.'
+  - id: asrp-ecosystem-map.k-evidence#t3
+    text_en: 'Core findings by basis: own-text 39, study-text 27.'
+  - id: asrp-ecosystem-map.k-evidence#t4
+    text_en: In a content hub, 'proven' on own-text means only that the document says it.
+- statement: asrp-ecosystem-map.k-bridges
+  revision: 404c2ebaa6226bca2697c748c1efca8ee6c6b55673b2280c87edb8c299600142
+  theses:
+  - id: asrp-ecosystem-map.k-bridges#t1
+    text_en: Document records of ecosystem-map hold 60 links to research from 9 documents.
+  - id: asrp-ecosystem-map.k-bridges#t2
+    text_en: 'Link relations: qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1.'
+  - id: asrp-ecosystem-map.k-bridges#t3
+    text_en: 'Link strength: direct 48, thematic 12.'
+  - id: asrp-ecosystem-map.k-bridges#t4
+    text_en: 'Target corners: research-hub 46, banchenko-dream-research 2, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, inspira-x 2, uap-reverse-engineering 2, asrp-drift 1, hyperbolic-saccharomyces 1.'
+  - id: asrp-ecosystem-map.k-bridges#t5
+    text_en: 'Document records verified: pending 9.'
+- statement: asrp-ecosystem-map.k-checks
+  revision: eee1c76c3dea3d8531438c9530a610239941e0b00ba93c51de9681f6a64a2a60
+  theses:
+  - id: asrp-ecosystem-map.k-checks#t1
+    text_en: ecosystem-map checks the repository's own statements against outside sources in 48 findings.
+  - id: asrp-ecosystem-map.k-checks#t2
+    text_en: 'Check results: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11).'
+  - id: asrp-ecosystem-map.k-checks#t3
+    text_en: Money and legal-entity statements of the repository are not recorded in these checks.
+- statement: asrp-ecosystem-map.k-claims
+  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  theses:
+  - id: asrp-ecosystem-map.k-claims#t1
+    text_en: Hub claim registry of ecosystem-map has 28 claims.
+  - id: asrp-ecosystem-map.k-claims#t2
+    text_en: 20 claims passed the semantic check by a second agent.
+  - id: asrp-ecosystem-map.k-claims#t3
+    text_en: 8 claims failed and stay open.
+  - id: asrp-ecosystem-map.k-claims#t4
+    text_en: Memory holds the 20 passing claims as facts.
+  - id: asrp-ecosystem-map.k-claims#t5
+    text_en: Memory routes 0 claims to the owner (commerce, money, IP, legal, people).
+- statement: asrp-ecosystem-map.kc-three-grade-evidence-scale
+  revision: 77e8404c6f9c675d6cac93b4f40500d9c3500bb8e1d4a3abdfafedd144972d27
+  theses:
+  - id: asrp-ecosystem-map.kc-three-grade-evidence-scale#t1
+    text_en: The README, the ecosystem page and the research-and-IP page grade the repository's statements on one three-word scale (VERIFIED, STATED, NOT VERIFIED).
+  - id: asrp-ecosystem-map.kc-three-grade-evidence-scale#t2
+    text_en: The check date of the scale is 17 November 2026.
+  - id: asrp-ecosystem-map.kc-three-grade-evidence-scale#t3
+    text_en: Four pages (ecosystem, media, research-and-IP, track record) open by saying that their statuses and figures are stated by the project.
+  - id: asrp-ecosystem-map.kc-three-grade-evidence-scale#t4
+    text_en: Those four pages say their statuses and figures are not independently re-verified.
+- statement: asrp-ecosystem-map.kc-verified-defined-two-ways
+  revision: d1a715d2689a473ea5f2018aa5e04e8920948e466b5b1c6762106f5e75ccc246
+  theses:
+  - id: asrp-ecosystem-map.kc-verified-defined-two-ways#t1
+    text_en: The repository defines VERIFIED in two ways.
+  - id: asrp-ecosystem-map.kc-verified-defined-two-ways#t2
+    text_en: The README legend says VERIFIED means checked by an automated request.
+  - id: asrp-ecosystem-map.kc-verified-defined-two-ways#t3
+    text_en: The detail pages say VERIFIED means confirmed by an automated request or a file in the repository.
+  - id: asrp-ecosystem-map.kc-verified-defined-two-ways#t4
+    text_en: The README's own graph row is graded VERIFIED by counting a file.
+- statement: asrp-ecosystem-map.kc-one-cross-linked-system
+  revision: 3bdc2edd0993e8d41a93dfeecfa9c26361706745edc7956343ca1b779aecdedb
+  theses:
+  - id: asrp-ecosystem-map.kc-one-cross-linked-system#t1
+    text_en: Across the README, the ecosystem page and the media page the repository presents ASRP as one cross-linked system.
+  - id: asrp-ecosystem-map.kc-one-cross-linked-system#t2
+    text_en: The repository presents the system as covering education, science, media, R&D and commerce that reinforce each other.
+  - id: asrp-ecosystem-map.kc-one-cross-linked-system#t3
+    text_en: The repository presents the system as joined by a data-and-revenue pipeline.
+  - id: asrp-ecosystem-map.kc-one-cross-linked-system#t4
+    text_en: The repository presents the system as served to the public through one content funnel.
+- statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
+  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  theses:
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t1
+    text_en: The ecosystem page lists GMS and ASRP.exchange under Active Development.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t2
+    text_en: The page defines Active Development as working prototypes, IP protection or active pilots.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t3
+    text_en: The ecosystem page says GMS binds GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t4
+    text_en: The media funnel names consciousness-state trading on ASRP.exchange.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t5
+    text_en: The whitepaper page defines the Mental Object market.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t6
+    text_en: The research hub records GMS and the exchange as design only.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t7
+    text_en: The research hub records the Kapusta rating as only described.
+  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t8
+    text_en: The verified code reports find no GMS or exchange code.
+- statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
+  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  theses:
+  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t1
+    text_en: The ecosystem page calls ASRP.science a peer-review journal.
+  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t2
+    text_en: The research-and-IP page says the business model and science are documented in a family of peer-reviewed publications.
+  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t3
+    text_en: The whitepaper page grades the Inspira-X article 'journal-published'.
+  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t4
+    text_en: The research hub records ASRP Science papers as self-published under ASRP's own DOI prefix.
+  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t5
+    text_en: The research hub records that ASRP Science papers are not independent validation.
+  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t6
+    text_en: The verified code report finds an internal staff review workflow with no external reviewers.
+- statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
+  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  theses:
+  - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t1
+    text_en: The ecosystem page and the track record present the hyperbolic-field studies as advanced.
+  - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t2
+    text_en: The ecosystem page and the track record present the blood plasma study with 'lab results published' and the protocol reproduced.
+  - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t3
+    text_en: The ecosystem page and the track record present the agricultural study in 'field trials (Day 4+)' with a double-blind Day-4 signal.
+  - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t4
+    text_en: The study corners record no direct coagulation measurement for plasma.
+  - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t5
+    text_en: The study corners record no randomised-trial data for the agricultural study.
+  - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t6
+    text_en: The research hub finds no independent replication.
+- statement: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
+  revision: beb37f77f668c7e7cda73c6f7aba2c15992a4801924023667f2fb4741b2a6f46
+  theses:
+  - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t1
+    text_en: The track record says a GFS early flag matched later public events.
+  - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t2
+    text_en: The ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients.
+  - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t3
+    text_en: The research hub records no aggregate accuracy for dream-to-event forecasting by GFS.
+  - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t4
+    text_en: The verified code report finds no accuracy measurement on the dream path.
+- statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
+  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  theses:
+  - id: asrp-ecosystem-map.kc-uap-line-beyond-checks#t1
+    text_en: The README names UAP reverse engineering as a research line.
+  - id: asrp-ecosystem-map.kc-uap-line-beyond-checks#t2
+    text_en: The ecosystem page lists the UAP study with NDA-tier materials for defense clients.
+  - id: asrp-ecosystem-map.kc-uap-line-beyond-checks#t3
+    text_en: The track record names a federal first reader and a lineage to government craft programmes.
+  - id: asrp-ecosystem-map.kc-uap-line-beyond-checks#t4
+    text_en: The federal first reader and the government-craft lineage are graded NOT VERIFIED.
+  - id: asrp-ecosystem-map.kc-uap-line-beyond-checks#t5
+    text_en: The repository's own claim check finds the premise that such programmes exist to be funded contradicted.
+  - id: asrp-ecosystem-map.kc-uap-line-beyond-checks#t6
+    text_en: The contradiction rests on secondary evidence only.
+- statement: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
+  revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
+  theses:
+  - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t1
+    text_en: The ecosystem page states that the organisation holds DARPA BAA proposal-portal access.
+  - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t2
+    text_en: The ecosystem page states that the organisation holds a Tesla Business Program accreditation.
+  - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t3
+    text_en: The README and the research-and-IP page grade both the DARPA BAA proposal-portal access and the Tesla Business Program accreditation NOT VERIFIED.
+  - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t4
+    text_en: The README and the research-and-IP page say the DARPA item is portal access, not an award.
+  - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded#t5
+    text_en: The market pages find no public source for 'already active'.
+- statement: asrp-ecosystem-map.kc-en-ru-versions-differ
+  revision: 8963b57af46b80c4ee07c4058c52890ceaa8696c308f8ccd8f7cae76016101d7
+  theses:
+  - id: asrp-ecosystem-map.kc-en-ru-versions-differ#t1
+    text_en: Three pages record that their English and Russian texts differ.
+  - id: asrp-ecosystem-map.kc-en-ru-versions-differ#t2
+    text_en: The ecosystem page flags three passages without saying how they differ.
+  - id: asrp-ecosystem-map.kc-en-ru-versions-differ#t3
+    text_en: The research-and-IP page gives different examination stages for two applications and warns about it.
+  - id: asrp-ecosystem-map.kc-en-ru-versions-differ#t4
+    text_en: The media page gives press item 7 two different topics.
+- statement: asrp-ecosystem-map.kc-grounded-in-own-publications
+  revision: 30c39ad781553b0085ae83d9638c0a2d20acdad52fd62cd41179693cacf2e419
+  theses:
+  - id: asrp-ecosystem-map.kc-grounded-in-own-publications#t1
+    text_en: The repository grounds its ecosystem, monetisation model and science in its own group's publications.
+  - id: asrp-ecosystem-map.kc-grounded-in-own-publications#t2
+    text_en: The whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model.
+  - id: asrp-ecosystem-map.kc-grounded-in-own-publications#t3
+    text_en: The research-and-IP page calls these publications peer-reviewed.
+  - id: asrp-ecosystem-map.kc-grounded-in-own-publications#t4
+    text_en: The research hub records ASRP's own papers as not independent validation.
+- statement: asrp-ecosystem-map.kc-publication-list-stated-not-opened
+  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  theses:
+  - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t1
+    text_en: 'Three pages repeat one publication picture: eight canonical works, seven called journal articles.'
+  - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t2
+    text_en: The publication picture repeated by the three pages says all of the eight works are published except the BCI technical report, which will become a journal article 'shortly'.
+  - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t3
+    text_en: The README and the research-and-IP page grade these publication statements STATED.
+  - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t4
+    text_en: The README and the research-and-IP page grade only the count of rows in the repository's own list VERIFIED.
+  - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t5
+    text_en: ResearchGate refused the automated check.
+  - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t6
+    text_en: The PDFs are not kept in the repository.
+- statement: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf
+  revision: 060903cbc5829919cf8d71dcb8ae192cad195a6daefa730d5596f8d5bff8bab6
+  theses:
+  - id: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t1
+    text_en: The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history.
+  - id: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t2
+    text_en: 'The history is: preprint October 2024, extended preprint, article in the Journal of Investment Banking and Finance, January 2025.'
+  - id: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t3
+    text_en: The whitepaper page gives the GMS/GFS paper the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU.
+  - id: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t4
+    text_en: The research hub records citing the OSF project DOI as the whitepaper DOI among ASRP's recurring DOI misattributions.
+- statement: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
+  revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
+  theses:
+  - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t1
+    text_en: Of the five figures the repository presents as sourced, its own checks find only two consistent.
+  - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t2
+    text_en: The two consistent figures are the 2021 NFT peak under one definition and 5.6% yearly growth as publication growth, not demand.
+  - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t3
+    text_en: By the repository's own checks, the sleep-economy range is unconfirmed.
+  - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t4
+    text_en: By the repository's own checks, the cocoa rise after the Banchenko-Market article is unconfirmed.
+  - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t5
+    text_en: By the repository's own checks, the NFT 'now' figure is contradicted.
+- statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
+  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  theses:
+  - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t1
+    text_en: The market pages grade their own outside figures rather than take them whole.
+  - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t2
+    text_en: Company states are VERIFIED 109, SECONDARY 17 and UNKNOWN 6.
+  - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t3
+    text_en: Agency market sizes that differ up to 8.54 times are not used as a TAM.
+  - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t4
+    text_en: A GFI cost figure is counted as one claim, not two.
+  - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t5
+    text_en: The players register records an outcome for fewer than half its rows.
+  - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures#t6
+    text_en: The players register rows are not a sample of the field.
+- statement: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
+  revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
+  theses:
+  - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t1
+    text_en: The media page's ladder speaks of about 1M viewers for a YouTube explainer.
+  - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t2
+    text_en: The channel figures the media page and the README print, graded STATED, are small.
+  - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t3
+    text_en: The media page and the README print, graded STATED, that YouTube @ASRPtech has 447 subscribers and 27 K views in total.
+  - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t4
+    text_en: The media page and the README print, graded STATED, that TikTok @asrp.tech has 6 014 followers.
+  - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t5
+    text_en: The media page and the README print, graded STATED, the other TikTok and YouTube channels as under 400.
+- statement: asrp-ecosystem-map.kc-pages-limit-their-own-claims
+  revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
+  theses:
+  - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t1
+    text_en: The README does not claim audited revenue, signed customers or clinical or regulatory claims.
+  - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t2
+    text_en: The README warns that detail pages are in places stronger than the evidence shown.
+  - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t3
+    text_en: The research-and-IP page says the DARPA item is not an award.
+  - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims#t4
+    text_en: The track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
+- statement: asrp-ecosystem-map.components-live-4
+  revision: 03703e87ddd0ed0983cd361562b9b648b6f81dc1cea0531136aa754d4f86cf12
+  theses:
+  - id: asrp-ecosystem-map.components-live-4#t1
+    text_en: The ecosystem README lists 4 public services as live.
+  - id: asrp-ecosystem-map.components-live-4#t2
+    text_en: The 4 live services are Arcanum12th_BOT, ASRP.media, ASRP.science and asrp.tech.
+  - id: asrp-ecosystem-map.components-live-4#t3
+    text_en: The live list is the project's own, dated 2026-Q2.
+- statement: asrp-ecosystem-map.components-active-development-12
+  revision: 4015696b279ab9f48fb7d94c668ec5487f3d84d243871278abf841668911825f
+  theses:
+  - id: asrp-ecosystem-map.components-active-development-12#t1
+    text_en: The ecosystem README lists 12 components as 'active development'.
+  - id: asrp-ecosystem-map.components-active-development-12#t2
+    text_en: '''Active development'' is the README''s own label for a working prototype, IP protection or an active pilot.'
+  - id: asrp-ecosystem-map.components-active-development-12#t3
+    text_en: The 12 components include a YouTube channel and research-stage programmes.
+  - id: asrp-ecosystem-map.components-active-development-12#t4
+    text_en: '''Active development'' is not the same as a shipped product.'
+- statement: asrp-ecosystem-map.components-planned-3
+  revision: 8f2ffd81bba93eb43593a0fd35480f92b04195323c433cf808669e03d8e69ba6
+  theses:
+  - id: asrp-ecosystem-map.components-planned-3#t1
+    text_en: The ecosystem README lists 3 components as planned.
+  - id: asrp-ecosystem-map.components-planned-3#t2
+    text_en: The ecosystem README lists ASRPshop, ASRP Market /stock subdomain and Inspira-X crowdfunding as the 3 planned components.
+- statement: asrp-ecosystem-map.studies-seven-stated
+  revision: 4ccc44de1b95bb2f306af3e324faf13a880bb7600e7c41d12e10d9ee330c4692
+  theses:
+  - id: asrp-ecosystem-map.studies-seven-stated#t1
+    text_en: The ecosystem README no longer counts 7 research studies.
+  - id: asrp-ecosystem-map.studies-seven-stated#t2
+    text_en: The README lists 5 public studies of the 14 in the ASRP Research Hub, with the status the Hub gives (checked 2026-12-21).
+  - id: asrp-ecosystem-map.studies-seven-stated#t3
+    text_en: The README lists the 5 public studies as UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available) and QTDSA sensor array (available).
+  - id: asrp-ecosystem-map.studies-seven-stated#t4
+    text_en: The README says the other 9 studies are private and not named.
+  - id: asrp-ecosystem-map.studies-seven-stated#t5
+    text_en: The Plants and Fish Caviar studies are still listed but marked 'not counted as a study by the Research Hub'.
+  - id: asrp-ecosystem-map.studies-seven-stated#t6
+    text_en: 'At commit 957c07f the README counted 7 studies: 4 open repositories, 1 private, 2 planned preregistration.'
+  - id: asrp-ecosystem-map.studies-seven-stated#t7
+    text_en: At commit 957c07f the 7 studies included Plants and Fish Caviar and excluded QTDSA.
+- statement: asrp-ecosystem-map.model-repo-portfolio-1-81m
+  revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
+  theses:
+  - id: asrp-ecosystem-map.model-repo-portfolio-1-81m#t1
+    text_en: 'Model estimate in the ecosystem valuation page: the measured repository portfolio has a cost basis of 1.81 million USD.'
+  - id: asrp-ecosystem-map.model-repo-portfolio-1-81m#t2
+    text_en: In that model estimate, the measured portfolio is 17 sibling repositories plus the ecosystem repo.
+  - id: asrp-ecosystem-map.model-repo-portfolio-1-81m#t3
+    text_en: The cost basis uses the cost approach in tools/ecosystem_valuation.py, with 1.03 million newly measured in that run.
+  - id: asrp-ecosystem-map.model-repo-portfolio-1-81m#t4
+    text_en: The 1.81 million USD cost basis is a cost estimate, not a market value.
+- statement: asrp-ecosystem-map.model-web-properties-140-7k
+  revision: 25df363529867809254597647b1b01b73d8a0c67195fdd469c41950689a52d7d
+  theses:
+  - id: asrp-ecosystem-map.model-web-properties-140-7k#t1
+    text_en: 'Estimate in the ecosystem valuation page: the web properties asrp.tech, asrp.science, asrp.media and arcanum12th.education are valued at 140.7 thousand USD.'
+  - id: asrp-ecosystem-map.model-web-properties-140-7k#t2
+    text_en: 'Estimate in the ecosystem valuation page: the valuation of the web properties is from measured content plus platform analogies.'
+- statement: asrp-ecosystem-map.model-asset-core-1-28m
+  revision: 8bd4c756bb7aa982456b9b4ecd951b7196dbd36ca5e2132d74b159cdf7df49b2
+  theses:
+  - id: asrp-ecosystem-map.model-asset-core-1-28m#t1
+    text_en: 'Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50.'
+  - id: asrp-ecosystem-map.model-asset-core-1-28m#t2
+    text_en: 'Model estimate in the ecosystem valuation page: the asset core range is 0.49-2.22 million USD at P10-P90.'
+  - id: asrp-ecosystem-map.model-asset-core-1-28m#t3
+    text_en: 'Model estimate in the ecosystem valuation page: the asset core figures come from the sibling repositories'' valuation models of 2026-12-01.'
+- statement: asrp-ecosystem-map.model-base-scenario-4-6m
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
+  theses:
+  - id: asrp-ecosystem-map.model-base-scenario-4-6m#t1
+    text_en: 'Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD.'
+  - id: asrp-ecosystem-map.model-base-scenario-4-6m#t2
+    text_en: The base scenario is built from scorecard mid plus measured portfolio plus patron validation.
+  - id: asrp-ecosystem-map.model-base-scenario-4-6m#t3
+    text_en: The page grades the aggregate scenarios MODEL - judgement ranges.
+  - id: asrp-ecosystem-map.model-base-scenario-4-6m#t4
+    text_en: 'The README of the ecosystem valuation page is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million USD.'
+  - id: asrp-ecosystem-map.model-base-scenario-4-6m#t5
+    text_en: In that README the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.
+- statement: asrp-ecosystem-map.model-upside-scenario-10-22m
+  revision: 944f5487dc46c5e92b8b81b1b084e60952c84863282a0dd1edc5b9be3a59337d
+  theses:
+  - id: asrp-ecosystem-map.model-upside-scenario-10-22m#t1
+    text_en: 'The ecosystem valuation page gives a conditional model scenario: an upside aggregate of 10-22 million USD.'
+  - id: asrp-ecosystem-map.model-upside-scenario-10-22m#t2
+    text_en: The upside aggregate applies only if patents are granted and B2G/B2B contracts land.
+  - id: asrp-ecosystem-map.model-upside-scenario-10-22m#t3
+    text_en: The ecosystem valuation page says the upside scenario is conditional, not a forecast, and grades it MODEL.

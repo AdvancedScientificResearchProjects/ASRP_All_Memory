@@ -1,0 +1,53 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-erlacher-stumbrys-2020-wbtb-mild
+statements:
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.finding
+  revision: 52a77379b4aa1dea2cbcfcd64ba73736f8107a43a60962a1f816602ddb16fa11
+  theses:
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t1
+    text_en: The abstract reports that sleep-laboratory participants were woken after 6 h of sleep.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t2
+    text_en: The abstract reports that sleep-laboratory participants were kept awake for 30 or 60 minutes after being woken.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t3
+    text_en: The abstract reports that sleep-laboratory participants practised MILD or did a control task while awake after being woken.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t4
+    text_en: The abstract reports that sleep-laboratory participants returned to sleep after the waking period.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t5
+    text_en: The abstract reports that 6 of 11 (54 %) participants in the first MILD condition reported lucid dreams.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t6
+    text_en: The abstract reports lucid dreams verified by eye signals in 27 % of participants in the first MILD condition.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t7
+    text_en: The abstract reports that 8 of 15 (53 %) participants in the second MILD condition reported lucid dreams.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t8
+    text_en: The abstract reports lucid dreams verified by eye signals in 27 % of participants in the second MILD condition.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t9
+    text_en: The abstract reports that 5 of 14 (36 %) participants in the third MILD condition reported lucid dreams.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t10
+    text_en: The abstract reports lucid dreams verified by eye signals in 14 % of participants in the third MILD condition.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t11
+    text_en: The abstract reports that 1 of 11 (9 %) participants in the reading control reported a lucid dream.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t12
+    text_en: The abstract reports no verified lucid dreams in the reading control.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding#t13
+    text_en: The abstract reports no lucid dreams in the video-game control.
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.reading
+  revision: 4e0d36511b44296db914bde33208ff962dba40b644066f32be3d94ca6ed71271
+  theses:
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t1
+    text_en: The MILD laboratory study sample was mainly students.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t2
+    text_en: The MILD laboratory study had three MILD groups.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t3
+    text_en: The first MILD group in the laboratory study had 11 participants.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t4
+    text_en: The second MILD group in the laboratory study had 15 participants.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t5
+    text_en: The third MILD group in the laboratory study had 14 participants.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t6
+    text_en: Each MILD group spent one laboratory night.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t7
+    text_en: The MILD laboratory study's control group had 11 participants.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t8
+    text_en: The MILD laboratory study's control group spent two non-consecutive nights in the laboratory.
+  - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading#t9
+    text_en: 'RULE: When quoting the MILD laboratory study''s induction rate, include the mainly student sample, the three MILD groups (11, 15 and 14 participants) spending one laboratory night each, and the control group (11 participants) spending two non-consecutive nights.'

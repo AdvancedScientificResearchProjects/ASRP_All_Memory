@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: portfolio
 rows:
 - statement: portfolio.site-lists-18-projects
@@ -131,8 +131,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L115
+  thesis: portfolio.daat-product-not-a-row#t1
+- statement: portfolio.daat-product-not-a-row
+  slot: source
+  position: 0
+  revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
+  source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.daat-product-not-a-row#t2
+- statement: portfolio.daat-product-not-a-row
+  slot: source
+  position: 0
+  revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
+  source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.daat-product-not-a-row#t3
 - statement: portfolio.daat-product-not-a-row
   slot: also
   position: 0
@@ -150,13 +171,46 @@ rows:
   position: 0
   revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
   source_id: s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L108
+  thesis: portfolio.dance-no-study#t1
+- statement: portfolio.dance-no-study
+  slot: source
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.dance-no-study#t2
+- statement: portfolio.dance-no-study
+  slot: source
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.dance-no-study#t3
+  note: 'pointer off: line 107'
+- statement: portfolio.dance-no-study
+  slot: source
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.dance-no-study#t4
 - statement: portfolio.dance-no-study
   slot: also
   position: 0
@@ -167,8 +221,63 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L190
+  thesis: portfolio.dance-no-study#t1
+- statement: portfolio.dance-no-study
+  slot: also
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-239f25fcb769f0c768a72e13fcd0622e29434a3b18ad99280d31a4b4f2f23d12
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.dance-no-study#t2
+- statement: portfolio.dance-no-study
+  slot: also
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-239f25fcb769f0c768a72e13fcd0622e29434a3b18ad99280d31a4b4f2f23d12
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.dance-no-study#t3
+- statement: portfolio.dance-no-study
+  slot: also
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-239f25fcb769f0c768a72e13fcd0622e29434a3b18ad99280d31a4b4f2f23d12
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.dance-no-study#t4
+- statement: portfolio.fashion-listing-only
+  slot: source
+  position: 0
+  revision: 44df3a053a110addb17f58531e7569d33c70512d0c8e9b54f2d55ad8b6949fb0
+  source_id: s-3c8b723b521e17e6b2667b5c893c226abd566342ba6f3c1b783123d4ef87d58d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.fashion-listing-only#t1
+- statement: portfolio.fashion-listing-only
+  slot: source
+  position: 0
+  revision: 44df3a053a110addb17f58531e7569d33c70512d0c8e9b54f2d55ad8b6949fb0
+  source_id: s-3c8b723b521e17e6b2667b5c893c226abd566342ba6f3c1b783123d4ef87d58d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.fashion-listing-only#t2
+  note: 'pointer off: line 101'
 - statement: portfolio.fashion-listing-only
   slot: source
   position: 0
@@ -177,7 +286,17 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L114
+  thesis: portfolio.fashion-listing-only#t3
+- statement: portfolio.fashion-listing-only
+  slot: source
+  position: 0
+  revision: 44df3a053a110addb17f58531e7569d33c70512d0c8e9b54f2d55ad8b6949fb0
+  source_id: s-3c8b723b521e17e6b2667b5c893c226abd566342ba6f3c1b783123d4ef87d58d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: portfolio.fashion-listing-only#t4

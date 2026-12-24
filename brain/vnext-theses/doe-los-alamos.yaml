@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-theses-1
+entity: doe-los-alamos
+statements:
+- statement: doe-los-alamos.c22-first-reader
+  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  theses:
+  - id: doe-los-alamos.c22-first-reader#t1
+    text_en: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication.'
+  - id: doe-los-alamos.c22-first-reader#t2
+    text_en: The UAP corpus has no letters, replies or dates.
+  - id: doe-los-alamos.c22-first-reader#t3
+    text_en: DoE/LANL appears only as PURSUE records.
+  - id: doe-los-alamos.c22-first-reader#t4
+    text_en: '''First reader'' is not found anywhere.'
+  - id: doe-los-alamos.c22-first-reader#t5
+    text_en: Absence is not refutation (LinkedIn correspondence possible).

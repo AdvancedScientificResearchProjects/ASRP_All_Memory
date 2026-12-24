@@ -1,0 +1,37 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-hameroff-penrose-2014-orch-or
+statements:
+- statement: ref-hameroff-penrose-2014-orch-or.doi
+  revision: 2fd0dca6833f973ef97d8baa0d4c6b9b912b4f3cd88e0fc5d2d6d419bfdedc95
+  theses:
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t1
+    text_en: Hameroff & Penrose's "Consciousness in the universe" (Orch OR review) appeared in Phys. Life Rev. 11(1).
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t2
+    text_en: Hameroff & Penrose's "Consciousness in the universe" (Orch OR review) appeared in 2014.
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t3
+    text_en: Hameroff & Penrose's "Consciousness in the universe" has DOI 10.1016/j.plrev.2013.08.002.
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t4
+    text_en: A Crossref check on 2026-07-14 verified that the title, author and year match for Hameroff & Penrose's "Consciousness in the universe", DOI 10.1016/j.plrev.2013.08.002.
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t5
+    text_en: Hameroff & Penrose's "Consciousness in the universe" is characterised as an external classic, NOT an ASRP work.
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t6
+    text_en: Hameroff & Penrose's "Consciousness in the universe" is cited in the axionetic-art reference DB.
+  - id: ref-hameroff-penrose-2014-orch-or.doi#t7
+    text_en: 'RULE: Do not confuse Hameroff & Penrose''s "Consciousness in the universe" with the decoy 10.1016/j.plrev.2013.11.013 (''Reply'') or the 2016 book chapter.'
+- statement: ref-hameroff-penrose-2014-orch-or.criticism
+  revision: abb26ff11075381c882b2108d3b4b8281424669368f1175c3bd5e55adce59228
+  theses:
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t1
+    text_en: The Crossref recheck on 2026-11-20 lists the theory paper in Phys. Life Rev. 11(1):39-78.
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t2
+    text_en: The Crossref recheck on 2026-11-20 showed 862 citing works for the theory paper in Phys. Life Rev. 11(1):39-78.
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t3
+    text_en: The published record contains challenges to the theory discussed in Phys. Life Rev. 11(1):39-78.
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t4
+    text_en: Tegmark 2000 argued that decoherence is far too fast for the theory discussed in Phys. Life Rev. 11(1):39-78.
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t5
+    text_en: McKemmish et al. 2009 argued that the theory discussed in Phys. Life Rev. 11(1):39-78 is not biologically feasible.
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t6
+    text_en: Derakhshani et al. 2022 described the simplest collapse version of the theory discussed in Phys. Life Rev. 11(1):39-78 as "highly implausible".
+  - id: ref-hameroff-penrose-2014-orch-or.criticism#t7
+    text_en: The ASRP DAAT bridge document lists Tegmark 2000, McKemmish et al. 2009 and Derakhshani et al. 2022 as evidence against the theory discussed in Phys. Life Rev. 11(1):39-78.

@@ -1,0 +1,101 @@
+format: asrp.memory/vnext-theses-1
+entity: banchenko-dream-research
+statements:
+- statement: banchenko-dream-research.s-drm-1
+  revision: 213ebef5a8315c4c87f9995e4578b0c47f17e3d98db4f91bea17b0bc56f05f27
+  theses:
+  - id: banchenko-dream-research.s-drm-1#t1
+    text_en: Track 2 has 366 dreams recorded 2023-05-05..2023-07-30.
+  - id: banchenko-dream-research.s-drm-1#t2
+    text_en: Track 2 has 164 dreams before and 202 after synchronisation (+23 %).
+  - id: banchenko-dream-research.s-drm-1#t3
+    text_en: In Track 2, lucid dreams went from 62 to 48.
+  - id: banchenko-dream-research.s-drm-1#t4
+    text_en: The Track 2 paper itself says synchronisation does not raise lucidity.
+  - id: banchenko-dream-research.s-drm-1#t5
+    text_en: The authors admit a small sample.
+  - id: banchenko-dream-research.s-drm-1#t6
+    text_en: The study had no funding.
+- statement: banchenko-dream-research.s-drm-2
+  revision: eff9e6e73a5a6064cb01affb41e4226fe115e09ecbda1c47378302adadf7275f
+  theses:
+  - id: banchenko-dream-research.s-drm-2#t1
+    text_en: Track 1 PDF says 18 volunteers started and 11 dropped out before the midpoint (p. 4).
+  - id: banchenko-dream-research.s-drm-2#t2
+    text_en: Track 1 PDF p. 5 says "of the remaining 11 participants, 7 completed".
+  - id: banchenko-dream-research.s-drm-2#t3
+    text_en: The Track 1 PDF p. 5 statement contradicts 18 - 11 = 7.
+  - id: banchenko-dream-research.s-drm-2#t4
+    text_en: In the Track 1 PDF the 90 %/10 % shares (p. 7) are given without a stated denominator.
+- statement: banchenko-dream-research.dream-sync-experiment-2023
+  revision: b8feca48ea23400fe9f98ee9a99a3aeda3188be9c0ba111097514332110c7834
+  theses:
+  - id: banchenko-dream-research.dream-sync-experiment-2023#t1
+    text_en: The dream-synchronisation experiment ran May-July 2023 with 8 participants.
+  - id: banchenko-dream-research.dream-sync-experiment-2023#t2
+    text_en: The experiment recorded 366 dreams, before/after 164/202.
+  - id: banchenko-dream-research.dream-sync-experiment-2023#t3
+    text_en: 'The experiment was published in 2024 as #6.'
+- statement: banchenko-dream-research.sync-viewing-dates-2023
+  revision: 3f1d172254c046fafe2271817b515e350d3a8fb1ca0c53f9ee93250036bd3044
+  theses:
+  - id: banchenko-dream-research.sync-viewing-dates-2023#t1
+    text_en: Track 2 synchronised viewing ran 2023-06-04..2023-06-24, which is 21 calendar days.
+  - id: banchenko-dream-research.sync-viewing-dates-2023#t2
+    text_en: The text says '16 days' for the synchronised viewing.
+  - id: banchenko-dream-research.sync-viewing-dates-2023#t3
+    text_en: Dream collection ran 2023-05-05..2023-07-30.
+- statement: banchenko-dream-research.sync-pilot-adherence
+  revision: d9770cc779dee6bc8a66cc2b3757c1ab6d694b3cbcfdb95bbbf67e4ebab7f813
+  theses:
+  - id: banchenko-dream-research.sync-pilot-adherence#t1
+    text_en: In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals regularly.
+  - id: banchenko-dream-research.sync-pilot-adherence#t2
+    text_en: In the 2023 synchronisation pilot 5 of 8 participants attended the shared viewings regularly.
+  - id: banchenko-dream-research.sync-pilot-adherence#t3
+    text_en: In the 2023 synchronisation pilot, dreams featuring the group rose from 21 before to 55 after.
+- statement: banchenko-dream-research.induction-paper-consent-line
+  revision: d40f8e2f343ff4401a8ec246d63dd669585c63716522ef5e58dfceee11e8acb3
+  theses:
+  - id: banchenko-dream-research.induction-paper-consent-line#t1
+    text_en: The 2023 induction paper states (p. 4) that all experimental procedures complied with human research standards.
+  - id: banchenko-dream-research.induction-paper-consent-line#t2
+    text_en: The 2023 induction paper states (p. 4) that all subjects consented to processing of their data and publication of the results.
+  - id: banchenko-dream-research.induction-paper-consent-line#t3
+    text_en: The 2024 synchronisation paper has no such sentence in its extractable text.
+- statement: banchenko-dream-research.sync-map-figure
+  revision: c6b7260c39de941bacf4ac5ffe7244df8269903c261758da033b2bdac2110821
+  theses:
+  - id: banchenko-dream-research.sync-map-figure#t1
+    text_en: Figure 2 of the synchronisation paper (rendered copy in the study) is a world map with pins and local-time clocks.
+  - id: banchenko-dream-research.sync-map-figure#t2
+    text_en: The map covers Mexico, England, Germany, Switzerland, Cyprus and Russia, with male/female icons.
+  - id: banchenko-dream-research.sync-map-figure#t3
+    text_en: The figure shows no names or photographs.
+- statement: banchenko-dream-research.k-content-change
+  revision: 75045ce856b7e9769ef2613c5d764d4e7fdaf9d1e1997abb92f4973c00601e60
+  theses:
+  - id: banchenko-dream-research.k-content-change#t1
+    text_en: In the pilot, dream content changed after the waking-state synchronization.
+  - id: banchenko-dream-research.k-content-change#t2
+    text_en: In the pilot, after the waking-state synchronization, group-featuring dreams rose from 21 to 55.
+  - id: banchenko-dream-research.k-content-change#t3
+    text_en: In the pilot, after the waking-state synchronization, total dreams rose from 164 to 202.
+- statement: banchenko-dream-research.k-lucid-not-raised
+  revision: 3fce167851346dbe8a2496aea3c8a2a2fc0bc0a9533669f7bcba6e121b97fe5b
+  theses:
+  - id: banchenko-dream-research.k-lucid-not-raised#t1
+    text_en: In the pilot, synchronization did not raise the number of lucid dreams.
+  - id: banchenko-dream-research.k-lucid-not-raised#t2
+    text_en: In the pilot, the number of lucid dreams fell from 62 to 48.
+  - id: banchenko-dream-research.k-lucid-not-raised#t3
+    text_en: In the pilot, lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55.
+- statement: banchenko-dream-research.k-pilot-small-uncontrolled
+  revision: 7c058609bba307ae173bf32ce45de105e551bb23999d5e9048397cffe1b9cda8
+  theses:
+  - id: banchenko-dream-research.k-pilot-small-uncontrolled#t1
+    text_en: The study's own data is one small uncontrolled pilot.
+  - id: banchenko-dream-research.k-pilot-small-uncontrolled#t2
+    text_en: The pilot had 8 people, 6 countries and 366 dreams.
+  - id: banchenko-dream-research.k-pilot-small-uncontrolled#t3
+    text_en: The pilot cannot show that synchronization caused the change.

@@ -1,0 +1,19 @@
+format: asrp.memory/vnext-theses-1
+entity: progressive-aerospace-transport
+statements:
+- statement: progressive-aerospace-transport.dod-terms-claim
+  revision: 330540beaee006dda9c27e8090db0976789f050d419a741e800ae6ec448b90b9
+  theses:
+  - id: progressive-aerospace-transport.dod-terms-claim#t1
+    text_en: 'Public claim in part four: from 4 August 2020 the US DoD recognises UAP.'
+  - id: progressive-aerospace-transport.dod-terms-claim#t2
+    text_en: 'Public claim in part four: from 4 August 2020 the US DoD introduces the terms PAT and AVF.'
+  - id: progressive-aerospace-transport.dod-terms-claim#t3
+    text_en: The DoD text quoted in part four (lines 57-64) mentions only UAP.
+- statement: progressive-aerospace-transport.vimana-archaeological
+  revision: 7185bd179b0586636791708e76c6b1e2e8a199137949571dcb10816a40642aa9
+  theses:
+  - id: progressive-aerospace-transport.vimana-archaeological#t1
+    text_en: The author says Lazar's account implies that at least one disc craft came from archaeological excavations.
+  - id: progressive-aerospace-transport.vimana-archaeological#t2
+    text_en: The author infers from the reading of Lazar's account that the disc craft said to come from archaeological excavations is an ancient artifact (vimana).

@@ -10,6 +10,8 @@
 Read-only for brain/facts/: the projection is migrate_vnext.forward, unchanged. Nothing consumes the copy yet.
 --emit never writes brain/facts: without --out it emits to a temp dir and compares; with --out DIR it writes DIR/brain/facts/*.yaml
 (DIR must be outside brain/facts). The switch flag is rules/vnext-switch.yaml (canonical: v2|vnext); while it is v2 nothing else changes.
+canonical: vnext (not enabled yet): the copy is materialize(forward(brain/facts), replay(brain/vnext-edge-events.jsonl)), so a write
+keeps journal verdicts; check compares with that and uses downgrade instead of reverse. canonical: v2 is byte-identical to before.
 Only documents of the public tree (brain/facts/*.yaml) are read; private/ is never opened.
 Documents that cannot be projected are listed with a reason in rules/vnext-exclusions.yaml.
 The file set (fact_files) and the symlink rule are shared with tests/test_migrate_vnext_corpus.py.
@@ -17,12 +19,14 @@ The file set (fact_files) and the symlink rule are shared with tests/test_migrat
 import argparse
 import json
 import sys
+from copy import deepcopy
 from pathlib import Path
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import migrate_vnext as m  # noqa: E402
+import vnext_events as ve  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FACTS = "brain/facts"
@@ -94,13 +98,57 @@ def edges(statement):
     return n
 
 
+def materialize(graph, state):
+    """forward(doc) graph + journal replay state -> copy of the graph with whole-edge verdicts filled in.
+
+    state is vnext_events.replay's state: {(statement id, slot, position, thesis id or None): {support, availability, inferred, ...}}.
+    Only whole-edge keys (thesis None) are used. Per-thesis verdicts stay in the journal: the copy has no
+    thesis representation yet (theses live in brain/vnext-theses until a later step). The checksum is recomputed
+    over the filled graph (same rule as forward); `revision` is unchanged (H over the v2 fact, verdicts are not part of it).
+    An edge without an applicable event keeps unknown/null."""
+    out = deepcopy(graph)
+    for s in out["statements"]:
+        ev = s["evidence"]
+        if isinstance(ev.get("source"), dict):
+            _fill(ev["source"], state.get((s["id"], "source", 0, None)))
+        for i, e in enumerate(ev.get("also") or []):
+            if isinstance(e, dict):
+                _fill(e, state.get((s["id"], "also", i, None)))
+    out["checksum"] = m.digest({k: v for k, v in out.items() if k != "checksum"})
+    return out
+
+
+def _fill(edge, verdict):
+    if verdict is not None:
+        edge.update({k: verdict[k] for k in ("support", "availability", "inferred")})
+
+
+def journal_state(root, graphs):
+    """brain/vnext-edge-events.jsonl replayed against the edges of `graphs` -> (state, errors). A missing journal is empty."""
+    p = root / ve.JOURNAL
+    if not p.is_file():
+        return {}, []
+    rows, errs = ve.parse(p.read_bytes())
+    errs = errs + ve.validate(rows)
+    if errs:
+        return {}, [f"{ve.JOURNAL}: {e}" for e in errs[:20]]
+    index = ve.edge_index(graphs, ve.load_theses(root))
+    state, _ = ve.replay([r for _, r in rows], index, ve.load_aliases(root))
+    return state, []
+
+
 def build(root):
-    """-> ({copy path: bytes}, per-document metrics, errors, excluded {path: reason})."""
+    """-> ({copy path: bytes}, per-document metrics, errors, excluded {path: reason}).
+
+    canonical: v2 (and any unreadable switch) -> the copy is forward(brain/facts) alone, byte-identical to before.
+    canonical: vnext -> the copy is materialize(forward(brain/facts), replay(journal)): the journal owns the verdicts."""
     excl, errs = exclusions(root)
     paths, more = fact_files(root)
     errs = errs + more
+    vnext = switch(root)[0] == "vnext"
     files, docs = {}, {}
     seen = set()
+    pending = []
     for src in paths:
         rel = src.relative_to(root).as_posix()
         seen.add(rel)
@@ -117,7 +165,8 @@ def build(root):
             if doc.get("visibility") != "public":
                 errs.append(f"{rel}: document is not visibility: public; add it to {EXCLUSIONS} with a reason")
                 continue
-            wire = header(rel) + m.dump(m.forward(doc))
+            fwd = m.forward(doc)
+            wire = header(rel) + m.dump(fwd)
         except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError) as e:
             errs.append(f"{rel}: cannot be projected ({e}); fix the source or list it in {EXCLUSIONS}")
             continue
@@ -126,6 +175,15 @@ def build(root):
             errs.append(f"{rel}: copy name {out} collides with another document")
             continue
         files[out] = wire
+        pending.append((rel, raw, doc, fwd, out))
+    if vnext and pending:
+        state, jerrs = journal_state(root, [t[3] for t in pending])
+        errs = errs + jerrs
+        if not jerrs:
+            for rel, raw, doc, fwd, out in pending:
+                files[out] = header(rel) + m.dump(materialize(fwd, state))
+    for rel, raw, doc, fwd, out in pending:
+        wire = files[out]
         graph = m.load(wire)
         docs[rel] = {"raw": raw, "doc": doc, "wire": wire, "copy": out, "statements": len(graph["statements"]),
                      "sources": len(graph["sources"]), "edges": sum(edges(s) for s in graph["statements"]),
@@ -151,10 +209,12 @@ def emit(root=ROOT):
             files[rel] = src.read_bytes()
     d = root / COPY
     for p in sorted(d.iterdir()) if d.is_dir() else []:
+        if not (p.is_file() and p.suffix == ".yaml"):
+            continue
         rel = f"{FACTS}/{p.stem}.yaml"
         try:
             files[rel] = emit_graph(m.load(p.read_bytes()))
-        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
+        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError, OSError):
             errs.append(f"{COPY}/{p.name}: cannot be emitted as v2")
     return files, errs
 
@@ -163,8 +223,9 @@ def check(root=ROOT):
     """-> (errors, metrics)."""
     files, docs, errs, excl = build(root)
     errs = list(errs)
-    _, serrs = switch(root)
+    canon, serrs = switch(root)
     errs += serrs
+    vnext = canon == "vnext"
     emit_bad = 0
     copies = {p.relative_to(root).as_posix(): p for p in (root / COPY).iterdir() if p.is_file() or p.is_symlink()} \
         if (root / COPY).is_dir() else {}
@@ -179,16 +240,17 @@ def check(root=ROOT):
         problems = []
         if committed != d["wire"]:
             stale += 1
-            problems.append("stale copy")
+            problems.append("stale copy" + (" (not materialize(forward(brain/facts), replay(journal)))" if vnext else ""))
         try:
             graph = m.load(committed)
-            restored = m.reverse(graph)
+            # canonical: vnext -> the copy carries verdicts, so plain reverse cannot hold; downgrade ignores exactly those fields
+            restored = m.downgrade(graph) if vnext else m.reverse(graph)
             if m.digest(restored) != m.digest(d["doc"]):
                 raise m.Invalid("not equal")
             byte_equal += m.dump(restored) == d["raw"]
         except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
             reverse_bad += 1
-            problems.append("reverse(copy) differs from the source")
+            problems.append("downgrade(copy) differs from the source" if vnext else "reverse(copy) differs from the source")
             graph = None  # already reported: no second error for the same document
         try:  # step 4: emit(copy) == brain/facts as typed data (the emitted bytes are parsed again); an unreadable copy is already reported
             if graph is not None and m.digest(m.load(emit_graph(graph))) != m.digest(d["doc"]):
@@ -242,6 +304,8 @@ def emit_main(out):
         target = Path(out).resolve()
         if target == (ROOT / FACTS) or (ROOT / FACTS) in target.parents or target in (ROOT / FACTS).parents:
             return ["--out must not be brain/facts, inside it or above it"]
+        if (ROOT / "brain") == target or (ROOT / "brain") in target.parents:
+            return ["--out must not be inside brain/"]
     for rel, data in files.items():
         p = target / rel
         p.parent.mkdir(parents=True, exist_ok=True)

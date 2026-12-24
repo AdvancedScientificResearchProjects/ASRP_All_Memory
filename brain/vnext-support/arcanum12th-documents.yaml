@@ -1,6 +1,86 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: arcanum12th-documents
 rows:
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t1
+  note: 'pointer off: line 5'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t2
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t3
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t4
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t5
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t6
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t7
+  note: 'pointer off: line 14'
 - statement: arcanum12th-documents.k-corpus-2026-12-12
   slot: source
   position: 0
@@ -11,8 +91,91 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 5'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t8
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t9
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t10
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t11
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t12
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t13
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t14
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-12
+  slot: source
+  position: 0
+  revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-12#t15
 - statement: arcanum12th-documents.k-evidence-2026-12-12
   slot: source
   position: 0
@@ -23,8 +186,104 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t1
   note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t2
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t3
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t4
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t5
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t6
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t7
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t8
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-12
+  slot: source
+  position: 0
+  revision: cda7eec60c35204241aabcd363c9306603d88067da24aa70f9124f8d8241406a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-12#t9
+  note: 'pointer off: line 3'
 - statement: arcanum12th-documents.society-of-magi-en-truncated
   slot: source
   position: 0
@@ -35,8 +294,51 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L49
+  thesis: arcanum12th-documents.society-of-magi-en-truncated#t1
+- statement: arcanum12th-documents.society-of-magi-en-truncated
+  slot: source
+  position: 0
+  revision: 0be36815de8692211c4cc257b71fc098fbf49d29591ba896c2b0d5f31ba02953
+  source_id: s-ad34ee1dd3c7d862ea8b9086ea88918ed5dee2c954aa40717e82da7620465c9a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.society-of-magi-en-truncated#t2
+- statement: arcanum12th-documents.society-of-magi-en-truncated
+  slot: source
+  position: 0
+  revision: 0be36815de8692211c4cc257b71fc098fbf49d29591ba896c2b0d5f31ba02953
+  source_id: s-ad34ee1dd3c7d862ea8b9086ea88918ed5dee2c954aa40717e82da7620465c9a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.society-of-magi-en-truncated#t3
+- statement: arcanum12th-documents.society-of-magi-en-truncated
+  slot: source
+  position: 0
+  revision: 0be36815de8692211c4cc257b71fc098fbf49d29591ba896c2b0d5f31ba02953
+  source_id: s-ad34ee1dd3c7d862ea8b9086ea88918ed5dee2c954aa40717e82da7620465c9a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.society-of-magi-en-truncated#t4
+- statement: arcanum12th-documents.gaia-proven-vs-cited-page
+  slot: source
+  position: 0
+  revision: bb53c327203cfaf4823f2a21e23b21ef57eeec91ed683d793fc3d971b3aed452
+  source_id: s-8a811a90ff91339a4814c4a9a550762d6c73a767e124405f79e2fb43540ba475
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.gaia-proven-vs-cited-page#t1
 - statement: arcanum12th-documents.gaia-proven-vs-cited-page
   slot: source
   position: 0
@@ -45,10 +347,67 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L9
+  thesis: arcanum12th-documents.gaia-proven-vs-cited-page#t2
+  note: 'pointer off: line 17'
+- statement: arcanum12th-documents.gaia-proven-vs-cited-page
+  slot: source
+  position: 0
+  revision: bb53c327203cfaf4823f2a21e23b21ef57eeec91ed683d793fc3d971b3aed452
+  source_id: s-8a811a90ff91339a4814c4a9a550762d6c73a767e124405f79e2fb43540ba475
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.gaia-proven-vs-cited-page#t3
+  note: 'pointer off: line 17'
+- statement: arcanum12th-documents.gaia-proven-vs-cited-page
+  slot: source
+  position: 0
+  revision: bb53c327203cfaf4823f2a21e23b21ef57eeec91ed683d793fc3d971b3aed452
+  source_id: s-8a811a90ff91339a4814c4a9a550762d6c73a767e124405f79e2fb43540ba475
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.gaia-proven-vs-cited-page#t4
+  note: 'pointer off: line 17'
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t1
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t2
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t3
 - statement: arcanum12th-documents.reimann-2017-numbers-misstated
   slot: source
   position: 0
@@ -57,10 +416,68 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L11
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t4
+  note: 'pointer off: line 21'
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t5
+  note: 'pointer off: line 1'
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t6
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t7
+  note: 'pointer off: line 21'
+- statement: arcanum12th-documents.reimann-2017-numbers-misstated
+  slot: source
+  position: 0
+  revision: c124f92a4fbf440517ccf7a122c8acd1db155f45ac0b05e993293cc4ef3a3147
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.reimann-2017-numbers-misstated#t8
+  note: 'pointer off: line 21'
+- statement: arcanum12th-documents.autonomic-text-kox-study-place
+  slot: source
+  position: 0
+  revision: 3f3fc461b08f41e66cf16943c81b1d116a018448e975efeef07d5b9b9f94c4d9
+  source_id: s-356a8d4503b73a52ad6d54986f6a86f7389220bd8b3a0fe42d00e345a0c64db1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.autonomic-text-kox-study-place#t1
 - statement: arcanum12th-documents.autonomic-text-kox-study-place
   slot: source
   position: 0
@@ -69,10 +486,57 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L23
+  thesis: arcanum12th-documents.autonomic-text-kox-study-place#t2
+  note: 'pointer off: line 9'
+- statement: arcanum12th-documents.autonomic-text-kox-study-place
+  slot: source
+  position: 0
+  revision: 3f3fc461b08f41e66cf16943c81b1d116a018448e975efeef07d5b9b9f94c4d9
+  source_id: s-356a8d4503b73a52ad6d54986f6a86f7389220bd8b3a0fe42d00e345a0c64db1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.autonomic-text-kox-study-place#t3
+  note: 'pointer off: line 17'
+- statement: arcanum12th-documents.autonomic-text-kox-study-place
+  slot: source
+  position: 0
+  revision: 3f3fc461b08f41e66cf16943c81b1d116a018448e975efeef07d5b9b9f94c4d9
+  source_id: s-356a8d4503b73a52ad6d54986f6a86f7389220bd8b3a0fe42d00e345a0c64db1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.autonomic-text-kox-study-place#t4
+  note: 'pointer off: line 17'
+- statement: arcanum12th-documents.autonomic-text-kox-study-place
+  slot: source
+  position: 0
+  revision: 3f3fc461b08f41e66cf16943c81b1d116a018448e975efeef07d5b9b9f94c4d9
+  source_id: s-356a8d4503b73a52ad6d54986f6a86f7389220bd8b3a0fe42d00e345a0c64db1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.autonomic-text-kox-study-place#t5
+  note: 'pointer off: line 17'
+- statement: arcanum12th-documents.autonomic-text-brown-fat-abstract
+  slot: source
+  position: 0
+  revision: d72b8389fa6e10bd40c1bdc13ec688461034ee245e71ac34384e3906f41cf5cc
+  source_id: s-d2487f6b12d0f2bc749deb8d32d90d7b88b2a91b0e902c9d67ca452fbde3798e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.autonomic-text-brown-fat-abstract#t1
 - statement: arcanum12th-documents.autonomic-text-brown-fat-abstract
   slot: source
   position: 0
@@ -81,10 +545,57 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L59
+  thesis: arcanum12th-documents.autonomic-text-brown-fat-abstract#t2
+  note: 'pointer off: line 47'
+- statement: arcanum12th-documents.autonomic-text-brown-fat-abstract
+  slot: source
+  position: 0
+  revision: d72b8389fa6e10bd40c1bdc13ec688461034ee245e71ac34384e3906f41cf5cc
+  source_id: s-d2487f6b12d0f2bc749deb8d32d90d7b88b2a91b0e902c9d67ca452fbde3798e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.autonomic-text-brown-fat-abstract#t3
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t1
+  note: 'pointer off: line 5'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t2
+  note: 'pointer off: line 6'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t3
+  note: 'pointer off: line 10'
 - statement: arcanum12th-documents.k-corpus-2026-12-13
   slot: source
   position: 0
@@ -95,8 +606,137 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 5'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t4
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t5
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t6
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t7
+  note: 'pointer off: line 14'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t8
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t9
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t10
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t11
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t12
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t13
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t14
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-13
+  slot: source
+  position: 0
+  revision: 32e7ec44bf14f6ebdd44ead1f09e2d980754c6e677ab72711b5e79550ddb1700
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-13#t15
 - statement: arcanum12th-documents.k-evidence-2026-12-13
   slot: source
   position: 0
@@ -107,8 +747,104 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t1
   note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t2
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t3
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t4
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t5
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t6
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t7
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t8
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-13
+  slot: source
+  position: 0
+  revision: 2d1da6c631238b14bba99ebba88c81e0d2ba5824065a97ab97101d55f59990e4
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-13#t9
+  note: 'pointer off: line 3'
 - statement: arcanum12th-documents.k-checks-2026-12-13
   slot: source
   position: 0
@@ -126,13 +862,215 @@ rows:
   position: 0
   revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
   source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t1
+  note: 'pointer off: line 5'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t2
+  note: 'pointer off: line 6'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t3
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 5'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t4
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t5
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t6
+  note: 'pointer off: line 13'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t7
+  note: 'pointer off: line 14'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t8
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t9
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t10
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t11
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t12
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t13
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t14
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus-2026-12-19
+  slot: source
+  position: 0
+  revision: d94618c9926a7d6d84a5d45345591e55e9d321a733fadf9c1d0414079a352192
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus-2026-12-19#t15
+  note: 'pointer off: line 11'
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t1
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t2
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t3
+  note: 'pointer off: line 10'
 - statement: arcanum12th-documents.k-evidence-2026-12-19
   slot: source
   position: 0
@@ -143,7 +1081,103 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t4
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t5
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t6
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t7
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t8
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence-2026-12-19
+  slot: source
+  position: 0
+  revision: 2c1d1d193af560fb0f7145d1f0bcee1b8c7e715fd873b8f4dfc51e64add0795d
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence-2026-12-19#t9
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t1
+  note: 'pointer off: line 5'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t2
+  note: 'pointer off: line 6'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t3
   note: 'pointer off: line 10'
 - statement: arcanum12th-documents.k-corpus
   slot: source
@@ -155,8 +1189,174 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 5'
+  thesis: arcanum12th-documents.k-corpus#t4
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t5
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t6
+  note: 'pointer off: line 13'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t7
+  note: 'pointer off: line 14'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t8
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t9
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t10
+  note: 'pointer off: line 1-3'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t11
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t12
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t13
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t14
+  note: 'pointer off: line 7'
+- statement: arcanum12th-documents.k-corpus
+  slot: source
+  position: 0
+  revision: d5e8e4061bbdd983a48b04f79fbc63674ea09b24ef22b234ac996b01fafee3e9
+  source_id: s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-corpus#t15
+  note: 'pointer off: line 11'
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t1
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t2
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t3
+  note: 'pointer off: line 10'
 - statement: arcanum12th-documents.k-evidence
   slot: source
   position: 0
@@ -167,20 +1367,233 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.k-evidence#t4
   note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t5
+  note: 'pointer off: line 10'
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t6
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t7
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t8
+  note: 'pointer off: line 12'
+- statement: arcanum12th-documents.k-evidence
+  slot: source
+  position: 0
+  revision: a90abd5b30bff530661a88de5407df8770afb3b1ecdc4bbbcf70a55135d4565a
+  source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-evidence#t9
+  note: 'pointer off: line 12'
 - statement: arcanum12th-documents.k-bridges
   slot: source
   position: 0
   revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
   source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: arcanum12th-documents.k-bridges#t1
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t2
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t3
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t4
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t5
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t6
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t7
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t8
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t9
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t10
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t11
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t12
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t13
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t14
+- statement: arcanum12th-documents.k-bridges
+  slot: source
+  position: 0
+  revision: dfec328797dfb34013154f517a0221a048effe784b9fa31e909b2de5bce60a8d
+  source_id: s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.k-bridges#t15
 - statement: arcanum12th-documents.k-checks
   slot: source
   position: 0
@@ -215,8 +1628,44 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t1
   note: 'pointer off: line 76'
+- statement: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy
+  slot: source
+  position: 0
+  revision: 27bece817204d93688d646bf9e113461834489489a7b52074ab97c573e7951fe
+  source_id: s-7a0a21300985965a47b579dd8b8e14db454cc1f58c24e77a528a87e143fc258c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t2
+  note: 'pointer off: line 76'
+- statement: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy
+  slot: source
+  position: 0
+  revision: 27bece817204d93688d646bf9e113461834489489a7b52074ab97c573e7951fe
+  source_id: s-7a0a21300985965a47b579dd8b8e14db454cc1f58c24e77a528a87e143fc258c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t3
+  note: 'pointer off: line 77'
+- statement: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy
+  slot: source
+  position: 0
+  revision: 27bece817204d93688d646bf9e113461834489489a7b52074ab97c573e7951fe
+  source_id: s-7a0a21300985965a47b579dd8b8e14db454cc1f58c24e77a528a87e143fc258c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy#t4
+  note: 'pointer off: line 78'
 - statement: arcanum12th-documents.kc-gaia-conscious-planet
   slot: source
   position: 0
@@ -239,8 +1688,56 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-gaia-peer-review-deferred#t1
   note: 'pointer off: line 209'
+- statement: arcanum12th-documents.kc-gaia-peer-review-deferred
+  slot: source
+  position: 0
+  revision: f7b967a4a0d6715dc44b028f7ff06e43c5cdfb651d92e29f9eaaad9fdacc8a53
+  source_id: s-298e2969973142cebf4b64659f6b64d5004c425f930145c243184d4481c9d18c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-gaia-peer-review-deferred#t2
+  note: 'pointer off: line 210'
+- statement: arcanum12th-documents.kc-gaia-peer-review-deferred
+  slot: source
+  position: 0
+  revision: f7b967a4a0d6715dc44b028f7ff06e43c5cdfb651d92e29f9eaaad9fdacc8a53
+  source_id: s-298e2969973142cebf4b64659f6b64d5004c425f930145c243184d4481c9d18c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-gaia-peer-review-deferred#t3
+  note: 'pointer off: line 210'
+- statement: arcanum12th-documents.kc-gaia-peer-review-deferred
+  slot: source
+  position: 0
+  revision: f7b967a4a0d6715dc44b028f7ff06e43c5cdfb651d92e29f9eaaad9fdacc8a53
+  source_id: s-298e2969973142cebf4b64659f6b64d5004c425f930145c243184d4481c9d18c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-gaia-peer-review-deferred#t4
+  note: 'pointer off: line 211'
+- statement: arcanum12th-documents.kc-gaia-peer-review-deferred
+  slot: source
+  position: 0
+  revision: f7b967a4a0d6715dc44b028f7ff06e43c5cdfb651d92e29f9eaaad9fdacc8a53
+  source_id: s-298e2969973142cebf4b64659f6b64d5004c425f930145c243184d4481c9d18c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-gaia-peer-review-deferred#t5
+  note: 'pointer off: line 211'
 - statement: arcanum12th-documents.kc-assembly-point-central
   slot: source
   position: 0
@@ -251,8 +1748,56 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-assembly-point-central#t1
   note: 'pointer off: line 270'
+- statement: arcanum12th-documents.kc-assembly-point-central
+  slot: source
+  position: 0
+  revision: 7430513ab62066c2eda7267e2e0b3e39643df6d64a32ab88e2b9d137f1938d86
+  source_id: s-a9229ba9777d4e2fbc5279e350412554bdef32c3f89bd266dadbba73fdcf70ce
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-central#t2
+  note: 'pointer off: line 271'
+- statement: arcanum12th-documents.kc-assembly-point-central
+  slot: source
+  position: 0
+  revision: 7430513ab62066c2eda7267e2e0b3e39643df6d64a32ab88e2b9d137f1938d86
+  source_id: s-a9229ba9777d4e2fbc5279e350412554bdef32c3f89bd266dadbba73fdcf70ce
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-central#t3
+  note: 'pointer off: line 271'
+- statement: arcanum12th-documents.kc-assembly-point-central
+  slot: source
+  position: 0
+  revision: 7430513ab62066c2eda7267e2e0b3e39643df6d64a32ab88e2b9d137f1938d86
+  source_id: s-a9229ba9777d4e2fbc5279e350412554bdef32c3f89bd266dadbba73fdcf70ce
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-central#t4
+  note: 'pointer off: line 271'
+- statement: arcanum12th-documents.kc-assembly-point-central
+  slot: source
+  position: 0
+  revision: 7430513ab62066c2eda7267e2e0b3e39643df6d64a32ab88e2b9d137f1938d86
+  source_id: s-a9229ba9777d4e2fbc5279e350412554bdef32c3f89bd266dadbba73fdcf70ce
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-central#t5
+  note: 'pointer off: line 271'
 - statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
   slot: source
   position: 0
@@ -263,8 +1808,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t1
   note: 'pointer off: line 327'
+- statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
+  slot: source
+  position: 0
+  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  source_id: s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t2
+  note: 'pointer off: line 327'
+- statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
+  slot: source
+  position: 0
+  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  source_id: s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t3
+  note: 'pointer off: line 328'
+- statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
+  slot: source
+  position: 0
+  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  source_id: s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t4
+  note: 'pointer off: line 328'
+- statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
+  slot: source
+  position: 0
+  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  source_id: s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t5
+  note: 'pointer off: line 328'
+- statement: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
+  slot: source
+  position: 0
+  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  source_id: s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras#t6
+  note: 'pointer off: line 329'
 - statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
   slot: source
   position: 0
@@ -275,8 +1880,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t1
   note: 'pointer off: line 382'
+- statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
+  slot: source
+  position: 0
+  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  source_id: s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t2
+  note: 'pointer off: line 382'
+- statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
+  slot: source
+  position: 0
+  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  source_id: s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t3
+  note: 'pointer off: line 383'
+- statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
+  slot: source
+  position: 0
+  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  source_id: s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t4
+  note: 'pointer off: line 383'
+- statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
+  slot: source
+  position: 0
+  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  source_id: s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t5
+  note: 'pointer off: line 384'
+- statement: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
+  slot: source
+  position: 0
+  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  source_id: s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden#t6
+  note: 'pointer off: line 384'
 - statement: arcanum12th-documents.kc-seven-bodies
   slot: source
   position: 0
@@ -285,10 +1950,46 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-seven-bodies#t1
   note: 'pointer off: line 429'
+- statement: arcanum12th-documents.kc-seven-bodies
+  slot: source
+  position: 0
+  revision: 6657be3ec710257387b9aa1de8d62c7a8dfe6a9874cebcd0f36be376ea51307f
+  source_id: s-c520ccdb1e4fe0acd80a78d23d76e748da0c0492c88d491d5e2be50de4fa28d5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-seven-bodies#t2
+  note: 'pointer off: line 429'
+- statement: arcanum12th-documents.kc-seven-bodies
+  slot: source
+  position: 0
+  revision: 6657be3ec710257387b9aa1de8d62c7a8dfe6a9874cebcd0f36be376ea51307f
+  source_id: s-c520ccdb1e4fe0acd80a78d23d76e748da0c0492c88d491d5e2be50de4fa28d5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-seven-bodies#t3
+  note: 'pointer off: line 430'
+- statement: arcanum12th-documents.kc-seven-bodies
+  slot: source
+  position: 0
+  revision: 6657be3ec710257387b9aa1de8d62c7a8dfe6a9874cebcd0f36be376ea51307f
+  source_id: s-c520ccdb1e4fe0acd80a78d23d76e748da0c0492c88d491d5e2be50de4fa28d5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-seven-bodies#t4
+  note: 'pointer off: line 430'
 - statement: arcanum12th-documents.kc-planet-wide-brain-sync
   slot: source
   position: 0
@@ -299,8 +2000,44 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-planet-wide-brain-sync#t1
   note: 'pointer off: line 802'
+- statement: arcanum12th-documents.kc-planet-wide-brain-sync
+  slot: source
+  position: 0
+  revision: 8466591945ccece1d7bda97651a6df82c4656399331f28632ed82634a5b6f8c1
+  source_id: s-8e4e797971143cba8351846ac3a5851d42213984b0545354bb1de9b0ec722759
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-planet-wide-brain-sync#t2
+  note: 'pointer off: line 803'
+- statement: arcanum12th-documents.kc-planet-wide-brain-sync
+  slot: source
+  position: 0
+  revision: 8466591945ccece1d7bda97651a6df82c4656399331f28632ed82634a5b6f8c1
+  source_id: s-8e4e797971143cba8351846ac3a5851d42213984b0545354bb1de9b0ec722759
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-planet-wide-brain-sync#t3
+  note: 'pointer off: line 804'
+- statement: arcanum12th-documents.kc-planet-wide-brain-sync
+  slot: source
+  position: 0
+  revision: 8466591945ccece1d7bda97651a6df82c4656399331f28632ed82634a5b6f8c1
+  source_id: s-8e4e797971143cba8351846ac3a5851d42213984b0545354bb1de9b0ec722759
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-planet-wide-brain-sync#t4
+  note: 'pointer off: line 804'
 - statement: arcanum12th-documents.kc-magic-lead-2000-vs-8000-years
   slot: source
   position: 0
@@ -335,8 +2072,56 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t1
   note: 'pointer off: line 1401'
+- statement: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
+  slot: source
+  position: 0
+  revision: 35f87e011171b0a40cb6c7d7e55ced76741fa48a741cf90f388900f2e6359211
+  source_id: s-f66b2d3d94ad0d733b6c450f272e1998384172ad9650479977547388d7a3c4cf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t2
+  note: 'pointer off: line 1402'
+- statement: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
+  slot: source
+  position: 0
+  revision: 35f87e011171b0a40cb6c7d7e55ced76741fa48a741cf90f388900f2e6359211
+  source_id: s-f66b2d3d94ad0d733b6c450f272e1998384172ad9650479977547388d7a3c4cf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t3
+  note: 'pointer off: line 1402'
+- statement: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
+  slot: source
+  position: 0
+  revision: 35f87e011171b0a40cb6c7d7e55ced76741fa48a741cf90f388900f2e6359211
+  source_id: s-f66b2d3d94ad0d733b6c450f272e1998384172ad9650479977547388d7a3c4cf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t4
+  note: 'pointer off: line 1402'
+- statement: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
+  slot: source
+  position: 0
+  revision: 35f87e011171b0a40cb6c7d7e55ced76741fa48a741cf90f388900f2e6359211
+  source_id: s-f66b2d3d94ad0d733b6c450f272e1998384172ad9650479977547388d7a3c4cf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles#t5
+  note: 'pointer off: line 1403'
 - statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
   slot: source
   position: 0
@@ -347,8 +2132,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-castaneda-most-named-outside-author#t1
   note: 'pointer off: line 1526'
+- statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
+  slot: source
+  position: 0
+  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  source_id: s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-castaneda-most-named-outside-author#t2
+  note: 'pointer off: line 1526'
+- statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
+  slot: source
+  position: 0
+  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  source_id: s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-castaneda-most-named-outside-author#t3
+  note: 'pointer off: line 1526'
+- statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
+  slot: source
+  position: 0
+  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  source_id: s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-castaneda-most-named-outside-author#t4
+  note: 'pointer off: line 1527'
+- statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
+  slot: source
+  position: 0
+  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  source_id: s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-castaneda-most-named-outside-author#t5
+  note: 'pointer off: line 1527'
+- statement: arcanum12th-documents.kc-castaneda-most-named-outside-author
+  slot: source
+  position: 0
+  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  source_id: s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-castaneda-most-named-outside-author#t6
+  note: 'pointer off: line 1528'
 - statement: arcanum12th-documents.kc-lazar-reference-point
   slot: source
   position: 0
@@ -371,8 +2216,32 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-chakra-gland-map#t1
   note: 'pointer off: line 1983'
+- statement: arcanum12th-documents.kc-chakra-gland-map
+  slot: source
+  position: 0
+  revision: 5334bf906980266c6527cab64df3b16b4c1ad6042b85c5a5e321f2c0318193e6
+  source_id: s-ea830a61e31341888da2d20a8a32d60a821b636eaaf3c0eca13f9b64ff73a69b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-chakra-gland-map#t2
+  note: 'pointer off: line 1984'
+- statement: arcanum12th-documents.kc-chakra-gland-map
+  slot: source
+  position: 0
+  revision: 5334bf906980266c6527cab64df3b16b4c1ad6042b85c5a5e321f2c0318193e6
+  source_id: s-ea830a61e31341888da2d20a8a32d60a821b636eaaf3c0eca13f9b64ff73a69b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-chakra-gland-map#t3
+  note: 'pointer off: line 1984'
 - statement: arcanum12th-documents.kc-asrp-self-description-varies
   slot: source
   position: 0
@@ -395,8 +2264,32 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-decomposition-without-metric#t1
   note: 'pointer off: line 2356'
+- statement: arcanum12th-documents.kc-decomposition-without-metric
+  slot: source
+  position: 0
+  revision: 6f6e7ad9d1b97b3c1ae5ae5f42d2911b8c1e292ee63fe2eb20d7e333c2a711e0
+  source_id: s-1e5bb1cd3b6f2d72731f7c22cce4a6cf5ae0ac7481debce78f4313a0c91f939b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-decomposition-without-metric#t2
+  note: 'pointer off: line 2357'
+- statement: arcanum12th-documents.kc-decomposition-without-metric
+  slot: source
+  position: 0
+  revision: 6f6e7ad9d1b97b3c1ae5ae5f42d2911b8c1e292ee63fe2eb20d7e333c2a711e0
+  source_id: s-1e5bb1cd3b6f2d72731f7c22cce4a6cf5ae0ac7481debce78f4313a0c91f939b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-decomposition-without-metric#t3
+  note: 'pointer off: line 2357'
 - statement: arcanum12th-documents.kc-lm-studio-guide-twice
   slot: source
   position: 0
@@ -407,8 +2300,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-lm-studio-guide-twice#t1
   note: 'pointer off: line 2502'
+- statement: arcanum12th-documents.kc-lm-studio-guide-twice
+  slot: source
+  position: 0
+  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  source_id: s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-lm-studio-guide-twice#t2
+  note: 'pointer off: line 2502'
+- statement: arcanum12th-documents.kc-lm-studio-guide-twice
+  slot: source
+  position: 0
+  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  source_id: s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-lm-studio-guide-twice#t3
+  note: 'pointer off: line 2503'
+- statement: arcanum12th-documents.kc-lm-studio-guide-twice
+  slot: source
+  position: 0
+  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  source_id: s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-lm-studio-guide-twice#t4
+  note: 'pointer off: line 2503'
+- statement: arcanum12th-documents.kc-lm-studio-guide-twice
+  slot: source
+  position: 0
+  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  source_id: s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-lm-studio-guide-twice#t5
+  note: 'pointer off: line 2503'
+- statement: arcanum12th-documents.kc-lm-studio-guide-twice
+  slot: source
+  position: 0
+  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  source_id: s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-lm-studio-guide-twice#t6
+  note: 'pointer off: line 2504'
 - statement: arcanum12th-documents.kc-electronics-lessons-unsourced
   slot: source
   position: 0
@@ -419,8 +2372,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: arcanum12th-documents.kc-electronics-lessons-unsourced#t1
   note: 'pointer off: line 2554'
+- statement: arcanum12th-documents.kc-electronics-lessons-unsourced
+  slot: source
+  position: 0
+  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  source_id: s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-electronics-lessons-unsourced#t2
+  note: 'pointer off: line 2555'
+- statement: arcanum12th-documents.kc-electronics-lessons-unsourced
+  slot: source
+  position: 0
+  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  source_id: s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-electronics-lessons-unsourced#t3
+  note: 'pointer off: line 2554'
+- statement: arcanum12th-documents.kc-electronics-lessons-unsourced
+  slot: source
+  position: 0
+  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  source_id: s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-electronics-lessons-unsourced#t4
+  note: 'pointer off: line 2555'
+- statement: arcanum12th-documents.kc-electronics-lessons-unsourced
+  slot: source
+  position: 0
+  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  source_id: s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-electronics-lessons-unsourced#t5
+  note: 'pointer off: line 2555'
+- statement: arcanum12th-documents.kc-electronics-lessons-unsourced
+  slot: source
+  position: 0
+  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  source_id: s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arcanum12th-documents.kc-electronics-lessons-unsourced#t6
+  note: 'pointer off: line 2556'
 - statement: arcanum12th-documents.kc-totem-earthquake-consistent
   slot: source
   position: 0

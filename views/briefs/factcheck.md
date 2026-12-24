@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
-## Refuted claims - correction shown (9)
+## Refuted claims - correction shown (13)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -20,6 +20,13 @@ These records are marked external ok or caveat. Keep corrections, open questions
 <details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
 - Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+
+</details>
+
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (2)</summary>
+
+- Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 
@@ -41,9 +48,21 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 </details>
 
+<details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (1)</summary>
+
+- Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device. (caveat) <sub>[pub-inspira-x-validation.c18-validated](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
+
+</details>
+
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
 - Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
+
+<details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (1)</summary>
+
+- Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record). (caveat) <sub>[pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi)</sub>
 
 </details>
 

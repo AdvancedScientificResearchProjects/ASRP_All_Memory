@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: press-2022-12-21-mospravda-insomnia
 rows:
 - statement: press-2022-12-21-mospravda-insomnia.what
@@ -11,8 +11,63 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L11
+  thesis: press-2022-12-21-mospravda-insomnia.what#t1
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: source
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-0bfb9e02028dc70ae783dcebff09aee76e143ecd11e27506ac09c71460b4096a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t2
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: source
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-0bfb9e02028dc70ae783dcebff09aee76e143ecd11e27506ac09c71460b4096a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t3
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: source
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-0bfb9e02028dc70ae783dcebff09aee76e143ecd11e27506ac09c71460b4096a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t4
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: source
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-0bfb9e02028dc70ae783dcebff09aee76e143ecd11e27506ac09c71460b4096a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t5
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-5f919699d99e02c2b7918a143e5909c0d935f8ff4cd26c9eda0a19d9c971d8fb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t1
+  note: 'pointer off: line 128'
 - statement: press-2022-12-21-mospravda-insomnia.what
   slot: also
   position: 0
@@ -21,10 +76,78 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L124
+  thesis: press-2022-12-21-mospravda-insomnia.what#t2
+  note: 'pointer off: line 114'
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-5f919699d99e02c2b7918a143e5909c0d935f8ff4cd26c9eda0a19d9c971d8fb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t3
+  note: 'pointer off: line 136'
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-5f919699d99e02c2b7918a143e5909c0d935f8ff4cd26c9eda0a19d9c971d8fb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t4
+  note: 'pointer off: line 114'
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 0
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-5f919699d99e02c2b7918a143e5909c0d935f8ff4cd26c9eda0a19d9c971d8fb
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t5
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 1
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t1
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 1
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t2
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 1
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t3
 - statement: press-2022-12-21-mospravda-insomnia.what
   slot: also
   position: 1
@@ -33,10 +156,21 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L11
+  thesis: press-2022-12-21-mospravda-insomnia.what#t4
+  note: 'pointer off: line 5'
+- statement: press-2022-12-21-mospravda-insomnia.what
+  slot: also
+  position: 1
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  source_id: s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.what#t5
 - statement: press-2022-12-21-mospravda-insomnia.sber-figures
   slot: source
   position: 0
@@ -54,25 +188,103 @@ rows:
   position: 0
   revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
   source_id: s-95d2b6dd8ab991ca33bf58ef5fb77905255a769d899f91ca77d5e94e591155c3
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t1
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: source
+  position: 0
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-95d2b6dd8ab991ca33bf58ef5fb77905255a769d899f91ca77d5e94e591155c3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t2
+  note: 'pointer off: line 26'
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: source
+  position: 0
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-95d2b6dd8ab991ca33bf58ef5fb77905255a769d899f91ca77d5e94e591155c3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t3
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: source
+  position: 0
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-95d2b6dd8ab991ca33bf58ef5fb77905255a769d899f91ca77d5e94e591155c3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t4
 - statement: press-2022-12-21-mospravda-insomnia.daylight-advice
   slot: also
   position: 0
   revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
   source_id: s-39cbe0b8531aa315eb1d5c72678112d7d5f44430396f44831181acf519da7d6a
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t1
+  note: 'pointer off: line 17'
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 0
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-39cbe0b8531aa315eb1d5c72678112d7d5f44430396f44831181acf519da7d6a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t2
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 0
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-39cbe0b8531aa315eb1d5c72678112d7d5f44430396f44831181acf519da7d6a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t3
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 0
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-39cbe0b8531aa315eb1d5c72678112d7d5f44430396f44831181acf519da7d6a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t4
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 1
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-6d61618dd50dcfebfc64e7a03b432ee382700dc9b3ea9b4734ca7e487e8b5d53
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t1
+  note: 'pointer off: line 34'
 - statement: press-2022-12-21-mospravda-insomnia.daylight-advice
   slot: also
   position: 1
@@ -81,34 +293,155 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L34
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t2
+  note: 'pointer off: line 34'
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 1
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-6d61618dd50dcfebfc64e7a03b432ee382700dc9b3ea9b4734ca7e487e8b5d53
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t3
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 1
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-6d61618dd50dcfebfc64e7a03b432ee382700dc9b3ea9b4734ca7e487e8b5d53
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t4
 - statement: press-2022-12-21-mospravda-insomnia.daylight-advice
   slot: also
   position: 2
   revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
   source_id: s-ce01ae3b3c8555830f64cbadae0dc5026ffea6670beb81e0b93d7f22863c6249
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L59
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t1
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 2
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-ce01ae3b3c8555830f64cbadae0dc5026ffea6670beb81e0b93d7f22863c6249
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t2
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 2
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-ce01ae3b3c8555830f64cbadae0dc5026ffea6670beb81e0b93d7f22863c6249
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t3
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  slot: also
+  position: 2
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  source_id: s-ce01ae3b3c8555830f64cbadae0dc5026ffea6670beb81e0b93d7f22863c6249
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.daylight-advice#t4
 - statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
   slot: source
   position: 0
   revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
   source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t1
   note: 'pointer off: line 25'
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: source
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t2
+  note: 'pointer off: line 25'
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: source
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t3
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: source
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t4
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: source
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t5
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: source
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t6
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t1
 - statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
   slot: also
   position: 0
@@ -117,10 +450,66 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L3
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t2
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t3
+  note: 'pointer off: line 15'
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t4
+  note: 'pointer off: line 15'
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t5
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 0
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t6
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 1
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t1
 - statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
   slot: also
   position: 1
@@ -129,10 +518,55 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L27
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t2
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 1
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t3
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 1
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t4
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 1
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t5
+  note: 'pointer off: line 31'
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  slot: also
+  position: 1
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t6
+  note: 'pointer off: line 31'
 - statement: press-2022-12-21-mospravda-insomnia.spcn-2022
   slot: source
   position: 0

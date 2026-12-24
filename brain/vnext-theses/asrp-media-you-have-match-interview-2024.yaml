@@ -1,0 +1,45 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-you-have-match-interview-2024
+statements:
+- statement: asrp-media-you-have-match-interview-2024.outside-voice-limits
+  revision: 3565a56d5f4df2fbd7ec838064e357aa6863a8e5696913a232930165ce072eb0
+  theses:
+  - id: asrp-media-you-have-match-interview-2024.outside-voice-limits#t1
+    text_en: Asked about storing and automatically matching recorded rhythms across employers, Bernadotte says labelled data under identical conditions are needed.
+  - id: asrp-media-you-have-match-interview-2024.outside-voice-limits#t2
+    text_en: On matching recorded rhythms across employers, Bernadotte says a repeated test "can be learned" and thus "a moment of cheating arises".
+  - id: asrp-media-you-have-match-interview-2024.outside-voice-limits#t3
+    text_en: On matching recorded rhythms across employers, Bernadotte says "to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including external conditions".
+  - id: asrp-media-you-have-match-interview-2024.outside-voice-limits#t4
+    text_en: In response to a question about storing and automatically matching recorded rhythms across employers, Bernadotte says, "Automation is possible, but it still falls into the category of expert opinions."
+- statement: asrp-media-you-have-match-interview-2024.science-repeatable-quote
+  revision: 51ef68081eea49b1abcfb4463db41fd9f68890bf50e414f819dfbe1a9d68729c
+  theses:
+  - id: asrp-media-you-have-match-interview-2024.science-repeatable-quote#t1
+    text_en: Bernadotte says science does not define the nature of the experiment.
+  - id: asrp-media-you-have-match-interview-2024.science-repeatable-quote#t2
+    text_en: Bernadotte says science merely requires the experiment to be repeatable with proper description.
+  - id: asrp-media-you-have-match-interview-2024.science-repeatable-quote#t3
+    text_en: On sharing, Bernadotte says that no matter how beautiful the sunset is, a person still wants to share that feeling of admiration with someone.
+- statement: asrp-media-you-have-match-interview-2024.risky-health
+  revision: 52b2629f80d51f483adb3a9a1e36e053381222b736a5fd07b4152445d4992af7
+  theses:
+  - id: asrp-media-you-have-match-interview-2024.risky-health#t1
+    text_en: The conversation piece discusses "porting the state of love" as a proposed way to help mothers with postpartum depression, without clinical evidence supporting that use.
+  - id: asrp-media-you-have-match-interview-2024.risky-health#t2
+    text_en: The conversation piece discusses a claim that an outside project can induce new synapses or neurons ("directed neuroplasticity"), without clinical evidence supporting the claim.
+  - id: asrp-media-you-have-match-interview-2024.risky-health#t3
+    text_en: A tooltip in the conversation piece claims the outside project's method can "halt or reverse neurodegeneration", without clinical evidence supporting the claim.
+- statement: asrp-media-you-have-match-interview-2024.rng-ions
+  revision: d6b2fa800c97cdd432e3ecf6c8bb80915704df0b4200bb58296bc8eefbb8235e
+  theses:
+  - id: asrp-media-you-have-match-interview-2024.rng-ions#t1
+    text_en: The piece says that "at the conference with" the Institute of Noetic Sciences researchers discussed influencing random number generators.
+  - id: asrp-media-you-have-match-interview-2024.rng-ions#t2
+    text_en: Banchenko asks whether the state associated with the discussion of influencing random number generators can be fixed.
+  - id: asrp-media-you-have-match-interview-2024.rng-ions#t3
+    text_en: Banchenko asks whether the state associated with the discussion of influencing random number generators can be transferred.
+  - id: asrp-media-you-have-match-interview-2024.rng-ions#t4
+    text_en: The tooltip incorrectly describes the Institute of Noetic Sciences as an institute of "noethics".
+  - id: asrp-media-you-have-match-interview-2024.rng-ions#t5
+    text_en: The tooltip incorrectly describes the Institute of Noetic Sciences as working on technology ethics.

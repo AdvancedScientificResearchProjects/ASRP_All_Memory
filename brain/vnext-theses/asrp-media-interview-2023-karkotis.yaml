@@ -1,0 +1,53 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-interview-2023-karkotis
+statements:
+- statement: asrp-media-interview-2023-karkotis.bad-dream-no-weaving
+  revision: b374b58e8dd89444dc9ba9209ee2e0d2104c2b77cda7878a73088a589f39a1a9
+  theses:
+  - id: asrp-media-interview-2023-karkotis.bad-dream-no-weaving#t1
+    text_en: Karkotis says a Ngöbe person who had a nightmare does not work the next day.
+  - id: asrp-media-interview-2023-karkotis.bad-dream-no-weaving#t2
+    text_en: Karkotis says a Ngöbe woman who had a bad dream will not weave her bag the next day.
+  - id: asrp-media-interview-2023-karkotis.bad-dream-no-weaving#t3
+    text_en: Karkotis attributes the Ngöbe practice of a woman not weaving her bag on the day after a bad dream to the belief that anxious thoughts weave into the threads.
+- statement: asrp-media-interview-2023-karkotis.segmented-sleep
+  revision: a2f9b837ade78b120dd3a5b0a237e847764592678298580cd9af73cde19c979f
+  theses:
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t1
+    text_en: Karkotis says the Ngöbe are without electricity.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t2
+    text_en: Karkotis says the Ngöbe sleep 6-8 hours a day.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t3
+    text_en: Karkotis says the Ngöbe sleep in segments.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t4
+    text_en: In Karkotis’s example of Ngöbe segmented sleep, the segment at 6 PM lasts an hour.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t5
+    text_en: In Karkotis's example of Ngöbe segmented sleep, sleep resumes at 10 PM.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t6
+    text_en: In Karkotis's example of Ngöbe segmented sleep, the sleeper is awake at 4 AM.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t7
+    text_en: In Karkotis's example of Ngöbe segmented sleep, the sleeper is asleep again at 7 AM.
+  - id: asrp-media-interview-2023-karkotis.segmented-sleep#t8
+    text_en: Karkotis says the Ngöbe drink a lot of homemade cocoa.
+- statement: asrp-media-interview-2023-karkotis.population-numbers
+  revision: 74419f3e5ce0b9df425d9292969a870b5438e15307e31125314b52a467cf5eb3
+  theses:
+  - id: asrp-media-interview-2023-karkotis.population-numbers#t1
+    text_en: Karkotis gives a figure of about 350,000 Ngöbe.
+  - id: asrp-media-interview-2023-karkotis.population-numbers#t2
+    text_en: Karkotis gives a figure of about 200,000 Ngöbe in the comarca.
+  - id: asrp-media-interview-2023-karkotis.population-numbers#t3
+    text_en: Karkotis gives a figure of about 20,000 Buglé.
+  - id: asrp-media-interview-2023-karkotis.population-numbers#t4
+    text_en: Karkotis gives an area of about 10,000 square kilometres for the comarca.
+  - id: asrp-media-interview-2023-karkotis.population-numbers#t5
+    text_en: Karkotis gives a size of 200-300 people for communities.
+  - id: asrp-media-interview-2023-karkotis.population-numbers#t6
+    text_en: The figures Karkotis gives for the Ngöbe and Buglé populations, comarca area and community size were not checked against a census.
+- statement: asrp-media-interview-2023-karkotis.asrp-self-name
+  revision: 44ab6d4d68fa042ae63e89761decd28f1447e556f846d5c0b0bbda1184d958ca
+  theses:
+  - id: asrp-media-interview-2023-karkotis.asrp-self-name#t1
+    text_en: The interviewer introduces the organisation as “Advanced Scientific Research Projects & Association of Sleep Research Projects ... a scientific research group in the field of sleep”.
+  - id: asrp-media-interview-2023-karkotis.asrp-self-name#t2
+    text_en: The interviewer’s introduction uses the double expansion of the abbreviation ASRP used in 2023, “Advanced Scientific Research Projects & Association of Sleep Research Projects”.

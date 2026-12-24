@@ -1,0 +1,141 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-inspira-x-validation
+statements:
+- statement: pub-inspira-x-validation.doi
+  revision: df120c5624dd44d785469d25d776e618e2d28dd12baa7384c704ffb9ecabf1b5
+  theses:
+  - id: pub-inspira-x-validation.doi#t1
+    text_en: '''Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback'' has self-published DOI 10.66082/asrp-2026-001.'
+  - id: pub-inspira-x-validation.doi#t2
+    text_en: 'The title ''Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback'' was checked against Crossref.'
+  - id: pub-inspira-x-validation.doi#t3
+    text_en: The article header for 10.66082/asrp-2026-001 gives 'Sept. 13, 2025'.
+  - id: pub-inspira-x-validation.doi#t4
+    text_en: The journal DB record for 10.66082/asrp-2026-001 gives 2026-04-11.
+- statement: pub-inspira-x-validation.c18-validated
+  revision: 6062a247348b14179a64f2fd1afe9cf9c0499cd590163e4308e0413808ccf537
+  theses:
+  - id: pub-inspira-x-validation.c18-validated#t1
+    text_en: 'Claim: ''Inspira-X is clinically validated''.'
+  - id: pub-inspira-x-validation.c18-validated#t2
+    text_en: The article validates the respiratory biosensor of the DAAT stack.
+- statement: pub-inspira-x-validation.c18-percent
+  revision: a795bbaba75314de4c0db68a0c7aedcb5feafecb5db17070626d0c59c1b8be78
+  theses:
+  - id: pub-inspira-x-validation.c18-percent#t1
+    text_en: 5 of 12 percentages in the tables do not recompute from their own before/after values.
+  - id: pub-inspira-x-validation.c18-percent#t2
+    text_en: The tables give RR as 32.00 %.
+  - id: pub-inspira-x-validation.c18-percent#t3
+    text_en: The before/after values for RR give 27.6 % when recomputed.
+  - id: pub-inspira-x-validation.c18-percent#t4
+    text_en: The Inspira-X row of table 4 differs from tables 1-2.
+- statement: pub-inspira-x-validation.training-protocol
+  revision: 0e09c8ad85db43b69b88298e400ae1fa41b1bcbf2ea73ac73d9c4694738149a0
+  theses:
+  - id: pub-inspira-x-validation.training-protocol#t1
+    text_en: The article specifies 4 weeks for the pilot protocol.
+  - id: pub-inspira-x-validation.training-protocol#t2
+    text_en: The article states that the pilot protocol called for 6-7 sessions per week.
+  - id: pub-inspira-x-validation.training-protocol#t3
+    text_en: The article specifies 10-20 minutes per session in the pilot protocol.
+  - id: pub-inspira-x-validation.training-protocol#t4
+    text_en: The article states that the pilot protocol used three modes.
+  - id: pub-inspira-x-validation.training-protocol#t5
+    text_en: The article lists static diaphragmatic breathing under visual control as a pilot protocol mode.
+  - id: pub-inspira-x-validation.training-protocol#t6
+    text_en: The article lists slow paced diaphragmatic inhalation and exhalation as a pilot protocol mode.
+  - id: pub-inspira-x-validation.training-protocol#t7
+    text_en: The article lists structured patterns as a pilot protocol mode.
+  - id: pub-inspira-x-validation.training-protocol#t8
+    text_en: The article includes 4-4-4-4 in the pilot protocol's structured patterns mode.
+  - id: pub-inspira-x-validation.training-protocol#t9
+    text_en: The article includes 4-7-8 in the pilot protocol's structured patterns mode.
+  - id: pub-inspira-x-validation.training-protocol#t10
+    text_en: The article states that the pilot protocol assessed SpO2, respiratory rate, heart rate, FEV1 and FVC before and after.
+  - id: pub-inspira-x-validation.training-protocol#t11
+    text_en: The article states that the pilot protocol assessed the mMRC dyspnoea scale before and after.
+  - id: pub-inspira-x-validation.training-protocol#t12
+    text_en: The article states that the pilot protocol assessed a 0-100 quality-of-life score before and after.
+- statement: pub-inspira-x-validation.sample-composition
+  revision: e8262f6270d04140326d8aede1182f1711b3c7e4a2c31da8974e7ba58bb3d4f6
+  theses:
+  - id: pub-inspira-x-validation.sample-composition#t1
+    text_en: The article states that the sample size was N=77.
+  - id: pub-inspira-x-validation.sample-composition#t2
+    text_en: The article states that the sample was recruited outside clinical settings.
+  - id: pub-inspira-x-validation.sample-composition#t3
+    text_en: The article states that the sample included 44 adults.
+  - id: pub-inspira-x-validation.sample-composition#t4
+    text_en: The article states that the adults in the sample were aged 18-64.
+  - id: pub-inspira-x-validation.sample-composition#t5
+    text_en: The article states that the sample included 28 elderly participants.
+  - id: pub-inspira-x-validation.sample-composition#t6
+    text_en: The article states that the elderly participants in the sample were aged 65-82.
+  - id: pub-inspira-x-validation.sample-composition#t7
+    text_en: The article states that the sample included 5 children.
+  - id: pub-inspira-x-validation.sample-composition#t8
+    text_en: The article states that the children in the sample were aged 10-14.
+  - id: pub-inspira-x-validation.sample-composition#t9
+    text_en: The article states that about 48% of the sample had chronic or past respiratory conditions.
+  - id: pub-inspira-x-validation.sample-composition#t10
+    text_en: The article has no ethics statement, including for the children's group.
+  - id: pub-inspira-x-validation.sample-composition#t11
+    text_en: The article has no consent statement, including for the children's group.
+- statement: pub-inspira-x-validation.no-device-signal-in-article
+  revision: dfa436a8f7f5c56f576e31131c0f701025d816ff6cfca9560ec9ea60daa49f3e
+  theses:
+  - id: pub-inspira-x-validation.no-device-signal-in-article#t1
+    text_en: The Inspira-X validation article reports no output from the Inspira-X device itself, including no belt trace, no chest-to-abdomen ratio, and no adherence or session log.
+  - id: pub-inspira-x-validation.no-device-signal-in-article#t2
+    text_en: The Inspira-X validation article's reported outcomes (SpO2, heart rate, spirometry, questionnaires) all come from instruments other than Inspira-X.
+  - id: pub-inspira-x-validation.no-device-signal-in-article#t3
+    text_en: The Inspira-X validation article does not name the instruments used to obtain its reported outcomes.
+  - id: pub-inspira-x-validation.no-device-signal-in-article#t4
+    text_en: The Inspira-X validation article does not identify who measured its reported outcomes.
+- statement: pub-inspira-x-validation.text-table-mismatches
+  revision: f20134bc131fed5d30427b94b5a5f47eb71575e7f6f4115ad250248d06e2e8ad
+  theses:
+  - id: pub-inspira-x-validation.text-table-mismatches#t1
+    text_en: The article has internal mismatches beyond the percentage column.
+  - id: pub-inspira-x-validation.text-table-mismatches#t2
+    text_en: The article text says respiratory rate fell 'by more than 25%'.
+  - id: pub-inspira-x-validation.text-table-mismatches#t3
+    text_en: Table 1 gives -24.70% for the respiratory-rate change, which conflicts with the drop reported in the text.
+  - id: pub-inspira-x-validation.text-table-mismatches#t4
+    text_en: The article reports a whole-sample gain of 3.8 SpO2 points.
+  - id: pub-inspira-x-validation.text-table-mismatches#t5
+    text_en: The article reports a whole-sample SpO2 baseline of 94.2.
+  - id: pub-inspira-x-validation.text-table-mismatches#t6
+    text_en: The article reports a whole-sample SpO2 endpoint of 98.0.
+  - id: pub-inspira-x-validation.text-table-mismatches#t7
+    text_en: The article reports a gain of 3.2 SpO2 points for the elderly group, below the whole-sample gain despite calling the elderly group's effect the 'maximum effect'.
+  - id: pub-inspira-x-validation.text-table-mismatches#t8
+    text_en: The Inspira-X row of Table 4 gives +3.0 for the SpO2 change, below the reported whole-sample gain.
+  - id: pub-inspira-x-validation.text-table-mismatches#t9
+    text_en: Table 2 covers n=31.
+  - id: pub-inspira-x-validation.text-table-mismatches#t10
+    text_en: The article does not explain the subset covered by Table 2.
+  - id: pub-inspira-x-validation.text-table-mismatches#t11
+    text_en: Table 4 compares five 'correction systems'.
+  - id: pub-inspira-x-validation.text-table-mismatches#t12
+    text_en: The article's methods describe no comparison arms for the comparison in Table 4.
+  - id: pub-inspira-x-validation.text-table-mismatches#t13
+    text_en: The article's methods describe no allocation for the comparison in Table 4.
+- statement: pub-inspira-x-validation.percent-columns-two-formulas
+  revision: 19e490f7839ef7e2163a28e10bf9d7392d1d85d78ef02a860ee3d3f4e1bd290b
+  theses:
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t1
+    text_en: The article's Table 1 percent column uses the change divided by the before value.
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t2
+    text_en: The SpO2 percentage in the article's Table 1 corresponds to 3.8 / 94.2 = 4.03%.
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t3
+    text_en: The article's Table 3 percent column uses the change divided by the midpoint of before and after.
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t4
+    text_en: The SpO2 percentage in the article's Table 3 corresponds to 3.2 / 95.4 = 3.35%.
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t5
+    text_en: The RR percentage in the article's Table 3 corresponds to 4.8 / 15.0 = 32.00%.
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t6
+    text_en: The QoL percentage in the article's Table 3 corresponds to 18.3 / 64.25 = 28.48%.
+  - id: pub-inspira-x-validation.percent-columns-two-formulas#t7
+    text_en: The article's Table 1 and Table 3 are not comparable as printed.

@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: banchenko-algorithm
+statements:
+- statement: banchenko-algorithm.first-appearance
+  revision: e3075dfc52c9e2c21ad50ccae12ebb62f33f32ff8fef6f693a48cbbdba20029b
+  theses:
+  - id: banchenko-algorithm.first-appearance#t1
+    text_en: The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 2023-03-24.
+  - id: banchenko-algorithm.first-appearance#t2
+    text_en: The paper had 18 participants, and 7 reached lucid dreams per the 2023 market article.
+  - id: banchenko-algorithm.first-appearance#t3
+    text_en: The ASRP.media article about the algorithm is dated 2023-09-15.
+  - id: banchenko-algorithm.first-appearance#t4
+    text_en: The algorithm already contains a diet and breathing techniques.

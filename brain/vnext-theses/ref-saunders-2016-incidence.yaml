@@ -1,0 +1,31 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-saunders-2016-incidence
+statements:
+- statement: ref-saunders-2016-incidence.finding
+  revision: 9efd9be6d9e516550bfb2fe96e5ce82ccc5985d61f971556e68249af2e8f960c
+  theses:
+  - id: ref-saunders-2016-incidence.finding#t1
+    text_en: The abstract describes a quality-effects meta-analysis of lucid-dream studies.
+  - id: ref-saunders-2016-incidence.finding#t2
+    text_en: The abstract reports that the lucid-dream meta-analysis covered studies from 1966 to 2016.
+  - id: ref-saunders-2016-incidence.finding#t3
+    text_en: The abstract reports that 34 studies contributed to the estimate of having had at least one lucid dream in one's life.
+  - id: ref-saunders-2016-incidence.finding#t4
+    text_en: The abstract reports a mean estimate of 55 % for people who have had at least one lucid dream in their life.
+  - id: ref-saunders-2016-incidence.finding#t5
+    text_en: The abstract reports a 95 % CI 49-62 % for the estimate of having had at least one lucid dream in one's life.
+  - id: ref-saunders-2016-incidence.finding#t6
+    text_en: The abstract reports that 25 studies contributed to the estimate of having one or more lucid dreams a month.
+  - id: ref-saunders-2016-incidence.finding#t7
+    text_en: The abstract reports an estimate of 23 % for people who have one or more lucid dreams a month.
+  - id: ref-saunders-2016-incidence.finding#t8
+    text_en: The abstract reports a 95 % CI 20-25 % for the estimate of having one or more lucid dreams a month.
+  - id: ref-saunders-2016-incidence.finding#t9
+    text_en: The abstract describes both the lifetime and monthly lucid-dream data sets as heterogeneous.
+- statement: ref-saunders-2016-incidence.reading
+  revision: 77c10794851ffbc7c981385e0a43007b63907fe8b0a2efed705fc1130bdc012a
+  theses:
+  - id: ref-saunders-2016-incidence.reading#t1
+    text_en: Many of the samples surveyed in the meta-analysis consisted of students.
+  - id: ref-saunders-2016-incidence.reading#t2
+    text_en: 'RULE: Write the meta-analysis estimate as ''about half of those surveyed'', not ''half of people''.'

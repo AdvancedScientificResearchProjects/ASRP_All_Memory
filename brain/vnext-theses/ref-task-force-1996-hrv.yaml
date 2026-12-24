@@ -1,0 +1,23 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-task-force-1996-hrv
+statements:
+- statement: ref-task-force-1996-hrv.record
+  revision: 831d77f93a61b91d53335f3e331af7dfa2521a701627821432c0e06e40be2843
+  theses:
+  - id: ref-task-force-1996-hrv.record#t1
+    text_en: Crossref lists the heart-rate-variability measurement reference in Circulation 93(5):1043-1065.
+  - id: ref-task-force-1996-hrv.record#t2
+    text_en: Crossref gives March 1996 as the publication date of the heart-rate-variability measurement reference in Circulation 93(5):1043-1065.
+  - id: ref-task-force-1996-hrv.record#t3
+    text_en: Crossref listed 12 134 citing works for the heart-rate-variability measurement reference on 2026-11-20.
+  - id: ref-task-force-1996-hrv.record#t4
+    text_en: The Circulation paper is the standard reference for heart-rate-variability measurement.
+- statement: ref-task-force-1996-hrv.reading
+  revision: 79b32a8ab9145727365f6ca6a93be48efc601ac2a955500d59c670bce42eb4bf
+  theses:
+  - id: ref-task-force-1996-hrv.reading#t1
+    text_en: The Task Force paper sets out time and frequency domain methods for heart-rate-variability measurement.
+  - id: ref-task-force-1996-hrv.reading#t2
+    text_en: The Task Force methods standard for heart-rate-variability measurement covers short 5-minute recordings.
+  - id: ref-task-force-1996-hrv.reading#t3
+    text_en: The Task Force methods standard for heart-rate-variability measurement provides no support for any crystal or field effect.

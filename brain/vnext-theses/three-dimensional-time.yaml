@@ -1,0 +1,49 @@
+format: asrp.memory/vnext-theses-1
+entity: three-dimensional-time
+statements:
+- statement: three-dimensional-time.kletetschka-doi
+  revision: a50bc42059f38b32073a13b0829d8e34df1553f1da54bf22c31bae6916bf313c
+  theses:
+  - id: three-dimensional-time.kletetschka-doi#t1
+    text_en: 'Kletetschka, ''Three-Dimensional Time: A Mathematical Framework for Fundamental Physics'', Rep. Adv. Phys. Sci. (World Scientific) 2025, has DOI 10.1142/S2424942425500045.'
+  - id: three-dimensional-time.kletetschka-doi#t2
+    text_en: The DOI of Kletetschka's work is Crossref-verified.
+  - id: three-dimensional-time.kletetschka-doi#t3
+    text_en: Kletetschka's work is NOT an ASRP work.
+- statement: three-dimensional-time.definition
+  revision: b31c7822b6d621597ad80d2610462a4a98876fc891f81f5c9ccf02cfce411a6f
+  theses:
+  - id: three-dimensional-time.definition#t1
+    text_en: 3DT - Three-Dimensional Time is a T+/T0/T- formalism, the temporal backbone of the platform.
+  - id: three-dimensional-time.definition#t2
+    text_en: '3DT is an EXTERNAL publication: Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045.'
+  - id: three-dimensional-time.definition#t3
+    text_en: The 3DT publication is Crossref verified.
+  - id: three-dimensional-time.definition#t4
+    text_en: The 3DT publication is not ASRP work.
+- statement: three-dimensional-time.kletetschka-record-2026-11-20
+  revision: 337741f3778360dea27240ffe3dd1823251b084ba7e3505a948984cebd44635b
+  theses:
+  - id: three-dimensional-time.kletetschka-record-2026-11-20#t1
+    text_en: 'Crossref on 2026-11-20 lists G. Kletetschka, "Three-Dimensional Time: A Mathematical Framework for Fundamental Physics".'
+  - id: three-dimensional-time.kletetschka-record-2026-11-20#t2
+    text_en: Crossref on 2026-11-20 gives the publication as Reports in Advances of Physical Sciences vol. 9, article 2550004 (World Scientific), 2025.
+  - id: three-dimensional-time.kletetschka-record-2026-11-20#t3
+    text_en: Crossref on 2026-11-20 shows 14 citing works for the Kletetschka record.
+  - id: three-dimensional-time.kletetschka-record-2026-11-20#t4
+    text_en: 'The Crossref record of Kletetschka''s "Three-Dimensional Time: A Mathematical Framework for Fundamental Physics" on 2026-11-20 contains no retraction, correction or comment notice.'
+- statement: three-dimensional-time.kletetschka-reception
+  revision: a00874ff14c6c7bb8c7d4476422e63848e3944b57ff5271af16576cde877612c
+  theses:
+  - id: three-dimensional-time.kletetschka-reception#t1
+    text_en: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism).
+  - id: three-dimensional-time.kletetschka-reception#t2
+    text_en: The web search found no published rebuttal, replication or independent confirmation of the framework's particle-mass claims.
+  - id: three-dimensional-time.kletetschka-reception#t3
+    text_en: Popular coverage describes the work as outside mainstream physics.
+  - id: three-dimensional-time.kletetschka-reception#t4
+    text_en: The Kletetschka theory is a single-author proposal, untested.
+  - id: three-dimensional-time.kletetschka-reception#t5
+    text_en: The Kletetschka framework is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry).
+  - id: three-dimensional-time.kletetschka-reception#t6
+    text_en: The Pavlov-school "three-dimensional time" shares only the name with the Kletetschka framework.

@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: hyperbolic-field
+statements:
+- statement: hyperbolic-field.plasma-yeast-dependency
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  theses:
+  - id: hyperbolic-field.plasma-yeast-dependency#t1
+    text_en: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21.
+  - id: hyperbolic-field.plasma-yeast-dependency#t2
+    text_en: The plasma README says the yeast and plasma studies are siblings.
+  - id: hyperbolic-field.plasma-yeast-dependency#t3
+    text_en: The plasma README says no code or data is imported between the yeast and plasma studies.
+  - id: hyperbolic-field.plasma-yeast-dependency#t4
+    text_en: The yeast and plasma README descriptions can both hold because a dependency for the meaning of channels 19 and 21 does not require importing code or data.

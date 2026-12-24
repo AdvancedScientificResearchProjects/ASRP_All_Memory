@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: researchgate-lab
+statements:
+- statement: researchgate-lab.profiles
+  revision: 53748cc66feacd218cd2c382feef514e6a5d37fae89598b0f46f25013206cbbd
+  theses:
+  - id: researchgate-lab.profiles#t1
+    text_en: ResearchGate has a Lab profile.
+  - id: researchgate-lab.profiles#t2
+    text_en: ResearchGate has profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md).
+  - id: researchgate-lab.profiles#t3
+    text_en: The ResearchGate page returned 403 to automated checks.
+  - id: researchgate-lab.profiles#t4
+    text_en: The ResearchGate profiles are not verified.

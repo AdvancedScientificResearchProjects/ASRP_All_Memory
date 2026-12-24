@@ -1,0 +1,44 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-konkoly-2021-dream-dialogue
+statements:
+- statement: ref-konkoly-2021-dream-dialogue.record
+  revision: 5833aff9a654a4f5e05310417bfbd9704e6eacc7398dbc445de39b6c88309be3
+  theses:
+  - id: ref-konkoly-2021-dream-dialogue.record#t1
+    text_en: Crossref and PubMed (PMID 33607035) list the article in Current Biology 31(7):1417-1427.e6.
+  - id: ref-konkoly-2021-dream-dialogue.record#t2
+    text_en: Crossref and PubMed (PMID 33607035) give April 2021 as the article's publication date.
+  - id: ref-konkoly-2021-dream-dialogue.record#t3
+    text_en: The article in Current Biology 31(7):1417-1427.e6 has 20 authors.
+  - id: ref-konkoly-2021-dream-dialogue.record#t4
+    text_en: The authors of the article in Current Biology 31(7):1417-1427.e6 are from four laboratories.
+  - id: ref-konkoly-2021-dream-dialogue.record#t5
+    text_en: The laboratories represented by the authors of the article in Current Biology 31(7):1417-1427.e6 are in the USA, Germany, France and Netherlands.
+  - id: ref-konkoly-2021-dream-dialogue.record#t6
+    text_en: PubMed lists two published comments for the article with PMID 33607035.
+- statement: ref-konkoly-2021-dream-dialogue.finding
+  revision: ad5c3e68bca493a49c7429f1a207b0e269c80604d699be20322bce3369006212
+  theses:
+  - id: ref-konkoly-2021-dream-dialogue.finding#t1
+    text_en: The abstract reports two-way communication during polysomnographically verified REM sleep.
+  - id: ref-konkoly-2021-dream-dialogue.finding#t2
+    text_en: The abstract reports that the study of two-way communication during polysomnographically verified REM sleep involved 36 individuals across the laboratories.
+  - id: ref-konkoly-2021-dream-dialogue.finding#t3
+    text_en: The abstract reports that lucid dreamers perceived questions during polysomnographically verified REM sleep.
+  - id: ref-konkoly-2021-dream-dialogue.finding#t4
+    text_en: The abstract reports that lucid dreamers answered questions with electrophysiological signals during polysomnographically verified REM sleep.
+  - id: ref-konkoly-2021-dream-dialogue.finding#t5
+    text_en: The full text of the study of two-way communication during polysomnographically verified REM sleep contains per-trial success rates.
+  - id: ref-konkoly-2021-dream-dialogue.finding#t6
+    text_en: The full text of the study of two-way communication during polysomnographically verified REM sleep was not opened in this check.
+- statement: ref-konkoly-2021-dream-dialogue.asrp-use
+  revision: 78ecfb96f9d9b627ae49fb5a3e6587751645c026e05d303acd53263a84c1392c
+  theses:
+  - id: ref-konkoly-2021-dream-dialogue.asrp-use#t1
+    text_en: According to the dreams dossier (dreams-A-science.md:101), the Konkoly et al. study on real-time dream dialogue is listed in the course reading list.
+  - id: ref-konkoly-2021-dream-dialogue.asrp-use#t2
+    text_en: The Konkoly et al. study on real-time dream dialogue is assessed as the best outside source for "dream content can be checked from outside in real time".
+  - id: ref-konkoly-2021-dream-dialogue.asrp-use#t3
+    text_en: The Konkoly et al. study on real-time dream dialogue concerns a sleeper and an experimenter.
+  - id: ref-konkoly-2021-dream-dialogue.asrp-use#t4
+    text_en: The Konkoly et al. study on real-time dream dialogue gives no support to two sleepers sharing a dream.

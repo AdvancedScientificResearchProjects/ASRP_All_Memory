@@ -1,0 +1,40 @@
+format: asrp.memory/vnext-theses-1
+entity: arecibo-response-claim
+statements:
+- statement: arecibo-response-claim.chilbolton-2001
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  theses:
+  - id: arecibo-response-claim.chilbolton-2001#t1
+    text_en: The series describes an August 2001 crop formation near the Chilbolton radio telescope.
+  - id: arecibo-response-claim.chilbolton-2001#t2
+    text_en: The series describes the August 2001 crop formation near the Chilbolton radio telescope as having 73 rows.
+  - id: arecibo-response-claim.chilbolton-2001#t3
+    text_en: The series describes each row of the August 2001 crop formation near the Chilbolton radio telescope as containing 23 points.
+  - id: arecibo-response-claim.chilbolton-2001#t4
+    text_en: The series compares the layout of the August 2001 crop formation near the Chilbolton radio telescope to the layout of the 1974 Arecibo message.
+  - id: arecibo-response-claim.chilbolton-2001#t5
+    text_en: The series presents the August 2001 crop formation near the Chilbolton radio telescope as a deliberate reply from another civilization.
+- statement: arecibo-response-claim.reply-content-reading
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  theses:
+  - id: arecibo-response-claim.reply-content-reading#t1
+    text_en: The author reads the reply as adding silicon to the list of life elements.
+  - id: arecibo-response-claim.reply-content-reading#t2
+    text_en: The author reads the reply as giving a creature height of 140 cm.
+  - id: arecibo-response-claim.reply-content-reading#t3
+    text_en: The author reads the reply as indicating a larger population.
+  - id: arecibo-response-claim.reply-content-reading#t4
+    text_en: The author reads the reply as indicating three inhabited planets.
+  - id: arecibo-response-claim.reply-content-reading#t5
+    text_en: The author reads the reply as indicating that the system containing the three inhabited planets has the same number of objects as our system.
+- statement: arecibo-response-claim.crabwood-2002
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  theses:
+  - id: arecibo-response-claim.crabwood-2002#t1
+    text_en: The author describes a second formation in 2002.
+  - id: arecibo-response-claim.crabwood-2002#t2
+    text_en: The author describes a disc with a spiral bit sequence in the second formation in 2002.
+  - id: arecibo-response-claim.crabwood-2002#t3
+    text_en: The author describes a creature portrait in the second formation in 2002.
+  - id: arecibo-response-claim.crabwood-2002#t4
+    text_en: According to the author, decoding the spiral bit sequence of the second formation in 2002 as binary ASCII yields a warning about false gifts and deception.

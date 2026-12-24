@@ -1,0 +1,107 @@
+format: asrp.memory/vnext-theses-1
+entity: sixth-channel-tarot-spread-article-2020
+statements:
+- statement: sixth-channel-tarot-spread-article-2020.what-it-is
+  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.what-it-is#t1
+    text_en: The sixth-channel tarot spread article is a lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN and RU, 293 lines.
+  - id: sixth-channel-tarot-spread-article-2020.what-it-is#t2
+    text_en: The lesson is signed "Lord Banchenko Denis".
+  - id: sixth-channel-tarot-spread-article-2020.what-it-is#t3
+    text_en: The sixth-channel tarot spread article is the only text on the hub that gives a complete tarot spread with its rule of reading.
+- statement: sixth-channel-tarot-spread-article-2020.thesis
+  revision: 2c9889cbfa34470a7857a6ed00e8fd5504b0aa805d2f742aadc712152bd1479c
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.thesis#t1
+    text_en: The article says emotional attachment or attraction "is nothing but the action of gravitational forces between subtle bodies of individuals having mass".
+  - id: sixth-channel-tarot-spread-article-2020.thesis#t2
+    text_en: The article says the strength of such a state decreases "proportionally to the square of the distance".
+  - id: sixth-channel-tarot-spread-article-2020.thesis#t3
+    text_en: The article says the force of interaction "can be calculated precisely using the same formulas as the force of gravitational interaction between planets".
+  - id: sixth-channel-tarot-spread-article-2020.thesis#t4
+    text_en: The gravitational-force account of attraction in the article is the author's doctrine, stated without measurement.
+- statement: sixth-channel-tarot-spread-article-2020.spread-purpose
+  revision: 7425b11739de6f45ff6a62129022c2735b3c35882f6ea3bdacc91a5b4717f93b
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.spread-purpose#t1
+    text_en: The spread of the 6th Major Arcanum is "intended for the exploration of newly started or beginning relationships between people or social structures, when there is only mutual attraction, affection, or sympathy".
+  - id: sixth-channel-tarot-spread-article-2020.spread-purpose#t2
+    text_en: The spread applies when there is no binding connection yet.
+  - id: sixth-channel-tarot-spread-article-2020.spread-purpose#t3
+    text_en: Established deals and bonds are read with the spread of the 15th Major Arcanum.
+- statement: sixth-channel-tarot-spread-article-2020.spread-rule
+  revision: a94dd6c646a01b700a697a961d47b1da5270a270ed027b7239ca326664c1ffce
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.spread-rule#t1
+    text_en: The article's reading rule takes the layout scheme from the picture of card VI of the Rider-Waite deck.
+  - id: sixth-channel-tarot-spread-article-2020.spread-rule#t2
+    text_en: The article's reading rule says cards on the left describe the woman or the querent, cards on the right the man or the person asked about.
+  - id: sixth-channel-tarot-spread-article-2020.spread-rule#t3
+    text_en: The article's reading rule says that for other pairs the sides are assigned in advance, "the side with less gravitational force" on the left.
+  - id: sixth-channel-tarot-spread-article-2020.spread-rule#t4
+    text_en: The article says each side "retains the ability by an effort of will" to break away.
+- statement: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel
+  revision: 846ec7c418f61744dade2202ebc9427d1c86db67021a95cab116da51e627128f
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel#t1
+    text_en: The article places the 6th channel "in the future relative to the physical world" on the Tree of Sephiroth.
+  - id: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel#t2
+    text_en: The article says that this placement of the 6th channel is why it is called attraction, "not yet a complete interaction".
+  - id: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel#t3
+    text_en: The article says full interaction "operates in the 15th system channel" and is described by the 15th Major Arcanum.
+  - id: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel#t4
+    text_en: The article lists contact through correspondence or "a seen dream" among the ways attraction starts.
+- statement: sixth-channel-tarot-spread-article-2020.tree-time-columns
+  revision: a638593f1abeebabdfbcfbab047aa61b1d5bcffd6ab11e693fa4dfb2376dde2f
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.tree-time-columns#t1
+    text_en: The article divides the Tree of Sephiroth into three columns by time.
+  - id: sixth-channel-tarot-spread-article-2020.tree-time-columns#t2
+    text_en: The article places Hod, Geburah, Binah as the past; Netzach, Chesed, Chokmah as the future; Malkuth, Yesod, Tiferet, Keter as the present.
+  - id: sixth-channel-tarot-spread-article-2020.tree-time-columns#t3
+    text_en: The article states Malkuth is the physical world and Yesod the etheric plane.
+  - id: sixth-channel-tarot-spread-article-2020.tree-time-columns#t4
+    text_en: The article states Netzach is "the functioning of the subconscious and consciousness in the dream state and collective unconscious".
+  - id: sixth-channel-tarot-spread-article-2020.tree-time-columns#t5
+    text_en: The English text says "to the right" for both side columns (a translation slip).
+- statement: sixth-channel-tarot-spread-article-2020.chakras-as-ports
+  revision: b7b42873c2423e108e9a50a8ca939517078be393bf9dd930ddb2a68645973eb3
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.chakras-as-ports#t1
+    text_en: The article says "chakras are similar to computer ports, from power ports to various data and video output ports".
+  - id: sixth-channel-tarot-spread-article-2020.chakras-as-ports#t2
+    text_en: The article says what seers describe is the projection of chakras on the astral body.
+  - id: sixth-channel-tarot-spread-article-2020.chakras-as-ports#t3
+    text_en: The article says what one sees depends on the position of the assembly point.
+- statement: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
+  revision: a38609eed7796c75b9834174844483d32894c05cdf5264e730190ef022f38133
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim#t1
+    text_en: The article claims the periodic law was "deliberately and universally falsified by academic science" after 1907.
+  - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim#t2
+    text_en: The article claims the falsification removed an element lighter than hydrogen ("Newtonium", ether) from Mendeleev's 1906 table.
+  - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim#t3
+    text_en: The article cites V.A. Atsyukovsky for ether theory.
+  - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim#t4
+    text_en: Mendeleev did propose such elements in 1902-1906.
+  - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim#t5
+    text_en: The falsification story is a conspiracy claim.
+- statement: sixth-channel-tarot-spread-article-2020.magic-over-science
+  revision: 169c132c845d47e8fe8bee20401cb96f00309678fc587dc39f42c28cd6ec121f
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.magic-over-science#t1
+    text_en: The article states that science "is essentially just a special case of magic".
+  - id: sixth-channel-tarot-spread-article-2020.magic-over-science#t2
+    text_en: The article states that the Gaia hypothesis is for magic "an axiom and an immutable fact".
+- statement: sixth-channel-tarot-spread-article-2020.service-price-line
+  revision: 59fce03b73ca32f3261a33eb47fe726e5814e864e581035dff5b52964ca99171
+  theses:
+  - id: sixth-channel-tarot-spread-article-2020.service-price-line#t1
+    text_en: The article ends with a line on a tarologist's working time for the spread (one to two hours).
+  - id: sixth-channel-tarot-spread-article-2020.service-price-line#t2
+    text_en: The article gives an estimated cost of the spread in gold units, with payment possible in any freely convertible currency.
+  - id: sixth-channel-tarot-spread-article-2020.service-price-line#t3
+    text_en: The article indicates the spread was priced as work in 2020.
+  - id: sixth-channel-tarot-spread-article-2020.service-price-line#t4
+    text_en: The amount is not recorded here.

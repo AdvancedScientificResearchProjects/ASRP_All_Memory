@@ -1,0 +1,54 @@
+format: asrp.memory/vnext-theses-1
+entity: bob-lazar
+statements:
+- statement: bob-lazar.series-account
+  revision: 66c3ab349681551a83c94cc159ef7621331c2c0cbdce42093b8e42f9c14cec96
+  theses:
+  - id: bob-lazar.series-account#t1
+    text_en: The series reports Lazar's claims of work at site S-4 near Area 51.
+  - id: bob-lazar.series-account#t2
+    text_en: The series reports Lazar's claim of nine disc craft in a hangar.
+  - id: bob-lazar.series-account#t3
+    text_en: The series reports Lazar's claim of a reactor powered by element 115.
+  - id: bob-lazar.series-account#t4
+    text_en: The series reports Lazar's claims of gravity-lens effects.
+  - id: bob-lazar.series-account#t5
+    text_en: The series reports Lazar's claim of documents on Zeta Reticuli contacts.
+- statement: bob-lazar.author-confirmation-argument
+  revision: 692d7ac1f438a19b9eea31f32fa9b2bf0eefcf53087ff1b4509f4c3cbb71ef62
+  theses:
+  - id: bob-lazar.author-confirmation-argument#t1
+    text_en: The author argues that two Lazar claims were later confirmed.
+  - id: bob-lazar.author-confirmation-argument#t2
+    text_en: The author argues that Area 51's existence, one of the Lazar claims, was later confirmed.
+  - id: bob-lazar.author-confirmation-argument#t3
+    text_en: The author argues that Lazar's claim about element 115 was later confirmed, element 115 having been synthesised at Dubna in 2003 and named Moscovium in 2015.
+- statement: bob-lazar.1989-interview
+  revision: 4b28aa155e9dd9337da3c17a19b6dcc1de6976c4515b81fecbb59aad024b1920
+  theses:
+  - id: bob-lazar.1989-interview#t1
+    text_en: The series dates Lazar's public appearance to an interview with journalist George Knapp on KLAS-TV.
+  - id: bob-lazar.1989-interview#t2
+    text_en: The series dates the interview to November 1989.
+  - id: bob-lazar.1989-interview#t3
+    text_en: The series also gives May 1989 as a date for the interview.
+- statement: bob-lazar.author-turning-point
+  revision: 9ba5f19c9c0edf819b9a2031ba41da926029aab0f1389fc1a56f198e7afb5dd7
+  theses:
+  - id: bob-lazar.author-turning-point#t1
+    text_en: The author says Lazar changed the view that Area 51 had nothing to do with extraterrestrial civilizations.
+  - id: bob-lazar.author-turning-point#t2
+    text_en: The author says Lazar changed the view that Area 51 had nothing to do with ancient advanced civilizations.
+- statement: bob-lazar.stable-115-claim
+  revision: 52e24b77c4bf31576368ba4cf8735fabaeeac1a71069558a4546c08bd60fa581
+  theses:
+  - id: bob-lazar.stable-115-claim#t1
+    text_en: Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists.
+  - id: bob-lazar.stable-115-claim#t2
+    text_en: Lazar has said the stable isotope was used as fuel ("115 is strictly an extraterrestrial material").
+  - id: bob-lazar.stable-115-claim#t3
+    text_en: The claim rests on his testimony alone.
+  - id: bob-lazar.stable-115-claim#t4
+    text_en: Every measured isotope of element 115 decays in under about one second.
+  - id: bob-lazar.stable-115-claim#t5
+    text_en: No stable isotope of element 115 has been observed.

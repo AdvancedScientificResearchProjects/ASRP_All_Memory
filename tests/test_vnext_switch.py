@@ -109,11 +109,127 @@ class Mapping(Base):
             self.assertTrue(e["link"].endswith(f"/blob/{SHA}/brain/vnext-support/e.yaml#L{n}"))
         self.assertNotEqual(lines[0], lines[1])
 
-    def test_thesis_rows_deferred(self):
-        put(self.root, "e", [stmt()], [row(), row(thesis="e.one#t1")])
+
+def put_theses(root, entity, statement, revision, texts):
+    d = root / "brain/vnext-theses"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{entity}.yaml").write_text(yaml.safe_dump({
+        "format": "asrp.memory/vnext-theses-1", "entity": entity,
+        "statements": [{"statement": statement, "revision": revision,
+                        "theses": [{"id": f"{statement}#t{n}", "text_en": t} for n, t in texts]}]}, sort_keys=False),
+        encoding="utf-8")
+
+
+class Theses(Base):
+    def _two(self):
+        put(self.root, "e", [stmt(also=(SB,))],
+            [row(slot="also", pos=0, sid=SB, thesis="e.one#t1"), row(slot="also", pos=0, sid=SB, thesis="e.one#t2", support="partial"),
+             row("e.one", "source", 0, thesis="e.one#t2")])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "First."), (2, "Second.")])
+
+    def test_several_thesis_rows_on_one_edge_are_unique_and_valid(self):
+        self._two()
         c = self.conv()
-        self.assertEqual((len(c["events"]), len(c["deferred"])), (1, 1))
+        self.assertEqual((c["failures"], c["thesis_rows"], len(c["events"])), ([], 3, 3))
+        self.assertEqual(len({e["id"] for e in c["events"]}), 3)
+        by = {(e["slot"], e["thesis"]): e for e in c["events"]}
+        self.assertEqual(by["also", "e.one#t1"]["thesis_sha"], digest("First."))
+        self.assertEqual(by["also", "e.one#t2"]["thesis_sha"], digest("Second."))
+        self.assertEqual(ve.validate(list(enumerate(c["events"], 1)), TODAY), [])
+        self.assertEqual(c["rows"], len(c["events"]))
+        state, orphans = ve.replay(c["events"], ve.load_index(self.root, ), ve.load_aliases(self.root))
+        self.assertEqual(orphans, [])
+        self.assertEqual(len(state), 3)
+
+    def test_round_trip_with_theses_and_format(self):
+        self._two()
+        c = self.conv()
         self.assertEqual(sw.round_trip_errors(self.root, c), [])
+        back = sw.to_sidecars(c["events"])
+        self.assertEqual([r["thesis"] for r in back["e"]], ["e.one#t1", "e.one#t2", "e.one#t2"])
+        self.assertIn("vnext-support-2", sw.dump_sidecar("e", back["e"]))
+        self.assertIn("vnext-support-1", sw.dump_sidecar("e", [row()]))
+
+    def test_thesis_id_missing_or_split_for_other_claim_is_a_failure(self):
+        put(self.root, "e", [stmt(also=(SA,))], [row(thesis="e.one#t1"), row("e.one", "also", 0, sid=SA, thesis="e.one#t9")])
+        c = self.conv()
+        self.assertEqual({f[-1] for f in c["failures"]}, {"thesis id not found in brain/vnext-theses"})
+        put(self.root, "e", [stmt(also=(SA,))], [row(thesis="e.one#t1")])
+        put_theses(self.root, "e", "e.one", "r-other", [(1, "A."), (2, "B.")])  # no copy statement at r-other
+        c = self.conv()
+        self.assertEqual([f[-1] for f in c["failures"]], ["split made for a different claim text"])
+        self.assertEqual(c["events"], [])
+
+    def test_split_at_older_revision_with_same_claim_is_accepted(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "split")
+        put(self.root, "e", [stmt(rev="r2")], [row(rev="r2", thesis="e.one#t1")])  # same claim, other revision
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "copy r2")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual((c["thesis_rows"], c["thesis_by_claim_sha"]), (1, 1))
+        self.assertEqual(c["events"][0]["thesis_sha"], digest("One."))
+        self.assertEqual(ve.validate(list(enumerate(c["events"], 1)), TODAY), [])
+
+    def test_split_at_older_revision_with_changed_claim_fails(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "split")
+        put(self.root, "e", [stmt(claim="Changed claim.", rev="r2")], [row(rev="r2", thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "copy r2")
+        c = self.conv()
+        self.assertEqual([f[-1] for f in c["failures"]], ["split made for a different claim text"])
+
+    def test_thesis_text_changed_under_same_id_fails(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "Old one."), (2, "Old two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "t1")
+        put_theses(self.root, "e", "e.one", "r2", [(1, "New one."), (2, "New two.")])  # forbidden reuse of the ids
+        put(self.root, "e", [stmt(rev="r2")], [row(rev="r1", thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "t2")
+        c = self.conv()
+        self.assertEqual([f[-1] for f in c["failures"]], ["thesis text changed under the same id"])
+        self.assertEqual(c["events"], [])
+
+    def test_thesis_found_in_history_when_current_file_dropped_it(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "Old one."), (2, "Old two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "t1")
+        put_theses(self.root, "e", "e.one", "r1", [(2, "Old two."), (3, "Three.")])  # t1 removed later
+        put(self.root, "e", [stmt(rev="r1")], [row(rev="r1", thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "t2")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual(c["events"][0]["thesis_sha"], digest("Old one."))
+        self.assertEqual(c["thesis_by_claim_sha"], 0)
+
+    def test_edited_thesis_text_orphans_the_event(self):
+        self._two()
+        c = self.conv()
+        put_theses(self.root, "e", "e.one", "r1", [(1, "First."), (2, "Second, edited.")])
+        state, orphans = ve.replay(c["events"], ve.load_index(self.root), ve.load_aliases(self.root))
+        self.assertEqual({w for _, w in orphans}, {"thesis text changed"})
+        self.assertEqual(len(orphans), 2)
+
+    def test_events_equal_rows_gate_counts_thesis_rows(self):
+        self._two()
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        out = self.root / "out.jsonl"
+        a = ["--root", str(self.root), "--write", str(out), "--recorded", REC, "--link-sha", sha]
+        self.assertEqual(sw.main(a), 0)
+        self.assertEqual(len(out.read_text().splitlines()), 3)
 
 
 class History(Base):
@@ -165,6 +281,81 @@ class History(Base):
         put(self.root, "e", [stmt(rev="r1", also=(SB,))], [row(slot="also", pos=0, sid=SA)])
         c = self.conv()
         self.assertEqual((len(c["events"]), len(c["failures"])), (0, 1))
+
+
+class FactsHistory(Base):
+    def test_revision_only_in_facts_history(self):
+        from test_migrate_vnext import m as mv, sample
+        doc = sample()
+        graph = mv.forward(doc)
+        st = graph["statements"][0]
+        sid = st["evidence"]["source"]["source_id"]
+        (self.root / "brain/facts").mkdir(parents=True)
+        (self.root / "brain/facts/catalog.yaml").write_bytes(mv.dump(doc))
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "f1")
+        doc["facts"][0]["claim"] = "changed"
+        (self.root / "brain/facts/catalog.yaml").write_bytes(mv.dump(doc))
+        put(self.root, "catalog", [stmt(st["id"], "changed", "r-new", sid)],
+            [row(st["id"], rev=st["revision"], sid=sid)])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "f2")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual(c["where"]["facts history"], 1)
+        self.assertEqual(c["events"][0]["claim_sha"], digest("α\nβ"))
+        self.assertNotEqual(c["events"][0]["claim_sha"], digest("changed"))
+
+
+class Gates(Base):
+    def _repo(self):
+        put(self.root, "e", [stmt()], [row()])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        return sha
+
+    def test_write_needs_explicit_recorded_and_sha(self):
+        sha = self._repo()
+        out = self.root / "out.jsonl"
+        self.assertEqual(sw.main(["--root", str(self.root), "--write", str(out)]), 2)
+        self.assertEqual(sw.main(["--root", str(self.root), "--write", str(out), "--recorded", REC]), 2)
+        self.assertFalse(out.exists())
+        self.assertEqual(sw.main(["--root", str(self.root), "--write", str(out), "--recorded", REC, "--link-sha", sha]), 0)
+        self.assertEqual(len(out.read_text().splitlines()), 1)
+
+    def test_write_refused_with_failures(self):
+        put(self.root, "e", [stmt()], [row(), row(thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        out = self.root / "out.jsonl"
+        a = ["--root", str(self.root), "--write", str(out), "--recorded", REC, "--link-sha", sha]
+        self.assertEqual(sw.main(a), 1)
+        self.assertFalse(out.exists())
+
+    def test_sha_must_match_tree_and_be_on_main(self):
+        sha = self._repo()
+        self.assertEqual(sw.verify_sha(self.root, sha), [])
+        (self.root / "brain/vnext-support/e.yaml").write_text("dirty\n")
+        self.assertTrue(any("differs from" in e for e in sw.verify_sha(self.root, sha)))
+        git(self.root, "checkout", "-q", "--", ".")
+        (self.root / "brain/vnext/e.yaml").write_text("dirty: 1\n")
+        self.assertTrue(any("brain/vnext/e.yaml differs" in e for e in sw.verify_sha(self.root, sha)))
+        git(self.root, "checkout", "-q", "--", ".")
+        (self.root / "brain/vnext-theses").mkdir()
+        (self.root / "brain/vnext-theses/e.yaml").write_text("x: 1\n")
+        self.assertTrue(any("vnext-theses" in e and "file set" in e for e in sw.verify_sha(self.root, sha)))
+        (self.root / "brain/vnext-theses/e.yaml").unlink()
+        (self.root / "brain/vnext-theses/readme.txt").write_text("x")  # non-yaml: ignored in the tree and at the SHA
+        self.assertEqual(sw.verify_sha(self.root, sha), [])
+        (self.root / "brain/vnext-theses/readme.txt").unlink()
+        (self.root / "brain/vnext-theses").rmdir()
+        git(self.root, "update-ref", "-d", "refs/remotes/origin/main")
+        self.assertTrue(any("not an ancestor" in e or "unknown" in e or "ancestor" in e for e in sw.verify_sha(self.root, sha)))
+        self.assertTrue(sw.verify_sha(self.root, "0" * 40))
 
 
 class RoundTrip(Base):

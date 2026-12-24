@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: hyperbolic-field
 rows:
 - statement: hyperbolic-field.no-independent-replication
@@ -18,13 +18,45 @@ rows:
   position: 0
   revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
   source_id: s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: hyperbolic-field.plasma-yeast-dependency#t1
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: source
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L235
+  thesis: hyperbolic-field.plasma-yeast-dependency#t2
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: source
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: hyperbolic-field.plasma-yeast-dependency#t3
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: source
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: hyperbolic-field.plasma-yeast-dependency#t4
 - statement: hyperbolic-field.plasma-yeast-dependency
   slot: also
   position: 0
@@ -35,8 +67,41 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L363
+  thesis: hyperbolic-field.plasma-yeast-dependency#t1
+  note: 'pointer off: line 361'
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: also
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: hyperbolic-field.plasma-yeast-dependency#t2
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: also
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: hyperbolic-field.plasma-yeast-dependency#t3
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: also
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: hyperbolic-field.plasma-yeast-dependency#t4
 - statement: hyperbolic-field.zafar-doi-not-asrp
   slot: source
   position: 0

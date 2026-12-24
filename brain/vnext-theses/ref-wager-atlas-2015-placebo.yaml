@@ -1,0 +1,25 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-wager-atlas-2015-placebo
+statements:
+- statement: ref-wager-atlas-2015-placebo.record
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  theses:
+  - id: ref-wager-atlas-2015-placebo.record#t1
+    text_en: Crossref records the review in Nature Reviews Neuroscience 16(7):403-418.
+  - id: ref-wager-atlas-2015-placebo.record#t2
+    text_en: Crossref dates the Nature Reviews Neuroscience review at 16(7):403-418 to 19 June 2015.
+  - id: ref-wager-atlas-2015-placebo.record#t3
+    text_en: Crossref records 821 citing works on 2026-11-20 for the Nature Reviews Neuroscience review at 16(7):403-418.
+  - id: ref-wager-atlas-2015-placebo.record#t4
+    text_en: The Nature Reviews Neuroscience work at 16(7):403-418 is a narrative review.
+  - id: ref-wager-atlas-2015-placebo.record#t5
+    text_en: The Nature Reviews Neuroscience review at 16(7):403-418 is outside ASRP.
+- statement: ref-wager-atlas-2015-placebo.reading
+  revision: 2bf82bde23e3131288d358a9e288f6a9654702564c31ed3582db11a5d76d36a7
+  theses:
+  - id: ref-wager-atlas-2015-placebo.reading#t1
+    text_en: The review shows that expectancy alters autonomic and brain measures.
+  - id: ref-wager-atlas-2015-placebo.reading#t2
+    text_en: 'RULE: Studies using autonomic or brain measures as outcomes must measure expectation because expectancy alters those measures.'
+  - id: ref-wager-atlas-2015-placebo.reading#t3
+    text_en: 'RULE: Studies using autonomic or brain measures as outcomes must control expectation because expectancy alters those measures.'

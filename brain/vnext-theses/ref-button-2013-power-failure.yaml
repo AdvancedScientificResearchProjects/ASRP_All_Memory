@@ -1,0 +1,21 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-button-2013-power-failure
+statements:
+- statement: ref-button-2013-power-failure.record
+  revision: e52b81a0c51a52c2a229f26397ed0c35dc301003c58d8dee89d7f78b08c8c580
+  theses:
+  - id: ref-button-2013-power-failure.record#t1
+    text_en: Crossref lists the paper in Nature Reviews Neuroscience 14(5):365-376.
+  - id: ref-button-2013-power-failure.record#t2
+    text_en: Crossref dates the paper in Nature Reviews Neuroscience 14(5):365-376 to 10 April 2013.
+  - id: ref-button-2013-power-failure.record#t3
+    text_en: Crossref lists 6 611 citing works on 2026-11-20 for the paper in Nature Reviews Neuroscience 14(5):365-376.
+- statement: ref-button-2013-power-failure.reading
+  revision: 239eea2c4b5fdf48543ba7777442a2d49a824637ec5dcaa6ad80d2fc5296c606
+  theses:
+  - id: ref-button-2013-power-failure.reading#t1
+    text_en: The review shows that low statistical power in small neuroscience studies inflates effect estimates.
+  - id: ref-button-2013-power-failure.reading#t2
+    text_en: The review shows that low statistical power in small neuroscience studies lowers the chance that a significant result reflects a true effect.
+  - id: ref-button-2013-power-failure.reading#t3
+    text_en: The review's findings on low statistical power apply to any small pilot, including ASRP's own pilot.
