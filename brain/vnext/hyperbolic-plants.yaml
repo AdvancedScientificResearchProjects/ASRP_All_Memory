@@ -77,7 +77,7 @@ statements:
       2026-04-10 (DataCite), which does not certify a pre-registration of the plants study. Matches the astra edit, no wording
       change.'
 - id: hyperbolic-plants.pilot-data-lives-in-agricultural
-  revision: 6c3d80baac856a3dc69bac60790ea697f4561b7b3064aaa4936919a827aca045
+  revision: f066859261dff8c7af88473d2029bda38210b595cb1d1d0c24721a9e8837bda5
   order:
   - id
   - claim
@@ -100,14 +100,16 @@ statements:
       mean one study is recorded as open elsewhere in the memory.
     status: stated
     external: caveat
-    say_en: The only plant data so far belong to the agricultural study's pilot.
-    say_ru: Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.
+    say_en: On 20 November 2026 all plant material found in memory was in the agricultural study repository. Whether that
+      study and the "Plants Study" are the same remains open.
+    say_ru: На 20.11.2026 все найденные в памяти материалы о растениях лежали в репозитории аграрного исследования. Одно ли
+      это исследование с «Plants Study», не установлено.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-plants.pilot-data-lives-in-agricultural@2026-11-20
     derived_from:
     - hyperbolic-agricultural.c21-pilot
     independent_sources: 1
@@ -179,4 +181,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: f5c1e4222fb6271d7ca2036202d288b00c6e74c27cd41704409cbcd4542f5934
+checksum: 8d31dc94bdcd2b6fa94a3ed87ebace0387789615bfc8bb27777d7e7216663fa3

@@ -12,7 +12,7 @@ sources:
   s-ea21abb36b18b8d92342f5266fd4eca86bd6d4ba1b6a163e73f9238e2f6672a2: https://www.instagram.com/asrp.media/
 statements:
 - id: instagram-asrp-media.crosspost
-  revision: f24cd7a6743e3fa2c5d04f981bdd12e2b3e830de197fb82cca7c2cc0975d98a1
+  revision: 33b1d2a2a8d26e1c85b956bde4335b39b1a71f14b2e837dc64052634dcd778b9
   order:
   - id
   - claim
@@ -28,23 +28,24 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: Instagram @asrp.media is active (login-gated preview); cross-post.
+    claim: The channel inventory lists Instagram @asrp.media as active (login-gated preview), for cross-posting; the inventory
+      gives no post dates.
     status: stated
-    external: ok
-    say_en: ASRP cross-posts on Instagram.
-    say_ru: ASRP кросс-постит в Instagram.
+    external: caveat
+    say_en: ASRP has an Instagram account meant for cross-posting; whether it is active is not established.
+    say_ru: У ASRP есть аккаунт в Instagram для кросс-постинга; активен ли он, не установлено.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: instagram-asrp-media.crosspost@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-c4d90740651278046b52f5ec79e5c7ea62ff07b15a7112de58a65e314ca59f02
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -107,4 +108,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 7716b6d430b88dec3a6d1bfd4e1a8aa9504f2ce453ce2e0723a155d1a5fb49bb
+checksum: f041782cb10924247afc97d9f24b4f292f3416dd71ae6a8b411bc35595d81e3c

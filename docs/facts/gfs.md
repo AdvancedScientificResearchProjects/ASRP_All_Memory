@@ -83,10 +83,11 @@ Original claim refuted. Correction — MONEY_FLOW uses the name “Global Foreca
 
 The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the recent past and 16 to the supposed near future; the three groups sum to 136, and the paper does not classify the other 22. The dream-activity observations it describes run over three years from late 2017.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
-- **Say (EN):** The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
-- **Говорить (RU):** В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
+- **Say (EN):** The 2024 paper assigns 16 of 158 dreams to the supposed near future. Its three categories account for 136 dreams, leaving 22 unclassified.
+- **Говорить (RU):** По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему. Три категории охватывают 136 снов, ещё 22 не классифицированы.
+- **Replaces:** `gfs.paper-2024-dream-count-breakdown@2024-07-04`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.paper-2024-self-critique"></a>
@@ -109,8 +110,9 @@ The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-
 
 The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
-- **Say (EN):** Each later ASRP paper in the forecasting line cites the earlier ones.
-- **Говорить (RU):** Каждая следующая статья линии прогнозирования цитирует предыдущие.
+- **Say (EN):** The 2024 forecasting paper cites three earlier ASRP works (lucid-dream induction, dream synchronisation, Banchenko-Market); the 2025 white paper cites the 2023 Banchenko-Market paper.
+- **Говорить (RU):** Статья 2024 года о прогнозировании ссылается на три ранние работы ASRP (индукция осознанных снов, синхронизация снов, Banchenko-Market), а whitepaper 2025 года — на статью Banchenko-Market 2023 года.
+- **Replaces:** `gfs.publication-chain-cites@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

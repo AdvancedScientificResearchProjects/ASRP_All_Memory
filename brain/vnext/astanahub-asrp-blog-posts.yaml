@@ -79,7 +79,7 @@ statements:
       publisher: astanahub.com
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: astanahub-asrp-blog-posts.what
-  revision: e0bb868890bd6d633dc271509695c439f640d19064c41109b6d833a13ddb93d1
+  revision: b6a97960c729282e06e3b072b58242449dfe59aac304b2e510e214754eb778e9
   order:
   - id
   - claim
@@ -104,14 +104,16 @@ statements:
       and full text NOT FOUND.'
     status: open
     external: caveat
-    say_en: ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked.
-    say_ru: ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены.
+    say_en: On 21 November 2026 search returned two ASRP-related Astana Hub posts. Both pages returned 403, leaving authors,
+      dates and texts unchecked.
+    say_ru: 21.11.2026 поиск показал два поста Astana Hub, связанных с ASRP. Обе страницы вернули 403, авторы, даты и тексты
+      не проверены.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: astanahub-asrp-blog-posts.what@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -135,4 +137,4 @@ statements:
     basis: web search result only
     format: blog post
     language: ru
-checksum: 760bee455902cc19cc45f65546c0904ff273a99cd2ed4591410aa831c61b772d
+checksum: 9e348b3515032c8b0d6b75167813dfca03780f19e2e7e90245997b8946cc4b7b

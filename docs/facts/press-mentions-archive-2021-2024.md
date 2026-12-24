@@ -328,8 +328,9 @@ Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of
 
 Reading all 28 opened items of the press archive (the 29th was not opened): eight are texts authored or co-authored by ASRP people in outside outlets (tproger.ru x4, digital-report.ru x2, get-investor.ru, AiF Samara 2022-02-22); most of the rest (about 18) are interviews, expert comments or announcements in which a journalist quotes Denis Banchenko, alone or among other experts; two are third-party digests of ASRP papers (one of them critical); five of the 28 have no outside original found. Independent reporting about ASRP's research by a journalist who was not given the text is not present; the closest items are the 2021 AiF article with two independent expert comments and the two digests.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
-- **Say (EN):** ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in" or "quoted by", not "covered by".
-- **Говорить (RU):** Пресс-архив ASRP — в основном гостевые статьи и комментарии эксперта в русскоязычных изданиях; говорить «опубликовано в» или «процитирован», а не «о нас писали».
+- **Say (EN):** Of the 29 items ASRP's press archive held on 10 July 2026, 28 were read. ASRP contributors wrote or co-wrote eight; interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
+- **Говорить (RU):** Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, прочитали 28; в восьми авторы или соавторы связаны с ASRP, в остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали».
+- **Replaces:** `press-mentions-archive-2021-2024.typology@2026-07-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

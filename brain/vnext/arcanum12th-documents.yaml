@@ -255,7 +255,7 @@ statements:
     note: 'New version: the documents hub removed the machine-translation refusal line on 2026-12-19 (commit 4ee67e3) and
       added the incompleteness note (old: the file had 50 lines and ended with a translation-tool refusal sentence).'
 - id: arcanum12th-documents.gaia-proven-vs-cited-page
-  revision: bb53c327203cfaf4823f2a21e23b21ef57eeec91ed683d793fc3d971b3aed452
+  revision: e8e331afb38600c0bef5338870b9ee013b3db11434806eb627b0c9bb2fe49b8a
   order:
   - id
   - claim
@@ -276,14 +276,14 @@ statements:
       find weakly supported and does not say it is proven.
     status: stated
     external: 'no'
-    say_en: The Gaia hypothesis is not proven; the school text overstates it.
-    say_ru: Гипотеза Геи не доказана; текст школы преувеличивает.
+    say_en: The school calls the Gaia hypothesis proven. The cited page does not.
+    say_ru: Школа назвала гипотезу Геи доказанной. Цитируемая страница этого не утверждает.
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-12
-    supersedes: null
+    supersedes: arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12
   measurement: {}
   evidence:
     source:
@@ -1034,7 +1034,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-gaia-conscious-planet
-  revision: fddb05ce9130597f3e62174205894963d23cbde0d17e0386690602e402a011ec
+  revision: 2f644d7321ad09d8f5c7db3ff3ee4e86f69ad83e410dfca80b3f593c5e644d0c
   order:
   - id
   - claim
@@ -1080,7 +1080,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim arcanum12th-documents:c-gaia-conscious-planet (10 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    note: Hub claim arcanum12th-documents:c-gaia-conscious-planet (9 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
@@ -1348,7 +1348,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-planet-wide-brain-sync
-  revision: e09f2f7c488f0e54de9505147dce9268ab44c2dbd9a5bbd28856bb237c78040f
+  revision: 56353577b22b8894d4f4714ef27e4478683322ae53f7d74a78eaf70eb29bcc27
   order:
   - id
   - claim
@@ -1394,7 +1394,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim arcanum12th-documents:c-planet-wide-brain-sync (5 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    note: Hub claim arcanum12th-documents:c-planet-wide-brain-sync (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
@@ -1663,7 +1663,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-chakra-gland-map
-  revision: 97d11f7b13f779b95875411f8d0076d28fe320586eed49a20694ced2a98d76c3
+  revision: 668f78f7d67ab11bab4a78d591be754a052f2eaf610c56a0d7b23e5a9810cbbb
   order:
   - id
   - claim
@@ -1706,7 +1706,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim arcanum12th-documents:c-chakra-gland-map (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    note: Hub claim arcanum12th-documents:c-chakra-gland-map (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
@@ -1971,4 +1971,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: b53484361713037313613f4c5d4a0052342a1bd55363fb6b7a7d578a8634ee83
+checksum: 8a0dd477c49d948036f785979d1a80e5908ee4f6f25fb0928331d0d9014df89b

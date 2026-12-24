@@ -86,10 +86,11 @@ A school text whose metadata gives the date 3 December 2020 (approximate, becaus
 
 The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-08-08 (announced as a past event in later articles).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-08-08 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2020-08-08 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139
-- **Say (EN):** Banchenko ran his first dreaming course in summer 2020.
-- **Говорить (RU):** Банченко провёл первый курс по сновидениям летом 2020 года.
+- **Say (EN):** Later articles date The Art of Dreaming course to 27 June–8 August 2020.
+- **Говорить (RU):** По позднейшим статьям, курс «Искусство сновидения» проходил с 27 июня по 8 августа 2020 года.
+- **Replaces:** `era-2020-school.first-gates-course-2020@2020-08-08`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.first-published-on-medium-facebook"></a>
@@ -97,12 +98,13 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 
 ### `era-2020-school.first-published-on-medium-facebook`
 
-The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles (for example "first publication of this material was on Medium on 14 November 2020"); the hub publish dates of that layer share an identical time of day, a sign of bulk import, so day-level dates are only approximate.
+One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is also its hub publish date; other lessons of that layer only name Medium or the author's Facebook profile as a source to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is not informative.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
-- **Say (EN):** The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site.
-- **Говорить (RU):** Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы.
+- **Say (EN):** One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Other lessons only name Medium or Facebook as a source.
+- **Говорить (RU):** Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Другие уроки только называют Medium или Facebook источником.
+- **Replaces:** `era-2020-school.first-published-on-medium-facebook@2020-11-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.press-mentions-2021-2024"></a>

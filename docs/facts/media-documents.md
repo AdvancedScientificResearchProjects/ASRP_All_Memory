@@ -9,15 +9,16 @@ Around these facts: [story page](../../pages/projects/media-documents.md) · [de
 
 ### `media-documents.k-bridges`
 
-Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
+Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering 3, research-hub 1); document records verified: pending 20, pass 10, none 1.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml#L1
-- **Say (EN):** Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка записей документов: pending 20, pass 10, none 1.
+- **Say (EN):** Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering 3, research-hub 1); document records verified: pending 20, pass 10, none 1.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 44, qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; сила unknown 59, thematic 4; уголки-цели closed 59, uap-reverse-engineering 3, research-hub 1); проверка записей документов: pending 20, pass 10, none 1.
+- **Replaces:** `media-documents.k-bridges@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-media-documents.k-bridges-2026-12-13"></a>

@@ -25,7 +25,7 @@ sources:
   s-1b8a46afd9b437fa7d1a44a01ee198b99ec13eaf1cf28b95ed2a72220bdabc3a: sources/research-hub/knowledge/argument.yaml:155
   s-a2bb141ab482c5609d0573b43dce47b2388e145a3ca157e6613ea28bc83d5f64: sources/research-hub/knowledge/argument.yaml:211
   s-b430ff214264b6f67b10b8b1bcff566cea1cd506ba923c68c9131dd500ccff11: sources/research-hub/knowledge/sources.yaml:4-3553
-  s-708cd4a5b719427b07e4ef4693a55cdd20dee1f3ac278a85ce573258c3709ae4: sources/research-hub/knowledge/findings.yaml:955-14566
+  s-b0a6e005fae14c940f88e1d43a0f952803e5488ccd1977e0e00b64aaed73706e: sources/research-hub/knowledge/findings.yaml:953-14566
   s-ce016151a96bed70dde84560585afe0e91dcbe501c571ede5658cd09e52dfc27: sources/research-hub/knowledge/argument.yaml:71
   s-0c7036d6ea5c6297b9659be742405f1f3363e70a485f94876d00b141358d9745: sources/research-hub/knowledge/claims.yaml:6
   s-1941c675a09d5bef20a1274c5800814e1a8d25cd3767d27d1a74a89cfa266bc4: sources/research-hub/knowledge/claims.yaml:37
@@ -547,7 +547,7 @@ statements:
       research-hub:f-p3-forecasting-table1-n10 …. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict
       instead of the "Critical premise" template.'
 - id: research-hub.k-sources
-  revision: c6d9b7126bbb473f5c0e76a39269a83ca247f63cb7cc5239a4f9819e527e922c
+  revision: a3c7392c3a89306a275a6d7a5f87e3834a26120acc117c86e2186e3f4b6f47b3
   order:
   - id
   - claim
@@ -591,7 +591,7 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-708cd4a5b719427b07e4ef4693a55cdd20dee1f3ac278a85ce573258c3709ae4
+    - source_id: s-b0a6e005fae14c940f88e1d43a0f952803e5488ccd1977e0e00b64aaed73706e
       relation: cited
       support: unknown
       availability: unknown
@@ -1319,4 +1319,4 @@ statements:
       author: unknown
       publisher: github.com
       archive: unknown
-checksum: 35c15e60b44b48ecaed98a42f4445442a58493b86e309e59a3dd57b3c855e2b6
+checksum: c35e74dbc789ec68462fc094d26f6c0abd1b1f0c736f7bc41839e718582842b5

@@ -13,7 +13,7 @@ sources:
   s-72a71446896929e6c29cdbe90c29e08d55431dcd26e30ab4da632a167750edff: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:220
 statements:
 - id: pinterest-boards-planned.planned
-  revision: bd82c9bb3fe1757aaa65429415b82a0eaeab9fe8d9669bf68167dff60824b04b
+  revision: 338cadcb12a5eec3dac821cee0a56971a73576ddfb3a4e4c84ddaa657ec619f2
   order:
   - id
   - claim
@@ -30,31 +30,32 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion, kapusta.money, body_food_system, inspira-x;
-      Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status planned).'
+    claim: 'Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion (TikTok only), kapusta.money, body_food_system,
+      inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status
+      planned).'
     status: stated
     external: ok
     say_en: These channels are planned and not yet launched.
     say_ru: Эти каналы запланированы, но ещё не запущены.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-11-20'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pinterest-boards-planned.planned@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -122,4 +123,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: 7ce154b82728143dea676380c5821101084df97fa81ed7acd2dc69617ea275c1
+checksum: d4dafc5e508a16f04a8b5bb73b81d851cbc00e7c6ce64a4617070e5598b004e3

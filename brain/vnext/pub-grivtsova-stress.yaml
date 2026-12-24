@@ -380,7 +380,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-grivtsova-stress.venue-status-2026-11-20
-  revision: c3ea1e66d2d70cf31e1186402c135d49f14e15012401b78cf5cdf19eecf5d19b
+  revision: 4024ba374da024607edf5021900f104cc66dada13aa1f17a4a47099a65ccabac
   order:
   - id
   - claim
@@ -402,16 +402,16 @@ statements:
       charged was not found.'
     status: proven
     external: caveat
-    say_en: Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal
-      not indexed in PubMed or DOAJ.
-    say_ru: Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа,
-      не индексируемом в PubMed и DOAJ.
+    say_en: Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews'. On 20 November 2026 the
+      journal was not found in DOAJ or the NLM Catalog.
+    say_ru: Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026
+      журнал не найден в DOAJ и NLM Catalog.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -451,4 +451,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 419e709c34672de5523b5c464f6160b269deb26fd9ac96703c60d97b7aa47944
+checksum: 072c60e48262f51c8f717ba0a9ecad835c34a4d92d42d464622b14d03f342e3c

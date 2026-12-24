@@ -9,15 +9,16 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `instagram-asrp-media.crosspost`
 
-Instagram @asrp.media is active (login-gated preview); cross-post.
+The channel inventory lists Instagram @asrp.media as active (login-gated preview), for cross-posting; the inventory gives no post dates.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L185
-- **Say (EN):** ASRP cross-posts on Instagram.
-- **Говорить (RU):** ASRP кросс-постит в Instagram.
+- **Say (EN):** ASRP has an Instagram account meant for cross-posting; whether it is active is not established.
+- **Говорить (RU):** У ASRP есть аккаунт в Instagram для кросс-постинга; активен ли он, не установлено.
+- **Replaces:** `instagram-asrp-media.crosspost@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-instagram-asrp-media.current-status"></a>

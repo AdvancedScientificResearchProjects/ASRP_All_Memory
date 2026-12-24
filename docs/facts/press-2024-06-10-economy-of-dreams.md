@@ -90,15 +90,16 @@ Not for outside use (status: stated): Prediction-accuracy and drug-free treatmen
 
 ### `press-2024-06-10-economy-of-dreams.seven-person-sync`
 
-Not for outside use (status: stated): Say only: in a seven-person self-published study, an AI text model found shared elements in dream reports after shared daytime activities; no control group is described in the press text.
+Not for outside use (status: stated): In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the interviewee's statement; the press text describes no control group.
 
-- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L109
-- **Say (EN):** Not for outside use (status: stated): Say only: in a seven-person self-published study, an AI text model found shared elements in dream reports after shared daytime activities; no control group is described in the press text.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Говорить только так: в самоизданном исследовании с семью участниками ИИ-модель нашла общие элементы в описаниях снов после общих дневных занятий; контрольная группа в тексте прессы не описана.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113
+- **Say (EN):** Not for outside use (status: stated): In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the interviewee's statement; the press text describes no control group.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью 2024 года Банченко заявил, что ИИ выявил общие элементы в снах группы из семи человек. Это слова собеседника; контрольная группа в тексте прессы не описана.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.seven-person-sync@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.stress-collab"></a>
@@ -124,14 +125,14 @@ Not for outside use (status: stated): Stress-and-dreams result is announced in t
 
 The interview cites an essay by sleep scientists from MIT, Harvard and McGill on marketers trying to enter dreams, and a company test of targeted dream incubation advertising in which "five of 18 test subjects dreamed of the advertised product".
 
-- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
-- **Say (EN):** The interview cites an essay by sleep scientists (MIT, Harvard, McGill) on dream-incubation advertising and says an American company reported that 5 of 18 test subjects dreamed of the advertised product; no source for that test is given.
-- **Говорить (RU):** В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан.
-- **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2026-11-21`
+- **Say (EN):** The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test.
+- **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.what"></a>

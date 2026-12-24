@@ -279,7 +279,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.k-bridges
-  revision: ae148bad1f6b0eba549a6dd04652f1902303c4f1327ef3993eacb756912ca1b2
+  revision: d8b417627609622eff734f65fc2af2ca5f792cc00ce41f961ad79dd66d7c8a50
   order:
   - id
   - claim
@@ -295,26 +295,26 @@ statements:
   - origin
   - provenance
   assertion:
-    claim: 'Document records of science-documents hold 27 links to research from 3 documents (relation explains 11, same_topic
-      6, disputed_by 5, qualifies 3, supports 2; strength unknown 13, direct 8, thematic 6; target corners research-hub 16,
-      hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal
-      1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); document records verified: pending 2, none 1.'
+    claim: 'Document records of science-documents hold 44 links to research from 3 documents (relation disputed_by 13, qualifies
+      12, explains 11, same_topic 6, supports 2; strength direct 25, unknown 13, thematic 6; target corners closed 13, research-hub
+      12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering 1); document
+      records verified: pending 2, none 1.'
     status: stated
     external: 'no'
-    say_en: 'Document records of science-documents hold 27 links to research from 3 documents (relation explains 11, same_topic
-      6, disputed_by 5, qualifies 3, supports 2; strength unknown 13, direct 8, thematic 6; target corners research-hub 16,
-      hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal
-      1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); document records verified: pending 2, none 1.'
-    say_ru: 'Записи документов science-documents содержат связей с исследованиями 27 из 3 документов (отношение explains 11,
-      same_topic 6, disputed_by 5, qualifies 3, supports 2; сила unknown 13, direct 8, thematic 6; уголки-цели research-hub
-      16, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal
-      1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); проверка записей документов: pending 2, none 1.'
+    say_en: 'Document records of science-documents hold 44 links to research from 3 documents (relation disputed_by 13, qualifies
+      12, explains 11, same_topic 6, supports 2; strength direct 25, unknown 13, thematic 6; target corners closed 13, research-hub
+      12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering 1); document
+      records verified: pending 2, none 1.'
+    say_ru: 'Записи документов science-documents содержат связей с исследованиями 44 из 3 документов (отношение disputed_by
+      13, qualifies 12, explains 11, same_topic 6, supports 2; сила direct 25, unknown 13, thematic 6; уголки-цели closed
+      13, research-hub 12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering
+      1); проверка записей документов: pending 2, none 1.'
   qualifiers:
-    as_of: '2026-12-22'
-    checked: '2026-12-22'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-22
-    supersedes: null
+    supersedes: science-documents.k-bridges@2026-12-22
   measurement: {}
   evidence:
     source:
@@ -328,8 +328,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
-      these record-level links stay in the corner.
+    note: 'Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+      these record-level links stay in the corner. New version 2026-12-24: recounted at the new hub pin; the hub now marks
+      part of the records as closed.'
     provenance:
       author: unknown
       publisher: unknown
@@ -802,4 +803,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: a87bc37eed39b35c90242c4ffabdcd4ee2672ada7e9b2726eedcc1422b86e818
+checksum: 41164ed081af1a274af784ca189683f2af019b35167de6ebdbec70bf7f40df77

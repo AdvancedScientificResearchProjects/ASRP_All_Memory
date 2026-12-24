@@ -11,13 +11,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and says he later regretted not observing and sketching it calmly.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
-- **Say (EN):** He found only broken branches afterwards and says he would now sketch it calmly.
-- **Говорить (RU):** Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект.
+- **Say (EN):** After a childhood sighting the author found only broken branches and recalls later regretting not having calmly observed and sketched the object.
+- **Говорить (RU):** После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел и не зарисовал объект.
+- **Replaces:** `jambyl-childhood-encounter.aftermath@2021-06-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.classification-p1"></a>

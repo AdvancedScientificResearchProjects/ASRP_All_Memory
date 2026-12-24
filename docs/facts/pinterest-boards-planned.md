@@ -25,13 +25,14 @@ Planned: the channel inventory names Pinterest as in scope and not yet represent
 
 ### `pinterest-boards-planned.planned`
 
-Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion, kapusta.money, body_food_system, inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status planned).
+Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion (TikTok only), kapusta.money, body_food_system, inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status planned).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: ok
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L187
 - **Say (EN):** These channels are planned and not yet launched.
 - **Говорить (RU):** Эти каналы запланированы, но ещё не запущены.
+- **Replaces:** `pinterest-boards-planned.planned@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

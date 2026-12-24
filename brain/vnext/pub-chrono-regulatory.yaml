@@ -17,7 +17,7 @@ sources:
   s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513: sources/science-documents/guide/ETHICS.md:15
 statements:
 - id: pub-chrono-regulatory.doi-first-hyperbolic-pub
-  revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
+  revision: c16b31a3788f37a3b3a4eb344b623dc95ea4ebf66ab8c9d2aa55072fc44592ca
   order:
   - id
   - claim
@@ -41,13 +41,13 @@ statements:
       on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
     status: stated
     external: caveat
-    say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
-    say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
+    say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
+    say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано.
   qualifiers:
     as_of: '2026-07-19'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19
     derived_from:
     - doi:10.66082/asrp-2026-003
     independent_sources: 0
@@ -212,7 +212,7 @@ statements:
       Both are below 0.05 before correction and above the threshold of about 0.008 that the article names after it. Re-sourced
       2026-12-19 to the public record (ADR-0009 D4, A14).'
 - id: pub-chrono-regulatory.caveat-yeast-ch17
-  revision: df188114e610c410e25ae9d6899249d327bf380a9b6fc72b5569e952febd050a
+  revision: 1c475289d343cf88889c5998314173d47ef3978bb6aac0e552f92e9cb67795fa
   order:
   - id
   - claim
@@ -233,13 +233,13 @@ statements:
     claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
     status: proven
     external: caveat
-    say_en: The yeast effect appears in two of three cycles; the first cycle reverses it.
-    say_ru: Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
+    say_en: The yeast CH17 figure of +83% applies to two of three cycles. Cycle 1 reverses the order.
+    say_ru: Для дрожжей показатель CH17 +83% относится к двум из трёх циклов. В первом порядок обратный.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19
     derived_from:
     - series:yeast
     independent_sources: 1
@@ -952,4 +952,4 @@ statements:
       publisher: ASRP.science
       archive: unknown
     verified_by: agent:fable-audit-2026-12-22
-checksum: f155fc1f704d79aca2ddad7cc096a6f2a92a0f3ca07e8e8ca944b5850c665961
+checksum: 6196c6a1bdf43014362f2e029e822854201ee71f320bc8de5546d522cf769773

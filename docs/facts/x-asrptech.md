@@ -9,15 +9,16 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `x-asrptech.announcements`
 
-X (Twitter) @ASRPtech is active; announcements.
+The channel inventory lists X (Twitter) @ASRPtech as active, for announcements; the inventory gives no post dates.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L184
-- **Say (EN):** ASRP posts announcements on X.
-- **Говорить (RU):** ASRP публикует анонсы в X.
+- **Say (EN):** ASRP has an X account meant for announcements; whether it is active is not established.
+- **Говорить (RU):** У ASRP есть аккаунт в X для анонсов; активен ли он, не установлено.
+- **Replaces:** `x-asrptech.announcements@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-x-asrptech.current-status"></a>

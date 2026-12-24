@@ -11,10 +11,11 @@ Around these facts: [definition](../../pages/definitions.md#course-artifacts-as-
 
 The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using a magical technology, able to exert a registrable influence on a person's consciousness, physiology, or the noosphere of planet Earth, causing actual changes in social or macroscopic processes"; the amulet is called "a product of high technology and deep understanding of processes in the biosphere and noosphere".
 
-- **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
-- **Say (EN):** In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally.
-- **Говорить (RU):** В 2020 году основатель определил артефакт как изготовленное устройство, которое должно оказывать регистрируемое влияние на человека; слово «регистрируемое» исследование 2026 года понимает буквально.
+- **Say (EN):** The first lecture (2020) defines an artifact as a made device that, the lecturer says, can have a registrable effect on a person.
+- **Говорить (RU):** В первой лекции (2020) артефакт определён как изготовленное устройство, способное, по словам лектора, оказывать регистрируемое влияние на человека.
+- **Replaces:** `artifacts.artifact-definition-2020@2020-09-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-artifacts.assembly-point-fixed-by-artifacts"></a>
@@ -207,10 +208,11 @@ Not for outside use (status: stated): The 2020 lecture describes a three-level "
 
 ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices (full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L7
-- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
-- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
+- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+- **Replaces:** `artifacts.public-catalog-entry-2026-12-21@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-artifacts.seven-base-courses"></a>

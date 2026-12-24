@@ -359,7 +359,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.k-bridges
-  revision: 385c90510bd8788fbd219697bbd7b4d77e05857084e5862af833495a380d1744
+  revision: 752f0ef16a3180d0fffcb2725af24a781249a7a0a6d8e4bb20b940fadf79ab20
   order:
   - id
   - claim
@@ -375,26 +375,23 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
-      12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54,
-      axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document
-      records verified: pending 20, pass 10, none 1.'
+    claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies
+      13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering
+      3, research-hub 1); document records verified: pending 20, pass 10, none 1.'
     status: stated
     external: 'no'
-    say_en: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
-      12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54,
-      axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document
-      records verified: pending 20, pass 10, none 1.'
+    say_en: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies
+      13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering
+      3, research-hub 1); document records verified: pending 20, pass 10, none 1.'
     say_ru: 'Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic
-      45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub
-      54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка
-      записей документов: pending 20, pass 10, none 1.'
+      44, qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; сила unknown 59, thematic 4; уголки-цели closed 59,
+      uap-reverse-engineering 3, research-hub 1); проверка записей документов: pending 20, pass 10, none 1.'
   qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.k-bridges@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -408,8 +405,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
-      these record-level links stay in the corner.
+    note: 'Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+      these record-level links stay in the corner. New version 2026-12-24: recounted at the new hub pin; the hub now marks
+      part of the records as closed.'
     provenance:
       author: unknown
       publisher: unknown
@@ -836,7 +834,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-banchenko-algorithm-presented-as-working-method
-  revision: 4c5433c4b2fd46076ecfb1e2bfe240bb7d233d578304ad799c98a7865295efb6
+  revision: 2acd4bcd9f564c159779dfcff4c4f229cc74a6c6c11bd392f33197c42be51e07
   order:
   - id
   - claim
@@ -888,14 +886,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-banchenko-algorithm-presented-as-working-method (11 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-banchenko-algorithm-presented-as-working-method (9 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-algorithm-articles-stronger-than-study
-  revision: d3ef248080e38bcb8081d946cf37f03d0206e3b53f883bac1d6907bfc20cb6a3
+  revision: 8796a59183f9e3522d7059653e32b2184fcb3ffd51b6fe99e943ec5e0094ad90
   order:
   - id
   - claim
@@ -943,7 +941,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-algorithm-articles-stronger-than-study (7 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-algorithm-articles-stronger-than-study (5 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
@@ -1009,7 +1007,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-arcanum12th-presented-as-research-product
-  revision: a01fa05b1d9da7eb9da5c889f2db051119ee43239b5e39b55551d6c40c4796ad
+  revision: ff12b36643667a0b7bffb46d1e663fb53279a41a8e5f7a106a19e97d4ffc3e58
   order:
   - id
   - claim
@@ -1058,14 +1056,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-arcanum12th-presented-as-research-product (8 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-arcanum12th-presented-as-research-product (6 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-dream-sync-retold-as-aim-not-result
-  revision: fb00570697ca100637de14a007f1c2fe162b24aae692f73bab8da32d5e4cf190
+  revision: dfe57f017b7ec3390875a5e44e9dc413b0dce01c8c0a09194c8d8a2b46e00069
   order:
   - id
   - claim
@@ -1111,14 +1109,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-dream-sync-retold-as-aim-not-result (6 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-dream-sync-retold-as-aim-not-result (3 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-sync-brain-rhythms-stronger-than-pilot
-  revision: 25b3803ce7c4e7cb54aa54723cdd8a0883de7d3fd650c6b1b0a7cec9a9534d41
+  revision: e22ce5764ac157bfe839c8c278ce0a299e6a9e779d7d6e9b056c6c3b9d6a55f1
   order:
   - id
   - claim
@@ -1164,14 +1162,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-sync-brain-rhythms-stronger-than-pilot (4 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-sync-brain-rhythms-stronger-than-pilot (3 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-predictive-dreams-recur-without-accuracy
-  revision: 3c93fac9e5b64bb1cfcb0715de8161abf58d109c6a094cd7772cfd769be13c8f
+  revision: d4bfa06dd6272d95d7948301db8d3787e06776e8811f627ffa985fc24f026b12
   order:
   - id
   - claim
@@ -1220,14 +1218,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-predictive-dreams-recur-without-accuracy (9 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-predictive-dreams-recur-without-accuracy (7 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-gfs-gms-dataflow-asserted
-  revision: 91ddc825b82ea1213e04fb37d84d662be2f8d155b35d66cd3965a95a38b0238b
+  revision: 06d00c0942493ac248781ec03a1ed40fa569410b859592a19e43854f1edad78b
   order:
   - id
   - claim
@@ -1273,14 +1271,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-gfs-gms-dataflow-asserted (4 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-gfs-gms-dataflow-asserted (3 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-grivtsova-method-retold-without-limits
-  revision: 25619308ff62caad0ec2806481ca938b5161e40031e8ee8085eebb00eeaa6740
+  revision: 192545107814cbe6e73667914d03d2567458466c94c0004c5063a2f0555ea4d2
   order:
   - id
   - claim
@@ -1332,7 +1330,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-grivtsova-method-retold-without-limits (8 member findings; verified by agent:sonnet:run-media-documents-0702).
+    note: Hub claim media-documents:c-grivtsova-method-retold-without-limits (6 member findings; verified by agent:sonnet:run-media-documents-0702).
       A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
@@ -1840,4 +1838,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-checksum: 7d594fb30abc1a05bcc3acf24c23442d36504600755e2afd889bc835bc3ce91c
+checksum: 0996ef78b71c0b036e39cf4f4b9b6cf1d1b2d3d64c9fcfa5d360c4497c4a62b4

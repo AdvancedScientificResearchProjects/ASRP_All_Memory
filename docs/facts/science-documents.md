@@ -35,15 +35,16 @@ What the journal repository holds: article 001 (Inspira-X) as full text and PDF 
 
 ### `science-documents.k-bridges`
 
-Not for outside use (status: stated): Document records of science-documents hold 27 links to research from 3 documents (relation explains 11, same_topic 6, disputed_by 5, qualifies 3, supports 2; strength unknown 13, direct 8, thematic 6; target corners research-hub 16, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal 1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); document records verified: pending 2, none 1.
+Not for outside use (status: stated): Document records of science-documents hold 44 links to research from 3 documents (relation disputed_by 13, qualifies 12, explains 11, same_topic 6, supports 2; strength direct 25, unknown 13, thematic 6; target corners closed 13, research-hub 12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering 1); document records verified: pending 2, none 1.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-22 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml#L1
-- **Say (EN):** Not for outside use (status: stated): Document records of science-documents hold 27 links to research from 3 documents (relation explains 11, same_topic 6, disputed_by 5, qualifies 3, supports 2; strength unknown 13, direct 8, thematic 6; target corners research-hub 16, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal 1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); document records verified: pending 2, none 1.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов science-documents содержат связей с исследованиями 27 из 3 документов (отношение explains 11, same_topic 6, disputed_by 5, qualifies 3, supports 2; сила unknown 13, direct 8, thematic 6; уголки-цели research-hub 16, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal 1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); проверка записей документов: pending 2, none 1.
+- **Say (EN):** Not for outside use (status: stated): Document records of science-documents hold 44 links to research from 3 documents (relation disputed_by 13, qualifies 12, explains 11, same_topic 6, supports 2; strength direct 25, unknown 13, thematic 6; target corners closed 13, research-hub 12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering 1); document records verified: pending 2, none 1.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов science-documents содержат связей с исследованиями 44 из 3 документов (отношение disputed_by 13, qualifies 12, explains 11, same_topic 6, supports 2; сила direct 25, unknown 13, thematic 6; уголки-цели closed 13, research-hub 12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering 1); проверка записей документов: pending 2, none 1.
+- **Replaces:** `science-documents.k-bridges@2026-12-22`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.k-claims"></a>
