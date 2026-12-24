@@ -61,7 +61,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-button-2013-power-failure.reading
-  revision: 01d8a92bd0b4645a5bf191847fe3a663bf292b7bf2e4116bec760d4750a74eec
+  revision: 04c1ecc3ecbb627392af59c180e005166bae0f1b5c300d2045fef1d669d0fc21
   order:
   - id
   - claim
@@ -81,12 +81,13 @@ statements:
       the chance that a significant result reflects a true effect. It applies to any small pilot, ASRP's own included.
     status: stated
     external: caveat
-    say_en: Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies
-      to ASRP's small pilots too.
-    say_ru: По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта
-      могут быть завышены. Это относится и к малым пилотам ASRP.
+    say_en: 'Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies
+      to ASRP''s small pilots too: a significant result there is less likely to reflect a true effect.'
+    say_ru: 'По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта
+      могут быть завышены. Это относится и к малым пилотам ASRP: значимый результат в них с меньшей вероятностью отражает
+      настоящий эффект.'
   qualifiers:
-    as_of: '2026-12-20'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-20
@@ -110,4 +111,4 @@ statements:
       publisher: Springer Science and Business Media LLC
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 82ae655531d7cffb261441304b13d8b6eac151b7c9b5be7cefd5df017c9ee213
+checksum: 719092153c1f65f9d826fa08e1de8a705f4802734831c9fe99559c02021a5a58

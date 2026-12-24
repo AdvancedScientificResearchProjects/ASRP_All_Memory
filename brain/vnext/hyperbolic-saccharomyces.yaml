@@ -2450,7 +2450,7 @@ statements:
       metric: ABC/19
       comparison_metric: ABC/0
 - id: hyperbolic-saccharomyces.reanalysis-count
-  revision: 8cb2be6020bc19f37a2ae9ce43b2b903203bfe56c0472b496069516a252ebdf3
+  revision: 3e69114f2288d53585bd003300fb4763bca44e94b59ba156796e6b6c8e6c5f62
   order:
   - id
   - claim
@@ -2475,11 +2475,13 @@ statements:
     status: stated
     external: caveat
     say_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
-      +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.'
+      +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is a recount of the
+      same images from cycles 2–3, not a replication of the effect and not a rate measurement.'
     say_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
-      %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.'
+      %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Это пересчёт тех же снимков циклов 2–3,
+      а не повторение эффекта; скорость не измерялась.'
   qualifiers:
-    as_of: '2026-12-21'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
@@ -2631,4 +2633,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: a124c786d768966898fa903a2030aa8280be73f94067005584355ec475ab04cd
+checksum: 8d0ec9ee3172c806080ec1ad0eca57de3ee03ccc20c07e74c584db4fd5e29f86

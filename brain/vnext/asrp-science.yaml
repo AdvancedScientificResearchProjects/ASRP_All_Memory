@@ -295,7 +295,7 @@ statements:
       archive: unknown
     ledger: S-JRN-5
 - id: asrp-science.oq-jrn-1
-  revision: ae66b34e00ee2f825d457cc09fcf89ae4167a7f1ffd4d746d628969a0031f388
+  revision: 84bf3d19c73e47cdc086d623b4bee91da01d581a7a44ffac51f1f35080949ba5
   order:
   - id
   - claim
@@ -316,13 +316,13 @@ statements:
     status: open
     external: 'no'
     say_en: 'Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from
-      tables 1-2, no statistical method or ethics statement is given, and the dates disagree. Unresolved; cite these data
-      only with this caveat.'
+      tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older
+      adults, and the dates disagree. Unresolved; cite these data only with this caveat.'
     say_ru: 'Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2,
-      статистический метод не описан, заявления об этике нет, даты расходятся. Не устранено; эти данные приводить только с
-      оговоркой.'
+      статистический метод не описан, заявления об этике нет, хотя в выборке есть дети и пожилые, даты расходятся. Не устранено;
+      эти данные приводить только с оговоркой.'
   qualifiers:
-    as_of: 2026-11-19
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     supersedes: asrp-science.oq-jrn-1@2026-11-19
@@ -341,7 +341,7 @@ statements:
   extensions:
     ledger: JRN-1
 - id: asrp-science.oq-jrn-3
-  revision: 2f455a492192f2cbe79a93e10f793f524ca9cbb6dd8465e7f2e9154198ab0923
+  revision: c1ca7f31513a695d650925a4d0aa79076af97928034c7d9696b30b9f24e7178b
   order:
   - id
   - claim
@@ -364,13 +364,15 @@ statements:
     external: 'no'
     say_en: Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead
       to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the
-      text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved; cite these data only with this
-      caveat.
+      text; its dates disagree, and article 002 carries conflicting issue numbers. Article 002 cites empirical correlates
+      in plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved; cite these data only
+      with this caveat.
     say_ru: Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей
       рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся,
-      а у статьи 002 противоречивые номера выпуска. Не устранено; эти данные приводить только с оговоркой.
+      а у статьи 002 противоречивые номера выпуска. Статья 002 ссылается на эмпирические корреляты в растениях и плазме, а
+      статья 003 говорит, что фото растений не несут доказательной силы. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
-    as_of: 2026-11-19
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     supersedes: asrp-science.oq-jrn-3@2026-11-19
@@ -891,4 +893,4 @@ statements:
       author: unknown
       publisher: asrp.science
       archive: unknown
-checksum: ba8b125d2e7e5f4c38da6f80cf75d40a99468df77e4a3b0b098cae582ee04a1a
+checksum: 1f0249c18d6d7e9aa683204ed55a863993d9811dd20823946566616bdc8cd4a0

@@ -9,7 +9,9 @@ metadata:
   visibility: public
 sources:
   s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:17
+  s-1f66bed3805137f94e28b1d04f24c10f3f6fe3cd5296ce03ffa485f757769f9d: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49-63
   s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:41
+  s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-c5918fdf08e6fe84e709092c090780f962dd0fe35f677cfe0fe9fb1408c1bf35: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25-26
   s-a3edc0686cc0dc3a9a7b5f07ba0d1d5dc88ff568efe074f7b2d0c1ec8063c356: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:15
   s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
@@ -50,7 +52,6 @@ sources:
   s-4144fe38b39144e053c17e1504febb96c137c117fdf98993d5ec5b23593dd392: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:39
   s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:69
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
-  s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
@@ -94,7 +95,7 @@ sources:
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: public-claims.lucid-rejuvenation-2021
-  revision: 5fd96658c0536182c63e74d962e8e09f3a747f0f938b857d01fdb7d65acf8a7d
+  revision: 1347b9fd4270226fb5e018c8373e29be5fd6f56165c2e76cb1a1cd024a26a214
   order:
   - id
   - claim
@@ -111,18 +112,21 @@ statements:
   - support
   - area
   - refs
+  - also
   assertion:
     claim: 'Public claim (AiF Samara interview, 2021-11-17, ASRP founder): in a lucid dream a person "can influence their
-      health, even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.'
+      health, even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.
+      Two sleep specialists quoted in the same article are cautious about practising lucid dreaming.'
     status: open
     external: 'no'
     say_en: 'ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical
-      evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Never repeat.'
+      evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Two sleep specialists quoted
+      in the same article are cautious. Never repeat.'
     say_ru: 'Материалы ASRP утверждают, что осознанный сон может омолодить тело или вернуть утраченную память; клинических
-      доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Не
-      повторять.'
+      доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Два
+      специалиста по сну, чьи слова приведены в той же статье, высказываются осторожно. Не повторять.'
   qualifiers:
-    as_of: '2021-11-17'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
@@ -131,6 +135,13 @@ statements:
   evidence:
     source:
       source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-1f66bed3805137f94e28b1d04f24c10f3f6fe3cd5296ce03ffa485f757769f9d
       relation: cited
       support: unknown
       availability: unknown
@@ -147,7 +158,7 @@ statements:
     - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
     - press-2021-11-17-aif-keys-to-subconscious.polyakov-caution
 - id: public-claims.all-dreams-prophetic-2021
-  revision: b42bb763fd7d18c4746720633f5c73a24325ab6b652f145e049ade688f1624c8
+  revision: 79cae7c2894e4c11593820b7501dee6e1cff1abf43aafe4a1fe1e0a0f483fdde
   order:
   - id
   - claim
@@ -164,15 +175,18 @@ statements:
   - support
   - area
   - refs
+  - also
   assertion:
-    claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic".'
+    claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic". ASRP''s own 2024 paper
+      (ten rows) shows no significant coefficient.'
     status: open
     external: 'no'
     say_en: In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that
-      claim.
-    say_ru: В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено.
+      claim. ASRP's own 2024 paper (ten rows) shows no significant coefficient.
+    say_ru: В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено. Собственная
+      статья ASRP 2024 года (десять строк) не показывает значимого коэффициента.
   qualifiers:
-    as_of: '2021-11-17'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
@@ -181,6 +195,13 @@ statements:
   evidence:
     source:
       source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc
       relation: cited
       support: unknown
       availability: unknown
@@ -3082,4 +3103,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 97b0bf8453a7f629f582e5dba89e5c82677253a345f546fbd2c0d2488677b490
+checksum: 5d8519719e1c49fc417ff1f3bba937130a3a407b2372986f88463b2ef0e05d29
