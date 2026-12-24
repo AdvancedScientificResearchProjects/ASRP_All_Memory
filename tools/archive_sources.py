@@ -304,7 +304,7 @@ class Net:
         self.sites, self.last, self.robots = sites, {}, {}
 
     def hop(self, url):
-        """-> {http, next, media_type, body}; http None: no answer. `next`: where a redirect points."""
+        """-> {http, next, media_type, robots_tag, body}; http None: no answer. `next`: where a redirect points."""
         host = urlsplit(url).hostname
         gap = self.sites.pause(url) or self.FAST.get(host, self.PAUSE)
         wait = self.last.get(host, -1e9) + gap - time.monotonic()
@@ -313,14 +313,16 @@ class Net:
         try:
             with tempfile.TemporaryDirectory() as d:
                 p = subprocess.run(["curl", "-q", "-g", "-sS", "--compressed", "--proto", "=http,https", "-m", "40", "--max-filesize", "60000000", "-A", AGENT,
-                                    "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}", "--url", url],
+                                    "-D", f"{d}/h", "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}", "--url", url],
                                    capture_output=True, text=True, timeout=60)
-                code, to, media = (p.stdout.split("\n") + ["", "", ""])[:3]
+                code, to, media = (p.stdout.split("\n") + [""] * 3)[:3]
                 if p.returncode or not code.isdigit() or code == "000" or int(code) > 599:
                     return {"http": None}
                 body = Path(f"{d}/b").read_bytes() if Path(f"{d}/b").exists() else b""
+                head = Path(f"{d}/h").read_text(errors="replace") if Path(f"{d}/h").exists() else ""
+                tag = ", ".join(re.findall(r"(?im)^x-robots-tag:\s*(.*?)\s*$", head))  # there can be several
                 media = media.split(";")[0].strip().lower()
-                return {"http": int(code), "next": to or None, "media_type": media if re.fullmatch(MEDIA, media) else None, "body": body}
+                return {"http": int(code), "next": to or None, "media_type": media if re.fullmatch(MEDIA, media) else None, "robots_tag": tag, "body": body}
         except (OSError, subprocess.TimeoutExpired):
             return {"http": None}
         finally:
@@ -465,7 +467,7 @@ def apply(rec, outcome, entry, extra):
         comparable = first_ok and entry["text_sha256"] and first_ok["text_recipe"] == entry["text_recipe"]
         if comparable and first_ok["text_sha256"] != entry["text_sha256"]:
             rec["state"] = "changed"
-        elif permanent and not same_address(entry["final_url"], rec["url"]):
+        elif permanent and entry["final_url"] and not same_address(entry["final_url"], rec["url"]):
             rec["state"] = "moved"
         else:
             rec["state"] = "live"
@@ -577,6 +579,35 @@ def record_errors(r, mode):
         elif len(q["text"].split()) > 50 or len(re.findall(r"[.!?…](?=\s|$)", q["text"].strip())) > 2:
             out.append("a quote has at most 2 sentences and 50 words (ADR-0020 D2)")
     return out
+
+
+CAPTURE = "https://web.archive.org/web/"
+
+
+def reader_note(r):
+    """What a reader sees next to a source (ADR-0020 D3), or None when there is nothing to say."""
+    day, state, caps = r.get("checked"), r["state"], r.get("wayback") or []
+    if state == "changed":
+        return f"the page changed after our check (last visit {day})"
+    if state == "moved":
+        return f"moved to {r['checks'][-1]['final_url']} (checked {day})"
+    if state == "not_checked" and r.get("pending"):  # the first request failed; that says nothing yet
+        return "not yet checked"
+    if state in ("not_checked", "refused"):
+        return "not checked automatically" + (f" (last visit {day})" if day else "")
+    if state == "gone_with_capture":
+        t = str(max(caps))
+        return f"source no longer opens (checked {day}); archived capture of {t[:4]}-{t[4:6]}-{t[6:8]}: {CAPTURE}{t}/{r['url']}"
+    if state == "gone":
+        known = next((c["text_sha256"] for c in reversed(r["checks"]) if c["text_sha256"]), None)
+        return f"source no longer opens (checked {day})" + (f"; SHA-256 of the {'text' if r['class'] == 'page' else 'record'} we saw: {known}" if known else "")
+    return None
+
+
+def of_fact(fact, recs):
+    """Records of the addresses in `source` and `also` of a fact, in that order."""
+    urls = [clean(m) for v in [fact.get("source"), *(fact.get("also") or [])] for m in URL_RE.findall(str(v or ""))]
+    return [recs[u] for u in dict.fromkeys(urls) if u in recs]
 
 
 def check(root=ROOT):
