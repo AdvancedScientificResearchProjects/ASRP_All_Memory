@@ -206,6 +206,7 @@
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Происхождение данных на публичной карте | `accepted` 2026-12-22 |
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Реестр противоречий и открытых вопросов памяти | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Свойства по типам сущностей: заявки, курсы, исследования | `proposed` |
+| [ADR-0018](decisions/ADR-0018-grounds-graph.md) | Граф оснований ASRP: утверждения между репозиториями с привязкой к версии | `accepted` 2026-12-24 |
 
 ADR написаны по-русски; `proposed` ждёт решения владельца.
 

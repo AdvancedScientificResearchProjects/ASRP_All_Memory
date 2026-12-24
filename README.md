@@ -206,6 +206,7 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Evidence provenance in the public map | `accepted` 2026-12-22 |
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Registry of contradictions and open questions in memory | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Properties by entity type: applications, courses, studies | `proposed` |
+| [ADR-0018](decisions/ADR-0018-grounds-graph.md) | ASRP grounds graph: claims across repositories, pinned to versions | `accepted` 2026-12-24 |
 
 ADRs are written in Russian; `proposed` waits for the owner.
 

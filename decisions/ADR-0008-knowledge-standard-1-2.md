@@ -5,7 +5,7 @@ type: moc
 lang: ru
 status: verified
 related: ["[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0003-research-method]]"]
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 # ADR-0008 — Стандарт знаний 1.2
@@ -212,3 +212,5 @@ contradicted · not-in-text-read · not-checkable. Для `partly` в `check.res
   связь — в закрытом модуле. Проверка: схема (K1) и K19; selftest: `content-good`/`content-bad`. Старые записи проходят
   без изменений; возвращать связи из `links_other_hubs` в `links_research` — по желанию уголка. Текст стандарта —
   `rules/knowledge-standard.md` §13.3.
+- **Поправка к A14, 2026-12-24 (ADR-0018 Q7).** Форма `<слаг>:(private finding)` заменяется на `target: closed` с
+  ключом (стандарт §15.5). Старая форма проходит проверку, пока очистка не закончена.
