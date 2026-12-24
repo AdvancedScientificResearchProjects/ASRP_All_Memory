@@ -8,6 +8,8 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parents[1] / "tools"
 sys.path.insert(0, str(TOOLS))
 import vnext_corpus as vc  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema_fixture  # noqa: E402
 from test_migrate_vnext import m, sample  # noqa: E402
 
 REAL = Path(__file__).resolve().parents[1]
@@ -25,7 +27,7 @@ def tree(root, docs, exclusions=None):
 
 class RealTree(unittest.TestCase):
     def test_committed_copy_is_current_and_reverses(self):
-        errs, metrics = vc.check(REAL)
+        errs, metrics = schema_fixture.part(vc)
         self.assertEqual(errs, [])
         n = len(list((REAL / "brain/facts").glob("*.yaml")))
         self.assertEqual(metrics["documents"] + metrics["excluded"], n)

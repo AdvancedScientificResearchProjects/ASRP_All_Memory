@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """tools/grounds_state.py on the small made-up repositories of test_grounds.py (ADR-0018 D5, D7–D11, D13). Offline; `gh` is a fake."""
+import atexit
 import contextlib
 import copy
+import functools
 import io
 import json
 import os
@@ -22,7 +24,7 @@ import grounds_state as S  # noqa: E402
 import test_grounds as T  # noqa: E402
 
 MEM = "ASRP_All_Memory"
-FAKE_GH = """#!{python}
+FAKE_GH = """#!{python} -IS
 import json, os, sys
 from pathlib import Path
 d, a = Path(os.environ["FAKE_GH"]), sys.argv[1:]
@@ -110,17 +112,21 @@ class World(T.World):
         return self.events()[n:]
 
 
-def setUpModule():
-    """One template for all tests; each test gets its own copy."""
+@functools.lru_cache(maxsize=None)
+def template():
+    """One accepted state for all tests of the process, never changed: each test works in its own copy."""
     t = tempfile.TemporaryDirectory()
-    unittest.addModuleCleanup(t.cleanup)
-    Case.template = World(Path(t.name) / "w")
-    Case.template.run("refresh")
-    for r in Case.template.files:               # sample hooks: many files to copy for every test
-        shutil.rmtree(Case.template.t / r / ".git/hooks", ignore_errors=True)
+    atexit.register(t.cleanup)
+    w = World(Path(t.name) / "w")
+    w.run("refresh")
+    return w
 
 
 class Case(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.template = template()
+
     def setUp(self):
         t = tempfile.TemporaryDirectory()
         self.addCleanup(t.cleanup)
