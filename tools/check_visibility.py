@@ -270,6 +270,7 @@ def check(root, deny=None, key=None):
         if q.exists():
             extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html")
                             and x.name not in ("deny.hmac",))
+    extra += sorted((t.root / "brain").glob("grounds-*.json*"))  # ADR-0018: accepted state of the grounds graph and its journal
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
