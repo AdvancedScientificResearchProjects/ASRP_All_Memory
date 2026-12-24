@@ -7,7 +7,7 @@
 **Карта памяти ASRP — публичная запись о ПНИР (Перспективные научно-исследовательские разработки, ASRP): нейронов 249, фактов 1164 (задокументировано 421, заявлено 640, открыто 74, опровергнуто 29), курируемых связей 431 и гипотез 228.** У каждого факта есть документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом.
 
 > **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка), а не что утверждение верно (в данных хранится как `proven`; переименование ждёт владельца, ADR-0010). *заявлено* — так кто-то говорит.
-> Слабые связи — гипотезы. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; журнал заявляет, что статьи рецензируются; записей о рецензировании нет.
+> Слабые связи — гипотезы. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; журнал заявляет, что статьи рецензируются; записи о рецензировании не задокументированы.
 
 <div align="center">
 <picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Карта памяти ASRP: нейронов 249; фактов 1164 (задокументировано 421, заявлено 640, открыто 74, опровергнуто 29); связей 431, гипотез 228; 2026-12-24"></picture>
@@ -202,7 +202,7 @@
 | [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) | Генерируемая публичная витрина: README, llms.txt, оглавления и размеченные области в страницах | `accepted` 2026-12-21 |
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Факты, на которые ссылаются другие репозитории: постоянные якоря, значение и единица | `accepted` 2026-12-21 |
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Хаб-владелец свойства: даты и стадии берутся из профильного хаба | `accepted` 2026-12-21 |
-| [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Модель фактов v-next | `accepted` 2026-12-21 |
+| [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Обратимая проекция фактов v-next | `accepted` 2026-12-21 |
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Происхождение данных на публичной карте | `accepted` 2026-12-22 |
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Реестр противоречий и открытых вопросов памяти | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Свойства по типам сущностей: заявки, курсы, исследования | `proposed` |
@@ -273,7 +273,7 @@ ASRP_All_Memory/
 
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): реестр исследований, публикаций, отчётов и патентных заявок ASRP
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): хаб экосистемы ASRP: что построено, на чём это держится, как стать партнёром или поддержать
-- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): каталог медиа, интервью, статьи и материалы об исследованиях ASRP
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): каталог медиа, интервью, статьи и материалы об ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): документы прессы и публикаций
 - [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): документы Arcanum 12th
 
