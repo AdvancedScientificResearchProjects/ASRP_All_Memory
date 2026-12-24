@@ -8,15 +8,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:23Z'
-    final_url: https://ajmcrr.com/index.php/pub
-    http: 200
-    media_type: text/html
-    bytes: 24215
-    text_sha256: 30eda6b41d7a5719db68930d553204bd29de83bc35329aa94bd54bc0eb611d60
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:53Z'
+  - taken: '2026-12-24T11:24:51Z'
     final_url: https://ajmcrr.com/index.php/pub
     http: 200
     media_type: text/html
@@ -35,7 +27,7 @@
     name: Advanced Scientific Research Projects LLC
     prefix: '10.66082'
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:28Z'
     final_url: https://api.crossref.org/prefixes/10.66082
     http: 200
     media_type: application/json
@@ -62,7 +54,7 @@
     type: journal-article
     doi: 10.1017/s0140525x00574020
   checks:
-  - taken: '2026-12-24T11:08:03Z'
+  - taken: '2026-12-24T11:24:30Z'
     final_url: https://api.crossref.org/works/10.1017/S0140525X00574020
     http: 200
     media_type: application/json
@@ -98,7 +90,7 @@
     type: journal-article
     doi: 10.1017/s1092852925100515
   checks:
-  - taken: '2026-12-24T11:08:03Z'
+  - taken: '2026-12-24T11:24:31Z'
     final_url: https://api.crossref.org/works/10.1017/S1092852925100515
     http: 200
     media_type: application/json
@@ -133,7 +125,7 @@
     type: journal-article
     doi: 10.15761/jbn.1000134
   checks:
-  - taken: '2026-12-24T11:08:04Z'
+  - taken: '2026-12-24T11:24:31Z'
     final_url: https://api.crossref.org/works/10.15761/JBN.1000134
     http: 200
     media_type: application/json
@@ -171,7 +163,7 @@
     type: posted-content
     doi: 10.31219/osf.io/3k7tn
   checks:
-  - taken: '2026-12-24T11:08:04Z'
+  - taken: '2026-12-24T11:24:32Z'
     final_url: https://api.crossref.org/works/10.31219/osf.io/3k7tn
     http: 200
     media_type: application/json
@@ -210,7 +202,7 @@
     type: posted-content
     doi: 10.31219/osf.io/mgpxn
   checks:
-  - taken: '2026-12-24T11:08:05Z'
+  - taken: '2026-12-24T11:24:32Z'
     final_url: https://api.crossref.org/works/10.31219/osf.io/mgpxn
     http: 200
     media_type: application/json
@@ -248,7 +240,7 @@
     type: posted-content
     doi: 10.31219/osf.io/yq5wt
   checks:
-  - taken: '2026-12-24T11:08:06Z'
+  - taken: '2026-12-24T11:24:33Z'
     final_url: https://api.crossref.org/works/10.31219/osf.io/yq5wt
     http: 200
     media_type: application/json
@@ -279,7 +271,7 @@
     type: journal-article
     doi: 10.33140/iimj.02.01.06
   checks:
-  - taken: '2026-12-24T11:08:06Z'
+  - taken: '2026-12-24T11:24:34Z'
     final_url: https://api.crossref.org/works/10.33140/IIMJ.02.01.06
     http: 200
     media_type: application/json
@@ -305,39 +297,25 @@
       Technologies” Based on Biological Entities with Consciousness, Artificial Intelligence, Quantum Computing, and Blockchain: “Banchenko-Market”
       (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)'
     authors:
-    - Founder & CEO (Chief Executive Officer) of Advanced Scientific Research Projects & Association of Sleep Research Projects, Bayqunur
-      Rebuplic of Kazakhstan
     - Denis Yurievich Banchenko
     - Mykhailo Mykhailovich Kapustin
-    - Co-Founder & CTO (Chief Technology Officer) of Advanced Scientific Research Projects & Association of Sleep Research Projects,
-      Berlin The Federal Republic of Germany
     - Vlada Bilovodenko
-    - Co-Founder & CRO (Chief Risk Officer) of Advanced Scientific Research Projects & Association of Sleep Research Projects, Berlin
-      The Federal Republic of Germany
     - Valeria Alexandrovna Ovseannicova
-    - Co-Founder & CBE (Chief Biomedical Engineer) of Advanced Scientific Research Projects & Association of Sleep Research Projects,
-      Kishenev Republic of Moldova
     - Ivan Viktorovich Savelev
-    - CSO (Chief Scientific Oficer) Advanced Scientific Research Projects & Association of Sleep Research Projects, Senior Researcher
-      of DNA Resonance Research foundation, Russia Federation
     - Alireza Sepehri
-    - CPO (Chief Physics Officer) Advanced Scientific Research Projects & Association of Sleep Research Projects, The Islamic Republic
-      of Iran
     - Irina Vladimirovna Grivtsova
-    - Founder & CEO (Chief Executive Officer) of the Stress Relief Center “Strategy”, full member of the Scientific European Society
-      Hanover, Tomsk Russia Federation
     published: '2025-01-23'
     container: Journal of Investment, Banking and Finance
     publisher: Opast Group LLC
     type: journal-article
     doi: 10.33140/jibf.03.01.03
   checks:
-  - taken: '2026-12-24T11:08:07Z'
+  - taken: '2026-12-24T11:24:34Z'
     final_url: https://api.crossref.org/works/10.33140/JIBF.03.01.03
     http: 200
     media_type: application/json
     bytes: null
-    text_sha256: 27d973e0f85c8c7469edbb471942d9afe751d466f8abf955a10b024fecb20e22
+    text_sha256: d5157a2c07c5eb73701ea07a93be93c779699148825e4b14a868f9ca872b40c5
     text_recipe: null
     fields:
     - authors
@@ -358,8 +336,6 @@
     title: Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'
     authors:
     - Banchenko Denis Yurievich
-    - CEO & Founder, Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects , Baykonur
-      Kazakhstan
     - Burilova Tatyana Viktorovna
     - Siberia (Nekhaev) Igor Nikolaevich
     - Mutsalkhanova-Yushchenko Olena Davletkhanovna
@@ -373,37 +349,18 @@
     - Vlada Bilovodenko
     - Savelev Ivan Viktorovich
     - Ilya Sergeevich Blohin
-    - CFO ,Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects, Nicosia Republic
-      of Cyprus
-    - Head of Respiration Science Research, Independent Research Group, Advanced Scientific Research Projects & Association of Sleep
-      Research Projects, Hawaii, United State
-    - CVO, Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects, Nottingham, United
-      Kingdom
-    - CSO, Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects, Orenburg, Russian
-      Federation
-    - Co-Founder & CTO, of Advanced Scientific Research Projects & Association of Sleep Research Projects, Berlin, Germany
-    - Head of Research Department of Human Resources Restoration, of Advanced Scientific Research Projects & Association of Sleep Research
-      Projects, Nicosia Republic of Cyprus
-    - Co-Founder & CCO, Advanced Scientific Research Projects & Association of Sleep Research Projects Switzerland
-    - Forbs “30u30”, Head of Business Development for Alfa API, Alfa ID and Alfa Pay of Alfa Bank, Russian Federation,
-    - Founder & CEO, Stress Relief Center "Strategy", Project Manager, Teacher-Psychologist, Diploma of Sholokhov Moscow State University,
-      Specialization in Neuropsychology, Full member of the Scientific European Society, Hanover, Russian Federation
-    - Writer, Researcher of dreams using the method of mathematical statistics, Kaluga Russian Federation
-    - Auditor and Risk Manager, BRL Risk Consulting GmbH & Co. KG, Berlin Germany
-    - DNA Resonance Research Foundation, Russia Federation
-    - Founder & CEO, Center for Neurotechnology of Sleep and Wakefulness, Moscow, Russian Federation
     published: '2024-06-30'
     container: Japan Journal of Research
     publisher: SciVision Publishers LLC
     type: journal-article
     doi: 10.33425/2690-8077.1119
   checks:
-  - taken: '2026-12-24T11:08:08Z'
+  - taken: '2026-12-24T11:24:35Z'
     final_url: https://api.crossref.org/works/10.33425/2690-8077.1119
     http: 200
     media_type: application/json
     bytes: null
-    text_sha256: cd72444f0a3d27008cf2d731d306ae1289958f4ec999a1d9b9f8028e7276d53b
+    text_sha256: 3061fcaf48a86dd4a5152b3a196c75ed305435df8071bbf4c4345db0a4f463d5
     text_recipe: null
     fields:
     - authors
@@ -431,7 +388,7 @@
     type: journal-article
     doi: 10.3390/bios13060595
   checks:
-  - taken: '2026-12-24T11:08:08Z'
+  - taken: '2026-12-24T11:24:35Z'
     final_url: https://api.crossref.org/works/10.3390/bios13060595
     http: 200
     media_type: application/json
@@ -469,7 +426,7 @@
     type: journal-article
     doi: 10.55186/2413046x_2023_8_8_414
   checks:
-  - taken: '2026-12-24T11:08:09Z'
+  - taken: '2026-12-24T11:24:36Z'
     final_url: https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414
     http: 200
     media_type: application/json
@@ -503,7 +460,7 @@
     type: journal-article
     doi: 10.58372/2835-6276.1206
   checks:
-  - taken: '2026-12-24T11:08:10Z'
+  - taken: '2026-12-24T11:24:37Z'
     final_url: https://api.crossref.org/works/10.58372/2835-6276.1206
     http: 200
     media_type: application/json
@@ -539,7 +496,7 @@
     type: dataset
     doi: 10.66082/asrp-2026-001
   checks:
-  - taken: '2026-12-24T11:08:11Z'
+  - taken: '2026-12-24T11:24:37Z'
     final_url: https://api.crossref.org/works/10.66082/asrp-2026-001
     http: 200
     media_type: application/json
@@ -577,7 +534,7 @@
     type: dataset
     doi: 10.66082/asrp-2026-002
   checks:
-  - taken: '2026-12-24T11:08:11Z'
+  - taken: '2026-12-24T11:24:38Z'
     final_url: https://api.crossref.org/works/10.66082/asrp-2026-002
     http: 200
     media_type: application/json
@@ -611,7 +568,7 @@
     type: dataset
     doi: 10.66082/asrp-2026-003
   checks:
-  - taken: '2026-12-24T11:08:12Z'
+  - taken: '2026-12-24T11:24:39Z'
     final_url: https://api.crossref.org/works/10.66082/asrp-2026-003
     http: 200
     media_type: application/json
@@ -647,7 +604,7 @@
     type: StudyRegistration
     doi: 10.17605/osf.io/gwa9e
   checks:
-  - taken: '2026-12-24T11:08:09Z'
+  - taken: '2026-12-24T11:24:35Z'
     final_url: https://api.datacite.org/dois/10.17605/osf.io/gwa9e
     http: 200
     media_type: application/json
@@ -684,7 +641,7 @@
     type: Preprint
     doi: 10.17605/osf.io/jgubd
   checks:
-  - taken: '2026-12-24T11:08:10Z'
+  - taken: '2026-12-24T11:24:35Z'
     final_url: https://api.datacite.org/dois/10.17605/osf.io/jgubd
     http: 200
     media_type: application/json
@@ -721,7 +678,7 @@
     type: Collection
     doi: 10.17605/osf.io/p9khu
   checks:
-  - taken: '2026-12-24T11:08:10Z'
+  - taken: '2026-12-24T11:24:36Z'
     final_url: https://api.datacite.org/dois/10.17605/osf.io/p9khu
     http: 200
     media_type: application/json
@@ -742,7 +699,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:11Z'
+  - taken: '2026-12-24T11:24:36Z'
     final_url: https://api.datacite.org/dois/10.31219/osf.io/trbq5
     http: 404
     media_type: application/json
@@ -766,7 +723,7 @@
     - 2413-046X
     host_organization_name: Electronic Science
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:28Z'
     final_url: https://api.openalex.org/sources/issn:2413-046X
     http: 200
     media_type: application/json
@@ -795,7 +752,7 @@
     issn:
     - 2515-012X
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:28Z'
     final_url: https://api.openalex.org/sources/issn:2515-012X
     http: 200
     media_type: application/json
@@ -823,7 +780,7 @@
     issn:
     - 2690-8077
   checks:
-  - taken: '2026-12-24T11:08:04Z'
+  - taken: '2026-12-24T11:24:30Z'
     final_url: https://api.openalex.org/sources/issn:2690-8077
     http: 200
     media_type: application/json
@@ -851,7 +808,7 @@
     issn:
     - 2835-6276
   checks:
-  - taken: '2026-12-24T11:08:05Z'
+  - taken: '2026-12-24T11:24:31Z'
     final_url: https://api.openalex.org/sources/issn:2835-6276
     http: 200
     media_type: application/json
@@ -880,7 +837,7 @@
     - 2837-4835
     host_organization_name: OPAST GROUP
   checks:
-  - taken: '2026-12-24T11:08:06Z'
+  - taken: '2026-12-24T11:24:32Z'
     final_url: https://api.openalex.org/sources/issn:2837-4835
     http: 200
     media_type: application/json
@@ -910,7 +867,7 @@
     - 2997-2256
     host_organization_name: OPAST GROUP
   checks:
-  - taken: '2026-12-24T11:08:08Z'
+  - taken: '2026-12-24T11:24:34Z'
     final_url: https://api.openalex.org/sources/issn:2997-2256
     http: 200
     media_type: application/json
@@ -934,21 +891,17 @@
   record:
     type: users
     id: m9h6g
-    published: '2026-03-28'
-    withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:28Z'
     final_url: https://api.osf.io/v2/guids/m9h6g/
     http: 200
     media_type: application/vnd.api+json
     bytes: null
-    text_sha256: 1ddd26c66bda90b6866cf7b2df7fc419355751272c3fabde9796c510ca31adf7
+    text_sha256: a0bd79b071a7d6e1d05cb20d8c32a78591b9aa6f5866af1f66ea81e66b01dedf
     text_recipe: null
     fields:
     - id
-    - published
     - type
-    - withdrawn
   wayback: null
 - url: https://api.osf.io/v2/guids/p9khu/
   class: registry
@@ -965,7 +918,7 @@
     published: '2024-10-06'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:29Z'
     final_url: https://api.osf.io/v2/guids/p9khu/
     http: 200
     media_type: application/vnd.api+json
@@ -985,7 +938,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:04Z'
+  - taken: '2026-12-24T11:24:33Z'
     final_url: https://api.osf.io/v2/guids/vxkum/
     http: 401
     media_type: application/vnd.api+json
@@ -1007,7 +960,7 @@
     published: '2026-03-28'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:05Z'
+  - taken: '2026-12-24T11:24:35Z'
     final_url: https://api.osf.io/v2/nodes/jgt3h/
     http: 200
     media_type: application/vnd.api+json
@@ -1036,7 +989,7 @@
     published: '2024-01-18'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:07Z'
+  - taken: '2026-12-24T11:24:37Z'
     final_url: https://api.osf.io/v2/preprints/mgpxn/
     http: 200
     media_type: application/vnd.api+json
@@ -1065,7 +1018,7 @@
     published: '2024-10-07'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:08Z'
+  - taken: '2026-12-24T11:24:38Z'
     final_url: https://api.osf.io/v2/preprints/yq5wt/
     http: 200
     media_type: application/vnd.api+json
@@ -1092,7 +1045,7 @@
     published: '2026-01-25'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:10Z'
+  - taken: '2026-12-24T11:24:40Z'
     final_url: https://api.osf.io/v2/registrations/gwa9e/
     http: 200
     media_type: application/vnd.api+json
@@ -1122,7 +1075,7 @@
     published: '2024-07-26'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:12Z'
+  - taken: '2026-12-24T11:24:42Z'
     final_url: https://api.osf.io/v2/registrations/jgubd/
     http: 200
     media_type: application/vnd.api+json
@@ -1156,7 +1109,7 @@
     locations:
     - Baikonur, Kazakhstan
   checks:
-  - taken: '2026-12-24T11:08:17Z'
+  - taken: '2026-12-24T11:24:40Z'
     final_url: https://api.ror.org/v2/organizations/03v7hjb52
     http: 200
     media_type: application/json
@@ -1177,7 +1130,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:18Z'
+  - taken: '2026-12-24T11:24:42Z'
     final_url: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
     http: 403
     media_type: text/html
@@ -1193,7 +1146,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:19Z'
+  - taken: '2026-12-24T11:24:43Z'
     final_url: https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir
     http: 403
     media_type: text/html
@@ -1208,7 +1161,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:24Z'
+  - taken: '2026-12-24T11:24:54Z'
     final_url: https://bmjopen.bmj.com/content/3/5/e002800
     http: 403
     media_type: text/html
@@ -1235,7 +1188,7 @@
     type: journal-article
     doi: 10.1001/jama.279.13.1005
   checks:
-  - taken: '2026-12-24T11:08:12Z'
+  - taken: '2026-12-24T11:24:39Z'
     final_url: https://api.crossref.org/works/10.1001/jama.279.13.1005
     http: 200
     media_type: application/json
@@ -1304,7 +1257,7 @@
     type: journal-article
     doi: 10.1001/jamapsychiatry.2024.3702
   checks:
-  - taken: '2026-12-24T11:08:13Z'
+  - taken: '2026-12-24T11:24:40Z'
     final_url: https://api.crossref.org/works/10.1001/jamapsychiatry.2024.3702
     http: 200
     media_type: application/json
@@ -1343,7 +1296,7 @@
     type: journal-article
     doi: 10.1002/14651858.cd013778.pub2
   checks:
-  - taken: '2026-12-24T11:08:14Z'
+  - taken: '2026-12-24T11:24:40Z'
     final_url: https://api.crossref.org/works/10.1002/14651858.CD013778.pub2
     http: 200
     media_type: application/json
@@ -1377,7 +1330,7 @@
     type: journal-article
     doi: 10.1002/acp.1165
   checks:
-  - taken: '2026-12-24T11:08:14Z'
+  - taken: '2026-12-24T11:24:41Z'
     final_url: https://api.crossref.org/works/10.1002/acp.1165
     http: 200
     media_type: application/json
@@ -1416,7 +1369,7 @@
     type: journal-article
     doi: 10.1002/bem.20523
   checks:
-  - taken: '2026-12-24T11:08:15Z'
+  - taken: '2026-12-24T11:24:42Z'
     final_url: https://api.crossref.org/works/10.1002/bem.20523
     http: 200
     media_type: application/json
@@ -1450,7 +1403,7 @@
     type: journal-article
     doi: 10.1002/bem.22445
   checks:
-  - taken: '2026-12-24T11:08:16Z'
+  - taken: '2026-12-24T11:24:42Z'
     final_url: https://api.crossref.org/works/10.1002/bem.22445
     http: 200
     media_type: application/json
@@ -1482,7 +1435,7 @@
     type: journal-article
     doi: 10.1007/s00216-003-2101-0
   checks:
-  - taken: '2026-12-24T11:08:16Z'
+  - taken: '2026-12-24T11:24:43Z'
     final_url: https://api.crossref.org/works/10.1007/s00216-003-2101-0
     http: 200
     media_type: application/json
@@ -1516,7 +1469,7 @@
     type: journal-article
     doi: 10.1007/s00426-018-1066-8
   checks:
-  - taken: '2026-12-24T11:08:17Z'
+  - taken: '2026-12-24T11:24:44Z'
     final_url: https://api.crossref.org/works/10.1007/s00426-018-1066-8
     http: 200
     media_type: application/json
@@ -1558,7 +1511,7 @@
     notices:
     - correction 10.1007/s10484-021-09526-y
   checks:
-  - taken: '2026-12-24T11:08:17Z'
+  - taken: '2026-12-24T11:24:44Z'
     final_url: https://api.crossref.org/works/10.1007/s10484-020-09466-z
     http: 200
     media_type: application/json
@@ -1594,7 +1547,7 @@
     notices:
     - correction 10.1007/s11013-025-09935-2
   checks:
-  - taken: '2026-12-24T11:08:18Z'
+  - taken: '2026-12-24T11:24:45Z'
     final_url: https://api.crossref.org/works/10.1007/s11013-023-09844-2
     http: 200
     media_type: application/json
@@ -1628,7 +1581,7 @@
     type: journal-article
     doi: 10.1007/s12529-009-9062-4
   checks:
-  - taken: '2026-12-24T11:08:19Z'
+  - taken: '2026-12-24T11:24:46Z'
     final_url: https://api.crossref.org/works/10.1007/s12529-009-9062-4
     http: 200
     media_type: application/json
@@ -1664,7 +1617,7 @@
     type: journal-article
     doi: 10.1007/s12539-009-0036-7
   checks:
-  - taken: '2026-12-24T11:08:20Z'
+  - taken: '2026-12-24T11:24:46Z'
     final_url: https://api.crossref.org/works/10.1007/s12539-009-0036-7
     http: 200
     media_type: application/json
@@ -1700,7 +1653,7 @@
     type: journal-article
     doi: 10.1016/j.apmr.2023.04.014
   checks:
-  - taken: '2026-12-24T11:08:20Z'
+  - taken: '2026-12-24T11:24:47Z'
     final_url: https://api.crossref.org/works/10.1016/j.apmr.2023.04.014
     http: 200
     media_type: application/json
@@ -1739,7 +1692,7 @@
     type: journal-article
     doi: 10.1016/j.bbi.2026.106789
   checks:
-  - taken: '2026-12-24T11:08:21Z'
+  - taken: '2026-12-24T11:24:48Z'
     final_url: https://api.crossref.org/works/10.1016/j.bbi.2026.106789
     http: 200
     media_type: application/json
@@ -1774,7 +1727,7 @@
     type: journal-article
     doi: 10.1016/j.bioelechem.2004.04.002
   checks:
-  - taken: '2026-12-24T11:08:21Z'
+  - taken: '2026-12-24T11:24:48Z'
     final_url: https://api.crossref.org/works/10.1016/j.bioelechem.2004.04.002
     http: 200
     media_type: application/json
@@ -1809,7 +1762,7 @@
     type: journal-article
     doi: 10.1016/j.bioelechem.2004.04.003
   checks:
-  - taken: '2026-12-24T11:08:22Z'
+  - taken: '2026-12-24T11:24:49Z'
     final_url: https://api.crossref.org/works/10.1016/j.bioelechem.2004.04.003
     http: 200
     media_type: application/json
@@ -1845,7 +1798,7 @@
     type: journal-article
     doi: 10.1016/j.biopsycho.2014.11.004
   checks:
-  - taken: '2026-12-24T11:08:23Z'
+  - taken: '2026-12-24T11:24:49Z'
     final_url: https://api.crossref.org/works/10.1016/j.biopsycho.2014.11.004
     http: 200
     media_type: application/json
@@ -1884,7 +1837,7 @@
     type: journal-article
     doi: 10.1016/j.bios.2021.113767
   checks:
-  - taken: '2026-12-24T11:08:23Z'
+  - taken: '2026-12-24T11:24:50Z'
     final_url: https://api.crossref.org/works/10.1016/j.bios.2021.113767
     http: 200
     media_type: application/json
@@ -1916,7 +1869,7 @@
     type: journal-article
     doi: 10.1016/j.biotno.2026.01.002
   checks:
-  - taken: '2026-12-24T11:08:24Z'
+  - taken: '2026-12-24T11:24:51Z'
     final_url: https://api.crossref.org/works/10.1016/j.biotno.2026.01.002
     http: 200
     media_type: application/json
@@ -1946,7 +1899,7 @@
     type: journal-article
     doi: 10.1016/j.ceramint.2004.03.005
   checks:
-  - taken: '2026-12-24T11:08:25Z'
+  - taken: '2026-12-24T11:24:51Z'
     final_url: https://api.crossref.org/works/10.1016/j.ceramint.2004.03.005
     http: 200
     media_type: application/json
@@ -1978,7 +1931,7 @@
     type: journal-article
     doi: 10.1016/j.cognition.2006.03.004
   checks:
-  - taken: '2026-12-24T11:08:25Z'
+  - taken: '2026-12-24T11:24:52Z'
     final_url: https://api.crossref.org/works/10.1016/j.cognition.2006.03.004
     http: 200
     media_type: application/json
@@ -2013,7 +1966,7 @@
     type: journal-article
     doi: 10.1016/j.concog.2012.07.003
   checks:
-  - taken: '2026-12-24T11:08:26Z'
+  - taken: '2026-12-24T11:24:53Z'
     final_url: https://api.crossref.org/works/10.1016/j.concog.2012.07.003
     http: 200
     media_type: application/json
@@ -2050,7 +2003,7 @@
     type: journal-article
     doi: 10.1016/j.concog.2014.06.011
   checks:
-  - taken: '2026-12-24T11:08:26Z'
+  - taken: '2026-12-24T11:24:53Z'
     final_url: https://api.crossref.org/works/10.1016/j.concog.2014.06.011
     http: 200
     media_type: application/json
@@ -2085,7 +2038,7 @@
     type: journal-article
     doi: 10.1016/j.concog.2016.06.002
   checks:
-  - taken: '2026-12-24T11:08:27Z'
+  - taken: '2026-12-24T11:24:54Z'
     final_url: https://api.crossref.org/works/10.1016/j.concog.2016.06.002
     http: 200
     media_type: application/json
@@ -2120,7 +2073,7 @@
     type: journal-article
     doi: 10.1016/j.ctim.2019.03.005
   checks:
-  - taken: '2026-12-24T11:08:28Z'
+  - taken: '2026-12-24T11:24:55Z'
     final_url: https://api.crossref.org/works/10.1016/j.ctim.2019.03.005
     http: 200
     media_type: application/json
@@ -2157,7 +2110,7 @@
     type: journal-article
     doi: 10.1016/j.ctim.2025.103299
   checks:
-  - taken: '2026-12-24T11:08:28Z'
+  - taken: '2026-12-24T11:24:55Z'
     final_url: https://api.crossref.org/works/10.1016/j.ctim.2025.103299
     http: 200
     media_type: application/json
@@ -2190,7 +2143,7 @@
     type: journal-article
     doi: 10.1016/j.cub.2004.11.027
   checks:
-  - taken: '2026-12-24T11:08:29Z'
+  - taken: '2026-12-24T11:24:56Z'
     final_url: https://api.crossref.org/works/10.1016/j.cub.2004.11.027
     http: 200
     media_type: application/json
@@ -2241,7 +2194,7 @@
     type: journal-article
     doi: 10.1016/j.cub.2021.01.026
   checks:
-  - taken: '2026-12-24T11:08:30Z'
+  - taken: '2026-12-24T11:24:56Z'
     final_url: https://api.crossref.org/works/10.1016/j.cub.2021.01.026
     http: 200
     media_type: application/json
@@ -2276,7 +2229,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2006.06.004
   checks:
-  - taken: '2026-12-24T11:08:30Z'
+  - taken: '2026-12-24T11:24:57Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2006.06.004
     http: 200
     media_type: application/json
@@ -2308,7 +2261,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2008.04.001
   checks:
-  - taken: '2026-12-24T11:08:31Z'
+  - taken: '2026-12-24T11:24:58Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2008.04.001
     http: 200
     media_type: application/json
@@ -2341,7 +2294,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2011.08.003
   checks:
-  - taken: '2026-12-24T11:08:31Z'
+  - taken: '2026-12-24T11:24:58Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2011.08.003
     http: 200
     media_type: application/json
@@ -2373,7 +2326,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2016.12.002
   checks:
-  - taken: '2026-12-24T11:08:32Z'
+  - taken: '2026-12-24T11:24:59Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2016.12.002
     http: 200
     media_type: application/json
@@ -2405,7 +2358,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2016.12.003
   checks:
-  - taken: '2026-12-24T11:08:33Z'
+  - taken: '2026-12-24T11:25:00Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2016.12.003
     http: 200
     media_type: application/json
@@ -2442,7 +2395,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2023.02.002
   checks:
-  - taken: '2026-12-24T11:08:34Z'
+  - taken: '2026-12-24T11:25:00Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2023.02.002
     http: 200
     media_type: application/json
@@ -2475,7 +2428,7 @@
     type: journal-article
     doi: 10.1016/j.explore.2023.10.011
   checks:
-  - taken: '2026-12-24T11:08:34Z'
+  - taken: '2026-12-24T11:25:01Z'
     final_url: https://api.crossref.org/works/10.1016/j.explore.2023.10.011
     http: 200
     media_type: application/json
@@ -2508,7 +2461,7 @@
     type: journal-article
     doi: 10.1016/j.intell.2016.11.004
   checks:
-  - taken: '2026-12-24T11:08:35Z'
+  - taken: '2026-12-24T11:25:01Z'
     final_url: https://api.crossref.org/works/10.1016/j.intell.2016.11.004
     http: 200
     media_type: application/json
@@ -2544,7 +2497,7 @@
     type: journal-article
     doi: 10.1016/j.jclinepi.2025.111787
   checks:
-  - taken: '2026-12-24T11:08:35Z'
+  - taken: '2026-12-24T11:25:02Z'
     final_url: https://api.crossref.org/works/10.1016/j.jclinepi.2025.111787
     http: 200
     media_type: application/json
@@ -2582,7 +2535,7 @@
     type: journal-article
     doi: 10.1016/j.neubiorev.2015.09.009
   checks:
-  - taken: '2026-12-24T11:08:36Z'
+  - taken: '2026-12-24T11:25:03Z'
     final_url: https://api.crossref.org/works/10.1016/j.neubiorev.2015.09.009
     http: 200
     media_type: application/json
@@ -2624,7 +2577,7 @@
     type: journal-article
     doi: 10.1016/j.neubiorev.2022.104711
   checks:
-  - taken: '2026-12-24T11:08:37Z'
+  - taken: '2026-12-24T11:25:04Z'
     final_url: https://api.crossref.org/works/10.1016/j.neubiorev.2022.104711
     http: 200
     media_type: application/json
@@ -2657,7 +2610,7 @@
     type: journal-article
     doi: 10.1016/j.plrev.2013.08.002
   checks:
-  - taken: '2026-12-24T11:08:37Z'
+  - taken: '2026-12-24T11:25:04Z'
     final_url: https://api.crossref.org/works/10.1016/j.plrev.2013.08.002
     http: 200
     media_type: application/json
@@ -2693,7 +2646,7 @@
     type: journal-article
     doi: 10.1016/j.plrev.2022.05.004
   checks:
-  - taken: '2026-12-24T11:08:38Z'
+  - taken: '2026-12-24T11:25:05Z'
     final_url: https://api.crossref.org/works/10.1016/j.plrev.2022.05.004
     http: 200
     media_type: application/json
@@ -2726,7 +2679,7 @@
     type: journal-article
     doi: 10.1016/j.tics.2014.03.003
   checks:
-  - taken: '2026-12-24T11:08:39Z'
+  - taken: '2026-12-24T11:25:06Z'
     final_url: https://api.crossref.org/works/10.1016/j.tics.2014.03.003
     http: 200
     media_type: application/json
@@ -2759,7 +2712,7 @@
     type: journal-article
     doi: 10.1016/s0140-6736(02)07816-9
   checks:
-  - taken: '2026-12-24T11:08:39Z'
+  - taken: '2026-12-24T11:25:06Z'
     final_url: https://api.crossref.org/works/10.1016/s0140-6736(02)07816-9
     http: 200
     media_type: application/json
@@ -2795,7 +2748,7 @@
     type: journal-article
     doi: 10.1016/s1388-2457(02)00057-3
   checks:
-  - taken: '2026-12-24T11:08:40Z'
+  - taken: '2026-12-24T11:25:07Z'
     final_url: https://api.crossref.org/works/10.1016/s1388-2457(02)00057-3
     http: 200
     media_type: application/json
@@ -2827,7 +2780,7 @@
     type: journal-article
     doi: 10.1017/s0140525x00574020
   checks:
-  - taken: '2026-12-24T11:08:40Z'
+  - taken: '2026-12-24T11:25:07Z'
     final_url: https://api.crossref.org/works/10.1017/S0140525X00574020
     http: 200
     media_type: application/json
@@ -2863,7 +2816,7 @@
     type: journal-article
     doi: 10.1017/s1092852925100515
   checks:
-  - taken: '2026-12-24T11:08:41Z'
+  - taken: '2026-12-24T11:25:08Z'
     final_url: https://api.crossref.org/works/10.1017/S1092852925100515
     http: 200
     media_type: application/json
@@ -2897,7 +2850,7 @@
     type: journal-article
     doi: 10.1017/s0033291717001003
   checks:
-  - taken: '2026-12-24T11:08:42Z'
+  - taken: '2026-12-24T11:25:09Z'
     final_url: https://api.crossref.org/works/10.1017/s0033291717001003
     http: 200
     media_type: application/json
@@ -2933,7 +2886,7 @@
     type: journal-article
     doi: 10.1017/s1092852925100515
   checks:
-  - taken: '2026-12-24T11:08:42Z'
+  - taken: '2026-12-24T11:25:09Z'
     final_url: https://api.crossref.org/works/10.1017/s1092852925100515
     http: 200
     media_type: application/json
@@ -2970,7 +2923,7 @@
     type: journal-article
     doi: 10.1021/acs.jpcb.3c07936
   checks:
-  - taken: '2026-12-24T11:08:43Z'
+  - taken: '2026-12-24T11:25:10Z'
     final_url: https://api.crossref.org/works/10.1021/acs.jpcb.3c07936
     http: 200
     media_type: application/json
@@ -3002,7 +2955,7 @@
     type: journal-article
     doi: 10.1021/cr068107d
   checks:
-  - taken: '2026-12-24T11:08:44Z'
+  - taken: '2026-12-24T11:25:11Z'
     final_url: https://api.crossref.org/works/10.1021/cr068107d
     http: 200
     media_type: application/json
@@ -3034,7 +2987,7 @@
     type: journal-article
     doi: 10.1023/a:1015637127504
   checks:
-  - taken: '2026-12-24T11:08:44Z'
+  - taken: '2026-12-24T11:25:11Z'
     final_url: https://api.crossref.org/works/10.1023/a:1015637127504
     http: 200
     media_type: application/json
@@ -3066,7 +3019,7 @@
     type: journal-article
     doi: 10.1037/0003-066x.40.11.1219
   checks:
-  - taken: '2026-12-24T11:08:45Z'
+  - taken: '2026-12-24T11:25:12Z'
     final_url: https://api.crossref.org/works/10.1037/0003-066x.40.11.1219
     http: 200
     media_type: application/json
@@ -3098,7 +3051,7 @@
     type: journal-article
     doi: 10.1037/0003-066x.54.3.182
   checks:
-  - taken: '2026-12-24T11:08:46Z'
+  - taken: '2026-12-24T11:25:13Z'
     final_url: https://api.crossref.org/works/10.1037/0003-066x.54.3.182
     http: 200
     media_type: application/json
@@ -3131,7 +3084,7 @@
     type: journal-article
     doi: 10.1037/0033-2909.125.4.387
   checks:
-  - taken: '2026-12-24T11:08:46Z'
+  - taken: '2026-12-24T11:25:13Z'
     final_url: https://api.crossref.org/works/10.1037/0033-2909.125.4.387
     http: 200
     media_type: application/json
@@ -3164,7 +3117,7 @@
     type: journal-article
     doi: 10.1037/a0013264
   checks:
-  - taken: '2026-12-24T11:08:47Z'
+  - taken: '2026-12-24T11:25:14Z'
     final_url: https://api.crossref.org/works/10.1037/a0013264
     http: 200
     media_type: application/json
@@ -3201,7 +3154,7 @@
     - correction 10.1037/a0020840
     - correction 10.1037/bul0000008
   checks:
-  - taken: '2026-12-24T11:08:47Z'
+  - taken: '2026-12-24T11:25:15Z'
     final_url: https://api.crossref.org/works/10.1037/a0019457
     http: 200
     media_type: application/json
@@ -3234,7 +3187,7 @@
     type: journal-article
     doi: 10.1037/a0021524
   checks:
-  - taken: '2026-12-24T11:08:48Z'
+  - taken: '2026-12-24T11:25:15Z'
     final_url: https://api.crossref.org/works/10.1037/a0021524
     http: 200
     media_type: application/json
@@ -3269,7 +3222,7 @@
     type: journal-article
     doi: 10.1037/a0022790
   checks:
-  - taken: '2026-12-24T11:08:49Z'
+  - taken: '2026-12-24T11:25:16Z'
     final_url: https://api.crossref.org/works/10.1037/a0022790
     http: 200
     media_type: application/json
@@ -3303,7 +3256,7 @@
     type: journal-article
     doi: 10.1037/a0029008
   checks:
-  - taken: '2026-12-24T11:08:49Z'
+  - taken: '2026-12-24T11:25:16Z'
     final_url: https://api.crossref.org/works/10.1037/a0029008
     http: 200
     media_type: application/json
@@ -3335,7 +3288,7 @@
     type: journal-article
     doi: 10.1037/a0029487
   checks:
-  - taken: '2026-12-24T11:08:50Z'
+  - taken: '2026-12-24T11:25:17Z'
     final_url: https://api.crossref.org/works/10.1037/a0029487
     http: 200
     media_type: application/json
@@ -3370,7 +3323,7 @@
     type: journal-article
     doi: 10.1037/a0029709
   checks:
-  - taken: '2026-12-24T11:08:50Z'
+  - taken: '2026-12-24T11:25:18Z'
     final_url: https://api.crossref.org/works/10.1037/a0029709
     http: 200
     media_type: application/json
@@ -3404,7 +3357,7 @@
     type: journal-article
     doi: 10.1037/a0036329
   checks:
-  - taken: '2026-12-24T11:08:51Z'
+  - taken: '2026-12-24T11:25:18Z'
     final_url: https://api.crossref.org/works/10.1037/a0036329
     http: 200
     media_type: application/json
@@ -3436,7 +3389,7 @@
     type: journal-article
     doi: 10.1037/amp0000236
   checks:
-  - taken: '2026-12-24T11:08:52Z'
+  - taken: '2026-12-24T11:25:19Z'
     final_url: https://api.crossref.org/works/10.1037/amp0000236
     http: 200
     media_type: application/json
@@ -3475,7 +3428,7 @@
     type: journal-article
     doi: 10.1037/bul0000128
   checks:
-  - taken: '2026-12-24T11:08:52Z'
+  - taken: '2026-12-24T11:25:19Z'
     final_url: https://api.crossref.org/works/10.1037/bul0000128
     http: 200
     media_type: application/json
@@ -3507,7 +3460,7 @@
     type: journal-article
     doi: 10.1038/318419a0
   checks:
-  - taken: '2026-12-24T11:08:53Z'
+  - taken: '2026-12-24T11:25:20Z'
     final_url: https://api.crossref.org/works/10.1038/318419a0
     http: 200
     media_type: application/json
@@ -3542,7 +3495,7 @@
     type: journal-article
     doi: 10.1038/nn.2727
   checks:
-  - taken: '2026-12-24T11:08:53Z'
+  - taken: '2026-12-24T11:25:21Z'
     final_url: https://api.crossref.org/works/10.1038/nn.2727
     http: 200
     media_type: application/json
@@ -3582,7 +3535,7 @@
     notices:
     - erratum 10.1038/nrn3502
   checks:
-  - taken: '2026-12-24T11:08:54Z'
+  - taken: '2026-12-24T11:25:21Z'
     final_url: https://api.crossref.org/works/10.1038/nrn3475
     http: 200
     media_type: application/json
@@ -3616,7 +3569,7 @@
     type: journal-article
     doi: 10.1038/nrn3976
   checks:
-  - taken: '2026-12-24T11:08:55Z'
+  - taken: '2026-12-24T11:25:22Z'
     final_url: https://api.crossref.org/works/10.1038/nrn3976
     http: 200
     media_type: application/json
@@ -3654,7 +3607,7 @@
     type: journal-article
     doi: 10.1038/s41586-019-0972-2
   checks:
-  - taken: '2026-12-24T11:08:56Z'
+  - taken: '2026-12-24T11:25:23Z'
     final_url: https://api.crossref.org/works/10.1038/s41586-019-0972-2
     http: 200
     media_type: application/json
@@ -3721,7 +3674,7 @@
     type: journal-article
     doi: 10.1038/s41586-021-03253-4
   checks:
-  - taken: '2026-12-24T11:08:56Z'
+  - taken: '2026-12-24T11:25:23Z'
     final_url: https://api.crossref.org/works/10.1038/s41586-021-03253-4
     http: 200
     media_type: application/json
@@ -3755,7 +3708,7 @@
     type: journal-article
     doi: 10.1038/s41598-017-10957-z
   checks:
-  - taken: '2026-12-24T11:08:57Z'
+  - taken: '2026-12-24T11:25:24Z'
     final_url: https://api.crossref.org/works/10.1038/s41598-017-10957-z
     http: 200
     media_type: application/json
@@ -3792,7 +3745,7 @@
     type: journal-article
     doi: 10.1038/s41598-019-41895-7
   checks:
-  - taken: '2026-12-24T11:08:57Z'
+  - taken: '2026-12-24T11:25:25Z'
     final_url: https://api.crossref.org/works/10.1038/s41598-019-41895-7
     http: 200
     media_type: application/json
@@ -3831,7 +3784,7 @@
     type: journal-article
     doi: 10.1038/s41598-019-45812-w
   checks:
-  - taken: '2026-12-24T11:08:58Z'
+  - taken: '2026-12-24T11:25:25Z'
     final_url: https://api.crossref.org/works/10.1038/s41598-019-45812-w
     http: 200
     media_type: application/json
@@ -3867,7 +3820,7 @@
     type: journal-article
     doi: 10.1038/s41598-023-31361-w
   checks:
-  - taken: '2026-12-24T11:08:59Z'
+  - taken: '2026-12-24T11:25:26Z'
     final_url: https://api.crossref.org/works/10.1038/s41598-023-31361-w
     http: 200
     media_type: application/json
@@ -3903,7 +3856,7 @@
     type: journal-article
     doi: 10.1038/srep01319
   checks:
-  - taken: '2026-12-24T11:08:59Z'
+  - taken: '2026-12-24T11:25:27Z'
     final_url: https://api.crossref.org/works/10.1038/srep01319
     http: 200
     media_type: application/json
@@ -3941,7 +3894,7 @@
     type: journal-article
     doi: 10.1073/pnas.1322174111
   checks:
-  - taken: '2026-12-24T11:09:00Z'
+  - taken: '2026-12-24T11:25:27Z'
     final_url: https://api.crossref.org/works/10.1073/pnas.1322174111
     http: 200
     media_type: application/json
@@ -3981,7 +3934,7 @@
     type: journal-article
     doi: 10.1073/pnas.1605941113
   checks:
-  - taken: '2026-12-24T11:09:00Z'
+  - taken: '2026-12-24T11:25:28Z'
     final_url: https://api.crossref.org/works/10.1073/pnas.1605941113
     http: 200
     media_type: application/json
@@ -4015,7 +3968,7 @@
     type: journal-article
     doi: 10.1073/pnas.89.16.7683
   checks:
-  - taken: '2026-12-24T11:09:01Z'
+  - taken: '2026-12-24T11:25:28Z'
     final_url: https://api.crossref.org/works/10.1073/pnas.89.16.7683
     http: 200
     media_type: application/json
@@ -4048,7 +4001,7 @@
     type: journal-article
     doi: 10.1080/01621459.1989.10478847
   checks:
-  - taken: '2026-12-24T11:09:02Z'
+  - taken: '2026-12-24T11:25:29Z'
     final_url: https://api.crossref.org/works/10.1080/01621459.1989.10478847
     http: 200
     media_type: application/json
@@ -4083,7 +4036,7 @@
     type: journal-article
     doi: 10.1080/15368378.2019.1641719
   checks:
-  - taken: '2026-12-24T11:09:02Z'
+  - taken: '2026-12-24T11:25:30Z'
     final_url: https://api.crossref.org/works/10.1080/15368378.2019.1641719
     http: 200
     media_type: application/json
@@ -4115,7 +4068,7 @@
     type: journal-article
     doi: 10.1088/0264-9381/14/4/002
   checks:
-  - taken: '2026-12-24T11:09:03Z'
+  - taken: '2026-12-24T11:25:30Z'
     final_url: https://api.crossref.org/works/10.1088/0264-9381/14/4/002
     http: 200
     media_type: application/json
@@ -4151,7 +4104,7 @@
     type: journal-article
     doi: 10.1088/1674-1137/abddae
   checks:
-  - taken: '2026-12-24T11:09:03Z'
+  - taken: '2026-12-24T11:25:31Z'
     final_url: https://api.crossref.org/works/10.1088/1674-1137/abddae
     http: 200
     media_type: application/json
@@ -4186,7 +4139,7 @@
     type: journal-article
     doi: 10.1093/sleep/32.9.1191
   checks:
-  - taken: '2026-12-24T11:09:04Z'
+  - taken: '2026-12-24T11:25:31Z'
     final_url: https://api.crossref.org/works/10.1093/sleep/32.9.1191
     http: 200
     media_type: application/json
@@ -4223,7 +4176,7 @@
     type: journal-article
     doi: 10.1093/sleepadvances/zpaf013
   checks:
-  - taken: '2026-12-24T11:09:05Z'
+  - taken: '2026-12-24T11:25:32Z'
     final_url: https://api.crossref.org/works/10.1093/sleepadvances/zpaf013
     http: 200
     media_type: application/json
@@ -4255,7 +4208,7 @@
     type: journal-article
     doi: 10.1097/00005053-198312000-00006
   checks:
-  - taken: '2026-12-24T11:09:05Z'
+  - taken: '2026-12-24T11:25:33Z'
     final_url: https://api.crossref.org/works/10.1097/00005053-198312000-00006
     http: 200
     media_type: application/json
@@ -4319,7 +4272,7 @@
     notices:
     - correction 10.1098/rsos.231080
   checks:
-  - taken: '2026-12-24T11:09:06Z'
+  - taken: '2026-12-24T11:25:33Z'
     final_url: https://api.crossref.org/works/10.1098/rsos.191375
     http: 200
     media_type: application/json
@@ -4382,7 +4335,7 @@
     type: journal-article
     doi: 10.1098/rsos.231080
   checks:
-  - taken: '2026-12-24T11:09:06Z'
+  - taken: '2026-12-24T11:25:34Z'
     final_url: https://api.crossref.org/works/10.1098/rsos.231080
     http: 200
     media_type: application/json
@@ -4415,7 +4368,7 @@
     type: journal-article
     doi: 10.1098/rspa.1934.0173
   checks:
-  - taken: '2026-12-24T11:09:07Z'
+  - taken: '2026-12-24T11:25:35Z'
     final_url: https://api.crossref.org/works/10.1098/rspa.1934.0173
     http: 200
     media_type: application/json
@@ -4447,7 +4400,7 @@
     type: journal-article
     doi: 10.1103/physreve.61.4194
   checks:
-  - taken: '2026-12-24T11:09:08Z'
+  - taken: '2026-12-24T11:25:35Z'
     final_url: https://api.crossref.org/works/10.1103/PhysRevE.61.4194
     http: 200
     media_type: application/json
@@ -4481,7 +4434,7 @@
     type: journal-article
     doi: 10.1103/physreve.65.061901
   checks:
-  - taken: '2026-12-24T11:09:08Z'
+  - taken: '2026-12-24T11:25:36Z'
     final_url: https://api.crossref.org/works/10.1103/PhysRevE.65.061901
     http: 200
     media_type: application/json
@@ -4543,7 +4496,7 @@
     type: journal-article
     doi: 10.1103/physrevlett.118.221102
   checks:
-  - taken: '2026-12-24T11:09:09Z'
+  - taken: '2026-12-24T11:25:36Z'
     final_url: https://api.crossref.org/works/10.1103/physrevlett.118.221102
     http: 200
     media_type: application/json
@@ -4576,7 +4529,7 @@
     type: journal-article
     doi: 10.1103/revmodphys.83.11
   checks:
-  - taken: '2026-12-24T11:09:09Z'
+  - taken: '2026-12-24T11:25:37Z'
     final_url: https://api.crossref.org/works/10.1103/revmodphys.83.11
     http: 200
     media_type: application/json
@@ -4609,7 +4562,7 @@
     type: journal-article
     doi: 10.1109/19.206671
   checks:
-  - taken: '2026-12-24T11:09:10Z'
+  - taken: '2026-12-24T11:25:38Z'
     final_url: https://api.crossref.org/works/10.1109/19.206671
     http: 200
     media_type: application/json
@@ -4644,7 +4597,7 @@
     type: proceedings-article
     doi: 10.1109/icsai.2012.6223314
   checks:
-  - taken: '2026-12-24T11:09:11Z'
+  - taken: '2026-12-24T11:25:38Z'
     final_url: https://api.crossref.org/works/10.1109/ICSAI.2012.6223314
     http: 200
     media_type: application/json
@@ -4676,7 +4629,7 @@
     type: journal-article
     doi: 10.1109/proc.1966.4634
   checks:
-  - taken: '2026-12-24T11:09:11Z'
+  - taken: '2026-12-24T11:25:39Z'
     final_url: https://api.crossref.org/works/10.1109/proc.1966.4634
     http: 200
     media_type: application/json
@@ -4708,7 +4661,7 @@
     type: journal-article
     doi: 10.1109/proc.1978.11080
   checks:
-  - taken: '2026-12-24T11:09:12Z'
+  - taken: '2026-12-24T11:25:40Z'
     final_url: https://api.crossref.org/works/10.1109/proc.1978.11080
     http: 200
     media_type: application/json
@@ -4741,7 +4694,7 @@
     type: journal-article
     doi: 10.1111/jsr.13786
   checks:
-  - taken: '2026-12-24T11:09:12Z'
+  - taken: '2026-12-24T11:25:40Z'
     final_url: https://api.crossref.org/works/10.1111/jsr.13786
     http: 200
     media_type: application/json
@@ -4777,7 +4730,7 @@
     type: journal-article
     doi: 10.1126/science.1193147
   checks:
-  - taken: '2026-12-24T11:09:13Z'
+  - taken: '2026-12-24T11:25:41Z'
     final_url: https://api.crossref.org/works/10.1126/science.1193147
     http: 200
     media_type: application/json
@@ -4813,7 +4766,7 @@
     type: journal-article
     doi: 10.1126/science.290.5490.350
   checks:
-  - taken: '2026-12-24T11:09:14Z'
+  - taken: '2026-12-24T11:25:41Z'
     final_url: https://api.crossref.org/works/10.1126/science.290.5490.350
     http: 200
     media_type: application/json
@@ -4846,7 +4799,7 @@
     type: journal-article
     doi: 10.1126/science.aaw4325
   checks:
-  - taken: '2026-12-24T11:09:14Z'
+  - taken: '2026-12-24T11:25:42Z'
     final_url: https://api.crossref.org/works/10.1126/science.aaw4325
     http: 200
     media_type: application/json
@@ -4888,7 +4841,7 @@
     type: journal-article
     doi: 10.1136/bmj.39465.451748.ad
   checks:
-  - taken: '2026-12-24T11:09:15Z'
+  - taken: '2026-12-24T11:25:43Z'
     final_url: https://api.crossref.org/works/10.1136/bmj.39465.451748.ad
     http: 200
     media_type: application/json
@@ -4920,7 +4873,7 @@
     type: journal-article
     doi: 10.1142/s2424942425500045
   checks:
-  - taken: '2026-12-24T11:09:15Z'
+  - taken: '2026-12-24T11:25:43Z'
     final_url: https://api.crossref.org/works/10.1142/S2424942425500045
     http: 200
     media_type: application/json
@@ -4952,7 +4905,7 @@
     type: journal-article
     doi: 10.1142/s2424942425500045
   checks:
-  - taken: '2026-12-24T11:09:16Z'
+  - taken: '2026-12-24T11:25:44Z'
     final_url: https://api.crossref.org/works/10.1142/s2424942425500045
     http: 200
     media_type: application/json
@@ -4985,7 +4938,7 @@
     type: journal-article
     doi: 10.1143/jpsj.12.1158
   checks:
-  - taken: '2026-12-24T11:09:17Z'
+  - taken: '2026-12-24T11:25:45Z'
     final_url: https://api.crossref.org/works/10.1143/jpsj.12.1158
     http: 200
     media_type: application/json
@@ -5018,7 +4971,7 @@
     type: journal-article
     doi: 10.1146/annurev.psych.54.101601.145028
   checks:
-  - taken: '2026-12-24T11:09:17Z'
+  - taken: '2026-12-24T11:25:45Z'
     final_url: https://api.crossref.org/works/10.1146/annurev.psych.54.101601.145028
     http: 200
     media_type: application/json
@@ -5055,7 +5008,7 @@
     type: Text
     doi: 10.11588/ijodr.2017.2.34888
   checks:
-  - taken: '2026-12-24T11:09:18Z'
+  - taken: '2026-12-24T11:25:46Z'
     final_url: https://api.datacite.org/dois/10.11588/ijodr.2017.2.34888
     http: 200
     media_type: application/json
@@ -5086,7 +5039,7 @@
     type: journal-article
     doi: 10.1161/01.cir.93.5.1043
   checks:
-  - taken: '2026-12-24T11:09:19Z'
+  - taken: '2026-12-24T11:25:47Z'
     final_url: https://api.crossref.org/works/10.1161/01.CIR.93.5.1043
     http: 200
     media_type: application/json
@@ -5119,7 +5072,7 @@
     type: journal-article
     doi: 10.1176/ajp.126.9.1282
   checks:
-  - taken: '2026-12-24T11:09:19Z'
+  - taken: '2026-12-24T11:25:47Z'
     final_url: https://api.crossref.org/works/10.1176/ajp.126.9.1282
     http: 200
     media_type: application/json
@@ -5152,7 +5105,7 @@
     type: journal-article
     doi: 10.1177/1529100616686966
   checks:
-  - taken: '2026-12-24T11:09:20Z'
+  - taken: '2026-12-24T11:25:48Z'
     final_url: https://api.crossref.org/works/10.1177/1529100616686966
     http: 200
     media_type: application/json
@@ -5190,7 +5143,7 @@
     notices:
     - correction 10.1177/1529100619889954
   checks:
-  - taken: '2026-12-24T11:09:20Z'
+  - taken: '2026-12-24T11:25:48Z'
     final_url: https://api.crossref.org/works/10.1177/1529100619832930
     http: 200
     media_type: application/json
@@ -5223,7 +5176,7 @@
     type: journal-article
     doi: 10.1177/1948550617697177
   checks:
-  - taken: '2026-12-24T11:09:21Z'
+  - taken: '2026-12-24T11:25:49Z'
     final_url: https://api.crossref.org/works/10.1177/1948550617697177
     http: 200
     media_type: application/json
@@ -5267,7 +5220,7 @@
     type: journal-article
     doi: 10.1186/s12916-022-02452-8
   checks:
-  - taken: '2026-12-24T11:09:22Z'
+  - taken: '2026-12-24T11:25:50Z'
     final_url: https://api.crossref.org/works/10.1186/s12916-022-02452-8
     http: 200
     media_type: application/json
@@ -5300,7 +5253,7 @@
     type: journal-article
     doi: 10.1186/s13643-023-02205-5
   checks:
-  - taken: '2026-12-24T11:09:22Z'
+  - taken: '2026-12-24T11:25:50Z'
     final_url: https://api.crossref.org/works/10.1186/s13643-023-02205-5
     http: 200
     media_type: application/json
@@ -5337,7 +5290,7 @@
     type: journal-article
     doi: 10.1186/s13750-022-00292-w
   checks:
-  - taken: '2026-12-24T11:09:23Z'
+  - taken: '2026-12-24T11:25:51Z'
     final_url: https://api.crossref.org/works/10.1186/s13750-022-00292-w
     http: 200
     media_type: application/json
@@ -5372,7 +5325,7 @@
     notices:
     - new_version 10.12688/f1000research.14330.2
   checks:
-  - taken: '2026-12-24T11:09:24Z'
+  - taken: '2026-12-24T11:25:52Z'
     final_url: https://api.crossref.org/works/10.12688/f1000research.14330.1
     http: 200
     media_type: application/json
@@ -5407,7 +5360,7 @@
     type: journal-article
     doi: 10.12688/f1000research.14330.2
   checks:
-  - taken: '2026-12-24T11:09:24Z'
+  - taken: '2026-12-24T11:25:52Z'
     final_url: https://api.crossref.org/works/10.12688/f1000research.14330.2
     http: 200
     media_type: application/json
@@ -5444,7 +5397,7 @@
     notices:
     - new_version 10.12688/f1000research.7177.2
   checks:
-  - taken: '2026-12-24T11:09:25Z'
+  - taken: '2026-12-24T11:25:53Z'
     final_url: https://api.crossref.org/works/10.12688/f1000research.7177.1
     http: 200
     media_type: application/json
@@ -5477,7 +5430,7 @@
     type: journal-article
     doi: 10.12942/lrr-2005-5
   checks:
-  - taken: '2026-12-24T11:09:25Z'
+  - taken: '2026-12-24T11:25:53Z'
     final_url: https://api.crossref.org/works/10.12942/lrr-2005-5
     http: 200
     media_type: application/json
@@ -5510,7 +5463,7 @@
     type: journal-article
     doi: 10.1348/000712605x72523
   checks:
-  - taken: '2026-12-24T11:09:26Z'
+  - taken: '2026-12-24T11:25:54Z'
     final_url: https://api.crossref.org/works/10.1348/000712605X72523
     http: 200
     media_type: application/json
@@ -5551,7 +5504,7 @@
     type: journal-article
     doi: 10.1371/journal.pone.0015591
   checks:
-  - taken: '2026-12-24T11:09:27Z'
+  - taken: '2026-12-24T11:25:55Z'
     final_url: https://api.crossref.org/works/10.1371/journal.pone.0015591
     http: 200
     media_type: application/json
@@ -5585,7 +5538,7 @@
     type: journal-article
     doi: 10.1371/journal.pone.0033423
   checks:
-  - taken: '2026-12-24T11:09:27Z'
+  - taken: '2026-12-24T11:25:55Z'
     final_url: https://api.crossref.org/works/10.1371/journal.pone.0033423
     http: 200
     media_type: application/json
@@ -5620,7 +5573,7 @@
     type: journal-article
     doi: 10.1371/journal.pone.0146595
   checks:
-  - taken: '2026-12-24T11:09:28Z'
+  - taken: '2026-12-24T11:25:56Z'
     final_url: https://api.crossref.org/works/10.1371/journal.pone.0146595
     http: 200
     media_type: application/json
@@ -5654,7 +5607,7 @@
     type: journal-article
     doi: 10.1371/journal.pone.0201246
   checks:
-  - taken: '2026-12-24T11:09:29Z'
+  - taken: '2026-12-24T11:25:57Z'
     final_url: https://api.crossref.org/works/10.1371/journal.pone.0201246
     http: 200
     media_type: application/json
@@ -5689,7 +5642,7 @@
     type: journal-article
     doi: 10.1371/journal.pone.0207351
   checks:
-  - taken: '2026-12-24T11:09:29Z'
+  - taken: '2026-12-24T11:25:57Z'
     final_url: https://api.crossref.org/works/10.1371/journal.pone.0207351
     http: 200
     media_type: application/json
@@ -5724,7 +5677,7 @@
     type: journal-article
     doi: 10.1371/journal.pone.0286023
   checks:
-  - taken: '2026-12-24T11:09:30Z'
+  - taken: '2026-12-24T11:25:58Z'
     final_url: https://api.crossref.org/works/10.1371/journal.pone.0286023
     http: 200
     media_type: application/json
@@ -5765,7 +5718,7 @@
     type: journal-article
     doi: 10.1523/eneuro.0483-18.2019
   checks:
-  - taken: '2026-12-24T11:09:30Z'
+  - taken: '2026-12-24T11:25:58Z'
     final_url: https://api.crossref.org/works/10.1523/eneuro.0483-18.2019
     http: 200
     media_type: application/json
@@ -5800,7 +5753,7 @@
     type: journal-article
     doi: 10.15761/jbn.1000134
   checks:
-  - taken: '2026-12-24T11:09:31Z'
+  - taken: '2026-12-24T11:25:59Z'
     final_url: https://api.crossref.org/works/10.15761/JBN.1000134
     http: 200
     media_type: application/json
@@ -5837,7 +5790,7 @@
     type: StudyRegistration
     doi: 10.17605/osf.io/gwa9e
   checks:
-  - taken: '2026-12-24T11:09:32Z'
+  - taken: '2026-12-24T11:26:00Z'
     final_url: https://api.datacite.org/dois/10.17605/OSF.IO/GWA9E
     http: 200
     media_type: application/json
@@ -5872,7 +5825,7 @@
     type: Text
     doi: 10.17605/osf.io/jgt3h
   checks:
-  - taken: '2026-12-24T11:09:32Z'
+  - taken: '2026-12-24T11:26:01Z'
     final_url: https://api.datacite.org/dois/10.17605/OSF.IO/JGT3H
     http: 200
     media_type: application/json
@@ -5909,7 +5862,7 @@
     type: journal-article
     doi: 10.2196/62769
   checks:
-  - taken: '2026-12-24T11:09:33Z'
+  - taken: '2026-12-24T11:26:01Z'
     final_url: https://api.crossref.org/works/10.2196/62769
     http: 200
     media_type: application/json
@@ -5949,7 +5902,7 @@
     type: journal-article
     doi: 10.2196/85253
   checks:
-  - taken: '2026-12-24T11:09:33Z'
+  - taken: '2026-12-24T11:26:02Z'
     final_url: https://api.crossref.org/works/10.2196/85253
     http: 200
     media_type: application/json
@@ -5986,7 +5939,7 @@
     type: journal-article
     doi: 10.22363/2224-7580-2020-4-115-125
   checks:
-  - taken: '2026-12-24T11:09:34Z'
+  - taken: '2026-12-24T11:26:02Z'
     final_url: https://api.crossref.org/works/10.22363/2224-7580-2020-4-115-125
     http: 200
     media_type: application/json
@@ -6018,7 +5971,7 @@
     type: journal-article
     doi: 10.2307/25470707
   checks:
-  - taken: '2026-12-24T11:09:35Z'
+  - taken: '2026-12-24T11:26:03Z'
     final_url: https://api.crossref.org/works/10.2307/25470707
     http: 200
     media_type: application/json
@@ -6053,7 +6006,7 @@
     type: journal-article
     doi: 10.2466/pms.1981.52.3.727
   checks:
-  - taken: '2026-12-24T11:09:35Z'
+  - taken: '2026-12-24T11:26:03Z'
     final_url: https://api.crossref.org/works/10.2466/pms.1981.52.3.727
     http: 200
     media_type: application/json
@@ -6086,7 +6039,7 @@
     type: journal-article
     doi: 10.2466/pr0.1985.57.2.367
   checks:
-  - taken: '2026-12-24T11:09:36Z'
+  - taken: '2026-12-24T11:26:04Z'
     final_url: https://api.crossref.org/works/10.2466/pr0.1985.57.2.367
     http: 200
     media_type: application/json
@@ -6124,7 +6077,7 @@
     type: posted-content
     doi: 10.31219/osf.io/3k7tn
   checks:
-  - taken: '2026-12-24T11:09:36Z'
+  - taken: '2026-12-24T11:26:05Z'
     final_url: https://api.crossref.org/works/10.31219/osf.io/3k7tn
     http: 200
     media_type: application/json
@@ -6145,7 +6098,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:09:37Z'
+  - taken: '2026-12-24T11:26:05Z'
     final_url: https://api.datacite.org/dois/10.31219/osf.io/trbq5
     http: 404
     media_type: application/json
@@ -6173,7 +6126,7 @@
     type: journal-article
     doi: 10.31275/20222415
   checks:
-  - taken: '2026-12-24T11:09:38Z'
+  - taken: '2026-12-24T11:26:06Z'
     final_url: https://api.crossref.org/works/10.31275/20222415
     http: 200
     media_type: application/json
@@ -6205,7 +6158,7 @@
     type: journal-article
     doi: 10.33140/iimj.02.01.06
   checks:
-  - taken: '2026-12-24T11:09:38Z'
+  - taken: '2026-12-24T11:26:07Z'
     final_url: https://api.crossref.org/works/10.33140/IIMJ.02.01.06
     http: 200
     media_type: application/json
@@ -6231,39 +6184,25 @@
       Technologies” Based on Biological Entities with Consciousness, Artificial Intelligence, Quantum Computing, and Blockchain: “Banchenko-Market”
       (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)'
     authors:
-    - Founder & CEO (Chief Executive Officer) of Advanced Scientific Research Projects & Association of Sleep Research Projects, Bayqunur
-      Rebuplic of Kazakhstan
     - Denis Yurievich Banchenko
     - Mykhailo Mykhailovich Kapustin
-    - Co-Founder & CTO (Chief Technology Officer) of Advanced Scientific Research Projects & Association of Sleep Research Projects,
-      Berlin The Federal Republic of Germany
     - Vlada Bilovodenko
-    - Co-Founder & CRO (Chief Risk Officer) of Advanced Scientific Research Projects & Association of Sleep Research Projects, Berlin
-      The Federal Republic of Germany
     - Valeria Alexandrovna Ovseannicova
-    - Co-Founder & CBE (Chief Biomedical Engineer) of Advanced Scientific Research Projects & Association of Sleep Research Projects,
-      Kishenev Republic of Moldova
     - Ivan Viktorovich Savelev
-    - CSO (Chief Scientific Oficer) Advanced Scientific Research Projects & Association of Sleep Research Projects, Senior Researcher
-      of DNA Resonance Research foundation, Russia Federation
     - Alireza Sepehri
-    - CPO (Chief Physics Officer) Advanced Scientific Research Projects & Association of Sleep Research Projects, The Islamic Republic
-      of Iran
     - Irina Vladimirovna Grivtsova
-    - Founder & CEO (Chief Executive Officer) of the Stress Relief Center “Strategy”, full member of the Scientific European Society
-      Hanover, Tomsk Russia Federation
     published: '2025-01-23'
     container: Journal of Investment, Banking and Finance
     publisher: Opast Group LLC
     type: journal-article
     doi: 10.33140/jibf.03.01.03
   checks:
-  - taken: '2026-12-24T11:09:39Z'
+  - taken: '2026-12-24T11:26:07Z'
     final_url: https://api.crossref.org/works/10.33140/JIBF.03.01.03
     http: 200
     media_type: application/json
     bytes: null
-    text_sha256: 27d973e0f85c8c7469edbb471942d9afe751d466f8abf955a10b024fecb20e22
+    text_sha256: d5157a2c07c5eb73701ea07a93be93c779699148825e4b14a868f9ca872b40c5
     text_recipe: null
     fields:
     - authors
@@ -6290,7 +6229,7 @@
     type: journal-article
     doi: 10.33140/iimj.02.01.06
   checks:
-  - taken: '2026-12-24T11:09:39Z'
+  - taken: '2026-12-24T11:26:08Z'
     final_url: https://api.crossref.org/works/10.33140/iimj.02.01.06
     http: 200
     media_type: application/json
@@ -6315,8 +6254,6 @@
     title: Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'
     authors:
     - Banchenko Denis Yurievich
-    - CEO & Founder, Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects , Baykonur
-      Kazakhstan
     - Burilova Tatyana Viktorovna
     - Siberia (Nekhaev) Igor Nikolaevich
     - Mutsalkhanova-Yushchenko Olena Davletkhanovna
@@ -6330,37 +6267,18 @@
     - Vlada Bilovodenko
     - Savelev Ivan Viktorovich
     - Ilya Sergeevich Blohin
-    - CFO ,Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects, Nicosia Republic
-      of Cyprus
-    - Head of Respiration Science Research, Independent Research Group, Advanced Scientific Research Projects & Association of Sleep
-      Research Projects, Hawaii, United State
-    - CVO, Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects, Nottingham, United
-      Kingdom
-    - CSO, Independent Research Group Advanced Scientific Research Projects & Association of Sleep Research Projects, Orenburg, Russian
-      Federation
-    - Co-Founder & CTO, of Advanced Scientific Research Projects & Association of Sleep Research Projects, Berlin, Germany
-    - Head of Research Department of Human Resources Restoration, of Advanced Scientific Research Projects & Association of Sleep Research
-      Projects, Nicosia Republic of Cyprus
-    - Co-Founder & CCO, Advanced Scientific Research Projects & Association of Sleep Research Projects Switzerland
-    - Forbs “30u30”, Head of Business Development for Alfa API, Alfa ID and Alfa Pay of Alfa Bank, Russian Federation,
-    - Founder & CEO, Stress Relief Center "Strategy", Project Manager, Teacher-Psychologist, Diploma of Sholokhov Moscow State University,
-      Specialization in Neuropsychology, Full member of the Scientific European Society, Hanover, Russian Federation
-    - Writer, Researcher of dreams using the method of mathematical statistics, Kaluga Russian Federation
-    - Auditor and Risk Manager, BRL Risk Consulting GmbH & Co. KG, Berlin Germany
-    - DNA Resonance Research Foundation, Russia Federation
-    - Founder & CEO, Center for Neurotechnology of Sleep and Wakefulness, Moscow, Russian Federation
     published: '2024-06-30'
     container: Japan Journal of Research
     publisher: SciVision Publishers LLC
     type: journal-article
     doi: 10.33425/2690-8077.1119
   checks:
-  - taken: '2026-12-24T11:09:40Z'
+  - taken: '2026-12-24T11:26:08Z'
     final_url: https://api.crossref.org/works/10.33425/2690-8077.1119
     http: 200
     media_type: application/json
     bytes: null
-    text_sha256: cd72444f0a3d27008cf2d731d306ae1289958f4ec999a1d9b9f8028e7276d53b
+    text_sha256: 3061fcaf48a86dd4a5152b3a196c75ed305435df8071bbf4c4345db0a4f463d5
     text_recipe: null
     fields:
     - authors
@@ -6389,7 +6307,7 @@
     type: journal-article
     doi: 10.3389/fnins.2024.1326139
   checks:
-  - taken: '2026-12-24T11:09:41Z'
+  - taken: '2026-12-24T11:26:09Z'
     final_url: https://api.crossref.org/works/10.3389/fnins.2024.1326139
     http: 200
     media_type: application/json
@@ -6423,7 +6341,7 @@
     type: journal-article
     doi: 10.3389/fpsyg.2012.00390
   checks:
-  - taken: '2026-12-24T11:09:41Z'
+  - taken: '2026-12-24T11:26:10Z'
     final_url: https://api.crossref.org/works/10.3389/fpsyg.2012.00390
     http: 200
     media_type: application/json
@@ -6456,7 +6374,7 @@
     type: journal-article
     doi: 10.3389/fpsyg.2018.00465
   checks:
-  - taken: '2026-12-24T11:09:42Z'
+  - taken: '2026-12-24T11:26:10Z'
     final_url: https://api.crossref.org/works/10.3389/fpsyg.2018.00465
     http: 200
     media_type: application/json
@@ -6489,7 +6407,7 @@
     type: journal-article
     doi: 10.3389/fpsyg.2020.01383
   checks:
-  - taken: '2026-12-24T11:09:43Z'
+  - taken: '2026-12-24T11:26:11Z'
     final_url: https://api.crossref.org/works/10.3389/fpsyg.2020.01383
     http: 200
     media_type: application/json
@@ -6521,7 +6439,7 @@
     type: journal-article
     doi: 10.3389/fpsyg.2020.01746
   checks:
-  - taken: '2026-12-24T11:09:43Z'
+  - taken: '2026-12-24T11:26:11Z'
     final_url: https://api.crossref.org/works/10.3389/fpsyg.2020.01746
     http: 200
     media_type: application/json
@@ -6555,7 +6473,7 @@
     type: journal-article
     doi: 10.3389/fpsyg.2024.1473340
   checks:
-  - taken: '2026-12-24T11:09:44Z'
+  - taken: '2026-12-24T11:26:12Z'
     final_url: https://api.crossref.org/works/10.3389/fpsyg.2024.1473340
     http: 200
     media_type: application/json
@@ -6591,7 +6509,7 @@
     type: journal-article
     doi: 10.3389/frsle.2026.1812535
   checks:
-  - taken: '2026-12-24T11:09:44Z'
+  - taken: '2026-12-24T11:26:13Z'
     final_url: https://api.crossref.org/works/10.3389/frsle.2026.1812535
     http: 200
     media_type: application/json
@@ -6624,7 +6542,7 @@
     type: journal-article
     doi: 10.3390/bios13060595
   checks:
-  - taken: '2026-12-24T11:09:45Z'
+  - taken: '2026-12-24T11:26:13Z'
     final_url: https://api.crossref.org/works/10.3390/bios13060595
     http: 200
     media_type: application/json
@@ -6659,7 +6577,7 @@
     type: journal-article
     doi: 10.3390/molecules23020301
   checks:
-  - taken: '2026-12-24T11:09:46Z'
+  - taken: '2026-12-24T11:26:14Z'
     final_url: https://api.crossref.org/works/10.3390/molecules23020301
     http: 200
     media_type: application/json
@@ -6694,7 +6612,7 @@
     type: journal-article
     doi: 10.3390/s24248108
   checks:
-  - taken: '2026-12-24T11:09:46Z'
+  - taken: '2026-12-24T11:26:15Z'
     final_url: https://api.crossref.org/works/10.3390/s24248108
     http: 200
     media_type: application/json
@@ -6730,7 +6648,7 @@
     type: journal-article
     doi: 10.3758/s13415-020-00827-z
   checks:
-  - taken: '2026-12-24T11:09:47Z'
+  - taken: '2026-12-24T11:26:15Z'
     final_url: https://api.crossref.org/works/10.3758/s13415-020-00827-z
     http: 200
     media_type: application/json
@@ -6768,7 +6686,7 @@
     type: journal-article
     doi: 10.55186/2413046x_2023_8_8_414
   checks:
-  - taken: '2026-12-24T11:09:48Z'
+  - taken: '2026-12-24T11:26:16Z'
     final_url: https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414
     http: 200
     media_type: application/json
@@ -6802,7 +6720,7 @@
     type: journal-article
     doi: 10.58372/2835-6276.1206
   checks:
-  - taken: '2026-12-24T11:09:48Z'
+  - taken: '2026-12-24T11:26:17Z'
     final_url: https://api.crossref.org/works/10.58372/2835-6276.1206
     http: 200
     media_type: application/json
@@ -6838,7 +6756,7 @@
     type: dataset
     doi: 10.66082/asrp-2026-001
   checks:
-  - taken: '2026-12-24T11:09:49Z'
+  - taken: '2026-12-24T11:26:17Z'
     final_url: https://api.crossref.org/works/10.66082/asrp-2026-001
     http: 200
     media_type: application/json
@@ -6876,7 +6794,7 @@
     type: dataset
     doi: 10.66082/asrp-2026-002
   checks:
-  - taken: '2026-12-24T11:09:49Z'
+  - taken: '2026-12-24T11:26:18Z'
     final_url: https://api.crossref.org/works/10.66082/asrp-2026-002
     http: 200
     media_type: application/json
@@ -6910,7 +6828,7 @@
     type: dataset
     doi: 10.66082/asrp-2026-003
   checks:
-  - taken: '2026-12-24T11:09:50Z'
+  - taken: '2026-12-24T11:26:18Z'
     final_url: https://api.crossref.org/works/10.66082/asrp-2026-003
     http: 200
     media_type: application/json
@@ -6947,7 +6865,7 @@
     type: journal-article
     doi: 10.7453/gahmj.2015.015.suppl
   checks:
-  - taken: '2026-12-24T11:09:51Z'
+  - taken: '2026-12-24T11:26:19Z'
     final_url: https://api.crossref.org/works/10.7453/gahmj.2015.015.suppl
     http: 200
     media_type: application/json
@@ -6969,7 +6887,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:24Z'
+  - taken: '2026-12-24T11:24:55Z'
     final_url: https://habr.com/ru/articles/947040/
     http: 200
     media_type: text/html
@@ -6984,19 +6902,11 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:26Z'
+  - taken: '2026-12-24T11:24:55Z'
     final_url: https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
     http: 200
     media_type: text/html
-    bytes: 83856
-    text_sha256: b0b7f40eaca7158c192cf915542f5a4d12ac8223a83c7c737d853313fa28bd07
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:54Z'
-    final_url: https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
-    http: 200
-    media_type: text/html
-    bytes: 83856
+    bytes: 83855
     text_sha256: b0b7f40eaca7158c192cf915542f5a4d12ac8223a83c7c737d853313fa28bd07
     text_recipe: t1
     fields: null
@@ -7009,7 +6919,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:27Z'
+  - taken: '2026-12-24T11:24:56Z'
     final_url: https://journals.rudn.ru/metaphysics/article/view/26242
     http: 403
     media_type: text/plain
@@ -7033,15 +6943,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:20Z'
-    final_url: https://oatext.com/Brain-and-Nerves-JBN.php
-    http: 200
-    media_type: text/html
-    bytes: 171742
-    text_sha256: 8c1b5f925ea6401bc2dc770aa26362b5b50a168df2f7a86f41a095920737a2c9
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:53Z'
+  - taken: '2026-12-24T11:24:44Z'
     final_url: https://oatext.com/Brain-and-Nerves-JBN.php
     http: 200
     media_type: text/html
@@ -7058,15 +6960,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:22Z'
-    final_url: https://oatext.com/pdf/JBN-8-134.pdf
-    http: 200
-    media_type: application/pdf
-    bytes: 809517
-    text_sha256: 13690e1a79a32a6bb8f7a4120a891b95371c1efb716cb1c261f4d7f9a733096d
-    text_recipe: file
-    fields: null
-  - taken: '2026-12-24T11:13:56Z'
+  - taken: '2026-12-24T11:24:46Z'
     final_url: https://oatext.com/pdf/JBN-8-134.pdf
     http: 200
     media_type: application/pdf
@@ -7092,7 +6986,7 @@
     published: '2024-06-27'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:13Z'
+  - taken: '2026-12-24T11:24:43Z'
     final_url: https://api.osf.io/v2/guids/3k7tn/
     http: 200
     media_type: application/vnd.api+json
@@ -7119,7 +7013,7 @@
     published: '2026-03-28'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:15Z'
+  - taken: '2026-12-24T11:24:46Z'
     final_url: https://api.osf.io/v2/guids/jgt3h/
     http: 200
     media_type: application/vnd.api+json
@@ -7148,7 +7042,7 @@
     published: '2024-01-18'
     withdrawn: false
   checks:
-  - taken: '2026-12-24T11:08:16Z'
+  - taken: '2026-12-24T11:24:49Z'
     final_url: https://api.osf.io/v2/guids/mgpxn/
     http: 200
     media_type: application/vnd.api+json
@@ -7168,7 +7062,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:18Z'
+  - taken: '2026-12-24T11:24:52Z'
     final_url: https://api.osf.io/v2/guids/vxkum/
     http: 401
     media_type: application/vnd.api+json
@@ -7191,7 +7085,7 @@
     container: Frontiers in psychology
     doi: 10.3389/fpsyg.2020.01746
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:28Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pmc&id=7379166
     http: 200
     media_type: application/json
@@ -7249,7 +7143,7 @@
     container: Royal Society open science
     doi: 10.1098/rsos.191375
   checks:
-  - taken: '2026-12-24T11:08:02Z'
+  - taken: '2026-12-24T11:24:28Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pmc&id=9890107
     http: 200
     media_type: application/json
@@ -7269,15 +7163,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:21Z'
-    final_url: https://portal.issn.org/resource/ISSN/2690-8077
-    http: 200
-    media_type: text/html
-    bytes: 51336
-    text_sha256: 0993040764d615594cf68da3fd12085fa9e0f09b22e0060b966c77a7233269f2
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:53Z'
+  - taken: '2026-12-24T11:24:49Z'
     final_url: https://portal.issn.org/resource/ISSN/2690-8077
     http: 200
     media_type: text/html
@@ -7292,15 +7178,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:22Z'
-    final_url: https://portal.issn.org/resource/ISSN/2835-6276
-    http: 200
-    media_type: text/html
-    bytes: 44562
-    text_sha256: 858a97442765f297cff956bf59b2bb8b9e630cabe3f52e1afa53042c912eeaf1
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:54Z'
+  - taken: '2026-12-24T11:24:50Z'
     final_url: https://portal.issn.org/resource/ISSN/2835-6276
     http: 200
     media_type: text/html
@@ -7336,7 +7214,7 @@
     claimants:
     - Denis Banchenko
   checks:
-  - taken: '2026-12-24T11:15:21Z'
+  - taken: '2026-12-24T11:24:37Z'
     final_url: https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=30414706&field_type=keyword&records_per_page=10&sort_order=asc
     http: 200
     media_type: application/json
@@ -7362,7 +7240,7 @@
     claimants:
     - Denis Banchenko
   checks:
-  - taken: '2026-12-24T11:15:21Z'
+  - taken: '2026-12-24T11:24:37Z'
     final_url: https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=30445851&field_type=keyword&records_per_page=10&sort_order=asc
     http: 200
     media_type: application/json
@@ -7388,7 +7266,7 @@
     claimants:
     - Denis Banchenko
   checks:
-  - taken: '2026-12-24T11:15:27Z'
+  - taken: '2026-12-24T11:24:38Z'
     final_url: https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=30533452&field_type=keyword&records_per_page=10&sort_order=asc
     http: 200
     media_type: application/json
@@ -7414,7 +7292,7 @@
     claimants:
     - ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC
   checks:
-  - taken: '2026-12-24T11:15:28Z'
+  - taken: '2026-12-24T11:24:39Z'
     final_url: https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=VAu001586295&field_type=keyword&records_per_page=10&sort_order=asc
     http: 200
     media_type: application/json
@@ -7442,7 +7320,7 @@
     type: Journal Article, Research Support, Non-U.S. Gov't, Research Support, U.S. Gov't, Non-P.H.S.
     doi: 10.1103/physreve.61.4194
   checks:
-  - taken: '2026-12-24T11:08:03Z'
+  - taken: '2026-12-24T11:24:29Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=11088215
     http: 200
     media_type: application/json
@@ -7475,7 +7353,7 @@
     type: Journal Article, Randomized Controlled Trial
     doi: 10.1016/j.explore.2006.06.004
   checks:
-  - taken: '2026-12-24T11:08:04Z'
+  - taken: '2026-12-24T11:24:30Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=16979104
     http: 200
     media_type: application/json
@@ -7506,7 +7384,7 @@
     type: Journal Article, Systematic Review
     doi: 10.1007/s12529-009-9062-4
   checks:
-  - taken: '2026-12-24T11:08:05Z'
+  - taken: '2026-12-24T11:24:30Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=19856109
     http: 200
     media_type: application/json
@@ -7545,7 +7423,7 @@
     type: Journal Article, Randomized Controlled Trial, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't
     doi: 10.1371/journal.pone.0015591
   checks:
-  - taken: '2026-12-24T11:08:05Z'
+  - taken: '2026-12-24T11:24:31Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=21203519
     http: 200
     media_type: application/json
@@ -7578,7 +7456,7 @@
     type: Journal Article, Systematic Review
     doi: 10.1016/j.concog.2012.07.003
   checks:
-  - taken: '2026-12-24T11:08:06Z'
+  - taken: '2026-12-24T11:24:32Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=22841958
     http: 200
     media_type: application/json
@@ -7611,7 +7489,7 @@
     type: Journal Article, Meta-Analysis
     doi: 10.1016/j.concog.2016.06.002
   checks:
-  - taken: '2026-12-24T11:08:07Z'
+  - taken: '2026-12-24T11:24:33Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=27337287
     http: 200
     media_type: application/json
@@ -7642,7 +7520,7 @@
     type: Journal Article
     doi: 10.3389/fpsyg.2020.01383
   checks:
-  - taken: '2026-12-24T11:08:08Z'
+  - taken: '2026-12-24T11:24:34Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=32670163
     http: 200
     media_type: application/json
@@ -7691,7 +7569,7 @@
     type: Journal Article, Research Support, Non-U.S. Gov't
     doi: 10.1016/j.cub.2021.01.026
   checks:
-  - taken: '2026-12-24T11:08:08Z'
+  - taken: '2026-12-24T11:24:34Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=33607035
     http: 200
     media_type: application/json
@@ -7725,7 +7603,7 @@
     type: Journal Article, Review
     doi: 10.1016/j.plrev.2022.05.004
   checks:
-  - taken: '2026-12-24T11:08:09Z'
+  - taken: '2026-12-24T11:24:35Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=35617922
     http: 200
     media_type: application/json
@@ -7756,7 +7634,7 @@
     type: Journal Article, Review
     doi: 10.3390/bios13060595
   checks:
-  - taken: '2026-12-24T11:08:10Z'
+  - taken: '2026-12-24T11:24:36Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=37366960
     http: 200
     media_type: application/json
@@ -7791,7 +7669,7 @@
     type: Journal Article, Research Support, Non-U.S. Gov't, Research Support, N.I.H., Extramural
     doi: 10.1021/acs.jpcb.3c07936
   checks:
-  - taken: '2026-12-24T11:08:11Z'
+  - taken: '2026-12-24T11:24:37Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=38641327
     http: 200
     media_type: application/json
@@ -7825,7 +7703,7 @@
     type: Journal Article, Randomized Controlled Trial, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't
     doi: 10.1017/s1092852925100515
   checks:
-  - taken: '2026-12-24T11:08:12Z'
+  - taken: '2026-12-24T11:24:38Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=40855750
     http: 200
     media_type: application/json
@@ -7858,7 +7736,7 @@
     type: Journal Article
     doi: 10.1001/jama.279.13.1005
   checks:
-  - taken: '2026-12-24T11:08:13Z'
+  - taken: '2026-12-24T11:24:38Z'
     final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=9533499
     http: 200
     media_type: application/json
@@ -7879,19 +7757,11 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:29Z'
+  - taken: '2026-12-24T11:24:58Z'
     final_url: https://qje.su/ru/nauka/
     http: 200
     media_type: text/html
-    bytes: 92429
-    text_sha256: 4103731fd5dc3374647c1395dc3bc205b97d2316404c3525c423c846a187b142
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:56Z'
-    final_url: https://qje.su/ru/nauka/
-    http: 200
-    media_type: text/html
-    bytes: 92453
+    bytes: 92448
     text_sha256: 4103731fd5dc3374647c1395dc3bc205b97d2316404c3525c423c846a187b142
     text_recipe: t1
     fields: null
@@ -7918,7 +7788,7 @@
     locations:
     - Baikonur, Kazakhstan
   checks:
-  - taken: '2026-12-24T11:08:17Z'
+  - taken: '2026-12-24T11:24:41Z'
     final_url: https://api.ror.org/v2/organizations/03v7hjb52
     http: 200
     media_type: application/json
@@ -7939,15 +7809,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:31Z'
-    final_url: https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf
-    http: 200
-    media_type: application/pdf
-    bytes: 9637265
-    text_sha256: 52487de0c36317b728c6d4aece9fb82040e4fae2b19bda8d9b9d69c06d5a123c
-    text_recipe: file
-    fields: null
-  - taken: '2026-12-24T11:13:56Z'
+  - taken: '2026-12-24T11:25:02Z'
     final_url: https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf
     http: 200
     media_type: application/pdf
@@ -7964,7 +7826,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:34Z'
+  - taken: '2026-12-24T11:25:04Z'
     final_url: https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC
     http: 403
     media_type: text/html
@@ -7979,7 +7841,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:14Z'
+  - taken: '2026-12-24T11:24:39Z'
     final_url: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
     http: 200
     media_type: text/html
@@ -7994,7 +7856,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:25Z'
+  - taken: '2026-12-24T11:24:50Z'
     final_url: https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej
     http: 200
     media_type: text/html
@@ -8009,7 +7871,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:36Z'
+  - taken: '2026-12-24T11:25:00Z'
     final_url: https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov
     http: 200
     media_type: text/html
@@ -8024,7 +7886,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:46Z'
+  - taken: '2026-12-24T11:25:10Z'
     final_url: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
     http: 200
     media_type: text/html
@@ -8039,19 +7901,11 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:35Z'
+  - taken: '2026-12-24T11:25:05Z'
     final_url: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
     http: 200
     media_type: text/html
-    bytes: 974856
-    text_sha256: de59fe045332b3380006980119760fc1806b9e5d0ace343cd64004c0f407257c
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:58Z'
-    final_url: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
-    http: 200
-    media_type: text/html
-    bytes: 974859
+    bytes: 974857
     text_sha256: de59fe045332b3380006980119760fc1806b9e5d0ace343cd64004c0f407257c
     text_recipe: t1
     fields: null
@@ -8064,19 +7918,11 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:36Z'
+  - taken: '2026-12-24T11:25:05Z'
     final_url: https://www.eurekalert.org/news-releases/1088239
     http: 200
     media_type: text/html
     bytes: 109483
-    text_sha256: 93320f4c2ceba07ca34e52c9f0fe4a26c4c84c08d80d9cb9fba78549aba4d617
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:58Z'
-    final_url: https://www.eurekalert.org/news-releases/1088239
-    http: 200
-    media_type: text/html
-    bytes: 109482
     text_sha256: 93320f4c2ceba07ca34e52c9f0fe4a26c4c84c08d80d9cb9fba78549aba4d617
     text_recipe: t1
     fields: null
@@ -8087,15 +7933,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:36Z'
-    final_url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full
-    http: 200
-    media_type: text/html
-    bytes: 690222
-    text_sha256: dab3c84df951f89852e6b2d2947a7295922e44200d22a82ded102b25e469cdef
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:13:58Z'
+  - taken: '2026-12-24T11:25:06Z'
     final_url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full
     http: 200
     media_type: text/html
@@ -8112,15 +7950,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:38Z'
-    final_url: https://www.handbookofmineralogy.org/pdfs/chalcanthite.pdf
-    http: 200
-    media_type: application/pdf
-    bytes: 54072
-    text_sha256: 946b3dd1c00fbf3fcb132faa6e9cbe72a44af787b6a670e3578f22ab8351168b
-    text_recipe: file
-    fields: null
-  - taken: '2026-12-24T11:13:59Z'
+  - taken: '2026-12-24T11:25:08Z'
     final_url: https://www.handbookofmineralogy.org/pdfs/chalcanthite.pdf
     http: 200
     media_type: application/pdf
@@ -8193,15 +8023,7 @@
   quote: null
   checked: '2026-12-24'
   checks:
-  - taken: '2026-12-24T11:08:39Z'
-    final_url: https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/
-    http: 200
-    media_type: text/html
-    bytes: 621025
-    text_sha256: 2bcf8ca79eebf6f4a9a9ae15d9ee860cb9e205ee79ae946bf75b8b572cea1130
-    text_recipe: t1
-    fields: null
-  - taken: '2026-12-24T11:14:00Z'
+  - taken: '2026-12-24T11:25:08Z'
     final_url: https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/
     http: 200
     media_type: text/html

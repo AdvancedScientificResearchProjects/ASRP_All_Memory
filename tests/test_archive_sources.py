@@ -207,11 +207,10 @@ class File(Base):
             p.write_text(yaml.safe_dump([{**yaml.safe_load(p.read_text())[0], **extra}]))
         return A.check(self.root)
 
-    def test_missing_record_warns(self):
+    def test_missing_record_is_an_error(self):
         self.facts(PAGE)
-        err, warn = A.check(self.root)
-        self.assertEqual(err, [])
-        self.assertIn("1 cited addresses without a record", warn[0])
+        err, _ = A.check(self.root)
+        self.assertIn("1 cited addresses without a record", err[0])
 
     def test_written_file_is_valid_and_public(self):
         self.facts(PAGE)
