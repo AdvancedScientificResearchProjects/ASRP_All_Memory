@@ -18,4 +18,4 @@ ASRP has existed since 2017 according to its owner (owner statement recorded 202
 - **Source:** owner ruling 2026-12-22
 - **Say (EN):** ASRP has existed since 2017, according to its owner; this memory cites no registration document for that year.
 - **Говорить (RU):** ASRP существует с 2017 года — по словам владельца; документ о регистрации за этот год в памяти не приведён.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

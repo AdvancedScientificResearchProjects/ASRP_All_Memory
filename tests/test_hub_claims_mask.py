@@ -78,6 +78,49 @@ class ImporterMask(unittest.TestCase):
             self.assertIsNone(SL.public_hub_claims_text(Path(t)))
 
 
+    def test_note_names_only_public_claim_ids(self):
+        links, _ = run_import(["c-secret", "c-two"])
+        self.assertEqual(links[0]["note"], "agree on 2 hub claim(s): c-two, closed ASRP materials")
+        links, _ = run_import(["c-secret"])
+        self.assertEqual(links[0]["note"], "agree on 1 hub claim(s): closed ASRP materials")
+
+
+class ClosedIds(unittest.TestCase):
+    """The id of a closed hub claim or private-study finding is a descriptive sentence: a closed reference (V7)."""
+
+    def closed(self, t, extra="hub_claims: [c-open]\nclosed_corners: [secret-study]\n"):
+        (Path(t) / "rules").mkdir()
+        (Path(t) / "rules/public-sources.yaml").write_text("public: []\n" + extra)
+        return CS.Closed(Path(t))
+
+    def test_closed_ids_are_references_and_public_ids_are_not(self):
+        with tempfile.TemporaryDirectory() as t:
+            refs = self.closed(t).refs
+            self.assertEqual(refs("same as research-hub:c-shut-verdict, research-hub:c-open."), ["research-hub:c-shut-verdict"])
+            self.assertEqual(refs("agree on 3 hub claim(s): c-shut-verdict, c-open, c-other …"), ["c-shut-verdict", "c-other"])
+            self.assertEqual(refs("supports: secret-study:f-no-effect, open-study:f-x"), ["secret-study:f-no-effect"])
+            self.assertEqual(refs("asrp.research-hub:c-shut"), ["asrp.research-hub:c-shut"])
+            self.assertEqual(refs("agree on 2 hub claim(s): closed ASRP materials, c-shut"), ["c-shut"])
+            self.assertEqual(refs("secret-study:f-p3-…-c6-no-effect"), ["secret-study:f-p3-…-c6-no-effect"])
+
+    def test_other_ids_are_left_alone(self):
+        with tempfile.TemporaryDirectory() as t:
+            refs = self.closed(t).refs
+            for s in ("from passing hub claim(s): c-own-claim", "Hub claim media-documents:c-own-claim", "corner:secret-study:p-2"):
+                self.assertEqual(refs(s), [])
+
+    def test_without_the_lists_nothing_changes(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.assertEqual(self.closed(t, "").refs("research-hub:c-shut-verdict secret-study:f-x"), [])
+
+    def test_list_of_closed_ids_becomes_one_mask(self):
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(MC, "closed_refs", self.closed(t).refs):
+            self.assertEqual(MC.mask_str("agree on 3 hub claim(s): c-shut, c-shut-verdict, c-open"),
+                             "agree on 3 hub claim(s): closed ASRP materials, c-open")
+            self.assertEqual(MC.mask_str("same: research-hub:c-shut, research-hub:c-shut-verdict; secret-study:f-a, secret-study:f-b x"),
+                             "same: research-hub:(closed ASRP materials); secret-study:(closed ASRP materials) x")
+
+
 class Ranges(unittest.TestCase):
     def test_claim_ranges_trim_trailing_blanks(self):
         r = SL.claim_ranges("claims:\n- id: c-x\n  a: 1\n\n\n- id: 'c-y'\n  a: 2\n\n")

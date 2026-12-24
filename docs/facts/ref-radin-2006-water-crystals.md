@@ -13,7 +13,7 @@ Not for outside use (status: documented): See the correction in the linked recor
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-radin-2006-water-crystals.reading"></a>
 <a id="ref-radin-2006-water-crystals.reading"></a>
@@ -29,7 +29,7 @@ The study is a single pilot with subjective aesthetic ratings, run by a group th
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
 - **Say (EN):** The Radin 2006 water-crystal pilot is not evidence for water or crystal claims.
 - **Говорить (RU):** Пилот Radin 2006 с кристаллами воды не является доказательством для утверждений о воде или кристаллах.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-radin-2006-water-crystals.record"></a>
 <a id="ref-radin-2006-water-crystals.record"></a>
@@ -42,4 +42,4 @@ Crossref and PubMed (PMID 16979104): Explore (NY) 2(5):408-411, Sept 2006; M. Em
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
 - **Say (EN):** External reference: Radin et al. 2006, Explore 2:408.
 - **Говорить (RU):** Внешняя работа: Radin и др., 2006, Explore.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

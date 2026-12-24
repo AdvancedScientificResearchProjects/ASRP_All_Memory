@@ -15,7 +15,7 @@ The abstract reports that 21 Therapeutic Touch practitioners, tested blind on wh
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
 - **Say (EN):** In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
 - **Говорить (RU):** В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле», определил положение скрытой руки в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-rosa-1998-therapeutic-touch.reading"></a>
 <a id="ref-rosa-1998-therapeutic-touch.reading"></a>
@@ -31,7 +31,7 @@ The study is a template for a blinded detection check: can a person tell a targe
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
 - **Say (EN):** Rosa et al. (1998) is the classic blinded detection test; practitioners did not beat chance.
 - **Говорить (RU):** Rosa и др. (1998) — классический слепой тест обнаружения; практики не превзошли случайность.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-rosa-1998-therapeutic-touch.record"></a>
 <a id="ref-rosa-1998-therapeutic-touch.record"></a>
@@ -44,4 +44,4 @@ Crossref and PubMed (PMID 9533499): JAMA 279(13):1005-1010, 1 April 1998. PubMed
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
 - **Say (EN):** External reference: Rosa et al. 1998, JAMA 279:1005.
 - **Говорить (RU):** Внешняя работа: Rosa и др., 1998, JAMA.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

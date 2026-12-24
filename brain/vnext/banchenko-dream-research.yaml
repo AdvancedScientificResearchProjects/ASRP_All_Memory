@@ -403,7 +403,7 @@ statements:
       record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with
       repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.k-content-change
-  revision: 75045ce856b7e9769ef2613c5d764d4e7fdaf9d1e1997abb92f4973c00601e60
+  revision: eb88ba823e9885702e760ee2d62aa69959eafaaf6b3869d7b932e9294f7e6de3
   order:
   - id
   - claim
@@ -460,13 +460,12 @@ statements:
       author: unknown
       publisher: Opast Group LLC
       archive: unknown
-    note: 'Global id banchenko-dream-research:p-content-change; supports: banchenko-dream-research:f-p1-dream-sync-result-group-dreams,
-      banchenko-dream-research:f-p1-dream-sync-result-dream-count, banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content
+    note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.k-lucid-not-raised
-  revision: 3fce167851346dbe8a2496aea3c8a2a2fc0bc0a9533669f7bcba6e121b97fe5b
+  revision: e62388609712d26957af97cc02ef09de4b0aa9104a08e518c8c1c57353963c70
   order:
   - id
   - claim
@@ -524,13 +523,12 @@ statements:
       author: unknown
       publisher: Opast Group LLC
       archive: unknown
-    note: 'Global id banchenko-dream-research:p-lucid-not-raised; supports: banchenko-dream-research:f-p1-dream-sync-result-ld-count,
-      banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased, banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop
+    note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.k-pilot-small-uncontrolled
-  revision: 7c058609bba307ae173bf32ce45de105e551bb23999d5e9048397cffe1b9cda8
+  revision: 217fc783be30505ed471db7f8d5cf5a0ff0add67b7fbcfc09a92cae3d630a83b
   order:
   - id
   - claim
@@ -586,10 +584,8 @@ statements:
       author: unknown
       publisher: Opast Group LLC
       archive: unknown
-    note: 'Global id banchenko-dream-research:p-pilot-small-uncontrolled; supports: banchenko-dream-research:f-p1-dream-sync-participants,
-      banchenko-dream-research:f-p1-dream-sync-limitation-subjects, banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit,
-      banchenko-dream-research:f-p3-readme-guide-t2-causal-not-shown Re-sourced 2026-12-19 to the public record (DOI / hub
-      registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify):
-      say_en/say_ru state the verdict instead of the "Critical premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553
-      -> 565'
-checksum: 320a3ed178b8dba3d2c158dc2f20958f2cb5d98375259ae634db72745743e29d
+    note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
+      Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+      (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
+      premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+checksum: 94171cc4c7c083cce591d52aa66eb4339f70e5f8cb002fa21eb38790bd1cfdb6

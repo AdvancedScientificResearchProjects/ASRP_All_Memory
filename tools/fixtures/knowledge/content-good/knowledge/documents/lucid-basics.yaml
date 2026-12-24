@@ -20,7 +20,7 @@ document:
     - {target: "demo-corner:p-1", relation: explains, strength: direct, finding: f-lb-field-alpha,
        note_en: "Retells the alpha result.", note_ru: "Пересказывает результат по альфе."}
     # A14: a private study — only the fact of the link (no strength, or unknown; no note)
-    - {target: "demo-private-study:(private finding)", relation: same_topic}
+    - {target: "demo-private-study:(closed ASRP materials)", relation: same_topic}
     - {target: "demo-private-study:(private finding)", relation: explains, strength: unknown, finding: f-lb-field-alpha}
   links_other_hubs:
     - {target: "course: Lucid Dreams", relation: promotes, note_en: null, note_ru: null}

@@ -27,7 +27,7 @@ propose the generated files `GROUNDS.md` and `GROUNDS.ru.md` by PR (ADR-0018 D12
 | Finding | One checkable statement, taken from a source with a verbatim quote. |
 | Argument | The corner's thesis and the premises that hold it up, each resting on findings. |
 | Run | One batch of agent work, with its inputs, outputs and models (replaces Hierarchy receipts, ADR-0006 D8). |
-| Global ID | `<corner>:<local-id>`, e.g. `hyperbolic-daat-crystal:f-lai-2012-eeg`. `<corner>` is the hub slug of the repo. |
+| Global ID | `<corner>:<local-id>`, e.g. `demo-study:f-lai-2012-eeg`. `<corner>` is the hub slug of the repo. |
 
 ## 2. Layout in a corner
 
@@ -170,7 +170,7 @@ premises:
     critical: true             # the thesis falls without it
     rests_on:
       - {finding: f-lai-2012-eeg-alpha, relation: supports}
-      - {finding: "banchenko-dream-research:f-sync-366", relation: hypothesis_source}
+      - {finding: "demo-study:f-count-366", relation: hypothesis_source}
     falsifiable_by_en: "…"
     falsifiable_by_ru: "…"
     assumptions_en: ["…"]
@@ -329,7 +329,7 @@ document:
     - {target: "research-hub:c-…", relation: explains, strength: direct, finding: f-time-med-…, note_en: "…", note_ru: "…"}
       # relation: explains | hypothesis_source | supports | undermines | qualifies | same_topic
       # strength: direct (the article names the study, device or result; `finding` quotes that) | thematic
-    - {target: "<study-slug>:(private finding)", relation: same_topic}   # A14: a private study, fact of the link only
+    - {target: "<study-slug>:(closed ASRP materials)", relation: same_topic}   # A14: a private study, fact of the link only
   links_other_hubs:                       # courses, media, products: global id if a corner, else "<kind>: <name>"
     - {target: "course: Lucid Dreams", relation: promotes, note_en: "…", note_ru: "…"}
       # promotes | mentions | part_of | cites | same_topic
@@ -454,10 +454,13 @@ They are closed here; numbering follows the ADR.
 
 - **A14 private-study link.** When the hub is public (`hub_public`, ADR-0007 D9, ADR-0008 D8) and a document is
   linked to a study that is not public, `links_research` carries only the fact of the link:
-  `target: "<study-slug>:(private finding)"` — the study slug, never a finding, premise or claim id. `relation` is
+  `target: "<study-slug>:(closed ASRP materials)"` — the study slug, never a finding, premise or claim id. `relation` is
   required as usual (K22 still applies: a retelling of ASRP research is `explains`). `strength` may be left out or set
   to `unknown`; `direct` and `thematic` are not allowed, because nobody outside the closed module can check them.
   `note_en/note_ru` must be absent or null (no text of the private claim). `unknown` with any other target is an error.
+  Since 2026-12-24 (owner) the form is `(closed ASRP materials)`, the wording of ADR-0009 D9; the earlier
+  `(private finding)` is still accepted. It is also the form for a hub claim that is only in the closed registry
+  (`research-hub:(closed ASRP materials)`). Names of closed studies stay public.
   The local `finding` may be given (it is the document's own public text). The target is not resolved with
   `--corners`; the full link, with its id and strength, lives in the closed module. Checks: schema (K1: target
   pattern, `strength` required for every other target, no note) and K19 (slug is another corner; `unknown` only here);
@@ -473,16 +476,16 @@ They are closed here; numbering follows the ADR.
 - ADR-0008 A14 (link to a private study) is the corner-side case of ADR-0009 D4: the public side shows only the fact
   that a link exists.
 - Nothing else in 1.2 changes; corners that pass 1.2 pass 1.3.
-- Since 1.4 the form `<study-slug>:(private finding)` is being replaced by `target: closed` (§15.5).
+- Since 1.4 the form `<study-slug>:(private finding)` and the form `<corner>:(closed ASRP materials)` (§13.3) are replaced by
+  `target: closed` with a key (§15.5); they are accepted with a warning.
 
 ## 15. Version 1.4 — grounds: what a statement rests on (2026-12-24, ADR-0018)
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
+Not implemented yet: the snapshot, `refresh`, `sync`, the generated blocks, recheck after a fall of `evidence_level`,
+`replicates` as a ground. `grounds-check` and the schemas are. `NOT CHECKED` (exit code 2) is not a passing result.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
-nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5).
-
-**Not implemented yet:** the schemas, the checker and the script `grounds-check` come in the next change. Until then keep
-`standard: asrp-knowledge/1.2` and do not add `pin`, `grounds.yaml` or `target: closed`. A repository without a corner may hold `grounds.yaml` alone.
+nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5). A repository without a corner may hold `grounds.yaml` alone.
 
 ### 15.1 One link, one home
 A link that a record can express stays in the record: premise and document `rests_on`, `links_research`, claim
@@ -556,8 +559,11 @@ retired: []
   not allowed for a measured effect, health or the result of a study. `missing` — a ground is needed and not found.
 - `field` is a path in a YAML file: `format.lessons.value`. A list element is chosen by its `id` or `slug`:
   `studies[hyperbolic-agricultural].summary_en`. Two paths are the English and the Russian text.
+  An element of a list of strings is chosen by its number: `planned_en[0]`.
 - Optional `text: {en, ru}` narrows the statement to a verbatim part of the field. The checker requires that the part
-  stands in the field, and the hash covers the part only.
+  stands in the field, and the hash covers the part only. In a Markdown file that must not carry marks (a protected
+  original), `text` without `field` stands instead of a mark: the part must stand in the file or in its language twin.
+- `basis: missing` with links is allowed: it records what the statement leans on although nothing there counts.
 - `stage` (on a material in `edges`): hypothesis · protocol · data · result · publication · announcement.
 - Health, patents and money: an agent proposes the end of a recheck, a person approves it (§10 rule 5).
 
@@ -565,15 +571,18 @@ retired: []
 A public repository writes `target: closed` with a random `key` used by one link only. The address and the pin live
 under that key in the closed module; no hash is published. In `grounds.yaml`: `{rel, target: closed, key: g-<12 hex>}`,
 without `pin`. In `links_research`: `{target: closed, key, relation}` with `strength` absent or `unknown` and no
-`note_en/ru`. It replaces the A14 form of §13.3. The name of a closed study may stay in a public text (owner,
+`note_en/ru`. The closed module keeps `{corner, subject, address}` under the key; `address` is a list when one published
+link stands for several closed ones. The A14 forms of §13.3 (`(private finding)`, `(closed ASRP materials)`) are
+deprecated: accepted with a warning. The name of a closed study may stay in a public text (owner,
 2026-12-24); the id of a closed claim and the form `(private finding)` may not (K31). A link that does not resolve is
 reported in public as `broken`, without its target.
 
 ### 15.6 Marks, hash, pin
 - `<!-- claim:<id> -->` stands before the sentence and `<!-- /claim:<id> -->` after it. **If the sentence opens a
-  paragraph, list item or quote, only the closing mark is written**; the fragment then starts at the block. One
-  sentence with several records: `claim:id1,id2`. The mark of an existing record uses its id; `s-…` ids are for
-  sentences without a record.
+  paragraph, list item or quote, only the closing mark is written**; the fragment then starts at the block. In a
+  quote every line that begins with `>` starts a block of its own. One sentence with several records:
+  `claim:id1,id2`. `sha: {en: null, ru: …}` says that the text exists in one language only. The mark of an existing
+  record uses its id; `s-…` ids are for sentences without a record.
 - Marks go into the source of a text, never into a generated copy. They may stand in our copies of published articles;
   the PDF and the DOI record stay untouched.
 - Hash `h1:` = H(text), H from `rules/schema.md` §10, after normalisation: Unicode NFC, HTML comments and images removed,
@@ -585,7 +594,7 @@ reported in public as `broken`, without its target.
 | Material (document, study) | its thesis, `thesis_en` and `thesis_ru` |
 | Memory fact, thesis | `claim`, `text_en` |
 | Marked sentence, data field | its text |
-| Outside source | its record in `sources.yaml`: title, ids, `retracted`; a bare DOI is not a target |
+| Source record | its record in `sources.yaml`: title, ids, `retracted`; a bare DOI is not a target |
 
 - `pin.commit` is the commit of the target's `main` that was read. In a record, `pin` stands next to `target` or
   `finding`. A line number is computed, never stored.
@@ -608,8 +617,12 @@ disproved; a public mark says which of the two happened.
 2. **A ground must reach a root** without passing through the statement, its record or the file it stands in. Roots are
    an outside source (not made by ASRP or its people and not a retelling of ASRP material), or a data series, protocol,
    registration or original document declared in `brain/evidence.yaml`. ASRP's own publication is a root only if declared
-   there. The DOI, URL and file of one work are one node. A source of unknown origin does not count. A memory fact, a hub claim, a README and a press text are never roots. Otherwise the ground is circular and does not
-   count: a warning in old data, an error in a new link.
+   there: an article in an outside journal, a deposit with a DOI. ASRP Science (10.66082) is our own imprint and is never
+   a root. The DOI, URL, registry record and file of one work are one node. A source of unknown origin does not count, so
+   `publisher_affiliation` must be `independent`. A memory fact, a hub claim, a README, a press text, a blog and a profile
+   (`never_roots`) are never roots. Otherwise the ground is circular and does not count: an error for
+   `basis: grounded`, a warning for the other values of `basis`. A root with `pin_required` (a specification, a plan) needs a
+   pin on every supporting link of a statement that reaches it.
 3. **Roots are counted, not links.** Three retellings of one series are one root.
 4. **Only `relies_on` and `derived_from` can ground a statement,** and `replicates` through its own data. A `derived_from`
    read from `hypothesis_source` shows where the idea came from and never grounds. `same` in a hub claim counts only
@@ -629,4 +642,8 @@ disproved; a public mark says which of the two happened.
 | K33 | a date or a stage rests on the owner hub of that property (ADR-0013 D1) |
 
 **Before a merge.** In a repository without CI, the merging agent runs `grounds-check` on the last commit of the branch
-and records the result (ADR-0018 D9). Without a passing result (no errors) on the last commit there is no merge.
+and records the result (ADR-0018 D9). Without a passing result (no errors) on the last commit there is no merge:
+`python3 <ASRP_All_Memory>/tools/grounds.py check <repository>`; the script may also lie in the repository itself.
+
+**What blocks.** Errors: a wrong form, K26–K29, K32, K33, and `basis: grounded` when no ground reaches a root (K30). A link to
+a weak or a closed ground is a **finding**, marked for recheck: it is recorded, does not count and does not block.

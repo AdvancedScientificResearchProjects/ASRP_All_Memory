@@ -18,4 +18,4 @@ Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency), 2025-09-
 - **Source:** https://habr.com/ru/articles/947040/
 - **Say (EN):** ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation, not a win).
 - **Говорить (RU):** CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не победа).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -18,7 +18,7 @@ Not for outside use (status: stated): Document records of science-documents hold
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Document records of science-documents hold 27 links to research from 3 documents (relation explains 11, same_topic 6, disputed_by 5, qualifies 3, supports 2; strength unknown 13, direct 8, thematic 6; target corners research-hub 16, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal 1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); document records verified: pending 2, none 1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов science-documents содержат связей с исследованиями 27 из 3 документов (отношение explains 11, same_topic 6, disputed_by 5, qualifies 3, supports 2; сила unknown 13, direct 8, thematic 6; уголки-цели research-hub 16, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-saccharomyces 2, inspira-x 2, hyperbolic-daat-crystal 1, hyperbolic-emitter-programs 1, uap-reverse-engineering 1); проверка записей документов: pending 2, none 1.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.k-claims"></a>
 <a id="science-documents.k-claims"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): Hub claim registry of science-documents: 8
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Hub claim registry of science-documents: 8 claims; 7 passed the hub's semantic check (all as a self-check by the writer of the claims, not by an independent verifier), 0 failed and stay open, 1 pending; memory holds 7 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба science-documents: утверждений 8; смысловую проверку хаба прошли 7 (все — самопроверка автора утверждений, не независимый проверяющий), не прошли 0 (остаются open), ожидают 1; в памяти фактами — 7, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.k-corpus"></a>
 <a id="science-documents.k-corpus"></a>
@@ -50,7 +50,7 @@ Not for outside use (status: stated): Knowledge corner science-documents (standa
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner science-documents (standard 1.2, content hub): 3 document records, 730 findings (core 33, raw 697; record status proven 323, stated 386, open 21; basis study-text 392, own-text 304, own-data 34), 456 sources (resolved 265, probable 141, unresolved 50; 676 before merging duplicates), 22 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний science-documents (стандарт 1.2, контент-хаб): записей документов 3, выводов 730 (ядро 33, сырьё 697; статус записи proven 323, stated 386, open 21; основа study-text 392, own-text 304, own-data 34), источников 456 (опознано 265, вероятно 141, не опознано 50; до слияния дублей 676), записей прогонов 22.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.k-evidence"></a>
 <a id="science-documents.k-evidence"></a>
@@ -66,7 +66,7 @@ Not for outside use (status: stated): Findings of science-documents by evidence 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text 17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы science-documents по уровню опоры: E0 269, E1 461; ядро 33 по уровню E0 12, E1 21, по основе own-text 17, own-data 9, study-text 7. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-articles-state-own-evidence-limits"></a>
 <a id="science-documents.kc-articles-state-own-evidence-limits"></a>
@@ -82,7 +82,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L81
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (presentation; checked by its writer, not independently): All three articles state limits on their own evidence in their own words: the chrono report calls its result a preliminary signal, not proof; the reincarnation article says unambiguous empirical proof is absent and labels its fifth aspect speculative; Inspira-X calls itself a pilot observational study and words its mechanism as 'most likely'. Two conclusions then speak more strongly than these caveats.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (подача; проверено автором, не независимо): Все три статьи своими словами называют пределы своих данных: хроно-отчёт называет результат предварительным сигналом, а не доказательством; статья о реинкарнации говорит, что однозначного эмпирического доказательства нет, и помечает пятый аспект как спекулятивный; Inspira-X называет себя пилотным наблюдательным исследованием и формулирует механизм как 'скорее всего'. Выводы двух статей затем говорят сильнее этих оговорок.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-documented-and-speculative-layers-kept-apart"></a>
 <a id="science-documents.kc-documented-and-speculative-layers-kept-apart"></a>
@@ -98,7 +98,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L369
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (presentation; checked by its writer, not independently): Both longer articles separate data, interpretation and speculation in so many words: the chrono report separates measurements, interpretation and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article keeps documented, academic and hypothetical layers apart, treats physical sources in its ontology as analogies only and derives its predictions only from the empirical aspects. The separation is not airtight: its abstract still speaks of 'scientifically verified reincarnation', and section 8 makes 'architectural proposals' after saying it proposes no reforms.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (подача; проверено автором, не независимо): Обе длинные статьи прямо разделяют данные, интерпретацию и спекуляцию: хроно-отчёт разделяет измерения, интерпретацию и гипотезы механизма и называет механизмы спекулятивными; статья о реинкарнации держит документированный, академический и гипотетический слои раздельно, использует физические источники в онтологии лишь как аналогии и выводит предсказания только из эмпирических аспектов. Разделение не герметично: аннотация всё же говорит о 'научно верифицированной реинкарнации', а раздел 8 делает 'архитектурные предложения', сказав, что реформ не предлагает.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-plasma-ch19-result-and-its-limits"></a>
 <a id="science-documents.kc-plasma-ch19-result-and-its-limits"></a>
@@ -114,7 +114,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L204
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (chain; checked by its writer, not independently): The chrono report carries the plasma line's headline result (blinded Gemini picked CH19 in 11 of 19 sets, p = 0.027; clot frequencies 78 / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass used a fixed letter map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub reads the same plasma data as not showing a field effect.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (цепочка; проверено автором, не независимо): Хроно-отчёт несёт главный результат линии плазмы (вслепую Gemini выбрал CH19 в 11 из 19 наборов, p = 0,027; частоты сгустка 78 / 65 / 41 %) и рядом печатает то, что его ограничивает: p без поправки, в слепом проходе фиксированная схема букв (B всегда CH19), а аннотация называет неслепые частоты слепыми. Исследовательский хаб читает те же данные плазмы как не показывающие эффекта поля.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-publication-labels-disagree"></a>
 <a id="science-documents.kc-publication-labels-disagree"></a>
@@ -130,7 +130,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L36
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (contradiction; checked by its writer, not independently): Two of the three articles carry publication labels that disagree with the hub's own metadata: Inspira-X prints 'Sept. 13, 2025' in its header while the metadata gives 2026-04-11 under a 2026 DOI; the reincarnation PDF says 'Issue No. 2' while the live site shows 'Issue 1, Article 2', and its metadata records this as unresolved instead of choosing.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (противоречие; проверено автором, не независимо): У двух из трёх статей выходные данные расходятся с метаданными самого хаба: Inspira-X печатает в шапке 'Sept. 13, 2025', а метаданные дают 2026-04-11 при DOI 2026 года; PDF о реинкарнации говорит 'Issue No. 2', а живой сайт — 'Issue 1, Article 2', и метаданные записывают это как нерешённое, не выбирая.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-reference-lists-wider-than-their-use"></a>
 <a id="science-documents.kc-reference-lists-wider-than-their-use"></a>
@@ -146,7 +146,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L310
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (basis; checked by its writer, not independently): The articles' reference lists are wider than what their text uses, and differ in candour: Inspira-X lists 29 works and cites 5 in its introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP's own education platform, and labels the non-academic entries itself.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (основа; проверено автором, не независимо): Списки литературы шире того, что использует текст, и различаются откровенностью: Inspira-X перечисляет 29 работ и цитирует 5 во введении, ни одной для своих данных; список статьи о реинкарнации (около 216 записей) смешивает статьи с DOI или PMID и правовые акты с Википедией, YouTube, мемуарами и собственной образовательной платформой ASRP и сам помечает неакадемические записи.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-reincarnation-leans-on-asrp-field-programme"></a>
 <a id="science-documents.kc-reincarnation-leans-on-asrp-field-programme"></a>
@@ -162,7 +162,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L256
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (chain; checked by its writer, not independently): The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this does not confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive. The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical time, and calls its result a preliminary signal.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (цепочка; проверено автором, не независимо): Статья о реинкарнации ссылается на экспериментальную программу ASRP (прорастание растений, скорость реакций в плазме) как на наблюдение изменения темпа процессов — эмпирический коррелят её модели 'канала 13' с остановкой времени — и говорит, что онтологию это не подтверждает; она же сообщает, что цитируемая работа ASRP [46] сама оценила свои результаты по гиперболическому полю как неубедительные. Хроно-отчёт, который несёт эту программу, определяет хронорегуляцию как изменение темпа процессов, а не физического времени, и называет результат предварительным сигналом.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-science-documents.kc-statistical-reporting-uneven"></a>
 <a id="science-documents.kc-statistical-reporting-uneven"></a>
@@ -178,4 +178,4 @@ Not for outside use (status: stated): Statement about the science-documents corp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/knowledge/claims.yaml#L146
 - **Say (EN):** Not for outside use (status: stated): Statement about the science-documents corpus (tension; checked by its writer, not independently): The two experimental articles report statistics very differently: the chrono report gives its p-value and says it does not survive multiplicity correction, treats the cycle (not the field) as the unit and warns of frame-level leakage, while Inspira-X claims statistical significance with no named test, p-value or interval. The reincarnation article fixes a falsification rule (p < 0.05, two-sided, three windows) for a prediction it has not tested.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о корпусе science-documents (напряжение; проверено автором, не независимо): Две экспериментальные статьи подают статистику очень по-разному: хроно-отчёт даёт p-значение и говорит, что оно не выдерживает поправки на множественность, считает единицей цикл, а не поле, и предупреждает об утечке на уровне кадров; Inspira-X заявляет статистическую значимость без названного теста, p-значений и интервалов. Статья о реинкарнации задаёт правило опровержения (p < 0,05, двусторонний, три окна) для ещё не проверенного предсказания.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

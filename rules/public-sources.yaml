@@ -3,9 +3,10 @@
 # Everything else is a closed ASRP repository: the public record says `source: closed ASRP materials` and the exact
 # path lives in private/brain/closed-sources.yaml (tools/check_visibility.py V7).
 # Refresh with the submodule list and `gh repo view <repo> --json visibility`.
-checked: '2026-12-22'
+checked: '2026-12-24'
 public:
 - path: sources/ecosystem-map
+- path: sources/engineering-portfolio   # asrp-portfolio-public, public since 2026-12-24
 - path: sources/knowledge/arcanum12th-documents
 - path: sources/knowledge/media-documents
 - path: sources/legal/patents-hub   # ASRP_Patents_Hub, public since 2026-12-21 (closed parts in ASRP_Patents_Hub_Sensitive)
@@ -18,3 +19,25 @@ public:
 - path: sources/research-hub/studies/qtdsa
 - path: sources/research-hub/studies/uap-reverse-engineering
 - path: sources/science-documents   # ASRP_ASRP.science_Documents, public since 2026-12-22
+# Research_Hub claims a public record may name: the ids in its public knowledge/claims.yaml. Every other hub claim lives in
+# the closed module of the hub, and its id is a descriptive sentence, so the id is a closed reference too (check V7).
+hub_claims:
+- c-blind-llm-panels-near-chance-on-field-images
+- c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+- c-blinded-llm-scoring-position-and-orientation-confound
+- c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+- c-percipient-sessions-lack-blinding-and-baseline
+- c-preregistration-did-not-fix-analysis-before-data
+- c-smartphone-photo-capture-not-standardised
+- c-unblinded-llm-image-analysis-label-primed
+# Knowledge corners of studies whose repository is not public: `<corner>:<finding id>` is a closed reference.
+closed_corners:
+- asrp-drift
+- axionetic-art
+- banchenko-dream-research
+- global-forecasting-system
+- gms
+- hyperbolic-daat-crystal
+- hyperbolic-emitter-programs
+- hyperbolic-platform
+- inspira-x

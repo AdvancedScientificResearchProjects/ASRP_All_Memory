@@ -18,21 +18,23 @@ decision stops the write.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from closed_sources import MAP, MASK, ROOT, closed_refs, read_map, write_map  # noqa: E402
+from closed_sources import CLOSED_ID_RE, MAP, MASK, ROOT, closed_refs, read_map, write_map  # noqa: E402
 
 DUMP = dict(allow_unicode=True, sort_keys=False, width=120)
 
 
 def mask_str(s: str) -> str:
     for r in sorted(set(closed_refs(s)), key=len, reverse=True):
-        s = s.replace(r, MASK)
-    return s
+        m = CLOSED_ID_RE.fullmatch(r)   # the name of the study or hub is public, the id is not (owner, 2026-12-24)
+        s = re.sub(re.escape(r) + r"(?![\w-])", f"{m.group(1)}:({MASK})" if m else MASK, s)   # whole id: one can prefix another
+    return re.sub(rf"((?:[a-z0-9-]+:\()?{MASK}\)?)(?:,\s+\1(?!\w))+", r"\1", s)      # a list of equal masks is one mask
 
 
 def mask_list(xs):

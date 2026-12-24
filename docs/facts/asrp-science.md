@@ -18,7 +18,7 @@ Not for outside use (status: stated): Say 'patent application filed by the inven
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: stated): Say 'patent application filed by the inventors as individuals'.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Заявка на патент подана изобретателями как физлицами».
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.003-uses-school-cohort"></a>
 <a id="asrp-science.003-uses-school-cohort"></a>
@@ -34,7 +34,7 @@ Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12t
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The yeast data were collected by a school-affiliated group; no external lab.
 - **Говорить (RU):** Данные по дрожжам собрала группа при школе; внешней лаборатории нет.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.crossref-records-typed-dataset"></a>
 <a id="asrp-science.crossref-records-typed-dataset"></a>
@@ -47,7 +47,7 @@ Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scien
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed.
 - **Говорить (RU):** ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.external-venues-summary-2026-11-20"></a>
 <a id="asrp-science.external-venues-summary-2026-11-20"></a>
@@ -60,7 +60,7 @@ Web check 2026-11-20 of the venues of the six ASRP-authored papers published out
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'.
 - **Говорить (RU):** Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале».
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.header-date-2025-09-13"></a>
 <a id="asrp-science.header-date-2025-09-13"></a>
@@ -73,7 +73,7 @@ The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue N
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** The article header carries the date 13 Sept 2025; the journal record was created in April 2026.
 - **Говорить (RU):** В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.oq-jrn-1"></a>
 <a id="asrp-science.oq-jrn-1"></a>
@@ -86,7 +86,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11 % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится с табл. 1–2; сравнительные «arms» без описания; в статье не описан статистический метод и нет заявления об этике исследования с участием детей и пожилых людей; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.oq-jrn-3"></a>
 <a id="asrp-science.oq-jrn-3"></a>
@@ -99,7 +99,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 003: «confirmed» (§6) против потери значимости после поправки (§3); «preregistered prior to data collection» против ссылки [1] — общая рамочная регистрация и [2] (дрожжи) недоступна; Figure 1 показывает детектор Groq 33.3 %, не упомянутый в тексте; даты (обложка июнь, Crossref 2026-07-18, БД 2026-07-19); 002 «Issue №2» против «Issue 1 · Article 2»; 002 (май) ссылается на эмпирические корреляты в растениях/плазме, а 003 (июнь) говорит, что фото растений не несут доказательной силы
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.s-jrn-3"></a>
 <a id="asrp-science.s-jrn-3"></a>
@@ -116,7 +116,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; 'prac
 - **Say (EN):** Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute.
 - **Говорить (RU):** В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей.
 - **Replaces:** `asrp-science.s-jrn-3@2026-11-19`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.s-jrn-4"></a>
 <a id="asrp-science.s-jrn-4"></a>
@@ -132,7 +132,7 @@ Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application.
 - **Говорить (RU):** Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-06-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-20
 
 <a id="f-asrp-science.s-jrn-5"></a>
 <a id="asrp-science.s-jrn-5"></a>
@@ -148,7 +148,7 @@ Claim: article 002 (reincarnation): a scientific paradigm. The article admits 'a
 - **Source:** https://doi.org/10.66082/asrp-2026-002
 - **Say (EN):** Article 002 on reincarnation admits there is no unambiguous empirical proof; its authors call its fifth aspect speculative.
 - **Говорить (RU):** Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.self-published-journal"></a>
 <a id="asrp-science.self-published-journal"></a>
@@ -164,7 +164,7 @@ ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal 
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** ASRP's journal is self-published; do not call it peer-reviewed.
 - **Говорить (RU):** Журнал ASRP — самиздат; не называть его рецензируемым.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.site-counters-2026-11-21"></a>
 <a id="asrp-science.site-counters-2026-11-21"></a>
@@ -177,7 +177,7 @@ Not for outside use (status: open): Do not quote the journal's view counters unt
 - **Source:** https://asrp.science/
 - **Say (EN):** Not for outside use (status: open): Do not quote the journal's view counters until their meaning and origin are known.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не цитировать счётчики журнала, пока не ясно, что они считают.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.site-no-editorial-pages"></a>
 <a id="asrp-science.site-no-editorial-pages"></a>
@@ -190,7 +190,7 @@ The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial b
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The journal site shows no editorial board or issue archive.
 - **Говорить (RU):** На сайте журнала нет редколлегии и архива выпусков.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.three-doi-articles"></a>
 <a id="asrp-science.three-doi-articles"></a>
@@ -203,4 +203,4 @@ The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-0
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L490
 - **Say (EN):** The journal has three articles with DOIs under ASRP's own prefix.
 - **Говорить (RU):** В журнале три статьи с DOI под собственным префиксом ASRP.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

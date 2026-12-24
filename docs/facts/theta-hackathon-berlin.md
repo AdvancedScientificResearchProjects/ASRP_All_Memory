@@ -15,7 +15,7 @@ Original claim refuted. Correction — GFS did not win the Theta EuroCon 2025 ha
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-theta-hackathon-berlin.gfs-presented-2025-09-11"></a>
 <a id="theta-hackathon-berlin.gfs-presented-2025-09-11"></a>
@@ -32,4 +32,4 @@ ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin o
 - **Say (EN):** ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
 - **Говорить (RU):** По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
 - **Replaces:** `theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

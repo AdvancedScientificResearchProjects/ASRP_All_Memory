@@ -15,4 +15,4 @@ The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The Banchenko Algorithm was published in March 2023.
 - **Говорить (RU):** Алгоритм Банченко опубликован в марте 2023 года.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

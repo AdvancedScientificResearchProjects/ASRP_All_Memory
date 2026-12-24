@@ -15,4 +15,4 @@ Not for outside use (status: open): Say which links are shown and which are plan
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ECOSYSTEM.md#L159
 - **Say (EN):** Not for outside use (status: open): Say which links are shown and which are plans.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Говорить, какие связи показаны, а какие — планы.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

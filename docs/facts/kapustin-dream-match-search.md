@@ -18,7 +18,7 @@ Kapustin Dream Match Search AI Model: AI model for dream matching/search (author
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** An AI model for matching dreams, authored by M. Kapustin.
 - **Говорить (RU):** AI-модель сопоставления снов, автор М. Капустин.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-kapustin-dream-match-search.stage4-in-2024-paper"></a>
 <a id="kapustin-dream-match-search.stage4-in-2024-paper"></a>
@@ -34,4 +34,4 @@ In the study's summary of the 2024 forecasting paper the Kapustin Markers Algori
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity index.
 - **Говорить (RU):** В статье 2024 года алгоритм сопоставления сравнивает сущности из снов с реальными событиями и вычисляет индекс сходства.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
