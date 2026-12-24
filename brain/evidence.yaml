@@ -73,3 +73,51 @@ press:
     relation: retelling
     derived_from: [pub-dream-synchronisation.published-2024]
     independent_sources: 0
+
+# Roots of the grounds graph (ADR-0018 D15): primary material a chain of grounds may end in. A root says "this is the
+# primary source", not "this is true". A README, a guide, a memory fact, a hub claim and a press text are never roots.
+# path: a file, or a folder with a trailing slash. pin_required: a ground on this root must be pinned.
+roots:
+- {root: 'series:plasma', corner: hyperbolic-blood-plasma, path: original_research/data/}
+- {root: 'series:plasma', corner: hyperbolic-blood-plasma, path: original_research/reports/}
+- {root: 'doc:osf-gwa9e', corner: hyperbolic-blood-plasma, path: OSF_PREREGISTRATION.md}
+- {root: 'series:yeast', corner: hyperbolic-saccharomyces, path: data/}
+- {root: 'series:yeast', corner: hyperbolic-saccharomyces, path: results/}
+- {root: 'series:yeast', corner: hyperbolic-saccharomyces, path: reports/2026-06-09_density-analysis/}
+- {root: 'doc:yeast-protocol', corner: hyperbolic-saccharomyces, path: reports/experiment_protocol_en.md}
+- {root: 'doc:yeast-osf-preregistration', corner: hyperbolic-saccharomyces, path: OSF_PREREGISTRATION.md}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: data/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: results/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: studies/2026-11-28-channel17/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-06-16_llm-blind-photo/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-06-29_exp29-setup-observation/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-07-02_microscopy-cell-structure/}
+- {root: 'series:plants', corner: hyperbolic-agricultural, path: reports/2026-07-03_pattern-embedding-analysis/}
+- {root: 'series:object', corner: uap-reverse-engineering, path: data/, pin_required: true}
+- {root: 'series:object', corner: uap-reverse-engineering, path: experiments/protocol_ecp.md, pin_required: true}
+- {root: 'series:object', corner: uap-reverse-engineering, path: experiments/protocol_ai.md, pin_required: true}
+- {root: 'series:object', corner: uap-reverse-engineering, path: reports/ai_reports/, pin_required: true}
+- {root: 'series:object', corner: uap-reverse-engineering, path: reports/percipient_reports/, pin_required: true}
+- {root: 'series:object', corner: uap-reverse-engineering, path: analysis/ecp_validation_report.md, pin_required: true}
+- root: 'doc:qtdsa-specification'
+  corner: qtdsa
+  path: archive/README_2026-11-19_pre-showcase.md
+  pin_required: true
+  note_en: The study's own specification text; it shows what is intended, not that it works.
+  note_ru: Собственная спецификация исследования; показывает замысел, а не работоспособность.
+- {root: 'application:kz-2025-0592-1', corner: patents-hub, path: docs/applications/kz-2025-0592-1.md}
+- {root: 'application:kz-2025-0914-1', corner: patents-hub, path: docs/applications/kz-2025-0914-1.md}
+- {root: 'application:kz-2025-1095-1', corner: patents-hub, path: docs/applications/kz-2025-1095-1.md}
+- {root: 'application:kz-2025-1096-1', corner: patents-hub, path: docs/applications/kz-2025-1096-1.md}
+- {root: 'application:kz-2025-1097-1', corner: patents-hub, path: docs/applications/kz-2025-1097-1.md}
+- {root: 'application:kz-2026-0347-1', corner: patents-hub, path: docs/applications/kz-2026-0347-1.md}
+- {root: 'application:pct-kz2026-000010', corner: patents-hub, path: docs/applications/pct-kz2026-000010.md}
+- {root: 'doi:10.15761/jbn.1000134', doi: 10.15761/JBN.1000134}
+# Articles by ASRP authors in outside journals (owner decision 2026-12-24). ASRP Science (10.66082) is our own imprint: never a root.
+- {root: 'doi:10.33140/iimj.02.01.06', doi: 10.33140/iimj.02.01.06}
+- {root: 'doi:10.33140/jibf.03.01.03', doi: 10.33140/jibf.03.01.03}
+- {root: 'doi:10.55186/2413046x_2023_8_8_414', doi: 10.55186/2413046X_2023_8_8_414}
+- {root: 'doi:10.33425/2690-8077.1119', doi: 10.33425/2690-8077.1119}
+- {root: 'doi:10.58372/2835-6276.1206', doi: 10.58372/2835-6276.1206}
+- {root: 'doi:10.58372/2835-6276.1206', corner: research-hub, path: reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf}
+- {root: 'doc:osf-gwa9e', doi: 10.17605/OSF.IO/GWA9E}

@@ -479,10 +479,7 @@ They are closed here; numbering follows the ADR.
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
-nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5).
-
-**Not implemented yet:** the schemas, the checker and the script `grounds-check` come in the next change. Until then keep
-`standard: asrp-knowledge/1.2` and do not add `pin`, `grounds.yaml` or `target: closed`. A repository without a corner may hold `grounds.yaml` alone.
+nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5). A repository without a corner may hold `grounds.yaml` alone.
 
 ### 15.1 One link, one home
 A link that a record can express stays in the record: premise and document `rests_on`, `links_research`, claim
@@ -556,8 +553,11 @@ retired: []
   not allowed for a measured effect, health or the result of a study. `missing` — a ground is needed and not found.
 - `field` is a path in a YAML file: `format.lessons.value`. A list element is chosen by its `id` or `slug`:
   `studies[hyperbolic-agricultural].summary_en`. Two paths are the English and the Russian text.
+  An element of a list of strings is chosen by its number: `planned_en[0]`.
 - Optional `text: {en, ru}` narrows the statement to a verbatim part of the field. The checker requires that the part
-  stands in the field, and the hash covers the part only.
+  stands in the field, and the hash covers the part only. In a Markdown file that must not carry marks (a protected
+  original), `text` without `field` stands instead of a mark: the part must stand in the file or in its language twin.
+- `basis: missing` with links is allowed: it records what the statement leans on although nothing there counts.
 - `stage` (on a material in `edges`): hypothesis · protocol · data · result · publication · announcement.
 - Health, patents and money: an agent proposes the end of a recheck, a person approves it (§10 rule 5).
 
@@ -565,15 +565,18 @@ retired: []
 A public repository writes `target: closed` with a random `key` used by one link only. The address and the pin live
 under that key in the closed module; no hash is published. In `grounds.yaml`: `{rel, target: closed, key: g-<12 hex>}`,
 without `pin`. In `links_research`: `{target: closed, key, relation}` with `strength` absent or `unknown` and no
-`note_en/ru`. It replaces the A14 form of §13.3. The name of a closed study may stay in a public text (owner,
+`note_en/ru`. The closed module keeps `{corner, subject, address}` under the key; `address` is a list when one published
+link stands for several closed ones. The A14 forms of §13.3 (`(private finding)`, `(closed ASRP materials)`) are
+deprecated: accepted with a warning. The name of a closed study may stay in a public text (owner,
 2026-12-24); the id of a closed claim and the form `(private finding)` may not (K31). A link that does not resolve is
 reported in public as `broken`, without its target.
 
 ### 15.6 Marks, hash, pin
 - `<!-- claim:<id> -->` stands before the sentence and `<!-- /claim:<id> -->` after it. **If the sentence opens a
-  paragraph, list item or quote, only the closing mark is written**; the fragment then starts at the block. One
-  sentence with several records: `claim:id1,id2`. The mark of an existing record uses its id; `s-…` ids are for
-  sentences without a record.
+  paragraph, list item or quote, only the closing mark is written**; the fragment then starts at the block. In a
+  quote every line that begins with `>` starts a block of its own. One sentence with several records:
+  `claim:id1,id2`. `sha: {en: null, ru: …}` says that the text exists in one language only. The mark of an existing
+  record uses its id; `s-…` ids are for sentences without a record.
 - Marks go into the source of a text, never into a generated copy. They may stand in our copies of published articles;
   the PDF and the DOI record stay untouched.
 - Hash `h1:` = H(text), H from `rules/schema.md` §10, after normalisation: Unicode NFC, HTML comments and images removed,
@@ -585,7 +588,7 @@ reported in public as `broken`, without its target.
 | Material (document, study) | its thesis, `thesis_en` and `thesis_ru` |
 | Memory fact, thesis | `claim`, `text_en` |
 | Marked sentence, data field | its text |
-| Outside source | its record in `sources.yaml`: title, ids, `retracted`; a bare DOI is not a target |
+| Source record | its record in `sources.yaml`: title, ids, `retracted`; a bare DOI is not a target |
 
 - `pin.commit` is the commit of the target's `main` that was read. In a record, `pin` stands next to `target` or
   `finding`. A line number is computed, never stored.
@@ -629,4 +632,8 @@ disproved; a public mark says which of the two happened.
 | K33 | a date or a stage rests on the owner hub of that property (ADR-0013 D1) |
 
 **Before a merge.** In a repository without CI, the merging agent runs `grounds-check` on the last commit of the branch
-and records the result (ADR-0018 D9). Without a passing result (no errors) on the last commit there is no merge.
+and records the result (ADR-0018 D9). Without a passing result (no errors) on the last commit there is no merge:
+`python3 <ASRP_All_Memory>/tools/grounds.py check <repository>`; the script may also lie in the repository itself.
+
+**What blocks.** Errors: a wrong form, K26–K29, K32, K33, and `basis: grounded` when no ground reaches a root (K30). A link to
+a weak or a closed ground is a **finding**, marked for recheck: it is recorded, does not count and does not block.
