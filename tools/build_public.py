@@ -132,7 +132,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("Инвестор / меценат", "[Справка для инвестора](views/ru/briefs/investor.md)", "допущенные факты о юрлицах и ИС; **ждёт юриста**", "[Патентная справка](views/ru/briefs/patents.md)"),
         ("Грантодатель / институт", "[Справка для грантов](views/ru/briefs/grant.md)", "допущенные факты об исследованиях и методах", "[Справка о доказательствах](views/ru/briefs/evidence.md)"),
         ("Учёный-скептик", "[Справка о доказательствах](views/ru/briefs/evidence.md)", "заявлено, задокументировано, повторено, по направлениям", "[Утверждения](views/ru/claims.md)"),
-        ("Рецензент исследований", "[Исследовательская повестка](pages/research-agenda.ru.md)", "предсказания, сверки сводных данных и ограничения", "[Черновики предрегистрации](docs/preregistration/README.ru.md)"),
+        ("Рецензент исследований", "[Исследовательская повестка](pages/research-agenda.ru.md)", "предсказания, сверки сводных данных и пробелы в доказательствах", "[Черновики предрегистрации](docs/preregistration/README.ru.md)"),
         ("Фактчекер", "[Справка для фактчекера](views/ru/briefs/factcheck.md)", "опровергнутое и открытое; как сообщить об ошибке", "[Открытые вопросы](views/ru/open-questions.md)"),
         ("Студент / покупатель курса", "[Справка для студента](views/ru/briefs/student.md)", "курсы и статус; без обещаний о здоровье", "[Направления](pages/directions/README.ru.md)"),
         ("Патентный специалист", "[Патентная справка](views/ru/briefs/patents.md)", "номера, стадии, даты из Patents Hub", "[Публикации](publications/README.ru.md)"),
@@ -242,8 +242,8 @@ def short_name(e: dict, ru: bool = False, maxlen: int | None = None) -> str:
     sfx = e.get("_sfx_ru" if ru else "_sfx_en")
     if sfx:
         s += f" ({sfx})"
-    if re.search(r"asrp\.science", (e.get("name") or "") + " " + s, re.I) and not re.search(r"imprint|импринт", s, re.I):
-        s += " (собственный импринт ASRP)" if ru else " (ASRP's own imprint)"  # G4: asrp.science is always named as such
+    if e.get("kind") != "channel" and re.search(r"asrp\.science", (e.get("name") or "") + " " + s, re.I) and not re.search(r"imprint|импринт", s, re.I):
+        s += " (собственный импринт ASRP)" if ru else " (ASRP's own imprint)"  # G4: asrp.science is always named as such; an account of the same name (kind channel) is not the imprint
     return s
 
 
@@ -563,8 +563,9 @@ def alt_main(D: dict, lang: str, what: str | None = None) -> str:
 
 
 def fref(x, frm: str) -> str:
-    """` [f:<id>]` as a link to the fact card docs/facts/<neuron>.md#<id> (relative to the file `frm`; only public facts reach here)."""
-    if not x:
+    """` [f:<id>]` as a link to the fact card docs/facts/<neuron>.md#<id> (relative to the file `frm`). Only public facts reach here;
+    one with external: no is not cited on a page."""
+    if not x or x.get("external") not in gen_views.CLEARED:
         return ""
     return f" [[f:{x['id']}]]({rel(frm, 'docs/facts/' + x['_e'] + '.md#' + x['id'])})"
 
@@ -585,6 +586,24 @@ def full_name(e: dict, ru: bool = False) -> str:
 
 def state_of(e: dict, lang: str) -> str:
     return current_state.word(e.get("status"), True) if lang == "ru" else f"`{e.get('status')}`"
+
+
+STATE_NOTE = {
+    "en": "Under each name: the neuron's own state as recorded in the memory (for example `active`, `planned`; `unknown` means that no state is recorded).",
+    "ru": f"Под именем — состояние самого нейрона, как оно записано в памяти (например, «{current_state.WORDS['active'][1]}», "
+          f"«{current_state.WORDS['planned'][1]}»; «{current_state.WORDS['unknown'][1]}» — состояние не записано).",
+}
+
+
+def other_works(E: dict, frm: str, lang: str) -> list[str]:
+    """The cards of works that live in pages/projects/: they name the index as their parent, so the index names them."""
+    works = sorted((e for e in E.values() if e["kind"] == "work" and (e.get("home") or "").startswith("pages/projects/")),
+                   key=lambda e: short_name(e).lower())
+    if not works:
+        return []
+    names = ", ".join(page_link(frm, e, lang) for e in works)
+    return [f"This folder also holds {len(works)} page{"" if len(works) == 1 else "s"} of kind `work`, not counted here: {names}." if lang == "en"
+            else f"В этой папке есть ещё страницы вида `work` ({len(works)}), здесь они не посчитаны: {names}.", ""]
 
 
 def job_title(p: dict) -> str | None:
@@ -824,18 +843,20 @@ def readme(D: dict, lang: str) -> str:
         out += [picture(frm, "howbuilt-rules", lang, T(f"What may be shown and said: of {n['facts']} public facts, external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}",
                                                        f"Что можно показывать и говорить: из {n['facts']} публичных фактов external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}"), D), ""]
     out += [f"<details><summary>{T('The generator and its checks', 'Генератор и его проверки')}</summary>", "", T(
-        "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` (and, inside `brain/`, the copy `brain/vnext/`, whose link verdicts come from the journal `brain/vnext-edge-events.jsonl`) is generated by "
-        "[`tools/build_public.py`](tools/build_public.py) from the public tree only (it wraps `tools/gen_views.py`). "
+        "[`tools/build_public.py`](tools/build_public.py) generates from the public tree only (it wraps `tools/gen_views.py`): README, CHANGELOG, `CITATION.cff`, `llms.txt`, `.asrp/project.yaml`, `publications/`, `views/`, "
+        "`docs/` (except `docs/agents/`, `docs/VERIFY*.md` and `docs/preregistration/power.py`), the research agenda, the index pages and navigation regions of `pages/`, and the copy `brain/vnext/`, "
+        "whose link verdicts come from the journal `brain/vnext-edge-events.jsonl`. "
         "`python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical "
         "and parses the JSON-LD. Figures are drawn by `tools/public_figures.py` (the header by `tools/brain_header.py`) on the hub's engine (`tools/svg_engine.py`, "
-        "theme `tools/theme/`); the build aborts on text overflow or text below the size floor. CI steps: `tools/ci/`. "
+        "theme `tools/theme/`); the build aborts on text overflow or text below the size floor. CI steps proposed for the owner to install: `tools/ci/`. "
         "Decision: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).",
-        "Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/` (и, внутри `brain/`, копии `brain/vnext/`, вердикты связей в которой берутся из журнала `brain/vnext-edge-events.jsonl`), генерирует "
-        "[`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). "
+        "[`tools/build_public.py`](tools/build_public.py) генерирует только из публичного дерева (он вызывает `tools/gen_views.py`): README, CHANGELOG, `CITATION.cff`, `llms.txt`, `.asrp/project.yaml`, `publications/`, `views/`, "
+        "`docs/` (кроме `docs/agents/`, `docs/VERIFY*.md` и `docs/preregistration/power.py`), исследовательскую повестку, оглавления и области навигации в `pages/`, а также копию `brain/vnext/`, "
+        "вердикты связей в которой берутся из журнала `brain/vnext-edge-events.jsonl`. "
         "`python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска "
         "дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` (шапку — `tools/brain_header.py`) на движке хаба "
         "(`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней "
-        "границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted)."), "", "</details>", ""]
+        "границы размера. Шаги CI, предложенные владельцу к установке: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted)."), "", "</details>", ""]
     # Security
     out += [T("## Security", "## Безопасность"), "", T(
         "The public tree holds only `public` records (ADR-0009). Internal and closed material lives in `private/`, a "
@@ -850,7 +871,8 @@ def readme(D: dict, lang: str) -> str:
     out += [T("## ASRP ecosystem", "## Экосистема ASRP"), "", T(
         "Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml).",
         "Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`](.asrp/project.yaml)."), "",
-        T("Other public ASRP repositories:", "Другие публичные репозитории ASRP:"), ""]
+        T("Some other public ASRP repositories (all public repositories of the organisation, including forks: [`rules/public-repos.yaml`](rules/public-repos.yaml)):",
+          "Некоторые другие публичные репозитории ASRP (все публичные репозитории организации, включая форки: [`rules/public-repos.yaml`](rules/public-repos.yaml)):"), ""]
     for repo, d_en, d_ru in ECOSYSTEM:
         out.append(f"- [{repo}](https://github.com/AdvancedScientificResearchProjects/{repo}): {d_en if en else d_ru}")
     out.append("")
@@ -895,11 +917,12 @@ def footer_line(D: dict, lang: str, frm: str) -> str:
 
 
 def bibtex(D: dict) -> str:
-    y = D["as_of"][:4]
+    release = latest_release(D)  # a citation names a release, as CITATION.cff does (ADR-0019 D5)
+    y = str(release["date"])[:4]
     return (f"@misc{{asrp_memory_map_{y},\n  author       = {{{{Advanced Scientific Research Projects LLC}}}},\n"
             f"  title        = {{ASRP memory map: the public record of Advanced Scientific Research Projects}},\n"
-            f"  year         = {{{y}}},\n  version      = {{{version(D)}}},\n  howpublished = {{\\url{{{GH}}}}},\n"
-            f"  note         = {{Dataset, CC BY 4.0, as of {D['as_of']}}}\n}}")
+            f"  year         = {{{y}}},\n  version      = {{{release['version']}}},\n  howpublished = {{\\url{{{GH}}}}},\n"
+            f"  note         = {{Dataset, CC BY 4.0, released {release['date']}}}\n}}")
 
 
 def version(D: dict) -> str:
@@ -960,7 +983,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
         out += [T(f"{len(flows)} flows: how knowledge, people or content move from one direction to another. "
                   f"The directions themselves: [Directions]({rel(frm, SECTIONS['directions'][0])}).",
                   f"Потоков: {len(flows)} — как знания, люди или материалы переходят из одного направления в другое. "
-                  f"Сами направления: [Направления]({rel(frm, SECTIONS['directions'][1])})."), "",
+                  f"Сами направления: [Направления]({rel(frm, SECTIONS['directions'][1])})."), "", STATE_NOTE[lang], "",
                 key4, "", T("| Flow | Facts ", "| Поток | Фактов ") + hdr, "|---|--:|---|"]
         for e in flows:
             out.append(f"| {page_link(frm, e, lang, True)}<br>{state_of(e, lang)} | {e['nf']} | {row_counts(e['id'])} |")
@@ -969,6 +992,9 @@ def index_page(D: dict, key: str, lang: str) -> str:
         mem = sorted((e for e in E.values() if e["kind"] in kinds), key=lambda e: (kinds.index(e["kind"]), short_name(e).lower()))
         out += [T(f"{len(mem)} neurons of kind " + ", ".join(f"`{k}`" for k in kinds) + ". Counts are public facts by status.",
                   f"Нейронов видов " + ", ".join(f"`{k}`" for k in kinds) + f": {len(mem)}. Числа — публичные факты по статусам."), ""]
+        out += [STATE_NOTE[lang], ""]
+        if key == "projects":
+            out += other_works(E, frm, lang)
         for k in kinds:
             sub = [e for e in mem if e["kind"] == k]
             out += [f"## `{k}` ({len(sub)})", "", key4, "", T("| Neuron | Facts ", "| Нейрон | Фактов ") + hdr,
@@ -1093,6 +1119,8 @@ def fact_dates(D: dict, path: str, fm: dict) -> str:
         fact = D["F"].get(fid)
         if not fact or not fact.get("as_of"):
             raise ValueError(f"{path}: no dated public fact for {fid}")
+        if fact.get("external") not in gen_views.CLEARED:
+            raise ValueError(f"{path}: {fid} is external: no, a page does not cite it")
         target = rel(path, f"docs/facts/{fact['_e']}.md#{fid}")
         entries.append(f"[{esc(label)}]({target}) {fact['as_of']}")
     return f"> {heading} " + " · ".join(entries)
@@ -1165,9 +1193,10 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
     e = D["E"].get(i)
-    trail = [(L["en"][crumb], SECTIONS[crumb][0])] if crumb else []
+    lang = "ru" if path.endswith(".ru.md") else "en"
+    trail = [(L[lang][crumb], SECTIONS[crumb][lang == "ru"])] if crumb else []
     trail.append((esc(fm.get("title") or (short_name(e) if e else path)), None))
-    lines = [NAV_A, nav(path, "en", here), "", crumbs(path, "en", trail), ""]
+    lines = [NAV_A, nav(path, lang, here), "", crumbs(path, lang, trail), ""]
     if e:
         c = D["cnt"][i]
         where = (f"in [`brain/facts/{i}.yaml`]({rel(path, f'brain/facts/{i}.yaml')})" if (ROOT / f"brain/facts/{i}.yaml").exists()
@@ -1627,8 +1656,8 @@ keywords:
   - ASRP
 abstract: >-
   The public memory map of ASRP, in total: {D['n']['neurons']} neurons, {D['n']['facts']} public facts with source and
-  status, {D['n']['strong']} curated links and {D['n']['weak']} suggested links (the link map draws the {len(D['lm_nodes'])}
-  neurons that have public facts). documented (stored as proven) means a primary document says so, not that the
+  status, {D['n']['strong']} curated links and {D['n']['weak']} suggested links (the link map draws {len(D['lm_nodes'])}
+  neurons: those that have public facts, and the patent applications). documented (stored as proven) means a primary document says so, not that the
   claim is true; patents are applications, not grants; asrp.science is ASRP's own imprint and {JOURNAL_EN}.
   Texts and data CC-BY-4.0; code MIT.
 """

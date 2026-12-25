@@ -101,9 +101,12 @@ def corner_levels(mem: dict) -> list[dict]:
         lv = {f"E{a}": int(b) for a, b in re.findall(r"\bE([0-4]) (\d+)", head)}
         if not lv:
             continue
+        # The day of a corner is the one in the fact id; an id without a day is the running record, which goes by its `as_of`.
+        dated = re.search(r"-(\d{4}-\d{2}-\d{2})$", f["id"])
+        rank = (dated.group(1) if dated else str(f["as_of"]), not dated)
         cur = best.get(f["neuron"])
-        if cur is None or (f["as_of"], f["id"]) > (cur["as_of"], cur["fact"]):
-            best[f["neuron"]] = {"id": f["neuron"], "fact": f["id"], "as_of": f["as_of"],
+        if cur is None or rank > cur["rank"]:
+            best[f["neuron"]] = {"id": f["neuron"], "fact": f["id"], "as_of": f["as_of"], "rank": rank,
                                  "levels": {L: lv.get(L) for L in LEVELS}}
     out = []
     for c in best.values():

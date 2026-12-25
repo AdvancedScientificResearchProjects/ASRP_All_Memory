@@ -210,7 +210,7 @@ def words(lang: str, s: dict) -> dict:
             kicker="ASRP MEMORY MAP · HOW IT IS BUILT",
             title="How the memory is built",
             sub=("Five layers, from the thing to its proof. Each number lives in one fact, each fact names its "
-                 "source as path:line, and pages only cite facts."),
+                 "source, and pages only cite facts."),
             L=[
                 dict(name="Neurons", path="brain/entities.yaml", unit="public neurons",
                      rules=["One row per thing: a project, a work, an idea, a person in a public role.",
@@ -287,7 +287,7 @@ def words(lang: str, s: dict) -> dict:
         kicker="КАРТА ПАМЯТИ ASRP · КАК ОНА УСТРОЕНА",
         title="Как устроена память",
         sub=("Пять слоёв: от вещи к её доказательству. Каждое число живёт в одном факте, каждый факт называет "
-             "источник как путь:строка, а страницы только ссылаются на факты."),
+             "источник, а страницы только ссылаются на факты."),
         L=[
             dict(name="Нейроны", path="brain/entities.yaml",
                  unit=plural_ru(s["n"], "публичный нейрон", "публичных нейрона", "публичных нейронов"),

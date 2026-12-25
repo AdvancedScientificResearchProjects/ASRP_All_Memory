@@ -47,7 +47,7 @@ T = {
                  "counted here."),
         "ov_s_m": ("Number = curated links from the row kind to the column kind (brain/links/strong.yaml); lighter = "
                    "more. Suggested links are not counted here."),
-        "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"{n} suggested links (weak) are drawn on the link map, not here.",
+        "ov_from": "FROM", "ov_to": "TO", "ov_rc": "row from · col. to", "ov_hyp": lambda n: f"Suggested links (weak, {n}) are not drawn here; the link map draws those whose two ends are on it.",
         "ov_thin": "A thin band carries its count at the end where it arrives, named by where it comes from (\"Company → 3\").",
         "ev_k": "FACT STATUS",
         "ev_t": lambda n: f"{n} public facts by status, per direction and tag",
@@ -79,7 +79,7 @@ T = {
         "ov_s_m": ("Число = курируемые связи от вида строки к виду столбца (brain/links/strong.yaml); светлее — "
                    "больше. Предполагаемые связи здесь не считаются."),
         "ov_from": "ОТКУДА", "ov_to": "КУДА", "ov_rc": "строка откуда",
-        "ov_hyp": lambda n: f"Предполагаемые связи (слабые, {n}) нарисованы на карте связей, а не здесь.",
+        "ov_hyp": lambda n: f"Предполагаемые связи (слабые, {n}) здесь не нарисованы; на карте связей есть те из них, у которых на ней оба конца.",
         "ov_thin": "У тонкой ленты число стоит у конца, куда она приходит, с именем вида, откуда она идёт («Компания → 3»).",
         "ev_k": "СТАТУС ФАКТА",
         "ev_t": lambda n: f"{n} {plural_ru(n, 'публичный факт', 'публичных факта', 'публичных фактов')} по статусам, направлениям и меткам",
