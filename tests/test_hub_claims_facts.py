@@ -94,8 +94,6 @@ class KcChecker(unittest.TestCase):
         self.assertEqual((rc, len(err)), (1, 1))
 
 
-
-
 class PrivateWrite(unittest.TestCase):
     def fact(self, loc, **kw):
         return {"id": "research-hub.kc-x", "claim": "c", "source": loc, **kw}

@@ -67,8 +67,6 @@ class PutBlock(unittest.TestCase):
         IC.refuse_duplicates("entity: e\nfacts:\n- id: e.other\n  claim: z\n", FACTS, "f")   # no clash: fine
 
 
-
-
 class RealFiles(unittest.TestCase):
     """The real data files: block boundaries, hand-kept records survive, an import of the same records changes nothing."""
 
@@ -255,7 +253,7 @@ class ContentCorner(unittest.TestCase):
             write(k / "manifest.yaml", "counts: {}\n")
             write(k / "sources.yaml", "sources: []\n")
             members = [{"finding": f, "relation": "supports"} for f in
-                       ("closed", f"some-corner:({IC.MASK})", "press:f-own", "uap:f-other")]
+                       ("closed", "some-corner:(closed ASRP materials)", "press:f-own", "uap:f-other")]
             write(k / "claims.yaml", dump({"claims": [{"id": "c-one", "claim_en": "One.", "claim_ru": "Одно.", "members": members,
                                                      "verification": {"semantic": "pass", "verified_by": "x"}}]}))
             with contextlib.redirect_stdout(io.StringIO()):

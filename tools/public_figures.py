@@ -260,7 +260,7 @@ LM_W, LM_H = DESKTOP_W - 88, 760  # the link-map field spans the canvas (28 marg
 def layout(D: dict, w: float, h: float) -> dict:
     """Fruchterman–Reingold with a fixed start (grid per cluster, no randomness) and only + - * / sqrt, so two runs
     and two machines give the same numbers. Positions are rounded every step. Neurons with no link among the drawn
-    ones are not pushed to the rim: they sit in a strip under the graph (`D["lm_isolated"]`)."""
+    ones are not pushed to the rim: they sit in a strip under the graph."""
     adj = {}
     for a, b in D["lm_edges"]:
         adj.setdefault(a, set()).add(b)
