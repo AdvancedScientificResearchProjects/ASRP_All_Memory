@@ -103,14 +103,14 @@ ADVICE = {False: re.compile(r"(?:Not for citing|Do not|Never|Say|Safe to say|Des
 
 def index_text(x, ru=False, keep_ids=False):
     """The wording for readers in the language of the page. The claim stands in where there is none, for `keep_ids`
-    (views/identifiers.md has to carry the identifier) and for advice; claims are English, so a Russian page names the card instead."""
+    (views/identifiers.md has to carry the identifier) and for advice; claims are English, so a Russian page says that the description is missing and points to the source in the card."""
     claim = x.get("claim")
     if x.get("status") == "refuted" or quotations.unsafe(claim):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
     say = x.get("say_ru" if ru else "say_en")
     if say and not keep_ids and ADVICE[ru].match(say):
-        return "О чём эта запись, сказано в карточке факта (на английском)." if ru else claim
+        return "Русского описания события пока нет; источник указан в карточке факта." if ru else claim
     return claim if keep_ids else say or claim
 
 
