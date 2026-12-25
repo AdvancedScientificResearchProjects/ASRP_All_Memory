@@ -50,12 +50,11 @@ OPEN_STRONG_DUPS: set[str] = set()  # strong duplicate keys awaiting a decision 
 
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
-    import yaml as _y
     root = Path(__file__).resolve().parent.parent
     items = []
     for q in (root / "rules/excluded.yaml", root / "private/rules/excluded.yaml"):  # closed entries live in private/ (ADR-0009)
         if q.exists():
-            items += _y.safe_load(q.read_text()) or []
+            items += yaml.safe_load(q.read_text()) or []
     alts = [re.escape(i["prefix"]) for i in items]
     alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
     return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")

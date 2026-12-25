@@ -65,7 +65,6 @@ import argparse
 import hashlib
 import json
 import re
-import sys
 from pathlib import Path
 
 import jsonschema
@@ -75,7 +74,6 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = {n: json.loads((ROOT / "rules" / "knowledge" / f"{n}.schema.json").read_text(encoding="utf-8"))
            for n in ("sources", "findings", "argument", "run", "claims", "documents", "manifest", "grounds", "features")}
 SIGNERS = {"kapustin", "banchenko"}
-KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
 STATUS_RANK = {"open": 0, "refuted": 0, "stated": 1, "proven": 2}
 GID = re.compile(r"^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$")

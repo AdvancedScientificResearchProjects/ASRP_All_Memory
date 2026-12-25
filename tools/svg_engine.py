@@ -53,10 +53,8 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
         if "-" in w[1:-1] and text_w(w, size, bold, mono) > maxw and not mono:
             parts = w.split("-")
             words += [p + "-" for p in parts[:-1]] + [parts[-1]]
-            words.append(None)  # marker: glue the hyphen pieces without a space
         else:
             words.append(w)
-    words = _glue(words)
     for w in words:
         cand = (cur + w if cur.endswith("-") else f"{cur} {w}") if cur else w
         if text_w(cand, size, bold, mono) <= maxw:
@@ -76,11 +74,6 @@ def wrap(s: str, size: float, maxw: float, bold: bool = False, mono: bool = Fals
     if cur:
         lines.append(cur)
     return lines
-
-
-def _glue(words):
-    """Hyphen pieces carry a trailing '-' and are joined without a space when they share a line."""
-    return [w for w in words if w is not None]
 
 
 def plural_ru(n: int, one: str, few: str, many: str) -> str:
@@ -165,33 +158,6 @@ def footer(cv: Canvas, lang: str, y: float, src: str) -> float:
 
 
 # ---------------------------------------------------------------- build_visuals.py primitives
-def est(s: str, size: float, bold=False) -> float:
-    """Conservative width estimate for DejaVu-class fonts."""
-    return len(s) * size * (0.64 if bold else 0.6)
-
-
-WIDE = set("MWЖШЩЮФЫ")
-
-
-def est_label(s: str, size: float) -> float:
-    """Conservative width of a bold label in capitals (DejaVu Sans Bold is first in the theme's font stack)."""
-    w = 0.0
-    for ch in s:
-        if ch in WIDE:
-            w += 1.0
-        elif ch.isupper():
-            w += 0.82 if "\u0400" <= ch <= "\u04ff" else 0.72
-        else:
-            w += 0.64
-    return w * size
-
-
-def txt(x, y, s, size=14, anchor="start", weight=400, fill=None, mono=False, extra="") -> str:
-    fam = FONTS["mono"] if mono else FONTS["sans"]
-    return (f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" '
-            f'font-family="{escape(fam, quote=True)}" fill="{fill or C["text"]}" {extra}>{escape(str(s))}</text>')
-
-
 # ---------------------------------------------------------------- navigation icons (64x64, no text inside)
 def _icon(body: str, stroke: str) -> str:
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-hidden="true">'
@@ -205,17 +171,8 @@ def icons() -> dict[str, str]:
     out = {
         "overview": _icon(f'<circle cx="32" cy="32" r="17" stroke="{a}" {sw}/><path d="M32 18 L36 32 L32 46 L28 32 Z" fill="{im}"/>'
                           f'<circle cx="32" cy="32" r="3" fill="{tx}"/>', a),
-        "studies": _icon(f'<path d="M26 14 H38 M28 14 V28 L17 47 Q15 51 20 51 H44 Q49 51 47 47 L36 28 V14" stroke="{v}" {sw}/>'
-                         f'<path d="M21 42 H43" stroke="{v}" stroke-width="2" stroke-dasharray="3 3"/>'
-                         f'<circle cx="29" cy="46" r="2.4" fill="{v}"/><circle cx="36" cy="44" r="1.8" fill="{v}"/>', v),
         "publications": _icon(f'<path d="M19 12 H38 L46 20 V52 H19 Z" stroke="{a2}" {sw}/><path d="M38 12 V20 H46" stroke="{a2}" {sw}/>'
                               f'<path d="M25 28 H40 M25 35 H40 M25 42 H34" stroke="{mu}" stroke-width="2.4" stroke-linecap="round"/>', a2),
-        "families": _icon(f'<path d="M32 22 V30 M32 30 L18 42 M32 30 V42 M32 30 L46 42" stroke="{mu}" {sw}/>'
-                          f'<circle cx="32" cy="17" r="6" fill="{a}"/><circle cx="18" cy="46" r="5" fill="{v}"/>'
-                          f'<circle cx="32" cy="46" r="5" fill="{im}"/><circle cx="46" cy="46" r="5" fill="{a2}"/>', a),
-        "streams": _icon(f'<path d="M12 18 C30 18 30 32 44 32 M12 32 H44 M12 46 C30 46 30 32 44 32" stroke="{mu}" {sw}/>'
-                         f'<circle cx="12" cy="18" r="3.5" fill="{v}"/><circle cx="12" cy="32" r="3.5" fill="none" stroke="{mu}" stroke-width="2" stroke-dasharray="2 2"/>'
-                         f'<circle cx="12" cy="46" r="3.5" fill="{a2}"/><circle cx="48" cy="32" r="7" fill="{a}"/>', a),
         "team": _icon(f'<circle cx="24" cy="24" r="6" stroke="{a2}" {sw}/><path d="M13 47 Q13 34 24 34 Q35 34 35 47" stroke="{a2}" {sw}/>'
                       f'<circle cx="41" cy="26" r="5" stroke="{a}" {sw}/><path d="M33 47 Q34 36 41 36 Q51 36 51 47" stroke="{a}" {sw}/>', a2),
         "structure": _icon(f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{im}" {sw}/>'

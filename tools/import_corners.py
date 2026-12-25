@@ -473,8 +473,6 @@ ROUTE = {
         "c-ras-joint-experiment-announced-only": "legal: an announced agreement with an institute",
     },
 }
-# outside figures/terms whose recurrence in passing claims of two content corners gives a weak `shared-term` link
-SHARED_TERMS = ["Castaneda", "Lazar", "LaBerge", "Banchenko algorithm", "assembl"]
 KIND_RU = {"recurring-idea": "повторяющаяся идея", "tension": "напряжение", "gap": "пробел", "chain": "цепочка",
            "basis": "основа", "drift": "дрейф", "shared-source": "общий источник", "presentation": "подача",
            "stronger-than-study": "сильнее исследования", "contradiction": "противоречие",

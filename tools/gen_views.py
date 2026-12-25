@@ -366,7 +366,7 @@ def render(*, check_export=False):
                         lines.append(f"- {esc(say)}{_dated(say, x, ru)}{cav if x.get('external') == 'caveat' else ''} <sub>{card(x, out / 'briefs', x['id'])}</sub>{vis(x)}")
                     lines.append("\n</details>\n")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
-    EXTRA_FN(ents, facts)
+    extra_views(ents, facts)
     if check_export:
         evidence_map.check_export(facts, ROOT / "docs/data/memory.json")
     # identifiers (EN only; input of tools/verify-freshness.py)
@@ -511,7 +511,6 @@ def extra_views(ents, facts):
         out = V / "ru" if ru else V
         T = (lambda en, r: r if ru else en)
         up = "../../../" if ru else "../../"
-        stats = {}
         CUR[0] = "evidence"
         summary, detail = evidence_map.render(evidence, provenance, ru, lambda x: card(x, out))
         title = T("Evidence map", "Карта доказательств")
@@ -538,8 +537,6 @@ def extra_views(ents, facts):
                 nodir += 1  # no direction: not rated here, no "company" bucket
             else:
                 groups[e["direction"]][_rung(x, replicated)].append((e, x, say))
-        n = sum(len(v) for g in groups.values() for v in g.values())
-        stats["evidence"] = n
         lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n", _intro(T),
                  "\n" + T("Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).",
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
@@ -573,7 +570,6 @@ def extra_views(ents, facts):
         lines.append(T("Studies by others that the memory records; not rated on the ladder.", "Исследования других авторов, записанные в памяти; на лестнице не оцениваются.") + "\n")
         _fact_block(lines, outside, ru, T, out)
         lines.append(T(f"\nNeurons without a direction: {nodir} facts, not rated.", f"\nНейроны без направления: фактов {nodir}, не оцениваются."))
-        stats["evidence"] += len(outside)
         import reproduction_links
         lines.extend(["", reproduction_links.brief(facts, ru)])
         write(out / "briefs" / "evidence.md", "\n".join(lines) + "\n")
@@ -584,7 +580,6 @@ def extra_views(ents, facts):
             say = _say(x, ru)
             if say:
                 items[x["status"]].append((e, x, say))
-        stats["factcheck"] = sum(map(len, items.values()))
         cav_ = T(" (caveat)", " (с оговоркой)")
         FMT = {"open": lambda e, x, say: f"{T('Claim', 'Утверждение (англ.)')}: {esc(_short(x.get('claim')))} - {T('Open:', 'Открыто:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}"}
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
@@ -619,7 +614,6 @@ def extra_views(ents, facts):
                 excl += 1
                 continue
             its["lang" if LANGW.search(f"{x.get('say_en', '')} {say}") else "main"].append((e, x, say))
-        stats["student"] = len(its["main"]) + len(its["lang"])
         excl_n = excl
         lines = [f"# {T('Student and course-buyer brief', 'Справка для студента и покупателя курса')}\n", _intro(T),
                  "\n" + T(f"This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; {excl_n} facts with health wording are left out.",
@@ -640,7 +634,6 @@ def extra_views(ents, facts):
         # ---- patents: only facts sourced to the Patents Hub
         its = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents) if str(x.get("source", "")).startswith("sources/legal/patents-hub") and _say(x, ru)]
         fixed = {x["id"]: x for _, x, _ in its}
-        stats["patents"] = len(its)
         lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n", _intro(T),
                  "\n" + T("Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).",
                            "Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`).") + "\n"]
@@ -656,7 +649,6 @@ def extra_views(ents, facts):
         _fact_block(lines, its, ru, T, out, pfmt)
         write(out / "briefs" / "patents.md", "\n".join(lines) + "\n")
         # ---- data: machine-readable files, schema, licence, citation
-        stats["data"] = 0
         lines = [f"# {T('Data user and developer brief', 'Справка для пользователя данных и разработчика')}\n",
                  f"## {T('Files', 'Файлы')}\n",
                  f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [{RAW}/memory.json]({RAW}/memory.json) ({T('in repo', 'в репозитории')}: [docs/data/memory.json]({up}docs/data/memory.json))",
@@ -672,11 +664,6 @@ def extra_views(ents, facts):
         write(out / "briefs" / "data.md", "\n".join(lines) + "\n")
     for b, d in IDS.items():
         assert d[False] == d[True], f"brief {b}: EN and RU fact sets differ: {sorted(d[False] ^ d[True])[:5]}"
-    EXTRA_STATS.update(stats)
-
-
-EXTRA_STATS = {}
-EXTRA_FN = extra_views
 
 
 def main():

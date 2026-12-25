@@ -18,7 +18,6 @@ import yaml
 
 Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the same safe loader, in C where it is built in
 ROOT = Path(__file__).resolve().parent.parent
-CLASSES = ("public", "internal", "closed")
 
 # V4: leak patterns (text). Each: (name, regex). Allow-lists below.
 # One threshold for a number next to a currency sign or an ISO code: 4+ digits, thousand groups, or a k/m/bn scale. Smaller
@@ -52,8 +51,6 @@ JOURNAL_NOTE = re.compile(r"(?i)[@＠]|\b\d[\d ,.]*\s?(?:k|m|bn|million|thousand
 EMAIL_OK = re.compile(r"^(info@asrp\.tech|noreply@[\w.]+|[\w.+-]+@users\.noreply\.github\.com)$", re.I)
 PHONE_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
 VIS_OK = re.compile(r"<!--\s*vis:ok\s+([\w.\-:]+)\s*-->")
-
-TEXT_FIELDS = ("claim", "say_en", "say_ru", "note")
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -682,7 +679,6 @@ def main(a):
     if a == ["--selftest"]:
         return selftest()
     key = os.environ.get("MEMORY_DENY_KEY", "").encode() or None
-    a = [x for x in a] 
     if a == ["--build-deny"]:
         if not key:
             print("MEMORY_DENY_KEY not set"); return 1

@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import json
 import math
-import sys
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -695,10 +694,9 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
         y = _layer(c, y, i, s, T, M, mobile)
         if i < 4:
             y = _connector(c, y, T["conn"][i], M)
-    y += 32 if part == "layers" else 8
-    if part == "layers":
-        y -= 32
-    elif mobile:
+    if part != "layers":
+        y += 8
+    if part != "layers" and mobile:
         w = c.w - 2 * m
         for fn in (_show_say, _pub_priv):
             mk = c.mark()
@@ -706,7 +704,7 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
             c.insert(mk, f'<rect x="{m}" y="{y}" width="{w}" height="{bot - y:.1f}" rx="12" class="pan"/>')
             y = bot + 24
         y -= 24
-    else:
+    elif part != "layers":
         w = (c.w - 2 * m - 24) / 2
         k1 = c.mark()
         b1 = _show_say(c, m, y, w, s, T, M, False)

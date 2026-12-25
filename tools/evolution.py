@@ -41,7 +41,6 @@ NA = {"unknown", "not_applicable"}
 KINDS = {"fact", "measurement", "plan", "hypothesis", "opinion", "marketing", "prediction", "definition"}
 ACCESS = {"ok", "caveat", "no", "embargo", "legal_review"} | NA
 SUPPORT = {"supports", "partial", "not_supported"} | NA
-LIFE = {"current", "historical", "superseded", "expired", "future"} | NA
 FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision",
           "support", "availability", "inferred", "external", "kinds", "target", "until",
           "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS | set().union(*OWN_FIELDS.values(), *OPTIONAL_FIELDS.values())
