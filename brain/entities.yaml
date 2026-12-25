@@ -68,7 +68,8 @@
   origin: agent:bio-2026-11-20
   visibility: public
 - id: art-of-dreaming-first-gates-2020
-  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…
+  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments on the school
+    hub
   kind: work
   direction: education
   status: closed
@@ -85,7 +86,7 @@
   v1_status: draft
   visibility: public
 - id: artifacts-lecture-2020-03-22
-  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively…
+  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively verified)
   kind: work
   direction: education
   status: unknown
@@ -345,8 +346,10 @@
   origin: agent:2026-11-20
   visibility: public
 - id: asrp-press
-  name: 'Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)'
-  name_ru: 'Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)'
+  name: 'ASRP press archive (asrp.press: pieces by other outlets and ASRP''s own publications, 2021-2026; knowledge corner
+    `press`)'
+  name_ru: 'Архив прессы ASRP (asrp.press: материалы других изданий и собственные публикации ASRP, 2021-2026; уголок знаний
+    `press`)'
   aliases:
   - asrp.press
   - press corner
@@ -469,8 +472,10 @@
   origin: fill:G2
   visibility: public
 - id: astanahub-asrp-blog-posts
-  name: Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")
-  name_ru: Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)
+  name: Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research"; AI and lucid dreams; Berlin
+    hackathon)
+  name_ru: Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»; ИИ и осознанные сновидения;
+    хакатон в Берлине)
   kind: work
   direction: school-media-journal
   status: active
@@ -515,7 +520,7 @@
   since: null
   visibility: public
 - id: banchenko-tarot-book-2018
-  name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN…
+  name: Banchenko D., Brief course on Tarot card reading for beginners (ISBN 9785532081147)
   kind: work
   direction: education
   status: active
@@ -752,7 +757,7 @@
   v1_status: verified
   visibility: public
 - id: doe-los-alamos
-  name: DoE / Los Alamos — first-reader event
+  name: 'DoE / Los Alamos: claimed first-reader event (no source found)'
   kind: event
   v1_type: outreach
   direction: rnd
@@ -994,7 +999,8 @@
   visibility: public
 - id: hyperbolic-agricultural
   name: Hyperbolic_Field_Agricultural_Study
-  name_ru: Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)
+  name_ru: 'Hyperbolic_Field_Agricultural_Study — агро-исследование: план рандомизированного опыта и предварительные пилотные
+    данные'
   aliases:
   - HFAS
   - Hyperbolic Field Agricultural
@@ -1072,7 +1078,7 @@
   visibility: public
 - id: hyperbolic-fish-caviar
   name: Hyperbolic Field Fish Caviar Study
-  name_ru: Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)
+  name_ru: Hyperbolic Field Fish Caviar Study — икра рыбы
   aliases:
   - Hyperbolic Field Fish Caviar Study
   - fish caviar
@@ -1085,7 +1091,7 @@
   visibility: public
 - id: hyperbolic-plants
   name: Hyperbolic Field Plants Study
-  name_ru: Hyperbolic Field Plants Study — растения (OSF)
+  name_ru: Hyperbolic Field Plants Study — растения
   aliases:
   - Hyperbolic Field Plants Study
   kind: project
@@ -1299,8 +1305,8 @@
   folded:
   - linkedin-asrp-second-company
 - id: lucid-dreams
-  name: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
-  name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
+  name: 'Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics'
+  name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики'
   kind: work
   direction: education
   status: active
@@ -1474,7 +1480,8 @@
   origin: sleep:B1
   visibility: public
 - id: pavlov-kokarev-2012-h-field-article
-  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of…
+  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of spatio-temporal effects of
+    the so-called hyperbolic, or H-field", Space and Time, 2012, (4)
   kind: work
   direction: hyperbolic-field
   status: unknown
@@ -1531,7 +1538,7 @@
   origin: agent:2026-11-20
   visibility: public
 - id: press-2022-01-25-fund-lucid-dream-research
-  name: Banchenko, "What motivates the wealthy and influential to fund research on lucid…
+  name: Banchenko, "What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?", digital-report.ru, 2022-01-25
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1566,7 +1573,7 @@
   origin: sleep:B1
   visibility: public
 - id: press-2024-06-10-economy-of-dreams
-  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…'
+  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10'
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1770,7 +1777,7 @@
   home: pages/projects/pub-grivtsova-stress.md
   visibility: public
 - id: pub-inspira-x-validation
-  name: Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…
+  name: 'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback (article)'
   name_ru: Inspira-X — клиническая валидация (статья)
   aliases:
   - 10.66082/asrp-2026-001
@@ -1971,7 +1978,8 @@
   origin: agent:2026-11-20
   visibility: public
 - id: ref-hameroff-penrose-2014-orch-or
-  name: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…
+  name: 'Hameroff & Penrose, "Consciousness in the universe: A review of the ''Orch OR'' theory", Phys. Life Rev. 11(1):39-78,
+    2014'
   kind: work
   direction: null
   status: active
@@ -2193,7 +2201,7 @@
   origin: agent:2026-11-20
   visibility: public
 - id: ref-tononi-2008-iit
-  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…'
+  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull. 215(3):216-242, 2008'
   kind: work
   direction: null
   status: active
@@ -2373,7 +2381,7 @@
   v1_status: draft
   visibility: public
 - id: stanford-nolan
-  name: Stanford / Nolan Lab — admin handoff (Feb 2026)
+  name: 'Stanford / Nolan Lab: claimed admin handoff, Feb 2026 (not documented)'
   kind: event
   v1_type: outreach
   direction: rnd
@@ -2413,7 +2421,7 @@
   visibility: public
 - id: study-toolchain
   name: Shared study toolchain (providers, figure kit, blind protocol, agent roster)
-  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…
+  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр агентов)
   aliases:
   - readme-figure-toolchain
   - llm-vision-provider-layer
@@ -2659,7 +2667,7 @@
   since: 2018
   visibility: public
 - id: uspto-copyright-office
-  name: USPTO / U.S. Copyright Office
+  name: U.S. Copyright Office
   aliases:
   - U.S. Copyright Office
   - US Copyright
