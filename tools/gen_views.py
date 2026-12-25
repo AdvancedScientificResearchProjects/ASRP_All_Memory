@@ -223,16 +223,25 @@ def conflicts_view(ru, out, T, facts):
         return card({"id": fid, "_e": ent_of.get(fid, "")}, out)
 
     lines = [f"# {T('Registry of contradictions and open questions', 'Реестр противоречий и открытых вопросов')}\n",
-             T("Places where memory or its sources disagree, and questions without evidence yet. Only public sides are shown; a side that rests on non-public material is marked withheld. An open entry is not a verdict on which side is right. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).",
-               "Места, где память или её источники расходятся, и вопросы, на которые пока нет свидетельства. Показаны только публичные стороны; сторона, которая опирается на непубличные материалы, помечена как скрытая. Открытая запись не говорит, какая сторона права. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).")]
+             T("Places where memory or its sources disagreed when they were checked, places where one source is repeated as if it were several, and questions without evidence yet. Quotes and line numbers in the entries (`brain/…:N`) are from the memory as it was on 2026-12-21; the linked fact cards show the current wording, which may differ. Only public sides are shown; a side that rests on non-public material is marked withheld. An open entry is not a verdict on which side is right.\n\nType codes: F-F, two facts or sources differ; P-F, a page and a fact; M-H, the memory and another ASRP repository; ST-W and `say`↔`claim`, a status or a short phrase and the full claim; F-VER, two versions or dates; SRC, a statement and its source; ECHO, one origin repeated; EN-RU, the two languages. Importance: H high, M medium, L low. `resolved:A` or `resolved:B`: that side holds; `resolved:A+B`: each side holds in its own scope or settles its own part. `round-2 register, row N` is a row of an internal table that cannot be opened. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).",
+               "Места, где память или её источники расходились на момент проверки, места, где один источник повторён как несколько, и вопросы, на которые пока нет свидетельства. Цитаты и номера строк в записях (`brain/…:N`) взяты из памяти на 21.12.2026; карточки фактов по ссылкам показывают текущую формулировку, она может отличаться. Показаны только публичные стороны; сторона, которая опирается на непубличные материалы, помечена как скрытая. Открытая запись не говорит, какая сторона права.\n\nКоды типов: F-F — расходятся два факта или источника; P-F — страница и факт; M-H — память и другой репозиторий ASRP; ST-W и `say`↔`claim` — статус или готовая фраза и полное утверждение; F-VER — две версии или даты; SRC — утверждение и его источник; ECHO — повторы одного источника; EN-RU — два языка. Важность: H — высокая, M — средняя, L — низкая. `resolved:A` или `resolved:B`: верна эта сторона; `resolved:A+B`: каждая верна в своей области или решает свою часть. `round-2 register, row N` — строка внутренней таблицы, открыть её нельзя. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).")]
     n_st = {}
     for e in entries:
         k = "open" if e.get("status") == "open" else "resolved"
         n_st[k] = n_st.get(k, 0) + 1
     lines.append(f"\n{T('Entries', 'Записей')}: {len(entries)} · {T('open', 'открытых')}: {n_st.get('open', 0)} · {T('resolved', 'решённых')}: {n_st.get('resolved', 0)}\n")
-    lines.append(f"| id | {T('type', 'тип')} | {T('importance', 'важность')} | {T('status', 'статус')} | {T('finding', 'вывод проверки')} |\n|---|---|---|---|---|")
+    def subject(e):  # what the entry is about: its first linked fact, else its first public source
+        for sd in e.get("sides") or []:
+            for f in sd.get("facts") or []:
+                return fact(f)
+        for sd in e.get("sides") or []:
+            for x in sd.get("sources") or []:
+                if str(x.get("source_address", "")).startswith("http"):
+                    return src(x)
+        return "—"
+    lines.append(f"| id | {T('subject', 'о чём')} | {T('type', 'тип')} | {T('importance', 'важность')} | {T('status', 'статус')} | {T('finding', 'вывод проверки')} |\n|---|---|---|---|---|---|")
     for e in entries:
-        lines.append(f"| [`{e['id']}`](#{e['id'].lower()}) | {rt(e.get('type'))} | {e.get('importance')} | {e.get('status')} | {e.get('finding', '')} |")
+        lines.append(f"| [`{e['id']}`](#{e['id'].lower()}) | {subject(e)} | {rt(e.get('type'))} | {e.get('importance')} | {e.get('status')} | {e.get('finding', '')} |")
     for grp, title in (("resolved", T("Resolved", "Решённые")), ("open", T("Open", "Открытые"))):
         sel = [e for e in entries if (e.get("status") == "open") == (grp == "open")]
         lines.append(f"\n## {title} ({len(sel)})")
@@ -265,7 +274,7 @@ def conflicts_view(ru, out, T, facts):
                 if sd.get("evidence_missing"):
                     lines.append(f"  - {T('missing', 'не хватает')}{tag}: {esc(sd['evidence_missing'])}")
             if e.get("resolution"):
-                lines.append(f"\n{T('Resolution', 'Решение')}{tag}: {esc(e['resolution'])}")
+                lines.append(f"\n{T('Resolution', 'Решение') if e.get('status') != 'open' else T('Partial conclusion', 'Частичный вывод')}{tag}: {esc(e['resolution'])}")
                 lines.append(f"\n{T('Basis', 'Основание')}: {rt(e.get('resolution_basis'))}")
             if e.get("evidence_needed"):
                 lines.append(f"\n{T('Evidence needed', 'Что нужно')}{tag}: {esc(e['evidence_needed'])}")
