@@ -1392,8 +1392,8 @@ def memory_jsonld(D: dict) -> dict:
                "temporalCoverage": f"2017/{D['as_of']}",
                "url": GH, "inLanguage": ["en", "ru"], "creator": {"@id": ROR}, "publisher": {"@id": ROR},
                "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": D["as_of"], "version": version(D),
-               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BLOB}docs/data/memory.json"},
-                                {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{BLOB}docs/data/memory.jsonld"}]}]
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{RAW}docs/data/memory.json"},
+                                {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{RAW}docs/data/memory.jsonld"}]}]
     for i in sorted(E):
         e = E[i]
         node = {"@type": "Thing", "alternateName": f"asrp:entity/{i}", "@id": nid(i), "identifier": i, "name": e["name"], "additionalType": e["kind"]}
