@@ -645,8 +645,8 @@ def extra_views(ents, facts):
         # ---- data: machine-readable files, schema, licence, citation
         lines = [f"# {T('Data user and developer brief', 'Справка для пользователя данных и разработчика')}\n",
                  f"## {T('Files', 'Файлы')}\n",
-                 f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [{RAW}/memory.json]({RAW}/memory.json) ({T('in repo', 'в репозитории')}: [docs/data/memory.json]({up}docs/data/memory.json))",
-                 f"- `memory.jsonld` — {T('JSON-LD graph', 'граф JSON-LD')}: [{RAW}/memory.jsonld]({RAW}/memory.jsonld) ({T('in repo', 'в репозитории')}: [docs/data/memory.jsonld]({up}docs/data/memory.jsonld))",
+                 f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [docs/data/memory.json]({up}docs/data/memory.json) ({T('latest version', 'последняя версия')}: [raw]({RAW}/memory.json))",
+                 f"- `memory.jsonld` — {T('JSON-LD graph', 'граф JSON-LD')}: [docs/data/memory.jsonld]({up}docs/data/memory.jsonld) ({T('latest version', 'последняя версия')}: [raw]({RAW}/memory.jsonld))",
                  f"- `llms.txt` — {T('map for AI agents', 'карта для ИИ-агентов')}: [llms.txt]({up}llms.txt)",
                  f"\n## {T('Schema', 'Схема')}\n", f"[rules/schema.md]({up}rules/schema.md) — {T('neurons, facts (status documented, stored as `proven` / stated / open / refuted; external ok / caveat / no), links, visibility', 'нейроны, факты (статус documented, в данных `proven` / stated / open / refuted; external ok / caveat / no), связи, видимость')}.",
                  f"\n## {T('Licence', 'Лицензия')}\n",

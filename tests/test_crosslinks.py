@@ -48,10 +48,18 @@ class RouteTest(unittest.TestCase):
 
     def test_llms_topic_paths_exist(self):
         text = (b.ROOT / "llms.txt").read_text(encoding="utf-8")
-        paths = re.findall(re.escape(b.BLOB) + r"([^)\s#]+)", text)
+        paths = re.findall(r"\]\((?!https?:)([^)\s#]+)", text)
         self.assertGreater(len(paths), 20)
         for to in set(paths):
             self.assertTrue((b.ROOT / to).exists(), to)
+
+    def test_llms_keeps_the_reader_in_one_revision(self):
+        text = (b.ROOT / "llms.txt").read_text(encoding="utf-8")
+        lines = [ln for ln in text.splitlines() if "/main/" in ln]
+        self.assertEqual(len(lines), 1, lines)  # /blob/main/ included
+        self.assertTrue(lines[0].endswith(b.RAW + "llms.txt"), lines[0])
+        self.assertEqual(lines[0].count("/main/"), 1)
+        self.assertIn("relative to this file", lines[0])
 
 
 class CitedOnTest(unittest.TestCase):

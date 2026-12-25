@@ -1491,15 +1491,17 @@ def mb(text: str) -> str:
 
 
 def llms(D: dict, sizes: dict) -> str:
+    """Links are relative: a reader who fetched the file at a tag or commit stays in that revision."""
     n = D["n"]
-    b = lambda p, lab, d: f"- [{lab}]({BLOB}{p}): {d}"
+    b = lambda p, lab, d: f"- [{lab}]({p}): {d}"
     out = ["# ASRP memory map", "",
            f"> Public memory map of Advanced Scientific Research Projects LLC (ASRP): {n['neurons']} neurons, {n['facts']} facts",
            f"> with source (path:line) and status, {n['strong']} curated links and {n['weak']} suggested links. documented means a",
-           f"> document says so, not that the claim is true. Machine-readable data (raw JSON): {RAW}docs/data/memory.json", "",
+           f"> document says so, not that the claim is true. Machine-readable data: docs/data/memory.json", "",
+           f"Paths are relative to this file; keep the branch, tag or commit you fetched it from. Canonical copy: {RAW}llms.txt", "",
            "## Read first",
-           f"- [START]({RAW}START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump",
-           b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
+           f"- [START](START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump",
+           b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + "[README.ru.md](README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
            "", "## Before quoting a claim",
@@ -1514,14 +1516,14 @@ def llms(D: dict, sizes: dict) -> str:
            "- Cite the source, `status` and `as_of`. For `refuted` with `ok` or `caveat`, quote only the correction with its verdict.",
            "- Before publishing, run `python3 tools/check.py <file>` on the draft.",
            "", "## By audience"] + [
-        f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
+        f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({m.group(2)})", first)
         for who, first, _what, _then in AUDIENCES["en"]] + [
            "", "## Route: question → page → fact"] + [
-        "- " + q + " → " + " · ".join(f"[{x[0]}]({BLOB}{x[2]})" for x in links) for q, _ru, links in ROUTE] + [
+        "- " + q + " → " + " · ".join(f"[{x[0]}]({x[2]})" for x in links) for q, _ru, links in ROUTE] + [
            "- " + ROUTE_END[0],
            "", "## Optional",
-           f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links ({sizes['json']}, raw file)",
-           f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
+           f"- [Memory as JSON](docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links ({sizes['json']})",
+           f"- [Memory as JSON-LD](docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']})",
            "", "## Topic pages"]
     for k, d in (("directions", "research directions, direction tags, flows"), ("projects", "projects, products, studies, channels"),
                  ("ideas", "ideas, concepts, methods"), ("people", "people in public roles (name and role only)"),
@@ -1564,7 +1566,7 @@ def llms(D: dict, sizes: dict) -> str:
             "  | E3 | pre-registered |",
             "  | E4 | independent replication or documented external peer review |",
             "",
-            f"  Standard: {BLOB}rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4",
+            "  Standard: rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4",
             f"- The {D['n']['facts']} facts counted here are the exported ones. `brain/facts/` also holds {D['held']} repository inventory records "
             "(name, push date, contents); they are not exported or counted.",
             "- Suggested links are weak links: hints where to look, never evidence.",
@@ -1574,14 +1576,10 @@ def llms(D: dict, sizes: dict) -> str:
             "- No claim here is clinically validated; nothing is medical advice.",
             "- License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.",
             f"- Last updated: {D['as_of']}.", ""]
-    out += ["## Fact review dates", "", f"Review snapshot: {D['review_as_of']}.", "",
-            "For a dated answer cite each fact’s As of value, retaining its original precision. "
-            "Last verified refers to the source check. The snapshot date applies to scheduling only. "
-            "`unverifiable` in the last column means that no next review date can be computed: no review period is set for this kind of fact, or its check date is missing or later than the snapshot. "
-            "It says nothing about whether the fact can be verified: see its sources.", "",
-            "| Fact ID | As of | Last verified | Next review | Review status |", "|---|---|---|---|---|"]
-    for x in sorted(D["facts"], key=lambda x: x["id"]):
-        out.append(f"| {x['id']} | {x['as_of']} | {x['last_verified_at'] or '—'} | {x['next_review_at'] or '—'} | {x['review_status']} |")
+    out += ["## Fact dates", "",
+            "- `facts[]` in `docs/data/memory.json`: `as_of` dates the answer (cite it in its original precision), `last_verified_at` is the source check, "
+            "`next_review_at` and `review_status` are scheduling only (`unverifiable`: no next review date can be computed).",
+            "- The same dates stand on the fact card, `docs/facts/<neuron>.md#<fact-id>`."]
     return "\n".join(out + [""])
 
 
@@ -1822,16 +1820,15 @@ def validate(files: dict[Path, str]) -> list[str]:
             t = ROOT / os.path.normpath(os.path.join(str(p.parent.relative_to(ROOT)), path))
             if anc not in anchors.get(t, set()):
                 errs.append(f"fact link in {p.relative_to(ROOT)}: {to} has no anchor on the card")
-    # llms.txt links resolve to files of this tree
+    # llms.txt: relative links resolve to files of this tree; the canonical line is the only absolute one
+    for to in re.findall(r"\]\((?!https?:)([^)#]+)", files[ROOT / "llms.txt"]):
+        if not (ROOT / to).exists() and ROOT / to not in files:
+            errs.append(f"llms.txt: {to} does not exist")
     eco = {f"https://github.com/AdvancedScientificResearchProjects/{r}" for r, _, _ in ECOSYSTEM}
     for url in re.findall(r"https://(?:github\.com|raw\.githubusercontent\.com)/[^\s)>\]]+", files[ROOT / "llms.txt"]):
         url = url.rstrip(".,;:")
-        if url.startswith((BLOB, RAW)):
-            p = url[len(BLOB if url.startswith(BLOB) else RAW):].split("#")[0]
-            if not (ROOT / p).exists() and ROOT / p not in files:
-                errs.append(f"llms.txt: {p} does not exist")
-        elif url not in eco:
-            errs.append(f"llms.txt: URL is neither blob/ nor raw of this repo nor an ecosystem repo: {url}")
+        if url != f"{RAW}llms.txt" and url not in eco:
+            errs.append(f"llms.txt: URL is neither the canonical copy nor an ecosystem repo: {url}")
     return errs
 
 

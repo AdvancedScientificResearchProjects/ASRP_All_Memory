@@ -142,7 +142,7 @@ class Agenda(unittest.TestCase):
                 self.assertIn(f"](../docs/preregistration/{card}{ext})", agenda.read_text())
                 self.assertIn(f"]({card}{ext})", index.read_text())
                 self.assertIn(f"](../../pages/{agenda.name})", (DOCS / (card + ext)).read_text())
-        self.assertIn("/blob/main/pages/research-agenda.md)", (ROOT / "llms.txt").read_text())
+        self.assertIn("](pages/research-agenda.md)", (ROOT / "llms.txt").read_text())
 
     def test_reproducible_tables(self):
         for args, file in [([], "power.tsv"), (["--audit"], "arithmetic.tsv")]:

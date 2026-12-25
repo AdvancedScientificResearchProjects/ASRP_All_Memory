@@ -160,7 +160,12 @@ class ExportTests(unittest.TestCase):
         self.assertTrue(claim["url"].endswith("/brain/facts/demo.yaml"))
         review = {p["propertyID"]: p["value"] for p in graph["@graph"][1]["additionalProperty"]}
         self.assertEqual(review["review_status"], "due")
-        self.assertIn("| demo.stage | 2024-11 | 2025-01-01 | 2025-06-30 | due |", exported[2])
+        dates = memory["facts"][0]
+        self.assertEqual([dates[k] for k in ("as_of", "last_verified_at", "next_review_at", "review_status")],
+                         ["2024-11", "2025-01-01", "2025-06-30", "due"])
+        for key in ("as_of", "last_verified_at", "next_review_at", "review_status"):  # llms.txt says where each date lives
+            self.assertIn(f"`{key}`", exported[2].partition("## Fact dates")[2])
+        self.assertNotIn("demo.stage", exported[2])
         self.assertIn("**as of** 2024-11 · checked 2025-01-01", exported[3])
         self.assertIn("Cite **as of**", exported[3])
         self.assertIn('<a id="f-demo.old"></a>', exported[3])
