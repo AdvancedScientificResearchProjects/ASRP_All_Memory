@@ -9,6 +9,15 @@ from collections import defaultdict
 from pathlib import Path
 
 
+# Wording of the levels, as in the README of the drafts.
+LEVELS = {
+    "D": ("preclinical descriptive result", "доклиническое описание"),
+    "C": ("observational aggregate or self-report", "наблюдательный агрегат или самоотчёт"),
+    "F": ("exploratory analysis", "разведочный анализ"),
+    "U": ("no support for the target from these sources", "в этих источниках нет подтверждения целевого тезиса"),
+}
+
+
 def render(root: Path) -> dict[Path, str]:
     docs = root / "docs/preregistration"
     files = {}
@@ -78,8 +87,8 @@ def render(root: Path) -> dict[Path, str]:
         intro=L('Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.',
                 'По людям допустимы только ретроспективные обезличенные групповые итоги. Биологические вопросы ограничены независимым статистическим аудитом уже опубликованных итоговых таблиц. Сбор данных, вмешательства, обработка снимков и индивидуальные записи исключены. Клинических выводов нет.')
         index=[switch('README'),'# '+reg+' · OSF',f'[{title}](../../pages/{home})',intro,
-            L('Each file is a standalone draft for secondary analysis. Prior knowledge is disclosed. No registration, independent review or raw-data replication is claimed. Submit the chosen language once with the versioned annexes. Record amendments separately before evaluating any additional archive.',
-              'Каждый файл — самостоятельный черновик вторичного анализа. Знакомство с результатами раскрыто. Регистрация, независимая проверка и повторение по сырым данным не заявлены. Для подачи выбрать одну языковую версию и приложить закреплённые приложения. Изменения фиксировать отдельно до оценки другого архива.'),
+            L('Each file is a standalone draft of a secondary-analysis plan for the Open Science Framework (OSF), a public service where study plans are registered. Prior knowledge is disclosed. No registration, independent review or raw-data replication is claimed. Submit the chosen language once with the versioned annexes. Record amendments separately before evaluating any additional archive.',
+              'Каждый файл — самостоятельный черновик плана вторичного анализа для Open Science Framework (OSF), открытого сервиса регистрации планов исследований. Знакомство с результатами раскрыто. Регистрация, независимая проверка и повторение по сырым данным не заявлены. Для подачи выбрать одну языковую версию и приложить закреплённые приложения. Изменения фиксировать отдельно до оценки другого архива.'),
             L('**EVIDENCE_PROFILE · RESEARCH_INTERPRETATION.** LEVEL_D = preclinical descriptive result, LEVEL_C = observational aggregate or self-report, LEVEL_F = exploratory analysis, LEVEL_U = no support for the target from these sources. All proposed thresholds are LEVEL_F. Confidence in a document transcription is distinct from confidence in an effect.',
               '**EVIDENCE_PROFILE · RESEARCH_INTERPRETATION.** LEVEL_D — доклиническое описание, LEVEL_C — наблюдательный агрегат или самоотчёт, LEVEL_F — разведочный анализ, LEVEL_U — в этих источниках нет подтверждения целевого тезиса. Все предложенные пороги имеют LEVEL_F. Уверенность в точности записи не переносится на эффект.'),
             L('## Statistical appendix','## Статистическое приложение'),
@@ -121,7 +130,7 @@ def render(root: Path) -> dict[Path, str]:
                 table.append(f"| [{title_card}](../docs/preregistration/{key}{ext}) · [{history}](../{view}) | *{marker}* · {prediction} "
                              f"| {test} | {text['record']} {cite(keys, '../')} |")
                 draft = [switch(key), f'# {title_card}', f'[{reg}](README{ext}) · [{title}](../../pages/{home}) · [{history}](../../{view})',
-                    L('**OSF Preregistration · Draft · Secondary analysis of existing data**','**OSF Preregistration · Черновик · Вторичный анализ существующих данных**'),
+                    L('**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**','**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**'),
                     L('## Study information and hypothesis','## Сведения об исследовании и гипотеза'),test + ' ' + prediction,
                     L('The prediction and decision rule are proposed here after seeing the cited summaries. Numbers described as reported below belong to those sources. No prospective claim.','Предсказание и правило решения предложены здесь после знакомства со сводками. Исходные числа ниже относятся к цитируемым записям. Проспективность не заявляется.'),
                     L('## Existing data and contrary evidence','## Известные данные и возражения'), text["record"]]
@@ -133,7 +142,7 @@ def render(root: Path) -> dict[Path, str]:
                     L('## Sampling plan and blinding','## Выборка и ослепление'),
                     L('Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.',
                       'Зафиксировать указанную публичную версию. Дизайн — вторичный аудит без рандомизации. Допускать только полные опубликованные сводки по ссылкам из указанных записей с нужным контрастом. Исключить дубли, пересечения серий, неизвестные знаменатели и несовместимые определения. Причины фиксировать до оценки. Без импутации, удаления выбросов, нового распределения и досрочной остановки.'),
-                    L('Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.',
+                    L('Two reviewers independently extract the published totals with group names, conclusions and the authors\' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.',
                       'Два проверяющих независимо выписывают сводные числа. По возможности скрыть названия групп, выводы и авторский вердикт. До раскрытия ключа зафиксировать допуск и вычисления. Отметить видимые метки и ранее известные результаты. Неразрешённое расхождение блокирует решение.'),
                     L('## Analysis plan and decision','## План анализа и решение')]
                 if plan:
@@ -155,20 +164,21 @@ def render(root: Path) -> dict[Path, str]:
                 if key in ar:
                     draft.append('[arithmetic.tsv](arithmetic.tsv) · [power.py](power.py) · `'+key+'`')
                 draft+=[L('## Evidence profile and reporting','## Профиль доказательств и отчётность'),
-                   f'RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_{grade} · '+L('proposed criterion LEVEL_F','предложенный критерий LEVEL_F'),
+                   f'RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_{grade} ({L(*LEVELS[grade])}) · '+L('proposed criterion LEVEL_F','предложенный критерий LEVEL_F')+f' ({L(*LEVELS["F"])})',
                    L('High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.',
                      'Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.'),
-                   f'ASRP_All_Memory · `{pin}` · [sources.tsv](sources.tsv)',
+                   L(f'The line numbers below refer to ASRP_All_Memory at commit `{pin}`. The fact links open the current version. [sources.tsv](sources.tsv)',
+                     f'Номера строк ниже относятся к ASRP_All_Memory на коммите `{pin}`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)'),
                    '\n'.join(f'- {link(k,"../../")} · `{refs[k][1]}:{refs[k][2]}` · {refs[k][3]}' for k in keys)]
                 out(docs/(key+ext),draft)
             page.append('\n'.join(table))
             index.append('\n'.join(items))
-        page.insert(6,L('**Evidence profile.** Proposed predictions are LEVEL_F. The drafts grade the underlying observations separately. No directly supported effect is inferred from a documentary check.', '**Профиль доказательств.** Предложенные прогнозы имеют LEVEL_F. Уровень исходных наблюдений указан отдельно в карточках. Документальная проверка не доказывает эффект.'))
+        page.insert(6,L('**Evidence profile.** Proposed predictions are LEVEL_F (exploratory analysis; the scale is in the [registration drafts](../docs/preregistration/README.md)). The drafts grade the underlying observations separately. No directly supported effect is inferred from a documentary check.', '**Профиль доказательств.** Предложенные прогнозы имеют LEVEL_F (разведочный анализ; шкала описана в [черновиках предрегистрации](../docs/preregistration/README.ru.md)). Уровень исходных наблюдений указан отдельно в карточках. Документальная проверка не доказывает эффект.'))
         page.extend(['## Built on'+L('',' · Основания'),intro,
             L('Concepts without a measurable consequence remain outside the test set. The metaphysical account is explicitly speculative. Its symbolic discussion makes no predictive claim.',
-            'Концепции без измеримого следствия оставлены за пределами проверок. Метафизическая модель названа спекулятивной. Символическая трактовка не содержит прогноза.')+' '+cite(['speculative-disclaimer','tarot-section-no-predictive-claim'],'../'),
-            '## Leads to'+L('',' · Дальнейшая проверка'),L(f'[{reg}](../docs/preregistration/README{ext}) · [Aggregate calculations](../docs/preregistration/arithmetic.tsv). Selected aggregate checks cover yeast, plants and QTDSA. Their scope and source revisions are recorded in the drafts. No independent replication is claimed.',
-            f'[{reg}](../docs/preregistration/README{ext}) · [Арифметика по сводкам](../docs/preregistration/arithmetic.tsv). Включены отдельные сверки сводок по дрожжам, растениям и QTDSA. Границы проверки и версии источников указаны в карточках. Независимая репликация не заявляется.')])
+            'Концепции без измеримого следствия оставлены за пределами проверок. Метафизическая модель названа спекулятивной. Символическая трактовка не претендует на предсказательную силу.')+' '+cite(['speculative-disclaimer','tarot-section-no-predictive-claim'],'../'),
+            '## Leads to'+L('',' · Дальнейшая проверка'),L(f'[{reg}](../docs/preregistration/README{ext}) · [Aggregate calculations](../docs/preregistration/arithmetic.tsv). The table covers yeast, plasma, plants, the UAP image score, dream reports, lucid-dream induction and the Inspira-X percentages. The scope of the checks and the source revisions are recorded in the drafts. No independent replication is claimed.',
+            f'[{reg}](../docs/preregistration/README{ext}) · [Арифметика по сводкам](../docs/preregistration/arithmetic.tsv). Таблица охватывает дрожжи, плазму, растения, оценку изображения UAP, отчёты о снах, индукцию осознанных снов и проценты Inspira-X. Границы проверки и версии источников указаны в карточках. Независимая репликация не заявляется.')])
         out(root/'pages'/home,page)
         out(docs/('README'+ext),index)
     return files

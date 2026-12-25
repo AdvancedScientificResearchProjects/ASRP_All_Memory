@@ -48,8 +48,9 @@ class HistoryRoutes(unittest.TestCase):
                 page = (folder / "evolution" / f"agenda-{key}.md").read_text()
                 rows = re.findall(r"(?m)^\| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \|", page)
                 with self.subTest(key=key, folder=folder):
-                    self.assertEqual(rows, [(e["date"], first if i == 0 else later)
-                                            for i, e in enumerate(events)])
+                    self.assertEqual([day for day, _ in rows], [e["date"] for e in events])
+                    self.assertEqual(rows[0][1], first)
+                    self.assertTrue(all(text.startswith(later + ": ") for _, text in rows[1:]))
 
     def test_edited_drafts_are_not_positive_results(self):
         for group in self.groups.values():
@@ -105,11 +106,13 @@ class HistoryRoutes(unittest.TestCase):
             project_events.validate_project(dict(event, source=event["source"].replace(":53", ":69"),
                                                  link=event["link"].replace("#L53", "#L69")))
 
-    def test_latest_draft_never_inherits_the_first_versions_level(self):
+    def test_every_draft_only_states_a_hypothesis(self):
+        """A rewording changes no level: a draft is E0 before and after it. Any other event would lift the rule."""
         levels = evolution.history_levels(self.rows)
         for key, group in self.groups.items():
-            expected = "E0" if len(group) == 1 else "unknown"
+            expected = "E0"
             self.assertEqual(levels["agenda." + key], expected)
+            self.assertLessEqual({e["event"] for e in group}, {"claimed", "revised"})
             for folder, label in ((VIEWS, "Current draft"), (VIEWS / "ru", "Текущий черновик")):
                 text = (folder / "evolution" / f"agenda-{key}.md").read_text()
                 self.assertIn(f"{label} · {expected} ·", text)

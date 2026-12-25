@@ -34,7 +34,8 @@ REGISTRY_ONLY = {
 
 TITLE = ("Research project history", "Хронология исследований")
 MILESTONES = {
-    "induction-paper-published": ("Lucid dream induction paper published", "Опубликована статья об индукции осознанных сновидений"),
+    "induction-paper-published": ("Lucid dream induction paper published (publisher's date; Crossref lists the issue under 2022)",
+                                  "Опубликована статья об индукции осознанных сновидений (дата издателя; в Crossref выпуск отнесён к 2022 году)"),
     "synchrony-paper-published": ("Dream synchronisation paper published", "Опубликована статья о синхронизации сновидений"),
     "osf-record-date": ("OSF record dated after the reported start of data collection",
                         "Запись OSF датирована позже указанного начала сбора данных"),
@@ -53,9 +54,11 @@ MILESTONES = {
     "whitepaper-accepted": ("Whitepaper acceptance reported", "Указано принятие программной статьи"),
     "related-article": ("Related article dated", "Датирована связанная статья"),
     "hypothesis-text": ("Related hypothesis text dated", "Датирован связанный текст гипотезы"),
-    "article-header": ("Date in the article header", "Дата в шапке статьи"),
+    "article-header": ("Date in the header of the ASRP.science article on Inspira-X; the journal record was created in April 2026",
+                       "Дата в шапке статьи ASRP.science об Inspira-X; запись в журнале создана в апреле 2026 года"),
     "analysis-report": ("Dated analysis report", "Датированный отчёт об анализе"),
-    "archive-release": ("Dated release of an external archive", "Датированный выпуск внешнего архива"),
+    "archive-release": ("Outside event: Release 02 of the PURSUE archive (64 records), used by the study as material",
+                        "Внешнее событие: выпуск 02 архива PURSUE (64 записи), который исследование использует как материал"),
     "repository-showcase": ("Public documentation reorganised", "Реорганизована публичная документация"),
     "repository-observed": ("Repository observed publicly accessible", "Отмечена публичная доступность репозитория"),
 }
@@ -137,8 +140,10 @@ def render_project_history(rows, visible_claims, tr, root_relative, pages=None, 
         f"# {tr(*TITLE)}", "",
         tr("[Evidence history](../evolution.md)", "[История свидетельств](../evolution.md)"),
         "",
-        tr("Dates refer to the named documentary events. This chronology does not assess effects.",
-           "Даты относятся к указанным документальным событиям. Хронология не оценивает эффекты."),
+        tr("Selected documentary events with a full date; this is not the full history of a study. More dated facts are in the "
+           "[timeline](../timeline.md) and on the project cards. The chronology does not assess effects.",
+           "Избранные документальные события с полной датой; это не полная история исследования. Другие датированные факты — в "
+           "[хронологии](../timeline.md) и в карточках проектов. Эффекты здесь не оцениваются."),
         "",
     ]
     for key, group in groups.items():
@@ -148,8 +153,8 @@ def render_project_history(rows, visible_claims, tr, root_relative, pages=None, 
         if key in REGISTRY_ONLY:
             lines.extend([
                 f"[{tr('Public registry entry', 'Запись публичного реестра')}]({RESEARCH_HUB}{REGISTRY_ONLY[key]})",
-                "", tr("There is no separate project card in this memory.",
-                       "В памяти нет отдельной карточки этого проекта."), "",
+                "", tr("The Research Hub lists it as a planned study. Its repository is not published and no results are claimed. This memory has no separate card for it.",
+                       "В реестре Research Hub это запланированное исследование. Его репозиторий не опубликован, о результатах не заявлено. Отдельной карточки в этой памяти нет."), "",
             ])
         else:
             lines.extend([tr("Project card", "Карточка проекта") +
@@ -187,7 +192,7 @@ def render_project_history(rows, visible_claims, tr, root_relative, pages=None, 
                 f"[{tr(*TITLE)}](research-projects.md#{key})", "",
                 level, "",
                 *lines[start:],
-                tr("Dates refer to documents. They do not establish an effect.",
-                   "Даты относятся к документам. Они не подтверждают эффект."), "",
+                tr("Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.",
+                   "Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект."), "",
             ])
     return "\n".join(lines)

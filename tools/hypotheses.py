@@ -9,6 +9,7 @@
 The text of a prediction stays in tools/research_agenda.json. The registry adds what decides it. The outcome is a journal
 event `resolved` (rules/schema.md § 11), never a field here.
 """
+import csv
 import datetime
 import json
 import re
@@ -200,16 +201,22 @@ def check(root=ROOT):
     return [f"{REGISTRY}: {e}" for e in check_rows(registry, cards, rows, facts)]
 
 
-def page(registry, cards, rows, releases, tr, prefix):
-    """views/hypotheses.md. `releases`: dates of the releases, for "stayed open in N releases"."""
+def page(registry, cards, rows, releases, tr, prefix, computed=frozenset(), blocks=None):
+    """views/hypotheses.md. `releases`: dates of the releases, for "stayed open in N releases". `computed`: cards with a row in
+    arithmetic.tsv. `blocks`: card -> tested share of successful blocks, per cent, from power.tsv."""
+    blocks, tables = blocks or {}, prefix + "docs/preregistration/"
     lang, journal = tr("en", "ru"), states(rows)
     esc = lambda s: " ".join(str(s).split()).replace("|", "\\|")
     n = share(registry, journal)
     lines = ["# " + tr("Hypothesis registry", "Реестр гипотез"), "",
-             tr("Each entry is one prediction with a rule for every result. Whether the rules were written before the data is stated "
+             tr("Each entry is one prediction, or one check of a published record, with a rule for every result. Whether the rules were written before the data is stated "
                 "for each group below. A prediction that came true does not make any fact documented and does not raise the strength of evidence: it can have another cause.",
-                "Каждая запись — одно предсказание с правилом для любого результата. Записаны ли правила до данных, сказано в каждой "
+                "Каждая запись — одно предсказание или одна сверка опубликованной записи с правилом для любого результата. Записаны ли правила до данных, сказано в каждой "
                 "группе ниже. Сбывшееся предсказание не делает факт задокументированным и не повышает силу доказательства: у него может быть другая причина."), "",
+             tr("Short forms used in the rules: FP, false positives; TN, true negatives; pp, percentage points; κ, Cohen's kappa, agreement beyond chance; "
+                "Bin(n, p), the binomial distribution. A block is one independent, previously published aggregate comparison.",
+                "Сокращения в правилах: FP — ложные срабатывания; TN — верные отрицательные; п. п. — процентные пункты; κ — каппа Коэна, согласие сверх случайного; "
+                "Bin(n, p) — биномиальное распределение. Блок — одно независимое ранее опубликованное сводное сравнение."), "",
              f"[{tr('Research agenda', 'Исследовательская повестка')}]({prefix}pages/research-agenda{tr('.md', '.ru.md')})", "",
              "## " + tr("Share that came true", "Доля сбывшихся"), ""]
     if not n["total"]:
@@ -221,28 +228,46 @@ def page(registry, cards, rows, releases, tr, prefix):
         if n["percent"] is None:
             lines += ["", tr(f"A percentage appears once {PERCENT_FROM} hypotheses have an outcome.",
                              f"Процент появится, когда исход будет у {PERCENT_FROM} гипотез.")]
-    groups = [(tr("Predictions fixed before the data", "Предсказания, зафиксированные до данных"), lambda r: r["posed"] == "before_data" and r["about"] == "world"),
-              (tr("Written after the data were seen", "Записано после знакомства с данными"), lambda r: r["posed"] == "after_data" and r["about"] == "world"),
-              (tr("Checks of a document or table", "Проверки документа или таблицы"), lambda r: r["about"] == "record")]
-    for title, wanted in groups:
+    groups = [(tr("Predictions fixed before the data", "Предсказания, зафиксированные до данных"), "", lambda r: r["posed"] == "before_data" and r["about"] == "world"),
+              (tr("Written after the cited summaries were seen", "Записано после знакомства с цитируемыми сводками"),
+               tr("These rules were not fixed in advance, so a match with the figures already known confirms nothing. Not counted in the share.",
+                  "Эти правила не закреплены заранее, поэтому совпадение с уже известными числами ничего не подтверждает. В долю не входит."),
+               lambda r: r["posed"] == "after_data" and r["about"] == "world"),
+              (tr("Reconstructions: checks of a document or table", "Реконструкции: проверки документа или таблицы"),
+               tr("Each entry recomputes or re-reads a published record. The rules were written after that record had been seen, so these are reconstructions, not predictions. "
+                  "An entry stays open until a role that did not write it records the outcome. Not counted in the share.",
+                  "Каждая запись пересчитывает или перечитывает опубликованные сведения. Правила написаны после знакомства с ними, поэтому это реконструкции, а не предсказания. "
+                  "Запись остаётся открытой, пока исход не внесёт роль, которая её не писала. В долю не входит."),
+               lambda r: r["about"] == "record" and r["posed"] == "after_data"),
+              (tr("Checks of a document or table fixed in advance", "Проверки документа или таблицы, зафиксированные заранее"),
+               tr("Not counted in the share.", "В долю не входит."), lambda r: r["about"] == "record" and r["posed"] == "before_data")]
+    for title, note, wanted in groups:
         keys = [k for k, r in registry.items() if wanted(r) and k in journal]
         if not keys:
             continue
         lines += ["", "## " + title, ""]
-        if not (title == groups[0][0]):
-            lines += [tr("Not counted in the share.", "В долю не входит."), ""]
+        if note:
+            lines += [note, ""]
         for key in keys:
-            row, state, card = registry[key], journal[key], cards[key.rsplit(".", 1)[0]]
+            card_id = key.rsplit(".", 1)[0]
+            row, state, card = registry[key], journal[key], cards[card_id]
             text = tr(*WORDS[state["state"]])
             if state["state"] == "open":
                 passed = sum(str(d) >= state["since"] for d in releases)
-                text += tr(f" · open in {passed} releases", f" · открыто в выпусках: {passed}")
+                text = tr("no outcome recorded yet", "исход ещё не записан") + tr(f" · open in {passed} releases", f" · открыто в выпусках: {passed}")
             elif "resolved" in state:
                 text += f" · {state['resolved']}"
             current = row["prediction_sha"] == prediction_sha(card)
             lines += [f"### `{key}` · {esc(card[lang]['title'])}", "", f"**{text}**", ""]
             if current:
-                lines += [f"- {tr('Prediction', 'Предсказание')}: {esc(card[lang]['prediction'])}"]
+                label = tr("Prediction", "Предсказание") if row["about"] == "world" or row["posed"] == "before_data" else tr("Statement", "Утверждение")
+                lines += [f"- {label}: {esc(card[lang]['prediction'])}"]
+                if blocks.get(card_id):
+                    lines += [tr(f"- Tested share: more than {blocks[card_id]}% of blocks are clear wins. The block numbers in the rules come from the [power table]({tables}power.tsv).",
+                                 f"- Проверяемая доля: больше {blocks[card_id]} % блоков с явным успехом. Числа блоков в правилах взяты из [таблицы мощности]({tables}power.tsv).")]
+                if row["posed"] == "after_data" and card[lang].get("record"):
+                    lines += [f"- {tr('Already known from the cited record', 'Уже известно из цитируемых записей')}: {esc(card[lang]['record'])}"
+                              + (f" ([{tr('recalculation', 'пересчёт')}]({tables}arithmetic.tsv))" if card_id in computed and row["about"] == "record" else "")]
             lines += [f"- {tr(*WORDS[o]).capitalize()}: {esc(row['criterion'][o][lang])}" for o in OUTCOMES]
             lines += [f"- {tr('Can be decided when', 'Можно решить, когда')}: {esc(row['resolves_when'][lang])}"]
             if row.get("registration"):
@@ -256,7 +281,13 @@ def page(registry, cards, rows, releases, tr, prefix):
 def render(root, tr, prefix):
     cards, rows, _ = context(root)
     releases = [r["date"] for r in yaml.safe_load((Path(root) / "changelog.yaml").read_text(encoding="utf-8"))]
-    return page(load(root) or {}, cards, rows, releases, tr, prefix)
+
+    def table(name):
+        with (Path(root) / "docs/preregistration" / name).open(encoding="utf-8", newline="") as stream:
+            return list(csv.DictReader(stream, delimiter="\t"))
+
+    blocks = {card: r["bound_pct"] for r in table("power.tsv") for card in r["cards"].split(",")}
+    return page(load(root) or {}, cards, rows, releases, tr, prefix, {r["card"] for r in table("arithmetic.tsv")}, blocks)
 
 
 def main(argv):

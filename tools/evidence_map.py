@@ -152,10 +152,10 @@ def render(config, groups, ru, link):
     def tr(en, local):
         return local if ru else en
 
-    summary = [tr("Selected public facts only. Series count distinct datasets, including indirect or negative results. "
+    summary = [tr("Selected public facts on the topics in the table only; other ASRP studies are not counted here. Series count distinct datasets, including indirect or negative results. "
                   "A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. "
                   "Zero means none documented here.",
-                  "Учитываются только отобранные публичные факты. Серии считаются по исходным данным, включая косвенные и отрицательные результаты. "
+                  "Учитываются только отобранные публичные факты по темам из таблицы; другие исследования ASRP здесь не посчитаны. Серии считаются по исходным данным, включая косвенные и отрицательные результаты. "
                   "Количество серий не показывает, сколько раз подтверждён эффект. Для внешнего повтора нужна отдельная проверка того же исхода. "
                   "Ноль означает, что в выборке такой проверки нет."), "",
                tr("| Topic | Facts | Series | External repeats | Press echoes |",

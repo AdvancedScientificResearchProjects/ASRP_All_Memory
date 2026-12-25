@@ -42,6 +42,12 @@ ROLES = {
 }
 
 
+# Section names of the Russian catalogue: plurals of build_public.KIND_RU.
+KIND_HEAD_RU = {"channel": "Каналы", "company": "Компания", "concept": "Понятия", "direction": "Направления", "era": "Эпохи", "event": "События",
+                "finding": "Находки", "flow": "Потоки", "grant-application": "Грантовые заявки", "idea": "Идеи",
+                "ip-record": "Записи об интеллектуальной собственности", "legal-entity": "Юрлица", "method": "Методы", "organization": "Организации",
+                "patent-application": "Патентные заявки", "person": "Люди", "product": "Продукты", "project": "Проекты", "study": "Исследования", "work": "Работы"}
+
 PUBLIC = set()  # (neuron, fact id) of facts that have a card in docs/facts/
 PRIVATE_INVENTORY = re.compile(r"\.(repo|code)-")  # inventory of a private repository: internal, ADR-0009 D1
 
@@ -293,8 +299,17 @@ def render(*, check_export=False):
             kinds[e.get("kind", "?")].append(e)
         lines = [f"# {T('Catalog of neurons', 'Каталог нейронов')} ({len(ents)})\n"]
         lines.append(T("[Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)", "[История свидетельств](evolution.md) · [Противоречия и открытые вопросы](conflicts.md)"))
+        lines.append("\n" + T(
+            "A neuron is one record of this memory for one thing: a project, a person, a paper, a channel. \"Facts\" is the number of public facts stored under it; "
+            "0 means that only the name and the links are recorded. \"Status\" is the state of the thing, not the strength of evidence: active, planned, dormant "
+            "(nothing published for more than a year), closed, not established (no state is documented). For papers and other works \"active\" means only that the "
+            "record is in use. For projects, products, studies and channels the basis and the date of the state are in [Current state](current-state.md).",
+            "Нейрон — одна запись этой памяти об одной сущности: проекте, человеке, статье, канале. «Фактов» — число публичных фактов под ней; "
+            "0 означает, что записаны только имя и связи. «Статус» — состояние самой сущности, а не сила доказательств: действует, запланировано, затихло "
+            "(больше года без публикаций), закрыто, не установлено (состояние не задокументировано). Для статей и других работ «действует» означает только, что "
+            "запись используется. Для проектов, продуктов, исследований и каналов основание и дата состояния — в [Текущем состоянии](current-state.md)."))
         for k in sorted(kinds):
-            lines.append(f"\n## {k} ({len(kinds[k])})\n\n| id | {T('name', 'имя')} | {T('facts', 'фактов')} | {T('status', 'статус')} |\n|---|---|---|---|")
+            lines.append(f"\n## {KIND_HEAD_RU.get(k, k) if ru else k} ({len(kinds[k])})\n\n| id | {T('name', 'имя')} | {T('facts', 'фактов')} | {T('status', 'статус')} |\n|---|---|---|---|")
             for e in sorted(kinds[k], key=lambda e: nm(e, ru).lower()):
                 lines.append(f"| `{e['id']}` | {esc(link(e, ru))} | {len(by_e.get(e['id'], []))} | {current_state.word(e.get('status'), ru)} |")
         write(out / "catalog.md", "\n".join(lines) + "\n")
