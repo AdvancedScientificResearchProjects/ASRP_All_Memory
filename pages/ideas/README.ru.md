@@ -24,20 +24,20 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| Версия «ответа на Аресибо»<br>`unknown` | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
-| [Алгоритм Банченко](../projects/banchenko-dream-research.md) (EN)<br>`unknown` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
-| Концепция «ячейки сновидений» Блохина<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Channel-19 / Channel-21 taxonomy<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Метод диагностики и коррекции стресса Гривцовой<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Теория гиперболического поля<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Гипотеза «мозг как антенна H-поля»<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Ментальный объект<br>`unknown` | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
-| [Метод мнемонической синхронизации сновидений](mnemonic-dream-synchronization.md) (EN)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Quantum Resistant Ledger<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Sealed Log<br>`planned` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| SPR — платформа считывания реакций<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Temporal-desynchronization hypothesis<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Three-Dimensional Time framework<br>`unknown` | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
+| Версия «ответа на Аресибо»<br>не установлено | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
+| [Алгоритм Банченко](../projects/banchenko-dream-research.md) (EN)<br>не установлено | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| Концепция «ячейки сновидений» Блохина<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Channel-19 / Channel-21 taxonomy<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Метод диагностики и коррекции стресса Гривцовой<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Теория гиперболического поля<br>не установлено | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Гипотеза «мозг как антенна H-поля»<br>действует | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Ментальный объект<br>не установлено | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
+| [Метод мнемонической синхронизации сновидений](mnemonic-dream-synchronization.md) (EN)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Quantum Resistant Ledger<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Sealed Log<br>запланировано | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| SPR — платформа считывания реакций<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Temporal-desynchronization hypothesis<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Three-Dimensional Time framework<br>не установлено | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
 
 ## `concept` (8)
 
@@ -45,14 +45,14 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| Banchenko-Market (концепция)<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Протокол сессий восприятия ECP<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| [Гиперкомплексные числа и гиперболические поля](hypercomplex-hyperbolic-math.md) (EN)<br>`active` | 0 | только страница, фактов пока нет |
-| Kapustin Dream Match Search AI Model<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| Нейроинтерфейс (в терминологии ASRP)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Прогрессивный аэрокосмический транспорт<br>`unknown` | 4 | ■ 0 · □ 4 · ┄ 0 · ✕ 0 |
-| study hub<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| study-репо (термин памяти)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Banchenko-Market (концепция)<br>не установлено | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Протокол сессий восприятия ECP<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [Гиперкомплексные числа и гиперболические поля](hypercomplex-hyperbolic-math.md) (EN)<br>действует | 0 | только страница, фактов пока нет |
+| Kapustin Dream Match Search AI Model<br>не установлено | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Нейроинтерфейс (в терминологии ASRP)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Прогрессивный аэрокосмический транспорт<br>не установлено | 4 | ■ 0 · □ 4 · ┄ 0 · ✕ 0 |
+| study hub<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| study-репо (термин памяти)<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `method` (4)
 
@@ -60,10 +60,10 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| DOHOO — multi-platform publisher class<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Pinterest hourly-automation<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Общий инструментарий исследований<br>`active` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| Vidrush — AI production class<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| DOHOO — multi-platform publisher class<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Pinterest hourly-automation<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Общий инструментарий исследований<br>действует | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
+| Vidrush — AI production class<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 
 
 ---

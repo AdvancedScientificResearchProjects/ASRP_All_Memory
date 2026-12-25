@@ -68,7 +68,7 @@ asrp.science (DOI-префикс `10.66082`) — собственный импр
 | Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis…"<br>2016 · [10.1016/<wbr>j.concog.2016.06.002](https://doi.org/10.1016/j.concog.2016.06.002) |
 | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and…"<br>2017 · [10.1177/<wbr>1948550617697177](https://doi.org/10.1177/1948550617697177) |
 | Storm et al., "On the correspondence between dream content and target material under…"<br>2017 · [10.11588/<wbr>ijodr.2017.2.34888](https://doi.org/10.11588/ijodr.2017.2.34888) [[f:ref-storm-2017-dream-esp-meta.pooled-effect]](../docs/facts/ref-storm-2017-dream-esp-meta.md#ref-storm-2017-dream-esp-meta.pooled-effect) |
-| Aspy (record name<br>2020 · [10.3389/<wbr>fpsyg.2020.01746](https://doi.org/10.3389/fpsyg.2020.01746) |
+| Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream…"<br>2020 · [10.3389/<wbr>fpsyg.2020.01746](https://doi.org/10.3389/fpsyg.2020.01746) |
 | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep…"<br>2020 · [10.3389/<wbr>fpsyg.2020.01383](https://doi.org/10.3389/fpsyg.2020.01383) |
 | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search…"<br>2020 · [10.22363/<wbr>2224-7580-2020-4-115-125](https://doi.org/10.22363/2224-7580-2020-4-115-125) |
 | Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM…"<br>2021 · [10.1016/<wbr>j.cub.2021.01.026](https://doi.org/10.1016/j.cub.2021.01.026) |

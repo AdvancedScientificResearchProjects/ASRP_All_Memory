@@ -9,8 +9,8 @@
 
 ## Files
 
-- `memory.json` — JSON export of neurons, facts and links: [https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json) (in repo: [docs/data/memory.json](../../docs/data/memory.json))
-- `memory.jsonld` — JSON-LD graph: [https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld) (in repo: [docs/data/memory.jsonld](../../docs/data/memory.jsonld))
+- `memory.json` — JSON export of neurons, facts and links: [docs/data/memory.json](../../docs/data/memory.json) (latest version: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json))
+- `memory.jsonld` — JSON-LD graph: [docs/data/memory.jsonld](../../docs/data/memory.jsonld) (latest version: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld))
 - `llms.txt` — map for AI agents: [llms.txt](../../llms.txt)
 
 ## Schema

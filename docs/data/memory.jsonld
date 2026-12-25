@@ -12766,7 +12766,7 @@
    "name": "Denis Y. Banchenko",
    "additionalType": "person",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/people/denis-banchenko.md",
-   "jobTitle": "Denis Banchenko is the Founder & CEO of ASRP",
+   "jobTitle": "Founder & CEO",
    "sameAs": "https://orcid.org/0000-0002-1286-2981"
   },
   {
@@ -13210,8 +13210,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-irina-grivtsova",
    "identifier": "irina-grivtsova",
    "name": "Irina V. Grivtsova",
-   "additionalType": "person",
-   "jobTitle": "team member and co-author (link-based; no role fact yet)"
+   "additionalType": "person"
   },
   {
    "@type": "Thing",
@@ -13413,7 +13412,7 @@
    "name": "Mykhailo M. Kapustin",
    "additionalType": "person",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/people/mykhailo-kapustin.md",
-   "jobTitle": "Mykhailo Kapustin is co-founder and CTO of ASRP",
+   "jobTitle": "co-founder and CTO",
    "sameAs": "https://orcid.org/0009-0004-6680-7349"
   },
   {
@@ -13905,7 +13904,7 @@
      "value": "10.3389/fpsyg.2020.01746"
     }
    ],
-   "name": "Aspy (record name",
+   "name": "Aspy (record name: Adventure-Heart), \"Findings From the International Lucid Dream Induction Study\", Front. Psychol. 11:1746, 2020",
    "additionalType": "work",
    "sameAs": "https://doi.org/10.3389/fpsyg.2020.01746"
   },
@@ -14869,7 +14868,7 @@
    "name": "Valeria A. Ovseannicova",
    "additionalType": "person",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/people/valeria-ovseannicova.md",
-   "jobTitle": "Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE)"
+   "jobTitle": "Founder and Chief Biomedical Engineer (CBE)"
   },
   {
    "@type": "Thing",
