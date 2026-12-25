@@ -1,7 +1,7 @@
 ---
 id: asrp-press
 kind: project
-title: "Press corpus about ASRP - outside press pieces as a knowledge corner"
+title: "Press corpus about ASRP - pieces by other outlets and ASRP's own publications"
 status: draft
 updated: 2026-12-13
 visibility: public
@@ -20,66 +20,54 @@ visibility: public
 
 # Press corpus about ASRP (knowledge corner `press`)
 
-**What it is.** Pieces in outside outlets about ASRP or quoting its people, kept in the `asrp.press` repository, with
-a machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008). Memory holds only the top layer:
-counts, the hub claims that passed a second agent's check, and links. Everything here is `stated` and `external: no`.
-In plain words: `stated` = someone says so; `external: no` = do not repeat it outside;
-a hub claim = a statement recorded in the content hub's knowledge corner (a repository that keeps its own knowledge).
+**What it is.** Pieces by other outlets that quote ASRP's people or mention ASRP, and ASRP's own publications, which are not outside coverage. They are kept in the `asrp.press` repository,
+with a machine-readable layer under knowledge standard 1.2 (a "knowledge corner": a repository that keeps its own knowledge, ADR-0008). Memory holds only the top layer:
+counts, the statements that passed a second agent's check, and links. This page retells only facts that may be quoted, with their caveats. Cards marked "Not for outside use" in the [fact cards](../../docs/facts/asrp-press.md) are for reading, not for quoting.
 Some press items have no text of record and were not extracted (listed in the corner's manifest).
 
 ## The corpus in numbers
-- Document records, findings, record status, basis, sources and runs: [f:asrp-press.k-corpus](../../docs/facts/asrp-press.md#asrp-press.k-corpus).
-- Evidence levels: [f:asrp-press.k-evidence](../../docs/facts/asrp-press.md#asrp-press.k-evidence) - nothing above E1.
-- Newest counts (2026-12-19, press corner main at 7bfc845, 55 documents): [f:asrp-press.k-corpus-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-corpus-2026-12-19), evidence
-  levels [f:asrp-press.k-evidence-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-evidence-2026-12-19). Earlier counts, kept as history: [f:asrp-press.k-corpus-2026-12-12](../../docs/facts/asrp-press.md#asrp-press.k-corpus-2026-12-12),
-  [f:asrp-press.k-evidence-2026-12-12](../../docs/facts/asrp-press.md#asrp-press.k-evidence-2026-12-12).
-- Hub claims passed, failed and routed to the owner: [f:asrp-press.k-claims](../../docs/facts/asrp-press.md#asrp-press.k-claims).
+- Size: the press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19 the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked [f:asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14).
+- Texts: 28 of the 61 entries hold a full Russian text and 33 only a record card. Of the 25 ASRP publications, 4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms [f:asrp-press.entries-full-text-and-own-split](../../docs/facts/asrp-press.md#asrp-press.entries-full-text-and-own-split).
+- Dates: 7 entries are from 2021, 7 from 2022, 15 from 2023, 12 from 2024, 15 from 2025 and 4 from 2026 (as of 2026-12-19). Of the 15 items of 2025, 13 are ASRP's own publications [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21).
+- Independence: a review of 28 of the original 29 items (2021-2024) found no independent reporting on ASRP research in them; say "published in" or "quoted by" [f:public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions). A search on 2026-11-21 found no independent article about ASRP since 2024 [f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
+- Access: released publicly as version 1.0.0 on 19 December 2026. ASRP's own material is under CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP [f:asrp-press.public-release-1-0-0-and-licence](../../docs/facts/asrp-press.md#asrp-press.public-release-1-0-0-and-licence).
 
-## Main themes (passing hub claims only)
-**Sleep, light and health.** One light-to-melatonin mechanism is repeated and shortened over time
-[f:asrp-press.kc-retina-light-melatonin-chain](../../docs/facts/asrp-press.md#asrp-press.kc-retina-light-melatonin-chain); red lamps are the recurring practical advice
-[f:asrp-press.kc-red-lamps-for-sleep](../../docs/facts/asrp-press.md#asrp-press.kc-red-lamps-for-sleep); the incandescent-lamp statement moves from general knowledge to "our studies"
-[f:asrp-press.kc-incandescent-lamp-basis-shifts](../../docs/facts/asrp-press.md#asrp-press.kc-incandescent-lamp-basis-shifts); sleep is presented as a lever of health
-[f:asrp-press.kc-sleep-as-health-lever](../../docs/facts/asrp-press.md#asrp-press.kc-sleep-as-health-lever); the team's own studies are cited but cannot be identified
-[f:asrp-press.kc-own-team-studies-unnamed](../../docs/facts/asrp-press.md#asrp-press.kc-own-team-studies-unnamed); a diet story is never referenced
-[f:asrp-press.kc-finland-diet-story-unreferenced](../../docs/facts/asrp-press.md#asrp-press.kc-finland-diet-story-unreferenced).
+## What some of the pieces say
+These are examples, not a full list. A quoted opinion is not evidence.
 
-**Lucid dreaming.** Taught as a learnable skill [f:asrp-press.kc-lucid-dreaming-learnable-skill](../../docs/facts/asrp-press.md#asrp-press.kc-lucid-dreaming-learnable-skill); defined in
-different registers [f:asrp-press.kc-lucid-dream-definitions-drift](../../docs/facts/asrp-press.md#asrp-press.kc-lucid-dream-definitions-drift); given powers over body and health with no data
-[f:asrp-press.kc-lucid-dream-body-health-claims](../../docs/facts/asrp-press.md#asrp-press.kc-lucid-dream-body-health-claims); safety stances differ [f:asrp-press.kc-lucid-dream-risk-stances](../../docs/facts/asrp-press.md#asrp-press.kc-lucid-dream-risk-stances);
-dreams are said to carry decodable information [f:asrp-press.kc-dreams-carry-hidden-information](../../docs/facts/asrp-press.md#asrp-press.kc-dreams-carry-hidden-information); where the field is
-led differs by topic [f:asrp-press.kc-who-leads-the-field](../../docs/facts/asrp-press.md#asrp-press.kc-who-leads-the-field).
+**Sleep and light.** SeverPost quoted Denis Banchenko in April 2023 on sleeping during the polar day (red evening light) [f:press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day).
+A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage, which links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted [f:asrp-press.forbes-column-names-asrp-2026-02-26](../../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26).
 
-**ASRP research retold.** On lucid dreams the dream-synchronisation retellings diverge
-[f:asrp-press.kc-dream-sync-lucid-result-diverges](../../docs/facts/asrp-press.md#asrp-press.kc-dream-sync-lucid-result-diverges); the AI dream-matching model is called accurate with no figure
-[f:asrp-press.kc-dream-ai-model-accuracy-claimed](../../docs/facts/asrp-press.md#asrp-press.kc-dream-ai-model-accuracy-claimed); one ASRP paper is cited for different results
-[f:asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things](../../docs/facts/asrp-press.md#asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things).
+**Dreams.** A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols on lucid dreaming and astronomical cycles since 2021; the article does not show the protocols [f:asrp-press.ria-moon-phases-protocols-since-2021](../../docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021).
+A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who says that ASRP's dream research began as a pet project [f:asrp-press.tproger-expert-roundup-2024-03-25](../../docs/facts/asrp-press.md#asrp-press.tproger-expert-roundup-2024-03-25).
+Denis Banchenko's column on lucid-dream research and ideas of consciousness (7 May 2025) appeared on the author's own Dzen channel; it is an own publication, not outside coverage [f:asrp-press.dzen-founder-column-2025-05-07](../../docs/facts/asrp-press.md#asrp-press.dzen-founder-column-2025-05-07).
 
-**Presentation and basis.** Psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works
-[f:asrp-press.kc-soviet-psi-tradition-as-basis](../../docs/facts/asrp-press.md#asrp-press.kc-soviet-psi-tradition-as-basis); "scientists say" is the most common basis beyond the texts' own voice
-[f:asrp-press.kc-implicit-science-catch-all](../../docs/facts/asrp-press.md#asrp-press.kc-implicit-science-catch-all).
+**ASRP research retold.** An outside digest of the shared-dream preprint (archive date 18 January 2024, no outside original found) reports that daytime topics showed up in dreams, that dreams featuring group members rose 2.5 times and that lucid dreams did not increase. By the digest, the preprint was not peer reviewed [f:press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest).
+ASRP's later journal paper on dream synchronisation says that its software counted objects in dream texts and that people checked the output by hand; it reports no accuracy figure [f:pub-dream-synchronisation.model-limits-stated](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.model-limits-stated).
+
+**Expert comments and technology.** Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023 and named Advanced Scientific Research Projects in full [f:asrp-press.mospravda-chatgpt-comment-2023-02-08](../../docs/facts/asrp-press.md#asrp-press.mospravda-chatgpt-comment-2023-02-08).
+Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name of ASRP; the name ASRP itself is not in the text [f:asrp-press.izvestia-geomagnetic-comment-2024-09-04](../../docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04).
+The archive dates six Habr articles by ASRP's CTO from 4 August 2025 to 28 February 2026; they are ASRP's own publications [f:asrp-press.habr-cto-articles-dates](../../docs/facts/asrp-press.md#asrp-press.habr-cto-articles-dates).
 
 ## What the corpus rests on
-The speakers' own voice and practice, implicit "research shows" sources, and ASRP's own papers and study records.
-Source resolution: [f:asrp-press.k-corpus](../../docs/facts/asrp-press.md#asrp-press.k-corpus).
+What each piece rests on is recorded piece by piece in the archive's own knowledge corner; this page does not summarise it.
+Of the 28 items read from the archive as it stood on 10 July 2026, ASRP contributors wrote or co-wrote eight; interviews, comments and announcements predominate among the rest [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology).
 
 ## Bridges to research
-- Record-level links to research corners: [f:asrp-press.k-bridges](../../docs/facts/asrp-press.md#asrp-press.k-bridges); count at 7bfc845 (2026-12-19: none; later that day, at 1aa6154, research links again) [f:asrp-press.k-bridges-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-19), earlier [f:asrp-press.k-bridges-2026-12-13](../../docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-13).
-- Checks of attributions against the cited sources, by result: [f:asrp-press.k-checks-2026-12-19](../../docs/facts/asrp-press.md#asrp-press.k-checks-2026-12-19) (earlier [f:asrp-press.k-checks-2026-12-13](../../docs/facts/asrp-press.md#asrp-press.k-checks-2026-12-13)).
-- Strong links from passing claims: the research hub qualifies or undermines statements of this corpus. Where a press claim lists a study result as "the same", memory keeps only a weak link: a retelling is
-  not support (ADR-0008 D5).
+- Memory holds no strong link from a research study to this corpus (`brain/links/strong.yaml`). Where a press piece retells a study, the retelling is
+  not support for it (ADR-0008 D5).
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
 - Some topics are not in the public map.
 - Money, legal and personal findings were removed from the corner in a privacy sweep.
-- The corner lives on an unmerged branch; the `sources/press` pin does not contain it yet.
+- The records are in the `knowledge/` folder of the archive's repository, pinned in memory as `sources/press`.
 
 ## Built on
 - [[asrp]] - the company these pieces describe.
-- Research that qualifies or undermines the corpus: [[research-hub]].
+- The catalogue of ASRP's own studies: [[research-hub]].
 - Earlier per-item press neurons, e.g. [[press-mentions-archive-2021-2024]], cover single pieces of this corpus.
 
 ## Leads to
-- [[media-documents]] - the same research claims and the Banchenko algorithm recur in both corpora (hypothesis, weak link).
+- [[media-documents]] - a possible connection between the two collections of texts (hypothesis, weak link).
 - [[school-media-journal]] - the direction.

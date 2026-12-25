@@ -20,22 +20,22 @@ visibility: public
 
 ## What it is
 A mnemonic method meant to make people dream on a shared theme at the same time [f:mnemonic-dream-synchronization.definition](../../docs/facts/mnemonic-dream-synchronization.md#mnemonic-dream-synchronization.definition).
-It is the idea behind the 2023 experiment and the later "dream matching" in the bot.
+It is the idea behind the 2023 experiment. An ASRP media article says that the Arcanum12th bot, released the same year on the basis of Banchenko's research, finds similarities between users' dreams [f:arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media); that this feature came from the method is not documented.
 
 ## How it came to be
 Tested in May-July 2023 with a small group [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023); reported in the 2024
-paper [f:pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024). The matching idea became an AI search model [f:kapustin-dream-match-search.definition](../../docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.definition).
+paper [f:pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024). An AI model for matching dreams is attributed to M. Kapustin [f:kapustin-dream-match-search.definition](../../docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.definition).
 
 ## Built on
 - [[banchenko-dream-research]] (the experiment); lucid-dreaming literature [[ref-laberge-2000-lucid-dreaming]].
 
 ## Leads to
-- [[arcanum12th-bot]] (dream-match feature); [[asrp-drift]] as a product layer (hypothesis);
+- [[arcanum12th-bot]] (dream-match feature; hypothesis: the recorded link is to [[banchenko-dream-research]], not to this method); [[asrp-drift]] as a product layer (hypothesis);
   group "neuro-synchronisation" language in [[gms]] (hypothesis).
 
 ## Honest status
 - Documented: the numbers exist as reported, the group was small [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1).
-- Stated: that the method caused dream change [f:pub-dream-synchronisation.mechanism-is-hypothesis-only](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.mechanism-is-hypothesis-only).
+- Stated: that the method caused the change in dreams; there was no comparison group, and the authors say that longer journaling may explain part of the change [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation).
 
 ## How to say it outside
-"A pilot with a small group reported more recalled dreams after the method; it is a self-report pilot, not a controlled trial."
+"A pilot with a small group recorded more dreams but fewer lucid ones after synchronisation began; it is a self-report pilot, not a controlled trial." [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)

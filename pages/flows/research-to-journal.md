@@ -21,26 +21,26 @@ visibility: public
 **What it is.** The route from ASRP's study repositories to the three DOI articles in ASRP's self-published journal [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles).
 
 ## Evidence status
-- **file:** the journal repo holds three articles (001 Inspira-X, 002 reincarnation, 003 hyperbolic field) and the
-  journal is a mirror that does not verify the claims [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles); the DOI prefix belongs to ASRP LLC
+- **file:** the journal repo holds three articles (001 Inspira-X, 002 reincarnation, 003 hyperbolic field) [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles); its [ethics guide](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/guide/ETHICS.md)
+  says that the repository mirrors the articles and does not confirm their scientific claims; the DOI prefix belongs to ASRP LLC
   [f:asrp-llc-florida.crossref-prefix](../../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix); article 003 names the school's yeast cohort [f:asrp-science.003-uses-school-cohort](../../docs/facts/asrp-science.md#asrp-science.003-uses-school-cohort).
 - **claim only:** peer review. No reviewer or acceptance records are documented [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
 
 ## How it came to be
-The first DOI articles appear in 2026 [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles) although its header says 2025-09-13
+The first DOI articles appear in 2026 [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles), although the header of article 001 says 2025-09-13
 [f:asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13). Article 003 reports the April 2026 yeast cycles
 [f:hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19).
 
 ## Built on
 - Inspira-X study [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3); hyperbolic plasma, yeast and plant studies [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4);
-  earlier dream and forecasting papers [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5).
+  earlier dream and forecasting papers, cited by article 002 [f:pub-reincarnation.cites-own-papers](../../docs/facts/pub-reincarnation.md#pub-reincarnation.cites-own-papers).
 
 ## Leads to
 - Patent-application wording in article 003 [f:asrp-science.003-patent-holder-wording](../../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording).
 
 ## Honest status
-Article claims are stronger than their own tables: 001 percentages do not recompute [f:asrp-science.oq-jrn-1](../../docs/facts/asrp-science.md#asrp-science.oq-jrn-1);
-003 says "confirmed" while significance is lost after correction [f:asrp-science.oq-jrn-3](../../docs/facts/asrp-science.md#asrp-science.oq-jrn-3).
+Article claims are stronger than their own tables: in article 001, 5 of 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3);
+article 003 speaks of a "confirmed, though preliminary, empirical line", but its only significant blind detector does not survive correction [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
 
 ## How to say it outside
 "ASRP publishes preliminary results in its own self-published journal with DOIs under its own prefix"

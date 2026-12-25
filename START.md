@@ -39,13 +39,13 @@ factcheck, data (the investor brief awaits legal review). The full list is the t
 If no page covers the question, use the three steps below.
 
 1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`pages/company.md`](pages/company.md), then the
-   direction page it points to (`pages/directions/`). Or run `python3 tools/recall.py "<question>"` — it ranks the neurons,
+   direction page it points to (`pages/directions/`). Or run `python3 tools/recall.py "<question>"` (the tools need PyYAML: `pip install pyyaml`) — it ranks the neurons,
    pages and facts to read and shows the link path between them.
 2. **A specific number, date, ID, status** → `brain/facts/<neuron-id>.yaml` (find the id in `brain/entities.yaml` by name/alias,
    or `grep -ril "<term>" brain/facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
-   `as_of` dates the answer (see the top of this section); `last_verified_at` is when the source was last opened.
+   `as_of` dates the answer (see the top of this section); `checked` is when the source was last opened (`docs/data/memory.json` calls the same date `last_verified_at`).
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
-   `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
+   `git submodule update --init --checkout --depth 1 sources/<x>` (some submodules are private and need access; `rules/public-sources.yaml` lists the public ones). Study repositories are submodules inside the Research Hub: for `sources/research-hub/studies/<study>/...` run the command for `sources/research-hub` first, then `git -C sources/research-hub submodule update --init --checkout --depth 1 studies/<study>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    the patent registry is public: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub),
    submodule `sources/legal/patents-hub` — patent applications (not patents) filed by researchers as individuals; counts
    and stages: `brain/facts/kazpatent.yaml`; closed material is kept in a separate private repository and is not linked).
@@ -59,7 +59,7 @@ Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links
 [catalog](views/catalog.md), [claims](views/claims.md), [open questions](views/open-questions.md), [briefs](views/briefs/)) ·
 `rules/` · `tools/` · `decisions/` · `sources/` (primary documents). **This is the public tree** (ADR-0009): only `public`
 records. Internal and closed records (and `owner/`) live in `private/`, the closed submodule — absent for most readers.
-README, `llms.txt`, index pages, `docs/` and the nav regions of pages are generated: `python3 tools/build_public.py` (ADR-0011); it also refreshes `brain/vnext/`, the generated v-next copy of `brain/facts/` (ADR-0014, do not edit).
+README, `llms.txt`, index pages, `docs/` (except `docs/agents/`, `docs/VERIFY*.md` and `docs/preregistration/power.py`, written by hand) and the nav regions of pages are generated: `python3 tools/build_public.py` (ADR-0011); it also refreshes `brain/vnext/`, the generated v-next copy of `brain/facts/` (ADR-0014, do not edit).
 
 | path | what |
 |---|---|
@@ -94,7 +94,7 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
   with `external: no`: read it to understand, do not quote it or its numbers outside. A card that starts with
   **"Original claim refuted. Correction —"** marks the original claim as refuted and then shows the correction; the disputed
   original wording stays in the fact's YAML record (`claim`). The correction with its marker may be quoted outside only if
-  that fact is `external: ok|caveat`. ASRP's own list of changes (`views/corrections.md`, `docs/data/changes/`) also shows
+  that fact is `external: ok|caveat`. ASRP's own list of changes (`views/corrections.md` and, from release 2026.12.1 on, `docs/data/changes/`) also shows
   facts with `external: no`, in the restricted wording: you may link to such an entry, not quote it.
 - Never store or repeat personal data (students, participants, biodata, counterparties' details). See `rules/memory-policy.md`.
 
@@ -102,5 +102,5 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 Give the answer first. Then, **only if you are allowed to write files**, append one line to `brain/usage/log.jsonl`
 (read-only sessions skip this silently — never end with a note about it):
 `{"ts":"YYYY-MM-DD","task":"<short>","nodes":[<neuron ids you used>],"helpful":[<ids that actually answered it>]}`.
-Found a new fact or link? Write it as `status: stated` with source + `origin: agent:<date>`; patents/money/legal/
+Found a new fact or link? Write it with the `status` its source supports, the source (path:line) and `origin: agent:<date>`; a public `stated` fact also needs `provenance: {author, publisher, archive}` (schema §2); patents/money/legal/
 people → `private/owner/proposals/` (see schema §8). Check: `python3 tools/check.py --schema`.

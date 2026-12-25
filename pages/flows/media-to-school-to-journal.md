@@ -1,7 +1,7 @@
 ---
 id: media-to-school-to-journal
 kind: flow
-title: "Flow: one account across media, school and journal"
+title: "Flow: media, school and journal"
 status: draft
 updated: 2026-11-20
 visibility: public
@@ -16,11 +16,10 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Media to school to journal (one account)
+# Media to school to journal
 
-**What it is.** The ecosystem map says one registration in ASRP.media opens the journal, the school, the bot and the
-marketplace [f:asrp-ecosystem-map.one-account-claim](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.one-account-claim). The same page says all parts reinforce each other
-[f:media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim). This page separates what the documents show from the claim.
+**What it is.** The ecosystem map says that ASRP's parts reinforce each other: the bot feeds the forecasting system, the journal links to project repositories, and the media turns research into mass content
+[f:media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim). This is ASRP's own picture of how the parts should connect. This page separates what the documents show from the claim.
 
 ## Evidence status
 - **file:** an article call-to-action sends readers to the Arcanum12th bot, and the school landing promotes the media
@@ -29,18 +28,18 @@ marketplace [f:asrp-ecosystem-map.one-account-claim](../../docs/facts/asrp-ecosy
 
 ## How it came to be
 Media and school grew separately: the school carries 2020-21 esoteric content [f:era-2020-school.first-gates-course-2020](../../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020),
-the media starts in 2023 as a lucid-dream outlet [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster). The cross-promotion is the
-only wiring that text shows.
+the media starts in 2023 as a lucid-dream outlet [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster). The cross-promotion is the only
+link between the media and the school documented here.
 
 ## Built on
 - ASRP.media [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles); the school landing [f:arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media).
 
 ## Leads to
-- The school-to-research flow, if the biodata claim were true [f:school-to-research-participants.biodata-claim-not-verified](../../docs/facts/school-to-research-participants.md#school-to-research-participants.biodata-claim-not-verified).
-- The journal as a long-form channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel) (linked once in one interview, no journal DOI cited [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links)).
+- The school-to-research flow: article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort [f:school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school).
+- The journal as a long-form channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel).
 
 ## Honest status
-Documented: the cross-promotion. Open: the one-account claim [f:asrp-ecosystem-map.one-account-claim](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.one-account-claim).
+Documented: the cross-promotion [f:arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media) [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles). Stated: that the parts reinforce each other [f:media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim).
 
 ## How to say it outside
-Say "the media and the school promote each other"; do not claim a single account until it is documented [f:asrp-ecosystem-map.one-account-claim](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.one-account-claim).
+Say "the school's landing page promotes ASRP.media, and ASRP.media articles lead readers to the dream-diary bot" [f:arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media) [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles); describe the wider picture as ASRP's own view of how the parts should connect [f:media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim).

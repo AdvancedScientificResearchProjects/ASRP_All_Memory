@@ -33,7 +33,7 @@ visibility: public
 ## Comparable independent work
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
-| Neuroimaging of art appreciation | 47 and 49 fMRI studies | distributed, content-dependent; no common "beauty" region | consistent across 2 meta-analyses | [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009); [10.3758/s13415-020-00827-z](https://doi.org/10.3758/s13415-020-00827-z) |
+| Neuroimaging of art appreciation | 14 studies (47 fMRI experiments) and 49 studies | distributed, content-dependent; no common "beauty" region | consistent across 2 meta-analyses | [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009); [10.3758/s13415-020-00827-z](https://doi.org/10.3758/s13415-020-00827-z) |
 | Autonomic signatures of emotion | 202 studies | categories not separable | contested (classical vs constructed-emotion view) | [10.1037/bul0000128](https://doi.org/10.1037/bul0000128) |
 | Gallery vs laboratory physiology | n=50 | gallery: larger cortisol and IL-6 drop | single study; replication not found in the sources opened | [10.1016/j.bbi.2026.106789](https://doi.org/10.1016/j.bbi.2026.106789) |
 | Sensing reactions to art as a platform | not found in the sources opened | none | not found in the sources opened | none |
@@ -45,7 +45,7 @@ visibility: public
 | Studies use controls (original vs reproduction) | ASRP has published no measurement on this | a preregistered stimulus set and control condition |
 
 ## In one sentence
-Published work reports that responses to art recruit distributed, content-dependent networks [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009) and that autonomic effects did not clearly separate emotion categories in a 202-study meta-analysis, a position that is contested [10.1037/bul0000128](https://doi.org/10.1037/bul0000128); ASRP names a "Sensing Reactions Platform" [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); comparable independent data were not found in the sources opened, and no measurement by ASRP is published.
+Published work reports that responses to art recruit distributed, content-dependent networks [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009) and that autonomic effects did not clearly separate emotion categories in a 202-study meta-analysis, a position that is contested [10.1037/bul0000128](https://doi.org/10.1037/bul0000128); ASRP uses the name "Sensing Platform of Reactions" for the ASRP.art method [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); comparable independent data were not found in the sources opened, and no measurement by ASRP is published.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.

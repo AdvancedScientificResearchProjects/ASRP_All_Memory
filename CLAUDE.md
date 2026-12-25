@@ -8,7 +8,7 @@
 1. **Сначала `START.md`** (≤2 экрана): как отвечать, карта, правила правды.
 2. Вопрос «о целом» → `pages/company.md` → `pages/directions/<...>.md`; или `python3 tools/recall.py "<вопрос>"`.
 3. Номера/даты/статусы → `brain/facts/<id>.yaml` (статус proven/stated/open/refuted + источник path:line).
-4. Нужен первоисточник → `sources/<x>` (в основном закрытые сабмодули, могут отсутствовать; `private/` — закрытый модуль, ADR-0009) (пустая папка: `git submodule update --init --checkout --depth 1 sources/<x>`,
+4. Нужен первоисточник → `sources/<x>` (в основном закрытые сабмодули, могут отсутствовать; `private/` — закрытый модуль, ADR-0009) (пустая папка: `git submodule update --init --checkout --depth 1 sources/<x>`; для `sources/research-hub/studies/<study>` после этого ещё `git -C sources/research-hub submodule update --init --checkout --depth 1 studies/<study>`,
    флаг `--checkout` обязателен) или `ext/<repo>` — это не папка в репо, а GitHub-репо организации (читать через `gh` или клон).
 5. Старая память v1 удалена из дерева; она только в истории git: закрытый модуль хранит ссылки; в публичных фактах такой источник показан как `closed ASRP materials`.
 

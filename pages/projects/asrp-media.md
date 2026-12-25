@@ -28,7 +28,7 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.m
 - **2024-10 to 2025-12: deep-tech.** forecasting idea [f:asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06); ASRPART interview
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18); hyperbolic fields [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12); UAP interview
   [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); BlockJam [f:asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10); Dubna [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09).
-- Dates are metadata; 24 of 29 share a time pattern, so the time of day means nothing; the owner confirmed the dates [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern).
+- The years above come from the publication dates in the archive metadata [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
 - **Live site, 2026-11-21:** the counter shows 31 articles by 12 writers, the newest item dated
   2025-12-09, and the title still promises "medical" brain research [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
@@ -36,7 +36,7 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.m
 The review of 28 archive items found no independent reporting on ASRP research [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology).
 A separate search on 2026-11-21 found no independent coverage of ASRP for 2024â€“2026 [f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
 
-**By year** [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21):
+**By year.** The table is the count of 2026-11-21: 29 archived press items plus four items found on the web. The press archive grew later. Its 61 entries (2026-12-19) date 7 items to 2021, 7 to 2022, 15 to 2023, 12 to 2024, 15 to 2025 (13 of them ASRP's own publications) and 4 to 2026 [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21):
 
 | Year | Outside outlets | ASRP.media | What dominates |
 |---|---|---|---|
@@ -44,8 +44,8 @@ A separate search on 2026-11-21 found no independent coverage of ASRP for 2024â€
 | 2022 | 7 | none | RAS-laboratory lucid-dream project, NFT funding, sleep advice |
 | 2023 | 12 | 20 | CTO's tproger series, expert comments, the lucid-dream interview wave |
 | 2024 | 5 | 3 | dream economy, HR neurointerfaces, athletes, ASRP.art, stress method |
-| 2025 | 1 | 6 | GFS at the Berlin hackathon; hyperbolic field, UAP, Dubna on ASRP.media |
-| 2026 | 0 | 0 | the year of the studies and the journal, with no media item |
+| 2025 | 1 | 6 | GFS at the Berlin hackathon; hyperbolic field, UAP, Dubna on ASRP.media. Not in this count: two more ASRP.media interviews, of 5 March [f:asrp-media.sepehri-interview-2025-03-05](../../docs/facts/asrp-media.md#asrp-media.sepehri-interview-2025-03-05) and 6 March 2025 [f:asrp-media.induction-interview-video-and-text-dates](../../docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates) |
+| 2026 | 0 | 0 | the year of the studies and the journal; no media item was found by 2026-11-21. The later archive has four entries dated 2026 [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21), one of them a Forbes.ru column that mentions ASRP [f:asrp-press.forbes-column-names-asrp-2026-02-26](../../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26) |
 
 **Outlets and formats.** Mostly Russian-language regional and tech-community outlets: AiF Samara and tproger.ru lead; about
 half the items are guest articles by ASRP people, eight are expert comments, four are interviews with the founder; no
@@ -55,8 +55,8 @@ tproger articles of December 2024 [f:press-2024-12-05-tproger-hr-neurointerfaces
 [f:press-2024-12-09-tproger-vr-lucid-athletes.what](../../docs/facts/press-2024-12-09-tproger-vr-lucid-athletes.md#press-2024-12-09-tproger-vr-lucid-athletes.what), the Habr hackathon report [f:press-2025-09-17-habr-gfs-hackathon.what](../../docs/facts/press-2025-09-17-habr-gfs-hackathon.md#press-2025-09-17-habr-gfs-hackathon.what)
 and two Astana Hub posts that could not be opened [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
 
-**Languages.** Outside items are all in Russian-language outlets; ASRP.media is EN and RU in the archive
-[f:asrp-media.repo-migrated-documents-29-en-ru-only-v2], 14 language versions listed on the live site (checked 2026-12-24) [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
+**Languages.** The outside items counted on 2026-11-21 are all in Russian-language outlets; ASRP.media is EN and RU in the archive
+[f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21).
 
 **Tone.** The founder's voice grows more assertive over time while the outside experts quoted stay cautious
 [f:asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21) [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
@@ -64,13 +64,13 @@ and two Astana Hub posts that could not be opened [f:astanahub-asrp-blog-posts.w
 **Repetition.** Much outside material retells ASRP's own: the pet-project article reappears on Astana Hub, tproger retells
 two ASRP.media interviews, the insomnia explainer runs twice [f:asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21).
 
-**Gaps.** None of the 2026 research (DAAT crystal, yeast, plasma, plants, Inspira-X, the UAP study, the journal) has outside
-coverage; much coverage (lamps, melatonin, crypto, lunar programme, Atlantis, extraterrestrials) has no ASRP research behind
-it [f:asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21).
+**Gaps.** A search on 2026-11-21 found no outside coverage of the 2026 research (DAAT crystal, yeast, plasma, plants, Inspira-X,
+the UAP study, the journal); much coverage (lamps, melatonin, crypto, lunar programme, Atlantis, extraterrestrials) has no ASRP
+research behind it [f:asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21).
 
 **Public claims.** The claims from these items are registered with their support status; none of the
 medical claims is supported. See the public claims register ([`views/claims.md`](../../views/claims.md))
-[f:public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026) [f:public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023).
+[f:public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026).
 
 ## Built on
 - Interviews with external researchers and Banchenko; the bot and dream research [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
@@ -79,17 +79,16 @@ medical claims is supported. See the public claims register ([`views/claims.md`]
 ## Leads to
 - School and bot (call-to-action) [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles); school landing returns the favour [f:arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media).
 - The forecasting idea, earliest media text [f:asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06) (hypothesis, weak link to GFS).
-- The journal: listed as a channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel), linked once in one interview, no journal DOI cited [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
+- The journal: listed as a channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel); one interview introduces the founder as the journal's creator [f:asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line).
 - The public claims register [[public-claims]]: what the media said, checked against ASRP's own evidence.
 
 ## Honest status
 - **Documented:** article call-to-action [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
 - **Documented:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
-- **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims); asrpart's stale patent status
+- **Stated:** what interviewees say. For example, the ASRPART interview of 18 December 2024 said that a large-scale study was being prepared
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18).
-- **Open:** exact publication times of day [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern); journal DOI citation from media [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
 
 ## How to say it outside
-"ASRP.media publishes interviews and articles on lucid dreaming, consciousness and deep-tech" [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
-Do not repeat landing counters or interview lineage claims
-[f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims).
+"ASRP.media has published interviews and articles on lucid dreaming, consciousness and deep-tech; the newest is dated 9 December 2025" [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster) [f:asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status).
+Do not repeat what interviewees say as fact. Do not repeat the school landing's "100+ articles": ASRP.media's own landing and about pages did not carry it on 9 July 2026
+[f:asrp-media.landing-shell-no-100-articles-claim](../../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim), and the site's counter showed 31 articles on 21 November 2026 [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).

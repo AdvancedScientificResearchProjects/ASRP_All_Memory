@@ -19,14 +19,13 @@ visibility: public
 # Media to journal
 
 **What it is.** Whether the media outlet leads readers into the self-published journal, or turns journal results into
-articles. The ecosystem map positions the journal as a media channel; the articles themselves do not link to it. The other direction is documented: papers cite media interviews.
+articles. The ecosystem map positions the journal as a media channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel). The other direction is documented: papers cite media interviews.
 
 ## Evidence status
 - **file (journal cites media):** the 2024 forecasting paper cites ten 2023 ASRP.media pieces as references 20-29, nine of them interviews, and the 2023 Banchenko-Market paper cites the Schredl interview [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media). The first media articles are dated 2023-03-10 [f:asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10).
 - **file:** the map lists ASRP.science among long-form text channels [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel).
 - **self-report:** one UAP interview introduces Banchenko as the journal's creator [f:asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line).
-- **claim only:** any traffic or reader flow from media to the journal. Of 31 English media texts checked on 21 December 2026, only one (the interview above) links the journal site; no 10.66082 DOI was found
-  [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links). The 2026-07-09 crawl found no editorial pages or archive on the journal site [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
+- **claim only:** any traffic or reader flow from media to the journal; none is documented. The crawl of 9 July 2026 found no editorial board listing or issue archive on the journal site [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
 
 ## How it came to be
 The media archive predates the journal: articles are dated from 2023 [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster), the first journal
@@ -36,11 +35,11 @@ DOI articles are from 2026 [f:asrp-science.three-doi-articles](../../docs/facts/
 - The 2023 media wave as a citable source base for the papers [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media); [[asrp-media-2023-lucid-wave]], [[pub-forecasting-banchenko-technology]], [[pub-banchenko-market]].
 
 ## Leads to
-- Media to paper, as citations (file). Media to the self-published journal ASRP.science: nothing documented. A future link would be an article citing a journal DOI. (hypothesis) the media's hyperbolic-field
-  interview preceded the journal's article on the same field by about a year [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12) [f:pub-chrono-regulatory.published-2026-07-19](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19).
+- Media to paper, as citations (file). Media to the self-published journal ASRP.science: one interview introduces the founder as the journal's creator [f:asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line); no reader flow is documented. (hypothesis) the media's hyperbolic-field
+  interview preceded the journal's article on the same field by about 16 months [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12) [f:pub-chrono-regulatory.published-2026-07-19](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19).
 
 ## Honest status
-Documented: papers cite media interviews [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media). Open: media articles cite no journal DOI; one interview links the ASRP.science site [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links). The earlier statement of "no media-to-journal link" holds only for that direction. The citing papers appeared in other journals, not in ASRP.science.
+Documented: papers cite media interviews [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media); the citing papers appeared in other journals, not in ASRP.science. Not documented: that the media leads readers to the journal.
 
 ## How to say it outside
 "ASRP.science is ASRP's own journal; ASRP.media covers related topics." Do not call the
