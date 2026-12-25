@@ -192,7 +192,8 @@
   weight: 0.35
   confidence: low
   why: Two media items (UAP interview 2025-08, Dubna article 2025-12) share the EG&G / Lazar thread and precede the 2026 UAP
-    study; the study repo does not cite them.
+    study; the study keeps the Dubna interview as material of one of its tracks; no citation of the Banchenko
+    interview was found.
   evidence:
   - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
   - sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
