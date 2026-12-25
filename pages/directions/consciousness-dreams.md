@@ -55,7 +55,7 @@ larger than the code behind it.
 
 ## How it came to be
 - 2023: the dream-synchronisation experiment [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) and the first
-  wave of media articles [f:era-2023-dream-publications.media-chronology](../../docs/facts/era-2023-dream-publications.md#era-2023-dream-publications.media-chronology). The Arcanum12th bot appears the same year
+  wave of media articles [f:era-2023-dream-publications.media-chronology](../../docs/facts/era-2023-dream-publications.md#era-2023-dream-publications.media-chronology). ASRP.media dates the release of the Arcanum12th bot to the same year,
   as a dream journal "based on the research" [f:arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media).
 - The dream-journal bot is developed from 2023 [f:arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media).
 - 2024-10-06: the earliest text in ASRP.media that says decisions can be predicted from dreams [f:gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06). It came three months after the forecasting paper [f:pub-forecasting-banchenko-technology.submit-accept-publish-2024](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024) and before the GFS patent filing of 2025-11-08.
@@ -117,7 +117,7 @@ Only the first row holds observations from a study. The other rows are services,
 - **Journal.** The dream-synchronisation paper (2024) and the GMS/GFS whitepaper (January 2025) were published outside ASRP.science [f:pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024) [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01); the in-house ASRP.science article on this line is the reincarnation essay, which admits that there is no unambiguous empirical proof [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5).
 - **Patent.** Patent applications are filed by the inventors as individuals, not by a company [f:asrp-science.003-patent-holder-wording](../../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording); an application is not a granted patent.
 - **Money.** No working forecast product and no revenue are documented.
-- Break points in order: effect not established (small sample, no control); algorithm reuse in GFS not documented; no forecast product; no payment.
+- Break points in order: effect not established (small sample, no control); algorithm reuse in GFS not documented; no working forecast product documented; no payment documented.
 
 ## Own work vs taken from outside
 | Layer | Owner |

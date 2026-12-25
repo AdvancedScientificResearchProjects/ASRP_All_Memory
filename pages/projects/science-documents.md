@@ -29,7 +29,7 @@ visibility: public
 ## Statements about the articles
 - Article 001 (Inspira-X) claims a significant effect without a described comparison arm or statistical method; 5 of its 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3).
 - Article 002 (reincarnation) admits the absence of unambiguous empirical proof [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5).
-- Article 003 (hyperbolic field) calls its own result preliminary; its only significant blind detector does not survive correction [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
+- Article 003 (hyperbolic field) calls its own result preliminary; the reported result of one blind AI-model run does not survive correction for multiple comparisons [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
 - Article 003 says in its section 10 that no ethics-committee approval and no documented donor consent are on record for the plasma line [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
 
 ## Known limits

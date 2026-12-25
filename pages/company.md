@@ -38,7 +38,7 @@ These are the memory's synthesis, confirmed by the owner on 2026-11-19, not a co
 2. **Hyperbolic field and three-dimensional time.** A non-ionising "H-field" whose effects small studies try to detect in plasma, yeast and plants [f:hyperbolic-field-theory.definition](../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.definition), on top of an external mathematical framework [f:three-dimensional-time.kletetschka-doi](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-doi).
 3. **Dreams as a signal of the future.** GFS is a concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product [f:gfs.definition](../docs/facts/gfs.md#gfs.definition). The Research Hub lists it as proposed, not deployed [f:gfs.current-status](../docs/facts/gfs.md#gfs.current-status). What exists for it: a 2024 forecasting paper [f:pub-forecasting-banchenko-technology.submit-accept-publish-2024](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024), a January 2025 whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01), a patent application filed in November 2025 [f:gfs.idea-first-text-2024-10-06](../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06) and, by ASRP's own report, a demo video of September 2025 [f:theta-hackathon-berlin.gfs-presented-2025-09-11](../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11). GMS is a concept for synchronising cognitive processes across people [f:gms.definition](../docs/facts/gms.md#gms.definition); no results are claimed for it [f:gms.current-status](../docs/facts/gms.md#gms.current-status).
 
-Core 3 is joined to cores 1 and 2 only by an untested hypothesis, "the brain as an antenna of the H-field".
+An untested hypothesis, "the brain as an antenna of the H-field", is proposed as the link between cores 1 and 2 [f:asrp.three-cores](../docs/facts/asrp.md#asrp.three-cores).
 
 ## Legal entities and their roles
 | Entity | Role | Status |
@@ -82,8 +82,8 @@ Patent applications are filed by the inventors as individuals, not by a company 
 
 **2026: studies, journal.** Plasma data collected from 2026-01-24 [f:hyperbolic-blood-plasma.data-collection-2026-01-24](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24); the self-published journal issues its first DOI articles [f:asrp-science.three-doi-articles](../docs/facts/asrp-science.md#asrp-science.three-doi-articles).
 
-## How it earns money, and why there is no revenue yet
-The company describes several income streams; its own map marks its figures as not independently verified [f:asrp-ecosystem-map.claims-vs-evidence-count](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.claims-vs-evidence-count). Patrons (about $165k [f:patrons.c4-165k](../docs/facts/patrons.md#patrons.c4-165k)) are founder-disclosed, not backed by payment records in the corpus [f:patrons.payments-not-documented](../docs/facts/patrons.md#patrons.payments-not-documented). DAAT sales are claims without amounts [f:direct-sales-daat.c6-realised](../docs/facts/direct-sales-daat.md#direct-sales-daat.c6-realised). No grant, accelerator or fund money is documented. <!-- vis:ok patrons.c4-165k -->
+## Reported funding and sales
+The company describes several income streams; its own map marks its figures as not independently verified [f:asrp-ecosystem-map.claims-vs-evidence-count](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.claims-vs-evidence-count). Patrons (about $165k [f:patrons.c4-165k](../docs/facts/patrons.md#patrons.c4-165k)) are founder-disclosed, not backed by payment records in the corpus [f:patrons.payments-not-documented](../docs/facts/patrons.md#patrons.payments-not-documented). The owner reports contracts or prepayments for DAAT crystals with shipment pending; this is not independently verified [f:direct-sales-daat.stated-10-units-prepaid](../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid). No grant, accelerator or fund money is documented. <!-- vis:ok patrons.c4-165k -->
 
 ## Funnel and gates
 The product "Frequency Ladder" on the ecosystem map: journal for credibility, media for the general audience, short video for scale, bot and school to convert attention into revenue. It is a stated design, and the map itself says its figures and statuses are not independently verified [f:asrp-media.frequency-ladder](../docs/facts/asrp-media.md#asrp-media.frequency-ladder).
@@ -111,11 +111,11 @@ The company's own map groups everything into six clusters [f:asrp-ecosystem-map.
 - Founders' own practice and observations (dreaming, tarot, artifacts) from the 2020 school layer [f:denis-banchenko.school-author-2020](../docs/facts/denis-banchenko.md#denis-banchenko.school-author-2020).
 - External mathematics for the field idea [f:three-dimensional-time.kletetschka-doi](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-doi).
 - ASRP LLC and the Kazakh LLP as legal vehicles; the founders as inventors and applicants [f:asrp-science.003-patent-holder-wording](../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording).
-- The `asrp-llc-florida` and `era-2017-founding` neurons are the legal and temporal roots.
+- Company records: [ASRP LLC in Florida](../docs/facts/asrp-llc-florida.md). The owner's statement that ASRP dates to 2017: [founding account](../docs/facts/era-2017-founding.md).
 
 ## Leads to
 - Arcanum12th school and platform grew from the 2020 courses (stated, not documented).
-- The grown-crystal idea: from the 2020 school texts to the 2026 DAAT crystal study [f:era-2020-school.thread-2020-to-2026](../docs/facts/era-2020-school.md#era-2020-school.thread-2020-to-2026).
+- A grown crystal is described in the 2020 school texts and again in the 2026 DAAT crystal study; this shows a shared idea, not that the later concept grew out of the earlier artefact [f:era-2020-school.thread-2020-to-2026](../docs/facts/era-2020-school.md#era-2020-school.thread-2020-to-2026).
 
 ## Honest status
 - Documented: the UK dissolution and trademark dates above; patent applications exist; no grant funding is documented.
@@ -124,4 +124,4 @@ The company's own map groups everything into six clusters [f:asrp-ecosystem-map.
 - Refuted: LLP-as-holder wording [f:asrp-science.003-patent-holder-wording](../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording). Not documented: peer review of the journal [f:asrp-science.self-published-journal](../docs/facts/asrp-science.md#asrp-science.self-published-journal); a working GFS API.
 
 ## How to say it outside
-"ASRP is an early-stage research organisation with an education platform and media. Research projects are small pilots with preliminary, self-published results. Patent applications are filed by the founders as individuals; none is granted. No grant funding is documented." Do not claim revenue, partnerships with DARPA or national labs, patents of the company, peer review, or clinical validation.
+"ASRP is an early-stage research organisation with an education platform and media. Research projects are small pilots with preliminary, self-published results. The Patents Hub lists patent applications filed by individuals; no grant is documented for any of them. No grant funding is documented." Do not claim revenue, partnerships with DARPA or national labs, patents of the company, peer review, or clinical validation.

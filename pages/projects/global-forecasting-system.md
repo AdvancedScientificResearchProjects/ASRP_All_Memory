@@ -54,7 +54,7 @@ GFS is ASRP's system concept for forecasting from dream and biosensor data; the 
 - The paper itself says coincidences "are most likely the result of extremely unlikely coincidences" noticed because failed predictions are forgotten [f:gfs.paper-2024-self-critique](../../docs/facts/gfs.md#gfs.paper-2024-self-critique).
 - The dream counts do not add up (136 of 158 classified) [f:gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown).
 - Two names are in use; the one-line description on asrp.tech differs from what the repositories document [f:portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows).
-- The earliest text of the idea is an ASRP media interview of October 2024: a statement of the idea, not a validated result [f:gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06).
+- The earliest ASRP.media text that voices the idea is an interview of October 2024, later than the forecasting paper of July 2024: a statement of the idea, not a validated result [f:gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06).
 - The ecosystem map marks the Kapusta mechanism and the student raw-data claim NOT VERIFIED [f:asrp-ecosystem-map.designed-data-flow](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.designed-data-flow).
 
 ## What it does not show

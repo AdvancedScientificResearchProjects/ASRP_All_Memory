@@ -33,7 +33,7 @@ visibility: public
 ## Comparable independent work
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
-| Neuroimaging of art appreciation | 14 studies (47 fMRI experiments) and 49 studies | distributed, content-dependent; no common "beauty" region | consistent across 2 meta-analyses | [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009); [10.3758/s13415-020-00827-z](https://doi.org/10.3758/s13415-020-00827-z) |
+| Neuroimaging of art appreciation | 14 studies (47 fMRI experiments) and 49 studies | distributed, content-dependent; no common "beauty" region | two meta-analyses of different questions: the first reports distributed networks for visual art, the second no common region for faces and visual art | [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009); [10.3758/s13415-020-00827-z](https://doi.org/10.3758/s13415-020-00827-z) |
 | Autonomic signatures of emotion | 202 studies | categories not separable | contested (classical vs constructed-emotion view) | [10.1037/bul0000128](https://doi.org/10.1037/bul0000128) |
 | Gallery vs laboratory physiology | n=50 | gallery: larger cortisol and IL-6 drop | single study; replication not found in the sources opened | [10.1016/j.bbi.2026.106789](https://doi.org/10.1016/j.bbi.2026.106789) |
 | Sensing reactions to art as a platform | not found in the sources opened | none | not found in the sources opened | none |

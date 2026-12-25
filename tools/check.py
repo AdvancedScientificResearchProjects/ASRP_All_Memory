@@ -185,7 +185,7 @@ def cites():
 # Pages that still cite a fact with `external: no`: the replacement touches patents, roles, money or an outside legal entity,
 # so the owner decides on the wording. The list only shrinks: an entry whose page no longer cites the fact is an error.
 EXTERNAL_NO_WAITS_FOR_OWNER = {
-    "pages/company.md": ("asrp-ecosystem-map.claims-vs-evidence-count", "asrp-ecosystem-map.uk-reinstatement-claim", "asrp-science.003-patent-holder-wording", "asrp.team-roles-stated", "asrp.whitepaper-seven-coauthors", "direct-sales-daat.c6-realised", "patrons.payments-not-documented",),
+    "pages/company.md": ("asrp-ecosystem-map.claims-vs-evidence-count", "asrp-ecosystem-map.uk-reinstatement-claim", "asrp-science.003-patent-holder-wording", "asrp.team-roles-stated", "asrp.whitepaper-seven-coauthors", "patrons.payments-not-documented",),
     "pages/directions/consciousness-dreams.md": ("asrp-science.003-patent-holder-wording",),
     "pages/flows/research-to-journal.md": ("asrp-science.003-patent-holder-wording",),
     "pages/people/denis-banchenko.md": ("asrp.team-roles-stated",),
