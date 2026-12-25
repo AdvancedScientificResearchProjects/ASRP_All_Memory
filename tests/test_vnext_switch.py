@@ -466,6 +466,18 @@ class WriteJournal(Base):
         self.assertIn("exclude each other", out.getvalue())
         self.assertFalse((self.root / ve.JOURNAL).exists())
 
+    def test_a_dry_run_of_the_rollback_writes_no_sidecars(self):
+        a = ["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", self._repo()]
+        out = self.root / "sidecars"
+        roll = ["--root", str(self.root), "--to-sidecars", str(self.root / ve.JOURNAL), "--out", str(out)]
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(sw.main(a), 0)
+            self.assertEqual(sw.main([*roll, "--write", "--dry-run"]), 2)  # refused before any branch runs
+            self.assertEqual(sw.main([*roll, "--dry-run"]), 0)
+            self.assertFalse(out.exists())
+            self.assertEqual(sw.main(roll), 0)
+        self.assertEqual([p.name for p in out.iterdir()], ["e.yaml"])
+
     def test_write_without_path_creates_the_journal_once(self):
         sha = self._repo()
         a = ["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", sha]
