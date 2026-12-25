@@ -24,7 +24,10 @@ class IsolatedQuotes(unittest.TestCase):
         self.assertEqual(index_text(x), "Original claim refuted. Correction — " + x["say_en"])
         self.assertEqual(index_text(x, True), "Исходное утверждение опровергнуто. Поправка — " + x["say_ru"])
         self.assertEqual(index_text(dict(x, claim="Unrelated")), index_text(x))
-        self.assertEqual(index_text(dict(x, status="stated", claim="Unrelated")), "Unrelated")
+        stated = dict(x, status="stated", claim="Unrelated")
+        self.assertEqual((index_text(stated), index_text(stated, True)), (x["say_en"], x["say_ru"]))  # each page in its own wording
+        self.assertEqual(index_text(dict(stated, say_en=None)), "Unrelated")
+        self.assertEqual(index_text(stated, keep_ids=True), "Unrelated")  # views/identifiers.md: the claim carries the identifier
 
     def test_index_uses_the_correction_even_for_unflagged_language(self):
         fact = dict(status="refuted", external="caveat", claim="The team won.", neuron="demo", as_of="2025",
@@ -34,7 +37,8 @@ class IsolatedQuotes(unittest.TestCase):
         for ru in (False, True):
             up = "../../" if ru else "../"
             link = f"[record]({up}docs/facts/demo.md#demo.prize)"
-            for timeline, template in ((True, "- **2025** · {} _(refuted)_ · Team " + link),
+            marker = "_(опровергнуто)_" if ru else "_(refuted)_"
+            for timeline, template in ((True, "- **2025** · {} " + marker + " · Team " + link),
                                        (False, "- {} " + link)):
                 quote = index_text(fact, ru)
                 valid = template.format(quote)
@@ -49,18 +53,13 @@ class IsolatedQuotes(unittest.TestCase):
 
     def test_dream_sync_claim_is_attributed_and_never_shown_as_confirmed(self):
         fid = "public-claims.dream-sync-confirmed-2023"
-        credit = "Public claim (tproger.ru guest article by ASRP's CTO, 2023-09-05; reposted on Astana Hub)"
         for ru in (False, True):
             page = ROOT / "views" / ("ru" if ru else "") / "timeline.md"
             line, = [line for line in page.read_text().splitlines() if f"#{fid})" in line]
-            self.assertEqual(line.count(credit), 0 if ru else 1)
             self.assertIn("_(открыто)_" if ru else "_(open)_", line)
-            verdict = "НЕ ПОДТВЕРЖДЕНО: " if ru else "Not confirmed. Public claim ("
-            self.assertIn(verdict, line)
-            quote = "The first non-directional hypothesis was confirmed"
-            self.assertEqual(line.count(quote), 0 if ru else 1)
-            if not ru:
-                self.assertLess(line.index(verdict), line.index(quote))
+            self.assertIn(" — НЕ ПОДТВЕРЖДЕНО: " if ru else " — NOT CONFIRMED: ", line)
+            self.assertIn("публичные заявления ASRP" if ru else "ASRP's public claims to outside audiences", line)
+            self.assertNotIn("The first non-directional hypothesis was confirmed", line)
 
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())
@@ -130,6 +129,9 @@ class IsolatedQuotes(unittest.TestCase):
                 self.assertEqual(cells[column].strip(), prefix + fact[key])
             self.assertEqual(list(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", row)), [])
             self.assertNotIn(fact["claim"], row)
+            self.assertIn("| опровергнуто |" if ru else "| refuted |", row)
+            bare = row.replace(prefix, "")  # the check reads the status word of either language
+            self.assertIn("missing verdict", next(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", bare)))
 
     def test_refuted_does_not_negate_the_correction(self):
         for ru, legacy in ((False, "Refuted: "), (True, "Опровергнуто: ")):

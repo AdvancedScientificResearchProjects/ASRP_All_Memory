@@ -17,6 +17,11 @@ HEADS = {"project": ("Projects", "Проекты"), "product": ("Products", "П�
          "study": ("Studies", "Исследования"), "channel": ("Channels", "Каналы")}
 
 
+def word(status, ru=False):
+    """The state of a neuron in an index: Russian pages show the Russian word, English pages the stored value."""
+    return WORDS[status][1] if ru and status in WORDS else status or ""
+
+
 def errors(ents, facts):
     """A state without a fact that carries it, or a fact that leaves the state open, is an error."""
     err = []

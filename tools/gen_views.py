@@ -95,12 +95,14 @@ def index_card(x, out, ru=False):
     return card(x, out, label)
 
 
-def index_text(x, ru=False):
+def index_text(x, ru=False, keep_ids=False):
+    """The wording for readers in the language of the page; the claim only where there is none, or for `keep_ids`:
+    views/identifiers.md has to carry the identifier, and the claim is where it stands."""
     claim = x.get("claim")
     if x.get("status") == "refuted" or quotations.unsafe(claim):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
-    return (x.get("say_ru") if ru else None) or claim
+    return claim if keep_ids else x.get("say_ru" if ru else "say_en") or claim
 
 
 @functools.lru_cache(maxsize=None)
@@ -137,7 +139,7 @@ def claim_row(x, entity, ru=False):
     if prefix or quotations.unsafe(claim):
         fallback = "См. источник записи." if ru else "See the linked record."
         claim = correction or prefix + fallback
-    return (f"| {esc(entity)} | {esc(claim)} | {x['status']} | {x['external']} | "
+    return (f"| {esc(entity)} | {esc(claim)} | {fact_support.label(x['status'], 'ru' if ru else 'en')} | {x['external']} | "
             f"{esc(correction)} | `{esc(x.get('source'))}` |{vis(x)}")
 
 
@@ -294,7 +296,7 @@ def render(*, check_export=False):
         for k in sorted(kinds):
             lines.append(f"\n## {k} ({len(kinds[k])})\n\n| id | {T('name', 'имя')} | {T('facts', 'фактов')} | {T('status', 'статус')} |\n|---|---|---|---|")
             for e in sorted(kinds[k], key=lambda e: nm(e, ru).lower()):
-                lines.append(f"| `{e['id']}` | {esc(link(e, ru))} | {len(by_e.get(e['id'], []))} | {e.get('status', '')} |")
+                lines.append(f"| `{e['id']}` | {esc(link(e, ru))} | {len(by_e.get(e['id'], []))} | {current_state.word(e.get('status'), ru)} |")
         write(out / "catalog.md", "\n".join(lines) + "\n")
         # timeline
         def is_event(x):
@@ -315,7 +317,7 @@ def render(*, check_export=False):
             txt = index_text(x, ru)
             if x.get("status") == "refuted":
                 # Put the verdict before a long title or URL so that short snippets retain it.
-                lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
+                lines.append(f"- **{x['as_of']}** · {esc(txt)} _({status_words(x, ru)})_ · {link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
             else:
                 lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({status_words(x, ru)})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
@@ -331,7 +333,7 @@ def render(*, check_export=False):
         for x in facts:
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
-                txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
+                txt = x.get("say_ru" if ru else "say_en") or x.get("claim")
                 body = f"{link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}"
                 lines.append(open_item(body, x["external"], ru))
         write(out / "open-questions.md", "\n".join(lines) + "\n")
@@ -384,7 +386,7 @@ def render(*, check_export=False):
             if x.get("status") == "refuted":
                 lines.append(f"- {esc(index_text(x))} {index_card(x, V)}")
             else:
-                lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
+                lines.append(f"- {index_card(x, V)} — {esc(index_text(x, keep_ids=True))}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
 

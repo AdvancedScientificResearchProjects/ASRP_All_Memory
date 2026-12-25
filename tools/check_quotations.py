@@ -1,6 +1,11 @@
 """Check each quote in isolation. Never print the rejected wording."""
 import json
 import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fact_support import LABEL  # noqa: E402
 
 OSF_ID = re.compile(r"\b(?:jgt3h|m9h6g)\b")
 OSF_ASSERTION = re.compile(r"regist|pre[- ]?reg|регистр|пререг|предрег|protocol|протокол")
@@ -60,14 +65,17 @@ def verdict(fact, ru=False):
     return ""
 
 
+STATUS_OF = {LABEL[lang][s]: s for lang in LABEL for s in ("refuted", "stated")}  # the word on the page -> the stored status
+
+
 def quotation_errors(path, text):
     for line_no, line in enumerate(text.splitlines(), 1):
         line = line.lstrip()
         if line.startswith("|"):
             # Ignore the empty leading segment, preserve empty cells for numbering.
             cells = [cell.strip() for cell in CELL_DIVIDER.split(line)]
-            if len(cells) >= 7 and cells[3] in ("refuted", "stated"):
-                prefix = verdict({"status": cells[3], "external": cells[4]}, "ru" in str(path).split("/"))
+            if len(cells) >= 7 and cells[3] in STATUS_OF:
+                prefix = verdict({"status": STATUS_OF[cells[3]], "external": cells[4]}, "ru" in str(path).split("/"))
                 if prefix and (not cells[2].startswith(prefix) or
                                (cells[5] and not cells[5].startswith(prefix))):
                     yield f"{path}:{line_no}: missing verdict in claim cell"
@@ -89,14 +97,15 @@ def index_correction(line, facts, ru=False, timeline=False):
     fact = facts.get(fid)
     if not fact or fact.get("neuron") != neuron:
         return False
+    marker = f"_({LABEL['ru' if ru else 'en']['refuted']})_"
     if fact["status"] != "refuted":
-        return " _(refuted)_ " not in line
+        return f" {marker} " not in line
     expected = say_text(fact, ru)
     if not expected:
         expected = verdict(fact, ru) + ("См. источник записи." if ru else "See the linked record.")
     quote = expected.replace("|", r"\|").replace("\n", " ").strip()
     if timeline:
-        return line.startswith(f"- **{fact['as_of']}** · {quote} _(refuted)_ · ")
+        return line.startswith(f"- **{fact['as_of']}** · {quote} {marker} · ")
     return line.startswith(f"- {quote} [")
 
 

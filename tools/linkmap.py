@@ -152,7 +152,7 @@ def short_name(n: dict, lang: str, maxw: float, size: float) -> str:
     s = (n.get("name_ru") if lang == "ru" and n.get("name_ru") else n.get("name")) or n["id"]
     for sep in (" (", " — ", " / ", ": "):
         i = s.find(sep, 3)
-        if i > 0 and not _open_quote(s, i) and len(s[:i].split()) >= 2:
+        if i > 0 and not _open_quote(s, i) and s[:i].count("(") <= s[:i].count(")") and len(s[:i].split()) >= 2:
             s = s[:i]
     i = s.find(" - ")
     if i > 0 and s[:i].isupper() and len(s[:i]) >= 3:  # "ASRP - Advanced …" -> "ASRP"

@@ -37,6 +37,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import archive_sources  # noqa: E402
 import check_quotations as quotations  # noqa: E402
+import current_state  # noqa: E402
 import release_diff  # noqa: E402
 import gen_views  # noqa: E402
 import grounds_state  # noqa: E402
@@ -219,13 +220,13 @@ def _close_quotes(s: str) -> str:
 
 
 def short_name(e: dict, ru: bool = False, maxlen: int | None = None) -> str:
-    """Display name: the neuron's name, shortened at a separator (never inside a quote, never to one generic word),
+    """Display name: the neuron's name, shortened at a separator (never inside a quote or a bracket, never to one generic word),
     underscores as spaces, ALL CAPS in sentence case, numeric ranges with an en dash, cut on a word boundary with "…"
     and quotes closed; names that collide get the kind (or a number) added; asrp.science gets its own-imprint note."""
     s = (e.get("name_ru") if ru and e.get("name_ru") else e.get("name")) or e["id"]
     for sep in (" (", " — ", " / ", ": "):
         i = s.find(sep, 3)
-        if i > 0 and not _open_quote(s, i) and len(s[:i].split()) >= 2:
+        if i > 0 and not _open_quote(s, i) and s[:i].count("(") <= s[:i].count(")") and len(s[:i].split()) >= 2:
             s = s[:i]
     s = s.replace("_", " ").strip()
     if s.isupper() and len(s.split()) >= 3:  # a shouted title, not an acronym such as "ASRP LLC"
@@ -582,13 +583,23 @@ def full_name(e: dict, ru: bool = False) -> str:
     return re.sub(r"\s*\([^)]*\)$", "", s).replace("_", " ")
 
 
-def role_of(p: dict, lang: str, plain: bool = False, frm: str = "README.md") -> str:
+def state_of(e: dict, lang: str) -> str:
+    return current_state.word(e.get("status"), True) if lang == "ru" else f"`{e.get('status')}`"
+
+
+def job_title(p: dict) -> str | None:
+    """Title for JSON-LD `jobTitle`, cut out of the sentence of the role fact ("X is the T of ASRP"); no fact, no title."""
+    m = re.fullmatch(r".+? is (?:the )?(.+?) of ASRP(?: and its (.+?))?\.?", str((p["fact"] or {}).get("say_en") or ""))
+    return " and ".join(x for x in m.groups() if x) if m else None
+
+
+def role_of(p: dict, lang: str, frm: str = "README.md") -> str:
     """Public role in plain words, never contact data or legal detail. A role fact gives the wording (say_en/say_ru)
     and its ref; without one, the role is marked as link-based. External people have no ASRP role."""
     en = lang == "en"
     if p["fact"]:
         say = str(p["fact"].get("say_en" if en else "say_ru") or p["fact"]["claim"]).rstrip(".")
-        return esc(say) if plain else f"{esc(say)} ({SW(lang, p['fact']['status'])}){fref(p['fact'], frm)}"
+        return f"{esc(say)} ({SW(lang, p['fact']['status'])}){fref(p['fact'], frm)}"
     if "external" in p["type"]:
         return ("external public figure; no role at ASRP" if en else "внешняя публичная фигура; роли в ASRP нет")
     co = [l for l in p["links"] if l["type"] == "role"]
@@ -952,7 +963,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
                   f"Сами направления: [Направления]({rel(frm, SECTIONS['directions'][1])})."), "",
                 key4, "", T("| Flow | Facts ", "| Поток | Фактов ") + hdr, "|---|--:|---|"]
         for e in flows:
-            out.append(f"| {page_link(frm, e, lang, True)}<br>`{e.get('status')}` | {e['nf']} | {row_counts(e['id'])} |")
+            out.append(f"| {page_link(frm, e, lang, True)}<br>{state_of(e, lang)} | {e['nf']} | {row_counts(e['id'])} |")
     elif key in ("projects", "ideas"):
         kinds = ["project", "product", "study", "channel"] if key == "projects" else ["idea", "concept", "method"]
         mem = sorted((e for e in E.values() if e["kind"] in kinds), key=lambda e: (kinds.index(e["kind"]), short_name(e).lower()))
@@ -963,9 +974,9 @@ def index_page(D: dict, key: str, lang: str) -> str:
             out += [f"## `{k}` ({len(sub)})", "", key4, "", T("| Neuron | Facts ", "| Нейрон | Фактов ") + hdr,
                     "|---|--:|---|"]
             for e in sub:
-                out.append(f"| {page_link(frm, e, lang)}<br>`{e.get('status')}` | {e['nf']} | {row_counts(e['id'])} |"
+                out.append(f"| {page_link(frm, e, lang)}<br>{state_of(e, lang)} | {e['nf']} | {row_counts(e['id'])} |"
                            if e["nf"] or not e.get("home") else
-                           f"| {page_link(frm, e, lang)}<br>`{e.get('status')}` | 0 | " + T("page only, facts pending", "только страница, фактов пока нет") + " |")
+                           f"| {page_link(frm, e, lang)}<br>{state_of(e, lang)} | 0 | " + T("page only, facts pending", "только страница, фактов пока нет") + " |")
             out.append("")
     elif key == "people":
         out += [T(f"{len(D['people'])} people appear in the public memory, by name and public role only (ADR-0009): "
@@ -1396,7 +1407,8 @@ def memory_jsonld(D: dict) -> dict:
             if "external" in p["type"]:
                 node["description"] = "External public figure; no role at ASRP."
             else:
-                node["jobTitle"] = role_of(p, "en", plain=True)
+                if title := job_title(p):
+                    node["jobTitle"] = title
             if p["orcid"]:
                 node["sameAs"] = f"https://orcid.org/{p['orcid']}"
         elif e["_doi"]:
