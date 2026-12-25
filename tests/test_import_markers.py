@@ -30,6 +30,18 @@ class PutBlock(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
 
+    def test_a_block_after_an_emptied_fact_list_stays_valid_yaml(self):
+        for mark in (IC.MARK, IC.CONTENT_MARK):
+            p = write(self.d / "e.yaml", "entity: e\nfacts: []\n" + mark)
+            IC.put_block(p, mark, FACTS)
+            self.assertEqual(yaml.safe_load(p.read_text()), {"entity": "e", "facts": FACTS})
+
+    def test_a_result_that_does_not_parse_is_never_written(self):
+        p = write(self.d / "e.yaml", text := "entity: e\nfacts: {}\n" + IC.MARK)
+        with self.assertRaises(yaml.YAMLError):
+            IC.put_block(p, IC.MARK, FACTS)
+        self.assertEqual(p.read_text(), text)
+
     def test_marked_file_is_idempotent_and_keeps_hand_records(self):
         text = (dump([{"from": "z", "type": "cites", "to": "y"}]) + IC.LINK_MARK + dump(LINKS)
                 + IC.BLOCK_END + dump(HAND))
