@@ -108,7 +108,7 @@ links:
     facts:
       banchenko-tarot-copyright.registration: caveat
     file_visibility: public
-  9fb1bf2d1f937d101474aaf0b32522366ac9acfe:brain/facts/copyright-txu002116250.yaml#L4-L17:
+  9fb1bf2d1f937d101474aaf0b32522366ac9acfe:brain/facts/copyright-txu002116250.yaml#L4-L20:
     facts:
       copyright-txu002116250.public-record: caveat
     file_visibility: public

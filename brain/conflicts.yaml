@@ -419,16 +419,16 @@ entries:
   evidence_needed: Найти датированную выписку для TXu002116250 и отразить повторное открытие карточки 20.12.2026 в обеих записях.
   sides:
   - label: A
-    register_text: '`brain/facts/copyright-txu002116250.yaml:16-17` «registry page itself was not opened»'
+    register_text: '`brain/facts/copyright-txu002116250.yaml:19-20` «registry page itself was not opened»'
     snapshot: Проверка памяти 2026-12-19
     facts:
     - copyright-txu002116250.public-record
     sources:
     - source_kind: legacy-source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/copyright-txu002116250.yaml#L4-L17
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/copyright-txu002116250.yaml#L4-L20
       source_pin: 9fb1bf2d1f937d101474aaf0b32522366ac9acfe
   - label: B
-    register_text: '`brain/facts/us-copyrights.yaml:22-23` та же запись «Re-opened … (searched 2026-12-20)»'
+    register_text: '`brain/facts/us-copyrights.yaml:21` та же запись «Re-opened … (searched 2026-12-20)»'
     snapshot: Повторное открытие каталога 2026-12-20 по записи памяти
     facts:
     - us-copyrights.four-registrations
@@ -730,8 +730,10 @@ entries:
   type: F-F
   importance: L
   status: open
-  resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 39 (reconstructed)
+  resolution: Число «50 lines» верно для прежней версии файла. Сейчас в английском файле 49 строк, и последняя сообщает, что
+    машинный перевод неполный. Публичный факт это уже учитывает.
+  resolution_basis: round-2 register, row 39; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md#L49
+    (reconstructed)
   deciding_role: Куратор переводов хаба документов
   sides:
   - label: A
@@ -858,13 +860,12 @@ entries:
   type: M-H (новее)
   importance: L
   status: resolved:A+B
-  resolution: Оба значения верны для своих коммитов. Для 1.1.2 требуется обновить указатели журнала и записать коммит рядом
-    с календарной датой.
+  resolution: 'Оба значения верны для своих коммитов: 1.1.1 — 6e1ce6f, 1.1.2 — c8c4bd8. Факт теперь называет версию 1.1.2,
+    указатели на журнал изменений в записях курсов обновлены.'
   resolution_basis: round-2 register, row 46; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L132-L155;
     https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L12
     (reconstructed)
   deciding_role: Куратор релизов каталога
-  evidence_needed: Записать оба коммита и обновить ссылки на журнал в 14 записях по соответствующей версии.
   sides:
   - label: A
     register_text: '`brain/facts/arcanum12th-education.yaml:132` «version 1.1.1»'
@@ -891,9 +892,11 @@ entries:
   type: ST-W
   importance: M
   status: open
+  resolution: 'Для лендинга публичный источник есть: главная страница школы ведёт на ASRP.media, её адрес добавлен в факт.
+    Для числа 14 на 09.07.2026 публичного снимка в памяти по-прежнему нет.'
+  resolution_basis: round-2 register, row 47 (reconstructed)
   deciding_role: Куратор публичной проверяемости школьных фактов
-  evidence_needed: 'Для обеих меток external: ok получить публичный снимок наблюдения или понизить доступность источника в
-    метаданных.'
+  evidence_needed: Для факта о 14 курсах получить публичный снимок каталога на 09.07.2026 или понизить метку external.
   sides:
   - label: A
     register_text: '`brain/facts/arcanum12th-education.yaml:4`, `:28` — `external: ok`'
@@ -1081,7 +1084,10 @@ entries:
   register_row: round-2 register, row 74
   type: EN-RU
   importance: M
-  status: open
+  status: resolved:A
+  resolution: 'Оговорка теперь есть в обеих готовых фразах: аккредитация заявлена, документа здесь нет. Само заявление этим
+    не подтверждено, см. U16.'
+  resolution_basis: round-2 register, row 74 (reconstructed)
   deciding_role: Редактор заявлений об аккредитации
   sides:
   - label: A
@@ -1371,7 +1377,10 @@ entries:
   register_row: round-2 register, row 84
   type: Инструкция
   importance: M
-  status: open
+  status: resolved:A
+  resolution: Указание «Never repeat» теперь есть в обоих языках у всех записей, где оно стоит в английской фразе. Решение
+    касается только совпадения языков.
+  resolution_basis: round-2 register, row 84 (reconstructed)
   deciding_role: Редактор шаблонов кратких ответов
   sides:
   - label: A
@@ -1394,6 +1403,11 @@ entries:
   type: P-F, F-F
   importance: H
   status: open
+  resolution: README репозитория журнала теперь говорит, что журнал издаёт сама ASRP и рецензирование не задокументировано.
+    По записи памяти asrp-science.self-published-journal, рецензируемым его называла прежняя редакция
+    этого README. Фраза стороны A «the journal states it is peer-reviewed» нынешнему README не соответствует.
+  resolution_basis: round-2 register, row 89; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/README.md#L9
+    (reconstructed)
   deciding_role: Редактор сведений о рецензировании журнала
   sides:
   - label: A
@@ -1417,10 +1431,14 @@ entries:
   register_row: round-2 register, row 91
   type: P-F, ST-W
   importance: M
-  status: open
+  status: resolved:A+B
+  resolution: 'Стороны говорят о разном. Самоиздание подтверждено: издателем DOI в Crossref указана Advanced Scientific Research
+    Projects LLC, и репозиторий журнала называет его самоиздаваемым. Статус stated стоит у факта целиком, включая слова о
+    рецензировании, и самоизданию не противоречит.'
+  resolution_basis: round-2 register, row 91; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/README.md#L9;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L13
+    (reconstructed)
   deciding_role: Редактор страницы журнала
-  evidence_needed: Указать самоиздание как атрибутированное утверждение и сверить издателя по регистрации DOI и выходным данным
-    выпуска.
   sides:
   - label: A
     register_text: '`pages/projects/asrp-science-journal.md:38` «**Proven:** self-published»'
@@ -1610,10 +1628,13 @@ entries:
   register_row: round-2 register, row 100
   type: F-F
   importance: L
-  status: open
+  status: resolved:A+B
+  resolution: 'Оба названия точны для своих источников: на страницах статей журнал назван ASRP Journal of Ontology & Complex
+    Systems, в Crossref — ASRP Science.'
+  resolution_basis: round-2 register, row 100; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L15-L18
+    (reconstructed)
   deciding_role: Библиограф журнала
-  evidence_needed: Сверить название издательской карточки и поля Crossref по конкретным DOI, затем нормализовать название
-    с атрибуцией.
+  evidence_needed: Выбрать официальное название журнала; второе приводить как вариант с указанием источника.
   sides:
   - label: A
     register_text: '`brain/facts/asrp-science.yaml:4` «ASRP Journal of Ontology & Complex Systems»'
@@ -1840,6 +1861,11 @@ entries:
   type: P-F
   importance: M
   status: open
+  resolution: 'По UAP карточка Research Hub изменилась: вместо «Planned, no results» теперь стоит «Descriptive results». Страницы
+    Inspira-X и Banchenko Dream Research по-прежнему пишут «Planned: no findings recorded yet».'
+  resolution_basis: round-2 register, row 115 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L284;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/inspira-x.md#L48;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L44
   deciding_role: Куратор статусов Research Hub
   sides:
   - label: A
@@ -1863,9 +1889,14 @@ entries:
   register_row: round-2 register, row 116
   type: F-VER
   importance: L
-  status: open
+  status: resolved:A
+  resolution: Решение касается числа отслеживаемых файлов по дереву git. На метке pre-showcase-2026-11 (0b2bdfd) в репозитории
+    один README, на 791127a — 24 файла, на закреплённом Research Hub коммите df2be4b — 41. Числа 115 нет ни на одном из этих
+    коммитов, правило его подсчёта не указано.
+  resolution_basis: round-2 register, row 116; https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/0b2bdfdd0a0738a5133618c49c7222d8de9406a5/README.md;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/README.md;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/README.md
   deciding_role: Куратор снимков проекта QTDSA
-  evidence_needed: Установить путь репозитория и коммит каждого счёта, затем пересчитать файлы по единому правилу включения.
   sides:
   - label: A
     register_text: '`brain/facts/qtdsa.yaml:20` «single README», `:204` «24 tracked files»'
@@ -1898,7 +1929,8 @@ entries:
   - label: A
     withheld: true
   - label: B
-    register_text: 'там же: все 20 находок помечены `circular: ''no''` (`sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1438`)'
+    register_text: 'Все 20 находок, которые опираются на обзор статьи о канале 17 (`study-channel17-article-review`), помечены
+      `circular: ''no''`; одна из них — `sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1438`.'
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -1915,7 +1947,8 @@ entries:
   - label: A
     withheld: true
   - label: B
-    register_text: '`sources/research-hub/knowledge/claims.yaml:190`: три «undermines»'
+    register_text: '`sources/research-hub/knowledge/claims.yaml:190`: у этого тезиса шесть связей «undermines», из них три
+      ведут на находки сельскохозяйственного исследования'
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -2016,8 +2049,10 @@ entries:
   type: SRC, P-F
   importance: H
   status: open
-  resolution: Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
-  resolution_basis: round-2 register, row 154 (reconstructed)
+  resolution: 'Решение раунда 2 опирается на непубличную сторону и здесь не приводится. Карта экосистемы с тех пор исправлена:
+    прежняя британская компания ликвидирована в 2019 году, восстановление не документировано. Слова стороны B о восстановлении
+    устарели.'
+  resolution_basis: round-2 register, row 154 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L17
   deciding_role: Куратор корпоративных источников
   sides:
   - label: A
@@ -2044,7 +2079,7 @@ entries:
     страницу.
   sides:
   - label: A
-    register_text: '`pages/company.md:35` «registry status not re-checked in this memory»'
+    register_text: '`pages/company.md:36` «registry status not re-checked in this memory»'
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     sources:
     - source_kind: legacy-source
@@ -2510,7 +2545,7 @@ entries:
   - label: A
     withheld: true
   - label: B
-    register_text: 'Версия распределяет записи по категориям: 1399 stated.'
+    register_text: 'Манифест корпуса даёт 2513 находок: 919 proven, 1399 stated, 195 open, 0 refuted.'
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
     sources:
     - source_kind: crosscheck
@@ -2519,7 +2554,7 @@ entries:
       source_pin: 8c9d2df19e2e84f397ba4410f35be7c88e0eb692
     - source_kind: crosscheck
       field: source
-      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L10
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L12-L15
       source_pin: 8c9d2df19e2e84f397ba4410f35be7c88e0eb692
     evidence_missing:
     - Сначала подтвердить, что счётчики относятся к одному снимку корпуса.
@@ -3845,7 +3880,8 @@ entries:
   - label: A
     withheld: true
   - label: B
-    register_text: Сторона привязывает утверждение к своей дате или редакции документа.
+    register_text: Строка 198 говорит, что учёные ещё не выяснили, зачем человеку сон и какие нейробиологические процессы за
+      него отвечают, и что изучение этого началось с ЭЭГ спящего человека, которую сделал Х. Бергер в 1928 году.
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
     sources:
     - source_kind: crosscheck
@@ -3910,6 +3946,10 @@ entries:
   type: EN-RU
   importance: M
   status: open
+  resolution: 'Слово «reproduced» в en подтверждает аннотация статьи (DOI 10.11588/ijodr.2021.2.78599): 114 из 152 добровольцев
+    сообщили, что смогли вызвать такое переживание в осознанном сне. Поле ru этого не говорит.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L130-L131;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L132-L133
   finding: documented_disagreement
   review_axis: en_ru
   review_verdict: partial
@@ -3917,8 +3957,8 @@ entries:
     en: stronger
     ru: lost
   deciding_role: Редактор двуязычных формулировок
-  evidence_needed: До сверки полной ссылки и описания результата убрать утверждение о воспроизведении из en. Видимая часть
-    строки 67 обрывается до изложения результата.
+  evidence_needed: Дополнить ru тем, что участники работы намеренно воспроизводили такие переживания. Интервью (строка 67)
+    приводит только название статьи, без её результата.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -4702,8 +4742,8 @@ entries:
   - label: A
     withheld: true
   - label: B
-    register_text: В закреплённом дереве 31 английский текст. Оба URL ASRP.science встречаются в одном исключённом интервью.
-      DOI с префиксом 10.66082 отсутствуют.
+    register_text: В закреплённом дереве 31 английский текст. Оба URL ASRP.science стоят в одном из них, в интервью с Денисом
+      Банченко. DOI с префиксом 10.66082 отсутствуют.
     snapshot: Медиахаб в снимке раунда 3, ee81dcdcb8396d389f593b320fb163722cd3647a.
     sources:
     - source_kind: git-tree
@@ -6134,13 +6174,15 @@ entries:
   second_key: F0451
   type: F-F
   importance: M
-  status: open
+  status: resolved:B
+  resolution: 'Решение касается подписи трёх кадров микроскопии. Манифест сам приводит исправление исследователя: «17+19+фрактал»
+    следует читать как только канал 17; в строках 34–35 оно учтено. Строка 26 сохраняет исходную подпись как историю.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L26-L29;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L34-L38
   finding: open_question
   review_axis: sources_disagree
   review_verdict: partial
   deciding_role: Куратор сверки источников
-  evidence_needed: Установить SHA каждой сводки и повторить подсчёт на одном корпусе с одинаковыми правилами включения. Ревью
-    оставило область или интерпретацию неопределённой.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -6176,9 +6218,11 @@ entries:
     - source_kind: question-origin
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L328
       source_pin: a68bb91fd70083051438c4302cca1ed0b17a4e1b
-      scope: Запись памяти, породившая вопрос. Первичное свидетельство для этой стороны отсутствует.
-    evidence_missing:
-    - Нет подтверждённого публичного якоря для всей формулировки A.
+      scope: Запись памяти, породившая вопрос.
+    - source_kind: crosscheck
+      field: source
+      source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L26
+      source_pin: 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08
   - label: B
     register_text: В строке 27 манифест передаёт исправление этой подписи. В строках 34–35 указано, что исправление учтено.
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
@@ -6187,8 +6231,6 @@ entries:
       field: source
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L34-L38
       source_pin: 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08
-    evidence_missing:
-    - Ревью оставило область или интерпретацию неопределённой.
 - id: R3-F0461
   second_key: F0461
   type: SRC
@@ -7821,10 +7863,11 @@ entries:
     ru: stronger
     strong: 'yes'
   deciding_role: Редактор кратких формулировок
-  evidence_needed: Источник 2 подтверждает заявление журнала. Само включение можно проверить по записям соответствующих перечней.
+  evidence_needed: Сайт журнала (qje.su) подтверждает только заявление самого журнала. Включение можно проверить по записям
+    соответствующих перечней.
   sides:
   - label: A
-    register_text: По полю claim и источнику 2 журнал указывает ВАК К3 и РИНЦ на своём сайте.
+    register_text: По полю claim, журнал сам указывает ВАК К3 и РИНЦ на своём сайте (qje.su).
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
     facts:
     - pub-banchenko-market.venue-status-2026-11-20
@@ -9783,8 +9826,8 @@ entries:
     status: 'yes'
     strong: 'yes'
   deciding_role: Редактор ссылок и атрибуции
-  evidence_needed: Для предоставленной записи использовать 1070 без даты. Различие значений не опровергает историческое число
-    без подтверждения, что снимки относятся к одному моменту. Нет подтверждённого публичного якоря для всей формулировки B.
+  evidence_needed: Нужен сохранённый ответ Crossref от 20 ноября 2026 года с числом цитирующих работ. Счётчик растёт, поэтому
+    более позднее значение число на эту дату не опровергает.
   sides:
   - label: A
     register_text: Поле claim указывает 1065 цитирующих работ на 20 ноября 2026 года.
