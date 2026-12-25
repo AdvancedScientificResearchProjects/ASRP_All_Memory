@@ -3,6 +3,7 @@ import contextlib
 import datetime
 import io
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -57,7 +58,7 @@ class Base(unittest.TestCase):
         self.tmp.cleanup()
 
     def conv(self):
-        return sw.convert(self.root, SHA, REC, TODAY)
+        return sw.convert(self.root, SHA, REC)
 
 
 class Mapping(Base):
@@ -466,7 +467,7 @@ class WriteJournal(Base):
 
 
 class ImportSidecar(Base):
-    def _repo(self, flag="vnext", late_rows=None, journal=True):
+    def _repo(self, flag="vnext", late_rows=None):
         put(self.root, "e", [stmt(also=(SB,))], [row()])
         (self.root / "brain/vnext/e.yaml").write_text(yaml.safe_dump({"metadata": {"entity": "e"}, "statements": [stmt(also=(SB,))]}))
         (self.root / "rules").mkdir()
@@ -474,13 +475,13 @@ class ImportSidecar(Base):
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "v")
         c = self.conv()
-        if journal:
-            (self.root / ve.JOURNAL).write_text("".join(json.dumps(e) + "\n" for e in c["events"]))
+        (self.root / ve.JOURNAL).write_text("".join(json.dumps(e) + "\n" for e in c["events"]))
         git(self.root, "rm", "-rq", "brain/vnext-support")
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "switch")
         late = self.root.parent / (self.root.name + "-late")
         late.mkdir(exist_ok=True)
+        self.addCleanup(shutil.rmtree, late, True)
         f = late / "e.yaml"
         f.write_text(sw.dump_sidecar("e", late_rows or [row(slot="also", pos=0, sid=SB, support="partial")]), encoding="utf-8")
         (self.root / "brain/vnext-support").mkdir()
@@ -492,14 +493,13 @@ class ImportSidecar(Base):
         git(self.root, "commit", "-q", "-m", "drop")
         return f, sha
 
-    def run_import(self, f, sha, rebuilt):
-        old = sw.__dict__.get("vc")
+    def run_import(self, f, sha, rebuilt, *more):
         import vnext_corpus as vc
         orig = vc.write
         vc.write = lambda root: rebuilt.append(root) or []
         try:
             with contextlib.redirect_stdout(io.StringIO()) as out:
-                rc = sw.main(["--root", str(self.root), "--import-sidecar", str(f), "--link-sha", sha, "--recorded", REC])
+                rc = sw.main(["--root", str(self.root), "--import-sidecar", str(f), "--link-sha", sha, "--recorded", REC, *more])
         finally:
             vc.write = orig
         return rc, out.getvalue()
@@ -621,10 +621,17 @@ class ImportSidecar(Base):
         self.assertIn("canonical: v2", out)
 
     def test_refused_invalid_sidecar(self):
-        f, sha = self._repo(late_rows=[row(support="bogus")])
+        f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB, support="bogus")])
         rc, out = self.run_import(f, sha, [])
         self.assertEqual(rc, 1, out)
-        self.assertIn("ERROR", out)
+        self.assertIn("support 'bogus' not in", out)
+
+    def test_dry_run_writes_nothing(self):
+        f, sha = self._repo()
+        before = (self.root / ve.JOURNAL).read_bytes()
+        rc, out = self.run_import(f, sha, rebuilt := [], "--dry-run")
+        self.assertEqual((rc, rebuilt, (self.root / ve.JOURNAL).read_bytes()), (0, [], before), out)
+        self.assertIn("1 events would be appended", out)
 
 
 if __name__ == "__main__":
