@@ -2406,16 +2406,6 @@
   - closed ASRP materials
   found_by: agent:courses-mining
   found_at: '2026-11-21'
-- from: artifacts
-  to: hyperbolic-daat-crystal
-  kind: lineage
-  weight: 0.3
-  confidence: low
-  why: Artifacts lectures (2020) carry the DAAT ver. 2 origin story; the 2026 course treats crystals only as study objects.
-  evidence:
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:76
-  found_by: agent:courses-mining
-  found_at: '2026-11-21'
 - from: sixth-channel-tarot-spread-article-2020
   to: channel-19-21-taxonomy
   kind: shared-term
