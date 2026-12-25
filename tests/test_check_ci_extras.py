@@ -80,7 +80,7 @@ class CiExtrasTest(unittest.TestCase):
     def test_nested_modules_belong_to_the_full_suite(self):
         src = (check.ROOT / "tools/check.py").read_text(encoding="utf-8")
         patterns = re.findall(r'nested_tests\("([^"]+)"\)', src)
-        self.assertEqual(len(patterns), 4)
+        self.assertEqual(len(patterns), 5)
         for pat in patterns:
             self.assertTrue(list((check.ROOT / "tests").glob(pat)), pat)
 
