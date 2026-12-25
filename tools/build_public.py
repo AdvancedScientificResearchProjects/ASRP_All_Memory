@@ -782,8 +782,8 @@ def readme(D: dict, lang: str) -> str:
                   "memory facts (B). A knowledge corner is a repository that keeps its own knowledge under one standard: a study repository, the research hub or a content hub (rules/knowledge-standard.md). They are different scales; never add them up.",
                   "Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). "
                   "Это разные шкалы; их нельзя складывать. Уголок знаний — репозиторий, который ведёт своё знание по общему стандарту: репозиторий исследования, исследовательский хаб или контентный хаб (rules/knowledge-standard.md)."), "",
-                picture(frm, "evidence-chart", lang, T(f"Evidence level of {ncorners(D)} knowledge corners (none at E3–E4) and status of {n['facts']} facts: {counts(D["n"], 'en')}",
-                                                       f"Уровень опоры {ncorners(D)} уголков знаний (E3–E4 нет) и статус {n['facts']} фактов: {counts(D["n"], 'ru')}"), D), ""]
+                picture(frm, "evidence-chart", lang, T(f"Evidence level of {ncorners(D)} knowledge corners (none at E3–E4) and status of {n['facts']} facts: {counts(D['n'], 'en')}",
+                                                       f"Уровень опоры {ncorners(D)} уголков знаний (E3–E4 нет) и статус {n['facts']} фактов: {counts(D['n'], 'ru')}"), D), ""]
     # Standard
     out += [T("## The memory standard", "## Стандарт памяти"), "",
             f"<details><summary>{T('Rules and the decisions (ADRs)', 'Правила и решения (ADR)')}</summary>", "", T(
@@ -942,8 +942,8 @@ def index_page(D: dict, key: str, lang: str) -> str:
             nfa = sum(next((c for t, c in D["by_dir"] if t == i), Counter()).values())
             out.append(f"| {page_link(frm, E[i], lang, True)} | {tagged} | {nfa} |")
         out += ["", T("## Facts by direction tag", "## Факты по меткам направлений"), "",
-                picture(frm, "evidence-strip", lang, T(f"Status of {D['n']['facts']} facts by direction: {counts(D["n"], 'en')}; {D['as_of']}",
-                                                       f"Статус {D['n']['facts']} фактов по направлениям: {counts(D["n"], 'ru')}; {D['as_of']}"), D), "",
+                picture(frm, "evidence-strip", lang, T(f"Status of {D['n']['facts']} facts by direction: {counts(D['n'], 'en')}; {D['as_of']}",
+                                                       f"Статус {D['n']['facts']} фактов по направлениям: {counts(D['n'], 'ru')}; {D['as_of']}"), D), "",
                 key4, "", T("| Tag | Neurons ", "| Метка | Нейронов ") + hdr, "|---|--:|---|"]
         for t, c in D["by_dir"]:
             ne = sum(1 for x in E.values() if x.get("direction") == t)
