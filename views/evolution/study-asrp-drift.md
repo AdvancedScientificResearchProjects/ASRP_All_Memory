@@ -15,4 +15,4 @@ Project card · [`asrp-drift`](../../pages/projects/asrp-drift.md)
 
 No eligible event with a full date in the checked sources.
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

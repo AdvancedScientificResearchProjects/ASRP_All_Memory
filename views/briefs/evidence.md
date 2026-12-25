@@ -15,7 +15,7 @@ Published research with a DOI on each topic, next to what ASRP states: [Research
 
 Counts as of 2026-12-24.
 
-Selected public facts only. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
+Selected public facts on the topics in the table only; other ASRP studies are not counted here. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
 
 | Topic | Facts | Series | External repeats | Press echoes |
 |---|---:|---:|---:|---:|

@@ -11,9 +11,9 @@
 
 One of three yeast cycles contradicts the result.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-25
 
-E1 · supports · ok · normal
+Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports · outside use: allowed as worded · record: in use
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

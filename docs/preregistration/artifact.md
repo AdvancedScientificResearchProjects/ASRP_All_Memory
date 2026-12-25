@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-artifact.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-0.8912 lies inside 0.4441–0.9870. The classifier also failed on a look-alike.
+The image of the object scored 0.8912, inside the 0.4441–0.9870 range of five sea-urchin fossils and above the negative controls. An image cannot establish composition or origin.
 
 ## Design, variables and controls
 
@@ -28,7 +28,7 @@ One reported score against 5 reference scores. A gap ≤0 rejects strict upper s
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -38,11 +38,11 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (no support for the target from these sources) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers) · `brain/facts/uap-reverse-engineering.yaml:325` · caveat
 - [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09) · `brain/facts/uap-reverse-engineering.yaml:176` · ok

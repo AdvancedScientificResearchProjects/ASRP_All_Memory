@@ -15,6 +15,6 @@ Project card · [`inspira-x`](../../pages/projects/inspira-x.md)
 
 | Date | Documentary event | Source |
 |---|---|---|
-| 2025-09-13 | Date in the article header | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
+| 2025-09-13 | Date in the header of the ASRP.science article on Inspira-X; the journal record was created in April 2026 | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

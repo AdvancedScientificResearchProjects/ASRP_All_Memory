@@ -11,9 +11,11 @@
 
 Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper's abstract describes the frequency as stable.
 
-Fact as of (`as_of`) 2026-11-20 · Source checked 2026-12-24 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-11-20 · Source checked 2026-12-24 · Journal cutoff 2026-12-25
 
-E1 · supports · caveat · normal
+Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports · outside use: only with the caveat of the [fact record](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) · record: in use
+
+The source mark above comes from the review of 2026-11-21. The statement was checked again on 2026-12-24; that check is not in the journal yet.
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

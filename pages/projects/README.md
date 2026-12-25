@@ -18,6 +18,10 @@ generated: tools/build_public.py
 
 54 neurons of kind `project`, `product`, `study`, `channel`. Counts are public facts by status.
 
+Under each name: the neuron's own state as recorded in the memory (for example `active`, `planned`; `unknown` means that no state is recorded).
+
+This folder also holds 8 pages of kind `work`, not counted here: [Arcanum12th school documents](arcanum12th-documents.md), [ASRP.media documents](media-documents.md), [ASRP.science documents (ASRP's own imprint)](science-documents.md), [Banchenko-Market — Funding for Fundamental Science via Blockchain](pub-banchenko-market.md), [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](pub-chrono-regulatory.md), [Grivtsova stress diagnostics & management](pub-grivtsova-stress.md), [Press corpus about ASRP](asrp-press.md), [Reincarnation as an Object of Interdisciplinary Research](pub-reincarnation.md).
+
 ## `project` (27)
 
 Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
@@ -89,7 +93,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | TikTok @arcanum12th<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.art<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.media<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @asrp.science (ASRP's own imprint)<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.science<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.tech<br>`active` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Udemy instructor profile denis-banchenko<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | VK (planned)<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |

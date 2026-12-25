@@ -14,7 +14,7 @@ visibility: public
 
 > Neuron `hyperbolic-saccharomyces` · kind `project` · 49 public facts (22 documented, 22 stated, 4 open, 1 refuted), as of 2026-12-24, in [`brain/facts/hyperbolic-saccharomyces.yaml`](../../brain/facts/hyperbolic-saccharomyces.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
-> Also: [definition](../definitions.md#yeast-study-saccharomyces-cerevisiae--hyperbolic-saccharomyces) · [chronology](../chronology.md) (3 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md)
+> Also: [definition](../definitions.md#yeast-study-saccharomyces-cerevisiae--hyperbolic-saccharomyces) · [chronology](../chronology.md) (3 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
 
 > Study history · [English](../../views/evolution/study-hyperbolic-saccharomyces.md) · [Русский](../../views/ru/evolution/study-hyperbolic-saccharomyces.md)
 

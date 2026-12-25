@@ -16,8 +16,6 @@ visibility: public
 
 > Also: [definition](../definitions.md#school-media-and-journal-direction--school-media-journal) · [research context](#research-context)
 
-> Fact dates (`as_of`). The `updated` field dates the page. [Open question (do not cite externally)](../../docs/facts/school-media-journal.md#school-media-journal.flows-evidence) 2026-11-20
-
 <!-- /build_public:nav -->
 
 # School, media and journal

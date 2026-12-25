@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-qtdsa.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-The reviewed snapshot describes a concept. Its targets are not measurements. No measurement series is available for recalculation.
+QTDSA (Quantum-Grade Time Deviation Sensor Array) is specified as a detector of oscillator instability, not a clock. The public repository holds documentation and helper scripts: no hardware, firmware, instrument software or data. No measurement series is available for recalculation.
 
 ### Aggregate cross-check
 
@@ -34,7 +34,7 @@ One independent benchmark summary per block. Mean recall for stable and unstable
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -50,11 +50,11 @@ With 318 blocks, ≤182 wins contradict the threshold, ≥231 support exceeding 
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (no support for the target from these sources) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits) · `brain/facts/qtdsa.yaml:190` · caveat
 - [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11) · `brain/facts/qtdsa.yaml:204` · caveat

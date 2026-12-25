@@ -19,4 +19,4 @@ Project card · [`qtdsa`](../../pages/projects/qtdsa.md)
 
 Related claim history · [`qtdsa.c24-readme-only`](qtdsa.c24-readme-only.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

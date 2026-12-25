@@ -6,7 +6,7 @@
 
 [Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-composition.md)
 
-**OSF Preregistration · Черновик · Вторичный анализ существующих данных**
+**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**
 
 ## Сведения об исследовании и гипотеза
 
@@ -16,11 +16,11 @@
 
 ## Известные данные и возражения
 
-Опубликованные медианы 290 и 310 дают −6,45%. В разведочном пересчёте с общими весами классов знак меняется.
+Опубликованные медианы CH19 (290) и контроля CH0 (310) дают −6,45%. В разведочном пересчёте с общими весами классов знак меняется.
 
 ### Сверка агрегатов
 
-Отношение печатных медиан воспроизводит −6% при округлении до целого процента. При общих для групп долях классов из объединённой сводки получено 300 против 250 (+20%). В опубликованной таблице есть только исходные медианы. Приложение проверяет оба отношения без восстановления взвешенных медиан. Четыре округлённые корреляции совпали с отчётом, но оценки получены на общих данных. Локальная проверка арифметики использует готовые значения из отдельного расчёта. [Сводка](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Код пересчёта](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py).
+Отношение печатных медиан воспроизводит −6% при округлении до целого процента. При общих для групп долях классов из объединённой сводки получено 300 для CH19 против 250 для контроля CH0 (+20%). В опубликованной таблице есть только исходные медианы. Приложение проверяет оба отношения без восстановления взвешенных медиан. Четыре округлённые корреляции совпали с отчётом, но оценки получены на общих данных. Локальная проверка арифметики использует готовые значения из отдельного расчёта. [Сводка](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Код пересчёта](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py).
 
 `ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study · reports/2026-06-09_density-analysis/report_en.md:123–126,138–141 @ ed9d059569a8ead0122d44e25c430f5781bfa598`
 
@@ -44,10 +44,10 @@
 
 ## Профиль доказательств и отчётность
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F · предложенный критерий LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F (разведочный анализ) · предложенный критерий LEVEL_F (разведочный анализ)
 
 Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
 - [f:hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck) · `brain/facts/hyperbolic-saccharomyces.yaml:402` · caveat

@@ -28,7 +28,7 @@
 
 <details><summary>Figure description</summary>
 
-420 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 150, Works 40, People (roles) 2, Applications & IP 1, Context 2; Works → Company 2, Directions & ideas 15, Projects 38, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. 220 suggested links (weak) are drawn on the link map, not here.
+420 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 150, Works 40, People (roles) 2, Applications & IP 1, Context 2; Works → Company 2, Directions & ideas 15, Projects 38, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. Suggested links (weak, 220) are not drawn here; the link map draws those whose two ends are on it.
 
 </details>
 

@@ -9,11 +9,11 @@
 
 [Evidence history](../evolution.md) · [Research agenda](../../pages/research-agenda.md) · [Draft](../../docs/preregistration/synchrony.md)
 
-Recorded through 2026-12-22 · Draft history only
+Recorded through 2026-12-24 · Draft history only
 
 Current draft · E0 · The hypothesis has been stated. No test result is recorded here.
 
-The dates below track edits to the draft. No registration or test outcome follows from an edit.
+The dates below track edits to the draft. No registration or test outcome follows from an edit. On 2026-12-24 the prediction and the rules for every outcome were fixed as `synchrony.1` in the [hypothesis registry](../hypotheses.md), after the cited summaries had been seen; no outcome is recorded.
 
 | Commit date | Draft | Source |
 |---|---|---|

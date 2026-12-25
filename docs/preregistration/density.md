@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-density.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-205 vs 112 in cycles 2–3 gives +83.04%. Cycle 1 has a different ranking and lacks the comparable count. The file postdates data.
+Mean cells per field, 205 for CH17 vs 112 for the control in cycles 2–3, give +83.04%. Cycle 1 has a different ranking and lacks the comparable count. The preregistration file postdates the data.
 
 ### Aggregate cross-check
 
@@ -28,13 +28,13 @@ The agreement of two count columns in 398/398 matched entries does not double th
 
 Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.
 
-Primary = 100 × (reported group mean / control mean − 1). Values outside [82.5%, 83.5%) fail the printed-number check. Using rounded cycle means 226/95 and 191/128 gives +87.00% for the ratio of sums and +93.56% for the mean of relative changes. Request original weights and precision. Do not impute cycle 1 or combine different metrics.
+Primary = 100 × (reported group mean / control mean − 1). Values outside [82.5%, 83.5%) fail the printed-number check. Using rounded cycle means 226/95 and 191/128 gives +87.00% for the ratio of sums and +93.56% for the mean of relative changes. The cited record also gives the recomputed CH17 and control means to one decimal: 225.6 and 94.7 in cycle 2, 191.1 and 127.9 in cycle 3. The number of fields per cycle, needed as the weight, is not in that record. Do not impute cycle 1 or combine different metrics.
 
 ## Sampling plan and blinding
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -44,11 +44,11 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D (preclinical descriptive result) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:pub-chrono-regulatory.yeast-numbers-and-negative](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.yeast-numbers-and-negative) · `brain/facts/pub-chrono-regulatory.yaml:162` · caveat
 - [f:hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle) · `brain/facts/hyperbolic-saccharomyces.yaml:376` · caveat

@@ -15,8 +15,8 @@ Project card · [`uap-reverse-engineering`](../../pages/projects/uap-reverse-eng
 
 | Date | Documentary event | Source |
 |---|---|---|
-| 2026-05-22 | Dated release of an external archive | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
+| 2026-05-22 | Outside event: Release 02 of the PURSUE archive (64 records), used by the study as material | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
 
 Related claim history · [`uap-reverse-engineering.s-uap-1`](uap-reverse-engineering.s-uap-1.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

@@ -9,6 +9,8 @@
 
 [Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)
 
+A neuron is one record of this memory for one thing: a project, a person, a paper, a channel. "Facts" is the number of public facts stored under it; 0 means that only the name and the links are recorded. "Status" is the state of the thing, not the strength of evidence: active, planned, dormant (nothing published for more than a year), closed, not established (no state is documented). For papers and other works "active" means only that the record is in use. For projects, products, studies and channels the basis and the date of the state are in [Current state](current-state.md).
+
 ## channel (24)
 
 | id | name | facts | status |

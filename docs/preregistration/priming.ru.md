@@ -6,7 +6,7 @@
 
 [Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-priming.md)
 
-**OSF Preregistration · Черновик · Вторичный анализ существующих данных**
+**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**
 
 ## Сведения об исследовании и гипотеза
 
@@ -16,7 +16,7 @@
 
 ## Известные данные и возражения
 
-Статья сообщает 53% против 0% на одном материале.
+По статье, одна модель ИИ выбрала канал 19 в 53% ответов при скрытых метках и в 0% при открытых, на одних и тех же снимках. Отчёт исследования называет этот случай самым крайним.
 
 ## Дизайн, переменные и контроль
 
@@ -36,11 +36,11 @@
 
 ## Профиль доказательств и отчётность
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D · предложенный критерий LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D (доклиническое описание) · предложенный критерий LEVEL_F (разведочный анализ)
 
 Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
 - [f:pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding) · `brain/facts/pub-chrono-regulatory.yaml:143` · caveat
 - [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) · `brain/facts/hyperbolic-blood-plasma.yaml:60` · ok

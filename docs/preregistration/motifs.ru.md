@@ -6,7 +6,7 @@
 
 [Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-motifs.md)
 
-**OSF Preregistration · Черновик · Вторичный анализ существующих данных**
+**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**
 
 ## Сведения об исследовании и гипотеза
 
@@ -16,7 +16,7 @@
 
 ## Известные данные и возражения
 
-Двери 5→10 и машины 8→4 дают отношение 4. Нет группы только с дневником.
+Двери встречались в 5 снах до совместного просмотра сериала и в 10 после него, машины — в 8 и 4. Это даёт отношение 4. Группы, которая только вела дневник, не было.
 
 ## Дизайн, переменные и контроль
 
@@ -38,11 +38,11 @@
 
 ## Профиль доказательств и отчётность
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C · предложенный критерий LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательный агрегат или самоотчёт) · предложенный критерий LEVEL_F (разведочный анализ)
 
 Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
 - [f:pub-dream-synchronisation.tag-meme-table](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) · `brain/facts/pub-dream-synchronisation.yaml:48` · caveat
 - [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation) · `brain/facts/pub-dream-synchronisation.yaml:84` · caveat

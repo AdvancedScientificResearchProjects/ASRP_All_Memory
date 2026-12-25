@@ -18,6 +18,8 @@ generated: tools/build_public.py
 
 6 flows: how knowledge, people or content move from one direction to another. The directions themselves: [Directions](../directions/README.md).
 
+Under each name: the neuron's own state as recorded in the memory (for example `active`, `planned`; `unknown` means that no state is recorded).
+
 Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Flow | Facts | By status |

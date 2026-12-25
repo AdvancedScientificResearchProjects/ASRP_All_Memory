@@ -13,8 +13,8 @@ Event history · unknown · No evidence level can be assigned from this timeline
 
 [Public registry entry](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
 
-There is no separate project card in this memory.
+The Research Hub lists it as a planned study. Its repository is not published and no results are claimed. This memory has no separate card for it.
 
 No eligible event with a full date in the checked sources.
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

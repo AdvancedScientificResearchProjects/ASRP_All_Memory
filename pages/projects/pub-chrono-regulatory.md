@@ -14,7 +14,7 @@ visibility: public
 
 > Neuron `pub-chrono-regulatory` · kind `work` · 16 public facts (13 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/pub-chrono-regulatory.yaml`](../../brain/facts/pub-chrono-regulatory.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
-> Also: [definition](../definitions.md#article-003-chrono-regulatory-effects-of-the-hyperbolic-field--pub-chrono-regulatory) · [chronology](../chronology.md) (1 dated event) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md)
+> Also: [definition](../definitions.md#article-003-chrono-regulatory-effects-of-the-hyperbolic-field--pub-chrono-regulatory) · [chronology](../chronology.md) (1 dated event) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
 
 <!-- /build_public:nav -->
 

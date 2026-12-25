@@ -18,6 +18,8 @@ generated: tools/build_public.py
 
 26 neurons of kind `idea`, `concept`, `method`. Counts are public facts by status.
 
+Under each name: the neuron's own state as recorded in the memory (for example `active`, `planned`; `unknown` means that no state is recorded).
+
 ## `idea` (14)
 
 Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.

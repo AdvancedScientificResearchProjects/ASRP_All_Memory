@@ -8,7 +8,7 @@
 
 Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.
 
-Each file is a standalone draft for secondary analysis. Prior knowledge is disclosed. No registration, independent review or raw-data replication is claimed. Submit the chosen language once with the versioned annexes. Record amendments separately before evaluating any additional archive.
+Each file is a standalone draft of a secondary-analysis plan for the Open Science Framework (OSF), a public service where study plans are registered. Prior knowledge is disclosed. No registration, independent review or raw-data replication is claimed. Submit the chosen language once with the versioned annexes. Record amendments separately before evaluating any additional archive.
 
 **EVIDENCE_PROFILE · RESEARCH_INTERPRETATION.** LEVEL_D = preclinical descriptive result, LEVEL_C = observational aggregate or self-report, LEVEL_F = exploratory analysis, LEVEL_U = no support for the target from these sources. All proposed thresholds are LEVEL_F. Confidence in a document transcription is distinct from confidence in an effect.
 

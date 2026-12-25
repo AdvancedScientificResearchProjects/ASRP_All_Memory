@@ -6,7 +6,7 @@
 
 [Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-percentages.md)
 
-**OSF Preregistration · Черновик · Вторичный анализ существующих данных**
+**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**
 
 ## Сведения об исследовании и гипотеза
 
@@ -16,7 +16,7 @@
 
 ## Известные данные и возражения
 
-В памяти отмечено 5/12 расхождений. Пример RR — 32,00% против 27,6%.
+По цитируемой записи, 5/12 процентов в статье не следуют из её собственных значений до и после. Для частоты дыхания (RR) в статье напечатано 32,00%, пересчёт даёт 27,6%.
 
 ## Дизайн, переменные и контроль
 
@@ -38,11 +38,11 @@
 
 ## Профиль доказательств и отчётность
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C · предложенный критерий LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательный агрегат или самоотчёт) · предложенный критерий LEVEL_F (разведочный анализ)
 
 Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
 - [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent) · `brain/facts/pub-inspira-x-validation.yaml:69` · caveat
 - [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) · `brain/facts/pub-inspira-x-validation.yaml:50` · ok

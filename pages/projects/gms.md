@@ -14,7 +14,7 @@ visibility: public
 
 > Neuron `gms` · kind `project` · 4 public facts (1 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
-> Also: [definition](../definitions.md#global-mental-system-gms--gms)
+> Also: [definition](../definitions.md#global-mental-system-gms--gms) · research context: [Global Mental System and Mental Object concepts](../context/global-mind-mental-object.md)
 
 > Study history · [English](../../views/evolution/study-gms.md) · [Русский](../../views/ru/evolution/study-gms.md)
 

@@ -6,7 +6,7 @@
 
 [Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-induction.md)
 
-**OSF Preregistration · Черновик · Вторичный анализ существующих данных**
+**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**
 
 ## Сведения об исследовании и гипотеза
 
@@ -16,7 +16,7 @@
 
 ## Известные данные и возражения
 
-Завершили 7/18 (38,89%). Для 19 самоотчётов завершивших нет валидного контроля.
+Завершили 7/18 (38,89%). Завершившие сообщили в сумме о 19 осознанных снах, из них 2 — вскоре после окончания 68-дневного курса. Валидного контроля нет: контрольной группой в статье названы выбывшие.
 
 ## Дизайн, переменные и контроль
 
@@ -46,11 +46,11 @@
 
 ## Профиль доказательств и отчётность
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C · предложенный критерий LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательный агрегат или самоотчёт) · предложенный критерий LEVEL_F (разведочный анализ)
 
 Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
 - [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout) · `brain/facts/pub-lucid-dreaming-induction.yaml:70` · caveat
 - [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts) · `brain/facts/pub-lucid-dreaming-induction.yaml:85` · caveat

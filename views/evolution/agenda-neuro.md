@@ -9,15 +9,16 @@
 
 [Evidence history](../evolution.md) · [Research agenda](../../pages/research-agenda.md) · [Draft](../../docs/preregistration/neuro.md)
 
-Recorded through 2026-12-22 · Draft history only
+Recorded through 2026-12-25 · Draft history only
 
 Current draft · E0 · The hypothesis has been stated. No test result is recorded here.
 
-The dates below track edits to the draft. No registration or test outcome follows from an edit.
+The dates below track edits to the draft. No registration or test outcome follows from an edit. On 2026-12-24 the prediction and the rules for every outcome were fixed as `neuro.1` in the [hypothesis registry](../hypotheses.md), after the cited summaries had been seen; no outcome is recorded.
 
 | Commit date | Draft | Source |
 |---|---|---|
 | 2026-12-21 | First draft in memory | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L392) |
+| 2026-12-25 | Revised draft: the prediction is unchanged | [`10544c2`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/10544c210706b631ff51c5ff5d085807aa42fee7/tools/research_agenda.json#L392) |
 
 ## History of cited statements
 

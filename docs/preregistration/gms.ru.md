@@ -6,7 +6,7 @@
 
 [Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-gms.md)
 
-**OSF Preregistration · Черновик · Вторичный анализ существующих данных**
+**Open Science Framework (OSF) Preregistration · Черновик · Вторичный анализ существующих данных**
 
 ## Сведения об исследовании и гипотеза
 
@@ -16,7 +16,7 @@
 
 ## Известные данные и возражения
 
-«Ментальный объект» — понятие из белой книги. В ссылке нет оценки валидности.
+«Ментальный объект» — понятие из белой книги 2025 года о GMS (Глобальная ментальная система) и GFS (Глобальная система прогнозирования). В ссылке нет оценки валидности.
 
 ## Дизайн, переменные и контроль
 
@@ -44,11 +44,11 @@
 
 ## Профиль доказательств и отчётность
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U · предложенный критерий LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (в этих источниках нет подтверждения целевого тезиса) · предложенный критерий LEVEL_F (разведочный анализ)
 
 Высокая уверенность в содержании записи, низкая в обобщении. Отражать также отрицательные, нулевые и неопределённые результаты. Остальные сравнения разведочные. Для уточнения допустимы только публичные сводки с указанными выше условиями. Независимая проверка не проведена.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
 - [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers) · `brain/facts/mental-object.yaml:33` · caveat
 - [f:research-hub.registry-8-families](../../docs/facts/research-hub.md#research-hub.registry-8-families) · `brain/facts/research-hub.yaml:310` · caveat
