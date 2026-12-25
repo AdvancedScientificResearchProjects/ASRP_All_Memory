@@ -498,7 +498,7 @@ def render(root, facts, public, out, write, tr):
                  state_words(state, "../" * (len(out.relative_to(root).parts) + 1) + f"docs/facts/{f['_e']}.md#{key}", tr), "",
                  *late_check(f, group, tr),
                  tr("Documentary support concerns the recorded statement. Replication requires its own event.",
-                    "Опора относится к формулировке записи. Для независимого повтора нужно отдельное событие."), "",
+                    "Опора относится к формулировке записи. Для повтора нужно отдельное событие."), "",
                  tr("| Date | Event | Source |", "| Дата | Событие | Источник |"), "|---|---|---|"]
         for e in sorted(group, key=lambda e: e["date"]):
             require(re.fullmatch(r"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/[a-f0-9]{40}/brain/facts/[a-z0-9.-]+\.yaml#L[0-9]+", e["link"]), "unapproved public source")

@@ -123,9 +123,9 @@ class HistoryRoutes(unittest.TestCase):
     def test_documentary_levels_are_not_study_outcomes(self):
         for key in (*project_events.PROJECTS, *project_events.REGISTRY_ONLY):
             dated = any(key in e.get("projects", []) for e in self.rows)
-            for folder, label in ((VIEWS, "E1 applies only"), (VIEWS / "ru", "E1 относится только")):
+            for folder, label, unset in ((VIEWS, "E1 applies only", "· level not set ·"), (VIEWS / "ru", "E1 относится только", "· уровень не указан ·")):
                 text = (folder / "evolution" / f"study-{key}.md").read_text()
-                self.assertIn(label if dated else "· unknown ·", text)
+                self.assertIn(label if dated else unset, text)
                 self.assertEqual("E1" in text, dated)
 
     def test_only_visible_cited_claim_histories_are_linked(self):

@@ -49,7 +49,7 @@ MILESTONES = {
                              "Целевая дата заявленного плана предрегистрации OSF, статус не зафиксирован"),
     "osf-interpretation-corrected": ("OSF interpretation corrected: JGT3H is a yeast project. Fish and plant registrations remain unconfirmed.",
                                      "Исправлена трактовка OSF: JGT3H — проект по дрожжам. Регистрация исследований рыбы и растений не подтверждена."),
-    "media-interview": ("Dated media interview", "Датированное интервью"),
+    "media-interview": ("Dated media interview", "Датированное интервью в СМИ"),
     "whitepaper-submitted": ("Whitepaper submission reported", "Указана подача программной статьи"),
     "whitepaper-accepted": ("Whitepaper acceptance reported", "Указано принятие программной статьи"),
     "related-article": ("Related article dated", "Датирована связанная статья"),
@@ -185,8 +185,8 @@ def render_project_history(rows, visible_claims, tr, root_relative, pages=None, 
                 level = tr("E1 applies only to the listed documentary events. This page does not rate the study result.",
                            "E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.")
             else:
-                level = tr("Event history · unknown · No evidence level can be assigned from this timeline.",
-                           "История событий · unknown · По этой хронологии определить ступень доказательности нельзя.")
+                level = tr("Event history · level not set · No evidence level can be assigned from this timeline.",
+                           "История событий · уровень не указан · По этой хронологии определить ступень доказательности нельзя.")
             pages[key] = "\n".join([
                 f"# {journal} · {key}", "",
                 f"[{tr(*TITLE)}](research-projects.md#{key})", "",

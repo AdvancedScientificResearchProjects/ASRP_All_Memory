@@ -153,5 +153,5 @@ def render(root, rows, visible, tr, prefix, directory, write, levels):
             lines += [f"- [`{fid}`]({fid}.md)" for fid in dict.fromkeys(related[key])]
         else:
             lines.append(tr("No public event history is linked to the cited statements.",
-                            "У цитируемых утверждений нет доступного публичного журнала событий."))
+                            "У цитируемых утверждений нет связанного публичного журнала событий."))
         write(directory / f"agenda-{key}.md", "\n".join(lines) + "\n")
