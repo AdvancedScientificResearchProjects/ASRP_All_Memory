@@ -20,6 +20,7 @@
   v1_type: project
   direction: education
   status: active
+  since: 2023
   v1_status: verified
   visibility: public
 - id: arcanum12th-documents
@@ -354,7 +355,7 @@
   kind: work
   direction: school-media-journal
   status: active
-  since: null
+  since: '2021-08-10'
   home: pages/projects/asrp-press.md
   origin: agent:2026-12-09
   visibility: public
@@ -417,6 +418,7 @@
   v1_type: legal-entity
   status: unknown
   ids: {}
+  since: '2024-01-27'
   v1_status: verified
   visibility: public
 - id: asrp-trademark-kz-94456
@@ -533,6 +535,7 @@
   status: unknown
   ids:
     us_copyright: TXu002122428
+  since: '2018-10-23'
   v1_status: draft
   visibility: public
 - id: blokhin-dreaming-cell
@@ -612,7 +615,7 @@
   direction: consciousness-dreams
   status: active
   ids: {}
-  since: 2025
+  since: '2024-07-04'
   visibility: public
 - id: breathing-practices
   name: Breathing practices (course repo breathing-practices-course, draft)
@@ -823,7 +826,7 @@
   name_ru: 'Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе'
   kind: era
   status: closed
-  since: '2020-06-27'
+  since: '2020-02-07'
   aliases:
   - 'Era 2020-2021: esoteric school content'
   - era-2020-school-of-magic
@@ -1638,6 +1641,7 @@
   status: unknown
   ids:
     doi: 10.31219/osf.io/3k7tn
+  since: '2024-06-27'
   v1_status: draft
   visibility: public
 - id: pub-banchenko-market
@@ -1656,6 +1660,7 @@
   ids:
     doi: 10.55186/2413046X_2023_8_8_414
     registry_url: https://www.researchgate.net/publication/378492156
+  since: '2023-08-21'
   v1_status: verified
   home: pages/projects/pub-banchenko-market.md
   visibility: public
@@ -1672,6 +1677,7 @@
   status: unknown
   ids:
     registry_url: https://www.researchgate.net/publication/396126506
+  since: 2025
   v1_status: verified
   visibility: public
 - id: pub-chrono-regulatory
@@ -1687,6 +1693,7 @@
   status: unknown
   ids:
     doi: 10.66082/asrp-2026-003
+  since: '2026-07-19'
   v1_status: draft
   home: pages/projects/pub-chrono-regulatory.md
   visibility: public
@@ -1707,6 +1714,7 @@
   ids:
     doi: 10.33140/IIMJ.02.01.06
     registry_url: https://www.researchgate.net/publication/378492219
+  since: '2024-01-29'
   v1_status: verified
   visibility: public
 - id: pub-forecasting-banchenko-technology
@@ -1724,6 +1732,7 @@
   ids:
     doi: 10.33425/2690-8077.1119
     registry_url: https://www.researchgate.net/publication/381995064
+  since: '2024-07-04'
   v1_status: verified
   visibility: public
 - id: pub-gms-gfs-whitepaper
@@ -1739,6 +1748,7 @@
   ids:
     doi: 10.33140/JIBF.03.01.03
     registry_url: https://www.researchgate.net/publication/388438082
+  since: '2025-01-23'
   v1_status: verified
   visibility: public
 - id: pub-grivtsova-stress
@@ -1755,6 +1765,7 @@
   ids:
     doi: 10.58372/2835-6276.1206
     registry_url: https://www.researchgate.net/publication/394039715
+  since: '2024-09-05'
   v1_status: verified
   home: pages/projects/pub-grivtsova-stress.md
   visibility: public
@@ -1770,6 +1781,7 @@
   ids:
     doi: 10.66082/asrp-2026-001
     registry_url: https://www.researchgate.net/publication/404163473
+  since: '2026-04-11'
   v1_status: verified
   visibility: public
 - id: pub-lucid-dreaming-induction
@@ -1786,6 +1798,7 @@
   ids:
     doi: 10.15761/JBN.1000134
     registry_url: https://www.researchgate.net/publication/370913525
+  since: '2023-03-24'
   v1_status: verified
   visibility: public
 - id: pub-reincarnation
@@ -1800,6 +1813,7 @@
   status: unknown
   ids:
     doi: 10.66082/asrp-2026-002
+  since: '2026-05-17'
   v1_status: draft
   home: pages/projects/pub-reincarnation.md
   visibility: public
@@ -1963,7 +1977,7 @@
   status: active
   ids:
     doi: 10.1016/j.plrev.2013.08.002
-  since: null
+  since: 2014
   visibility: public
 - id: ref-jain-mills-2010-biofield
   name: 'Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16,
@@ -2047,7 +2061,7 @@
   status: active
   ids:
     doi: 10.1017/S0140525X00574020
-  since: null
+  since: 2000
   visibility: public
 - id: ref-lai-2012-crystal-eeg
   name: Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147
@@ -2185,7 +2199,7 @@
   status: active
   ids:
     doi: 10.2307/25470707
-  since: null
+  since: 2008
   visibility: public
 - id: ref-voss-2009-lucid-dreaming
   name: 'Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009'
@@ -2194,7 +2208,7 @@
   status: active
   ids:
     doi: 10.1093/sleep/32.9.1191
-  since: null
+  since: 2009
   visibility: public
 - id: ref-wager-atlas-2015-placebo
   name: 'Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci.
@@ -2445,7 +2459,7 @@
   direction: media
   status: dormant
   ids: {}
-  since: 2023-04
+  since: '2023-02-14'
   visibility: public
 - id: telegram-asrptech
   name: Telegram @ASRPtech
@@ -2493,6 +2507,7 @@
   v1_type: event
   direction: rnd
   status: unknown
+  since: '2025-09-07'
   v1_status: verified
   visibility: public
 - id: three-dimensional-time
