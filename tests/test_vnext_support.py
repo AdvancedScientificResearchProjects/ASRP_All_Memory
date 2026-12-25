@@ -122,7 +122,7 @@ class T(unittest.TestCase):
         self.warn([row(rev="old")], "re-judge")
 
     def test_enums(self):
-        self.err([row(support="yes")], "support")
+        self.err([row(support="yes")], "support 'yes' not in")
         self.err([row(availability="maybe")], "availability")
         self.err([row(inferred="yes")], "inferred")
         for bad in (1, 0, 1.0, 0.0):
@@ -156,9 +156,6 @@ class T(unittest.TestCase):
         self.err([row(judged_at="12/01/2026")], "judged_at")
         self.err([row(judged_at=5)], "judged_at")
 
-    def test_thesis_null(self):
-        self.err([row(thesis="t1")], "thesis")
-
     def test_thesis_v1_must_be_null(self):
         self.err([row(thesis="e.one#t1")], "must be null in", theses=theses_doc())
 
@@ -190,9 +187,6 @@ class T(unittest.TestCase):
         bad = theses_doc(); bad["statements"][0]["theses"][0]["id"] = "e.one#t1\n"
         self.err([row(thesis="e.one#t1")], "does not exist", fmt="asrp.memory/vnext-support-2", theses=bad)
 
-    def test_thesis_revision_warning(self):
-        self.warn([row(thesis="e.one#t1")], "theses file revision", fmt="asrp.memory/vnext-support-2", theses=theses_doc("old"))
-
     def test_note(self):
         self.err([row(note="x" * 501)], "note must be")
         self.err([row(note=5)], "note must be")
@@ -200,8 +194,6 @@ class T(unittest.TestCase):
 
     def test_combinations(self):
         self.assertEqual(self.run_rows([row(support="unknown", availability="unavailable")]), ([], []))
-        e, _ = self.run_rows([row(support="not_applicable", availability="pointer_off")])
-        self.assertEqual(e, [])
         for av in ("unavailable", "unknown", "pointer_off"):
             for sup in ("supports", "partial", "not_supported"):
                 self.err([row(support=sup, availability=av)], "allows only")

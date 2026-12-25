@@ -234,7 +234,8 @@ class Files(Tree):
         path.parent.mkdir(parents=True)
         path.write_text("entries: [\n")
         self.assertTrue(rd.check(self.root)[0])
-        self.assertTrue(rg.check_results(self.root))
+        self.put(f"brain/eval/{V}.yaml", result())
+        self.assertEqual(rg.check_results(self.root), [])  # the gate reads the result; the broken list is an error of the list check
         with self.assertRaises(SystemExit):
             rd.data_files(self.root)
 
@@ -331,7 +332,7 @@ class GateInCi(Tree):
         return subprocess.run(["git", "-C", str(self.root), "-c", "user.name=t", "-c", "user.email=t@localhost", *args],
                               env=env, check=True, capture_output=True, text=True).stdout.strip()
 
-    def candidate(self, *listed, **extra):
+    def candidate(self, **extra):
         self.facts(fact())
         self.git("init", "-q", "-b", "main")
         self.git("add", "-A")
@@ -340,7 +341,7 @@ class GateInCi(Tree):
         self.facts(fact(status="refuted"))
         row = pair(fact(), fact(status="refuted"))[0][0] | {"reason_en": "Why.", "reason_ru": "Почему."}
         self.changelog(V, "2026.12")
-        self.put(f"brain/changes/{V}.yaml", doc(*(listed or [row]), **{"from": old}, **extra))
+        self.put(f"brain/changes/{V}.yaml", doc(row, **{"from": old}, **extra))
         self.git("add", "-A")
         self.git("commit", "-qm", "candidate")
         return self.git("rev-parse", "HEAD")
@@ -376,12 +377,11 @@ class GateInCi(Tree):
         self.assertIn("e.new: changed, not listed", str(self.merge(change)))
 
     def test_exception_changes_the_generated_notice_with_it(self):
-        def change(base, feed=True):
+        def change(base):
             self.put(f"brain/eval/{V}.yaml", result(candidate=base, verdict="failed", exception=EXCEPTION))
-            if feed:
-                p = self.root / "docs/data/feed.json"
-                p.parent.mkdir(parents=True)
-                p.write_text(rd.data_files(self.root)["docs/data/feed.json"], encoding="utf-8")
+            p = self.root / "docs/data/feed.json"
+            p.parent.mkdir(parents=True)
+            p.write_text(rd.data_files(self.root)["docs/data/feed.json"], encoding="utf-8")
         self.assertEqual(self.merge(change, scope="corrections"), [])
 
     def test_into_main_the_candidate_must_be_real(self):

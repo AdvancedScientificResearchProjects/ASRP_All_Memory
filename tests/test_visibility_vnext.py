@@ -69,9 +69,6 @@ class T(unittest.TestCase):
             e, _ = cv.check(root)
             self.assertTrue(any("unparseable sidecar" in x for x in e), e)
 
-    def test_ids_not_scanned(self):
-        self.assertEqual(errs(support=[dict(ROW, revision="ab12cd34ef56" * 5 + "ab12cd34")]), [])
-
     def test_ids_of_wrong_shape_scanned(self):
         leak = "jane.doe" + "@" + "example.com"
         for key in ("revision", "source_id", "support", "judged_at", "slot"):

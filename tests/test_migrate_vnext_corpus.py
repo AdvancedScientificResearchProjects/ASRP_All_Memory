@@ -1,4 +1,4 @@
-"""ADR-0014 read-only round trip of all public fact documents. Emit totals only."""
+"""ADR-0014 read-only round trip of all public fact documents."""
 from collections import Counter
 import json
 from pathlib import Path
@@ -30,14 +30,9 @@ def roundtrip(raw):
     return Counter(
         documents=1,
         facts=len(graph["statements"]),
-        fields=sum(len(statement["order"]) for statement in graph["statements"]),
-        source_entries=len(graph["sources"]),
         tree_equal=int(ordered_tree(raw) == ordered_tree(restored)),
         wire_stable=int(wire == m.transform("forward", restored)),
         byte_equal=int(raw == restored),
-        input_bytes=len(raw),
-        projected_bytes=len(wire),
-        restored_bytes=len(restored),
     )
 
 
@@ -62,7 +57,6 @@ class CorpusRoundtrip(unittest.TestCase):
             except (ValueError, OSError, TypeError, OverflowError, RecursionError, m.yaml.YAMLError):
                 failures += 1
 
-        print(json.dumps(dict(totals, candidates=len(files), errors=failures), sort_keys=True))
         self.assertEqual(failures, 0, "Corpus inputs could not be projected or restored")
         self.assertEqual(totals["tree_equal"], len(files))
         self.assertEqual(totals["wire_stable"], len(files))

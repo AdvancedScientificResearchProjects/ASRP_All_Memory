@@ -39,12 +39,14 @@ class PropertiesCheck(unittest.TestCase):
         self.assertEqual(check_properties.check(self.tmp), [])
 
     def test_bad_rows(self):
-        for col, val in (("schema_type", "publication"), ("property", "price"), ("property", "doi"), ("basis", "claim_only"),
-                         ("visibility", "memory_only"), ("fact_id", "no.such.fact"), ("value_state", "maybe"),
-                         ("source", "closed ASRP materials"), ("role", "inventor"), ("value", "$" + "5,000")):
+        for col, val, says in (("schema_type", "publication", "schema_type 'publication' not in"), ("property", "price", "money property"),
+                               ("property", "doi", "property 'doi' is not allowed"), ("basis", "claim_only", "claim_only never goes out"),
+                               ("visibility", "memory_only", "visibility 'memory_only'"), ("fact_id", "no.such.fact", "does not exist"),
+                               ("value_state", "maybe", "value_state 'maybe' not in"), ("source", "closed ASRP materials", "not a public sources/"),
+                               ("role", "inventor", "role 'inventor'"), ("value", "$" + "5,000", "currency amount")):
             with self.subTest(col=col, val=val):
                 self.setUp()
-                self.assertTrue(self.bad(col, val), (col, val))
+                self.assertIn(says, " ".join(self.bad(col, val)))
 
     def row_of(self, **kw):
         for n, r in enumerate(self.rows[1:], 1):
@@ -56,27 +58,27 @@ class PropertiesCheck(unittest.TestCase):
     def test_more_bad_rows(self):
         mc = dict(property="module_count", entity="ai-agents")
         cases = [
-            ("span drift", "value", "99", mc),
-            ("as_of", "as_of", "2026-12-20", mc),
-            ("as_of invalid", "as_of", "2026-13-45", mc),
-            ("source", "source", "ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6", mc),
-            ("schema_type vs kind", "schema_type", "application", mc),
-            ("cyrillic value", "value", "\u043f\u044f\u0442\u044c", mc),
-            ("cyrillic scope", "scope", "\u043a\u0430\u0442\u0430\u043b\u043e\u0433", mc),
-            ("cyrillic group", "group", "\u0430", mc),
-            ("value with explicit_missing", "value_state", "explicit_missing", mc),
-            ("tenge", "value", "500 tenge", mc),
-            ("tenge ru", "value", "500 \u0442\u0435\u043d\u0433\u0435", mc),
-            ("unit", "unit", "kg", mc),
-            ("precision on a count", "date_precision", "day", mc),
-            ("subject not application", "subject_entity", "tarot", mc),
+            ("span drift", "value", "99", mc, "is not the claim span"),
+            ("as_of", "as_of", "2026-12-20", mc, "differs from the fact"),
+            ("as_of invalid", "as_of", "2026-13-45", mc, "is not a valid date"),
+            ("source", "source", "ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6", mc, "source differs from the source of"),
+            ("schema_type vs kind", "schema_type", "application", mc, "row says application"),
+            ("cyrillic value", "value", "\u043f\u044f\u0442\u044c", mc, "non-ASCII letters"),
+            ("cyrillic scope", "scope", "\u043a\u0430\u0442\u0430\u043b\u043e\u0433", mc, "non-ASCII letters"),
+            ("cyrillic group", "group", "\u0430", mc, "non-ASCII letters"),
+            ("value with explicit_missing", "value_state", "explicit_missing", mc, "value must be empty"),
+            ("tenge", "value", "500 tenge", mc, "currency amount"),
+            ("tenge ru", "value", "500 \u0442\u0435\u043d\u0433\u0435", mc, "currency amount"),
+            ("unit", "unit", "kg", mc, "unit 'kg' for module_count"),
+            ("precision on a count", "date_precision", "day", mc, "date_precision without a date"),
+            ("subject not application", "subject_entity", "tarot", mc, "is not a public"),
         ]
-        for name, col, val, sel in cases:
+        for name, col, val, sel, says in cases:
             with self.subTest(name):
                 self.setUp()
                 self.rows[self.row_of(**sel)][self.H.index(col)] = val
                 self.write()
-                self.assertTrue(check_properties.check(self.tmp), name)
+                self.assertIn(says, " ".join(check_properties.check(self.tmp)))
 
     def test_subject_row_is_published(self):
         n = self.row_of(property="application_id")

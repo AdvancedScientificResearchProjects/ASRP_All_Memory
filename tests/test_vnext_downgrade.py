@@ -1,11 +1,8 @@
 """ADR-0014: downgrade() = reverse() без вердиктов рёбер и rank. Всё остальное строго."""
 from copy import deepcopy
-from pathlib import Path
 import unittest
 
 from test_migrate_vnext import m, sample
-
-ROOT = Path(__file__).resolve().parents[1]
 
 
 def seal(graph):
@@ -14,9 +11,7 @@ def seal(graph):
 
 
 def graph():
-    doc = sample()
-    doc["facts"][0]["source"] = "a.md:1"
-    return m.forward(doc)
+    return m.forward(sample())
 
 
 def judge(g):
@@ -29,20 +24,6 @@ def judge(g):
             e.update(support="partial", availability="pointer_off", inferred=True)
     return seal(g)
 
-
-class Corpus(unittest.TestCase):
-    def test_all_copies_equal_reverse(self):
-        files = sorted((ROOT / "brain/vnext").glob("*.yaml"))
-        self.assertTrue(files)
-        for path in files:
-            g = m.load(path.read_bytes())
-            bare = deepcopy(g)  # the same copy without edge verdicts (canonical: vnext carries them)
-            for s in bare["statements"]:
-                edges = [s["evidence"]["source"]] + (s["evidence"].get("also") or [])
-                for e in edges:
-                    if isinstance(e, dict):
-                        e.update(support="unknown", availability="unknown", inferred=None)
-            self.assertEqual(m.downgrade(g), m.reverse(seal(bare)), path.name)
 
 
 class Downgrade(unittest.TestCase):

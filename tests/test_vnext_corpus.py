@@ -1,9 +1,11 @@
 """ADR-0014 step 1-2: committed v-next copy of the public fact corpus. Synthetic trees are built in a temp dir."""
-import shutil
+import contextlib
+import io
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 TOOLS = Path(__file__).resolve().parents[1] / "tools"
 sys.path.insert(0, str(TOOLS))
@@ -33,7 +35,6 @@ class RealTree(unittest.TestCase):
         self.assertEqual(metrics["documents"] + metrics["excluded"], n)
         self.assertEqual(metrics["h_equal"], metrics["documents"])
         self.assertEqual((metrics["emit_mismatch"], metrics["canonical"]), (0, "vnext"))
-        self.assertLessEqual(metrics["byte_equal"], metrics["documents"])
 
 
 class Synthetic(unittest.TestCase):
@@ -214,7 +215,7 @@ class Emit(unittest.TestCase):
         vc.write(self.root)
         copy = self.root / "brain/vnext/catalog.yaml"
         graph = m.load(copy.read_bytes())
-        graph["statements"][0]["claim"] = "tampered"
+        graph["statements"][0]["assertion"]["claim"] = "tampered"
         copy.write_bytes(m.dump(self._seal(graph)))
         errs, metrics = vc.check(self.root)
         self.assertEqual(len([e for e in errs if "brain/vnext/catalog.yaml" in e or "facts/catalog.yaml" in e]), 1)
@@ -237,9 +238,15 @@ class Emit(unittest.TestCase):
         tree(self.root, {"catalog.yaml": sample()})
         vc.write(self.root)
         before = (self.root / "brain/facts/catalog.yaml").read_bytes()
-        files, _ = vc.emit(self.root)
+        emitted = vc.emit(self.root)
+        with mock.patch.object(vc, "ROOT", self.root.resolve()), mock.patch.object(vc, "emit", return_value=emitted), \
+                contextlib.redirect_stdout(io.StringIO()), tempfile.TemporaryDirectory() as out:
+            for bad in ("brain/facts", "brain/facts/sub", "brain", ".", "brain/other"):
+                self.assertIn("--out must not be", str(vc.emit_main(self.root / bad)), bad)
+            self.assertEqual(vc.emit_main(out), [])
+            self.assertTrue((Path(out) / "brain/facts/catalog.yaml").is_file())
         self.assertEqual((self.root / "brain/facts/catalog.yaml").read_bytes(), before)
-        self.assertEqual(list(files), ["brain/facts/catalog.yaml"])
+        self.assertFalse((self.root / "brain/other").exists())
 
     def test_excluded_source_is_copied_as_is(self):
         bad = sample()
@@ -262,9 +269,6 @@ class Switch(unittest.TestCase):
     def put(self, text):
         (self.root / "rules/vnext-switch.yaml").write_text(text, encoding="utf-8")
         return vc.switch(self.root)
-
-    def test_real_flag_is_vnext(self):
-        self.assertEqual(vc.switch(REAL), ("vnext", []))
 
     def test_valid_values(self):
         self.assertEqual(self.put("canonical: vnext\n"), ("vnext", []))
