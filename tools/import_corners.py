@@ -3,7 +3,7 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Import the TOP LAYER of the knowledge corners into memory (ADR-0006 D1, D12; knowledge standard §11).
 
-    python3 tools/import_corners.py <research-hub checkout with studies/ pinned to their corners> [--check]
+    python3 tools/import_corners.py <research-hub checkout with studies/ pinned to their corners>
 
 Memory reads corners; it never copies them. For each corner (the hub's own `knowledge/` and every
 `studies/<slug>/knowledge/`) it writes, on the corner's neuron:
@@ -19,13 +19,13 @@ Re-running replaces all `<entity>.k-*` / `kc-*` facts and the generated link blo
 
     python3 tools/import_corners.py --content <slug>=<corner checkout> ...   (content hubs, standard 1.2, ADR-0008)
 
-Content hubs (school, media, press, ecosystem map; slugs in CONTENT): per corner `<entity>.k-corpus` (counts from the
+Content hubs (slugs in CONTENT): per corner `<entity>.k-corpus` (counts from the
 files), `.k-evidence`, `.k-bridges` (links_research of the document records, counted), `.k-checks` (repository checks,
 A11), `.k-claims` (registry summary) and one `<entity>.kc-<claim>` per hub claim whose semantic check PASSED; failed
 claims are never imported, and passing claims about commerce, money, IP, legal or named people (ROUTE) go to
 owner/proposals instead. No fact per document or finding. Links: corner → channel; research ↔ corner from research
 members of passing claims (explains → describes; qualifies/undermines/supports → research → corner; same → weak);
-corner ↔ corner only as weak hypotheses (shared research claims, shared outside figures). Origin agent:<day>. Sources are paths under sources/research-hub/;
+links between two content corners are not generated. Origin agent:<day>. Sources are paths under sources/research-hub/;
 they resolve once the hub pin is bumped to a commit that contains the corners.
 """
 from __future__ import annotations
@@ -38,6 +38,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import yaml
+
+from closed_sources import MASK
 
 ROOT = Path(__file__).resolve().parent.parent
 LEVELS = ["E0", "E1", "E2", "E3", "E4"]
@@ -223,7 +225,6 @@ def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_t
     (dates included). A claim that is not public gets no public fact: with a closed locator it is appended to `private_facts`
     (the caller writes private/brain/facts/research-hub.yaml), else skipped with a warning. Without `public_text` the facts in
     `existing_facts` are returned untouched and no new one is written."""
-    from closed_sources import MASK
     from source_links import HUB_CLAIMS, claim_ranges, link_range
     existing = existing or {}
     cp = hub / "knowledge" / "claims.yaml"
@@ -614,7 +615,7 @@ def content_corner(slug: str, root: Path) -> dict:
                  f"{(c.get('verification') or {}).get('verified_by')}). A statement about what the corpus says, "
                  "not about whether it is true.", **base))
         for m in c["members"]:
-            if m["finding"].endswith(f"({MASK})"):   # closed member (ADR-0008 A14): never a link
+            if m["finding"] == "closed" or m["finding"].endswith(f"({MASK})"):   # closed member (ADR-0008 A14, ADR-0018 D5): never a link
                 continue
             corner, mid = m["finding"].split(":", 1)
             if corner != slug:
