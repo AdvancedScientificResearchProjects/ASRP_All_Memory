@@ -23,7 +23,7 @@ visibility: public
 # QTDSA (Quantum-Grade Time Deviation Sensor Array)
 
 ## What it is
-QTDSA is a specification for a time-deviation sensor array: a written design for comparing many oscillators against a reference, not a biological sensor [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition) [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components). It exists only as a specification and is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The design describes a detector of oscillator instability, not a clock [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits). The public repository contains documentation only [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11).
+QTDSA is a specification for a time-deviation sensor array: a written design for comparing many oscillators against a reference, not a biological sensor [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition) [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components). It exists only as a specification and is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The design describes a detector of oscillator instability, not a clock [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits). The public repository contains documentation, diagrams and helper scripts, and no hardware, firmware or measurement data [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11).
 
 ## Recalculation of published numbers
 
