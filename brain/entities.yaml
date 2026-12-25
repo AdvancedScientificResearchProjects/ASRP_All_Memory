@@ -70,6 +70,7 @@
 - id: art-of-dreaming-first-gates-2020
   name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments on the school
     hub
+  name_ru: Курс «Искусство сновиденья — Первые врата» (2020-06-27 — 2020-08-08) и фрагменты его лекций
   kind: work
   direction: education
   status: closed
@@ -171,7 +172,7 @@
   visibility: public
 - id: asrp-fashion
   name: ASRP.fashion
-  name_ru: ASRP.fashion — живые биосовместимые ткани
+  name_ru: ASRP.fashion — идея одежды из живых биосовместимых тканей
   aliases:
   - ASRP Fashion
   - ASRP.fashion
@@ -191,6 +192,7 @@
   visibility: public
 - id: asrp-llc-florida
   name: ASRP LLC (Florida)
+  name_ru: ASRP LLC (Флорида)
   aliases:
   - ASRP LLC
   - Advanced Scientific Research Projects LLC
@@ -224,6 +226,7 @@
   visibility: public
 - id: asrp-media-2023-lucid-wave
   name: ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)
+  name_ru: Серия статей ASRP.media об осознанных снах (20 статей, 2023-03-10 — 2023-11-06)
   kind: work
   direction: school-media-journal
   status: active
@@ -363,8 +366,8 @@
   origin: agent:2026-12-09
   visibility: public
 - id: asrp-science
-  name: ASRP.science
-  name_ru: ASRP.science — журнал (self-published; peer review не задокументирован)
+  name: ASRP.science — ASRP's own journal (self-published; peer review not documented)
+  name_ru: ASRP.science — собственный журнал ASRP (издаёт сама ASRP; рецензирование не задокументировано)
   aliases:
   - ASRP Science
   - ASRP.science
@@ -461,7 +464,7 @@
   note: Media piece that cites the GMS/GFS whitepaper and describes a mental object attached to a physical carrier (canvas).
   visibility: public
 - id: assembly-point-lecture-2020
-  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…
+  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming (2020-11-07)
   name_ru: Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07)
   aliases:
   - Assemblage Point lecture
@@ -638,6 +641,7 @@
   visibility: public
 - id: channel-19-21-taxonomy
   name: Channel-19 / Channel-21 taxonomy
+  name_ru: Классификация каналов 19 и 21
   aliases:
   - CH17
   - CH19
@@ -676,6 +680,7 @@
   visibility: public
 - id: copyright-txu002114560
   name: US Copyright TXu002114560 - Global Foresight System
+  name_ru: Регистрация авторского права США TXu002114560 — Global Foresight System
   kind: ip-record
   direction: null
   status: active
@@ -685,6 +690,7 @@
   visibility: public
 - id: copyright-txu002116250
   name: US Copyright TXu002116250 - Body Food System
+  name_ru: Регистрация авторского права США TXu002116250 — Body Food System
   kind: ip-record
   direction: null
   status: active
@@ -694,6 +700,7 @@
   visibility: public
 - id: copyright-vau001586295
   name: US Copyright VAu001586295 - Bearer of Souls (painting)
+  name_ru: Регистрация авторского права США VAu001586295 — Bearer of Souls (картина)
   kind: ip-record
   direction: null
   status: active
@@ -957,8 +964,8 @@
   v1_status: verified
   visibility: public
 - id: global-forecasting-system
-  name: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
-  name_ru: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
+  name: Global Forecasting System Study
+  name_ru: Исследование глобальной системы прогнозирования (GFS)
   kind: study
   status: planned
   v1_status: draft
@@ -1059,7 +1066,7 @@
   home: pages/directions/hyperbolic-field.md
   visibility: public
 - id: hyperbolic-field-theory
-  name: Hyperbolic field (H-field) theory
+  name: Hyperbolic field theory (H-field)
   name_ru: Теория гиперболического поля (H-поле)
   aliases:
   - H-field
@@ -1100,8 +1107,8 @@
   home: pages/projects/hyperbolic-plants.md
   visibility: public
 - id: hyperbolic-platform
-  name: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
-  name_ru: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
+  name: Hyperbolic Field Platform Study
+  name_ru: Исследование платформы гиперболических полей
   kind: study
   status: planned
   v1_status: draft
@@ -1225,6 +1232,7 @@
   visibility: public
 - id: jinr-dubna
   name: JINR Dubna
+  name_ru: ОИЯИ, Дубна
   aliases:
   - Dubna
   - JINR
@@ -1312,6 +1320,7 @@
   visibility: public
 - id: market-of-magic-lecture-2020
   name: '"Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21)'
+  name_ru: «Закрытый рынок артефактов» — фрагмент курса «Артефакты» (2020-10-21)
   kind: work
   direction: education
   status: active
@@ -1342,8 +1351,8 @@
   origin: fill:G4
   visibility: public
 - id: media-to-school-to-journal
-  name: 'Flow: one account across media, school and journal (claim)'
-  name_ru: 'Поток: один аккаунт для медиа, школы и журнала (заявление)'
+  name: 'Flow: media, school and journal'
+  name_ru: 'Поток: медиа, школа и журнал'
   kind: flow
   direction: school-media-journal
   status: unknown
@@ -1353,6 +1362,7 @@
   visibility: public
 - id: medium-cto-blog
   name: Medium (CTO engineering blog)
+  name_ru: Medium — инженерный блог технического директора
   kind: channel
   direction: media
   status: unknown
@@ -1369,6 +1379,7 @@
   visibility: public
 - id: medium-planned
   name: Medium (planned per-project)
+  name_ru: Medium — публикации по проектам (в планах)
   kind: channel
   v1_type: channel
   direction: media
@@ -1488,6 +1499,7 @@
   visibility: public
 - id: pinterest-boards-planned
   name: Pinterest boards (planned)
+  name_ru: Доски Pinterest (в планах)
   kind: channel
   v1_type: channel
   direction: media
@@ -1537,6 +1549,7 @@
   visibility: public
 - id: press-2022-01-25-fund-lucid-dream-research
   name: Banchenko, "What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?", digital-report.ru, 2022-01-25
+  name_ru: Банченко Д., эссе о финансировании исследований осознанных снов, digital-report.ru, 2022-01-25
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1572,6 +1585,7 @@
   visibility: public
 - id: press-2024-06-10-economy-of-dreams
   name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10'
+  name_ru: «Экономика сновидений», интервью с Денисом Банченко, «АиФ-Самара», 2024-06-10
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1720,7 +1734,7 @@
   visibility: public
 - id: pub-forecasting-banchenko-technology
   name: Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
-  name_ru: Прогнозирование социально-геополитических событий — Banchenko-Technology
+  name_ru: Прогнозирование социальных, геополитических и экономических событий — Banchenko-Technology
   aliases:
   - 10.33425/2690-8077.1119
   - Banchenko Technology
@@ -2308,7 +2322,7 @@
   visibility: public
 - id: school-to-research-participants
   name: 'Flow: school to research participants and data'
-  name_ru: 'Поток: школа — участники исследований и данные'
+  name_ru: 'Поток: от школы к участникам исследований и данным'
   kind: flow
   direction: school-media-journal
   status: unknown
@@ -2485,6 +2499,7 @@
   visibility: public
 - id: temporal-desynchronization
   name: Temporal-desynchronization hypothesis
+  name_ru: Гипотеза временной десинхронизации
   aliases:
   - temporal desynchronisation
   - temporal desynchronization
@@ -2505,6 +2520,7 @@
   visibility: public
 - id: theta-hackathon-berlin
   name: Theta Network Hackathon — Berlin
+  name_ru: Хакатон Theta Network, Берлин
   aliases:
   - Theta EuroCon
   - Theta hackathon
@@ -2516,7 +2532,8 @@
   v1_status: verified
   visibility: public
 - id: three-dimensional-time
-  name: Three-Dimensional Time framework
+  name: Three-Dimensional Time framework by Kletetschka
+  name_ru: Модель трёхмерного времени Kletetschka
   aliases:
   - 3D-Time
   - Three-Dimensional Time
@@ -2646,6 +2663,7 @@
   visibility: public
 - id: udemy-denis-banchenko
   name: Udemy instructor profile denis-banchenko
+  name_ru: Udemy — профиль преподавателя denis-banchenko
   kind: channel
   direction: education
   status: unknown
@@ -2702,6 +2720,7 @@
   visibility: public
 - id: vidrush
   name: Vidrush — AI production class
+  name_ru: Vidrush — класс инструментов для производства материалов с ИИ
   kind: method
   v1_type: tooling-class
   direction: media
@@ -2712,6 +2731,7 @@
   visibility: public
 - id: vk-planned
   name: VK (planned)
+  name_ru: VK (в планах)
   kind: channel
   v1_type: channel
   direction: media
