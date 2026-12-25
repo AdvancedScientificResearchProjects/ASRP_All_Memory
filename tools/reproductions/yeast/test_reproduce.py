@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Автопроверки только на локальных числах и искусственных примерах."""
 import unittest
 from collections import Counter

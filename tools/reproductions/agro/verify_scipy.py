@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Дополнительная числовая сверка. Основной расчёт обходится без SciPy."""
 import math
 import platform

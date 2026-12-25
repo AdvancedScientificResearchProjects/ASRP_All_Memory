@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """ADR-0014. Один явно выбранный публичный документ YAML через stdin/stdout."""
 import argparse
 import datetime as dt

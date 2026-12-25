@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Арифметический аудит опубликованных агрегатов. Python 3.9+, без сети."""
 import argparse
 import csv
