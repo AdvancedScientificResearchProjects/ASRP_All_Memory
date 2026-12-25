@@ -1049,10 +1049,10 @@ def index_page(D: dict, key: str, lang: str) -> str:
         out += [picture(frm, "link-map", lang, T(
             f"Link map: {len(D['lm_nodes'])} neurons, {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} suggested links, as of {D['as_of']}",
             f"Карта связей: нейронов {len(D['lm_nodes'])}, курируемых связей {sum(1 for w in D['lm_edge_weak'] if not w)}, предполагаемых связей {sum(D['lm_edge_weak'])}, на {D['as_of']}"), D), "",
-            T(f"**What is drawn** (the same in the map and the viewer): the {len(D['lm_nodes'])} neurons that have at least one public fact, "
-              f"plus the patent applications; the {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} "
+            T(f"**What is drawn** (the same in the map and the viewer): the {len(D['lm_nodes'])} neurons that have at least one public fact "
+              f"or are patent applications; the {sum(1 for w in D['lm_edge_weak'] if not w)} curated links and {sum(D['lm_edge_weak'])} "
               f"suggested links whose two ends are drawn. The other links touch neurons without public facts.",
-              f"**Что нарисовано** (одинаково на карте и в просмотрщике): {len(D['lm_nodes'])} нейронов, у которых есть хотя бы один "
+              f"**Что нарисовано** (одинаково на карте и в просмотрщике): {len(D['lm_nodes'])} нейронов: те, у которых есть хотя бы один "
               f"публичный факт, и патентные заявки; {sum(1 for w in D['lm_edge_weak'] if not w)} курируемых связей и {sum(D['lm_edge_weak'])} "
               f"предполагаемых связей, оба конца которых нарисованы. Остальные связи касаются нейронов без публичных фактов."), "",
             T(f"**Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs "
@@ -1628,8 +1628,8 @@ keywords:
 abstract: >-
   The public memory map of ASRP, in total: {D['n']['neurons']} neurons, {D['n']['facts']} public facts with source and
   status, {D['n']['strong']} curated links and {D['n']['weak']} suggested links (the link map draws the {len(D['lm_nodes'])}
-  neurons that have public facts). documented (stored as proven) means a primary document says so, not that the
-  claim is true; patents are applications, not grants; asrp.science is ASRP's own imprint and {JOURNAL_EN}.
+  neurons that have public facts or are patent applications). documented (stored as proven) means a primary
+  document says so, not that the claim is true; patents are applications, not grants; asrp.science is ASRP's own imprint and {JOURNAL_EN}.
   Texts and data CC-BY-4.0; code MIT.
 """
 
