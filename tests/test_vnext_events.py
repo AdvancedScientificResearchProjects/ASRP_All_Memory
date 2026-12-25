@@ -3,6 +3,7 @@ import copy
 import datetime
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -224,7 +225,8 @@ class PinnedLines(unittest.TestCase):
         self.git("update-ref", "refs/remotes/origin/main", "HEAD")
 
     def git(self, *a):
-        return subprocess.run(["git", "-C", str(self.root), *a], check=True, capture_output=True, text=True).stdout.strip()
+        return subprocess.run(["git", "-C", str(self.root), *a], check=True, capture_output=True, text=True,
+                              env={**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}).stdout.strip()
 
     def base(self, sha, line, env=None):
         link = f"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/{sha}/brain/vnext/e.yaml#L{line}"

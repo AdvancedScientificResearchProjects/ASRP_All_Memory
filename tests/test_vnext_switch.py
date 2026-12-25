@@ -3,6 +3,7 @@ import contextlib
 import datetime
 import io
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -43,9 +44,12 @@ def put(root, entity, statements, rows=None):
         (root / "brain/vnext-support" / f"{entity}.yaml").write_text(sw.dump_sidecar(entity, rows), encoding="utf-8")
 
 
+GIT_ENV = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}  # not the user's git config
+
+
 def git(root, *a):
     subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a],
-                   check=True, capture_output=True)
+                   check=True, capture_output=True, env=GIT_ENV)
 
 
 class Base(unittest.TestCase):
@@ -454,6 +458,13 @@ class WriteJournal(Base):
         sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
         git(self.root, "update-ref", "refs/remotes/origin/main", sha)
         return sha
+
+    def test_write_and_dry_run_exclude_each_other(self):
+        a = ["--root", str(self.root), "--write", "--dry-run", "--recorded", REC, "--link-sha", self._repo()]
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(sw.main(a), 2)
+        self.assertIn("exclude each other", out.getvalue())
+        self.assertFalse((self.root / ve.JOURNAL).exists())
 
     def test_write_without_path_creates_the_journal_once(self):
         sha = self._repo()
