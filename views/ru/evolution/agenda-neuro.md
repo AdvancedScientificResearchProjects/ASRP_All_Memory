@@ -3,9 +3,9 @@
 
 [Компания (EN)](../../../pages/company.md) · [Направления](../../../pages/directions/README.ru.md) · [Идеи](../../../pages/ideas/README.ru.md) · [Проекты](../../../pages/projects/README.ru.md) · [Публикации](../../../publications/README.ru.md) · [Люди](../../../pages/people/README.ru.md) · **Представления** · [Карта связей](../../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../../README.ru.md) › [Представления](../../../views/ru/catalog.md) › **История гипотезы · Нейроинтеграция · переносимость**
+[Карта памяти ASRP](../../../README.ru.md) › [Представления](../../../views/ru/catalog.md) › **История гипотезы · Нейроинтеграция · перенос**
 
-# История гипотезы · Нейроинтеграция · переносимость
+# История гипотезы · Нейроинтеграция · перенос
 
 [История свидетельств](../evolution.md) · [Повестка](../../../pages/research-agenda.ru.md) · [Черновик](../../../docs/preregistration/neuro.ru.md)
 
@@ -19,6 +19,7 @@
 |---|---|---|
 | 2026-12-21 | Первая редакция черновика в памяти | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L392) |
 | 2026-12-25 | Новая редакция черновика: предсказание прежнее | [`10544c2`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/10544c210706b631ff51c5ff5d085807aa42fee7/tools/research_agenda.json#L392) |
+| 2026-12-25 | Новая редакция черновика: предсказание прежнее | [`a19387b`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a19387bb880fcfa48b602f830d6722223f790cac/tools/research_agenda.json#L392) |
 
 ## История цитируемых утверждений
 
