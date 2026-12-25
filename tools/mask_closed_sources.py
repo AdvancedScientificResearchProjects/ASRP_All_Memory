@@ -59,6 +59,29 @@ def mask_record(rec: dict, list_keys=("also", "evidence")) -> dict:
     return orig
 
 
+def item_lines(text: str) -> list[int]:
+    """First line of every record: of the list itself (links) or of the list under `facts`."""
+    node = yaml.compose(text, Loader=yaml.SafeLoader)
+    if isinstance(node, yaml.MappingNode):
+        node = next((v for k, v in node.value if k.value == "facts"), None)
+    return [n.start_mark.line for n in node.value] if isinstance(node, yaml.SequenceNode) else []
+
+
+def rewrite(path: Path, data, kept: list[int]) -> None:
+    """Dump `data` over the file and put its comment lines back: yaml.safe_dump drops them, and tools/import_corners.py finds
+    its generated blocks by them. `kept`: the old index of every record that is still in `data`."""
+    old = path.read_text(encoding="utf-8")
+    new = yaml.safe_dump(data, **DUMP)
+    was, now, lines = item_lines(old), item_lines(new), new.splitlines()
+    before: dict[int, list[str]] = {}   # line of the new text -> comments that stand before it
+    for n, line in enumerate(old.splitlines()):
+        if line.startswith("#"):
+            after = next((i for i, k in enumerate(kept) if was[k] > n), None)   # the next record that stayed
+            before.setdefault(len(lines) if after is None else now[after], []).append(line)
+    out = [x for i in range(len(lines) + 1) for x in before.get(i, []) + lines[i:i + 1]]
+    path.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true")
@@ -82,6 +105,7 @@ def main():
         if d.get("visibility") != "public":
             continue
         stay, go, changed = [], [], False
+        order = {id(x): i for i, x in enumerate(d.get("facts") or [])}
         for x in d.get("facts") or []:
             if not any(closed_refs(s) for s in _strings(x)):
                 stay.append(x); continue
@@ -102,7 +126,7 @@ def main():
                 pd["facts"] = (pd.get("facts") or []) + [{**x} for x in go]
                 pf.write_text(yaml.safe_dump(pd, **DUMP))
             d["facts"] = stay
-            f.write_text(yaml.safe_dump(d, **DUMP))
+            rewrite(f, d, [order[id(x)] for x in stay])
     for name in ("strong", "weak"):
         p = ROOT / f"brain/links/{name}.yaml"
         ls = yaml.safe_load(p.read_text()) or []
@@ -118,7 +142,7 @@ def main():
                 cmap["links"][key] = {**cmap["links"].get(key, {}), **orig}
                 links += 1; hit = True
         if a.write and hit:
-            p.write_text(yaml.safe_dump(ls, **DUMP))
+            rewrite(p, ls, list(range(len(ls))))
     print(f"facts: {len(moved)} MOVE, {len(kept)} KEEP, {len(missing)} without decision; links masked: {links}")
     if missing:
         print("  no decision: " + ", ".join(missing[:20]) + (" …" if len(missing) > 20 else ""))
