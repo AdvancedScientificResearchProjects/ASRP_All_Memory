@@ -393,7 +393,6 @@ def render(*, check_export=False):
 REPO_URL = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
 RAW = "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data"
 CLEARED = ("ok", "caveat")
-NEG = re.compile(r"\b(not|no|never|cannot|without|nobody|nothing|neither|impossible|lacks?)\b|нет|не |нельзя|без |никто", re.I)
 HEALTH = re.compile(r"health|medical|medicine|cure|heal|therap|treat|disease|symptom|anxiety|clinical|immun|autonomic|hyperventilat|cold exposure|breath-hold|melaton|sleep|"
                     r"здоров|медиц|лечен|терап|болезн|тревож|иммун|вегетатив|гипервентиляц|холод|задержк\w+ дыхан|мелатонин|сон\b|сна\b", re.I)
 DISCLAIMER_EN = re.compile(r"not medical advice", re.I)
@@ -401,12 +400,10 @@ DISCLAIMER_RU = re.compile(r"не медицинская рекомендаци�
 LITERATURE_FACT = re.compile(r"pmc\d+")
 DEPOSIT = re.compile(r"zenodo|figshare|osf\.io|dryad|doi\.org/10\.5281|10\.5281/|github\.com/\S+/\S*data", re.I)
 CONTRA = re.compile(r"differs?\b|not reconciled|contradict|disagree|расходятс|противореч|не согласован", re.I)
-REPLICATED = re.compile(r"independent(ly)? replicat|replicated", re.I)
-MEASURED = re.compile(r"\bmeasured\b|\bdataset\b|\b\d+\s+(participants|subjects|samples|photos|photographs|dishes|measurements|recordings|animals|volunteers)\b", re.I)
 RAWDATA = re.compile(r"raw data|dataset|public data|сырые данные|набор данных", re.I)
 LANGW = re.compile(r"\b(language|English|Russian|Kazakh|bilingual)\b|язык|русск|англ", re.I)
 STATUS_LAB = {"claimed": ("claimed (stated)", "заявлено"), "documented": ("documented", "задокументировано"),
-              "measured": ("measured", "измерено"), "replicated": ("replicated", "повторено"),
+              "replicated": ("replicated", "повторено"),
               "open": ("open", "открыто"), "refuted": ("refuted", "опровергнуто")}
 SEC_LAB = dict(STATUS_LAB, refuted=("Refuted claims - correction shown", "Опровергнутые утверждения - дана поправка"))
 
@@ -464,17 +461,13 @@ def _as_of(facts) -> str:
 
 
 def _rung(x, replicated=frozenset()):
-    """Evidence ladder, deterministic: refuted/open as given; else replicated > measured > documented (proven) > claimed (stated)."""
+    """refuted/open as given; else claimed (stated), documented (proven) or replicated: named in `external_repeats` of the
+    evidence map (brain/evidence.yaml). The wording of a fact never raises its rung."""
     st = x.get("status")
     if st in ("refuted", "open"):
         return st
-    txt = f"{x.get('claim', '')} {x.get('say_en', '')}"
     if st == "proven" and x["id"] in replicated:
         return "replicated"
-    if st == "proven" and "derived_from" not in x and REPLICATED.search(txt) and not NEG.search(txt):
-        return "replicated"
-    if st == "proven" and MEASURED.search(txt) and not NEG.search(txt):
-        return "measured"
     return "documented" if st == "proven" else "claimed"
 
 
@@ -525,7 +518,7 @@ def extra_views(ents, facts):
             "[Сверка расчётов](briefs/evidence.md#arithmetic-checks) касается опубликованных чисел. "
             "Совпадение результата не засчитывается как независимое исследование.")
         write(out / "evidence-map.md", "\n".join([f"# {title}", "", *summary, "", legend, "", arithmetic, *detail]) + "\n")
-        # ---- evidence: per direction, ladder claimed -> documented -> measured -> replicated
+        # ---- evidence: per direction, ladder claimed -> documented -> replicated
         groups = defaultdict(lambda: defaultdict(list))
         outside, nodir = [], 0
         for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted")):
@@ -543,14 +536,14 @@ def extra_views(ents, facts):
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
                  f"\n## [{title}](../evidence-map.md)\n", T(f"Counts as of {_as_of(facts)}.", f"Числа на {_as_of(facts)}."), "", *summary,
                  "\n## " + T("All directions", "Все направления"),
-                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only documented facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.",
-                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (факт описывает измерение или набор данных с числами; определено по формулировке, может ошибаться) -> повторено (независимо воспроизведено). До «измерено» и «повторено» доходят только задокументированные факты с приоритетом проверенного внешнего повтора. При оценке по тексту исключаются отрицания. Ступени выводятся по правилу; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
+                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> replicated (an independent study repeated it and is recorded as its repeat in the evidence map). A rung is never derived from the wording of a fact. What was measured, and in how many units, is on the study cards: [Projects and studies](../../pages/projects/README.md). Refuted and open claims are listed apart. Outside literature (not ASRP work) and neurons without a direction are not rated.",
+                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> повторено (независимое исследование повторило результат и записано как его повтор в карте доказательств). Ступень не выводится из формулировки факта. Что измеряли и на скольких единицах, сказано в карточках исследований: [Проекты и исследования](../../../pages/projects/README.ru.md). Опровергнутое и открытое вынесены отдельно. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
                  f"\n| {T('direction', 'направление')} | " + " | ".join(T(*STATUS_LAB[k]) for k in STATUS_LAB) + " |", "|---|" + "---|" * len(STATUS_LAB)]
         for g in sorted(groups):
             lines.append(f"| {g} | " + " | ".join(str(len(groups[g].get(k, []))) for k in STATUS_LAB) + " |")
         for g in sorted(groups):
             lines.append(f"\n## {g}\n")
-            for k in ("replicated", "measured", "documented", "claimed", "open", "refuted"):
+            for k in ("replicated", "documented", "claimed", "open", "refuted"):
                 items = groups[g].get(k, [])
                 lines.append(f"\n### {T(*SEC_LAB[k])} ({len(items)})\n")
                 if k in ("documented", "claimed") and items:
