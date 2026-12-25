@@ -3,8 +3,8 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """
 submodule_walk.py — парсит .gitmodules (path/url/update) + текущий gitlink SHA
-(если субмодуль зарегистрирован в индексе git, даже не инициализирован) для reuse
-в gen-index.py. Graceful degradation: НЕ падает, если субмодуль приватный/не
+(если субмодуль зарегистрирован в индексе git, даже не инициализирован) для
+bump-submodules.py. Graceful degradation: НЕ падает, если субмодуль приватный/не
 инициализирован/git недоступен — просто помечает статус.
 
 Может использоваться и как CLI: `python3 tools/submodule_walk.py` печатает таблицу.

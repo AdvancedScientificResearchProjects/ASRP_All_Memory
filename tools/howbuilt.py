@@ -1,13 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
-"""howbuilt — the "How the memory is built" figure of the ASRP memory map (from reports/proto/howbuilt.py, 2026-12-20).
+"""howbuilt — the "How the memory is built" figure of the ASRP memory map (2026-12-20).
 
 Pure core: ``howbuilt_svg(data, lang, mobile=False, theme=None) -> str`` where ``data`` is the dict of
 ``docs/data/memory.json``. Every count is computed from ``data``; colours come from the theme by token name only
 (``tools/theme/asrp-dark.json``). Dark canvas only (hub family; the brief forbids light paper).
-
-Run as a script to write sample SVGs to ``svg/`` and PNG renders (Playwright, 1280 / 390 viewport) to ``png/``, with a
-render audit (text-text overlap, text outside the canvas, min font).
 """
 from __future__ import annotations
 
@@ -662,7 +659,7 @@ def _pub_priv(c, x, y, w, s, T, M, mobile):
 
 
 def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict | None = None, part: str = "layers") -> str:
-    """memory.json dict + lang ('en'|'ru') -> SVG string. Desktop 1000 wide, phone 390 wide."""
+    """memory.json dict + lang ('en'|'ru') -> SVG string. Desktop 1000 wide, phone 380 wide."""
     if lang not in ("en", "ru"):
         raise ValueError(lang)
     theme = theme or json.loads(THEME_PATH.read_text())

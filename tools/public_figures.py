@@ -10,14 +10,13 @@ or a word that would have to break. Glyphs (brief §3): status is always a shape
 
   hero-banner      brain with the connectome inside, statuses, one synapse: tools/brain_header.py
   memory-overview  curated links between kinds of neuron (desktop: bands; phone: matrix)
-  link-map         static overview of the public graph (desktop: seeded force layout; phone: list of clusters)
+  link-map         static overview of the public graph (tools/linkmap.py)
   evidence-strip   facts by status per direction tag, 100 % stacked bars with every count printed
 """
 from __future__ import annotations
 
 import math
 import re
-from pathlib import Path
 from collections import Counter
 
 from svg_engine import (C, DESKTOP_W, PHONE_W, Canvas, THEME, footer, header, plural_ru, text_w,
@@ -436,9 +435,7 @@ def evidence(lang: str, D: dict, w: int) -> str:
 
 # ------------------------------------------------------------------------------------------ driver
 def _plug(mod: str):
-    """A figure module in tools/ (integrated from a prototype); None while it has not arrived."""
-    if not (Path(__file__).with_name(f"{mod}.py")).exists():
-        return None
+    """A figure module in tools/."""
     import importlib
     return importlib.import_module(mod)
 
@@ -448,7 +445,7 @@ PLUGGED: set[str] = set()  # figures drawn by a plugged module: their descriptio
 
 def plugged(D: dict, out: dict) -> None:
     """Figures from separate modules, fed with the exported memory.json dict (D["_mj"]).
-    brain_header -> hero-banner · evidence_chart -> evidence-chart (new) · howbuilt -> howbuilt (new) · linkmap -> replaces link-map when it arrives."""
+    brain_header -> hero-banner · evidence_chart -> evidence-chart · howbuilt -> howbuilt, howbuilt-rules · linkmap -> link-map."""
     mj = D.get("_mj")
     if mj is None:
         return
@@ -458,8 +455,6 @@ def plugged(D: dict, out: dict) -> None:
                           ("howbuilt", "howbuilt-rules", lambda m, l, mob: m.howbuilt_svg(mj, l, mob, part="rules")),
                           ("linkmap", "link-map", lambda m, l, mob: (m.link_map_mobile_svg if mob else m.link_map_svg)(mj, l))):
         m = _plug(mod)
-        if m is None:
-            continue
         PLUGGED.add(name)
         for lang in ("en", "ru"):
             for mob in (False, True):

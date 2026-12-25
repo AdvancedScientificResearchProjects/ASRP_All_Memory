@@ -1,4 +1,4 @@
-"""Exercise the offline viewer's fact links without loading Cytoscape or the network."""
+"""Exercise the offline viewer (fact links, search, keyboard, wording) without the network."""
 import json
 from pathlib import Path
 import re

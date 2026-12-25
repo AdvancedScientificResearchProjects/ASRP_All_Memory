@@ -3,13 +3,12 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """check_visibility — nothing internal or closed reaches the public tree (ADR-0009 D5).
 
-    python3 tools/check_visibility.py              # V1–V5 on the public tree; exit 1 on errors when enforced
+    python3 tools/check_visibility.py              # V0–V5 and V7 on the public tree; exit 1 on errors when enforced
     python3 tools/check_visibility.py --selftest   # fixtures in tools/fixtures/visibility must behave
     python3 tools/check_visibility.py --files F…   # V4 and V7 on files outside the tree (files attached to a release, ADR-0020 D5)
     python3 tools/check_visibility.py --build-deny # private/rules/deny-terms.yaml -> rules/deny.hmac (needs MEMORY_DENY_KEY)
 
-Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, ADR-0009 D7). Before that the
-check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
+Enforcement: `rules/visibility.yaml: enforce: true` (ADR-0009 D7); with false the check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
 exist). VIS_REQUIRE_KEY=1 turns a missing key into an error; no CI template sets it.
 """
 import functools, hashlib, hmac, json, os, re, subprocess, sys, unicodedata
@@ -699,7 +698,7 @@ def main(a):
     by = {}
     for e in err:
         by[e.split()[0]] = by.get(e.split()[0], 0) + 1
-    print(f"visibility ({'enforced' if enforce else 'report only, ADR-0009 D7 pending'}): {len(err)} errors {dict(sorted(by.items()))}, {len(warn)} warnings")
+    print(f"visibility ({'enforced' if enforce else 'report only'}): {len(err)} errors {dict(sorted(by.items()))}, {len(warn)} warnings")
     for e in err[: (60 if enforce else 10)]:
         print("  ERROR", e)
     for w in warn:

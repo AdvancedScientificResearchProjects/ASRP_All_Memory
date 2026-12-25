@@ -1,14 +1,14 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """linkmap — the ASRP memory map "link map" figure (desktop 1000 wide + phone 380 wide, the engine canvases).
-Integrated from reports/proto/linkmap.py (2026-12-20): engine floors 14 / 12, height <= 1400, no leader over a node
+Engine floors 14 / 12, height <= 1400, no leader over a node
 (a label that would need one is listed under the map instead).
 
 Drop-in: `link_map_svg(data, lang)` and `link_map_mobile_svg(data, lang)` take the dict of docs/data/memory.json and
 return an SVG string. Pure stdlib, deterministic (fixed sunflower start, fixed iteration counts, coordinates rounded
 each step, ties broken by id), colours only by token name from tools/theme/asrp-dark.json.
 
-Method (desktop, 1200 wide):
+Method (desktop, 1000 wide):
   1. Scope: neurons with >= 1 public fact; links and suggested links whose two ends (a fact counts for its neuron) are drawn.
   2. Clusters = the corners in data["clusters"], on panels in two rows around a central channel (bus). Every order x
      split is scored (bus length weighted by links + shape + row balance) under a required width per panel.
@@ -16,11 +16,9 @@ Method (desktop, 1200 wide):
      and snapped to a hexagonal grid (no overlaps by construction), hubs first.
   4. Hierarchical bundling: every link that leaves a panel runs neuron -> root -> trunk -> lane -> trunk -> root ->
      neuron; one lane per pair of panels and link kind, lanes by interval colouring; never through a header.
-  5. Labels: the top 28 neurons by degree. Panels with >= 3 of them get side label columns (excentric labelling,
-     1-D stacking, leaders); others place locally (16 directions x 10 distances, then any free spot, with a leader).
+  5. Labels: the top 20 neurons by degree, placed locally (16 directions x 10 distances, then any free spot, with a leader).
   6. Edges: curated solid violet, suggested links dashed grey; opacity = lowest giving >= 3:1 on bg/bg2/panel/panel_hi.
-Phone (390 wide): one card per corner (dot strip, inside/outside link counts, top hubs): a summary, not a hairball.
-Run: python3 linkmap.py [--ru]   -> writes the SVGs next to this file and prints the metrics (JSON).
+Phone (380 wide): one card per corner (dot strip, inside/outside link counts, top hubs): a summary, not a hairball.
 """
 from __future__ import annotations
 

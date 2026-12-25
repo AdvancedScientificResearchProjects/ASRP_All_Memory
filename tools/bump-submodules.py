@@ -10,7 +10,7 @@ bump-submodules.py — обновляет gitlink-указатели субмо�
 Механика:
   1. Прочитать текущие записи .gitmodules (path/url/update) + текущий gitlink SHA каждого пути.
   2. Резолвить относительный `url` (`../repo.git`) в `owner/repo` относительно $GITHUB_REPOSITORY
-     (тот же org/owner, что и у asrp.memory — так устроены все текущие relative URL в .gitmodules).
+     (тот же org/owner, что и у этого репозитория — так устроены все текущие relative URL в .gitmodules).
   3. Запросить `gh api repos/<owner>/<repo>/commits/HEAD` (требует токен с read-доступом к репо —
      см. secrets.SUBMODULE_PAT в workflow) → получить SHA текущего HEAD default-ветки.
   4. Если SHA отличается от текущего gitlink — обновить индекс через

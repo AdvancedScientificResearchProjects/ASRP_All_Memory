@@ -7,10 +7,10 @@
     python3 tools/vnext_corpus.py --check    # stale/extra/missing copy, reverse(copy) == original, emit(copy) == original, exit 1 on error
     python3 tools/vnext_corpus.py --emit [--out DIR]   # step 4: rebuild the v2 tree from brain/vnext only (downgrade), compare with brain/facts
 
-Read-only for brain/facts/: the projection is migrate_vnext.forward, unchanged. Nothing consumes the copy yet.
+Read-only for brain/facts/: the projection is migrate_vnext.forward, unchanged. Readers: vnext_events, vnext_judge, vnext_support.
 --emit never writes brain/facts: without --out it emits to a temp dir and compares; with --out DIR it writes DIR/brain/facts/*.yaml
 (DIR must be outside brain/facts). The switch flag is rules/vnext-switch.yaml (canonical: v2|vnext); while it is v2 nothing else changes.
-canonical: vnext (not enabled yet): the copy is materialize(forward(brain/facts), replay(brain/vnext-edge-events.jsonl)), so a write
+canonical: vnext (enabled): the copy is materialize(forward(brain/facts), replay(brain/vnext-edge-events.jsonl)), so a write
 keeps journal verdicts; check compares with that and uses downgrade instead of reverse. canonical: v2 is byte-identical to before.
 Only documents of the public tree (brain/facts/*.yaml) are read; private/ is never opened.
 Documents that cannot be projected are listed with a reason in rules/vnext-exclusions.yaml.

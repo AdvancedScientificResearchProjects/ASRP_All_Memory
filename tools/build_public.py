@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
-"""build_public — the one generator of the public ASRP memory map (ADR-0011, proposed).
+"""build_public — the one generator of the public ASRP memory map (ADR-0011).
 
     python3 tools/build_public.py           # write everything below
     python3 tools/build_public.py --check   # 0 stale, 0 extra, two runs byte-identical, JSON-LD parses; exit 1 on drift
@@ -11,11 +11,12 @@ rules/visibility.yaml, decisions/ (titles and status lines) and changelog.yaml. 
 Writes:
   README.md, README.ru.md, llms.txt, CITATION.cff, CHANGELOG.md, CHANGELOG.ru.md
   docs/assets/visuals/*.svg (+ icons/)         tools/public_figures.py, engine tools/svg_engine.py (ported from the hub)
-  docs/data/memory.json, docs/data/memory.jsonld
+  docs/data/memory.json, docs/data/memory.jsonld, docs/data/feed.json, docs/data/changes/, docs/data/grounds.json,
+  docs/data/header-layout.json; docs/facts/; docs/preregistration/ and the research agenda; .asrp/project.yaml
   docs/graph/memory-map.html, docs/graph/README(.ru).md   viewer = graph/viewer_template.html + graph/libs/ (no CDN)
   publications/README(.ru).md, pages/{directions,projects,ideas,people}/README(.ru).md   (index pages)
   the marked region <!-- build_public:nav --> … <!-- /build_public:nav --> at the top of every story page in pages/**
-  views/** (wraps tools/gen_views.py)
+  views/** (wraps tools/gen_views.py); brain/vnext/ (write mode only)
 Every count is computed here; a number taken from a fact carries [f:<fact-id>]. One as_of is used everywhere:
 the latest of the facts' verification dates and the changelog release dates.
 """

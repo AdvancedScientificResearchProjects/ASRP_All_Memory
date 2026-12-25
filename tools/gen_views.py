@@ -10,6 +10,7 @@ timeline     — dated facts (as_of) in order: what happened when
 claims       — what ASRP says vs what documents show (stated / refuted / open), with honest wording
 open-questions — open facts (what does not add up / waits for the owner)
 conflicts    — registry of contradictions and open questions, public sides only (brain/conflicts.yaml, ADR-0016)
+current-state, hypotheses, corrections, evolution, evidence-map, identifiers — one page each
 briefs/<role> — external-safe facts only (external ok|caveat) grouped by direction, in say_en / say_ru:
                 investor · grant · media · newcomer · partner
                 (role briefs); evidence · factcheck · student · patents · data (who-you-are briefs, see EXTRA)
