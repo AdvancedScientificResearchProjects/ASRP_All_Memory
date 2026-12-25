@@ -515,6 +515,11 @@
 - id: banchenko-market
   name: Banchenko-Market (concept)
   name_ru: Banchenko-Market (концепция)
+  aliases:
+  - Banchenko-Market
+  - Banchenko Market
+  - Банченко-Маркет
+  - рынок Банченко
   kind: concept
   status: unknown
   since: null
@@ -833,7 +838,6 @@
   status: closed
   since: '2020-02-07'
   aliases:
-  - 'Era 2020-2021: esoteric school content'
   - era-2020-school-of-magic
   folded:
   - era-2020-school-of-magic
@@ -1065,8 +1069,6 @@
   - H-field
   - H-field theory
   - H-поле
-  - Hyperbolic field (H-field
-  - Pavlov–Kokarev
   - hyperbolic fields
   - гиперболических полей
   - гиперболического поля
@@ -1656,11 +1658,7 @@
   name_ru: Banchenko-Market — финансирование фундаментальной науки на блокчейне
   aliases:
   - 10.55186/2413046X_2023_8_8_414
-  - Banchenko Market
-  - Banchenko-Market
   - banchenko-market-nft-funding
-  - Банченко-Маркет
-  - рынок Банченко
   kind: work
   v1_type: publication
   status: active
@@ -1841,9 +1839,9 @@
   name_ru: QTDSA — массив датчиков отклонения времени
   aliases:
   - QTDSA
-  - Quantum Time Deviation Sensor Array (прежний заголовок README до 2026-07)
+  - Quantum Time Deviation Sensor Array
   - Quantum-Grade Time Deviation Sensor Array
-  - qtdsa-quantum-time-deviation-sensor-array (прежнее планируемое имя репо)
+  - qtdsa-quantum-time-deviation-sensor-array
   kind: project
   v1_type: project
   direction: rnd
@@ -1852,6 +1850,8 @@
   v1_extra:
   - maps/studies/qtdsa.md
   home: pages/projects/qtdsa.md
+  note: '"Quantum Time Deviation Sensor Array" was the README title until 2026-07-18; qtdsa-quantum-time-deviation-sensor-array
+    was the planned repository name, removed the same day.'
   visibility: public
 - id: quantum-resistant-ledger
   name: Quantum Resistant Ledger (QRL)
@@ -2479,6 +2479,8 @@
   visibility: public
 - id: telegram-electronics-md
   name: Telegram @electronics_MD
+  aliases:
+  - Enigma
   kind: channel
   v1_type: channel
   direction: media
@@ -2509,7 +2511,6 @@
   name: Theta Network Hackathon — Berlin
   aliases:
   - Theta EuroCon
-  - Theta Network
   - Theta hackathon
   kind: event
   v1_type: event
@@ -2522,7 +2523,6 @@
   name: Three-Dimensional Time framework
   aliases:
   - 3D-Time
-  - Kletetschka
   - Three-Dimensional Time
   - three-dimensional time
   - трёхмерное время
@@ -2670,20 +2670,18 @@
   name: U.S. Copyright Office
   aliases:
   - U.S. Copyright Office
-  - US Copyright
   - Бюро по авторским правам США
   kind: organization
   v1_type: institution
   direction: science
   status: unknown
   v1_status: verified
+  note: The U.S. Patent and Trademark Office (USPTO) is a separate office; the id keeps the earlier combined name.
   visibility: public
 - id: vadim-chernobrov
   name: Vadim Chernobrov
   aliases:
   - Chernobrov
-  - Kosmopoisk
-  - Космопоиск
   - Чернобров
   kind: person
   v1_type: person·external
