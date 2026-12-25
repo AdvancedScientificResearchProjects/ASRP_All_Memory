@@ -22,7 +22,7 @@ def numbers(text):
     text = re.sub(r"\b(\d\d)\.(\d\d)\.(\d{4})\b", r"\3-\2-\1", text)
     text = re.sub(r"\b(\d{1,2}) (%s)\.? (\d{4})" % "|".join(MONTHS), lambda m: f"{m[3]}-{MONTHS[m[2]]:02d}-{int(m[1]):02d}", text)
     text = re.sub(r"[A-Za-zА-Яа-яё]+", lambda m: WORDS.get(m[0].lower(), m[0]), text)
-    return set(re.findall(r"(?<![\w-])\d{4}-\d\d-\d\d(?![\w-])", text)) | set(re.findall(r"(?<![\w.-])\d+(?![\w-])", text))
+    return set(re.findall(r"(?<![\w-])\d{4}-\d\d-\d\d(?![\w-])", text)) | set(re.findall(r"(?<![\w.\-−])[+−-]?\d+(?:[.,]\d+)?(?![\w-])", text))
 
 
 class Intro(unittest.TestCase):
@@ -36,6 +36,9 @@ class Intro(unittest.TestCase):
                 with self.subTest(row=key, fact=fid):
                     self.assertIn(self.facts[fid]["external"], ("ok", "caveat"))
                     self.assertIn(self.facts[fid]["status"], ("proven", "stated"))
+
+    def test_numbers_keep_the_sign_and_the_fraction(self):
+        self.assertEqual(numbers("-424242 0.027 0.999"), {"-424242", "0.027", "0.999"})
 
     def test_numbers_and_dates_come_from_the_cited_facts(self):
         for key, row in DOC["rows"].items():
