@@ -402,6 +402,9 @@
   direction: media
   status: active
   v1_status: verified
+  folded:
+  - gitex-ai-central-asia-2026
+  - traktor-camp-6
   visibility: public
 - id: asrp-too-pnir-kazakhstan
   name: ASRP ТОО ПНИР (Kazakhstan)
@@ -753,14 +756,6 @@
   status: unknown
   v1_status: external-unverified
   visibility: public
-- id: dohoo
-  name: DOHOO — multi-platform publisher class
-  kind: method
-  v1_type: tooling-class
-  direction: media
-  status: unknown
-  v1_status: verified
-  visibility: public
 - id: drift-patent
   name: ASRP.drift patent application (Kazakhstan)
   aliases:
@@ -952,18 +947,6 @@
   ids:
     kz_patent: KZ 2025/1096.1
   v1_status: verified
-  visibility: public
-- id: gitex-ai-central-asia-2026
-  name: GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty)
-  name_ru: GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы)
-  aliases:
-  - GITEX AI Central Asia
-  - GITEX AI Central Asia & Caucasus
-  kind: event
-  v1_type: event
-  direction: media
-  status: unknown
-  v1_status: draft
   visibility: public
 - id: global-forecasting-system
   name: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
@@ -1502,14 +1485,8 @@
   direction: media
   status: planned
   v1_status: verified
-  visibility: public
-- id: pinterest-hourly-automation
-  name: Pinterest hourly-automation — SEO discovery class
-  kind: method
-  v1_type: tooling-class
-  direction: media
-  status: unknown
-  v1_status: verified
+  folded:
+  - pinterest-hourly-automation
   visibility: public
 - id: portfolio
   name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
@@ -2582,18 +2559,6 @@
   since: '2026-01-26'
   origin: sleep:B1
   visibility: public
-- id: traktor-camp-6
-  name: Traktor CAMP 6 (5–7 June 2026, Moldova)
-  name_ru: Traktor CAMP 6 (5–7 июня 2026, Молдова)
-  aliases:
-  - Traktor CAMP
-  - Traktor CAMP 6
-  kind: event
-  v1_type: event
-  direction: media
-  status: unknown
-  v1_status: draft
-  visibility: public
 - id: uap
   name: UAP direction (unidentified aerial phenomena)
   name_ru: Направление UAP (неопознанные аномальные явления)
@@ -2725,6 +2690,8 @@
   direction: media
   status: unknown
   v1_status: verified
+  folded:
+  - dohoo
   visibility: public
 - id: vk-planned
   name: VK (planned)

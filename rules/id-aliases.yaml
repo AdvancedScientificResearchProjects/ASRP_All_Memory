@@ -49,4 +49,44 @@
   facts: 0
   reason: empty node without demand; owner decision, round 4
   as_of: '2026-12-21'
+- id: dohoo
+  folded_into: vidrush
+  name: DOHOO — multi-platform publisher class
+  name_ru: DOHOO — класс инструментов для публикации на многих площадках
+  kind: method
+  direction: media
+  v1_status: verified
+  facts: 0
+  reason: no facts, links or page; its only content is in vidrush.derivative-fanout
+  as_of: '2026-12-25'
+- id: pinterest-hourly-automation
+  folded_into: pinterest-boards-planned
+  name: Pinterest hourly-automation — SEO discovery class
+  name_ru: Почасовая автоматизация Pinterest — класс инструментов для поиска аудитории
+  kind: method
+  direction: media
+  v1_status: verified
+  facts: 0
+  reason: no facts, links or page; its only content is in pinterest-boards-planned.planned
+  as_of: '2026-12-25'
+- id: gitex-ai-central-asia-2026
+  folded_into: asrp-tech
+  name: GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty)
+  name_ru: GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы)
+  kind: event
+  direction: media
+  v1_status: draft
+  facts: 0
+  reason: no facts, links or page; its place and dates are in asrp-tech.site-events-2025-2026
+  as_of: '2026-12-25'
+- id: traktor-camp-6
+  folded_into: asrp-tech
+  name: Traktor CAMP 6 (5–7 June 2026, Moldova)
+  name_ru: Traktor CAMP 6 (5–7 июня 2026, Молдова)
+  kind: event
+  direction: media
+  v1_status: draft
+  facts: 0
+  reason: no facts, links or page; its place and dates are in asrp-tech.site-events-2025-2026
+  as_of: '2026-12-25'
 # Fact rename rows use {kind: fact, id: <retired-fact-id>, superseded_by: <live-fact-id>}.
