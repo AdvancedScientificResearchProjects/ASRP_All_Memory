@@ -828,8 +828,6 @@
   kind: era
   status: closed
   since: '2017'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2020-school
   name: 'Era 2020-2022: Banchenko''s courses on dreaming and artifacts; first press columns'
@@ -850,8 +848,6 @@
   kind: era
   status: closed
   since: '2023'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2024-kz
   name: 'Era 2024: Kazakhstan entity, media licence'
