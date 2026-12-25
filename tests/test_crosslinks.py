@@ -54,7 +54,7 @@ class RouteTest(unittest.TestCase):
             self.assertTrue((b.ROOT / to).exists(), to)
 
     def test_llms_keeps_the_reader_in_one_revision(self):
-        text = (b.ROOT / "llms.txt").read_text(encoding="utf-8")
+        text = b.llms(b.load(), {"json": "1 MB", "jsonld": "1 MB"})  # what the generator writes, not the committed file
         lines = [ln for ln in text.splitlines() if "/main/" in ln]
         self.assertEqual(len(lines), 1, lines)  # /blob/main/ included
         self.assertTrue(lines[0].endswith(b.RAW + "llms.txt"), lines[0])

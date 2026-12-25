@@ -1,10 +1,12 @@
 """Names and job titles the generators cut out of longer texts."""
+import re
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import build_public as b  # noqa: E402
+import current_state  # noqa: E402
 import linkmap  # noqa: E402
 
 
@@ -17,6 +19,13 @@ class Names(unittest.TestCase):
 
     def test_index_state_is_russian_only_on_russian_pages(self):
         self.assertEqual([b.state_of({"status": "dormant"}, lang) for lang in ("en", "ru")], ["`dormant`", "затихло"])
+        D = b.load()
+        for key in ("projects", "ideas", "flows"):
+            pages = {lang: re.findall(r"^\| .*<br>(.+?) \| \d+ \|", b.index_page(D, key, lang), re.M) for lang in ("en", "ru")}
+            self.assertTrue(pages["en"], key)
+            self.assertEqual([current_state.word(s.strip("`"), True) for s in pages["en"]], pages["ru"], key)
+            for lang, want in (("en", r"`[a-z]+`"), ("ru", r"[а-яё ]+")):
+                self.assertEqual([s for s in pages[lang] if not re.fullmatch(want, s)], [], (key, lang))
 
 
 class JobTitle(unittest.TestCase):
@@ -29,6 +38,13 @@ class JobTitle(unittest.TestCase):
         self.assertEqual(self.title("Ann Example is the Founder of ASRP and its Chief Engineer (CE)."), "Founder and Chief Engineer (CE)")
         self.assertIsNone(self.title("Ann Example is named in the team table."))
         self.assertIsNone(b.job_title({"fact": None}))
+
+    def test_the_export_prints_the_title_or_no_key(self):
+        D = b.load()
+        want = {p["id"]: b.job_title(p) for p in D["people"] if "external" not in p["type"]}
+        got = {n["identifier"]: n["jobTitle"] for n in b.memory_jsonld(D)["@graph"] if "jobTitle" in n}
+        self.assertTrue(got)
+        self.assertEqual(got, {i: t for i, t in want.items() if t})
 
 
 if __name__ == "__main__":

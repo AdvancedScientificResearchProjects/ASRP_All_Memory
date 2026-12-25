@@ -7,7 +7,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 try:
     import check_knowledge as ck
-except ImportError:
+except ModuleNotFoundError as e:
+    if e.name != "jsonschema":
+        raise
     ck = None
 
 
