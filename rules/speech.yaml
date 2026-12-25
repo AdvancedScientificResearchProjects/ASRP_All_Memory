@@ -1,20 +1,20 @@
 # Speech rules — how ASRP may talk outside (rules/schema.md §6). Used by tools/check.py on any text.
 # pattern: Python regex, case-insensitive. unless: if this regex matches the same sentence, it's fine (negation/caveat).
 - id: company-patent
-  pattern: "(патент\\w*\\s+(компании|ASRP|ТОО|LLC))|((company|ASRP)['’]?s?\\s+patents?)"
-  unless: "не\\s|not\\s|no\\s"
+  pattern: "((?<!хаб\\s)(?<!хаба\\s)(?<!хабе\\s)(?<!хабу\\s)(?<!хабом\\s)\\bпатент\\w*\\s+(компании|ASRP|ТОО|LLC))|(\\b(company|ASRP)['’]?s?\\s+patents?\\b(?!\\s+hub))"
+  unless: "\\bне\\s|\\bnot\\s|\\bno\\s"
   say: "Patent applications are filed by the inventors as individuals; no assignment to an ASRP entity is documented."
   source: decisions/ADR-0005-memory-v2-brain.md
 - id: application-granted
   pattern: "(выдан\\w*\\s+патент|патент\\w*\\s+выдан|granted\\s+patent|patent\\s+(was\\s+)?granted|действующ\\w+\\s+патент)"
-  unless: "не\\s+выдан|not\\s+(yet\\s+)?granted|no\\s+patent"
+  unless: "\\bне\\s+выдан|\\bnot\\s+(yet\\s+|a\\s+)?granted|\\bno\\s+patent"
   say: "Say 'patent application No. … (stage: …)'; no ASRP-related patent grant is documented."
-  source: materials/identifiers.md
+  source: brain/facts/kazpatent.yaml
 - id: application-valid
   pattern: "(заявк\\w+(?:[^.]|\\.\\d){0,80}действител\\w*|application(?:[^.]|\\.\\d){0,80}\\b(valid|in force)\\b|\\d{4}/\\d{4}\\.\\d[^.]{0,40}\\b(is valid|действител\\w*))"
-  unless: "не\\s|not\\s"
+  unless: "\\bне\\s|\\bnot\\s"
   say: "An application is not 'valid'; state its number and documented stage."
-  source: scripts/check-consistency.py
+  source: brain/facts/kazpatent.yaml
 - id: kz-37070
   pattern: "37070"
   unless: "не\\s+(выдан|подтвержд)|not\\s+(granted|confirmed)|unconfirmed|не подтвержд"
@@ -23,40 +23,40 @@
 - id: peer-reviewed-journal
   pattern: "(рецензируем\\w*|peer[- ]reviewed)"
   unless: "не\\s+рецензир|not\\s+peer|self-published|самоизда"
-  say: "ASRP.science is self-published by ASRP (DOI prefix 10.66082 registered by ASRP LLC); no external peer review is documented."
-  source: materials/identifiers.md
+  say: "If this is about ASRP.science: it is self-published by ASRP (DOI prefix 10.66082 registered by ASRP LLC); no external peer review is documented. If it is about an outside paper, name its journal."
+  source: brain/facts/asrp-science.yaml
 - id: clinically-validated
   pattern: "(клинически\\s+(валидир|подтвержд|доказ)\\w*|clinically\\s+(validated|proven|tested))"
-  unless: "не\\s|not\\s|no\\s"
+  unless: "\\bне\\s|\\bnot\\s|\\bno\\s"
   say: "No clinical validation is documented; say 'research prototype / study protocol'."
-  source: materials/claims-ledger.md
+  source: brain/facts/pub-inspira-x-validation.yaml
 - id: student-counters
   pattern: "(250\\s?[kк]\\+?|250\\s?000)\\s*(student|студент|ученик)|1\\s?800\\+?\\s*(course|курс)"
   unless: "не\\s+подтвержд|unverified|not verified|заявлено"
   say: "Landing counters (250K students, 1 800 courses) are not supported by any source."
   source: materials/claims-ledger.md
 - id: gov-labs-partnership
-  pattern: "(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)[^\n]{0,60}(partner|сотрудни|партнер|партнёр|cooperat|collaborat|грант от|grant from)"
-  unless: "не\\s|not\\s|no\\s|rejected|отклон"
+  pattern: "\\b(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)\\b[^\n]{0,60}(partner|сотрудни|партнер|партнёр|cooperat|collaborat|грант от|grant from)|((partner|cooperat|collaborat)\\w*\\s+with|grants?\\s+from|(сотрудни|партн[её]р)\\w*\\s+с|грант\\w*\\s+от)\\b[^\n]{0,60}\\b(DoE|Department of Energy|Los Alamos|LANL|Stanford|DARPA)\\b"
+  unless: "\\bне\\s|\\bnot\\s|\\bno\\s|rejected|отклон"
   say: "No partnership with DoE/LANL/Stanford/DARPA is documented (DARPA portal access is registration, not an award)."
-  source: materials/claims-ledger.md
+  source: brain/facts/doe-los-alamos.yaml
 - id: llp-holds-portfolio
   pattern: "(ТОО|LLP)[^\n]{0,40}(держ\\w+|влад\\w+|hold\\w*|own\\w*)[^\n]{0,30}(портфел|патент|portfolio|patent)"
-  unless: "не\\s|not\\s"
+  unless: "\\bне\\s|\\bnot\\s"
   say: "The KZ LLP is the correspondence address and fee payer of the applications, not the applicant or holder."
-  source: materials/identifiers.md
+  source: brain/facts/kazpatent.yaml
 - id: asrp-has-patents
   pattern: "((ASRP|АСРП)\\s+(has|owns|holds|имеет|владеет|держит)\\s+(\\w+\\s+)?(patents?|патент\\w*))|(у\\s+ASRP\\s+(есть|\\w+)\\s+патент)"
-  unless: "не\\s|not\\s|no\\s|application|заявк"
+  unless: "\\bне\\s|\\bnot\\s|\\bno\\s|application|заявк"
   say: "Patent applications are filed by the inventors as individuals; no grant is documented."
-  source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md
+  source: brain/facts/kazpatent.yaml
 - id: eight-patents
-  pattern: "(eight|8|восемь|8)\\s+(patents|патентов)|7\\s*KZ\\s*\\+\\s*1\\s*PCT"
-  unless: "не\\s|not\\s|do not|never"
+  pattern: "\\b(seven|eight|7|8|семь|восемь)\\s+(patents|патентов)|7\\s*KZ\\s*\\+\\s*1\\s*PCT"
+  unless: "\\bне\\s|\\bnot\\s|do not|never"
   say: "Six numbered Kazakh applications are documented; none is documented as granted."
   source: brain/facts/kazpatent.yaml
 - id: vau-gfs
   pattern: "VAu\\s?001-?625-?508"
-  unless: "не\\s|not\\s|unconfirmed|false"
+  unless: "\\bне\\s|\\bnot\\s|unconfirmed|false"
   say: "VAu 001-625-508 is unconfirmed; the GFS copyright on record is TXu002114560."
   source: brain/facts/copyright-txu002114560.yaml

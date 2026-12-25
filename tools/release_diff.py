@@ -450,7 +450,8 @@ def corrections_page(root, tr, prefix):
              + f"[{tr('Changelog', 'Журнал изменений')}]({prefix}{tr('CHANGELOG.md', 'CHANGELOG.ru.md')})", ""]
     docs = ready_docs(root)
     if not docs:
-        lines += [tr("No release with a list of changes yet.", "Выпуска со списком изменений пока нет."), ""]
+        lines += [tr("No release with a list of changes yet. Claims that this memory already marks as refuted are in [Claims vs documents](claims.md).",
+                     "Выпуска со списком изменений пока нет. Утверждения, которые память уже считает опровергнутыми, — на странице [«Заявления и документы»](claims.md)."), ""]
     lang = tr("en", "ru")
     for v, doc in docs:
         pub = exported(root, v, doc)

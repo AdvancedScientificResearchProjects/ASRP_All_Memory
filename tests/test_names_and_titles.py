@@ -15,8 +15,8 @@ class Names(unittest.TestCase):
         self.assertEqual(linkmap.short_name(e, "en", 10 ** 6, 14), e["name"])
         self.assertEqual(b.short_name({"id": "x", "name": "Two words (a note: more)"}), "Two words")
 
-    def test_index_state_is_russian_only_on_russian_pages(self):
-        self.assertEqual([b.state_of({"status": "dormant"}, lang) for lang in ("en", "ru")], ["`dormant`", "затихло"])
+    def test_index_state_is_a_word_in_the_language_of_the_page(self):
+        self.assertEqual([b.state_of({"status": "dormant"}, lang) for lang in ("en", "ru")], ["dormant", "затихло"])
 
 
 class Indexes(unittest.TestCase):

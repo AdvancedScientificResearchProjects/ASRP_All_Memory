@@ -444,6 +444,19 @@ def state_words(state, card, tr):
             f"{tr('outside use', 'вовне')}: {outside} · {tr('record', 'запись')}: {record}")
 
 
+def level_word(level, tr):
+    return tr("level not set", "уровень не указан") if level == "unknown" else level
+
+
+def support_word(support, tr):
+    """Words of tools/fact_support.py; `disputed` and `refuted` exist only in this replay."""
+    own = {"disputed": ("disputed", "оспаривается"), "refuted": ("contradicts", "противоречит")}
+    if support in own:
+        return tr(*own[support])
+    import fact_support
+    return tr(fact_support.SUPPORT["en"][support], fact_support.SUPPORT["ru"][support])
+
+
 def render(root, facts, public, out, write, tr):
     """Expose only permitted card IDs. No free-form source text is interpolated."""
     path = root / "brain/evidence-events.jsonl"
@@ -454,8 +467,15 @@ def render(root, facts, public, out, write, tr):
     as_at = max(e["recorded"] for e in rows)
     title = tr("Evidence history", "История свидетельств")
     index = [f"# {title}", "", tr(
-        "Dates mark the scope of the record and its check. A source check does not establish the effect.",
-        "Даты обозначают срез записи и её проверку. Сверка с источником не доказывает эффект."), ""]
+        "Each line is one recorded statement with a link to its history. After it stand two marks. First, the evidence level: "
+        "E0, claimed only, no document shows data; E1, a document exists, but the data are not shown or not reproducible; E2, shown on "
+        "data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication or "
+        "documented external peer review. Then what the cited source does for the recorded wording. A source check does not establish the effect.",
+        "Каждая строка — одна записанная формулировка со ссылкой на её историю. После неё две пометки. Сначала уровень свидетельства: "
+        "E0 — только заявлено, документа с данными нет; E1 — документ есть, но данные не показаны или не воспроизводимы; E2 — показано на "
+        "данных, анализ воспроизводим; E3 — показано с предрегистрацией, сделанной до данных; E4 — независимый повтор или "
+        "задокументированное внешнее рецензирование. Затем — что даёт для этой формулировки указанный источник. Сверка с источником не "
+        "доказывает эффект."), ""]
     project_path = out / "evolution" / "research-projects.md"
     index.extend([f"[{tr(*project_events.TITLE)}](evolution/research-projects.md)", ""])
     visible_claims = set()
@@ -469,7 +489,9 @@ def render(root, facts, public, out, write, tr):
             continue
         require(re.fullmatch(r"[a-z0-9.-]+", key), "bad page id")
         visible_claims.add(key)
-        index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
+        said = tr(check_quotations.verdict(f) + check_quotations.say_text(f), check_quotations.verdict(f, True) + check_quotations.say_text(f, True))
+        index.append(f"- {said} ([{tr('history', 'история')}](evolution/{key}.md)) · {level_word(state['evidence'], tr)} · "
+                     f"{tr('source', 'источник')}: {support_word(state['support'], tr)}")
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
                  tr(check_quotations.verdict(f) + f["say_en"], check_quotations.verdict(f, True) + f["say_ru"]), "",
                  record_dates(f, as_at, tr), "",

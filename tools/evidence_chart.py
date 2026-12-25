@@ -77,12 +77,12 @@ T = {
 # short display names for corners (neuron id -> label); unknown ids fall back to the id
 CORNER = {
     "en": {"arcanum12th-documents": "Arcanum12th school texts", "media-documents": "ASRP.media documents",
-           "asrp-press": "Press corpus", "asrp-ecosystem-map": "Ecosystem map",
+           "asrp-press": "Press corpus", "science-documents": "ASRP.science documents", "asrp-ecosystem-map": "Ecosystem map",
            "research-hub": "Research hub (reports)", "uap-reverse-engineering": "UAP reverse engineering",
            "hyperbolic-blood-plasma": "Hyperbolic · blood plasma", "hyperbolic-saccharomyces": "Hyperbolic · yeast",
            "hyperbolic-agricultural": "Hyperbolic · agricultural", "qtdsa": "QTDSA sensor array"},
     "ru": {"arcanum12th-documents": "Тексты школы Arcanum12th", "media-documents": "Документы ASRP.media",
-           "asrp-press": "Корпус прессы", "asrp-ecosystem-map": "Карта экосистемы",
+           "asrp-press": "Корпус прессы", "science-documents": "Документы ASRP.science", "asrp-ecosystem-map": "Карта экосистемы",
            "research-hub": "Хаб исследований (отчёты)", "uap-reverse-engineering": "UAP: обратная разработка",
            "hyperbolic-blood-plasma": "Гиперб. поле · плазма крови", "hyperbolic-saccharomyces": "Гиперб. поле · дрожжи",
            "hyperbolic-agricultural": "Гиперб. поле · агро", "qtdsa": "QTDSA, массив датчиков"},

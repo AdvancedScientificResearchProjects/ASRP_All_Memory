@@ -85,7 +85,7 @@ README, `llms.txt`, index pages, `docs/` (except `docs/agents/`, `docs/VERIFY*.m
   Never write "proven" / "доказано" about a documented fact. *Source support* on a card says whether the cited sources carry the claim; "not checked" is part of the answer.
   Say "stated"/"not documented" when that is the status. Weak links are never evidence.
 - Patents: **application ≠ granted**; applicants are **individuals**, not an ASRP entity; never "company patent".
-  ASRP.science is ASRP's **own imprint**: the journal states it is peer-reviewed; no review records are documented. No clinical validation exists.
+  ASRP.science is ASRP's **own imprint**: the journal is self-published; no peer review is documented. No clinical validation exists.
 - Consistency is by design: each number/date lives in ONE fact; pages cite it. `python3 tools/check.py --schema` checks
   schema, fact refs and PII; `--cites` checks source lines; text mode applies `rules/speech.yaml` (granted, 'valid'
   application, company patent, peer-reviewed, LLP holds, clinically validated, landing counters).

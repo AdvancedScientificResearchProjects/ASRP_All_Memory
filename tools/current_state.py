@@ -58,8 +58,10 @@ def render(ents, facts, T, esc, name, card, words):
            "- **затихло**: существует, но больше года ничего не публиковало."),
          T("- **not established**: the sources do not document a state, or only a label says so.",
            "- **не установлено**: источники не документируют состояние, или о нём говорит только метка."), "",
-         T("*Documented* and *stated* say what the sentence rests on: a document of the owning hub, or a web page or the project's own list. \"Source: not checked\" means that a second, separate check of the source is not recorded. Quote the state with its date.",
-           "Слова «задокументировано» и «заявлено» говорят, на чём держится фраза: на документе профильного хаба либо на веб-странице или собственном списке проекта. Пометка «источник: не проверено» значит, что вторая, отдельная сверка с источником не записана. Приводите состояние вместе с датой.")]
+         T("*Documented*, *stated* and *open* say what the sentence rests on: a document of the owning hub; a web page or the project's own list; or nothing yet that settles the state. \"Source: not checked\" means that a second, separate check of the source is not recorded. Quote the state with its date.",
+           "Слова «задокументировано», «заявлено» и «открыто» говорят, на чём держится фраза: на документе профильного хаба; на веб-странице или собственном списке проекта; или на том, что состояние пока ничем не установлено. Пометка «источник: не проверено» значит, что вторая, отдельная сверка с источником не записана. Приводите состояние вместе с датой."), "",
+         T("Names used below: the *Research Hub* is ASRP's public repository of studies and reports; the *ecosystem map* is ASRP's own public description of its projects; the *channel inventory* is the list of media and channels in that map; *the site* is asrp.tech.",
+           "Названия в таблицах: Research Hub — публичный репозиторий исследований и отчётов ASRP; карта экосистемы — собственное публичное описание проектов ASRP; перечень каналов — список медиа и каналов в этой карте; «сайт» — asrp.tech.")]
     for k in KINDS:
         rows = sorted((e for e in mem if e["kind"] == k), key=lambda e: name(e).lower())
         if not rows:
