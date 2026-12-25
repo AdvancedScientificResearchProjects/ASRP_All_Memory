@@ -862,8 +862,6 @@
   kind: era
   status: unknown
   since: '2024'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2025-patents
   name: 'Era 2025: patent filings, accreditations, LLC reinstatement'
@@ -871,8 +869,6 @@
   kind: era
   status: unknown
   since: '2025'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2026-studies
   name: 'Era 2026: hyperbolic-field studies, self-published journal'
@@ -880,8 +876,6 @@
   kind: era
   status: unknown
   since: '2026'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: extrasensory
   name: 'Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)'
