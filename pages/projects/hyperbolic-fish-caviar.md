@@ -31,7 +31,7 @@ The fish caviar study is named in ASRP's hyperbolic-field study family. The rese
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) (DOI 10.17605/OSF.IO/JGT3H) is an OSF project titled as the yeast fermentation study, not a registration. No registration identifier for the fish-caviar study is documented [f:hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h). |
+| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) (DOI 10.17605/OSF.IO/JGT3H) is an OSF project titled as the yeast fermentation study, not a registration. It does not establish pre-registration of this study [f:hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h). |
 | Raw data public | Not documented in public facts. |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |

@@ -668,7 +668,7 @@ def schema(nested=True):
         fext[old] = fext[target]
     pages = 0
     for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
-              "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people", "publications"):
+              "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
             t = f.read_text(); rel = f.relative_to(ROOT)
@@ -705,6 +705,8 @@ def schema(nested=True):
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
+    for f in sorted((ROOT / "publications").glob("*.md")):  # generated index of works: no neuron and no front matter
+        err += page_external(f.relative_to(ROOT), f.read_text(), fext)
     cerr, ncon = conflicts(fids, fext, fvis)
     err.extend(cerr)
     if not err:

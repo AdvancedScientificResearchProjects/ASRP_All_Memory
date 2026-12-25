@@ -31,7 +31,7 @@ The plants study is named in ASRP's hyperbolic-field study family. As of 2026-11
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) (DOI 10.17605/OSF.IO/JGT3H) is an OSF project titled as the yeast fermentation study, not a registration. No registration identifier for the plants study is documented [f:hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h). |
+| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) (DOI 10.17605/OSF.IO/JGT3H) is an OSF project titled as the yeast fermentation study, not a registration. It does not establish pre-registration of this study [f:hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h). |
 | Raw data public | The plant material found in memory sat in the agricultural study repository on 2026-11-20 [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
