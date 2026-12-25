@@ -10,7 +10,7 @@ from build_public import fact_dates, front, NAV_B
 class FactDates(unittest.TestCase):
     def test_precision_and_context(self):
         fm = {"updated": "2026-12-21", "fact_dates": {"demo.event": "Event"}}
-        data = {"F": {"demo.event": {"_e": "demo", "as_of": "2023-05", "checked": "2025-01-01"}}}
+        data = {"F": {"demo.event": {"_e": "demo", "as_of": "2023-05", "checked": "2025-01-01", "external": "ok"}}}
         for suffix, heading in [(".md", "Fact dates"), (".ru.md", "Даты фактов")]:
             s = fact_dates(data, "pages/context/demo" + suffix, fm)
             self.assertIn(heading, s)
