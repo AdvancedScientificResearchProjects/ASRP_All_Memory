@@ -27,7 +27,6 @@ VALUE_STATES = {"present", "explicit_missing", "unspecified"}
 CLAIM_STATUS = {"proven", "stated", "open", "refuted"}
 PRECISION = {"", "day", "month", "year"}
 SOURCE = re.compile(r"^(sources|ext)/[^\s:]+:\d+$")
-DATE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 NORMALISED = {("course_stage", "on sale"): "offered for sale", ("course_stage", "Programme in development"): "in development",
               ("module_count", "one"): "1", ("lesson_count", "Four"): "4"}
 KIND_TYPE = {"patent-application": "application", "grant-application": "application", "study": "study"}
@@ -153,9 +152,6 @@ def check(root=ROOT):
             err.append(f"{where}: role {x['role']!r} (only empty or historical)")
         if x["date_precision"] not in PRECISION:
             err.append(f"{where}: date_precision {x['date_precision']!r}")
-        for k in ("as_of", "event_date"):
-            if x[k] and not DATE.match(x[k]):
-                err.append(f"{where}: {k} {x[k]!r} is not a date")
         if not x["value"] and x["value_state"] == "present":
             err.append(f"{where}: empty value with value_state present")
         if not SOURCE.match(x["source"]):

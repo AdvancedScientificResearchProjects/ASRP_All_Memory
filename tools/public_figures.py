@@ -355,6 +355,12 @@ def _ev_counts(lang, cnt):
     return " · ".join(f'{cnt[s]} {t["st"][s]}' for s in STATUSES)
 
 
+def _ev_desc(lang: str, D: dict) -> str:
+    t = T[lang]
+    return (f'{t["ev_t"](D["n"]["facts"])}. {t["ev_s"]} ' +
+            "; ".join(f'{(grp + ": ") if grp else ""}{lab}: {_ev_counts(lang, cnt)}' for lab, cnt, grp in _ev_rows(lang, D)) + ".")
+
+
 def evidence(lang: str, D: dict, w: int) -> str:
     t, cv = T[lang], Canvas(w, THEME)
     pad = 28 if w == DESKTOP_W else 20
@@ -428,8 +434,7 @@ def evidence(lang: str, D: dict, w: int) -> str:
             cx += ww
         y = max(cy, y + 17 * (len(wrap(label, fs, LW - 16, True)) if LW else 0)) + 16
     y = footer(cv, lang, y + 4, t["src"])
-    desc = (f'{t["ev_t"](D["n"]["facts"])}. {t["ev_s"]} ' +
-            "; ".join(f'{(grp + ": ") if grp else ""}{lab}: {_ev_counts(lang, cnt)}' for lab, cnt, grp in _ev_rows(lang, D)) + ".")
+    desc = _ev_desc(lang, D)
     return cv.svg(y, t["ev_t"](D["n"]["facts"]), desc)
 
 
@@ -474,7 +479,7 @@ def build(D: dict) -> dict[str, str]:
     return out
 
 
-DESCS = {"memory-overview": _ov_desc}
+DESCS = {"memory-overview": _ov_desc, "evidence-strip": _ev_desc}
 
 
 def desc(name: str, lang: str, D: dict) -> str:
@@ -483,10 +488,6 @@ def desc(name: str, lang: str, D: dict) -> str:
         import html
         m = re.search(r"<desc[^>]*>(.*?)</desc>", D["_svg"][f"{name}.{lang}.svg"], re.S)
         return html.unescape(m.group(1))
-    if name == "evidence-strip":
-        t = T[lang]
-        return (f'{t["ev_t"](D["n"]["facts"])}. {t["ev_s"]} ' +
-                "; ".join(f'{(grp + ": ") if grp else ""}{lab}: {_ev_counts(lang, cnt)}' for lab, cnt, grp in _ev_rows(lang, D)) + ".")
     return DESCS[name](lang, D)
 
 

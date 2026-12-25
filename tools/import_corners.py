@@ -420,7 +420,6 @@ CONTENT = {
                           ["partnerships hub documents"], None),
                          ("describes", "private:partnerships_parent")),  # client neuron id lives in private/ (ADR-0009)
 }
-STUDY_ENTITY = {"axionetic-art": "asrp-art"}   # research corner slug → neuron, where they differ (as ENTITY above)
 # Passing hub claims that touch commerce, money, IP or how named people are titled/credited: owner proposals, not facts
 # (AGENTS.md laws; owner/proposals/content-corners-2026-12-09.md). Explicit, so the routing is reviewable.
 ROUTE = {
@@ -642,7 +641,7 @@ def content_links(corners: list[dict], ids: set[str]) -> dict[str, tuple[list[di
         strong, weak = {}, {}
         src = lambda cid: f"{c['prefix']}/knowledge/claims.yaml:{line_of(c['cp'], cid)}"
         for cid, corner, rel, mem in c["research"]:
-            tgt = STUDY_ENTITY.get(corner, corner)
+            tgt = ENTITY.get(corner, corner)
             if tgt not in ids:
                 print(f"  skip link {c['slug']} <-> {mem}: no neuron {tgt}"); continue
             if rel == "explains":
@@ -736,7 +735,7 @@ def content_main(args: list[str]) -> int:
     """python3 tools/import_corners.py --content <corner-slug>=<corner checkout> ...  (all content corners at once)."""
     ents_path = ROOT / "brain" / "entities.yaml"
     ents = yaml.safe_load(ents_path.read_text(encoding="utf-8"))
-    ids = {e["id"] for e in ents} | set(STUDY_ENTITY.values())
+    ids = {e["id"] for e in ents} | set(ENTITY.values())
     if args[:1] == ["--adopt-legacy"]:   # one-time: wrap links written before per-corner markers
         rep = adopt_legacy(ROOT / "brain" / "links", {v[0]: k for k, v in CONTENT.items()})
         print(json.dumps(rep, indent=1, ensure_ascii=False)); return 0
