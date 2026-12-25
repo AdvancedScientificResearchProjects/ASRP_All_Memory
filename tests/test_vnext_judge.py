@@ -1,6 +1,7 @@
 """ADR-0014: tools/vnext_judge.py and verdict materialization in vnext_corpus. Isolated temp git repos; class Real reads this repository."""
 import argparse
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -18,10 +19,11 @@ from test_migrate_vnext import m, sample  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 SID = "catalog.entries"
+GIT_ENV = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}  # not the user's git config
 
 
 def git(root, *a):
-    subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a], check=True, capture_output=True)
+    subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a], check=True, capture_output=True, env=GIT_ENV)
 
 
 def args(**kw):
@@ -354,10 +356,10 @@ class BaseCheck(Base):
         """A bare repo whose `main` holds `journal`; the work repo gets it as origin."""
         remote = Path(self.tmp.name + "-remote")
         self.addCleanup(lambda: __import__("shutil").rmtree(remote, ignore_errors=True))
-        subprocess.run(["git", "init", "-q", "--bare", str(remote)], check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q", "--bare", str(remote)], check=True, capture_output=True, env=GIT_ENV)
         w = Path(self.tmp.name + "-w")
         self.addCleanup(lambda: __import__("shutil").rmtree(w, ignore_errors=True))
-        subprocess.run(["git", "init", "-q", str(w)], check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q", str(w)], check=True, capture_output=True, env=GIT_ENV)
         (w / ve.JOURNAL).parent.mkdir(parents=True)
         (w / ve.JOURNAL).write_bytes(journal)
         git(w, "add", "-A")
@@ -403,7 +405,7 @@ class BaseCheck(Base):
         head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
         git(root, "fetch", "-q", "origin", "main")
         merge = subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", "commit-tree", tree, "-p", sha, "-p", head,
-                                "-m", "merge"], capture_output=True, text=True).stdout.strip()
+                                "-m", "merge"], capture_output=True, text=True, env=GIT_ENV).stdout.strip()
         git(root, "reset", "-q", "--hard", merge)
         (root / ve.JOURNAL).write_bytes(b'{"a": 1}\n{"b": 2}\n')
         # main moves while the job runs: its tip holds a line the merge ref has not got

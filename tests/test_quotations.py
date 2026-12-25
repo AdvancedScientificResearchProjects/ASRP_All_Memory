@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+import re
 import sys
 from tempfile import TemporaryDirectory
 import unittest
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_quotations as q
 import build_public
+import gen_views
 from gen_views import claim_row, index_text, index_card
 
 
@@ -51,15 +53,44 @@ class IsolatedQuotes(unittest.TestCase):
                     self.assertFalse(q.index_correction(bad, exported, ru, timeline))
         self.assertNotIn(fact["claim"], index_text(dict(fact, say_ru=None), True))
 
+    def test_advice_to_the_speaker_never_replaces_the_event(self):
+        x = dict(claim="The heading says X.", status="stated", external="no")
+        for say_en, say_ru in (("Do not reuse X: no source.", "Не использовать X: источника нет."),
+                               ("Not for citing: X.", "Не для цитирования: X."),
+                               ('Say "Y"; do not say "X".', "Говорить «Y»; не говорить «X»."),
+                               ("Describe X as Y.", "Описывать X как Y."),
+                               ("Do not use X as evidence; it is speculative.", "Препринт X нельзя приводить как доказательство.")):
+            fact = dict(x, say_en=say_en, say_ru=say_ru)
+            self.assertEqual(index_text(fact), x["claim"])
+            self.assertRegex(index_text(fact, True), "карточке факта")
+        plain = dict(x, say_en="The lecture is unsupported; do not repeat it.", say_ru="Лекция не подтверждена, не повторять.")
+        self.assertEqual((index_text(plain), index_text(plain, True)), (plain["say_en"], plain["say_ru"]))
+
+    def test_no_line_of_the_generated_timelines_opens_with_advice(self):
+        views = gen_views.render()
+        for name, advice in (("views/timeline.md", r"Not for citing|Do not|Never|Safe to say|Say |Describe "),
+                             ("views/ru/timeline.md", r"Не для цитирования|Не (?:использ|повтор|ссыл|цитир|заявл)|Говорить|Можно говорить|Описывать"
+                                                      r"|[^.;:]*нельзя (?:использ|подав|привод|припис)")):
+            rows = [line for line in views[ROOT / name].splitlines() if line.startswith("- **")]
+            self.assertGreater(len(rows), 500)
+            self.assertEqual([r for r in rows if re.search(r" — (?:" + advice + ")", r)], [], name)
+
     def test_dream_sync_claim_is_attributed_and_never_shown_as_confirmed(self):
         fid = "public-claims.dream-sync-confirmed-2023"
+        quote = "The first non-directional hypothesis was confirmed"
+        credit = r"Public claim \([^)]*\btproger\.ru\b[^)]*\): \""
+        fact, = [x for x in gen_views.load()[1] if x["id"] == fid]
+        for text in (fact["claim"], index_text(dict(fact, say_en=None))):  # wherever the quote is printed, its credit stands right before it
+            self.assertRegex(text, r"^Not confirmed\. " + credit + quote)
+            self.assertEqual(text.count(quote), 1)
         for ru in (False, True):
             page = ROOT / "views" / ("ru" if ru else "") / "timeline.md"
             line, = [line for line in page.read_text().splitlines() if f"#{fid})" in line]
             self.assertIn("_(открыто)_" if ru else "_(open)_", line)
             self.assertIn(" — НЕ ПОДТВЕРЖДЕНО: " if ru else " — NOT CONFIRMED: ", line)
             self.assertIn("публичные заявления ASRP" if ru else "ASRP's public claims to outside audiences", line)
-            self.assertNotIn("The first non-directional hypothesis was confirmed", line)
+            self.assertIn("собственная статья ASRP" if ru else "ASRP's own paper", line)
+            self.assertNotIn(quote, line)
 
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())

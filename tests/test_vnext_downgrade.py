@@ -25,7 +25,6 @@ def judge(g):
     return seal(g)
 
 
-
 class Downgrade(unittest.TestCase):
     def test_default_equals_reverse(self):
         g = graph()

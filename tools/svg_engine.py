@@ -157,7 +157,6 @@ def footer(cv: Canvas, lang: str, y: float, src: str) -> float:
                    fill=cv.C["muted"]) + 4
 
 
-# ---------------------------------------------------------------- build_visuals.py primitives
 # ---------------------------------------------------------------- navigation icons (64x64, no text inside)
 def _icon(body: str, stroke: str) -> str:
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-hidden="true">'

@@ -30,6 +30,18 @@ class PutBlock(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
 
+    def test_a_block_after_an_emptied_fact_list_stays_valid_yaml(self):
+        for mark in (IC.MARK, IC.CONTENT_MARK):
+            p = write(self.d / "e.yaml", "entity: e\nfacts: []\n" + mark)
+            IC.put_block(p, mark, FACTS)
+            self.assertEqual(yaml.safe_load(p.read_text()), {"entity": "e", "facts": FACTS})
+
+    def test_a_result_that_does_not_parse_is_never_written(self):
+        p = write(self.d / "e.yaml", text := "entity: e\nfacts: {}\n" + IC.MARK)
+        with self.assertRaises(yaml.YAMLError):
+            IC.put_block(p, IC.MARK, FACTS)
+        self.assertEqual(p.read_text(), text)
+
     def test_marked_file_is_idempotent_and_keeps_hand_records(self):
         text = (dump([{"from": "z", "type": "cites", "to": "y"}]) + IC.LINK_MARK + dump(LINKS)
                 + IC.BLOCK_END + dump(HAND))
@@ -65,8 +77,6 @@ class PutBlock(unittest.TestCase):
         with self.assertRaises(SystemExit):
             IC.refuse_duplicates(text, FACTS, "f")
         IC.refuse_duplicates("entity: e\nfacts:\n- id: e.other\n  claim: z\n", FACTS, "f")   # no clash: fine
-
-
 
 
 class RealFiles(unittest.TestCase):
@@ -255,7 +265,7 @@ class ContentCorner(unittest.TestCase):
             write(k / "manifest.yaml", "counts: {}\n")
             write(k / "sources.yaml", "sources: []\n")
             members = [{"finding": f, "relation": "supports"} for f in
-                       ("closed", f"some-corner:({IC.MASK})", "press:f-own", "uap:f-other")]
+                       ("closed", "some-corner:(closed ASRP materials)", "press:f-own", "uap:f-other")]
             write(k / "claims.yaml", dump({"claims": [{"id": "c-one", "claim_en": "One.", "claim_ru": "Одно.", "members": members,
                                                      "verification": {"semantic": "pass", "verified_by": "x"}}]}))
             with contextlib.redirect_stdout(io.StringIO()):

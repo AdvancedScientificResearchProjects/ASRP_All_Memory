@@ -547,6 +547,9 @@ def main(argv=None):
     ap.add_argument("--root", default=str(ROOT))
     ap.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args(argv)
+    if a.write and a.dry_run:
+        print("ERROR --write and --dry-run exclude each other")
+        return 2
     root = Path(a.root).resolve()
     if a.import_sidecar:
         sha = a.link_sha
@@ -588,13 +591,13 @@ def main(argv=None):
             if inside_brain(root, a.out):
                 print("ERROR --out inside brain/ is refused")
                 return 2
+            if a.dry_run:
+                print(f"dry run: {len(sc)} sidecar files would be written to {a.out}; nothing written")
+                return 0
             Path(a.out).mkdir(parents=True, exist_ok=True)
             for ent, rs in sc.items():
                 (Path(a.out) / f"{ent}.yaml").write_text(dump_sidecar(ent, rs), encoding="utf-8")
         return 0
-    if a.write and a.dry_run:
-        print("ERROR --write and --dry-run exclude each other")
-        return 2
     today = datetime.date.today()
     recorded = a.recorded or today.isoformat()
     sha = a.link_sha

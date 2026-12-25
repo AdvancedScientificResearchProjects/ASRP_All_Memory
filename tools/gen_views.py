@@ -130,14 +130,23 @@ def index_card(x, out, ru=False):
     return card(x, out, label)
 
 
+# A say_en / say_ru that opens with advice to the speaker ("Do not reuse …") does not tell what happened.
+ADVICE = {False: re.compile(r"(?:Not for citing|Do not|Never|Say|Safe to say|Describe)\b"),
+          True: re.compile(r"(?:Не для цитирования|Не [а-яё]+ть(?:ся)?|Говорить|Можно говорить|Описывать)\b"
+                           r"|[^.;:]*\bнельзя (?:использовать|подавать|приводить|приписывать)\b")}
+
+
 def index_text(x, ru=False, keep_ids=False):
-    """The wording for readers in the language of the page; the claim only where there is none, or for `keep_ids`:
-    views/identifiers.md has to carry the identifier, and the claim is where it stands."""
+    """The wording for readers in the language of the page. The claim stands in where there is none, for `keep_ids`
+    (views/identifiers.md has to carry the identifier) and for advice; claims are English, so a Russian page says that the description is missing and points to the source in the card."""
     claim = x.get("claim")
     if x.get("status") == "refuted" or quotations.unsafe(claim):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
-    return claim if keep_ids else x.get("say_ru" if ru else "say_en") or claim
+    say = x.get("say_ru" if ru else "say_en")
+    if say and not keep_ids and ADVICE[ru].match(say):
+        return "Русского описания события пока нет; источник указан в карточке факта." if ru else claim
+    return claim if keep_ids else say or claim
 
 
 # The identifiers that tools/verify-freshness.py reads from views/identifiers.md.

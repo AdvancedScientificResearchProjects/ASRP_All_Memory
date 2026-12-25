@@ -351,8 +351,10 @@ def put_block(path: Path, mark: str, items: list[dict], end: bool = False) -> No
     else:
         refuse_duplicates(text, items, path)
         text = text.rstrip("\n") + "\n" + body + (BLOCK_END if end else "")
+    if items and mark in (MARK, CONTENT_MARK):   # an emptied list `facts: []` cannot take the items of the block
+        text = re.sub(r"(?m)^facts: \[\]$", "facts:", text, count=1)
+    yaml.safe_load(text)  # must still parse, or nothing is written
     path.write_text(text, encoding="utf-8")
-    yaml.safe_load(path.read_text(encoding="utf-8"))  # must still parse
 
 
 def check_blocks(plan: dict, lp: Path, links: list[dict] | None) -> None:
