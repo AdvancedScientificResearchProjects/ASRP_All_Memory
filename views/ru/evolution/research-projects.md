@@ -19,7 +19,7 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2024-12-18 | Датированное интервью | [`pages/projects/asrp-art.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/asrp-art.md#L37) |
+| 2024-12-18 | Датированное интервью в СМИ | [`pages/projects/asrp-art.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/asrp-art.md#L37) |
 
 ## asrp-drift
 

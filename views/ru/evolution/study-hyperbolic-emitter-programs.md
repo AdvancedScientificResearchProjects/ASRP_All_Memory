@@ -9,7 +9,7 @@
 
 [Хронология исследований](research-projects.md#hyperbolic-emitter-programs)
 
-История событий · unknown · По этой хронологии определить ступень доказательности нельзя.
+История событий · уровень не указан · По этой хронологии определить ступень доказательности нельзя.
 
 [Запись публичного реестра](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
 
