@@ -6,7 +6,7 @@
     python3 tools/refresh_source_lines.py             # add what is missing: ext pins, nested modules, per-file line counts
     python3 tools/refresh_source_lines.py --full      # re-fetch every file
     python3 tools/refresh_source_lines.py --repin ASRP_Courses_Catalog   # move an ext pin to the current default branch head
-    python3 tools/refresh_source_lines.py --report FILE   # also write the list of citations that stay closed
+    python3 tools/refresh_source_lines.py --report FILE   # also write the public citations that could not be verified
 
 Reads the `source` of every public fact (docs/data/memory.json), resolves public `sources/...` and `ext/<repo>/...` paths
 the way tools/source_links.py does, and writes rules/public-source-lines.yaml: per `<repo>@<sha>` the line count of each
@@ -82,7 +82,7 @@ def main():
     pinsd = yaml.safe_load((ROOT / SL.PINS).read_text(encoding="utf-8")) if (ROOT / SL.PINS).exists() else {}
     pins = (pinsd or {}).get("pins") or {}
     L = SL.Links(ROOT)
-    pub = {r.lower(): r for r in L.closed_repos()}
+    pub = {r.lower(): r for r in L.public_repos()}
     # 1. ext pins: the commit the facts were checked at. Not recorded per fact, so the rule is the newest commit dated
     #    <= the end of the latest `checked` day of the facts citing the repo; a manual pin (basis: manual ...) wins.
     facts = json.loads((ROOT / "docs/data/memory.json").read_text(encoding="utf-8"))["facts"]
