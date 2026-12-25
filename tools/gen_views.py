@@ -18,6 +18,7 @@ briefs/<role> — external-safe facts only (external ok|caveat) grouped by direc
 from __future__ import annotations
 
 import functools
+import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -375,7 +376,7 @@ def render(*, check_export=False):
                 if not say:
                     continue
                 groups[e.get("direction") or "company"].append((e, x, say))
-            lines = [f"# {T(en, r)}\n", _intro(T)]
+            lines = [f"# {T(en, r)}\n", *in_short(role, facts, ru, out / "briefs"), _intro(T)]
             if role == "investor":
                 lines.append("\n" + T("**Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.",
                                      "**Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов."))
@@ -513,6 +514,20 @@ def _fact_block(lines, items, ru, T, out, fmt=None):
             body = fmt(e, x, say) if fmt else f"{esc(say)}{_dated(say, x, ru)}{cav if x.get('external') == 'caveat' else ''}"
             lines.append(f"- {body} <sub>{card(x, out / 'briefs', x['id'])}</sub>{vis(x)}")
         lines.append("\n</details>\n")
+
+
+def in_short(role, facts, ru, out):
+    """The "In short" list at the top of a brief (tools/brief_intro.json): plain sentences, each with links to the cards of its facts."""
+    doc = json.loads((ROOT / "tools/brief_intro.json").read_text(encoding="utf-8"))
+    if role not in doc["briefs"]:
+        return []
+    by_id = {x["id"]: x for x in facts}
+    lines = [f"\n## {'Коротко' if ru else 'In short'}\n"]
+    for key in doc["briefs"][role]:
+        row = doc["rows"][key]
+        label, text = row["ru" if ru else "en"]
+        lines.append(f"- **{label}** {text}" + "".join(f" <sub>{card(by_id[i], out, str(n))}</sub>" for n, i in enumerate(row["facts"], 1)))
+    return lines + [f"\n## {'Все записи' if ru else 'All records'}\n"]
 
 
 def _intro(T):

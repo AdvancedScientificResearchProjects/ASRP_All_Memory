@@ -1,0 +1,156 @@
+{
+  "briefs": {
+    "newcomer": [
+      "what",
+      "studies",
+      "runs",
+      "documented",
+      "not-shown",
+      "check"
+    ],
+    "media": [
+      "what",
+      "people",
+      "studies",
+      "documented",
+      "not-shown",
+      "press",
+      "quote"
+    ]
+  },
+  "rows": {
+    "what": {
+      "en": [
+        "What ASRP is.",
+        "ASRP (Advanced Scientific Research Projects) calls itself an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. By its owner's account it has existed since 2017; this public record (the \"memory\") cites no registration document for that year."
+      ],
+      "ru": [
+        "Что такое ASRP.",
+        "ASRP (Advanced Scientific Research Projects, по-русски ПНИР) называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. По словам владельца, группа существует с 2017 года; документ о регистрации за этот год в этой публичной памяти не приведён."
+      ],
+      "facts": [
+        "asrp-tech.site-about-scope",
+        "era-2017-founding.founded-2017-owner-statement"
+      ]
+    },
+    "studies": {
+      "en": [
+        "What it studies.",
+        "Three connected ideas: consciousness and dreams; a \"hyperbolic field\", which is ASRP's own hypothesis; and dreams as a possible signal about the future. All three are research hypotheses, not established results."
+      ],
+      "ru": [
+        "Что изучает.",
+        "Три связанные идеи: сознание и сны; «гиперболическое поле» — собственная гипотеза ASRP; сны как возможный сигнал о будущем. Всё это исследовательские гипотезы, а не установленные результаты."
+      ],
+      "facts": [
+        "asrp.three-cores"
+      ]
+    },
+    "runs": {
+      "en": [
+        "What it runs.",
+        "The Arcanum12th school, with courses from engineering and AI to body and consciousness practice (14 offered for sale as of 21 December 2026); the site ASRP.media with 31 articles, the newest dated 9 December 2025; and its own journal, ASRP.science, with three articles. The journal is self-published, and no peer review is documented."
+      ],
+      "ru": [
+        "Что у неё есть.",
+        "Школа Arcanum12th: курсы от инженерии и ИИ до телесных практик и практик сознания, по состоянию на 21 декабря 2026 года продаются 14. Сайт ASRP.media: 31 статья, самая новая от 9 декабря 2025 года. Собственный журнал ASRP.science: три статьи; ASRP издаёт его сама, рецензирование не задокументировано."
+      ],
+      "facts": [
+        "arcanum12th-education.courses-catalog-15-courses-2026-12-21",
+        "arcanum12th-education.courses-catalog-groups",
+        "asrp-media.current-status",
+        "asrp-science.current-status",
+        "asrp-science.crossref-records-typed-dataset"
+      ]
+    },
+    "documented": {
+      "en": [
+        "What is documented.",
+        "Two small papers in outside journals: on inducing lucid dreams, in which the sleeper knows it is a dream (2023, 7 people finished), and on shared themes in dreams after joint viewing (2024, 8 people). Neither journal was found in DOAJ, the index of open-access journals, on 20 November 2026. Pilot tests of the hyperbolic field on yeast, plants and blood plasma have data that the studies themselves call preliminary. The Patents Hub, a public repository, lists seven patent applications, states that researchers filed them as individuals, and records one as deemed withdrawn. They are applications, not patents."
+      ],
+      "ru": [
+        "Что подтверждено документами.",
+        "Две небольшие статьи во внешних журналах: об индукции осознанных снов, в которых человек понимает, что спит (2023, до конца дошли 7 человек), и об общих темах в снах после совместного просмотра (2024, 8 человек). На 20 ноября 2026 года ни один из двух журналов не найден в DOAJ, указателе журналов открытого доступа. Есть данные пилотных опытов с гиперболическим полем на дрожжах, растениях и плазме крови; сами исследования называют их предварительными. Публичный репозиторий Patents Hub перечисляет семь патентных заявок, указывает, что их подали исследователи как физические лица, и отмечает одну как считающуюся отозванной. Это заявки, а не патенты."
+      ],
+      "facts": [
+        "banchenko-dream-research.current-status",
+        "pub-lucid-dreaming-induction.sample-and-dropout",
+        "pub-lucid-dreaming-induction.venue-status-2026-11-20",
+        "banchenko-dream-research.dream-sync-experiment-2023",
+        "pub-dream-synchronisation.tag-meme-table",
+        "pub-dream-synchronisation.venue-status-2026-11-20",
+        "hyperbolic-saccharomyces.current-status",
+        "hyperbolic-agricultural.current-status",
+        "hyperbolic-blood-plasma.current-status",
+        "kazpatent.hub-7-applications-6-families",
+        "kazpatent.filed-by-individuals-no-assignment"
+      ]
+    },
+    "not-shown": {
+      "en": [
+        "What is not shown.",
+        "No effect of the \"hyperbolic field\" has been independently demonstrated. GFS (Global Forecasting System), ASRP's idea of forecasting from dream and biosensor data, is a concept and is not deployed. No patent grant is documented for any of the applications."
+      ],
+      "ru": [
+        "Чего нет.",
+        "Эффект «гиперболического поля» независимо не подтверждён. GFS (Global Forecasting System), идея ASRP прогнозировать по данным снов и биосенсоров, остаётся концепцией и не развёрнута. Ни по одной заявке выдача патента не задокументирована."
+      ],
+      "facts": [
+        "hyperbolic-field-theory.definition",
+        "gfs.definition",
+        "gfs.current-status",
+        "kazpatent.no-grant-documented"
+      ]
+    },
+    "check": {
+      "en": [
+        "Where to check.",
+        "Open the link after a sentence: the card shows the source, the date and the status. \"Documented\" means that a document says so, not that it is true. What is going on now: [Current state](../current-state.md). What is unproven or refuted: [Claims vs documents](../claims.md)."
+      ],
+      "ru": [
+        "Где проверить.",
+        "Откройте ссылку после предложения: в карточке есть источник, дата и статус. «Задокументировано» значит, что так написано в документе, а не что это верно. Что происходит сейчас: [Текущее состояние](../current-state.md). Что не доказано или опровергнуто: [Заявления и документы](../claims.md)."
+      ],
+      "facts": []
+    },
+    "people": {
+      "en": [
+        "Who is who.",
+        "Denis Banchenko is the Founder & CEO of ASRP, Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer, and Mykhailo Kapustin is co-founder and CTO."
+      ],
+      "ru": [
+        "Кто есть кто.",
+        "Денис Банченко — основатель и генеральный директор (CEO) ASRP, Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE), Михаил Капустин — сооснователь и CTO."
+      ],
+      "facts": [
+        "denis-banchenko.role-founder-ceo",
+        "valeria-ovseannicova.role-founder-cbe",
+        "mykhailo-kapustin.role-cto"
+      ]
+    },
+    "press": {
+      "en": [
+        "Press so far.",
+        "A search on 21 November 2026 found no independent article about ASRP dated 2024 to 2026. Some outlets quote or mention ASRP, so write \"quoted by\" or \"mentioned in\", not \"covered by\"."
+      ],
+      "ru": [
+        "Что было в прессе.",
+        "Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP за 2024–2026 годы. Отдельные издания цитируют или упоминают ASRP, поэтому пишите «цитирует» или «упоминает», а не «о них писали»."
+      ],
+      "facts": [
+        "asrp-media.no-independent-coverage-2026-11-21"
+      ]
+    },
+    "quote": {
+      "en": [
+        "How to quote and check.",
+        "Quote the lines under \"All records\" with their caveats. The link after each line opens a card with the source, the date and the status; \"documented\" means that a document says so, not that it is true. Claims that are unproven or refuted: [Claims vs documents](../claims.md)."
+      ],
+      "ru": [
+        "Как цитировать и проверять.",
+        "Цитируйте строки из раздела «Все записи» вместе с оговорками. Ссылка после строки открывает карточку с источником, датой и статусом; «задокументировано» значит, что так написано в документе, а не что это верно. Что не доказано или опровергнуто: [Заявления и документы](../claims.md)."
+      ],
+      "facts": []
+    }
+  }
+}
