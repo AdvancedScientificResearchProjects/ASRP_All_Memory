@@ -106,9 +106,7 @@ def check_tree(root, entity):
 
 
 def new_event(root, a, head, today, taken, head_text=None):
-    """-> event dict. Raises Refused with the reason."""
-    if a.slot not in ("source", "also"):
-        raise Refused("slot must be source or also")
+    """-> event dict. Raises Refused with the reason. judge() has already checked a.slot."""
     p = root / ve.COPY / f"{a.entity}.yaml"
     if not p.is_file():
         raise Refused(f"{ve.COPY}/{a.entity}.yaml does not exist")

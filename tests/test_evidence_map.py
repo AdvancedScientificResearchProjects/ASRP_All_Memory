@@ -84,7 +84,9 @@ class EvidenceTest(unittest.TestCase):
 
     def test_text_and_reanalysis_are_not_replication(self):
         self.rows[-1]["claim"] = "independently replicated"
-        self.assertNotEqual("replicated", gen_views._rung(self.rows[-1]))
+        self.assertEqual(gen_views._rung(self.rows[-1]), "documented")
+        for text in ("The publisher dates the dataset 24 March 2023.", "The same 101 photographs, measured again.", "The result was replicated."):
+            self.assertEqual(gen_views._rung(dict(self.rows[-1], claim=text, say_en=text)), "documented", text)
         self.config["external_repeats"] = [{"original": "pilot.result", "repeat": "pilot.review"}]
         with self.assertRaisesRegex(ValueError, "invalid repeat"):
             self.collect()

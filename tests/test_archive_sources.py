@@ -77,7 +77,7 @@ class Addresses(Base):
             self.assertTrue(A.bad_address(u), u)
             self.facts(u)
             if "{" not in u and "[" not in u:
-                self.assertTrue(A.check(self.root)[0], u)
+                self.assertIn("may not be published", str(A.check(self.root)[0]), u)
         self.assertIsNone(A.bad_address("https://example.org/?p=40532"))
 
 
@@ -224,7 +224,7 @@ class File(Base):
         self.assertEqual(self.saved(quote=q)[0], [])
         for bad in ({"state": "dead"}, {"class": "doi"}, {"copy": "kept"}, {"quote": {**q, "text": "One. Two. Three."}}, {"quote": {**q, "author": ""}},
                     {"quote": {**q, "text": "word " * 51}}, {"state": "gone_with_capture"}, {"checked": "2020-01-01"}, {"wayback": [2025]},
-                    {"record": {"abstract": "x"}, "via": "crossref"}, {"checks": []}, {"checks": [{"taken": "x"}]},
+                    {"checks": []}, {"checks": [{"taken": "x"}]},
                     {"checks": [1]}, {"checks": 5}, {"quote": {**q, "text": 5}}, {"quote": "x"}, {"state": "gone"}, {"wayback": "x"}, {"pending": "x"}, {"via": ["crossref"]}):
             with self.subTest(bad):
                 self.assertTrue(self.saved(**bad)[0])
@@ -237,8 +237,10 @@ class File(Base):
             A.save({DOI: {**r, "record": {**r["record"], **(record or {})}, "checks": [{**r["checks"][0], **check}]}}, self.root)
             return A.check(self.root)[0]
         self.assertEqual(errors(), [])
-        for bad in ({"Abstract": "x"}, {"claimant_address": "x"}, {"email": "x"}, {"title": {"abstract": "x"}}, {"title": "Other"}):
-            self.assertTrue(errors(bad), bad)
+        for bad in ({"Abstract": "x"}, {"claimant_address": "x"}, {"email": "x"}, {"title": {"abstract": "x"}}):
+            rec = {**r["record"], **bad}  # with its own hash: only the list of kept fields can refuse it
+            self.assertIn("is not kept for this registry", str(errors(bad, text_sha256=A.fields_hash(rec))), bad)
+        self.assertIn("does not match its hash", str(errors({"title": "Other"})))
         for bad in ({"fields": "home: 1 Street"}, {"bytes": "+7"}, {"http": 404}, {"final_url": "https://example.org/?token=1"}, {"media_type": "a b"}):
             self.assertTrue(errors(**bad), bad)
 

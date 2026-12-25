@@ -720,9 +720,10 @@ class Sync(Case):
 
     def test_health_patents_money_go_to_a_person(self):
         d = self.gh()
-        for text in ("The patient recovered.", "The patent is pending.", "The price is 5."):
+        for word, text in (("health", "The patient recovered."), ("patents", "The patent is pending."), ("money", "The price is 5.")):
             self.w.finding(claim_en=text)
-            self.assertIn("needs a human hub:s-n relies_on study:f-data", self.merged("--apply"))
+            line = next(x for x in self.merged("--apply").splitlines() if "needs a human hub:s-n relies_on study:f-data" in x)
+            self.assertIn(word, line)
         self.assertEqual(self.db(d), [])
         self.w.hub(self.w.field(self.w.rel("study:f-data")))
         (d / "db").write_text(json.dumps([{"repo": f"{G.ORG}/Hub", "number": 1, "state": "OPEN", "author": {"login": "agent"}, "body": "<!-- asrp-grounds-issue: hub:s-n relies_on study:f-data ge-000001 -->"}]))

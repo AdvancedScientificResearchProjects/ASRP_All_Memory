@@ -1,4 +1,5 @@
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -132,7 +133,8 @@ class Ranges(unittest.TestCase):
         self.assertEqual(SL.link_range(PUB, "c-one", {"a", "c"}), (2, 11))
 
     def run_git(self, d, *a):
-        subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True)
+        subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True,
+                       env={**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull})
 
     def hub_clone(self, t, origin="https://github.com/o/Closed.git", push=True):
         d = Path(t) / "hub"
@@ -188,6 +190,31 @@ class MaskTool(unittest.TestCase):
             self.assertEqual(out, [{**link, "note": "see closed ASRP materials"}])
             self.assertEqual(CS.read_map(cmap)["links"]["strong:a|supports|b"],
                              {"source": loc, "note": "see ext/Closed_Repo/README.md:1"})
+
+    def test_a_rewrite_keeps_the_markers_of_generated_blocks(self):
+        with tempfile.TemporaryDirectory() as t:
+            tp = Path(t)
+            for d in ("brain/links", "brain/facts", "private/brain/facts"):
+                (tp / d).mkdir(parents=True)
+            shut = "see ext/Closed_Repo/README.md:1"
+            (tp / "brain/facts/e.yaml").write_text(
+                f"entity: e\nvisibility: public\nfacts:\n- id: e.a\n  claim: {shut}\n{IC.MARK}- id: e.move\n  claim: {shut}\n"
+                f"- id: e.b\n  claim: open\n{IC.BLOCK_END}- id: e.c\n  claim: open\n")
+            (tp / "brain/links/strong.yaml").write_text(
+                f"- {{from: a, type: supports, to: b, note: {shut}}}\n{IC.LINK_MARK}- {{from: c, type: supports, to: d}}\n{IC.BLOCK_END}")
+            (tp / "brain/links/weak.yaml").write_text("[]\n")
+            (tp / "dec.yaml").write_text("- {id: e.a, decision: keep}\n- {id: e.move, decision: move}\n")
+            cmap = tp / "private/brain/closed-sources.yaml"
+            CS.write_map({"facts": {}, "links": {}}, cmap)
+            with mock.patch.object(MC, "ROOT", tp), mock.patch.object(MC, "MAP", cmap), \
+                    mock.patch.object(sys, "argv", ["mask", "--write", "--decisions", str(tp / "dec.yaml")]):
+                MC.main()
+            self.assertEqual((tp / "brain/facts/e.yaml").read_text(),
+                             "entity: e\nvisibility: public\nfacts:\n- id: e.a\n  claim: see closed ASRP materials\n"
+                             f"{IC.MARK}- id: e.b\n  claim: open\n{IC.BLOCK_END}- id: e.c\n  claim: open\n")
+            self.assertEqual((tp / "brain/links/strong.yaml").read_text(),
+                             "- from: a\n  type: supports\n  to: b\n  note: see closed ASRP materials\n"
+                             f"{IC.LINK_MARK}- from: c\n  type: supports\n  to: d\n{IC.BLOCK_END}")
 
 
 class Checker(unittest.TestCase):

@@ -31,10 +31,9 @@ class Remote:
     """The closed repository in memory. `fail` names the call that breaks."""
 
     def __init__(self):
-        self.text, self.files, self.fail, self.log = "", {}, None, []
+        self.text, self.files, self.fail = "", {}, None
 
     def step(self, name):
-        self.log.append(name)
         if self.fail == name:
             self.fail = None
             raise SystemExit("broken")
@@ -67,8 +66,8 @@ def wanted(r, index=(), cited=(URL,)):
     return C.wanted({r["url"]: r}, index, A.Sites(), cited)
 
 
-def made(url=URL, now="2026-12-24T10:00:00Z", sha="a" * 64):
-    return C.make(url, sha, Net(), A.Sites(), now)
+def made():
+    return C.make(URL, "a" * 64, Net(), A.Sites(), "2026-12-24T10:00:00Z")
 
 
 class Redaction(unittest.TestCase):
@@ -172,7 +171,7 @@ class Storing(unittest.TestCase):
         self.assertEqual(wanted(record(), self.remote.read_index()), [])
 
     def test_crash_at_any_step_heals(self):
-        for call, then in (("upload", []), ("push", None)):
+        for call in ("upload", "push"):
             self.remote = Remote()
             s, (row, data) = C.Store(self.remote), made()
             self.remote.fail = call

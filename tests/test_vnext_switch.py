@@ -3,6 +3,8 @@ import contextlib
 import datetime
 import io
 import json
+import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -42,9 +44,12 @@ def put(root, entity, statements, rows=None):
         (root / "brain/vnext-support" / f"{entity}.yaml").write_text(sw.dump_sidecar(entity, rows), encoding="utf-8")
 
 
+GIT_ENV = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}  # not the user's git config
+
+
 def git(root, *a):
     subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a],
-                   check=True, capture_output=True)
+                   check=True, capture_output=True, env=GIT_ENV)
 
 
 class Base(unittest.TestCase):
@@ -57,7 +62,7 @@ class Base(unittest.TestCase):
         self.tmp.cleanup()
 
     def conv(self):
-        return sw.convert(self.root, SHA, REC, TODAY)
+        return sw.convert(self.root, SHA, REC)
 
 
 class Mapping(Base):
@@ -454,6 +459,25 @@ class WriteJournal(Base):
         git(self.root, "update-ref", "refs/remotes/origin/main", sha)
         return sha
 
+    def test_write_and_dry_run_exclude_each_other(self):
+        a = ["--root", str(self.root), "--write", "--dry-run", "--recorded", REC, "--link-sha", self._repo()]
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(sw.main(a), 2)
+        self.assertIn("exclude each other", out.getvalue())
+        self.assertFalse((self.root / ve.JOURNAL).exists())
+
+    def test_a_dry_run_of_the_rollback_writes_no_sidecars(self):
+        a = ["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", self._repo()]
+        out = self.root / "sidecars"
+        roll = ["--root", str(self.root), "--to-sidecars", str(self.root / ve.JOURNAL), "--out", str(out)]
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(sw.main(a), 0)
+            self.assertEqual(sw.main([*roll, "--write", "--dry-run"]), 2)  # refused before any branch runs
+            self.assertEqual(sw.main([*roll, "--dry-run"]), 0)
+            self.assertFalse(out.exists())
+            self.assertEqual(sw.main(roll), 0)
+        self.assertEqual([p.name for p in out.iterdir()], ["e.yaml"])
+
     def test_write_without_path_creates_the_journal_once(self):
         sha = self._repo()
         a = ["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", sha]
@@ -466,7 +490,7 @@ class WriteJournal(Base):
 
 
 class ImportSidecar(Base):
-    def _repo(self, flag="vnext", late_rows=None, journal=True):
+    def _repo(self, flag="vnext", late_rows=None):
         put(self.root, "e", [stmt(also=(SB,))], [row()])
         (self.root / "brain/vnext/e.yaml").write_text(yaml.safe_dump({"metadata": {"entity": "e"}, "statements": [stmt(also=(SB,))]}))
         (self.root / "rules").mkdir()
@@ -474,13 +498,13 @@ class ImportSidecar(Base):
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "v")
         c = self.conv()
-        if journal:
-            (self.root / ve.JOURNAL).write_text("".join(json.dumps(e) + "\n" for e in c["events"]))
+        (self.root / ve.JOURNAL).write_text("".join(json.dumps(e) + "\n" for e in c["events"]))
         git(self.root, "rm", "-rq", "brain/vnext-support")
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "switch")
         late = self.root.parent / (self.root.name + "-late")
         late.mkdir(exist_ok=True)
+        self.addCleanup(shutil.rmtree, late, True)
         f = late / "e.yaml"
         f.write_text(sw.dump_sidecar("e", late_rows or [row(slot="also", pos=0, sid=SB, support="partial")]), encoding="utf-8")
         (self.root / "brain/vnext-support").mkdir()
@@ -492,14 +516,13 @@ class ImportSidecar(Base):
         git(self.root, "commit", "-q", "-m", "drop")
         return f, sha
 
-    def run_import(self, f, sha, rebuilt):
-        old = sw.__dict__.get("vc")
+    def run_import(self, f, sha, rebuilt, *more):
         import vnext_corpus as vc
         orig = vc.write
         vc.write = lambda root: rebuilt.append(root) or []
         try:
             with contextlib.redirect_stdout(io.StringIO()) as out:
-                rc = sw.main(["--root", str(self.root), "--import-sidecar", str(f), "--link-sha", sha, "--recorded", REC])
+                rc = sw.main(["--root", str(self.root), "--import-sidecar", str(f), "--link-sha", sha, "--recorded", REC, *more])
         finally:
             vc.write = orig
         return rc, out.getvalue()
@@ -621,10 +644,17 @@ class ImportSidecar(Base):
         self.assertIn("canonical: v2", out)
 
     def test_refused_invalid_sidecar(self):
-        f, sha = self._repo(late_rows=[row(support="bogus")])
+        f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB, support="bogus")])
         rc, out = self.run_import(f, sha, [])
         self.assertEqual(rc, 1, out)
-        self.assertIn("ERROR", out)
+        self.assertIn("support 'bogus' not in", out)
+
+    def test_dry_run_writes_nothing(self):
+        f, sha = self._repo()
+        before = (self.root / ve.JOURNAL).read_bytes()
+        rc, out = self.run_import(f, sha, rebuilt := [], "--dry-run")
+        self.assertEqual((rc, rebuilt, (self.root / ve.JOURNAL).read_bytes()), (0, [], before), out)
+        self.assertIn("1 events would be appended", out)
 
 
 if __name__ == "__main__":

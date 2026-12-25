@@ -3,13 +3,12 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """check_visibility — nothing internal or closed reaches the public tree (ADR-0009 D5).
 
-    python3 tools/check_visibility.py              # V1–V5 on the public tree; exit 1 on errors when enforced
+    python3 tools/check_visibility.py              # V0–V5 and V7 on the public tree; exit 1 on errors when enforced
     python3 tools/check_visibility.py --selftest   # fixtures in tools/fixtures/visibility must behave
     python3 tools/check_visibility.py --files F…   # V4 and V7 on files outside the tree (files attached to a release, ADR-0020 D5)
     python3 tools/check_visibility.py --build-deny # private/rules/deny-terms.yaml -> rules/deny.hmac (needs MEMORY_DENY_KEY)
 
-Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, ADR-0009 D7). Before that the
-check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
+Enforcement: `rules/visibility.yaml: enforce: true` (ADR-0009 D7); with false the check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
 exist). VIS_REQUIRE_KEY=1 turns a missing key into an error; no CI template sets it.
 """
 import functools, hashlib, hmac, json, os, re, subprocess, sys, unicodedata
@@ -18,7 +17,6 @@ import yaml
 
 Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the same safe loader, in C where it is built in
 ROOT = Path(__file__).resolve().parent.parent
-CLASSES = ("public", "internal", "closed")
 
 # V4: leak patterns (text). Each: (name, regex). Allow-lists below.
 # One threshold for a number next to a currency sign or an ISO code: 4+ digits, thousand groups, or a k/m/bn scale. Smaller
@@ -52,8 +50,6 @@ JOURNAL_NOTE = re.compile(r"(?i)[@＠]|\b\d[\d ,.]*\s?(?:k|m|bn|million|thousand
 EMAIL_OK = re.compile(r"^(info@asrp\.tech|noreply@[\w.]+|[\w.+-]+@users\.noreply\.github\.com)$", re.I)
 PHONE_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
 VIS_OK = re.compile(r"<!--\s*vis:ok\s+([\w.\-:]+)\s*-->")
-
-TEXT_FIELDS = ("claim", "say_en", "say_ru", "note")
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -682,7 +678,6 @@ def main(a):
     if a == ["--selftest"]:
         return selftest()
     key = os.environ.get("MEMORY_DENY_KEY", "").encode() or None
-    a = [x for x in a] 
     if a == ["--build-deny"]:
         if not key:
             print("MEMORY_DENY_KEY not set"); return 1
@@ -703,7 +698,7 @@ def main(a):
     by = {}
     for e in err:
         by[e.split()[0]] = by.get(e.split()[0], 0) + 1
-    print(f"visibility ({'enforced' if enforce else 'report only, ADR-0009 D7 pending'}): {len(err)} errors {dict(sorted(by.items()))}, {len(warn)} warnings")
+    print(f"visibility ({'enforced' if enforce else 'report only'}): {len(err)} errors {dict(sorted(by.items()))}, {len(warn)} warnings")
     for e in err[: (60 if enforce else 10)]:
         print("  ERROR", e)
     for w in warn:

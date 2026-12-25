@@ -9,8 +9,8 @@
 
 ## Файлы
 
-- `memory.json` — JSON-выгрузка нейронов, фактов и связей: [https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json) (в репозитории: [docs/data/memory.json](../../../docs/data/memory.json))
-- `memory.jsonld` — граф JSON-LD: [https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld) (в репозитории: [docs/data/memory.jsonld](../../../docs/data/memory.jsonld))
+- `memory.json` — JSON-выгрузка нейронов, фактов и связей: [docs/data/memory.json](../../../docs/data/memory.json) (последняя версия: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json))
+- `memory.jsonld` — граф JSON-LD: [docs/data/memory.jsonld](../../../docs/data/memory.jsonld) (последняя версия: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld))
 - `llms.txt` — карта для ИИ-агентов: [llms.txt](../../../llms.txt)
 
 ## Схема

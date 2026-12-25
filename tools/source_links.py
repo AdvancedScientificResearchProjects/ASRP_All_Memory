@@ -81,7 +81,7 @@ class Links:
                 elif "=" in ln:
                     k, v = ln.split("=", 1)
                     cur[k.strip()] = v.strip()
-        canon = {r.lower(): r for r in self.closed_repos()}
+        canon = {r.lower(): r for r in self.public_repos()}
         self.mods = {p: canon.get(r.lower(), r) for p, r in self.mods.items()}
         self.sha = gitlinks(self.root, list(self.mods))
         lock = _ld(self.root / LINES) or {}
@@ -90,12 +90,12 @@ class Links:
         self.stale = set()                            # public citations with no cache entry at the current pin
         self.pins = (_ld(self.root / PINS) or {}).get("pins") or {}
 
-    def closed_repos(self):
+    def public_repos(self):
         return (_ld(self.root / "rules/public-repos.yaml") or {}).get("public") or []
 
     def resolve(self, path: str):
         """(repo, sha, path inside repo) for a public path, else None."""
-        public = {r.lower(): r for r in self.closed_repos()}
+        public = {r.lower(): r for r in self.public_repos()}
         if ".." in path.split("/"):
             return None
         if path.startswith("sources/"):
@@ -159,7 +159,7 @@ def public_hub_claims_text(root=ROOT):
         return f.read_text(encoding="utf-8")
     L = Links(root)
     repo, sha = L.mods.get("sources/research-hub"), L.sha.get("sources/research-hub")
-    if not (repo and sha and repo.lower() in {r.lower() for r in L.closed_repos()}):
+    if not (repo and sha and repo.lower() in {r.lower() for r in L.public_repos()}):
         return None
     r = subprocess.run(["gh", "api", f"repos/{ORG}/{repo}/contents/knowledge/claims.yaml?ref={sha}",
                         "-H", "Accept: application/vnd.github.raw"], capture_output=True)

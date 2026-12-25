@@ -50,12 +50,11 @@ OPEN_STRONG_DUPS: set[str] = set()  # strong duplicate keys awaiting a decision 
 
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
-    import yaml as _y
     root = Path(__file__).resolve().parent.parent
     items = []
     for q in (root / "rules/excluded.yaml", root / "private/rules/excluded.yaml"):  # closed entries live in private/ (ADR-0009)
         if q.exists():
-            items += _y.safe_load(q.read_text()) or []
+            items += yaml.safe_load(q.read_text()) or []
     alts = [re.escape(i["prefix"]) for i in items]
     alts += ["AdvancedScientificResearchProjects/" + re.escape(i["prefix"][4:]) for i in items if i["prefix"].count("/") == 1 and i["prefix"].startswith("ext/")]
     return re.compile(r"(^|/)(" + "|".join(alts) + r")(/|:|\.git|$)")
@@ -716,8 +715,7 @@ def schema(nested=True):
         err.append("grounds graph checks failed")
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
-    agenda_tests = ROOT / "tests/test_research_agenda.py"
-    if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
+    if nested and nested_tests("test_research_agenda.py"):
         err.append("research agenda checks failed")
     if nested and nested_tests("test_history_routes.py"):
         err.append("study and hypothesis history checks failed")
@@ -866,13 +864,11 @@ def text(paths):
                         hits += 1
                         print(f"{p}:{ln}: [{r['id']}] {sent.strip()[:160]}\n    → {r['say']}")
                 low = sent.lower()
-                for n, eid in names:
-                    if n.lower() in low:
-                        words = set(re.findall(r"\w{5,}", low))
-                        for x in facts.get(eid, []):
-                            if len(words & set(re.findall(r"\w{5,}", str(x.get("claim", "")).lower()))) >= 2:
-                                print(f"{p}:{ln}: [{x['status']} fact {x['id']}] {str(x.get('claim'))[:140]}\n    → {x.get('say_en', '')}")
-                        break
+                words = set(re.findall(r"\w{5,}", low))
+                for eid in dict.fromkeys(eid for n, eid in names if n.lower() in low):  # every neuron named, each once
+                    for x in facts.get(eid, []):
+                        if len(words & set(re.findall(r"\w{5,}", str(x.get("claim", "")).lower()))) >= 2:
+                            print(f"{p}:{ln}: [{x['status']} fact {x['id']}] {str(x.get('claim'))[:140]}\n    → {x.get('say_en', '')}")
     print(f"{hits} speech-rule violations")
     return 1 if hits else 0
 

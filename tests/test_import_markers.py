@@ -1,3 +1,5 @@
+import contextlib
+import io
 import sys
 import tempfile
 import unittest
@@ -27,6 +29,18 @@ def write(path, text):
 class PutBlock(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
+
+    def test_a_block_after_an_emptied_fact_list_stays_valid_yaml(self):
+        for mark in (IC.MARK, IC.CONTENT_MARK):
+            p = write(self.d / "e.yaml", "entity: e\nfacts: []\n" + mark)
+            IC.put_block(p, mark, FACTS)
+            self.assertEqual(yaml.safe_load(p.read_text()), {"entity": "e", "facts": FACTS})
+
+    def test_a_result_that_does_not_parse_is_never_written(self):
+        p = write(self.d / "e.yaml", text := "entity: e\nfacts: {}\n" + IC.MARK)
+        with self.assertRaises(yaml.YAMLError):
+            IC.put_block(p, IC.MARK, FACTS)
+        self.assertEqual(p.read_text(), text)
 
     def test_marked_file_is_idempotent_and_keeps_hand_records(self):
         text = (dump([{"from": "z", "type": "cites", "to": "y"}]) + IC.LINK_MARK + dump(LINKS)
@@ -63,10 +77,6 @@ class PutBlock(unittest.TestCase):
         with self.assertRaises(SystemExit):
             IC.refuse_duplicates(text, FACTS, "f")
         IC.refuse_duplicates("entity: e\nfacts:\n- id: e.other\n  claim: z\n", FACTS, "f")   # no clash: fine
-
-
-if __name__ == "__main__":
-    unittest.main()
 
 
 class RealFiles(unittest.TestCase):
@@ -243,3 +253,25 @@ class PerCornerBlocks(unittest.TestCase):
             IC.adopt_legacy(self.d, self.ent_slug)
         self.assertIn("one-time", str(cm.exception))
         self.assertEqual((self.d / "strong.yaml").read_text(), text)
+
+
+class ContentCorner(unittest.TestCase):
+    def test_a_closed_member_is_never_a_link(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            k = root / "knowledge"
+            (k / "documents").mkdir(parents=True)
+            write(k / "documents/a.yaml", "document: {id: a}\n")
+            write(k / "manifest.yaml", "counts: {}\n")
+            write(k / "sources.yaml", "sources: []\n")
+            members = [{"finding": f, "relation": "supports"} for f in
+                       ("closed", "some-corner:(closed ASRP materials)", "press:f-own", "uap:f-other")]
+            write(k / "claims.yaml", dump({"claims": [{"id": "c-one", "claim_en": "One.", "claim_ru": "Одно.", "members": members,
+                                                     "verification": {"semantic": "pass", "verified_by": "x"}}]}))
+            with contextlib.redirect_stdout(io.StringIO()):
+                got = IC.content_corner("press", root)
+            self.assertEqual(got["research"], [("c-one", "uap", "supports", "uap:f-other")])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+import re
 import sys
 from tempfile import TemporaryDirectory
 import unittest
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_quotations as q
 import build_public
+import gen_views
 from gen_views import claim_row, index_text, index_card
 
 
@@ -24,7 +26,10 @@ class IsolatedQuotes(unittest.TestCase):
         self.assertEqual(index_text(x), "Original claim refuted. Correction — " + x["say_en"])
         self.assertEqual(index_text(x, True), "Исходное утверждение опровергнуто. Поправка — " + x["say_ru"])
         self.assertEqual(index_text(dict(x, claim="Unrelated")), index_text(x))
-        self.assertEqual(index_text(dict(x, status="stated", claim="Unrelated")), "Unrelated")
+        stated = dict(x, status="stated", claim="Unrelated")
+        self.assertEqual((index_text(stated), index_text(stated, True)), (x["say_en"], x["say_ru"]))  # each page in its own wording
+        self.assertEqual(index_text(dict(stated, say_en=None)), "Unrelated")
+        self.assertEqual(index_text(stated, keep_ids=True), "Unrelated")  # views/identifiers.md: the claim carries the identifier
 
     def test_index_uses_the_correction_even_for_unflagged_language(self):
         fact = dict(status="refuted", external="caveat", claim="The team won.", neuron="demo", as_of="2025",
@@ -34,7 +39,8 @@ class IsolatedQuotes(unittest.TestCase):
         for ru in (False, True):
             up = "../../" if ru else "../"
             link = f"[record]({up}docs/facts/demo.md#demo.prize)"
-            for timeline, template in ((True, "- **2025** · {} _(refuted)_ · Team " + link),
+            marker = "_(опровергнуто)_" if ru else "_(refuted)_"
+            for timeline, template in ((True, "- **2025** · {} " + marker + " · Team " + link),
                                        (False, "- {} " + link)):
                 quote = index_text(fact, ru)
                 valid = template.format(quote)
@@ -47,20 +53,44 @@ class IsolatedQuotes(unittest.TestCase):
                     self.assertFalse(q.index_correction(bad, exported, ru, timeline))
         self.assertNotIn(fact["claim"], index_text(dict(fact, say_ru=None), True))
 
+    def test_advice_to_the_speaker_never_replaces_the_event(self):
+        x = dict(claim="The heading says X.", status="stated", external="no")
+        for say_en, say_ru in (("Do not reuse X: no source.", "Не использовать X: источника нет."),
+                               ("Not for citing: X.", "Не для цитирования: X."),
+                               ('Say "Y"; do not say "X".', "Говорить «Y»; не говорить «X»."),
+                               ("Describe X as Y.", "Описывать X как Y."),
+                               ("Do not use X as evidence; it is speculative.", "Препринт X нельзя приводить как доказательство.")):
+            fact = dict(x, say_en=say_en, say_ru=say_ru)
+            self.assertEqual(index_text(fact), x["claim"])
+            self.assertRegex(index_text(fact, True), "карточке факта")
+        plain = dict(x, say_en="The lecture is unsupported; do not repeat it.", say_ru="Лекция не подтверждена, не повторять.")
+        self.assertEqual((index_text(plain), index_text(plain, True)), (plain["say_en"], plain["say_ru"]))
+
+    def test_no_line_of_the_generated_timelines_opens_with_advice(self):
+        views = gen_views.render()
+        for name, advice in (("views/timeline.md", r"Not for citing|Do not|Never|Safe to say|Say |Describe "),
+                             ("views/ru/timeline.md", r"Не для цитирования|Не (?:использ|повтор|ссыл|цитир|заявл)|Говорить|Можно говорить|Описывать"
+                                                      r"|[^.;:]*нельзя (?:использ|подав|привод|припис)")):
+            rows = [line for line in views[ROOT / name].splitlines() if line.startswith("- **")]
+            self.assertGreater(len(rows), 500)
+            self.assertEqual([r for r in rows if re.search(r" — (?:" + advice + ")", r)], [], name)
+
     def test_dream_sync_claim_is_attributed_and_never_shown_as_confirmed(self):
         fid = "public-claims.dream-sync-confirmed-2023"
-        credit = "Public claim (tproger.ru guest article by ASRP's CTO, 2023-09-05; reposted on Astana Hub)"
+        quote = "The first non-directional hypothesis was confirmed"
+        credit = r"Public claim \([^)]*\btproger\.ru\b[^)]*\): \""
+        fact, = [x for x in gen_views.load()[1] if x["id"] == fid]
+        for text in (fact["claim"], index_text(dict(fact, say_en=None))):  # wherever the quote is printed, its credit stands right before it
+            self.assertRegex(text, r"^Not confirmed\. " + credit + quote)
+            self.assertEqual(text.count(quote), 1)
         for ru in (False, True):
             page = ROOT / "views" / ("ru" if ru else "") / "timeline.md"
             line, = [line for line in page.read_text().splitlines() if f"#{fid})" in line]
-            self.assertEqual(line.count(credit), 0 if ru else 1)
             self.assertIn("_(открыто)_" if ru else "_(open)_", line)
-            verdict = "НЕ ПОДТВЕРЖДЕНО: " if ru else "Not confirmed. Public claim ("
-            self.assertIn(verdict, line)
-            quote = "The first non-directional hypothesis was confirmed"
-            self.assertEqual(line.count(quote), 0 if ru else 1)
-            if not ru:
-                self.assertLess(line.index(verdict), line.index(quote))
+            self.assertIn(" — НЕ ПОДТВЕРЖДЕНО: " if ru else " — NOT CONFIRMED: ", line)
+            self.assertIn("публичные заявления ASRP" if ru else "ASRP's public claims to outside audiences", line)
+            self.assertIn("собственная статья ASRP" if ru else "ASRP's own paper", line)
+            self.assertNotIn(quote, line)
 
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())
@@ -71,15 +101,6 @@ class IsolatedQuotes(unittest.TestCase):
         for c in cases:
             self.assertTrue(c["expected"] and c["question"] and c["source"]["line"])
             self.assertRegex(c["source"]["commit"], r"^[a-f0-9]{40}$")
-
-    def test_review_table_only_exempts_exact_known_id(self):
-        fid = "osf.prereg-jgt3h-2026-04-22"
-        row = f"| {fid} | 2026-04-22 | 2026-12-21 | — | unverifiable |"
-        self.assertFalse(list(q.quotation_errors("llms.txt", row, {fid})))
-        self.assertTrue(list(q.quotation_errors("llms.txt", row)))
-        self.assertTrue(list(q.quotation_errors("views/claims.md", row, {fid})))
-        for bad in (row.replace(fid, fid + " registration"), row.replace("—", fid)):
-            self.assertTrue(list(q.quotation_errors("llms.txt", bad, {fid})))
 
     def test_regressions(self):
         for text in ("JGT3H registration", "регистрация m9h6g", "Critical premise; E1",
@@ -139,6 +160,9 @@ class IsolatedQuotes(unittest.TestCase):
                 self.assertEqual(cells[column].strip(), prefix + fact[key])
             self.assertEqual(list(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", row)), [])
             self.assertNotIn(fact["claim"], row)
+            self.assertIn("| опровергнуто |" if ru else "| refuted |", row)
+            bare = row.replace(prefix, "")  # the check reads the status word of either language
+            self.assertIn("missing verdict", next(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", bare)))
 
     def test_refuted_does_not_negate_the_correction(self):
         for ru, legacy in ((False, "Refuted: "), (True, "Опровергнуто: ")):

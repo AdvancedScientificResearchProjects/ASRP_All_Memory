@@ -13,337 +13,337 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `facebook-asrp-tech` | Facebook /asrp.tech/ | 2 | unknown |
-| `instagram-asrp-media` | Instagram @asrp.media | 2 | unknown |
-| `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 2 | unknown |
-| `medium-cto-blog` | Medium (CTO engineering blog) | 1 | unknown |
-| `medium-planned` | Medium (planned per-project) | 1 | planned |
-| `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 2 | dormant |
-| `pinterest-boards-planned` | Pinterest boards (planned) | 2 | planned |
-| `researchgate-lab` | ResearchGate Lab | 2 | unknown |
-| `telegram-asrpmedia` | Telegram @asrpmedia | 1 | dormant |
-| `telegram-asrptech` | Telegram @ASRPtech | 1 | dormant |
-| `telegram-electronics-md` | Telegram @electronics_MD | 1 | active |
-| `tiktok-arcanum12th` | TikTok @arcanum12th | 1 | planned |
-| `tiktok-asrp-art` | TikTok @asrp.art | 1 | dormant |
-| `tiktok-asrp-media` | TikTok @asrp.media | 1 | dormant |
-| `tiktok-asrp-science` | TikTok @asrp.science | 1 | dormant |
-| `tiktok-asrp-tech` | TikTok @asrp.tech | 3 | active |
-| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | unknown |
-| `vk-planned` | VK (planned) | 1 | planned |
-| `x-asrptech` | X (Twitter) @ASRPtech | 2 | unknown |
-| `youtube-arcanum12th` | YouTube @Arcanum12th | 1 | planned |
-| `youtube-asrpart` | YouTube @ASRPart | 1 | planned |
-| `youtube-asrpfashion` | YouTube @ASRPfashion | 1 | planned |
-| `youtube-asrpmedia` | YouTube @ASRPmedia | 1 | dormant |
-| `youtube-asrptech` | YouTube @ASRPtech | 2 | active |
+| `facebook-asrp-tech` | Facebook /asrp.tech/ | 2 | не установлено |
+| `instagram-asrp-media` | Instagram @asrp.media | 2 | не установлено |
+| `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 2 | не установлено |
+| `medium-cto-blog` | Medium (CTO engineering blog) | 1 | не установлено |
+| `medium-planned` | Medium (planned per-project) | 1 | запланировано |
+| `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 2 | затихло |
+| `pinterest-boards-planned` | Pinterest boards (planned) | 2 | запланировано |
+| `researchgate-lab` | ResearchGate Lab | 2 | не установлено |
+| `telegram-asrpmedia` | Telegram @asrpmedia | 1 | затихло |
+| `telegram-asrptech` | Telegram @ASRPtech | 1 | затихло |
+| `telegram-electronics-md` | Telegram @electronics_MD | 1 | действует |
+| `tiktok-arcanum12th` | TikTok @arcanum12th | 1 | запланировано |
+| `tiktok-asrp-art` | TikTok @asrp.art | 1 | затихло |
+| `tiktok-asrp-media` | TikTok @asrp.media | 1 | затихло |
+| `tiktok-asrp-science` | TikTok @asrp.science | 1 | затихло |
+| `tiktok-asrp-tech` | TikTok @asrp.tech | 3 | действует |
+| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | не установлено |
+| `vk-planned` | VK (planned) | 1 | запланировано |
+| `x-asrptech` | X (Twitter) @ASRPtech | 2 | не установлено |
+| `youtube-arcanum12th` | YouTube @Arcanum12th | 1 | запланировано |
+| `youtube-asrpart` | YouTube @ASRPart | 1 | запланировано |
+| `youtube-asrpfashion` | YouTube @ASRPfashion | 1 | запланировано |
+| `youtube-asrpmedia` | YouTube @ASRPmedia | 1 | затихло |
+| `youtube-asrptech` | YouTube @ASRPtech | 2 | действует |
 
 ## company (1)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) | 6 | active |
+| `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) | 6 | действует |
 
 ## concept (8)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `banchenko-market` | Banchenko-Market (концепция) | 2 | unknown |
-| `kapustin-dream-match-search` | Kapustin Dream Match Search AI Model | 2 | unknown |
-| `study-hub` | study hub (термин памяти) | 0 | unknown |
-| `study-repo` | study-репо (термин памяти) | 0 | unknown |
-| `hypercomplex-hyperbolic-math` | [Гиперкомплексные числа и гиперболические поля (математическая база знаний)](../../pages/ideas/hypercomplex-hyperbolic-math.md) | 0 | active |
-| `neurointerface` | Нейроинтерфейс (в терминологии ASRP) | 1 | unknown |
-| `progressive-aerospace-transport` | Прогрессивный аэрокосмический транспорт (ПАТ) | 4 | unknown |
-| `ecp-protocol` | Протокол сессий восприятия ECP | 1 | unknown |
+| `banchenko-market` | Banchenko-Market (концепция) | 2 | не установлено |
+| `kapustin-dream-match-search` | Kapustin Dream Match Search AI Model | 2 | не установлено |
+| `study-hub` | study hub (термин памяти) | 0 | не установлено |
+| `study-repo` | study-репо (термин памяти) | 0 | не установлено |
+| `hypercomplex-hyperbolic-math` | [Гиперкомплексные числа и гиперболические поля (математическая база знаний)](../../pages/ideas/hypercomplex-hyperbolic-math.md) | 0 | действует |
+| `neurointerface` | Нейроинтерфейс (в терминологии ASRP) | 1 | не установлено |
+| `progressive-aerospace-transport` | Прогрессивный аэрокосмический транспорт (ПАТ) | 4 | не установлено |
+| `ecp-protocol` | Протокол сессий восприятия ECP | 1 | не установлено |
 
 ## direction (4)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `hyperbolic-field` | [Гиперболическое поле (направление исследований)](../../pages/directions/hyperbolic-field.md) | 4 | active |
-| `uap` | [Направление UAP (неопознанные аномальные явления)](../../pages/directions/uap.md) | 0 | active |
-| `consciousness-dreams` | [Направление «сознание и сновидения»](../../pages/directions/consciousness-dreams.md) | 0 | active |
-| `school-media-journal` | [Направление: школа, медиа, журнал](../../pages/directions/school-media-journal.md) | 1 | active |
+| `hyperbolic-field` | [Гиперболическое поле (направление исследований)](../../pages/directions/hyperbolic-field.md) | 4 | действует |
+| `uap` | [Направление UAP (неопознанные аномальные явления)](../../pages/directions/uap.md) | 0 | действует |
+| `consciousness-dreams` | [Направление «сознание и сновидения»](../../pages/directions/consciousness-dreams.md) | 0 | действует |
+| `school-media-journal` | [Направление: школа, медиа, журнал](../../pages/directions/school-media-journal.md) | 1 | действует |
 
 ## era (6)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `era-2020-school` | Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе | 10 | closed |
-| `era-2017-founding` | Эра 2017-2019: основание и первые копирайты | 1 | unknown |
-| `era-2023-dream-publications` | Эра 2023: исследования снов и первые публикации | 2 | unknown |
-| `era-2024-kz` | Эра 2024: казахстанское юрлицо, медиа-лицензия | 0 | unknown |
-| `era-2025-patents` | Эра 2025: патентные подачи, аккредитации, восстановление LLC | 0 | unknown |
-| `era-2026-studies` | Эра 2026: исследования гиперболического поля, собственный журнал | 0 | unknown |
+| `era-2020-school` | Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе | 10 | закрыто |
+| `era-2017-founding` | Эра 2017-2019: основание и первые копирайты | 1 | не установлено |
+| `era-2023-dream-publications` | Эра 2023: исследования снов и первые публикации | 2 | не установлено |
+| `era-2024-kz` | Эра 2024: казахстанское юрлицо, медиа-лицензия | 0 | не установлено |
+| `era-2025-patents` | Эра 2025: патентные подачи, аккредитации, восстановление LLC | 0 | не установлено |
+| `era-2026-studies` | Эра 2026: исследования гиперболического поля, собственный журнал | 0 | не установлено |
 
 ## event (12)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `doe-los-alamos` | DoE / Los Alamos — first-reader event | 1 | unknown |
-| `ecp-2026-04-04-session` | ECP-2026-04-04 session | 2 | unknown |
-| `gitex-ai-central-asia-2026` | GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы) | 0 | unknown |
-| `nswc-ihd-outreach` | NSWC IHD — LinkedIn engagement | 0 | unknown |
-| `stanford-nolan` | Stanford / Nolan Lab — admin handoff (Feb 2026) | 1 | unknown |
-| `theta-hackathon-berlin` | Theta Network Hackathon — Berlin | 3 | unknown |
-| `traktor-camp-6` | Traktor CAMP 6 (5–7 июня 2026, Молдова) | 0 | unknown |
-| `jambyl-childhood-encounter` | Детская встреча автора с НЛО в Джамбуле | 7 | closed |
-| `taraz-sighting-1998` | Наблюдение над Таразом, апрель 1998 (рассказ автора) | 5 | closed |
-| `asrp-journal-first-record-2026-04` | Первая запись о статье в собственном журнале ASRP | 0 | unknown |
-| `uap-proof-of-concept-berlin-2026` | Сессия UAP Proof of Concept (21 мая 2026, Берлин) | 1 | unknown |
-| `genetic-bracelet-episode` | Эпизод с «генетическим браслетом» (рассказ автора) | 7 | closed |
+| `doe-los-alamos` | DoE / Los Alamos — first-reader event | 1 | не установлено |
+| `ecp-2026-04-04-session` | ECP-2026-04-04 session | 2 | не установлено |
+| `gitex-ai-central-asia-2026` | GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы) | 0 | не установлено |
+| `nswc-ihd-outreach` | NSWC IHD — LinkedIn engagement | 0 | не установлено |
+| `stanford-nolan` | Stanford / Nolan Lab — admin handoff (Feb 2026) | 1 | не установлено |
+| `theta-hackathon-berlin` | Theta Network Hackathon — Berlin | 3 | не установлено |
+| `traktor-camp-6` | Traktor CAMP 6 (5–7 июня 2026, Молдова) | 0 | не установлено |
+| `jambyl-childhood-encounter` | Детская встреча автора с НЛО в Джамбуле | 7 | закрыто |
+| `taraz-sighting-1998` | Наблюдение над Таразом, апрель 1998 (рассказ автора) | 5 | закрыто |
+| `asrp-journal-first-record-2026-04` | Первая запись о статье в собственном журнале ASRP | 0 | не установлено |
+| `uap-proof-of-concept-berlin-2026` | Сессия UAP Proof of Concept (21 мая 2026, Берлин) | 1 | не установлено |
+| `genetic-bracelet-episode` | Эпизод с «генетическим браслетом» (рассказ автора) | 7 | закрыто |
 
 ## flow (6)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `uap-media-to-study` | [Поток: интервью об НЛО — исследование UAP](../../pages/flows/uap-media-to-study.md) | 0 | unknown |
-| `research-to-journal` | [Поток: исследования — статьи журнала](../../pages/flows/research-to-journal.md) | 0 | active |
-| `media-to-journal` | [Поток: медиа — журнал](../../pages/flows/media-to-journal.md) | 0 | unknown |
-| `media-to-school-to-journal` | [Поток: один аккаунт для медиа, школы и журнала (заявление)](../../pages/flows/media-to-school-to-journal.md) | 1 | unknown |
-| `public-claims` | Поток: публичные заявления ASRP (реестр) | 50 | active |
-| `school-to-research-participants` | Поток: школа — участники исследований и данные | 3 | unknown |
+| `uap-media-to-study` | [Поток: интервью об НЛО — исследование UAP](../../pages/flows/uap-media-to-study.md) | 0 | не установлено |
+| `research-to-journal` | [Поток: исследования — статьи журнала](../../pages/flows/research-to-journal.md) | 0 | действует |
+| `media-to-journal` | [Поток: медиа — журнал](../../pages/flows/media-to-journal.md) | 0 | не установлено |
+| `media-to-school-to-journal` | [Поток: один аккаунт для медиа, школы и журнала (заявление)](../../pages/flows/media-to-school-to-journal.md) | 1 | не установлено |
+| `public-claims` | Поток: публичные заявления ASRP (реестр) | 50 | действует |
+| `school-to-research-participants` | Поток: школа — участники исследований и данные | 3 | не установлено |
 
 ## idea (14)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `channel-19-21-taxonomy` | Channel-19 / Channel-21 taxonomy | 0 | unknown |
-| `quantum-resistant-ledger` | Quantum Resistant Ledger (QRL) | 0 | unknown |
-| `sealed-log` | Sealed Log (запечатанный тест прогнозов с заранее заданным правилом счёта) | 0 | planned |
-| `spr-sensing-platform` | SPR — платформа считывания реакций | 1 | unknown |
-| `temporal-desynchronization` | Temporal-desynchronization hypothesis | 1 | unknown |
-| `three-dimensional-time` | Three-Dimensional Time framework | 4 | unknown |
-| `banchenko-algorithm` | [Алгоритм Банченко](../../pages/projects/banchenko-dream-research.md) | 1 | unknown |
-| `arecibo-response-claim` | Версия «ответа на Аресибо» (Чилболтон 2001, как в серии) | 5 | unknown |
-| `brain-h-field-antenna` | Гипотеза «мозг как антенна H-поля» | 0 | active |
-| `blokhin-dreaming-cell` | Концепция «ячейки сновидений» Блохина | 1 | unknown |
-| `mental-object` | Ментальный объект (Mental Object) | 3 | unknown |
-| `grivtsova-method` | Метод диагностики и коррекции стресса Гривцовой | 1 | unknown |
-| `mnemonic-dream-synchronization` | [Метод мнемонической синхронизации сновидений (Банченко)](../../pages/ideas/mnemonic-dream-synchronization.md) | 1 | unknown |
-| `hyperbolic-field-theory` | Теория гиперболического поля (H-поле) | 2 | unknown |
+| `channel-19-21-taxonomy` | Channel-19 / Channel-21 taxonomy | 0 | не установлено |
+| `quantum-resistant-ledger` | Quantum Resistant Ledger (QRL) | 0 | не установлено |
+| `sealed-log` | Sealed Log (запечатанный тест прогнозов с заранее заданным правилом счёта) | 0 | запланировано |
+| `spr-sensing-platform` | SPR — платформа считывания реакций | 1 | не установлено |
+| `temporal-desynchronization` | Temporal-desynchronization hypothesis | 1 | не установлено |
+| `three-dimensional-time` | Three-Dimensional Time framework | 4 | не установлено |
+| `banchenko-algorithm` | [Алгоритм Банченко](../../pages/projects/banchenko-dream-research.md) | 1 | не установлено |
+| `arecibo-response-claim` | Версия «ответа на Аресибо» (Чилболтон 2001, как в серии) | 5 | не установлено |
+| `brain-h-field-antenna` | Гипотеза «мозг как антенна H-поля» | 0 | действует |
+| `blokhin-dreaming-cell` | Концепция «ячейки сновидений» Блохина | 1 | не установлено |
+| `mental-object` | Ментальный объект (Mental Object) | 3 | не установлено |
+| `grivtsova-method` | Метод диагностики и коррекции стресса Гривцовой | 1 | не установлено |
+| `mnemonic-dream-synchronization` | [Метод мнемонической синхронизации сновидений (Банченко)](../../pages/ideas/mnemonic-dream-synchronization.md) | 1 | не установлено |
+| `hyperbolic-field-theory` | Теория гиперболического поля (H-поле) | 2 | не установлено |
 
 ## ip-record (8)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `tesla-business-program` | Tesla Business Program accreditation | 2 | unknown |
-| `copyright-txu002114560` | US Copyright TXu002114560 - Global Foresight System | 1 | active |
-| `copyright-txu002116250` | US Copyright TXu002116250 - Body Food System | 1 | active |
-| `copyright-vau001586295` | US Copyright VAu001586295 - Bearer of Souls (painting) | 1 | active |
-| `us-copyrights` | US-копирайты | 3 | active |
-| `banchenko-tarot-copyright` | Авторское право US на курс/книгу по Таро (TXu 2-122-428) | 1 | unknown |
-| `kz-media-license` | Медиа-лицензия РК KZ20VPY00087939 | 0 | unknown |
-| `asrp-trademark-kz-94456` | Товарный знак ASRP, свидетельство РК № 94456 | 1 | unknown |
+| `tesla-business-program` | Tesla Business Program accreditation | 2 | не установлено |
+| `copyright-txu002114560` | US Copyright TXu002114560 - Global Foresight System | 1 | действует |
+| `copyright-txu002116250` | US Copyright TXu002116250 - Body Food System | 1 | действует |
+| `copyright-vau001586295` | US Copyright VAu001586295 - Bearer of Souls (painting) | 1 | действует |
+| `us-copyrights` | US-копирайты | 3 | действует |
+| `banchenko-tarot-copyright` | Авторское право US на курс/книгу по Таро (TXu 2-122-428) | 1 | не установлено |
+| `kz-media-license` | Медиа-лицензия РК KZ20VPY00087939 | 0 | не установлено |
+| `asrp-trademark-kz-94456` | Товарный знак ASRP, свидетельство РК № 94456 | 1 | не установлено |
 
 ## legal-entity (3)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `asrp-llc-florida` | ASRP LLC (Florida) | 1 | unknown |
-| `asrp-uk-entity` | ASRP UK entity (dissolved 2019) | 1 | unknown |
-| `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 0 | unknown |
+| `asrp-llc-florida` | ASRP LLC (Florida) | 1 | не установлено |
+| `asrp-uk-entity` | ASRP UK entity (dissolved 2019) | 1 | не установлено |
+| `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 0 | не установлено |
 
 ## method (4)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `dohoo` | DOHOO — multi-platform publisher class | 0 | unknown |
-| `pinterest-hourly-automation` | Pinterest hourly-automation — SEO discovery class | 0 | unknown |
-| `vidrush` | Vidrush — AI production class | 1 | unknown |
-| `study-toolchain` | Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр… | 2 | active |
+| `dohoo` | DOHOO — multi-platform publisher class | 0 | не установлено |
+| `pinterest-hourly-automation` | Pinterest hourly-automation — SEO discovery class | 0 | не установлено |
+| `vidrush` | Vidrush — AI production class | 1 | не установлено |
+| `study-toolchain` | Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр… | 2 | действует |
 
 ## organization (12)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `direct-sales-daat` | Direct sales (DAAT crystals) | 2 | unknown |
-| `jinr-dubna` | JINR Dubna | 0 | unknown |
-| `kazpatent` | Kazpatent | 4 | unknown |
-| `neurosputnik` | NeuroSputnik | 1 | unknown |
-| `osf` | Open Science Framework (OSF) | 1 | unknown |
-| `patrons` | Patrons | 3 | unknown |
-| `rebis` | Rebis | 1 | unknown |
-| `uspto-copyright-office` | USPTO / U.S. Copyright Office | 0 | unknown |
-| `waverox` | Waverox | 1 | unknown |
-| `woolf-university` | Woolf University | 1 | unknown |
-| `ihna-ras` | Институт высшей нервной деятельности и нейрофизиологии РАН (ИВНД РАН) | 0 | unknown |
-| `strategy-medical-center` | Медицинский центр «Стратегия» (центр снятия стресса) | 1 | unknown |
+| `direct-sales-daat` | Direct sales (DAAT crystals) | 2 | не установлено |
+| `jinr-dubna` | JINR Dubna | 0 | не установлено |
+| `kazpatent` | Kazpatent | 4 | не установлено |
+| `neurosputnik` | NeuroSputnik | 1 | не установлено |
+| `osf` | Open Science Framework (OSF) | 1 | не установлено |
+| `patrons` | Patrons | 3 | не установлено |
+| `rebis` | Rebis | 1 | не установлено |
+| `uspto-copyright-office` | USPTO / U.S. Copyright Office | 0 | не установлено |
+| `waverox` | Waverox | 1 | не установлено |
+| `woolf-university` | Woolf University | 1 | не установлено |
+| `ihna-ras` | Институт высшей нервной деятельности и нейрофизиологии РАН (ИВНД РАН) | 0 | не установлено |
+| `strategy-medical-center` | Медицинский центр «Стратегия» (центр снятия стресса) | 1 | не установлено |
 
 ## patent-application (2)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `gfs-patent` | GFS — Global Forecasting System (Kazpatent) | 0 | unknown |
-| `drift-patent` | Патентная заявка ASRP.drift (Казахстан) | 1 | unknown |
+| `gfs-patent` | GFS — Global Forecasting System (Kazpatent) | 0 | не установлено |
+| `drift-patent` | Патентная заявка ASRP.drift (Казахстан) | 1 | не установлено |
 
 ## person (8)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `bob-lazar` | Bob Lazar | 5 | unknown |
-| `denis-banchenko` | [Denis Y. Banchenko](../../pages/people/denis-banchenko.md) | 12 | unknown |
-| `garry-nolan` | Dr. Garry Nolan | 0 | unknown |
-| `irina-grivtsova` | Irina V. Grivtsova | 0 | unknown |
-| `mykhailo-kapustin` | [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) | 3 | unknown |
-| `vadim-chernobrov` | Vadim Chernobrov | 1 | unknown |
-| `valeria-ovseannicova` | [Valeria A. Ovseannicova](../../pages/people/valeria-ovseannicova.md) | 1 | unknown |
-| `ilya-blokhin` | Илья С. Блохин | 0 | unknown |
+| `bob-lazar` | Bob Lazar | 5 | не установлено |
+| `denis-banchenko` | [Denis Y. Banchenko](../../pages/people/denis-banchenko.md) | 12 | не установлено |
+| `garry-nolan` | Dr. Garry Nolan | 0 | не установлено |
+| `irina-grivtsova` | Irina V. Grivtsova | 0 | не установлено |
+| `mykhailo-kapustin` | [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) | 3 | не установлено |
+| `vadim-chernobrov` | Vadim Chernobrov | 1 | не установлено |
+| `valeria-ovseannicova` | [Valeria A. Ovseannicova](../../pages/people/valeria-ovseannicova.md) | 1 | не установлено |
+| `ilya-blokhin` | Илья С. Блохин | 0 | не установлено |
 
 ## product (1)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `taro-app` | TARO — справочник по картам Таро, приложение для Android | 1 | unknown |
+| `taro-app` | TARO — справочник по картам Таро, приложение для Android | 1 | не установлено |
 
 ## project (27)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 18 | active |
-| `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | active |
-| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 3 | active |
-| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 1 | planned |
-| `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 1 | planned |
-| `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 1 | planned |
-| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 47 | dormant |
-| `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 15 | active |
-| `asrp-tech` | asrp.tech — портфолио проектов и патентов | 10 | active |
-| `asrp-shop` | ASRPshop — B2C-витрина | 1 | planned |
-| `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 11 | planned |
-| `body-food-system` | Body Food System — персональное питание по генетике | 3 | planned |
-| `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 2 | unknown |
-| `gfs` | GFS — Глобальная система прогнозирования | 8 | planned |
-| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 4 | planned |
-| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)](../../pages/projects/hyperbolic-fish-caviar.md) | 3 | planned |
-| `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (OSF)](../../pages/projects/hyperbolic-plants.md) | 3 | planned |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 39 | planned |
-| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 42 | active |
-| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 3 | unknown |
-| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 49 | active |
-| `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 4 | planned |
-| `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 2 | planned |
-| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 26 | planned |
-| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 35 | active |
-| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 9 | active |
-| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 24 | active |
+| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 18 | действует |
+| `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | действует |
+| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 3 | действует |
+| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 1 | запланировано |
+| `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 1 | запланировано |
+| `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 1 | запланировано |
+| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 47 | затихло |
+| `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 15 | действует |
+| `asrp-tech` | asrp.tech — портфолио проектов и патентов | 10 | действует |
+| `asrp-shop` | ASRPshop — B2C-витрина | 1 | запланировано |
+| `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 11 | запланировано |
+| `body-food-system` | Body Food System — персональное питание по генетике | 3 | запланировано |
+| `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 2 | не установлено |
+| `gfs` | GFS — Глобальная система прогнозирования | 8 | запланировано |
+| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 4 | запланировано |
+| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)](../../pages/projects/hyperbolic-fish-caviar.md) | 3 | запланировано |
+| `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (OSF)](../../pages/projects/hyperbolic-plants.md) | 3 | запланировано |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 39 | запланировано |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 42 | действует |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 3 | не установлено |
+| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 49 | действует |
+| `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 4 | запланировано |
+| `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 2 | запланировано |
+| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 26 | запланировано |
+| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 35 | действует |
+| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 9 | действует |
+| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 24 | действует |
 
 ## study (2)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../../pages/projects/global-forecasting-system.md) | 2 | planned |
-| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 1 | planned |
+| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../../pages/projects/global-forecasting-system.md) | 2 | запланировано |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 1 | запланировано |
 
 ## work (107)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `market-of-magic-lecture-2020` | "Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21) | 0 | active |
-| `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,… | 9 | active |
-| `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | unknown |
-| `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
-| `pavlov-hyperbolic-fields-interview-2025` | ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12) | 0 | active |
-| `asrp-media-2023-lucid-wave` | ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) | 14 | active |
-| `ref-babcock-2024-superradiance` | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024 | 3 | active |
-| `banchenko-tarot-book-2018` | Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN… | 0 | active |
-| `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What motivates the wealthy and influential to fund research on lucid… | 5 | active |
-| `pub-banchenko-market` | [Banchenko-Market — финансирование фундаментальной науки на блокчейне](../../pages/projects/pub-banchenko-market.md) | 13 | unknown |
-| `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
-| `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
-| `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
-| `crystals-chakras-article-2025` | Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives | 17 | active |
-| `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 2 | active |
-| `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | active |
-| `ref-escola-gascon-2025-crystal-placebo` | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 | 4 | active |
-| `ref-french-2001-crystal-power` | French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 | 2 | active |
-| `ref-garfinkel-2015-interoception` | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015 | 2 | active |
-| `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.… | 2 | active |
-| `pub-inspira-x-validation` | Inspira-X — клиническая валидация (статья) | 11 | unknown |
-| `ref-jain-mills-2010-biofield` | Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010 | 3 | active |
-| `ref-jorgensen-tyers-2004-growth-division` | Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004 | 2 | active |
-| `ref-kaptchuk-2010-open-label-placebo` | Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010 | 3 | active |
-| `press-2023-06-16-tproger-ai-lucid-dreams` | Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16 | 4 | active |
-| `ref-kekecs-2023-transparent-psi` | Kekecs et al., "Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project", R. Soc. Open Sci. 10:191375, 2023 | 1 | active |
-| `ref-kokarev-pavlov-2024-two-dim-algebras` | Kokarev & Pavlov, "Geometry and Physics of Two-Dimensional Algebras" (Геометрия и физика двумерных алгебр), NII GSGF / RNOC Logos, 2022-2024, 1038 pp. | 0 | active |
-| `ref-konkoly-2021-dream-dialogue` | Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021 | 3 | active |
-| `press-2022-02-22-future-belongs-to-dreams` | Kutsina, Blokhina, Banchenko, "The future belongs to dreams", AiF Samara, 2022-02-22 | 2 | active |
-| `ref-laberge-2000-lucid-dreaming` | LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000 | 2 | active |
-| `ref-laberge-1981-volitional-communication` | LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981 | 2 | active |
-| `ref-lai-2012-crystal-eeg` | Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147 | 1 | active |
-| `ref-lakens-2017-equivalence-tests` | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017 | 2 | active |
-| `ref-montagnier-2009-dna-em` | Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009 | 1 | active |
-| `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
-| `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
-| `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | active |
-| `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |
-| `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | active |
-| `ref-rosa-1998-therapeutic-touch` | Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998 | 3 | active |
-| `rtos-embedded-os` | RTOS и встраиваемые операционные системы | 2 | active |
-| `ref-saunders-2016-incidence` | Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016 | 3 | active |
-| `ref-storm-2017-dream-esp-meta` | Storm et al., "On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016", Int. J. Dream Res. 10(2), 2017 | 1 | active |
-| `ref-stumbrys-2012-induction-review` | Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012 | 3 | active |
-| `ref-task-force-1996-hrv` | Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996 | 2 | active |
-| `ref-tegmark-2000-decoherence` | Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000 | 3 | active |
-| `artifacts-lecture-2020-03-22` | Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively… | 0 | unknown |
-| `ref-tononi-2008-iit` | Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,… | 2 | active |
-| `ref-voss-2009-lucid-dreaming` | Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 | 1 | active |
-| `ref-wager-atlas-2015-placebo` | Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015 | 2 | active |
-| `press-2025-09-17-habr-gfs-hackathon` | «Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17 | 1 | active |
-| `press-2024-12-05-tproger-hr-neurointerfaces` | «Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05 | 2 | active |
-| `press-2024-12-09-tproger-vr-lucid-athletes` | «Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09 | 1 | active |
-| `artifacts` | Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование | 18 | active |
-| `press-mentions-archive-2021-2024` | Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала) | 22 | active |
-| `pub-gms-gfs-whitepaper` | Архитектурная статья GMS / GFS | 5 | unknown |
-| `sixth-channel-tarot-spread-article-2020` | Банченко Д., «Сила притяжения или 6-й системный канал "Гения планеты Земля" и расклад в "Системе Таро", отражающий его работу» (урок школы, 2020-09-23) | 10 | active |
-| `assembly-point-lecture-2020` | Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07) | 0 | active |
-| `school-essays-magic-worldview-2020-2023` | Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи) | 12 | closed |
-| `security-ssh-debugging` | Безопасность, SSH и отладка | 2 | active |
-| `asrp-media-you-have-match-interview-2024` | Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06) | 8 | active |
-| `pub-banchenko-business-model` | Бизнес-модель Банченко (NFT-финансирование) | 3 | unknown |
-| `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 2 | active |
-| `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | active |
-| `pub-grivtsova-stress` | [Гривцова — диагностика и управление стрессом](../../pages/projects/pub-grivtsova-stress.md) | 7 | unknown |
-| `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | active |
-| `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 13 | active |
-| `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 37 | active |
-| `breathing-practices` | Дыхательные практики | 2 | active |
-| `ai-agents` | ИИ-агенты — от теории к живым системам | 2 | active |
-| `engineering-portfolio` | Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`) | 9 | active |
-| `asrp-media-blockjam-interviews-2025` | Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07) | 2 | active |
-| `asrp-media-interview-2023-karkotis` | Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27) | 6 | active |
-| `asrp-media-banchenko-uap-interview-2025` | Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10) | 11 | active |
-| `asrp-media-interview-2023-blokhin` | Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26) | 8 | active |
-| `asrp-media-grivtsova-stress-interview-2024` | Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26) | 4 | active |
-| `asrp-media-interview-2023-raduga` | Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10) | 5 | active |
-| `asrp-media-interview-2023-dorokhov` | Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18) | 6 | active |
-| `asrp-media-interview-2023-erlacher` | Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06) | 8 | active |
-| `asrp-media-interview-2023-schredl` | Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10) | 5 | active |
-| `asrp-media-interview-2023-gorelik` | Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25) | 6 | active |
-| `asrpart-interview-2024-12` | Интервью ASRPART, 2024-12-18 | 0 | active |
-| `way-home-series` | Как я нашёл дорогу домой | 13 | dormant |
-| `asrp-ecosystem-map` | Карта экосистемы ASRP | 54 | active |
-| `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | active |
-| `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 41 | active |
-| `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 2 | active |
-| `press-2021-11-17-aif-keys-to-subconscious` | Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17 | 4 | active |
-| `press-2021-08-10-aif-neurorevolution` | Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10 | 5 | active |
-| `uap-literature-base` | Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026) | 12 | active |
-| `pub-dream-synchronisation` | Метод мнемонической синхронизации сновидений Банченко | 14 | unknown |
-| `pub-lucid-dreaming-induction` | Методы инициации осознанных сновидений (алгоритм Банченко) | 18 | unknown |
-| `extrasensory` | Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга | 1 | active |
-| `microelectronics` | Основы микроэлектроники и цифровой логики | 2 | active |
-| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 1 | unknown |
-| `astanahub-asrp-blog-posts` | Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования») | 2 | unknown |
-| `creative-awakening-article-2024` | Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024) | 0 | active |
-| `pub-forecasting-banchenko-technology` | Прогнозирование социально-геополитических событий — Banchenko-Technology | 15 | unknown |
-| `embedded-systems` | Программирование встроенных систем | 2 | active |
-| `communication-protocols` | Протоколы связи и телеметрия | 2 | active |
-| `pub-reincarnation` | [Реинкарнация как объект междисциплинарного исследования](../../pages/projects/pub-reincarnation.md) | 8 | unknown |
-| `robotics` | Робототехника | 2 | active |
-| `asrp-media-dubna-interview-2025` | Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09) | 6 | active |
-| `school-hub-tech-and-research-articles-2025-2026` | Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи) | 10 | active |
-| `pub-bci-neural-review` | Технический обзор BCI и нейроинтерфейсов (отчёт ASRP) | 4 | unknown |
-| `finsler-geometry` | Финслерова геометрия | 2 | active |
-| `pub-chrono-regulatory` | [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](../../pages/projects/pub-chrono-regulatory.md) | 16 | unknown |
+| `market-of-magic-lecture-2020` | "Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21) | 0 | действует |
+| `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,… | 9 | действует |
+| `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | не установлено |
+| `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | действует |
+| `pavlov-hyperbolic-fields-interview-2025` | ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12) | 0 | действует |
+| `asrp-media-2023-lucid-wave` | ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) | 14 | действует |
+| `ref-babcock-2024-superradiance` | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024 | 3 | действует |
+| `banchenko-tarot-book-2018` | Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN… | 0 | действует |
+| `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What motivates the wealthy and influential to fund research on lucid… | 5 | действует |
+| `pub-banchenko-market` | [Banchenko-Market — финансирование фундаментальной науки на блокчейне](../../pages/projects/pub-banchenko-market.md) | 13 | не установлено |
+| `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | действует |
+| `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | действует |
+| `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | закрыто |
+| `crystals-chakras-article-2025` | Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives | 17 | действует |
+| `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 2 | действует |
+| `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | действует |
+| `ref-escola-gascon-2025-crystal-placebo` | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 | 4 | действует |
+| `ref-french-2001-crystal-power` | French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 | 2 | действует |
+| `ref-garfinkel-2015-interoception` | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015 | 2 | действует |
+| `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.… | 2 | действует |
+| `pub-inspira-x-validation` | Inspira-X — клиническая валидация (статья) | 11 | не установлено |
+| `ref-jain-mills-2010-biofield` | Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010 | 3 | действует |
+| `ref-jorgensen-tyers-2004-growth-division` | Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004 | 2 | действует |
+| `ref-kaptchuk-2010-open-label-placebo` | Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010 | 3 | действует |
+| `press-2023-06-16-tproger-ai-lucid-dreams` | Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16 | 4 | действует |
+| `ref-kekecs-2023-transparent-psi` | Kekecs et al., "Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project", R. Soc. Open Sci. 10:191375, 2023 | 1 | действует |
+| `ref-kokarev-pavlov-2024-two-dim-algebras` | Kokarev & Pavlov, "Geometry and Physics of Two-Dimensional Algebras" (Геометрия и физика двумерных алгебр), NII GSGF / RNOC Logos, 2022-2024, 1038 pp. | 0 | действует |
+| `ref-konkoly-2021-dream-dialogue` | Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021 | 3 | действует |
+| `press-2022-02-22-future-belongs-to-dreams` | Kutsina, Blokhina, Banchenko, "The future belongs to dreams", AiF Samara, 2022-02-22 | 2 | действует |
+| `ref-laberge-2000-lucid-dreaming` | LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000 | 2 | действует |
+| `ref-laberge-1981-volitional-communication` | LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981 | 2 | действует |
+| `ref-lai-2012-crystal-eeg` | Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147 | 1 | действует |
+| `ref-lakens-2017-equivalence-tests` | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017 | 2 | действует |
+| `ref-montagnier-2009-dna-em` | Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009 | 1 | действует |
+| `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | не установлено |
+| `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | действует |
+| `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | действует |
+| `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | действует |
+| `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | действует |
+| `ref-rosa-1998-therapeutic-touch` | Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998 | 3 | действует |
+| `rtos-embedded-os` | RTOS и встраиваемые операционные системы | 2 | действует |
+| `ref-saunders-2016-incidence` | Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016 | 3 | действует |
+| `ref-storm-2017-dream-esp-meta` | Storm et al., "On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016", Int. J. Dream Res. 10(2), 2017 | 1 | действует |
+| `ref-stumbrys-2012-induction-review` | Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012 | 3 | действует |
+| `ref-task-force-1996-hrv` | Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996 | 2 | действует |
+| `ref-tegmark-2000-decoherence` | Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000 | 3 | действует |
+| `artifacts-lecture-2020-03-22` | Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively… | 0 | не установлено |
+| `ref-tononi-2008-iit` | Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,… | 2 | действует |
+| `ref-voss-2009-lucid-dreaming` | Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 | 1 | действует |
+| `ref-wager-atlas-2015-placebo` | Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015 | 2 | действует |
+| `press-2025-09-17-habr-gfs-hackathon` | «Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17 | 1 | действует |
+| `press-2024-12-05-tproger-hr-neurointerfaces` | «Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05 | 2 | действует |
+| `press-2024-12-09-tproger-vr-lucid-athletes` | «Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09 | 1 | действует |
+| `artifacts` | Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование | 18 | действует |
+| `press-mentions-archive-2021-2024` | Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала) | 22 | действует |
+| `pub-gms-gfs-whitepaper` | Архитектурная статья GMS / GFS | 5 | не установлено |
+| `sixth-channel-tarot-spread-article-2020` | Банченко Д., «Сила притяжения или 6-й системный канал "Гения планеты Земля" и расклад в "Системе Таро", отражающий его работу» (урок школы, 2020-09-23) | 10 | действует |
+| `assembly-point-lecture-2020` | Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07) | 0 | действует |
+| `school-essays-magic-worldview-2020-2023` | Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи) | 12 | закрыто |
+| `security-ssh-debugging` | Безопасность, SSH и отладка | 2 | действует |
+| `asrp-media-you-have-match-interview-2024` | Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06) | 8 | действует |
+| `pub-banchenko-business-model` | Бизнес-модель Банченко (NFT-финансирование) | 3 | не установлено |
+| `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 2 | действует |
+| `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | действует |
+| `pub-grivtsova-stress` | [Гривцова — диагностика и управление стрессом](../../pages/projects/pub-grivtsova-stress.md) | 7 | не установлено |
+| `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | действует |
+| `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 13 | действует |
+| `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 37 | действует |
+| `breathing-practices` | Дыхательные практики | 2 | действует |
+| `ai-agents` | ИИ-агенты — от теории к живым системам | 2 | действует |
+| `engineering-portfolio` | Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`) | 9 | действует |
+| `asrp-media-blockjam-interviews-2025` | Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07) | 2 | действует |
+| `asrp-media-interview-2023-karkotis` | Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27) | 6 | действует |
+| `asrp-media-banchenko-uap-interview-2025` | Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10) | 11 | действует |
+| `asrp-media-interview-2023-blokhin` | Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26) | 8 | действует |
+| `asrp-media-grivtsova-stress-interview-2024` | Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26) | 4 | действует |
+| `asrp-media-interview-2023-raduga` | Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10) | 5 | действует |
+| `asrp-media-interview-2023-dorokhov` | Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18) | 6 | действует |
+| `asrp-media-interview-2023-erlacher` | Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06) | 8 | действует |
+| `asrp-media-interview-2023-schredl` | Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10) | 5 | действует |
+| `asrp-media-interview-2023-gorelik` | Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25) | 6 | действует |
+| `asrpart-interview-2024-12` | Интервью ASRPART, 2024-12-18 | 0 | действует |
+| `way-home-series` | Как я нашёл дорогу домой | 13 | затихло |
+| `asrp-ecosystem-map` | Карта экосистемы ASRP | 54 | действует |
+| `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | действует |
+| `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 41 | действует |
+| `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 2 | действует |
+| `press-2021-11-17-aif-keys-to-subconscious` | Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17 | 4 | действует |
+| `press-2021-08-10-aif-neurorevolution` | Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10 | 5 | действует |
+| `uap-literature-base` | Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026) | 12 | действует |
+| `pub-dream-synchronisation` | Метод мнемонической синхронизации сновидений Банченко | 14 | не установлено |
+| `pub-lucid-dreaming-induction` | Методы инициации осознанных сновидений (алгоритм Банченко) | 18 | не установлено |
+| `extrasensory` | Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга | 1 | действует |
+| `microelectronics` | Основы микроэлектроники и цифровой логики | 2 | действует |
+| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 1 | не установлено |
+| `astanahub-asrp-blog-posts` | Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования») | 2 | не установлено |
+| `creative-awakening-article-2024` | Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024) | 0 | действует |
+| `pub-forecasting-banchenko-technology` | Прогнозирование социально-геополитических событий — Banchenko-Technology | 15 | не установлено |
+| `embedded-systems` | Программирование встроенных систем | 2 | действует |
+| `communication-protocols` | Протоколы связи и телеметрия | 2 | действует |
+| `pub-reincarnation` | [Реинкарнация как объект междисциплинарного исследования](../../pages/projects/pub-reincarnation.md) | 8 | не установлено |
+| `robotics` | Робототехника | 2 | действует |
+| `asrp-media-dubna-interview-2025` | Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09) | 6 | действует |
+| `school-hub-tech-and-research-articles-2025-2026` | Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи) | 10 | действует |
+| `pub-bci-neural-review` | Технический обзор BCI и нейроинтерфейсов (отчёт ASRP) | 4 | не установлено |
+| `finsler-geometry` | Финслерова геометрия | 2 | действует |
+| `pub-chrono-regulatory` | [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](../../pages/projects/pub-chrono-regulatory.md) | 16 | не установлено |

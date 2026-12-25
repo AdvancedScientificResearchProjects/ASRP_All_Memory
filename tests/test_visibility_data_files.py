@@ -1,12 +1,11 @@
 """check_visibility scans every data file under brain/ and the files attached to a release (ADR-0020 D5)."""
 import json
-import re
+import os
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest import mock
 
 import yaml
 
@@ -201,7 +200,8 @@ class Amounts(Base):
     PUB, OTHER, OLD = "$" + "1.81 million", "$" + "9,876", "$" + "1,111"
 
     def git(self, *a, cwd=None):
-        return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t", *a], cwd=cwd or self.root, check=True, capture_output=True, text=True).stdout.strip()
+        return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t", *a], cwd=cwd or self.root, check=True,
+                              env={**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}, capture_output=True, text=True).stdout.strip()
 
     def setUp(self):
         super().setUp()
@@ -277,10 +277,8 @@ class Amounts(Base):
             p.unlink()
 
     def test_every_amount_pattern_is_compared(self):
-        extra = [("amount-other", re.compile(r"\bUSD \d[\d,]*"))]
-        with mock.patch.object(cv, "LEAKS", cv.LEAKS + ([] if any(n != "amount" and n.startswith("amount") for n, _ in cv.LEAKS) else extra)):
-            self.assertTrue(cv._amounts("USD " + "5,000"))
-            self.assertFalse(cv._amounts("USD " + "5,000") <= cv.Amounts(self.root).all)
+        self.assertTrue(cv._amounts("USD " + "5,000"))
+        self.assertFalse(cv._amounts("USD " + "5,000") <= cv.Amounts(self.root).all)
 
     def test_other_data_files(self):
         (self.root / "brain/other.yaml").write_text(yaml.safe_dump([f"Sold for {self.PUB}."]))

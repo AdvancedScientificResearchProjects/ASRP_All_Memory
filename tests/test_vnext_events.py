@@ -1,8 +1,9 @@
-"""Edge verdict journal brain/vnext-edge-events.jsonl (ADR-0014). Isolated temp tree; the memory files are not opened."""
+"""Edge verdict journal brain/vnext-edge-events.jsonl (ADR-0014). Isolated temp tree; only RealJournal opens the committed journal."""
 import copy
 import datetime
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -84,9 +85,8 @@ class Row(unittest.TestCase):
 
     def test_edge_key(self):
         self.assertTrue(errs(ev(slot="side")))
-        self.assertTrue(errs(ev(pos=-1)))
-        self.assertTrue(errs(ev(pos=True)))
-        self.assertTrue(errs(ev(occ=0)))
+        for bad in ({"pos": -1}, {"pos": True}, {"occ": 0}):
+            self.assertTrue(errs(ev(slot="also", **bad)), bad)
         self.assertTrue(errs(ev(slot="source", pos=1, occ=1)))
         self.assertTrue(errs(ev(slot="also", pos=0, occ=2, occs=2)))
         self.assertEqual(errs(ev(slot="also", pos=2, occ=2, occs=2)), [])
@@ -225,7 +225,8 @@ class PinnedLines(unittest.TestCase):
         self.git("update-ref", "refs/remotes/origin/main", "HEAD")
 
     def git(self, *a):
-        return subprocess.run(["git", "-C", str(self.root), *a], check=True, capture_output=True, text=True).stdout.strip()
+        return subprocess.run(["git", "-C", str(self.root), *a], check=True, capture_output=True, text=True,
+                              env={**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}).stdout.strip()
 
     def base(self, sha, line, env=None):
         link = f"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/{sha}/brain/vnext/e.yaml#L{line}"

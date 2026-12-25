@@ -29,20 +29,20 @@ Selected public facts only. Series count distinct datasets, including indirect o
 
 ## All directions
 
-Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only documented facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
+Ladder: claimed (someone says so) -> documented (a primary document shows it) -> replicated (an independent study repeated it and is recorded as its repeat in the evidence map). A rung is never derived from the wording of a fact. What was measured, and in how many units, is on the study cards: [Projects and studies](../../pages/projects/README.md). Refuted and open claims are listed apart. Outside literature (not ASRP work) and neurons without a direction are not rated.
 
-| direction | claimed (stated) | documented | measured | replicated | open | refuted |
-|---|---|---|---|---|---|---|
-| business-ip | 20 | 1 | 0 | 0 | 0 | 0 |
-| commerce | 9 | 4 | 0 | 0 | 0 | 0 |
-| consciousness | 10 | 4 | 0 | 0 | 1 | 0 |
-| consciousness-dreams | 44 | 16 | 0 | 0 | 0 | 0 |
-| education | 19 | 66 | 0 | 0 | 2 | 0 |
-| hyperbolic-field | 6 | 8 | 0 | 0 | 1 | 2 |
-| media | 54 | 11 | 0 | 0 | 5 | 0 |
-| rnd | 66 | 97 | 5 | 0 | 5 | 3 |
-| school-media-journal | 27 | 12 | 0 | 0 | 2 | 2 |
-| science | 15 | 21 | 3 | 0 | 1 | 1 |
+| direction | claimed (stated) | documented | replicated | open | refuted |
+|---|---|---|---|---|---|
+| business-ip | 20 | 1 | 0 | 0 | 0 |
+| commerce | 9 | 4 | 0 | 0 | 0 |
+| consciousness | 10 | 4 | 0 | 1 | 0 |
+| consciousness-dreams | 44 | 16 | 0 | 0 | 0 |
+| education | 19 | 66 | 0 | 2 | 0 |
+| hyperbolic-field | 6 | 8 | 0 | 1 | 2 |
+| media | 54 | 11 | 0 | 5 | 0 |
+| rnd | 66 | 102 | 0 | 5 | 3 |
+| school-media-journal | 27 | 12 | 0 | 2 | 2 |
+| science | 15 | 24 | 0 | 1 | 1 |
 
 ## business-ip
 
@@ -50,9 +50,6 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 ### replicated (0)
 
 No fact documents independent replication.
-
-
-### measured (0)
 
 
 ### documented (1)
@@ -84,9 +81,6 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### measured (0)
-
-
 ### documented (4)
 
 4 facts; see the neuron pages and the role briefs for the lines.
@@ -114,9 +108,6 @@ public raw data: not documented
 ### replicated (0)
 
 No fact documents independent replication.
-
-
-### measured (0)
 
 
 ### documented (4)
@@ -154,9 +145,6 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### measured (0)
-
-
 ### documented (16)
 
 16 facts; see the neuron pages and the role briefs for the lines.
@@ -184,9 +172,6 @@ public raw data: not documented
 ### replicated (0)
 
 No fact documents independent replication.
-
-
-### measured (0)
 
 
 ### documented (66)
@@ -228,9 +213,6 @@ public raw data: not documented
 ### replicated (0)
 
 No fact documents independent replication.
-
-
-### measured (0)
 
 
 ### documented (8)
@@ -278,9 +260,6 @@ public raw data: not documented
 ### replicated (0)
 
 No fact documents independent replication.
-
-
-### measured (0)
 
 
 ### documented (11)
@@ -342,22 +321,9 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### measured (5)
+### documented (102)
 
-<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (5)</summary>
-
-- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
-- The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
-- The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
-- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-1](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
-- The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis. <sub>[hyperbolic-blood-plasma.s-blp-4](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
-
-</details>
-
-
-### documented (97)
-
-97 facts; see the neuron pages and the role briefs for the lines.
+102 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (66)
@@ -448,9 +414,6 @@ Facts that mention datasets or raw data (a fact that says data exist does not sa
 No fact documents independent replication.
 
 
-### measured (0)
-
-
 ### documented (12)
 
 12 facts; see the neuron pages and the role briefs for the lines.
@@ -499,25 +462,9 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### measured (3)
+### documented (24)
 
-<details><summary><b>Banchenko Algorithm</b> (1)</summary>
-
-- The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under 2022. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
-
-</details>
-
-<details><summary><b>Banchenko Dream Research Study</b> (2)</summary>
-
-- A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
-- In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
-
-</details>
-
-
-### documented (21)
-
-21 facts; see the neuron pages and the role briefs for the lines.
+24 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (15)

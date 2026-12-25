@@ -1,19 +1,15 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
-"""howbuilt — the "How the memory is built" figure of the ASRP memory map (from reports/proto/howbuilt.py, 2026-12-20).
+"""howbuilt — the "How the memory is built" figure of the ASRP memory map (2026-12-20).
 
 Pure core: ``howbuilt_svg(data, lang, mobile=False, theme=None) -> str`` where ``data`` is the dict of
 ``docs/data/memory.json``. Every count is computed from ``data``; colours come from the theme by token name only
 (``tools/theme/asrp-dark.json``). Dark canvas only (hub family; the brief forbids light paper).
-
-Run as a script to write sample SVGs to ``svg/`` and PNG renders (Playwright, 1280 / 390 viewport) to ``png/``, with a
-render audit (text-text overlap, text outside the canvas, min font).
 """
 from __future__ import annotations
 
 import json
 import math
-import sys
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -663,7 +659,7 @@ def _pub_priv(c, x, y, w, s, T, M, mobile):
 
 
 def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict | None = None, part: str = "layers") -> str:
-    """memory.json dict + lang ('en'|'ru') -> SVG string. Desktop 1000 wide, phone 390 wide."""
+    """memory.json dict + lang ('en'|'ru') -> SVG string. Desktop 1000 wide, phone 380 wide."""
     if lang not in ("en", "ru"):
         raise ValueError(lang)
     theme = theme or json.loads(THEME_PATH.read_text())
@@ -695,10 +691,9 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
         y = _layer(c, y, i, s, T, M, mobile)
         if i < 4:
             y = _connector(c, y, T["conn"][i], M)
-    y += 32 if part == "layers" else 8
-    if part == "layers":
-        y -= 32
-    elif mobile:
+    if part != "layers":
+        y += 8
+    if part != "layers" and mobile:
         w = c.w - 2 * m
         for fn in (_show_say, _pub_priv):
             mk = c.mark()
@@ -706,7 +701,7 @@ def howbuilt_svg(data: dict, lang: str = "en", mobile: bool = False, theme: dict
             c.insert(mk, f'<rect x="{m}" y="{y}" width="{w}" height="{bot - y:.1f}" rx="12" class="pan"/>')
             y = bot + 24
         y -= 24
-    else:
+    elif part != "layers":
         w = (c.w - 2 * m - 24) / 2
         k1 = c.mark()
         b1 = _show_say(c, m, y, w, s, T, M, False)

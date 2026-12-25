@@ -24,33 +24,33 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| Arcanum12th BOT — дневник снов<br>`active` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education — образовательная платформа<br>`active` | 18 | ■ 16 · □ 2 · ┄ 0 · ✕ 0 |
-| Портфолио проектов ASRP<br>`active` | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
-| Хаб исследований ASRP<br>`active` | 24 | ■ 7 · □ 17 · ┄ 0 · ✕ 0 |
-| [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>`active` | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
-| [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>`planned` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
-| ASRP.exchange / ASRP Market<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| ASRP.fashion — живые биосовместимые ткани<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>`dormant` | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
-| [ASRP.science — журнал (собственный импринт ASRP)](asrp-science-journal.md) (EN)<br>`active` | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
-| asrp.tech — портфолио проектов и патентов<br>`active` | 10 | ■ 6 · □ 4 · ┄ 0 · ✕ 0 |
-| ASRPshop — B2C-витрина<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| [Banchenko Dream Research Study](banchenko-dream-research.md) (EN)<br>`planned` | 11 | ■ 8 · □ 3 · ┄ 0 · ✕ 0 |
-| Body Food System<br>`planned` | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
-| DAAT Crystal<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| GFS — Глобальная система прогнозирования<br>`planned` | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
-| [Global Mental System](gms.md) (EN)<br>`planned` | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Agricultural Study — агро-полевые испытания](hyperbolic-agricultural.md) (EN)<br>`planned` | 39 | ■ 16 · □ 18 · ┄ 4 · ✕ 1 |
-| [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.md) (EN)<br>`active` | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
-| [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>`unknown` | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
-| [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md) (EN)<br>`planned` | 3 | ■ 2 · □ 0 · ┄ 0 · ✕ 1 |
-| [Hyperbolic Field Plants Study](hyperbolic-plants.md) (EN)<br>`planned` | 3 | ■ 1 · □ 1 · ┄ 0 · ✕ 1 |
-| [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](hyperbolic-saccharomyces.md) (EN)<br>`active` | 49 | ■ 22 · □ 22 · ┄ 4 · ✕ 1 |
-| [Inspira-X — двухканальный пневмограф + ЭКГ](inspira-x.md) (EN)<br>`planned` | 4 | ■ 2 · □ 2 · ┄ 0 · ✕ 0 |
-| Kapusta.money — субстрат рейтинговой системы<br>`planned` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| [QTDSA — массив датчиков отклонения времени](qtdsa.md) (EN)<br>`planned` | 26 | ■ 7 · □ 14 · ┄ 4 · ✕ 1 |
-| [UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом](uap-reverse-engineering.md) (EN)<br>`active` | 35 | ■ 15 · □ 15 · ┄ 5 · ✕ 0 |
+| Arcanum12th BOT — дневник снов<br>действует | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education — образовательная платформа<br>действует | 18 | ■ 16 · □ 2 · ┄ 0 · ✕ 0 |
+| Портфолио проектов ASRP<br>действует | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
+| Хаб исследований ASRP<br>действует | 24 | ■ 7 · □ 17 · ┄ 0 · ✕ 0 |
+| [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>действует | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
+| [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>запланировано | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| ASRP.exchange / ASRP Market<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP.fashion — живые биосовместимые ткани<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>затихло | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
+| [ASRP.science — журнал (собственный импринт ASRP)](asrp-science-journal.md) (EN)<br>действует | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
+| asrp.tech — портфолио проектов и патентов<br>действует | 10 | ■ 6 · □ 4 · ┄ 0 · ✕ 0 |
+| ASRPshop — B2C-витрина<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [Banchenko Dream Research Study](banchenko-dream-research.md) (EN)<br>запланировано | 11 | ■ 8 · □ 3 · ┄ 0 · ✕ 0 |
+| Body Food System<br>запланировано | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
+| DAAT Crystal<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| GFS — Глобальная система прогнозирования<br>запланировано | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
+| [Global Mental System](gms.md) (EN)<br>запланировано | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field Agricultural Study — агро-полевые испытания](hyperbolic-agricultural.md) (EN)<br>запланировано | 39 | ■ 16 · □ 18 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.md) (EN)<br>действует | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
+| [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>не установлено | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
+| [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md) (EN)<br>запланировано | 3 | ■ 2 · □ 0 · ┄ 0 · ✕ 1 |
+| [Hyperbolic Field Plants Study](hyperbolic-plants.md) (EN)<br>запланировано | 3 | ■ 1 · □ 1 · ┄ 0 · ✕ 1 |
+| [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](hyperbolic-saccharomyces.md) (EN)<br>действует | 49 | ■ 22 · □ 22 · ┄ 4 · ✕ 1 |
+| [Inspira-X — двухканальный пневмограф + ЭКГ](inspira-x.md) (EN)<br>запланировано | 4 | ■ 2 · □ 2 · ┄ 0 · ✕ 0 |
+| Kapusta.money — субстрат рейтинговой системы<br>запланировано | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| [QTDSA — массив датчиков отклонения времени](qtdsa.md) (EN)<br>запланировано | 26 | ■ 7 · □ 14 · ┄ 4 · ✕ 1 |
+| [UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом](uap-reverse-engineering.md) (EN)<br>действует | 35 | ■ 15 · □ 15 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
 
@@ -58,7 +58,7 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| TARO — справочник по картам Таро, приложение для Android<br>`unknown` | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
+| TARO — справочник по картам Таро, приложение для Android<br>не установлено | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
 
 ## `study` (2)
 
@@ -66,8 +66,8 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| [Global forecasting system study](global-forecasting-system.md) (EN)<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Platform Study](hyperbolic-platform.md) (EN)<br>`planned` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| [Global forecasting system study](global-forecasting-system.md) (EN)<br>запланировано | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field Platform Study](hyperbolic-platform.md) (EN)<br>запланировано | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `channel` (24)
 
@@ -75,30 +75,30 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| Facebook /asrp.tech/<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| Instagram @asrp.media<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| Medium (CTO engineering blog)<br>`unknown` | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
-| Medium (planned per-project)<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Medium @lorddenisbanchenko<br>`dormant` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| Pinterest boards<br>`planned` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| ResearchGate Lab<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| Telegram @asrpmedia<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Telegram @ASRPtech<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Telegram @electronics MD<br>`active` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @arcanum12th<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @asrp.art<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @asrp.media<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @asrp.science (собственный импринт ASRP)<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @asrp.tech<br>`active` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Udemy instructor profile denis-banchenko<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| VK (planned)<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| X (Twitter) @ASRPtech<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| YouTube @Arcanum12th<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| YouTube @ASRPart<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| YouTube @ASRPfashion<br>`planned` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| YouTube @ASRPmedia<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| YouTube @ASRPtech<br>`active` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Facebook /asrp.tech/<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| Instagram @asrp.media<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| Medium (CTO engineering blog)<br>не установлено | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
+| Medium (planned per-project)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Medium @lorddenisbanchenko<br>затихло | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Pinterest boards<br>запланировано | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| ResearchGate Lab<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| Telegram @asrpmedia<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Telegram @ASRPtech<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Telegram @electronics MD<br>действует | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @arcanum12th<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.art<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.media<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.science (собственный импринт ASRP)<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.tech<br>действует | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
+| Udemy instructor profile denis-banchenko<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| VK (planned)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| X (Twitter) @ASRPtech<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| YouTube @Arcanum12th<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPart<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPfashion<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPmedia<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| YouTube @ASRPtech<br>действует | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 
 
 ---

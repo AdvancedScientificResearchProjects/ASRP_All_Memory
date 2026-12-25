@@ -10,6 +10,7 @@ timeline     — dated facts (as_of) in order: what happened when
 claims       — what ASRP says vs what documents show (stated / refuted / open), with honest wording
 open-questions — open facts (what does not add up / waits for the owner)
 conflicts    — registry of contradictions and open questions, public sides only (brain/conflicts.yaml, ADR-0016)
+current-state, hypotheses, corrections, evolution, evidence-map, identifiers — one page each
 briefs/<role> — external-safe facts only (external ok|caveat) grouped by direction, in say_en / say_ru:
                 investor · grant · media · newcomer · partner
                 (role briefs); evidence · factcheck · student · patents · data (who-you-are briefs, see EXTRA)
@@ -94,12 +95,23 @@ def index_card(x, out, ru=False):
     return card(x, out, label)
 
 
-def index_text(x, ru=False):
+# A say_en / say_ru that opens with advice to the speaker ("Do not reuse …") does not tell what happened.
+ADVICE = {False: re.compile(r"(?:Not for citing|Do not|Never|Say|Safe to say|Describe)\b"),
+          True: re.compile(r"(?:Не для цитирования|Не [а-яё]+ть(?:ся)?|Говорить|Можно говорить|Описывать)\b"
+                           r"|[^.;:]*\bнельзя (?:использовать|подавать|приводить|приписывать)\b")}
+
+
+def index_text(x, ru=False, keep_ids=False):
+    """The wording for readers in the language of the page. The claim stands in where there is none, for `keep_ids`
+    (views/identifiers.md has to carry the identifier) and for advice; claims are English, so a Russian page says that the description is missing and points to the source in the card."""
     claim = x.get("claim")
     if x.get("status") == "refuted" or quotations.unsafe(claim):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
-    return (x.get("say_ru") if ru else None) or claim
+    say = x.get("say_ru" if ru else "say_en")
+    if say and not keep_ids and ADVICE[ru].match(say):
+        return "Русского описания события пока нет; источник указан в карточке факта." if ru else claim
+    return claim if keep_ids else say or claim
 
 
 @functools.lru_cache(maxsize=None)
@@ -136,7 +148,7 @@ def claim_row(x, entity, ru=False):
     if prefix or quotations.unsafe(claim):
         fallback = "См. источник записи." if ru else "See the linked record."
         claim = correction or prefix + fallback
-    return (f"| {esc(entity)} | {esc(claim)} | {x['status']} | {x['external']} | "
+    return (f"| {esc(entity)} | {esc(claim)} | {fact_support.label(x['status'], 'ru' if ru else 'en')} | {x['external']} | "
             f"{esc(correction)} | `{esc(x.get('source'))}` |{vis(x)}")
 
 
@@ -293,7 +305,7 @@ def render(*, check_export=False):
         for k in sorted(kinds):
             lines.append(f"\n## {k} ({len(kinds[k])})\n\n| id | {T('name', 'имя')} | {T('facts', 'фактов')} | {T('status', 'статус')} |\n|---|---|---|---|")
             for e in sorted(kinds[k], key=lambda e: nm(e, ru).lower()):
-                lines.append(f"| `{e['id']}` | {esc(link(e, ru))} | {len(by_e.get(e['id'], []))} | {e.get('status', '')} |")
+                lines.append(f"| `{e['id']}` | {esc(link(e, ru))} | {len(by_e.get(e['id'], []))} | {current_state.word(e.get('status'), ru)} |")
         write(out / "catalog.md", "\n".join(lines) + "\n")
         # timeline
         def is_event(x):
@@ -314,7 +326,7 @@ def render(*, check_export=False):
             txt = index_text(x, ru)
             if x.get("status") == "refuted":
                 # Put the verdict before a long title or URL so that short snippets retain it.
-                lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
+                lines.append(f"- **{x['as_of']}** · {esc(txt)} _({status_words(x, ru)})_ · {link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
             else:
                 lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({status_words(x, ru)})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
@@ -330,7 +342,7 @@ def render(*, check_export=False):
         for x in facts:
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
-                txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
+                txt = x.get("say_ru" if ru else "say_en") or x.get("claim")
                 body = f"{link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}"
                 lines.append(open_item(body, x["external"], ru))
         write(out / "open-questions.md", "\n".join(lines) + "\n")
@@ -366,7 +378,7 @@ def render(*, check_export=False):
                         lines.append(f"- {esc(say)}{_dated(say, x, ru)}{cav if x.get('external') == 'caveat' else ''} <sub>{card(x, out / 'briefs', x['id'])}</sub>{vis(x)}")
                     lines.append("\n</details>\n")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
-    EXTRA_FN(ents, facts)
+    extra_views(ents, facts)
     if check_export:
         evidence_map.check_export(facts, ROOT / "docs/data/memory.json")
     # identifiers (EN only; input of tools/verify-freshness.py)
@@ -383,7 +395,7 @@ def render(*, check_export=False):
             if x.get("status") == "refuted":
                 lines.append(f"- {esc(index_text(x))} {index_card(x, V)}")
             else:
-                lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
+                lines.append(f"- {index_card(x, V)} — {esc(index_text(x, keep_ids=True))}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
 
@@ -392,7 +404,6 @@ def render(*, check_export=False):
 REPO_URL = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
 RAW = "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data"
 CLEARED = ("ok", "caveat")
-NEG = re.compile(r"\b(not|no|never|cannot|without|nobody|nothing|neither|impossible|lacks?)\b|нет|не |нельзя|без |никто", re.I)
 HEALTH = re.compile(r"health|medical|medicine|cure|heal|therap|treat|disease|symptom|anxiety|clinical|immun|autonomic|hyperventilat|cold exposure|breath-hold|melaton|sleep|"
                     r"здоров|медиц|лечен|терап|болезн|тревож|иммун|вегетатив|гипервентиляц|холод|задержк\w+ дыхан|мелатонин|сон\b|сна\b", re.I)
 DISCLAIMER_EN = re.compile(r"not medical advice", re.I)
@@ -400,12 +411,10 @@ DISCLAIMER_RU = re.compile(r"не медицинская рекомендаци�
 LITERATURE_FACT = re.compile(r"pmc\d+")
 DEPOSIT = re.compile(r"zenodo|figshare|osf\.io|dryad|doi\.org/10\.5281|10\.5281/|github\.com/\S+/\S*data", re.I)
 CONTRA = re.compile(r"differs?\b|not reconciled|contradict|disagree|расходятс|противореч|не согласован", re.I)
-REPLICATED = re.compile(r"independent(ly)? replicat|replicated", re.I)
-MEASURED = re.compile(r"\bmeasured\b|\bdataset\b|\b\d+\s+(participants|subjects|samples|photos|photographs|dishes|measurements|recordings|animals|volunteers)\b", re.I)
 RAWDATA = re.compile(r"raw data|dataset|public data|сырые данные|набор данных", re.I)
 LANGW = re.compile(r"\b(language|English|Russian|Kazakh|bilingual)\b|язык|русск|англ", re.I)
 STATUS_LAB = {"claimed": ("claimed (stated)", "заявлено"), "documented": ("documented", "задокументировано"),
-              "measured": ("measured", "измерено"), "replicated": ("replicated", "повторено"),
+              "replicated": ("replicated", "повторено"),
               "open": ("open", "открыто"), "refuted": ("refuted", "опровергнуто")}
 SEC_LAB = dict(STATUS_LAB, refuted=("Refuted claims - correction shown", "Опровергнутые утверждения - дана поправка"))
 
@@ -463,17 +472,13 @@ def _as_of(facts) -> str:
 
 
 def _rung(x, replicated=frozenset()):
-    """Evidence ladder, deterministic: refuted/open as given; else replicated > measured > documented (proven) > claimed (stated)."""
+    """refuted/open as given; else claimed (stated), documented (proven) or replicated: named in `external_repeats` of the
+    evidence map (brain/evidence.yaml). The wording of a fact never raises its rung."""
     st = x.get("status")
     if st in ("refuted", "open"):
         return st
-    txt = f"{x.get('claim', '')} {x.get('say_en', '')}"
     if st == "proven" and x["id"] in replicated:
         return "replicated"
-    if st == "proven" and "derived_from" not in x and REPLICATED.search(txt) and not NEG.search(txt):
-        return "replicated"
-    if st == "proven" and MEASURED.search(txt) and not NEG.search(txt):
-        return "measured"
     return "documented" if st == "proven" else "claimed"
 
 
@@ -511,7 +516,6 @@ def extra_views(ents, facts):
         out = V / "ru" if ru else V
         T = (lambda en, r: r if ru else en)
         up = "../../../" if ru else "../../"
-        stats = {}
         CUR[0] = "evidence"
         summary, detail = evidence_map.render(evidence, provenance, ru, lambda x: card(x, out))
         title = T("Evidence map", "Карта доказательств")
@@ -525,7 +529,7 @@ def extra_views(ents, facts):
             "[Сверка расчётов](briefs/evidence.md#arithmetic-checks) касается опубликованных чисел. "
             "Совпадение результата не засчитывается как независимое исследование.")
         write(out / "evidence-map.md", "\n".join([f"# {title}", "", *summary, "", legend, "", arithmetic, *detail]) + "\n")
-        # ---- evidence: per direction, ladder claimed -> documented -> measured -> replicated
+        # ---- evidence: per direction, ladder claimed -> documented -> replicated
         groups = defaultdict(lambda: defaultdict(list))
         outside, nodir = [], 0
         for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted")):
@@ -538,21 +542,19 @@ def extra_views(ents, facts):
                 nodir += 1  # no direction: not rated here, no "company" bucket
             else:
                 groups[e["direction"]][_rung(x, replicated)].append((e, x, say))
-        n = sum(len(v) for g in groups.values() for v in g.values())
-        stats["evidence"] = n
         lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n", _intro(T),
                  "\n" + T("Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).",
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
                  f"\n## [{title}](../evidence-map.md)\n", T(f"Counts as of {_as_of(facts)}.", f"Числа на {_as_of(facts)}."), "", *summary,
                  "\n## " + T("All directions", "Все направления"),
-                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only documented facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.",
-                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (факт описывает измерение или набор данных с числами; определено по формулировке, может ошибаться) -> повторено (независимо воспроизведено). До «измерено» и «повторено» доходят только задокументированные факты с приоритетом проверенного внешнего повтора. При оценке по тексту исключаются отрицания. Ступени выводятся по правилу; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
+                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> replicated (an independent study repeated it and is recorded as its repeat in the evidence map). A rung is never derived from the wording of a fact. What was measured, and in how many units, is on the study cards: [Projects and studies](../../pages/projects/README.md). Refuted and open claims are listed apart. Outside literature (not ASRP work) and neurons without a direction are not rated.",
+                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> повторено (независимое исследование повторило результат и записано как его повтор в карте доказательств). Ступень не выводится из формулировки факта. Что измеряли и на скольких единицах, сказано в карточках исследований: [Проекты и исследования](../../../pages/projects/README.ru.md). Опровергнутое и открытое вынесены отдельно. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
                  f"\n| {T('direction', 'направление')} | " + " | ".join(T(*STATUS_LAB[k]) for k in STATUS_LAB) + " |", "|---|" + "---|" * len(STATUS_LAB)]
         for g in sorted(groups):
             lines.append(f"| {g} | " + " | ".join(str(len(groups[g].get(k, []))) for k in STATUS_LAB) + " |")
         for g in sorted(groups):
             lines.append(f"\n## {g}\n")
-            for k in ("replicated", "measured", "documented", "claimed", "open", "refuted"):
+            for k in ("replicated", "documented", "claimed", "open", "refuted"):
                 items = groups[g].get(k, [])
                 lines.append(f"\n### {T(*SEC_LAB[k])} ({len(items)})\n")
                 if k in ("documented", "claimed") and items:
@@ -573,7 +575,6 @@ def extra_views(ents, facts):
         lines.append(T("Studies by others that the memory records; not rated on the ladder.", "Исследования других авторов, записанные в памяти; на лестнице не оцениваются.") + "\n")
         _fact_block(lines, outside, ru, T, out)
         lines.append(T(f"\nNeurons without a direction: {nodir} facts, not rated.", f"\nНейроны без направления: фактов {nodir}, не оцениваются."))
-        stats["evidence"] += len(outside)
         import reproduction_links
         lines.extend(["", reproduction_links.brief(facts, ru)])
         write(out / "briefs" / "evidence.md", "\n".join(lines) + "\n")
@@ -584,7 +585,6 @@ def extra_views(ents, facts):
             say = _say(x, ru)
             if say:
                 items[x["status"]].append((e, x, say))
-        stats["factcheck"] = sum(map(len, items.values()))
         cav_ = T(" (caveat)", " (с оговоркой)")
         FMT = {"open": lambda e, x, say: f"{T('Claim', 'Утверждение (англ.)')}: {esc(_short(x.get('claim')))} - {T('Open:', 'Открыто:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}"}
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
@@ -619,7 +619,6 @@ def extra_views(ents, facts):
                 excl += 1
                 continue
             its["lang" if LANGW.search(f"{x.get('say_en', '')} {say}") else "main"].append((e, x, say))
-        stats["student"] = len(its["main"]) + len(its["lang"])
         excl_n = excl
         lines = [f"# {T('Student and course-buyer brief', 'Справка для студента и покупателя курса')}\n", _intro(T),
                  "\n" + T(f"This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; {excl_n} facts with health wording are left out.",
@@ -640,7 +639,6 @@ def extra_views(ents, facts):
         # ---- patents: only facts sourced to the Patents Hub
         its = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents) if str(x.get("source", "")).startswith("sources/legal/patents-hub") and _say(x, ru)]
         fixed = {x["id"]: x for _, x, _ in its}
-        stats["patents"] = len(its)
         lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n", _intro(T),
                  "\n" + T("Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).",
                            "Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`).") + "\n"]
@@ -656,11 +654,10 @@ def extra_views(ents, facts):
         _fact_block(lines, its, ru, T, out, pfmt)
         write(out / "briefs" / "patents.md", "\n".join(lines) + "\n")
         # ---- data: machine-readable files, schema, licence, citation
-        stats["data"] = 0
         lines = [f"# {T('Data user and developer brief', 'Справка для пользователя данных и разработчика')}\n",
                  f"## {T('Files', 'Файлы')}\n",
-                 f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [{RAW}/memory.json]({RAW}/memory.json) ({T('in repo', 'в репозитории')}: [docs/data/memory.json]({up}docs/data/memory.json))",
-                 f"- `memory.jsonld` — {T('JSON-LD graph', 'граф JSON-LD')}: [{RAW}/memory.jsonld]({RAW}/memory.jsonld) ({T('in repo', 'в репозитории')}: [docs/data/memory.jsonld]({up}docs/data/memory.jsonld))",
+                 f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [docs/data/memory.json]({up}docs/data/memory.json) ({T('latest version', 'последняя версия')}: [raw]({RAW}/memory.json))",
+                 f"- `memory.jsonld` — {T('JSON-LD graph', 'граф JSON-LD')}: [docs/data/memory.jsonld]({up}docs/data/memory.jsonld) ({T('latest version', 'последняя версия')}: [raw]({RAW}/memory.jsonld))",
                  f"- `llms.txt` — {T('map for AI agents', 'карта для ИИ-агентов')}: [llms.txt]({up}llms.txt)",
                  f"\n## {T('Schema', 'Схема')}\n", f"[rules/schema.md]({up}rules/schema.md) — {T('neurons, facts (status documented, stored as `proven` / stated / open / refuted; external ok / caveat / no), links, visibility', 'нейроны, факты (статус documented, в данных `proven` / stated / open / refuted; external ok / caveat / no), связи, видимость')}.",
                  f"\n## {T('Licence', 'Лицензия')}\n",
@@ -672,11 +669,6 @@ def extra_views(ents, facts):
         write(out / "briefs" / "data.md", "\n".join(lines) + "\n")
     for b, d in IDS.items():
         assert d[False] == d[True], f"brief {b}: EN and RU fact sets differ: {sorted(d[False] ^ d[True])[:5]}"
-    EXTRA_STATS.update(stats)
-
-
-EXTRA_STATS = {}
-EXTRA_FN = extra_views
 
 
 def main():

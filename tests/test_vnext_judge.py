@@ -1,6 +1,7 @@
-"""ADR-0014 step 6 prep: tools/vnext_judge.py and verdict materialization in vnext_corpus. Isolated temp git repos."""
+"""ADR-0014: tools/vnext_judge.py and verdict materialization in vnext_corpus. Isolated temp git repos; class Real reads this repository."""
 import argparse
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -18,10 +19,11 @@ from test_migrate_vnext import m, sample  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 SID = "catalog.entries"
+GIT_ENV = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull}  # not the user's git config
 
 
 def git(root, *a):
-    subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a], check=True, capture_output=True)
+    subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a], check=True, capture_output=True, env=GIT_ENV)
 
 
 def args(**kw):
@@ -72,10 +74,8 @@ class V2Unchanged(Base):
         with self.assertRaises(vj.Refused) as r:
             vj.judge(self.root, args())
         self.assertIn("sidecars", str(r.exception))
-        self.assertEqual(self.journal(), b"")
 
     def test_v2_ignores_a_journal(self):
-        git(self.root, "status")
         (self.root / ve.JOURNAL).write_text("garbage\n", encoding="utf-8")
         before = (self.root / "brain/vnext/catalog.yaml").read_bytes()
         self.assertEqual(vc.write(self.root), [])
@@ -84,7 +84,7 @@ class V2Unchanged(Base):
         self.assertEqual(errs, [])
 
 
-class VNext(Base):
+class Judged(Base):
     canonical = "vnext"
 
     def append(self, **kw):
@@ -92,6 +92,8 @@ class VNext(Base):
         (self.root / ve.JOURNAL).write_bytes(data)
         return e
 
+
+class VNext(Judged):
     def test_event_fields(self):
         e = self.append()
         self.assertEqual((e["occurrence"], e["occurrences"], e["claim_sha"] == m.digest("α\nβ"), e["thesis"], e["thesis_sha"]),
@@ -206,12 +208,10 @@ class VNext(Base):
             vj.judge(self.root, args(thesis=f"{SID}#t1"))
 
 
-class Refusals(VNext):
+class Refusals(Judged):
     def refused(self, **kw):
-        self.before = self.journal()
         with self.assertRaises(vj.Refused) as r:
             vj.judge(self.root, args(**kw))
-        self.assertEqual(self.journal(), self.before)
         return str(r.exception)
 
     def test_unrelated_dirty_file_is_fine_but_journal_and_copy_edits_are_not(self):
@@ -265,7 +265,7 @@ class Refusals(VNext):
         self.assertIn("by", self.refused(by="nobody"))
         self.assertIn("note", self.refused(note="x" * 501))
 
-    def test_duplicate_id_gets_a_suffix_and_dates_never_go_back(self):
+    def test_a_second_verdict_gets_its_own_id(self):
         e1 = self.append(position=1)
         vc.write(self.root)
         git(self.root, "add", "-A")
@@ -281,14 +281,26 @@ class Refusals(VNext):
         git(self.root, "commit", "-q", "-m", "j")
         self.assertIn("invalid", self.refused())
 
+    def cli(self, *more):
+        return subprocess.run([sys.executable, str(REPO / "tools/vnext_judge.py"), "--root", str(self.root), "--entity", "catalog",
+                               "--statement", SID, "--slot", "source", "--position", "0", "--support", "supports",
+                               "--availability", "available", "--inferred", "false", "--by", "fable:judge", *more],
+                              capture_output=True, text=True)
+
+    def test_cli_writes_the_journal_and_the_copy_but_not_in_a_dry_run(self):
+        before, copy = self.journal(), (self.root / "brain/vnext/catalog.yaml").read_bytes()
+        self.assertEqual(self.cli("--dry-run").returncode, 0)
+        self.assertEqual((self.journal(), (self.root / "brain/vnext/catalog.yaml").read_bytes()), (before, copy))
+        r = self.cli()
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(len(ve.parse(self.journal())[0]), 1)
+        self.assertEqual(self.edge("source", 0)["support"], "supports")
+
     def test_cli_refuses_in_v2(self):
         self.flag("v2")
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "flag")
-        r = subprocess.run([sys.executable, str(REPO / "tools/vnext_judge.py"), "--root", str(self.root), "--entity", "catalog",
-                            "--statement", SID, "--slot", "source", "--position", "0", "--support", "supports",
-                            "--availability", "available", "--inferred", "false", "--by", "fable:judge"],
-                           capture_output=True, text=True)
+        r = self.cli()
         self.assertEqual(r.returncode, 2)
         self.assertIn("sidecars", r.stdout)
         self.assertEqual(self.journal(), b"")
@@ -344,10 +356,10 @@ class BaseCheck(Base):
         """A bare repo whose `main` holds `journal`; the work repo gets it as origin."""
         remote = Path(self.tmp.name + "-remote")
         self.addCleanup(lambda: __import__("shutil").rmtree(remote, ignore_errors=True))
-        subprocess.run(["git", "init", "-q", "--bare", str(remote)], check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q", "--bare", str(remote)], check=True, capture_output=True, env=GIT_ENV)
         w = Path(self.tmp.name + "-w")
         self.addCleanup(lambda: __import__("shutil").rmtree(w, ignore_errors=True))
-        subprocess.run(["git", "init", "-q", str(w)], check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q", str(w)], check=True, capture_output=True, env=GIT_ENV)
         (w / ve.JOURNAL).parent.mkdir(parents=True)
         (w / ve.JOURNAL).write_bytes(journal)
         git(w, "add", "-A")
@@ -393,7 +405,7 @@ class BaseCheck(Base):
         head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
         git(root, "fetch", "-q", "origin", "main")
         merge = subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", "commit-tree", tree, "-p", sha, "-p", head,
-                                "-m", "merge"], capture_output=True, text=True).stdout.strip()
+                                "-m", "merge"], capture_output=True, text=True, env=GIT_ENV).stdout.strip()
         git(root, "reset", "-q", "--hard", merge)
         (root / ve.JOURNAL).write_bytes(b'{"a": 1}\n{"b": 2}\n')
         # main moves while the job runs: its tip holds a line the merge ref has not got

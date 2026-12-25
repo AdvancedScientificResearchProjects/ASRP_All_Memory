@@ -289,7 +289,7 @@ def event_id(statement, slot, position, thesis=None):
     return i if ve.ID.fullmatch(i) else "vs." + m.digest([statement, slot, position, thesis])[:32]
 
 
-def convert(root, link_sha, recorded, today=None, files=None, commit=None):
+def convert(root, link_sha, recorded, files=None, commit=None):
     """-> {'rows', 'events': [event], 'failures': [(entity, statement, slot, position, thesis, reason)]}.
     files: sidecar files to convert instead of brain/vnext-support/*.yaml (their names are kept in `source` and `link`);
     commit: the commit that set every row (for the thesis text), instead of git blame of the working file."""
@@ -465,7 +465,7 @@ def import_sidecar(root, file, link_sha, recorded, today):
     errs, _ = vs.check_file(root, file.resolve(), today)
     if errs:
         return [], b"", [], errs
-    conv = convert(root, link_sha, recorded, today, files=[file], commit=link_sha)
+    conv = convert(root, link_sha, recorded, files=[file], commit=link_sha)
     if conv["failures"]:
         return [], b"", [], [f"row failed: {' '.join(map(str, f))}" for f in conv["failures"]]
     jp = root / ve.JOURNAL
@@ -547,6 +547,9 @@ def main(argv=None):
     ap.add_argument("--root", default=str(ROOT))
     ap.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args(argv)
+    if a.write and a.dry_run:
+        print("ERROR --write and --dry-run exclude each other")
+        return 2
     root = Path(a.root).resolve()
     if a.import_sidecar:
         sha = a.link_sha
@@ -564,6 +567,9 @@ def main(argv=None):
         if errs:
             print(f"import refused, nothing written ({len(errs)} errors)")
             return 1
+        if a.dry_run:
+            print(f"dry run: {len(events)} events would be appended to {ve.JOURNAL}; nothing written")
+            return 0
         (root / ve.JOURNAL).write_bytes(data)
         import vnext_corpus as vc
         cerrs = vc.write(root)
@@ -585,6 +591,9 @@ def main(argv=None):
             if inside_brain(root, a.out):
                 print("ERROR --out inside brain/ is refused")
                 return 2
+            if a.dry_run:
+                print(f"dry run: {len(sc)} sidecar files would be written to {a.out}; nothing written")
+                return 0
             Path(a.out).mkdir(parents=True, exist_ok=True)
             for ent, rs in sc.items():
                 (Path(a.out) / f"{ent}.yaml").write_text(dump_sidecar(ent, rs), encoding="utf-8")
@@ -620,7 +629,7 @@ def main(argv=None):
             for e in bad[:20]:
                 print("ERROR", e)
             return 1
-    conv = convert(root, sha, recorded, today)
+    conv = convert(root, sha, recorded)
     lines, errs = report(root, conv, recorded, today, a.verbose)
     for ln in lines:
         print(ln)

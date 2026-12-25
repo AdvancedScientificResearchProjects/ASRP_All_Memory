@@ -1,14 +1,14 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """linkmap — the ASRP memory map "link map" figure (desktop 1000 wide + phone 380 wide, the engine canvases).
-Integrated from reports/proto/linkmap.py (2026-12-20): engine floors 14 / 12, height <= 1400, no leader over a node
+Engine floors 14 / 12, height <= 1400, no leader over a node
 (a label that would need one is listed under the map instead).
 
 Drop-in: `link_map_svg(data, lang)` and `link_map_mobile_svg(data, lang)` take the dict of docs/data/memory.json and
 return an SVG string. Pure stdlib, deterministic (fixed sunflower start, fixed iteration counts, coordinates rounded
 each step, ties broken by id), colours only by token name from tools/theme/asrp-dark.json.
 
-Method (desktop, 1200 wide):
+Method (desktop, 1000 wide):
   1. Scope: neurons with >= 1 public fact; links and suggested links whose two ends (a fact counts for its neuron) are drawn.
   2. Clusters = the corners in data["clusters"], on panels in two rows around a central channel (bus). Every order x
      split is scored (bus length weighted by links + shape + row balance) under a required width per panel.
@@ -16,11 +16,9 @@ Method (desktop, 1200 wide):
      and snapped to a hexagonal grid (no overlaps by construction), hubs first.
   4. Hierarchical bundling: every link that leaves a panel runs neuron -> root -> trunk -> lane -> trunk -> root ->
      neuron; one lane per pair of panels and link kind, lanes by interval colouring; never through a header.
-  5. Labels: the top 28 neurons by degree. Panels with >= 3 of them get side label columns (excentric labelling,
-     1-D stacking, leaders); others place locally (16 directions x 10 distances, then any free spot, with a leader).
+  5. Labels: the top 20 neurons by degree, placed locally (16 directions x 10 distances, then any free spot, with a leader).
   6. Edges: curated solid violet, suggested links dashed grey; opacity = lowest giving >= 3:1 on bg/bg2/panel/panel_hi.
-Phone (390 wide): one card per corner (dot strip, inside/outside link counts, top hubs): a summary, not a hairball.
-Run: python3 linkmap.py [--ru]   -> writes the SVGs next to this file and prints the metrics (JSON).
+Phone (380 wide): one card per corner (dot strip, inside/outside link counts, top hubs): a summary, not a hairball.
 """
 from __future__ import annotations
 
@@ -41,7 +39,6 @@ THEME = json.loads((MEM / "tools/theme/asrp-dark.json").read_text(encoding="utf-
 C, FONTS = THEME["colors"], THEME["fonts"]
 OWN_DOI, PREPRINT_DOI = "10.66082/", "10.31219/"
 LABEL_GAP = 6.0
-BASE = "09ec9c8"  # feat/public-map commit of the data and of the "before" figure
 FLOOR = {1000: 14, 380: 12}  # the engine floors (svg_engine.FLOOR)
 FS, LH = 14, 18  # desktop label size and line step
 
@@ -155,7 +152,7 @@ def short_name(n: dict, lang: str, maxw: float, size: float) -> str:
     s = (n.get("name_ru") if lang == "ru" and n.get("name_ru") else n.get("name")) or n["id"]
     for sep in (" (", " — ", " / ", ": "):
         i = s.find(sep, 3)
-        if i > 0 and not _open_quote(s, i) and len(s[:i].split()) >= 2:
+        if i > 0 and not _open_quote(s, i) and s[:i].count("(") <= s[:i].count(")") and len(s[:i].split()) >= 2:
             s = s[:i]
     i = s.find(" - ")
     if i > 0 and s[:i].isupper() and len(s[:i]) >= 3:  # "ASRP - Advanced …" -> "ASRP"
@@ -286,24 +283,6 @@ def _seg_x(p1, p2, p3, p4):
     return 1e-6 < t < 1 - 1e-6 and 1e-6 < u < 1 - 1e-6
 
 
-def crossings(polys: list) -> int:
-    """Edge pairs that cross (counted once per pair); pairs that share an end are excluded."""
-    boxes = [(min(p[0] for p in pl), min(p[1] for p in pl), max(p[0] for p in pl), max(p[1] for p in pl)) for pl in polys]
-    n = 0
-    for i in range(len(polys)):
-        A, ba = polys[i], boxes[i]
-        for j in range(i + 1, len(polys)):
-            bb = boxes[j]
-            if ba[2] < bb[0] or bb[2] < ba[0] or ba[3] < bb[1] or bb[3] < ba[1]:
-                continue
-            B = polys[j]
-            if min(math.dist(p, q) for p in (A[0], A[-1]) for q in (B[0], B[-1])) < .5:
-                continue
-            if any(_seg_x(A[s], A[s + 1], B[t], B[t + 1]) for s in range(len(A) - 1) for t in range(len(B) - 1)):
-                n += 1
-    return n
-
-
 def _seg_box(p, q, b):
     if max(p[0], q[0]) < b[0] or min(p[0], q[0]) > b[2] or max(p[1], q[1]) < b[1] or min(p[1], q[1]) > b[3]:
         return False
@@ -393,18 +372,11 @@ def _pairs(P):
     return pr
 
 
-MIN_W, AREA_PER, HUB_W, COL_W, NODE_MIN_W = 160.0, 550.0, 12, 196.0, 170.0
-
-
-def n_sides(hubs: int) -> int:
-    """Label columns are off in the engine version: names are placed locally, or a numbered badge sits at the neuron
-    and the name is in the key under the map, so no leader ever crosses a neuron."""
-    return 0
+MIN_W, AREA_PER, HUB_W = 160.0, 550.0, 12
 
 
 def req_width(hubs: int) -> float:
-    k = n_sides(hubs)
-    return MIN_W if not k else 36 + k * COL_W + NODE_MIN_W
+    return MIN_W
 
 
 def row_widths(row, wt, W, req):
@@ -551,7 +523,6 @@ def layout(P: dict, inner: dict, anchors: dict) -> dict:
         ux, uy = norm(X), norm(Y)
         m = max(R[i] for i in mem) + 3
         sp = max(math.sqrt((iw - 2 * m) * (ih - 2 * m) / (2.4 * n) / .866), 2 * m + 8)
-        sp_min = 2 * m + 6
         while True:
             cells, r_ = [], 0
             yy = iy + m
@@ -745,61 +716,6 @@ def _fit2(name, facts, size, maxw):
         name = name[:name.rindex(" ")].rstrip(" ,.;:-–—…") + "…"
 
 
-def column_labels(P, pos, inner, cols, lang, size=FS):
-    """Excentric labels: in panels with >= 3 hubs to name, hub labels sit in a column at the panel side (wrapped to
-    at most 2 lines), each on the side nearer its neuron, stacked by the neuron's height (1-D sweep down then up),
-    joined to the neuron by a leader. Nodes never sit in a label column, so a plate cannot touch a node."""
-    cl, nf = P["cl"], P["nf"]
-    R_ = {i: _draw_r(P["glyph"][i], node_r(nf[i])) for i in P["nodes"]}
-    out = []
-    by = defaultdict(list)
-    for i in _top_hubs(P):
-        if cols[cl[i]]:
-            by[cl[i]].append(i)
-    for c, hubs in sorted(by.items()):
-        ix, iy, iw, ih = inner[c]
-        sides = cols[c]
-        mid = ix + iw / 2
-        side_of = {i: ("left" if pos[i][0] < mid and "left" in sides else "right") for i in hubs}
-        if len(sides) == 2:  # balance: move the neurons nearest the middle to the emptier side
-            cap = (len(hubs) + 1) // 2
-            for a_, b_ in (("left", "right"), ("right", "left")):
-                extra = sorted((i for i in hubs if side_of[i] == a_), key=lambda i: (abs(pos[i][0] - mid), i))
-                while sum(1 for i in hubs if side_of[i] == a_) > cap:
-                    side_of[extra.pop(0)] = b_
-        for side in sides:
-            mem = sorted((i for i in hubs if side_of[i] == side), key=lambda i: (pos[i][1], i))
-            items = []
-            for i in mem:
-                facts = T[lang]["facts"](nf[i])
-                name = short_name(P["N"][i], lang, 10 ** 6, size)
-                maxw = COL_W - 18
-                lines = _fit2(name, facts, size, maxw)
-                h = LH * len(lines) + 7
-                w = max(text_w(ln, size, True) for ln in lines) + 8
-                items.append([i, lines, w, h, pos[i][1] - h / 2])
-            gap, top, bot = LABEL_GAP + 2, iy - 6, iy + ih + 6
-            for k in range(len(items)):  # sweep down
-                if k:
-                    items[k][4] = max(items[k][4], items[k - 1][4] + items[k - 1][3] + gap)
-                items[k][4] = max(items[k][4], top)
-            for k in range(len(items) - 1, -1, -1):  # sweep up
-                lim = bot if k == len(items) - 1 else items[k + 1][4] - gap
-                items[k][4] = min(items[k][4], lim - items[k][3])
-            if items and items[0][4] < top - .5:
-                return None, c  # the column does not fit: the caller makes the row taller
-            for i, lines, w, h, y0 in items:
-                x0 = ix + COL_W - 10 - w if side == "left" else ix + iw - COL_W + 10
-                box = (round(x0, 1), round(y0, 1), round(x0 + w, 1), round(y0 + h, 1))
-                nx, ny = pos[i]
-                qx = box[2] if side == "left" else box[0]
-                qy = min(max(ny, box[1] + 6), box[3] - 6)
-                dd = math.hypot(qx - nx, qy - ny) or 1
-                lead = ((round(nx + (qx - nx) * R_[i] / dd, 1), round(ny + (qy - ny) * R_[i] / dd, 1)), (qx, qy))
-                out.append((i, box, lines, lead))
-    return out, None
-
-
 def _seg_circ(seg, c, r):
     (x1, y1), (x2, y2) = seg
     dx, dy = x2 - x1, y2 - y1
@@ -838,37 +754,25 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
     n_bundles = len(_pairs(P))
     bus_h = 2 * BUS_PAD + BUS_LANE * n_bundles  # upper bound; trimmed to the lanes used below
     fy = y + 12
-    for attempt in range(40):
-      for _ in range(2):
-          rects = place_rows(rows, wt, fx, fy, fw, heights, bus_h, req)
-          heads, inner = {}, {}
-          for c, (x, y_, w, h) in rects.items():
-              nm, ct, hh = head_lines(lang, cmap[c], w, cnt[c])
-              heads[c] = (nm, ct, hh)
-              if c in rows[0]:   # header on the outer (top) side, bus side free for ports
-                  inner[c] = (x + 18, y_ + hh + 12, w - 36, h - hh - 30)
-              else:              # header on the outer (bottom) side
-                  inner[c] = (x + 18, y_ + 18, w - 36, h - hh - 30)
-          hubs_c = Counter(P["cl"][i] for i in _top_hubs(P))
-          cols, node_in = {}, {}
-          for c, (ix, iy, iw, ih) in inner.items():  # label columns for panels with >= 3 hubs to name
-              sides = ((), ("right",), ("left", "right"))[n_sides(hubs_c[c])]
-              cols[c] = sides
-              lx = ix + (COL_W if "left" in sides else 0)
-              band = 0  # 1-2 hubs: a label band on the outer side, kept free of nodes
-              ny0 = iy + band if c in rows[0] else iy
-              node_in[c] = (lx, ny0, iw - COL_W * len(sides), ih - band)
-          bus_y0 = fy + heights[0]
-          ports, anchors, lane_y, nl = route(P, rows, rects, node_in, bus_y0, bus_h)
-          new_bus = 2 * BUS_PAD + BUS_LANE * nl
-          if new_bus == bus_h:
-              break
-          bus_h = new_bus
-      pos = layout(P, node_in, anchors)
-      labels, over = column_labels(P, pos, inner, cols, lang)
-      if over is None:
-          break
-      heights[0 if over in rows[0] else 1] += 24
+    for _ in range(2):
+        rects = place_rows(rows, wt, fx, fy, fw, heights, bus_h, req)
+        heads, inner = {}, {}
+        for c, (x, y_, w, h) in rects.items():
+            nm, ct, hh = head_lines(lang, cmap[c], w, cnt[c])
+            heads[c] = (nm, ct, hh)
+            if c in rows[0]:   # header on the outer (top) side, bus side free for ports
+                inner[c] = (x + 18, y_ + hh + 12, w - 36, h - hh - 30)
+            else:              # header on the outer (bottom) side
+                inner[c] = (x + 18, y_ + 18, w - 36, h - hh - 30)
+        node_in = dict(inner)
+        bus_y0 = fy + heights[0]
+        ports, anchors, lane_y, nl = route(P, rows, rects, node_in, bus_y0, bus_h)
+        new_bus = 2 * BUS_PAD + BUS_LANE * nl
+        if new_bus == bus_h:
+            break
+        bus_h = new_bus
+    pos = layout(P, node_in, anchors)
+    labels = []
     op_s, op_w = min_opacity(C["accent2"]), min_opacity(C["planned"])
     for c in P["clusters"]:
         cid = c["id"]
@@ -891,10 +795,8 @@ def build_desktop(data: dict, lang: str = "en", W: int = 1000):
         for (a, b, wk), pl in zip(P["edges"], polys):
             if wk != weak:
                 continue
-            if len(pl) == 2:
-                d.append(f"M{pl[0][0]:.1f} {pl[0][1]:.1f}L{pl[1][0]:.1f} {pl[1][1]:.1f}")
-            else:
-                d.append(f"M{pl[0][0]:.1f} {pl[0][1]:.1f}L{pl[1][0]:.1f} {pl[1][1]:.1f}")
+            d.append(f"M{pl[0][0]:.1f} {pl[0][1]:.1f}L{pl[1][0]:.1f} {pl[1][1]:.1f}")
+            if len(pl) != 2:
                 d.append(f"M{pl[-1][0]:.1f} {pl[-1][1]:.1f}L{pl[-2][0]:.1f} {pl[-2][1]:.1f}")
         sv.add(f'<path d="{" ".join(d)}" fill="none" {style}/>')
     # bundles: anchor -> port -> lane -> port -> anchor, width grows with the number of links
@@ -1047,63 +949,3 @@ def link_map_mobile_svg(data: dict, lang: str = "en", W: int = 380) -> str:
     sv.add(f'<line x1="{pad}" y1="{y:.1f}" x2="{W - pad}" y2="{y:.1f}" stroke="{C["border"]}"/>')
     y = sv.para(pad, y + 22, t["src"], 13, W - 2 * pad, 19, mono=True, fill=C["muted"]) + 6
     return sv.svg(y, title, desc(P, lang, title))
-
-
-# ------------------------------------------------------------------------------------------ metrics
-
-
-# ------------------------------------------------------------------------------------------ metrics
-def drawn_segments(polys):
-    """The line pieces a reader sees: every polyline cut into segments, identical segments drawn once (a bundle is
-    one line however many links it carries)."""
-    seen = {}
-    for pl in polys:
-        for k in range(len(pl) - 1):
-            a, b = tuple(pl[k]), tuple(pl[k + 1])
-            if a != b:
-                seen.setdefault(tuple(sorted((a, b))), None)
-    return [list(sg) for sg in sorted(seen)]
-
-
-def metrics(info: dict, before_svg: str | None = None) -> dict:
-    P, pos, labels, inner = info["P"], info["pos"], info["labels"], info["inner"]
-    R = {i: _draw_r(P["glyph"][i], node_r(P["nf"][i])) for i in P["nodes"]}
-    boxes = [b for _, b, _, _ in labels]
-    ll = [_box_gap(a, b) for a, b in itertools.combinations(boxes, 2)]
-    ln = [_circ_box_gap(pos[j][0], pos[j][1], R[j], b) for i, b, _, _ in labels for j in P["nodes"] if j != i]
-    nn = [math.dist(pos[a], pos[b]) - R[a] - R[b] for a, b in itertools.combinations(P["nodes"], 2)]
-    outside = sum(1 for i in P["nodes"] if not (inner[P["cl"][i]][0] <= pos[i][0] - R[i] and
-                                                pos[i][0] + R[i] <= inner[P["cl"][i]][0] + inner[P["cl"][i]][2] and
-                                                inner[P["cl"][i]][1] <= pos[i][1] - R[i] and
-                                                pos[i][1] + R[i] <= inner[P["cl"][i]][1] + inner[P["cl"][i]][3]))
-    hdr_hits = sum(1 for pl in info["polys"] for s in range(len(pl) - 1) for h in info["headers"].values()
-                   if _seg_box(pl[s], pl[s + 1], (h[0] + 1, h[1] + 1, h[2] - 1, h[3] - 1)))
-    lead_hits = sum(1 for i, b, _, ld in labels if ld for j, b2, _, _ in labels if j != i and
-                    _seg_box(ld[0], ld[1], (b2[0] + 1, b2[1] + 1, b2[2] - 1, b2[3] - 1)))
-    top = _top_hubs(P)
-    m = {"neurons": len(P["nodes"]), "edges": len(info["polys"]), "labels": len(labels),
-         "top_hubs_labelled": f"{sum(1 for i, *_ in labels if i in top)}/{len(top)}",
-         "missed": info["missed"], "nodes_outside_panel": outside, "edge_segments_through_headers": hdr_hits,
-         "leader_through_label": lead_hits,
-         "leaders_over_other_nodes": sum(1 for i, b, _, ld in labels if ld for j in P["nodes"] if j != i and _seg_circ(ld, pos[j], R[j])),
-         "overlap_label_label": sum(g < 0 for g in ll), "overlap_label_node": sum(g < 0 for g in ln),
-         "overlap_node_node": sum(g < 0 for g in nn), "min_label_gap": round(min(ll), 1),
-         "min_label_node_gap": round(min(ln), 1), "min_node_gap": round(min(nn), 1),
-         "crossings_drawn_after": crossings(drawn_segments(info["polys"])),
-         "crossings_per_edge_after": crossings(info["polys"]),
-         "opacity_strong": info["op"][0], "opacity_weak": info["op"][1],
-         "contrast_strong_min": round(min(contrast(C["accent2"], C[s], info["op"][0]) for s in ("bg", "bg2", "panel", "panel_hi")), 2),
-         "contrast_weak_min": round(min(contrast(C["planned"], C[s], info["op"][1]) for s in ("bg", "bg2", "panel", "panel_hi")), 2)}
-    if before_svg:
-        segs = []
-        for mt in re.finditer(r'<line x1="([\d.]+)" y1="([\d.]+)" x2="([\d.]+)" y2="([\d.]+)" stroke="(#[0-9A-Fa-f]+)" '
-                              r'stroke-opacity="[.\d]+" stroke-width="(?:\.9|1)"', before_svg):
-            if mt.group(5).upper() in (C["accent2"], C["planned"]):
-                x1, y1, x2, y2 = map(float, mt.groups()[:4])
-                segs.append([(x1, y1), (x2, y2)])
-        m["edges_before"] = len(segs)
-        m["crossings_drawn_before"] = crossings(drawn_segments(segs))
-        m["crossings_per_edge_before"] = crossings(segs)
-    return m
-
-

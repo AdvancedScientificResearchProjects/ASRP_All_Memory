@@ -3,7 +3,7 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Import the TOP LAYER of the knowledge corners into memory (ADR-0006 D1, D12; knowledge standard §11).
 
-    python3 tools/import_corners.py <research-hub checkout with studies/ pinned to their corners> [--check]
+    python3 tools/import_corners.py <research-hub checkout with studies/ pinned to their corners>
 
 Memory reads corners; it never copies them. For each corner (the hub's own `knowledge/` and every
 `studies/<slug>/knowledge/`) it writes, on the corner's neuron:
@@ -19,13 +19,13 @@ Re-running replaces all `<entity>.k-*` / `kc-*` facts and the generated link blo
 
     python3 tools/import_corners.py --content <slug>=<corner checkout> ...   (content hubs, standard 1.2, ADR-0008)
 
-Content hubs (school, media, press, ecosystem map; slugs in CONTENT): per corner `<entity>.k-corpus` (counts from the
+Content hubs (slugs in CONTENT): per corner `<entity>.k-corpus` (counts from the
 files), `.k-evidence`, `.k-bridges` (links_research of the document records, counted), `.k-checks` (repository checks,
 A11), `.k-claims` (registry summary) and one `<entity>.kc-<claim>` per hub claim whose semantic check PASSED; failed
 claims are never imported, and passing claims about commerce, money, IP, legal or named people (ROUTE) go to
 owner/proposals instead. No fact per document or finding. Links: corner → channel; research ↔ corner from research
 members of passing claims (explains → describes; qualifies/undermines/supports → research → corner; same → weak);
-corner ↔ corner only as weak hypotheses (shared research claims, shared outside figures). Origin agent:<day>. Sources are paths under sources/research-hub/;
+links between two content corners are not generated. Origin agent:<day>. Sources are paths under sources/research-hub/;
 they resolve once the hub pin is bumped to a commit that contains the corners.
 """
 from __future__ import annotations
@@ -38,6 +38,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import yaml
+
+from closed_sources import MASK
 
 ROOT = Path(__file__).resolve().parent.parent
 LEVELS = ["E0", "E1", "E2", "E3", "E4"]
@@ -223,7 +225,6 @@ def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_t
     (dates included). A claim that is not public gets no public fact: with a closed locator it is appended to `private_facts`
     (the caller writes private/brain/facts/research-hub.yaml), else skipped with a warning. Without `public_text` the facts in
     `existing_facts` are returned untouched and no new one is written."""
-    from closed_sources import MASK
     from source_links import HUB_CLAIMS, claim_ranges, link_range
     existing = existing or {}
     cp = hub / "knowledge" / "claims.yaml"
@@ -350,8 +351,10 @@ def put_block(path: Path, mark: str, items: list[dict], end: bool = False) -> No
     else:
         refuse_duplicates(text, items, path)
         text = text.rstrip("\n") + "\n" + body + (BLOCK_END if end else "")
+    if items and mark in (MARK, CONTENT_MARK):   # an emptied list `facts: []` cannot take the items of the block
+        text = re.sub(r"(?m)^facts: \[\]$", "facts:", text, count=1)
+    yaml.safe_load(text)  # must still parse, or nothing is written
     path.write_text(text, encoding="utf-8")
-    yaml.safe_load(path.read_text(encoding="utf-8"))  # must still parse
 
 
 def check_blocks(plan: dict, lp: Path, links: list[dict] | None) -> None:
@@ -419,7 +422,6 @@ CONTENT = {
                           ["partnerships hub documents"], None),
                          ("describes", "private:partnerships_parent")),  # client neuron id lives in private/ (ADR-0009)
 }
-STUDY_ENTITY = {"axionetic-art": "asrp-art"}   # research corner slug → neuron, where they differ (as ENTITY above)
 # Passing hub claims that touch commerce, money, IP or how named people are titled/credited: owner proposals, not facts
 # (AGENTS.md laws; owner/proposals/content-corners-2026-12-09.md). Explicit, so the routing is reviewable.
 ROUTE = {
@@ -473,8 +475,6 @@ ROUTE = {
         "c-ras-joint-experiment-announced-only": "legal: an announced agreement with an institute",
     },
 }
-# outside figures/terms whose recurrence in passing claims of two content corners gives a weak `shared-term` link
-SHARED_TERMS = ["Castaneda", "Lazar", "LaBerge", "Banchenko algorithm", "assembl"]
 KIND_RU = {"recurring-idea": "повторяющаяся идея", "tension": "напряжение", "gap": "пробел", "chain": "цепочка",
            "basis": "основа", "drift": "дрейф", "shared-source": "общий источник", "presentation": "подача",
            "stronger-than-study": "сильнее исследования", "contradiction": "противоречие",
@@ -616,7 +616,7 @@ def content_corner(slug: str, root: Path) -> dict:
                  f"{(c.get('verification') or {}).get('verified_by')}). A statement about what the corpus says, "
                  "not about whether it is true.", **base))
         for m in c["members"]:
-            if m["finding"].endswith(f"({MASK})"):   # closed member (ADR-0008 A14): never a link
+            if m["finding"] == "closed" or m["finding"].endswith(f"({MASK})"):   # closed member (ADR-0008 A14, ADR-0018 D5): never a link
                 continue
             corner, mid = m["finding"].split(":", 1)
             if corner != slug:
@@ -643,7 +643,7 @@ def content_links(corners: list[dict], ids: set[str]) -> dict[str, tuple[list[di
         strong, weak = {}, {}
         src = lambda cid: f"{c['prefix']}/knowledge/claims.yaml:{line_of(c['cp'], cid)}"
         for cid, corner, rel, mem in c["research"]:
-            tgt = STUDY_ENTITY.get(corner, corner)
+            tgt = ENTITY.get(corner, corner)
             if tgt not in ids:
                 print(f"  skip link {c['slug']} <-> {mem}: no neuron {tgt}"); continue
             if rel == "explains":
@@ -737,7 +737,7 @@ def content_main(args: list[str]) -> int:
     """python3 tools/import_corners.py --content <corner-slug>=<corner checkout> ...  (all content corners at once)."""
     ents_path = ROOT / "brain" / "entities.yaml"
     ents = yaml.safe_load(ents_path.read_text(encoding="utf-8"))
-    ids = {e["id"] for e in ents} | set(STUDY_ENTITY.values())
+    ids = {e["id"] for e in ents} | set(ENTITY.values())
     if args[:1] == ["--adopt-legacy"]:   # one-time: wrap links written before per-corner markers
         rep = adopt_legacy(ROOT / "brain" / "links", {v[0]: k for k, v in CONTENT.items()})
         print(json.dumps(rep, indent=1, ensure_ascii=False)); return 0

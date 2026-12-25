@@ -38,7 +38,7 @@ Checks (rule ids are quoted in every message):
                       `<path>:<line>` inside this or the linked document
   K19 links-research  links_research targets (and claims same_as) are global ids of another corner, resolved with
                       --corners; strength: direct names a local finding; a private study is linked as
-                      `<study>:(private finding)` with strength unknown or none and no note (ADR-0008 A14)
+                      `target: closed` with a key; `<study>:(private finding)` is deprecated since 1.4
   K20 own-text        basis own-text rests on `self` (or a personal-experience source) with independent_sources 0;
                       `self` only with own-text / own-data, or beside a recorded source in a study-text finding;
                       proven needs mechanical + semantic pass by a verifier who is not the writer
@@ -65,7 +65,6 @@ import argparse
 import hashlib
 import json
 import re
-import sys
 from pathlib import Path
 
 import jsonschema
@@ -75,7 +74,6 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = {n: json.loads((ROOT / "rules" / "knowledge" / f"{n}.schema.json").read_text(encoding="utf-8"))
            for n in ("sources", "findings", "argument", "run", "claims", "documents", "manifest", "grounds", "features")}
 SIGNERS = {"kapustin", "banchenko"}
-KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
 STATUS_RANK = {"open": 0, "refuted": 0, "stated": 1, "proven": 2}
 GID = re.compile(r"^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$")
@@ -635,7 +633,7 @@ def selftest() -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Check a knowledge corner (ASRP knowledge standard 1.2).")
+    ap = argparse.ArgumentParser(description="Check a knowledge corner (ASRP knowledge standard 1.2 to 1.5).")
     ap.add_argument("corner", nargs="?")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--selftest", action="store_true")

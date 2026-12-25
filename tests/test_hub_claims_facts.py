@@ -17,7 +17,6 @@ def rec(cid):
 
 
 PUB = "claims:\n" + rec("c-one") + rec("c-two")      # c-one line 2, c-two line 10
-HUB = "claims:\n" + rec("c-two") + rec("c-one")      # hub order differs
 LOC = "https://github.com/o/Closed/blob/" + "0" * 40 + "/knowledge/claims.yaml#L9"
 
 
@@ -95,10 +94,6 @@ class KcChecker(unittest.TestCase):
         self.assertEqual((rc, len(err)), (1, 1))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class PrivateWrite(unittest.TestCase):
     def fact(self, loc, **kw):
         return {"id": "research-hub.kc-x", "claim": "c", "source": loc, **kw}
@@ -145,3 +140,7 @@ class KcCheckOffline(unittest.TestCase):
     def test_gh_failure_is_none_not_an_exception(self):
         with mock.patch.object(SL, "public_hub_claims_text", side_effect=FileNotFoundError("gh")):
             self.assertIsNone(SL.kc_public_text(Path("/nonexistent")))
+
+
+if __name__ == "__main__":
+    unittest.main()
