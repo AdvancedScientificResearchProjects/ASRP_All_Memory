@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
-"""svg_engine — the ASRP figure engine, ported from ASRP_Research_Hub (no change to its logic).
+"""svg_engine — the ASRP figure engine, ported from ASRP_Research_Hub.
 
-Ported verbatim (hub commit 733df40):
+Ported (hub commit 733df40):
   * tools/build_hub_figures.py L47–164: DejaVu Sans width tables, text_w, wrap, plural_ru, Canvas (floor and fit guards
     that ABORT the build — never clip), and header()/footer() L446–464 (only the kicker text differs);
-  * tools/build_visuals.py: est, est_label, txt, _icon (navigation icons) and the icon set.
+  * tools/build_visuals.py: _icon (navigation icons) and the icon set.
 Colours and fonts come by token name from tools/theme/asrp-dark.json (a byte copy of the hub theme). No hex literal
 lives in this file: every colour is THEME["colors"][<token>].
 """

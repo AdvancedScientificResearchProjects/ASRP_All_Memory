@@ -71,7 +71,7 @@ def is_initialized(path: str) -> bool:
 
 def walk():
     """Возвращает обогащённый список субмодулей: sha + initialized + graceful
-    'private / not fetched' статус для gen-index."""
+    статус 'private / not fetched'."""
     entries = parse_gitmodules()
     for e in entries:
         e["sha"] = gitlink_sha(e["path"]) if e["path"] else None
