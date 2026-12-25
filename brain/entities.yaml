@@ -473,7 +473,7 @@
   name_ru: Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)
   kind: work
   direction: school-media-journal
-  status: unknown
+  status: active
   since: null
   origin: agent:2026-11-21
   visibility: public
@@ -816,7 +816,7 @@
   name: 'Era 2017-2019: founding and first copyrights'
   name_ru: 'Эра 2017-2019: основание и первые копирайты'
   kind: era
-  status: unknown
+  status: closed
   since: '2017'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
@@ -839,7 +839,7 @@
   name: 'Era 2023: dream research and first publications'
   name_ru: 'Эра 2023: исследования снов и первые публикации'
   kind: era
-  status: unknown
+  status: closed
   since: '2023'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
@@ -1303,7 +1303,7 @@
   name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
   kind: work
   direction: education
-  status: unknown
+  status: active
   v1_status: draft
   visibility: public
 - id: market-of-magic-lecture-2020
@@ -1638,7 +1638,7 @@
   kind: work
   v1_type: publication
   direction: science
-  status: unknown
+  status: active
   ids:
     doi: 10.31219/osf.io/3k7tn
   since: '2024-06-27'
@@ -1656,7 +1656,7 @@
   - рынок Банченко
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.55186/2413046X_2023_8_8_414
     registry_url: https://www.researchgate.net/publication/378492156
@@ -1674,7 +1674,7 @@
   - bci-systems-and-neural-interfaces-review
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     registry_url: https://www.researchgate.net/publication/396126506
   since: 2025
@@ -1690,7 +1690,7 @@
   kind: work
   v1_type: publication
   direction: rnd
-  status: unknown
+  status: active
   ids:
     doi: 10.66082/asrp-2026-003
   since: '2026-07-19'
@@ -1710,7 +1710,7 @@
   - синхронизация сновидений
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.33140/IIMJ.02.01.06
     registry_url: https://www.researchgate.net/publication/378492219
@@ -1728,7 +1728,7 @@
   - Банченко-технолог
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.33425/2690-8077.1119
     registry_url: https://www.researchgate.net/publication/381995064
@@ -1744,7 +1744,7 @@
   - gms-gfs-architectural-whitepaper
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.33140/JIBF.03.01.03
     registry_url: https://www.researchgate.net/publication/388438082
@@ -1761,7 +1761,7 @@
   - Диагностика стресса по методу Гривцовой
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.58372/2835-6276.1206
     registry_url: https://www.researchgate.net/publication/394039715
@@ -1777,7 +1777,7 @@
   - Clinical Validation of Inspira-X
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.66082/asrp-2026-001
     registry_url: https://www.researchgate.net/publication/404163473
@@ -1794,7 +1794,7 @@
   - Индукция осознанных сновидений
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.15761/JBN.1000134
     registry_url: https://www.researchgate.net/publication/370913525
@@ -1810,7 +1810,7 @@
   kind: work
   v1_type: publication
   direction: science
-  status: unknown
+  status: active
   ids:
     doi: 10.66082/asrp-2026-002
   since: '2026-05-17'
@@ -2506,7 +2506,7 @@
   kind: event
   v1_type: event
   direction: rnd
-  status: unknown
+  status: closed
   since: '2025-09-07'
   v1_status: verified
   visibility: public
