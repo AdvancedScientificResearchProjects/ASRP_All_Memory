@@ -131,7 +131,7 @@
   as_of: '2026-12-25'
 - id: drift
   folded_into: drift-patent
-  name: ASRP.drift patent application (Kazakhstan)
+  name: Patent dossier — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ (ПНИРдрифт)
   kind: patent-application
   v1: maps/patents/drift.md
   v1_status: draft
