@@ -3,7 +3,6 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """verify-freshness.py — M2-seed: read-only freshness verifier для канона asrp.memory.
 
-Реализует verifier-feasibility matrix (investigations/2026-07-14-research-backlog §10.2).
 Извлекает внешние ID из views/identifiers.md, проверяет машинно-верифицируемые против ЖИВЫХ
 реестров и репортит ALIVE / DEAD / ERROR / UNVERIFIABLE-OFFLINE. Это ловит «тихую смерть» DOI
 (как trbq5) и протухание, без ручной сверки.
@@ -32,13 +31,13 @@ UA = "asrp-memory-freshness-verifier/1.0 (+https://github.com/AdvancedScientific
 # Известные-мёртвые, уже задокументированные в каноне с заменой/пометкой (Conflict Rule).
 # Такой DOI репортится как 🟡 KNOWN-DEAD и НЕ роняет exit-code — CI зелёный, пока не умрёт НОВОЕ.
 KNOWN_DEAD = {
-    "10.31219/osf.io/trbq5",  # помечен identifiers.md:55, живая замена 10.17605/OSF.IO/JGUBD
+    "10.31219/osf.io/trbq5",  # зарегистрирован 10.31219/osf.io/trbq5_v1 (brain/facts/pub-grivtsova-stress.yaml)
 }
 
 # --- ID-экстракторы. Не-DOI ловим паттернами ниже; DOI — отдельным проходом (внутри есть точки). ---
 NON_DOI = [
     ("orcid",     re.compile(r"\b(000[09]-\d{4}-\d{4}-\d{3}[0-9X])\b")),
-    ("copyright", re.compile(r"\b([TV]Xu\d{9})\b")),
+    ("copyright", re.compile(r"\b((?:TX|VA)u\d{9})\b")),
     ("ror",       re.compile(r"\b(0[0-9a-hj-km-np-tv-z]{6}\d{2})\b")),  # ROR: 0 + 6 crockford + 2 digit
     ("companies_house", re.compile(r"\bCompanies House \*\*(\d{8})\*\*")),
 ]

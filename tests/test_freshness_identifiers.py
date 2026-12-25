@@ -14,6 +14,10 @@ spec.loader.exec_module(cli)
 
 
 class IdentifierTests(unittest.TestCase):
+    def test_every_copyright_number_form_is_found(self):
+        rx = dict(cli.NON_DOI)["copyright"]
+        self.assertEqual(rx.findall("TXu002114560 and VAu001586295"), ["TXu002114560", "VAu001586295"])
+
     def call_cli(self, text, *, offline=False, status=302):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "identifiers.md"
