@@ -25,7 +25,7 @@ Built from the neurons that carry a DOI or a patent application number (`ids` in
 | ◆ | [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../pages/projects/pub-chrono-regulatory.md)<br>ASRP's own imprint (asrp.science) · 2026 [[f:pub-chrono-regulatory.published-2026-07-19]](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19) · [10.66082/<wbr>asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) [[f:pub-chrono-regulatory.doi-first-hyperbolic-pub]](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub) |
 | ◆ | [Reincarnation as an Object of Interdisciplinary Research](../pages/projects/pub-reincarnation.md)<br>ASRP's own imprint (asrp.science) · 2026 [[f:pub-reincarnation.published-2026-05-17]](../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17) · [10.66082/<wbr>asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) [[f:pub-reincarnation.doi]](../docs/facts/pub-reincarnation.md#pub-reincarnation.doi) |
 
-asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
+asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; the journal is self-published; no peer review is documented.
 
 ## Patent applications
 

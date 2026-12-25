@@ -11,40 +11,7 @@
 
 **Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов.
 
-## business-ip
-
-<details><summary><b>US-копирайты</b> (3)</summary>
-
-- Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>[us-copyrights.four-registrations](../../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
-- Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
-- TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>[us-copyrights.not-a-patent](../../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
-
-</details>
-
-
-## commerce
-
-<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
-
-- По словам владельца, оформлены договоры или предоплаты на 10 кристаллов DAAT по прайсовой цене 3500 долларов, 3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет. (дата факта: 2026-12-21) (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
-
-</details>
-
-<details><summary><b>Patrons</b> (2)</summary>
-
-- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. (дата факта: 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
-- Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
-
-</details>
-
-<details><summary><b>Товарный знак ASRP, свидетельство РК № 94456</b> (1)</summary>
-
-- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
-
-</details>
-
-
-## company
+## Компания и общие записи
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (3)</summary>
 
@@ -98,22 +65,7 @@
 </details>
 
 
-## education
-
-<details><summary><b>Woolf University</b> (1)</summary>
-
-- Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>[woolf-university.partner-collaborations-page](../../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
-
-</details>
-
-<details><summary><b>Авторское право US на курс/книгу по Таро (TXu 2-122-428)</b> (1)</summary>
-
-- Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. (с оговоркой) <sub>[banchenko-tarot-copyright.registration](../../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)</sub>
-
-</details>
-
-
-## rnd
+## Исследования и разработки
 
 <details><summary><b>Rebis</b> (1)</summary>
 
@@ -134,7 +86,34 @@
 </details>
 
 
-## school-media-journal
+## Наука
+
+<details><summary><b>Kazpatent</b> (4)</summary>
+
+- Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена. (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты. (с оговоркой) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration. (с оговоркой) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+
+</details>
+
+
+## Образование
+
+<details><summary><b>Woolf University</b> (1)</summary>
+
+- Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>[woolf-university.partner-collaborations-page](../../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+<details><summary><b>Авторское право US на курс/книгу по Таро (TXu 2-122-428)</b> (1)</summary>
+
+- Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент. (с оговоркой) <sub>[banchenko-tarot-copyright.registration](../../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)</sub>
+
+</details>
+
+
+## Школа, медиа и журнал
 
 <details><summary><b>Поток: один аккаунт для медиа, школы и журнала (заявление)</b> (1)</summary>
 
@@ -161,14 +140,35 @@
 </details>
 
 
-## science
+## Коммерция
 
-<details><summary><b>Kazpatent</b> (4)</summary>
+<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена. (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты. (с оговоркой) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
-- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
-- По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration. (с оговоркой) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+- По словам владельца, оформлены договоры или предоплаты на 10 кристаллов DAAT по прайсовой цене 3500 долларов, 3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет. (дата факта: 2026-12-21) (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+
+</details>
+
+<details><summary><b>Patrons</b> (2)</summary>
+
+- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. (дата факта: 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
+
+</details>
+
+<details><summary><b>Товарный знак ASRP, свидетельство РК № 94456</b> (1)</summary>
+
+- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
+
+</details>
+
+
+## Бизнес и ИС
+
+<details><summary><b>US-копирайты</b> (3)</summary>
+
+- Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>[us-copyrights.four-registrations](../../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
+- Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>[us-copyrights.not-a-patent](../../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>
 

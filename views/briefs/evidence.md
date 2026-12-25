@@ -33,18 +33,18 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 
 | direction | claimed (stated) | documented | replicated | open | refuted |
 |---|---|---|---|---|---|
-| business-ip | 20 | 1 | 0 | 0 | 0 |
-| commerce | 9 | 4 | 0 | 0 | 0 |
-| consciousness | 10 | 4 | 0 | 1 | 0 |
-| consciousness-dreams | 44 | 16 | 0 | 0 | 0 |
-| education | 19 | 66 | 0 | 2 | 0 |
-| hyperbolic-field | 6 | 8 | 0 | 1 | 2 |
-| media | 54 | 11 | 0 | 5 | 0 |
-| rnd | 66 | 102 | 0 | 5 | 3 |
-| school-media-journal | 27 | 12 | 0 | 2 | 2 |
-| science | 15 | 24 | 0 | 1 | 1 |
+| Consciousness and dreams | 44 | 16 | 0 | 0 | 0 |
+| Consciousness | 10 | 4 | 0 | 1 | 0 |
+| Hyperbolic field | 6 | 8 | 0 | 1 | 2 |
+| Research and development | 66 | 102 | 0 | 5 | 3 |
+| Science | 15 | 24 | 0 | 1 | 1 |
+| Education | 19 | 66 | 0 | 2 | 0 |
+| Media | 54 | 11 | 0 | 5 | 0 |
+| School, media and journal | 27 | 12 | 0 | 2 | 2 |
+| Commerce | 9 | 4 | 0 | 0 | 0 |
+| Business and IP | 20 | 1 | 0 | 0 | 0 |
 
-## business-ip
+## Consciousness and dreams
 
 
 ### replicated (0)
@@ -52,14 +52,14 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 No fact documents independent replication.
 
 
-### documented (1)
+### documented (16)
 
-1 fact; see the neuron pages and the role briefs for the lines.
+16 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
-### claimed (stated) (20)
+### claimed (stated) (44)
 
-20 facts; see the neuron pages and the role briefs for the lines.
+44 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### open (0)
@@ -70,39 +70,10 @@ No fact documents independent replication.
 
 ### Raw data: what the facts say
 
-public raw data: not documented
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
 
 
-## commerce
-
-
-### replicated (0)
-
-No fact documents independent replication.
-
-
-### documented (4)
-
-4 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (9)
-
-9 facts; see the neuron pages and the role briefs for the lines.
-
-
-### open (0)
-
-
-### Refuted claims - correction shown (0)
-
-
-### Raw data: what the facts say
-
-public raw data: not documented
-
-
-## consciousness
+## Consciousness
 
 
 ### replicated (0)
@@ -112,12 +83,12 @@ No fact documents independent replication.
 
 ### documented (4)
 
-4 facts; see the neuron pages and the role briefs for the lines.
+4 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### claimed (stated) (10)
 
-10 facts; see the neuron pages and the role briefs for the lines.
+10 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### open (1)
@@ -134,80 +105,10 @@ No fact documents independent replication.
 
 ### Raw data: what the facts say
 
-public raw data: not documented
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
 
 
-## consciousness-dreams
-
-
-### replicated (0)
-
-No fact documents independent replication.
-
-
-### documented (16)
-
-16 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (44)
-
-44 facts; see the neuron pages and the role briefs for the lines.
-
-
-### open (0)
-
-
-### Refuted claims - correction shown (0)
-
-
-### Raw data: what the facts say
-
-public raw data: not documented
-
-
-## education
-
-
-### replicated (0)
-
-No fact documents independent replication.
-
-
-### documented (66)
-
-66 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (19)
-
-19 facts; see the neuron pages and the role briefs for the lines.
-
-
-### open (2)
-
-<details><summary><b>TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)</b> (1)</summary>
-
-- Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. (caveat) <sub>[taro-app.current-status](../../docs/facts/taro-app.md#taro-app.current-status)</sub>
-
-</details>
-
-<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
-
-- Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
-
-</details>
-
-
-### Refuted claims - correction shown (0)
-
-
-### Raw data: what the facts say
-
-public raw data: not documented
-
-
-## hyperbolic-field
+## Hyperbolic field
 
 
 ### replicated (0)
@@ -217,12 +118,12 @@ No fact documents independent replication.
 
 ### documented (8)
 
-8 facts; see the neuron pages and the role briefs for the lines.
+8 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### claimed (stated) (6)
 
-6 facts; see the neuron pages and the role briefs for the lines.
+6 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### open (1)
@@ -251,69 +152,10 @@ No fact documents independent replication.
 
 ### Raw data: what the facts say
 
-public raw data: not documented
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
 
 
-## media
-
-
-### replicated (0)
-
-No fact documents independent replication.
-
-
-### documented (11)
-
-11 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (54)
-
-54 facts; see the neuron pages and the role briefs for the lines.
-
-
-### open (5)
-
-<details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
-
-- Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
-
-</details>
-
-<details><summary><b>Instagram @asrp.media</b> (1)</summary>
-
-- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
-
-</details>
-
-<details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
-
-- Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. (caveat) <sub>[linkedin-asrp-llc.current-status](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
-
-</details>
-
-<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
-
-- Activity not established: the public memory records no address for this blog. (caveat) <sub>[medium-cto-blog.current-status](../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
-
-</details>
-
-<details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
-
-- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
-
-</details>
-
-
-### Refuted claims - correction shown (0)
-
-
-### Raw data: what the facts say
-
-public raw data: not documented
-
-
-## rnd
+## Research and development
 
 
 ### replicated (0)
@@ -323,12 +165,12 @@ No fact documents independent replication.
 
 ### documented (102)
 
-102 facts; see the neuron pages and the role briefs for the lines.
+102 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### claimed (stated) (66)
 
-66 facts; see the neuron pages and the role briefs for the lines.
+66 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### open (5)
@@ -387,7 +229,16 @@ No fact documents independent replication.
 
 ### Raw data: what the facts say
 
-public raw data: not documented
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
+
+Raw files in a public study repository:
+
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (2)</summary>
+
+- The repository holds 972 microscope photos and five report charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
+- The yeast study repository is public on GitHub (as of 2026-12-21). (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
+
+</details>
 
 Facts that mention datasets or raw data (a fact that says data exist does not say they are public):
 
@@ -406,7 +257,157 @@ Facts that mention datasets or raw data (a fact that says data exist does not sa
 </details>
 
 
-## school-media-journal
+## Science
+
+
+### replicated (0)
+
+No fact documents independent replication.
+
+
+### documented (24)
+
+24 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### claimed (stated) (15)
+
+15 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### open (1)
+
+<details><summary><b>ResearchGate Lab</b> (1)</summary>
+
+- Activity not established: the lab page refuses automated requests (403), so its content was not checked. (caveat) <sub>[researchgate-lab.current-status](../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+
+</details>
+
+
+### Refuted claims - correction shown (1)
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
+
+
+### Raw data: what the facts say
+
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
+
+Facts that mention datasets or raw data (a fact that says data exist does not say they are public):
+
+<details><summary><b>ASRP.science</b> (2)</summary>
+
+- On 20 November 2026 the three ASRP DOIs were listed as datasets in Crossref. The texts are self-published: DOI registration is not peer review, and no peer review is documented. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
+- Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+
+</details>
+
+
+## Education
+
+
+### replicated (0)
+
+No fact documents independent replication.
+
+
+### documented (66)
+
+66 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### claimed (stated) (19)
+
+19 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### open (2)
+
+<details><summary><b>TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)</b> (1)</summary>
+
+- Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. (caveat) <sub>[taro-app.current-status](../../docs/facts/taro-app.md#taro-app.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
+
+
+### Refuted claims - correction shown (0)
+
+
+### Raw data: what the facts say
+
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
+
+
+## Media
+
+
+### replicated (0)
+
+No fact documents independent replication.
+
+
+### documented (11)
+
+11 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### claimed (stated) (54)
+
+54 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### open (5)
+
+<details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
+
+- Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+
+</details>
+
+<details><summary><b>Instagram @asrp.media</b> (1)</summary>
+
+- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+
+</details>
+
+<details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
+
+- Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. (caveat) <sub>[linkedin-asrp-llc.current-status](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+
+</details>
+
+<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
+
+- Activity not established: the public memory records no address for this blog. (caveat) <sub>[medium-cto-blog.current-status](../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+
+</details>
+
+<details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
+
+- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+
+</details>
+
+
+### Refuted claims - correction shown (0)
+
+
+### Raw data: what the facts say
+
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
+
+
+## School, media and journal
 
 
 ### replicated (0)
@@ -416,12 +417,12 @@ No fact documents independent replication.
 
 ### documented (12)
 
-12 facts; see the neuron pages and the role briefs for the lines.
+12 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### claimed (stated) (27)
 
-27 facts; see the neuron pages and the role briefs for the lines.
+27 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
 ### open (2)
@@ -451,10 +452,10 @@ No fact documents independent replication.
 
 ### Raw data: what the facts say
 
-public raw data: not documented
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
 
 
-## science
+## Commerce
 
 
 ### replicated (0)
@@ -462,46 +463,54 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### documented (24)
+### documented (4)
 
-24 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (15)
-
-15 facts; see the neuron pages and the role briefs for the lines.
+4 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
-### open (1)
+### claimed (stated) (9)
 
-<details><summary><b>ResearchGate Lab</b> (1)</summary>
-
-- Activity not established: the lab page refuses automated requests (403), so its content was not checked. (caveat) <sub>[researchgate-lab.current-status](../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
-
-</details>
+9 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
 
 
-### Refuted claims - correction shown (1)
+### open (0)
 
-<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
-- Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
-
-</details>
+### Refuted claims - correction shown (0)
 
 
 ### Raw data: what the facts say
 
-public raw data: not documented
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
 
-Facts that mention datasets or raw data (a fact that says data exist does not say they are public):
 
-<details><summary><b>ASRP.science</b> (2)</summary>
+## Business and IP
 
-- On 20 November 2026 the three ASRP DOIs were listed as datasets in Crossref. The texts are self-published: DOI registration is not peer review, and no peer review is documented. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
-- Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 
-</details>
+### replicated (0)
+
+No fact documents independent replication.
+
+
+### documented (1)
+
+1 fact; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### claimed (stated) (20)
+
+20 facts; the text of each is in the [newcomer brief](newcomer.md), under the same heading.
+
+
+### open (0)
+
+
+### Refuted claims - correction shown (0)
+
+
+### Raw data: what the facts say
+
+Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not documented.
 
 
 ## Outside literature (not ASRP work) (75)

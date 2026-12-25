@@ -16,7 +16,7 @@
 
 </details>
 
-**What is drawn** (the same in the map and the viewer): the 208 neurons that have at least one public fact, plus the patent applications; the 362 curated links and 166 suggested links whose two ends are drawn. The other links touch neurons without public facts.
+**What is drawn** (the same in the map and the viewer): 208 neurons, that is every neuron with at least one public fact, plus the patent applications even without one; the 362 curated links and 166 suggested links whose two ends are drawn. The other links touch neurons without public facts.
 
 **Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs no network and no CDN (Cytoscape from `graph/libs/`). It shows the same 208 neurons and 528 links, the same legend and the same dashing for suggested links. It works with the keyboard (Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.
 

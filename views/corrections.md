@@ -13,4 +13,4 @@ Records can leave the public map for reasons of privacy or law. They are not lis
 
 [Feed (JSON Feed)](../docs/data/feed.json) · [Changelog](../CHANGELOG.md)
 
-No release with a list of changes yet.
+No release with a list of changes yet. Claims that this memory already marks as refuted are in [Claims vs documents](claims.md).

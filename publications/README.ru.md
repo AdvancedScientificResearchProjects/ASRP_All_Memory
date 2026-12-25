@@ -25,7 +25,7 @@
 | ◆ | [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](../pages/projects/pub-chrono-regulatory.md) (EN)<br>собственный импринт ASRP (asrp.science) · 2026 [[f:pub-chrono-regulatory.published-2026-07-19]](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19) · [10.66082/<wbr>asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) [[f:pub-chrono-regulatory.doi-first-hyperbolic-pub]](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub) |
 | ◆ | [Реинкарнация как объект междисциплинарного исследования](../pages/projects/pub-reincarnation.md) (EN)<br>собственный импринт ASRP (asrp.science) · 2026 [[f:pub-reincarnation.published-2026-05-17]](../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17) · [10.66082/<wbr>asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) [[f:pub-reincarnation.doi]](../docs/facts/pub-reincarnation.md#pub-reincarnation.doi) |
 
-asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; журнал заявляет, что статьи рецензируются; записи о рецензировании не задокументированы.
+asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; журнал самоиздаваемый; рецензирование не задокументировано.
 
 ## Патентные заявки
 

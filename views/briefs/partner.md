@@ -9,56 +9,7 @@
 
 These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep the caveats when quoting them.
 
-## commerce
-
-<details><summary><b>ASRP.exchange / ASRP Market</b> (1)</summary>
-
-- The project's own list has the exchange under active development and its /stock database as planned, technical launch pending; no working exchange is documented. (caveat) <sub>[asrp-exchange.current-status](../../docs/facts/asrp-exchange.md#asrp-exchange.current-status)</sub>
-
-</details>
-
-<details><summary><b>ASRP.fashion</b> (1)</summary>
-
-- A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented. (caveat) <sub>[asrp-fashion.current-status](../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
-
-</details>
-
-<details><summary><b>ASRPshop</b> (1)</summary>
-
-- The ecosystem map lists the shop as planned, technical launch pending. (caveat) <sub>[asrp-shop.current-status](../../docs/facts/asrp-shop.md#asrp-shop.current-status)</sub>
-
-</details>
-
-<details><summary><b>Body Food System</b> (3)</summary>
-
-- A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in a later phase; no product, service or data set is documented. (caveat) <sub>[body-food-system.current-status](../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
-- Body Food System dates from 2018 and was publicly described in 2021. (caveat) <sub>[body-food-system.first-appearance](../../docs/facts/body-food-system.md#body-food-system.first-appearance)</sub>
-- Body Food System is an ASRP nutrition concept from 2018, separate from GFS. (caveat) <sub>[body-food-system.origin-answers-open-question](../../docs/facts/body-food-system.md#body-food-system.origin-answers-open-question)</sub>
-
-</details>
-
-<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
-
-- The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified. (fact dated 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
-
-</details>
-
-<details><summary><b>Kapusta.money</b> (2)</summary>
-
-- The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter. (caveat) <sub>[kapusta-money.current-status](../../docs/facts/kapusta-money.md#kapusta-money.current-status)</sub>
-- Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. (caveat) <sub>[kapusta-money.definition](../../docs/facts/kapusta-money.md#kapusta-money.definition)</sub>
-
-</details>
-
-<details><summary><b>Patrons</b> (2)</summary>
-
-- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
-- The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
-
-</details>
-
-
-## company
+## Company and general records
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
@@ -120,7 +71,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## consciousness
+## Consciousness
 
 <details><summary><b>ASRP.art</b> (3)</summary>
 
@@ -151,46 +102,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## education
-
-<details><summary><b>Arcanum12th.education</b> (17)</summary>
-
-- The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
-- The catalogue showed 14 courses on 9 July 2026. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
-- On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
-- As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
-- Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
-- Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
-- The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
-- The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>[arcanum12th-education.courses-catalog-groups](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
-- The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
-- ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
-- In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation. (caveat) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
-- The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
-- The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
-- The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
-- The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
-- In the 9 July 2026 extract, 8 of 14 courses showed zero lessons. (caveat) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
-- On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons. (caveat) <sub>[arcanum12th-education.site-course-cards-dream-tarot-artifacts](../../docs/facts/arcanum12th-education.md#arcanum12th-education.site-course-cards-dream-tarot-artifacts)</sub>
-
-</details>
-
-<details><summary><b>Arcanum12th BOT</b> (3)</summary>
-
-- The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested. (caveat) <sub>[arcanum12th-bot.current-status](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
-- ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>[arcanum12th-bot.media-chain](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
-- The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>[arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
-
-</details>
-
-<details><summary><b>Woolf University</b> (1)</summary>
-
-- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
-
-</details>
-
-
-## hyperbolic-field
+## Hyperbolic field
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
@@ -199,65 +111,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## media
-
-<details><summary><b>ASRP.media</b> (38)</summary>
-
-- Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
-- The press archive dates 15 items to 2023, 12 to 2024, 15 to 2025 and 4 to 2026 (61 entries, as of 19 December 2026). Of the 15 items of 2025, 13 are ASRP's own publications. (caveat) <sub>[asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
-- Of the 29 ASRP.media article folders with a publication date, 20 are dated 2023, three 2024 and six 2025. (caveat) <sub>[asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster)</sub>
-- Interview-stage statements; the study is documented separately. (caveat) <sub>[asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18)</sub>
-- "Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media, December 2024) (caveat) <sub>[asrp-media.asrpart-forgetting-quote](../../docs/facts/asrp-media.md#asrp-media.asrpart-forgetting-quote)</sub>
-- The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview. (caveat) <sub>[asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)</sub>
-- The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators. (caveat) <sub>[asrp-media.asrpart-outside-artists](../../docs/facts/asrp-media.md#asrp-media.asrpart-outside-artists)</sub>
-- The December 2024 ASRPART interview presents three paintings based on the artist's dreams with descriptions of the states she experienced. (caveat) <sub>[asrp-media.asrpart-three-paintings](../../docs/facts/asrp-media.md#asrp-media.asrpart-three-paintings)</sub>
-- An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69. (caveat) <sub>[asrp-media.asrpart-what](../../docs/facts/asrp-media.md#asrp-media.asrpart-what)</sub>
-- The media archive also covers the 2025 BlockJam event. (caveat) <sub>[asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
-- Media articles lead readers to the dream-diary bot. <sub>[asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
-- A search on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research. (caveat) <sub>[asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
-- The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check. (caveat) <sub>[asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status)</sub>
-- Latest dated media item in the mirror is 2025-12. (caveat) <sub>[asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)</sub>
-- The earliest dated ASRP.media pieces are the Raduga and Schredl interviews of 10 March 2023. Later papers cite ASRP.media interviews. (caveat) <sub>[asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)</sub>
-- Describe the ladder as ASRP's own plan for how channels should work together. (caveat) <sub>[asrp-media.frequency-ladder](../../docs/facts/asrp-media.md#asrp-media.frequency-ladder)</sub>
-- Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know" and said prophetic dreams would need experiments. Reuse of his words needs his permission. (caveat) <sub>[asrp-media.giza-brain-sand-declined](../../docs/facts/asrp-media.md#asrp-media.giza-brain-sand-declined)</sub>
-- The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission. (caveat) <sub>[asrp-media.giza-theory-unfinished](../../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)</sub>
-- The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation. (caveat) <sub>[asrp-media.giza-ufo-skeptic](../../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)</sub>
-- In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time. (caveat) <sub>[asrp-media.giza-what](../../docs/facts/asrp-media.md#asrp-media.giza-what)</sub>
-- Pavlov's interview on the hyperbolic field is dated 12 March 2025. (caveat) <sub>[asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)</sub>
-- ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025 and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while the same page lists this person as an ASRP.media journalist; no Izvestia publication was found. (caveat) <sub>[asrp-media.induction-interview-video-and-text-dates](../../docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates)</sub>
-- Some ASRP papers cite ASRP.media interviews as sources. (caveat) <sub>[asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media)</sub>
-- The journal is ASRP's own self-published venue. (caveat) <sub>[asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line)</sub>
-- Say 'ASRP.science is ASRP's own journal'; no peer review is documented. (caveat) <sub>[asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)</sub>
-- On 9 July 2026 the school landing page advertised "100+ articles / 13 languages". The ASRP.media landing and about pages did not. (caveat) <sub>[asrp-media.landing-shell-no-100-articles-claim](../../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)</sub>
-- A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention ASRP; say "quoted by" or "mentioned in", not "covered by". (caveat) <sub>[asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)</sub>
-- The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label "UAP and Cosmology" is on the Pavlov interview of 12 March 2025. (caveat) <sub>[asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
-- The 2021–2025 sample most often features AiF Samara (7, one probable match) and tproger (6, all written by ASRP's CTO). (caveat) <sub>[asrp-media.outlets-tally-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.outlets-tally-2026-11-21)</sub>
-- No endorsement of ASRP's methods by outside researchers was found in the 29 documents. (caveat) <sub>[asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register)</sub>
-- The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
-- The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked. (caveat) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
-- Reviewed items include repetitions and retellings, including tproger's account of the Erlacher interview. (caveat) <sub>[asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
-- ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages: Russian, English, Persian and Spanish. It is ASRP's own interview. (caveat) <sub>[asrp-media.sepehri-interview-2025-03-05](../../docs/facts/asrp-media.md#asrp-media.sepehri-interview-2025-03-05)</sub>
-- ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>[asrp-media.site-about-scope](../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
-- ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>[asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
-- ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. (caveat) <sub>[asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21)</sub>
-- An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025). (caveat) <sub>[asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06)</sub>
-
-</details>
-
-<details><summary><b>asrp.tech</b> (7)</summary>
-
-- The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
-- The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested. (caveat) <sub>[asrp-tech.contacts-address-404-2026-12-24](../../docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24)</sub>
-- The site is online; its project page opened at the check. (caveat) <sub>[asrp-tech.current-status](../../docs/facts/asrp-tech.md#asrp-tech.current-status)</sub>
-- The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
-- ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
-- ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
-- The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
-
-</details>
-
-
-## rnd
+## Research and development
 
 <details><summary><b>ASRP.drift patent application (Kazakhstan)</b> (1)</summary>
 
@@ -452,7 +306,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## science
+## Science
 
 <details><summary><b>ASRP.science</b> (11)</summary>
 
@@ -489,6 +343,152 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+
+</details>
+
+
+## Education
+
+<details><summary><b>Arcanum12th.education</b> (17)</summary>
+
+- The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
+- The catalogue showed 14 courses on 9 July 2026. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
+- On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
+- Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
+- Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
+- The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
+- The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>[arcanum12th-education.courses-catalog-groups](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
+- The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
+- ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation. (caveat) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
+- The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
+- The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
+- The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
+- The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
+- In the 9 July 2026 extract, 8 of 14 courses showed zero lessons. (caveat) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
+- On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons. (caveat) <sub>[arcanum12th-education.site-course-cards-dream-tarot-artifacts](../../docs/facts/arcanum12th-education.md#arcanum12th-education.site-course-cards-dream-tarot-artifacts)</sub>
+
+</details>
+
+<details><summary><b>Arcanum12th BOT</b> (3)</summary>
+
+- The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested. (caveat) <sub>[arcanum12th-bot.current-status](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
+- ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>[arcanum12th-bot.media-chain](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
+- The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>[arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
+
+</details>
+
+<details><summary><b>Woolf University</b> (1)</summary>
+
+- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+
+## Media
+
+<details><summary><b>ASRP.media</b> (38)</summary>
+
+- Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
+- The press archive dates 15 items to 2023, 12 to 2024, 15 to 2025 and 4 to 2026 (61 entries, as of 19 December 2026). Of the 15 items of 2025, 13 are ASRP's own publications. (caveat) <sub>[asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
+- Of the 29 ASRP.media article folders with a publication date, 20 are dated 2023, three 2024 and six 2025. (caveat) <sub>[asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster)</sub>
+- Interview-stage statements; the study is documented separately. (caveat) <sub>[asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18)</sub>
+- "Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media, December 2024) (caveat) <sub>[asrp-media.asrpart-forgetting-quote](../../docs/facts/asrp-media.md#asrp-media.asrpart-forgetting-quote)</sub>
+- The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview. (caveat) <sub>[asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)</sub>
+- The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators. (caveat) <sub>[asrp-media.asrpart-outside-artists](../../docs/facts/asrp-media.md#asrp-media.asrpart-outside-artists)</sub>
+- The December 2024 ASRPART interview presents three paintings based on the artist's dreams with descriptions of the states she experienced. (caveat) <sub>[asrp-media.asrpart-three-paintings](../../docs/facts/asrp-media.md#asrp-media.asrpart-three-paintings)</sub>
+- An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69. (caveat) <sub>[asrp-media.asrpart-what](../../docs/facts/asrp-media.md#asrp-media.asrpart-what)</sub>
+- The media archive also covers the 2025 BlockJam event. (caveat) <sub>[asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
+- Media articles lead readers to the dream-diary bot. <sub>[asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
+- A search on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research. (caveat) <sub>[asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
+- The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check. (caveat) <sub>[asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status)</sub>
+- Latest dated media item in the mirror is 2025-12. (caveat) <sub>[asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)</sub>
+- The earliest dated ASRP.media pieces are the Raduga and Schredl interviews of 10 March 2023. Later papers cite ASRP.media interviews. (caveat) <sub>[asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)</sub>
+- Describe the ladder as ASRP's own plan for how channels should work together. (caveat) <sub>[asrp-media.frequency-ladder](../../docs/facts/asrp-media.md#asrp-media.frequency-ladder)</sub>
+- Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know" and said prophetic dreams would need experiments. Reuse of his words needs his permission. (caveat) <sub>[asrp-media.giza-brain-sand-declined](../../docs/facts/asrp-media.md#asrp-media.giza-brain-sand-declined)</sub>
+- The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission. (caveat) <sub>[asrp-media.giza-theory-unfinished](../../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)</sub>
+- The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation. (caveat) <sub>[asrp-media.giza-ufo-skeptic](../../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)</sub>
+- In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time. (caveat) <sub>[asrp-media.giza-what](../../docs/facts/asrp-media.md#asrp-media.giza-what)</sub>
+- Pavlov's interview on the hyperbolic field is dated 12 March 2025. (caveat) <sub>[asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)</sub>
+- ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025 and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while the same page lists this person as an ASRP.media journalist; no Izvestia publication was found. (caveat) <sub>[asrp-media.induction-interview-video-and-text-dates](../../docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates)</sub>
+- Some ASRP papers cite ASRP.media interviews as sources. (caveat) <sub>[asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media)</sub>
+- The journal is ASRP's own self-published venue. (caveat) <sub>[asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line)</sub>
+- Say 'ASRP.science is ASRP's own journal'; no peer review is documented. (caveat) <sub>[asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)</sub>
+- On 9 July 2026 the school landing page advertised "100+ articles / 13 languages". The ASRP.media landing and about pages did not. (caveat) <sub>[asrp-media.landing-shell-no-100-articles-claim](../../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)</sub>
+- A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention ASRP; say "quoted by" or "mentioned in", not "covered by". (caveat) <sub>[asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)</sub>
+- The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label "UAP and Cosmology" is on the Pavlov interview of 12 March 2025. (caveat) <sub>[asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
+- The 2021–2025 sample most often features AiF Samara (7, one probable match) and tproger (6, all written by ASRP's CTO). (caveat) <sub>[asrp-media.outlets-tally-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.outlets-tally-2026-11-21)</sub>
+- No endorsement of ASRP's methods by outside researchers was found in the 29 documents. (caveat) <sub>[asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register)</sub>
+- The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
+- The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked. (caveat) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
+- Reviewed items include repetitions and retellings, including tproger's account of the Erlacher interview. (caveat) <sub>[asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
+- ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages: Russian, English, Persian and Spanish. It is ASRP's own interview. (caveat) <sub>[asrp-media.sepehri-interview-2025-03-05](../../docs/facts/asrp-media.md#asrp-media.sepehri-interview-2025-03-05)</sub>
+- ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>[asrp-media.site-about-scope](../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
+- ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>[asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
+- ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. (caveat) <sub>[asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21)</sub>
+- An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025). (caveat) <sub>[asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06)</sub>
+
+</details>
+
+<details><summary><b>asrp.tech</b> (7)</summary>
+
+- The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
+- The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested. (caveat) <sub>[asrp-tech.contacts-address-404-2026-12-24](../../docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24)</sub>
+- The site is online; its project page opened at the check. (caveat) <sub>[asrp-tech.current-status](../../docs/facts/asrp-tech.md#asrp-tech.current-status)</sub>
+- The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
+- ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
+- ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
+- The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
+
+</details>
+
+
+## Commerce
+
+<details><summary><b>ASRP.exchange / ASRP Market</b> (1)</summary>
+
+- The project's own list has the exchange under active development and its /stock database as planned, technical launch pending; no working exchange is documented. (caveat) <sub>[asrp-exchange.current-status](../../docs/facts/asrp-exchange.md#asrp-exchange.current-status)</sub>
+
+</details>
+
+<details><summary><b>ASRP.fashion</b> (1)</summary>
+
+- A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented. (caveat) <sub>[asrp-fashion.current-status](../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
+
+</details>
+
+<details><summary><b>ASRPshop</b> (1)</summary>
+
+- The ecosystem map lists the shop as planned, technical launch pending. (caveat) <sub>[asrp-shop.current-status](../../docs/facts/asrp-shop.md#asrp-shop.current-status)</sub>
+
+</details>
+
+<details><summary><b>Body Food System</b> (3)</summary>
+
+- A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in a later phase; no product, service or data set is documented. (caveat) <sub>[body-food-system.current-status](../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
+- Body Food System dates from 2018 and was publicly described in 2021. (caveat) <sub>[body-food-system.first-appearance](../../docs/facts/body-food-system.md#body-food-system.first-appearance)</sub>
+- Body Food System is an ASRP nutrition concept from 2018, separate from GFS. (caveat) <sub>[body-food-system.origin-answers-open-question](../../docs/facts/body-food-system.md#body-food-system.origin-answers-open-question)</sub>
+
+</details>
+
+<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
+
+- The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified. (fact dated 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+
+</details>
+
+<details><summary><b>Kapusta.money</b> (2)</summary>
+
+- The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter. (caveat) <sub>[kapusta-money.current-status](../../docs/facts/kapusta-money.md#kapusta-money.current-status)</sub>
+- Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. (caveat) <sub>[kapusta-money.definition](../../docs/facts/kapusta-money.md#kapusta-money.definition)</sub>
+
+</details>
+
+<details><summary><b>Patrons</b> (2)</summary>
+
+- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>
 

@@ -18,7 +18,7 @@ generated: tools/build_public.py
 
 26 neurons of kind `idea`, `concept`, `method`. Counts are public facts by status.
 
-Under each name: the neuron's own state as recorded in the memory (for example `active`, `planned`; `unknown` means that no state is recorded).
+Under each name: the neuron's own state as recorded in the memory; "not established" means that no state is recorded.
 
 ## `idea` (14)
 
@@ -26,20 +26,20 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| Arecibo reply claim<br>`unknown` | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
-| [Banchenko Algorithm](../projects/banchenko-dream-research.md)<br>`unknown` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
-| Blokhin's Dreaming Cell Concept<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Channel-19 / Channel-21 taxonomy<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Grivtsova stress diagnosis and correction method<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Hyperbolic field (idea)<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Hypothesis "brain as an antenna of the H-field"<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Mental Object<br>`unknown` | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
-| [Mnemonic Dream Synchronization Method](mnemonic-dream-synchronization.md)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Quantum Resistant Ledger<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Sealed Log<br>`planned` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| SPR — Sensing Platform of Reactions<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Temporal-desynchronization hypothesis<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Three-Dimensional Time framework<br>`unknown` | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
+| Arecibo reply claim<br>not established | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
+| [Banchenko Algorithm](../projects/banchenko-dream-research.md)<br>not established | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| Blokhin's Dreaming Cell Concept<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Channel-19 / Channel-21 taxonomy<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Grivtsova stress diagnosis and correction method<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Hyperbolic field (idea)<br>not established | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Hypothesis "brain as an antenna of the H-field"<br>active | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Mental Object<br>not established | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
+| [Mnemonic Dream Synchronization Method](mnemonic-dream-synchronization.md)<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Quantum Resistant Ledger<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Sealed Log<br>planned | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| SPR — Sensing Platform of Reactions<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Temporal-desynchronization hypothesis<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Three-Dimensional Time framework<br>not established | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
 
 ## `concept` (8)
 
@@ -47,14 +47,14 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| Banchenko-Market (concept)<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| ECP perception-session protocol<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| [Hypercomplex numbers and hyperbolic fields](hypercomplex-hyperbolic-math.md)<br>`active` | 0 | page only, facts pending |
-| Kapustin Dream Match Search AI Model<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| Neurointerface (ASRP usage)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Progressive aerospace transport<br>`unknown` | 4 | ■ 0 · □ 4 · ┄ 0 · ✕ 0 |
-| study hub<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| study repo<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Banchenko-Market (concept)<br>not established | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| ECP perception-session protocol<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [Hypercomplex numbers and hyperbolic fields](hypercomplex-hyperbolic-math.md)<br>active | 0 | page only, facts pending |
+| Kapustin Dream Match Search AI Model<br>not established | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Neurointerface (ASRP usage)<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Progressive aerospace transport<br>not established | 4 | ■ 0 · □ 4 · ┄ 0 · ✕ 0 |
+| study hub<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| study repo<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `method` (4)
 
@@ -62,10 +62,10 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| DOHOO — multi-platform publisher class<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Pinterest hourly-automation<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Shared study toolchain<br>`active` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| Vidrush — AI production class<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| DOHOO — multi-platform publisher class<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Pinterest hourly-automation<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Shared study toolchain<br>active | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
+| Vidrush — AI production class<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 
 
 ---

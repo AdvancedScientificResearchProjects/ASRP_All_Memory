@@ -211,9 +211,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## Contradictions (16)
+## Facts that mention a difference (16)
 
-Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
+Picked by wording, so some lines are not contradictions between sources. The checked list, with both sides and the resolution, is the [conflict registry](../conflicts.md); public claims and what documents show are in [Claims vs documents](../claims.md).
 
 <details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (1)</summary>
 

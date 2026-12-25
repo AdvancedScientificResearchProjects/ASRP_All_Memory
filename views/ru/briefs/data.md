@@ -12,10 +12,12 @@
 - `memory.json` — JSON-выгрузка нейронов, фактов и связей: [docs/data/memory.json](../../../docs/data/memory.json) (последняя версия: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json))
 - `memory.jsonld` — граф JSON-LD: [docs/data/memory.jsonld](../../../docs/data/memory.jsonld) (последняя версия: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld))
 - `llms.txt` — карта для ИИ-агентов: [llms.txt](../../../llms.txt)
+- `feed.json` — лента JSON Feed с выпусками и исправлениями: [docs/data/feed.json](../../../docs/data/feed.json)
+- `grounds.json` — граф опор (на чём стоят утверждения): [docs/data/grounds.json](../../../docs/data/grounds.json)
 
 ## Схема
 
-[rules/schema.md](../../../rules/schema.md) — нейроны, факты (статус documented, в данных `proven` / stated / open / refuted; external ok / caveat / no), связи, видимость.
+[rules/schema.md](../../../rules/schema.md) — нейроны, факты (статус documented, в данных `proven` / stated / open / refuted; external `ok` — можно говорить наружу как есть, `caveat` — только с оговоркой, `no` — наружу не цитировать), связи, видимость.
 
 ## Лицензия
 
