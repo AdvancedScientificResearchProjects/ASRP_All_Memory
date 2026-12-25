@@ -366,7 +366,7 @@
   origin: agent:2026-12-09
   visibility: public
 - id: asrp-science
-  name: ASRP.science — ASRP's own journal (self-published; peer review not documented)
+  name: ASRP.science — ASRP's journal (self-published; peer review not documented)
   name_ru: ASRP.science — собственный журнал ASRP (издаёт сама ASRP; рецензирование не задокументировано)
   aliases:
   - ASRP Science
