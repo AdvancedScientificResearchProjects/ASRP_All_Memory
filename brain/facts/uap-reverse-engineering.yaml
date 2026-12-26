@@ -671,24 +671,14 @@ facts:
   source: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218
   also:
   - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:32
-  - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:35
-  - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:224
   - ext/ASRP_UAP_Reverse_Engineering_Study/README.md:229
   as_of: '2026-11-20'
-  checked: '2026-12-25'
+  checked: '2026-11-21'
   external: caveat
-  say_en: The UAP study asks for patron support and plans a course. As of 20 November 2026 its front page calls the loop from
-    research and course to patron and investment income a stated model, not a result, and does not claim that the course is
-    live.
-  say_ru: Исследование UAP просит поддержки меценатов и планирует курс. На 20 ноября 2026 г. его главная страница называет
-    цепочку от исследования и курса до дохода от меценатов и инвестиций заявленной моделью, а не результатом, и не утверждает,
-    что курс запущен.
-  supersedes: uap-reverse-engineering.patrons-and-course-loop@2026-11-20
+  say_en: The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
+  say_ru: Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
+  supersedes: null
   origin: agent:2026-11-21
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Say_en/say_ru: the open negative "neither income nor a live course is documented" is replaced
-    by what the front page says, with its date; references added for the investment line (35) and for the course (224). Lines
-    218, 32 and 229 are right at the pinned commit.'
 - id: uap-reverse-engineering.site-listing
   claim: asrp.tech (crawl 2026-07-09) lists the "UAP Reverse Engineering Study" as Active, a "multidisciplinary research framework
     for analysis and theoretical reconstruction of UAP technologies", with a GitHub link under the old repository name UAP_Reverse_Engineering_Study.

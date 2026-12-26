@@ -40,14 +40,13 @@ Not for outside use (status: stated): Kapustin is called 'CTO' in his author byl
 
 ### `mykhailo-kapustin.role-cto`
 
-Kapustin is co-founder and CTO of ASRP per the team table; the Florida registry listing, as reproduced in the ecosystem map, names Kapustin as an authorized member of the LLC; the dream-matching AI model of the dream-research study is attributed to Kapustin in the paper.
+Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI model of the dream-research study is attributed to him.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L26
 - **Say (EN):** Mykhailo Kapustin is co-founder and CTO of ASRP.
 - **Говорить (RU):** Михаил Капустин - сооснователь и CTO ASRP.
-- **Replaces:** `mykhailo-kapustin.role-cto@2026-11-17`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

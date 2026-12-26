@@ -50,7 +50,8 @@ sources:
   s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484: sources/ecosystem-map/docs/FUNDING.md:95
   s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9: sources/ecosystem-map/docs/FUNDING.md:96
   s-c2fadd9d96166b8d6c889f8ace88fbc0420314dce8011adb57cfdf232f132b78: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:60
-  s-96bc21aa3aad917818b863ac53a18b90684fe3092cd45482d1c5d10ef379e868: sources/ecosystem-map/docs/ECOSYSTEM.md:37-44
+  s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2: sources/ecosystem-map/docs/ECOSYSTEM.md:39
+  s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3: sources/ecosystem-map/docs/ECOSYSTEM.md:44
   s-98f19133443e80c142687e0eb112bd4076a3bea808ebe3bfe49e0a1baaa631b3: sources/ecosystem-map/docs/ECOSYSTEM.md:64
   s-e67081e24247c2ef7e84a223931b4fd5016f5370e2d037532731e5bd4bec5521: sources/ecosystem-map/docs/ECOSYSTEM.md:74
   s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb: sources/ecosystem-map/docs/ECOSYSTEM.md:164
@@ -121,14 +122,6 @@ sources:
   s-e6ddceb81f31ad39fb8cc7b8cc358b9b22baac43f4ca9a856cac725359638da9: sources/ecosystem-map/knowledge/claims.yaml:637
   s-da352d93610db7198a01c810e58dc30e9f9c07c504e03d8fe5aec0de817549ba: sources/ecosystem-map/knowledge/claims.yaml:699
   s-4d66d84d625bb36a6565840d5c31ee5601d5fefbeb77fd661471bf86695e7bcd: sources/ecosystem-map/knowledge/claims.yaml:770
-  s-fade2d1678f3bcf7acde312e8bacc28437fba07f55de852ee71e142a6ab1c350: sources/ecosystem-map/docs/ECOSYSTEM.md:25
-  s-fe48e5a0b4ce3f84e462320083ed8982ab47782d2e50422517b63bc19dd2c91e: sources/ecosystem-map/docs/ECOSYSTEM.md:161
-  s-7786c55daba10d4214a59fec2639b700165956488835eb1f28f37899c566d925: sources/ecosystem-map/README.md:205
-  s-73535ede6b7da43c9d2de6479943a898e3c47b01846368c3aed4c71caff6188a: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:99
-  s-27a0ff84b7f84f452d9af82e361845f0f39be246c22606c4713cfb19d19ca039: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:100
-  s-65192cd5e122ee16a2a87c4025e8ddadb91e2d4fe5100d2d3358edf1178b5154: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:56
-  s-379ff9490a2f0655353b4c67da165352134c21520c1c933176bcd81d0fd095a5: sources/ecosystem-map/docs/TARGET_MARKETS.md:124
-  s-421f4d1e1733a7a875c025a2cf6274de9896d3056be043eeb3f815ac99f27c47: sources/ecosystem-map/docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:317
   s-3b874fe76d118ef155174f302f371376f54b446111c572acaed7f8662b8cb9fc: sources/ecosystem-map/knowledge/claims.yaml:772
   s-4630fece4c34173b4256fe6d7e8ee35e245e0fc5c0348a1464594f3d2198c64a: sources/ecosystem-map/knowledge/claims.yaml:1066
   s-7bc841cad5048b27f38c132c9616e08b06e7b221206c3ef51b669741968f986b: sources/ecosystem-map/docs/ECOSYSTEM.md:176
@@ -172,10 +165,6 @@ sources:
   s-8a9c2596ef560aa43aa796b945e2ad938f2bc170b3b8e73d69ab64e4fe4c3662: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:214-216
   s-c14db78f0619f2aabb31dd6a07d4c232bccd77aa5beca11bd55f0da27ca057eb: sources/ecosystem-map/README.md:207
   s-c072f1320d92ba69d355ff18ca57d8c4de7993194a8010ff6af8d5417f9e1f9c: sources/ecosystem-map/knowledge/claims.yaml:1884
-  s-d423fa5f0ac0a73a14cc623ea4896adcddb2648a17afa988701a421fe20159d0: sources/ecosystem-map/README.md:102
-  s-715881d9d8c8d2762dec05b454fa09c178addbd721d02538b537fd98d51d228d: sources/ecosystem-map/README.md:103
-  s-f5e523e5d40ce153680318cd6180f540cb1197c06f7ee22c36a58063f41e03ae: sources/ecosystem-map/README.md:1147
-  s-88cf50134e5b2e509f50ab569ab3027315a9626de4aa93f63165456de3463f0d: sources/ecosystem-map/docs/TRACK_RECORD.md:46
   s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767: sources/ecosystem-map/README.md:269
   s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62: sources/ecosystem-map/README.md:93
   s-17edfe4de05185861b76bc2202f83977120fdb51e785d38edfafbef3da38f513: sources/ecosystem-map/README.md:278-279
@@ -190,16 +179,11 @@ sources:
   s-0cb18161a6c98564f94a843254774ac57d7b34a5109ced04842f0346f01f781c: sources/ecosystem-map/docs/VALUATION.md:47
   s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9: sources/ecosystem-map/README.md:644
   s-6853513b4b70a841ad9c0ce3b42c68f4c0c59d194735a8d6a14c5cc771b65041: sources/ecosystem-map/docs/VALUATION.md:32
-  s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f: sources/ecosystem-map/docs/VALUATION.md:46
-  s-e2e225deec292b08a76206a18d76d4b120b4025ef9e949e29a6de9c1064ed1c1: sources/ecosystem-map/docs/VALUATION.md:48
   s-2cc2d3ae4cbd0400a82a0db8e742d67634b72c39daa3d0d6318719a77c6129f3: sources/ecosystem-map/docs/VALUATION.md:30
-  s-d81cdb905fa50c81687fc133eab9f8b784601f95e8d15550997e29d77618409e: sources/ecosystem-map/docs/VALUATION.md:29
-  s-054e4a80452762896d3c58e340b8ea5b83c026dc3e6908bec2e586ba519e09bd: sources/ecosystem-map/docs/VALUATION.md:186
-  s-14d16c412b8c2d6dd926444393765c19f8d35a9fb7741521aaa9b455471ff621: sources/ecosystem-map/docs/VALUATION.md:187
-  s-a084022f0116a7699c729e5664b30059b33396164b4ed79e3cc72318204a040e: sources/ecosystem-map/docs/VALUATION.md:25
   s-741ac77109775006a4df6afce1fc84a5d907195439e72511776c985b431b6e79: sources/ecosystem-map/docs/VALUATION.md:31
   s-d00e80fc851966c1d1b736f90e86d2ffd268a522022d7d418f223d9d97a239ff: sources/ecosystem-map/docs/VALUATION.md:252-254
   s-71d6e6d141d7d3777b32545f723097ed031787d518af9e44a3d7d8e845b26d53: sources/ecosystem-map/docs/VALUATION.md:494
+  s-d81cdb905fa50c81687fc133eab9f8b784601f95e8d15550997e29d77618409e: sources/ecosystem-map/docs/VALUATION.md:29
   s-767255a0c4e69a7d021b6b123baf7d97e0502c61207ec0b77921940dc681246e: sources/ecosystem-map/docs/VALUATION.md:22-25
   s-9a22a4807fdf3b2a2151e468a2f5d3448b7fd775bfcc884017841e4ee90f906c: sources/ecosystem-map/docs/VALUATION.md:138-143
   s-2c0a4f56caa66097aab9278456e79e06b1d72c6773d81c04d7c7afaaaf82923f: sources/ecosystem-map/docs/VALUATION.md:153-155
@@ -875,13 +859,14 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: asrp-ecosystem-map.six-clusters
-  revision: 5375f38c5eb07124acd83ac079bf70fb936fbeac21d9c7a7af9de2125456befa
+  revision: 4be9afadc0cfef1a27c4b97c003a9427e8f7a0738482904430e2a5295a340474
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -890,33 +875,36 @@ statements:
   - say_ru
   - supersedes
   - origin
-  - note
   assertion:
-    claim: 'The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published
-      journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families,
-      none granted, and 3 US copyright registrations); Media (official outlet); R&D / Deep Tech (UAP reverse engineering,
-      hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift,
-      Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
+    claim: 'The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal,
+      research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic
+      field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental
+      System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
     status: stated
     external: caveat
-    say_en: 'The ASRP ecosystem map lists six core clusters: Education; Science; Media; R&D / Deep Tech; Consciousness Technology;
-      Commerce & Lifestyle.'
-    say_ru: 'Карта экосистемы ASRP называет шесть ключевых кластеров: образование; наука; медиа; R&D / Deep Tech; технологии
-      сознания; коммерция и lifestyle.'
+    say_en: ASRP describes itself as six clusters.
+    say_ru: ASRP описывает себя как шесть кластеров.
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-25'
+    as_of: '2026-11-20'
+    checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: asrp-ecosystem-map.six-clusters@2026-11-20
+    supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-96bc21aa3aad917818b863ac53a18b90684fe3092cd45482d1c5d10ef379e868
+      source_id: s-ba483fa3d79a744a2701021312e6fe6e02404c3a7bd389886cdccd015dd23ee2
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-85e81fc1ef1c3d4c28922448fae6eb55b6f742a133cf711f81bb5d65af23f9d3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -926,11 +914,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Say lines now name the map''s list of core clusters instead of ''ASRP describes itself
-      as'' (the taxonomy diagram on the same page, ECOSYSTEM.md:60, links five clusters); Science line brought to the current
-      text (''IP portfolio'' was replaced in the map on 2026-12-21), as_of 2026-11-20 → 2026-12-24; pointer ECOSYSTEM.md:39
-      and :44 → :37-44.'
+    verified_by: agent:memory-verify-2026-11-21
 - id: asrp-ecosystem-map.designed-data-flow
   revision: 205a0471102f25c1313f5a021943e62e7dfc4dab6d467a0ebc4467e690f5b353
   order:
@@ -2548,7 +2532,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
-  revision: f6f59ca604ccdca289984854bb4b4572d169323880dd22a2a4033d7498b52a1a
+  revision: 47904ed4f92860ec2671db148f5af4fa8a6203153d76ff70399c92974cfaacd7
   order:
   - id
   - claim
@@ -2563,107 +2547,43 @@ statements:
   - external
   - supersedes
   - origin
-  - also
-  - verified_by
   assertion:
-    claim: As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla
-      Business Program accreditation, and graded this statement NOT VERIFIED in its own evidence section; the README and the
-      research-and-IP page also graded both items NOT VERIFIED and said the DARPA item is portal access, not an award. Since
-      2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the
-      DARPA item an account to submit proposals, not an award, and the research-and-IP page says the Tesla item is not an
-      accreditation. As of 2026-12-24 all three pages still grade both items NOT VERIFIED, and the market pages find no public
-      source for the DARPA access being 'already active'.
+    claim: The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program
+      accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal
+      access, not an award; the market pages find no public source for 'already active'.
     status: stated
     external: 'no'
-    say_en: As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a
-      Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal
-      access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme,
-      not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24
-      the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the
-      DARPA access being 'already active'.
-    say_ru: На 2026-12-11 страница экосистемы утверждала, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию
-      Tesla Business Program; README и страница исследований и IP уже тогда говорили, что пункт DARPA — доступ к порталу,
-      а не награда. С 2026-12-21 страница экосистемы называет пункт Tesla регистрацией в клиентской программе, а не знаком
-      одобрения, а страница исследований и IP говорит, что это не аккредитация. И на 2026-12-11, и на 2026-12-24 все три страницы
-      помечали оба пункта как NOT VERIFIED, а рыночные страницы на 2026-12-24 не находят публичного источника для того, что
-      доступ DARPA «уже активен».
+    say_en: The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program
+      accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal
+      access, not an award; the market pages find no public source for 'already active'.
+    say_ru: Страница экосистемы утверждает, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business
+      Program, тогда как README и страница исследований и IP оценивают оба пункта как NOT VERIFIED и говорят, что пункт DARPA
+      — доступ к порталу, а не награда; рыночные страницы не находят публичного источника для «уже активен».
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-25'
+    as_of: '2026-12-09'
+    checked: '2026-12-09'
   provenance:
     origin: agent:2026-12-09
-    supersedes: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded@2026-12-09
+    supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-fade2d1678f3bcf7acde312e8bacc28437fba07f55de852ee71e142a6ab1c350
+      source_id: s-3b874fe76d118ef155174f302f371376f54b446111c572acaed7f8662b8cb9fc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-fe48e5a0b4ce3f84e462320083ed8982ab47782d2e50422517b63bc19dd2c91e
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-7786c55daba10d4214a59fec2639b700165956488835eb1f28f37899c566d925
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-73535ede6b7da43c9d2de6479943a898e3c47b01846368c3aed4c71caff6188a
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-27a0ff84b7f84f452d9af82e361845f0f39be246c22606c4713cfb19d19ca039
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-65192cd5e122ee16a2a87c4025e8ddadb91e2d4fe5100d2d3358edf1178b5154
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-379ff9490a2f0655353b4c67da165352134c21520c1c933176bcd81d0fd095a5
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-421f4d1e1733a7a875c025a2cf6274de9896d3056be043eeb3f815ac99f27c47
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-3b874fe76d118ef155174f302f371376f54b446111c572acaed7f8662b8cb9fc
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Hub claim ecosystem-map:c-darpa-tesla-stated-and-graded (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
-      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Old wording dated: the
-      Tesla "accreditation" stood on the ecosystem page until commit 5998080 (2026-12-21), which changed it to "registration";
-      the ecosystem page grades both items NOT VERIFIED too; source claims.yaml:772 -> ECOSYSTEM.md:25 with the pages themselves.'
+    note: Hub claim ecosystem-map:c-darpa-tesla-stated-and-graded (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
+      A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-en-ru-versions-differ
   revision: 0390e48c85d36ac205a90563c9be1114120e9117e421c7fc753e7680fbe03bcf
   order:
@@ -3441,7 +3361,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims
-  revision: 45986bc1986f3b8b939ea174dac71d246b5899e18e96c249a3deb0b0b40135cf
+  revision: af434e40b851386d52e7af3cc703549d944d4be50791790baa6b668e3a8882e5
   order:
   - id
   - claim
@@ -3456,83 +3376,46 @@ statements:
   - external
   - supersedes
   - origin
-  - also
-  - verified_by
   assertion:
-    claim: 'Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is
-      published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail
-      pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award;
-      the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
+    claim: 'Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical
+      or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP
+      page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage
+      pipelines.'
     status: stated
     external: 'no'
-    say_en: 'Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue
-      is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that
-      detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an
-      award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
-    say_ru: 'Несколько страниц сами ограничивают свои утверждения: README в состоянии на 2026-12-24 говорит, что признанная
-      выручка не опубликована, договоров B2B/B2G не подписано, а клинических и регуляторных утверждений он не делает, и предупреждает,
-      что подробные страницы местами сильнее показанных данных; страница исследований и IP говорит, что пункт DARPA — не награда;
-      страница достижений называет пункты DAAT сигналами пилотного уровня, а не стадией выручки.'
+    say_en: 'Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical
+      or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP
+      page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage
+      pipelines.'
+    say_ru: 'Несколько страниц сами ограничивают свои утверждения: README не заявляет аудированной выручки, подписанных клиентов,
+      клинических или регуляторных утверждений и предупреждает, что подробные страницы местами сильнее показанных данных;
+      страница исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами
+      пилотного уровня, а не стадией выручки.'
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-25'
+    as_of: '2026-12-09'
+    checked: '2026-12-09'
   provenance:
     origin: agent:2026-12-09
-    supersedes: asrp-ecosystem-map.kc-pages-limit-their-own-claims@2026-12-09
+    supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-c072f1320d92ba69d355ff18ca57d8c4de7993194a8010ff6af8d5417f9e1f9c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-d423fa5f0ac0a73a14cc623ea4896adcddb2648a17afa988701a421fe20159d0
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-715881d9d8c8d2762dec05b454fa09c178addbd721d02538b537fd98d51d228d
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-f5e523e5d40ce153680318cd6180f540cb1197c06f7ee22c36a58063f41e03ae
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-65192cd5e122ee16a2a87c4025e8ddadb91e2d4fe5100d2d3358edf1178b5154
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-88cf50134e5b2e509f50ab569ab3027315a9626de4aa93f63165456de3463f0d
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Hub claim ecosystem-map:c-pages-limit-their-own-claims (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
-      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: README part brought to
-      its present words: ''audited revenue, signed customers'' → ''no recognised revenue is published, no B2B/B2G contract
-      is signed'' (the line was replaced on 2026-12-21, commit 7d6b683; the hub claim keeps the old words); as_of 2026-12-09
-      → 2026-12-24; page lines added to also.'
+    note: Hub claim ecosystem-map:c-pages-limit-their-own-claims (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
+      A statement about what the corpus says, not about whether it is true.
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.components-live-4
   revision: 3b7038a64fd2c92ccb7cd997763babe5b9190f6fc5e5c976cb56d43c62076c38
   order:
@@ -3905,7 +3788,7 @@ statements:
     amount_public: true
     note: Row moved from the README to docs/VALUATION.md; values unchanged; owner statement dated 2026-12-01.
 - id: asrp-ecosystem-map.stated-product-revenue-38240
-  revision: b395689d36daac97a475693920043223447715d3974e77d9ae0ea197601deeaf
+  revision: 0534d4d5bcdc9308c0f020dc3e9773176ee9d73c4bcf86f0c66aac8d939827a4
   order:
   - id
   - claim
@@ -3923,28 +3806,23 @@ statements:
   - supersedes
   - origin
   - note
-  - also
-  - verified_by
   assertion:
     claim: The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT
-      crystals x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so
-      the README puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+      crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
     status: stated
     external: caveat
-    say_en: 'The owner states $38,240 of product orders and sales, with all 10 DAAT crystals counted at the $3,500 list price:
-      the crystals are under contracts or prepayments and not yet shipped (at most $35,000, since 3 of the 10 were below full
-      price), plus about $3,240 of chocolate sales; not independently verified. The amount of funds received and of recognised
-      revenue is not confirmed here.'
-    say_ru: 'По словам владельца, заказы и продажи продуктов - $38 240, если считать все 10 кристаллов DAAT по прейскурантной
-      цене $3500: кристаллы — по договорам и предоплатам, ещё не отгружены (не более $35 000, так как 3 из 10 — ниже полной
-      цены), плюс около $3240 от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки
-      здесь не подтверждён.'
+    say_en: The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet
+      shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised
+      revenue is not confirmed here.
+    say_ru: 'По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы
+      DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной
+      выручки здесь не подтверждён.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-25'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-24
+    supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-21
   measurement:
     value: 38240
     unit: USD
@@ -3952,34 +3830,9 @@ statements:
     source:
       source_id: s-6853513b4b70a841ad9c0ce3b42c68f4c0c59d194735a8d6a14c5cc771b65041
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-0cb18161a6c98564f94a843254774ac57d7b34a5109ced04842f0346f01f781c
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-e2e225deec292b08a76206a18d76d4b120b4025ef9e949e29a6de9c1064ed1c1
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3992,12 +3845,9 @@ statements:
     amount_public: true
     note: 'Claim names the valuation page instead of the README; values unchanged. README.md:644 says the DAAT part is at
       most 35,000 USD (3 of 10 below full price), so 38,240 USD is an upper figure. New version 2026-12-24: the page now calls
-      the figure ''product orders and sales'', not ''product revenue''; the figure is unchanged. New version 2026-12-25: Condition
-      of the source added to claim and say_*: 3 of the 10 crystals were below full price or on prepayment terms, so 35,000
-      USD is the most the crystal part can be (README.md:644); all amounts unchanged; the exact sum is left to the owner.'
-    verified_by: agent:relready-2026-12-25
+      the figure ''product orders and sales'', not ''product revenue''; the figure is unchanged.'
 - id: asrp-ecosystem-map.model-repo-portfolio-1-81m
-  revision: de860b22b24088fda02468d43404d307e905ac950c16b9dfbf6e82286db61878
+  revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
   order:
   - id
   - claim
@@ -4014,28 +3864,20 @@ statements:
   - say_ru
   - origin
   - supersedes
-  - also
-  - verified_by
-  - note
   assertion:
-    claim: 'Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17
-      sibling repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50
-      values of the sibling repositories'' own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives
-      1.03 million as newly measured in that run). This is a cost basis, not a market value.'
+    claim: 'Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus
+      the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million
+      newly measured in that run). This is a cost estimate, not a market value.'
     status: stated
     external: caveat
-    say_en: The project's own valuation page puts the cost basis of its repositories at about $1.81M as of 1 December 2026
-      (a cost approach plus published median values from the project's own models); this is a model estimate, not a market
-      value.
-    say_ru: Страница оценки самого проекта даёт для его репозиториев затратную базу около $1,81 млн на 1 декабря 2026 года
-      (затратный подход плюс опубликованные медианные значения собственных моделей проекта); это модельная оценка, а не рыночная
-      цена.
+    say_en: A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value).
+    say_ru: Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).
   qualifiers:
     as_of: '2026-12-01'
-    checked: '2026-12-25'
+    checked: '2026-12-21'
   provenance:
     origin: agent:2026-12-21
-    supersedes: asrp-ecosystem-map.model-repo-portfolio-1-81m@2026-12-01
+    supersedes: null
   measurement:
     value: 1810000
     unit: USD
@@ -4043,34 +3885,9 @@ statements:
     source:
       source_id: s-2cc2d3ae4cbd0400a82a0db8e742d67634b72c39daa3d0d6318719a77c6129f3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-d81cdb905fa50c81687fc133eab9f8b784601f95e8d15550997e29d77618409e
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-054e4a80452762896d3c58e340b8ea5b83c026dc3e6908bec2e586ba519e09bd
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-14d16c412b8c2d6dd926444393765c19f8d35a9fb7741521aaa9b455471ff621
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-a084022f0116a7699c729e5664b30059b33396164b4ed79e3cc72318204a040e
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -4081,11 +3898,6 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Basis brought to the page''s words: ''cost approach'' → ''cost approach + published P50s''
-      (VALUATION.md:187), since 1,282,595 of the 1,810,908 USD is the P50 of published valuation models; the page''s ''17
-      sibling repositories'' and ''1.03 million newly measured'' disagree with its own data file (17 rows with this repository;
-      528,313 USD) and are left to the owner.'
 - id: asrp-ecosystem-map.model-web-properties-140-7k
   revision: c3a390acca923501b51091676fb2cbddd791937eb1ca48902d2cdb4074b17cc3
   order:
@@ -4410,4 +4222,4 @@ statements:
     note: 'New version 2026-12-25: The amount and conditions are unchanged; the quotes now say that $10-22M is the aggregate
       for the whole ecosystem and comes from the project''s own page, and the lines with the MODEL grade (495) and the "not
       a transaction price" sentence (40) are added.'
-checksum: 05bc7dc227d1f792e8e2b21d9460047bc66d43c272238b3989f9b2ba31c130c5
+checksum: 8da687ad491e85a8747123040221c559c070c3e9dca8aed4ca1f232ec2adc1f9

@@ -35,8 +35,8 @@
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- На сайте ASRP сказано, что организация аккредитована в программе Tesla for Business, с датой 22 августа 2025 года. README экосистемы самой ASRP называет этот же пункт регистрацией в программе для корпоративных клиентов, а не аккредитацией, партнёрством или контрактом, и помечает его как непроверенный (оба источника прочитаны 25 декабря 2026 года). (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
-- ASRP сообщает о регистрации в Tesla Business Program, программе для корпоративных клиентов, от 22 августа 2025 года. README экосистемы самой ASRP говорит, что это не аккредитация и не партнёрство, и помечает пункт как непроверенный (прочитано 25 декабря 2026 года). (с оговоркой) <sub>[tesla-business-program.accredited-2025-08-22](../../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
+- ASRP сообщает об аккредитации в бизнес-программе Tesla на 22 августа 2025 года. Это не подтверждает наличие коммерческого договора. (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. (с оговоркой) <sub>[tesla-business-program.accredited-2025-08-22](../../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>
 
@@ -134,7 +134,7 @@
 - С марта по ноябрь 2023 года ASRP.media опубликовало интервью с исследователями, среди которых Михаэль Шредль, Михаил Радуга, Алексис Каркотис, Владимир Дорохов, Илья Блохин, Самуил Горелик и Даниэль Эрлахер. Интервью не означает одобрения методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - Исследование алгоритма Банченко — метода вызова осознанных снов — опубликовано в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). Год в источниках расходится: в записи Crossref указан 2022 год, а в PDF статьи — 24 марта 2023 года. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
-- Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован». (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди них не найдено. Говорите «опубликовано в» или «процитирован». (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
 - Только заявлено: в интервью «АиФ — Самара» в июне 2024 года основатель ASRP сказал: «Мы уже научились частично синхронизировать сны» — и назвал группу из семи человек. В статье команды 2024 года о синхронизации снов указаны 8 участников и сравниваются подсчёты элементов снов за два периода по 30 дней: до начала синхронизации и после него. Контрольная группа в ней не описана, и сказано, что нельзя исключать возможное влияние тренировки запоминания снов и более дисциплинированного ведения дневника. (с оговоркой) <sub>[public-claims.seven-person-sync-2024](../../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
@@ -151,7 +151,7 @@
 <details><summary><b>Patrons</b> (2)</summary>
 
 - На открытой странице ASRP о финансировании указаны пожертвования патронов: около $165k от 22 названных по имени патронов (сумма по списку — $164,1k). Это данные самой компании, независимо не проверенные. (дата факта: 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
-- Суммы, которые сама ASRP публично указывает для 22 названных патронов, складываются в 164,1 тыс. долларов США (подсчёт на 17 ноября 2026 года; данные самой ASRP, платежи не проверены). <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
+- Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>
 

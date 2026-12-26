@@ -26,14 +26,14 @@ facts:
 - id: direct-sales-daat.stated-10-units-prepaid
   claim: The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD
     (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment
-    terms. The README of the same map gives the total as at most 35,000 USD, since 3 of the 10 were below full price.
+    terms.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:46
   also:
   - sources/ecosystem-map/README.md:644
   as_of: '2026-12-21'
-  checked: '2026-12-25'
+  checked: '2026-12-24'
   external: caveat
   value: 10
   unit: count
@@ -42,7 +42,5 @@ facts:
   say_ru: "По словам владельца, оформлены договоры или предоплаты на 10 кристаллов DAAT по прайсовой цене 3500 долларов, 3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет."
   supersedes: direct-sales-daat.stated-10-units-prepaid@2026-12-21
   origin: agent:2026-12-21
-  note: 'New version 2026-12-25: Pointer in this note corrected: README.md:639 → README.md:644 (the row "at most $35,000,
-    since 3 of 10 were below full price"), and that wording is now in the claim; the row had moved README.md:129 (957c07f)
-    → docs/VALUATION.md:46 with values unchanged; owner statement dated 2026-12-01.'
-  verified_by: agent:relready-2026-12-25
+  note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:46; values unchanged. README.md:639 now says the DAAT total
+    is at most 35,000 USD because 3 of 10 were below full price; owner statement dated 2026-12-01.

@@ -34,36 +34,25 @@ facts:
     Neiry; Medical Center ''Strategy''; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA; Neiry
     / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik; the
     Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system; this
-    is the page''s own statement. ASRP''s own ecosystem README describes the same two items as DARPA proposal-portal access
-    and a registration in a Tesla business-customer programme; it says that none of them is an award, certification, contract
-    or endorsement and that the Tesla item is not an accreditation or partnership.'
+    is the page''s own statement.'
   status: proven
   source: closed ASRP materials
   also:
   - https://asrp.tech/en/collaborations
   - https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations
-  - sources/ecosystem-map/README.md:455
   as_of: '2026-12-25'
-  checked: '2026-12-26'
+  checked: '2026-12-25'
   verified_by: agent:relready-2026-12-25
   external: ok
   say_en: The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them
     repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP is
-    accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement. ASRP's own ecosystem README
-    describes the same two items as access to a DARPA proposal portal and a registration in a Tesla business-customer programme,
-    and says that none of them is an award, certification, contract or endorsement and that the Tesla item is not an accreditation
-    or partnership.
+    accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
   say_ru: На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров.
     Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница
-    пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP. README
-    экосистемы самой ASRP называет эти же два пункта доступом к порталу подачи заявок DARPA и регистрацией в программе Tesla
-    для корпоративных клиентов и пишет, что ни один из них не является наградой, сертификацией, контрактом или одобрением,
-    а пункт Tesla — не аккредитация и не партнёрство.
-  supersedes: asrp-tech.public-partner-count@2026-12-25
+    пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.
+  supersedes: asrp-tech.public-partner-count@2026-07-14
   note: 'New version 2026-12-25: ''Nine public partners'' → nine entries, two of which repeat names and two of which describe
-    accreditation; the history (was 7, two added 2026-07-14) removed, it has no source; the live page is now the source. New
-    version 2026-12-26: The page''s word "accredited" now stands next to what ASRP''s own ecosystem README says of the same
-    two items (README.md:455): registrations and accounts, none of them an award, certification, contract or endorsement.'
+    accreditation; the history (was 7, two added 2026-07-14) removed, it has no source; the live page is now the source.'
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
   claim: The asrp.tech events page lists 'Showcasing GFS at the Hackathon', Berlin, 11 September 2025. The page text does
     not name the hackathon; the title of the recording it links to names Theta Network. The archived copy of 2026-07-12 shows

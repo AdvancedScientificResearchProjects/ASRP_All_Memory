@@ -909,17 +909,20 @@ facts:
   - sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml:19
   - sources/press/press-mentions/alimentation-based-on-genetic-code/article.ru.md:41
   as_of: '2026-07-10'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: caveat
   say_en: The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original
-    29 items from 2021–2024 were written by ASRP people. Use “published in” or “quoted by”.
+    29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's
+    research among them. Use “published in” or “quoted by”.
   say_ru: Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов
-    за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован».
+    за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди
+    них не найдено. Говорите «опубликовано в» или «процитирован».
   supersedes: public-claims.press-third-party-mentions@2026-07-10
   origin: agent:2026-12-21
   note: 'New version 2026-12-25: The archived README gives the size of the original set (29 items) and calls the archive third-party
     coverage; it does not say who wrote each item. The authorship of the 29 items is counted in the fact press-mentions-archive-2021-2024.typology,
-    so no authorship count is repeated here.'
+    so no authorship count is repeated here. New version 2026-12-26: The result of the reading is back in say_en and say_ru
+    in one sentence: no independent reporting on ASRP''s research among these items (see the typology fact of the press archive).'
   basis: ASRP document (archive reading)
   support: stated only
   area: status

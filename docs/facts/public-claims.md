@@ -617,13 +617,13 @@ Not for outside use (status: open): A text by ASRP's founder in the ASRP press a
 
 The archived README of the press repository describes the whole archive, which includes the original set of 29 mentions from 2021–2024, as third-party press coverage; some of those 29 are texts written by ASRP people.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L52
-- **Say (EN):** The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. Use “published in” or “quoted by”.
-- **Говорить (RU):** Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован».
+- **Say (EN):** The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's research among them. Use “published in” or “quoted by”.
+- **Говорить (RU):** Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди них не найдено. Говорите «опубликовано в» или «процитирован».
 - **Replaces:** `public-claims.press-third-party-mentions@2026-07-10`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

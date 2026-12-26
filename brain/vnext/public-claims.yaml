@@ -2456,7 +2456,7 @@ statements:
       quotes only what the block literally shows ("Languages 13 Articles 100+ Authors 23+").'
     verified_by: agent:relready-2026-12-25
 - id: public-claims.press-third-party-mentions
-  revision: f7c221fdffbb518edaf0554563be36468111f61fc089ed8fc169bf284952b225
+  revision: 6ea0fffe28eaf2ee7bcda75979591ecddda546ea2eece476abb5704481903bd4
   order:
   - id
   - claim
@@ -2483,12 +2483,14 @@ statements:
     status: stated
     external: caveat
     say_en: The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original
-      29 items from 2021–2024 were written by ASRP people. Use “published in” or “quoted by”.
+      29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's
+      research among them. Use “published in” or “quoted by”.
     say_ru: Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов
-      за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован».
+      за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди
+      них не найдено. Говорите «опубликовано в» или «процитирован».
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-12-21
     supersedes: public-claims.press-third-party-mentions@2026-07-10
@@ -2536,7 +2538,9 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     note: 'New version 2026-12-25: The archived README gives the size of the original set (29 items) and calls the archive
       third-party coverage; it does not say who wrote each item. The authorship of the 29 items is counted in the fact press-mentions-archive-2021-2024.typology,
-      so no authorship count is repeated here.'
+      so no authorship count is repeated here. New version 2026-12-26: The result of the reading is back in say_en and say_ru
+      in one sentence: no independent reporting on ASRP''s research among these items (see the typology fact of the press
+      archive).'
     basis: ASRP document (archive reading)
     support: stated only
     area: status
@@ -3804,4 +3808,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: ea12d037e71bf236f279db8cb784c78d5a0b8b53579c96da4c342851856cf668
+checksum: ac3ca3834d608f66a750d8c1e2a3e85c2dc2afc731b9e57f3ff768b55326678c

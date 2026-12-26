@@ -8,16 +8,12 @@ metadata:
   entity: daat-crystal
   visibility: public
 sources:
-  s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59: sources/ecosystem-map/docs/ECOSYSTEM.md:115
-  s-1055b3ba58b8bf4bff3f1d162bd04e7ac1756a42d4bc2472c7a44914b4583e3c: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:134
-  s-161b044467dcc58bfac34891d3c37f668e0750eee966fcae6291d0742aa79473: https://asrp.tech/en/projects/Hyperbolic_Field_Daat_Crystal_Study
-  s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:141
-  s-216ae5694d02bc05a53c5fe2cae4dbf921e84205e8ac5a688435a59415fe49ee: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:143
+  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f: sources/ecosystem-map/docs/VALUATION.md:46
   s-523857b7b732697d2896b0bb68c32235a27f84afd48193091bbaa18b3a50dee3: sources/ecosystem-map/README.md:307
 statements:
 - id: daat-crystal.definition
-  revision: 6c9dacf9dd23025014dcd55aa6d205b659cbcbd2653c36d955f663e515c3b766
+  revision: ea2e5a72a3b062a0232fb687272b720d294726685c2c6a1ecb563d30202be40e
   order:
   - id
   - claim
@@ -30,59 +26,25 @@ statements:
   - say_en
   - say_ru
   - supersedes
-  - also
-  - verified_by
-  - note
   assertion:
-    claim: 'DAAT Crystal: a product name in the public ASRP ecosystem map, which describes it as a stack of crystal + Inspira-X
-      + neurointerface [stated], links it to the patent applications KZ 2025/1095.1 (FBHFS) and KZ 2026/0347.1 (ASRP.drift),
-      neither granted, and says that no results are published. The asrp.tech project pages read on 2026-12-25 present a DAAT
-      Crystal study, not a product, and do not mention the stack. No spelled-out form of DAAT as an abbreviation was found
-      in the public ASRP repositories searched on 2026-12-25; a school text dated 2020-10-21 uses the name "DAAT or Artificial
-      Sephira" for an auction and shows a "Crystal DAAT Ver. 2.0", without saying whether it is the same product.'
+    claim: 'DAAT Crystal: product name of a ''crystal'' based on FBHFS; the stack crystal + Inspira-X + neurointerface is
+      [stated] by the website; the expansion of DAAT is not found in the corpus.'
     status: stated
     external: caveat
-    say_en: DAAT Crystal is a product concept described in ASRP's public ecosystem map; the asrp.tech project pages read on
-      25 December 2026 present a DAAT Crystal study, not a product. It is not a verified product.
-    say_ru: DAAT Crystal — продуктовая концепция, описанная в публичной карте экосистемы ASRP; на страницах проектов asrp.tech,
-      прочитанных 25.12.2026, представлено исследование DAAT Crystal, а не продукт. Это не подтверждённый продукт.
+    say_en: DAAT Crystal is a product concept announced on the website; it is not a verified product.
+    say_ru: DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.
   qualifiers:
-    as_of: '2026-12-25'
-    checked: '2026-12-25'
+    as_of: '2026-11-19'
+    checked: '2026-11-19'
   provenance:
-    supersedes: daat-crystal.definition@2026-11-19
+    supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
+      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-1055b3ba58b8bf4bff3f1d162bd04e7ac1756a42d4bc2472c7a44914b4583e3c
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-161b044467dcc58bfac34891d3c37f668e0750eee966fcae6291d0742aa79473
-      relation: cited
-      support: partial
-      availability: available
-      inferred: true
-      level: LEVEL_U
-    - source_id: s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-216ae5694d02bc05a53c5fe2cae4dbf921e84205e8ac5a688435a59415fe49ee
-      relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -93,9 +55,6 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: The stack is stated in the public ecosystem map, not on the website: the origin is corrected
-      and public sources replace the closed reference; the site pages read on 2026-12-25 describe a study.'
 - id: daat-crystal.current-status
   revision: c1c390bcca00437885f7eee5ba9b05b53d1490421079cc27b4951462f641845d
   order:
@@ -146,4 +105,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e2d944d4b3c03ea28ddc4e5667769194077bf24a6de164d20f672da196e19bd6
+checksum: 6953776f5f84e48cc0abd0dd5c469d8625d8ec25d71899b6cf7e1fa484149c9b

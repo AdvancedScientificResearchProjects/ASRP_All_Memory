@@ -3285,7 +3285,7 @@ statements:
       split now follows the archive''s origin labels (interviews 4 → 5; ''8 expert comments'' has no source and is removed);
       the quotes carry the date and size of the sample; source README.md:5 (navigation line) → guide/CATALOG.md:19-94.'
 - id: asrp-media.coverage-gaps-2026-11-21
-  revision: 9664fd5bad63440ab13b9cd79849e3e357033e5d3b2c8a83b043120487e81354
+  revision: c04a67a70e0f8a158c7ab09aa9c5003d14af2250550e99274c7e487f7bdab1c6
   order:
   - id
   - claim
@@ -3318,12 +3318,14 @@ statements:
     status: stated
     external: caveat
     say_en: An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field,
-      DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on them either.
+      DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on the hyperbolic-field,
+      DAAT or Inspira-X research either.
     say_ru: Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому
-      полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей о них тоже нет.
+      полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому
+      полю, DAAT и Inspira-X тоже нет.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-21
     supersedes: asrp-media.coverage-gaps-2026-11-21@2026-11-21
@@ -3383,7 +3385,8 @@ statements:
       behind it" is narrowed to what the comparison found, and pineal calcification is qualified: a 2024 postnews.ru piece
       links to ASRP''s 2023 paper; whether the paper bears out the wording of that piece is not judged here. The short lines
       now say that this was an agent''s comparison of topics and that the press archive has no entry on the four topics; the
-      source points to the list of entries instead of a navigation line.'
+      source points to the list of entries instead of a navigation line. New version 2026-12-26: Say_en and say_ru: the words
+      on the press archive now cover only the topics the claim names for it, without the UAP study.'
 - id: asrp-media.tone-2026-11-21
   revision: 5e7f97530159d8e5779197ba44664a873f296f9c079593ac7aa9a0e22e83b60b
   order:
@@ -3642,4 +3645,4 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-checksum: c264b7ff00fca09dd69a5ed38818385cb3c0de3e4a2507efb53278cdec3f6ad2
+checksum: 6e444954c5f99e6804fbc0a99fd4d33594220e26718a50747ac3bc6f8dc93880

@@ -11,20 +11,14 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-0146e9f270d88cf2b64042f1c3c5ab753ab9498851acab53489cdbfc766b3fca: 'owner: 2026-11-19 overview review (overall picture
     confirmed)'
-  s-de92842274696ef765d833599fdd14609994a6ce807a6cfeda58f18f3ee498fd: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31
-  s-d4d11809e8e8e445d203f4dc051d3a6ad536c8af6108358d6dd125f65cfdf580: sources/ecosystem-map/docs/TEAM.md:17
+  s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38: sources/ecosystem-map/docs/TEAM.md:25
   s-d1c3a718e61d8158f1ab9902d62055c00c34e67c37d677fcb22e9a45cb4ddf4b: sources/ecosystem-map/docs/TEAM.md:42
   s-b2316610afae81ed37ea11a37a314512f1826d061ca5e08bc13aa6e9d5ec20bd: sources/ecosystem-map/docs/TEAM.md:21
-  s-5b92555816537989e0e91ceaac7499223c7d804992866569d00f55d571ac3c1b: sources/ecosystem-map/docs/TEAM.md:46
-  s-59562807d626b6cd0adff5ff446983c8ceb7d27d6fc43d15bca230811fa580a3: sources/ecosystem-map/whitepaper/README.md:23
-  s-22c9b1af4385d46f0f331e35d650e9c53f68ab040a1fd0109be5848909dba4a1: sources/ecosystem-map/whitepaper/README.md:84-87
-  s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
   s-90d77cdcd931c7e83cd9252a727a7d4c5427bf322b52629eb221f5333e2123bc: https://api.ror.org/v2/organizations/03v7hjb52
   s-891f8407d744cd463113fba43d5fb861b6f4841fcd1381b0f91c4385e3a1e318: https://ror.org/03v7hjb52
   s-4d3ea450212d5130b9b2f5110070bf7e9d1dc7d7d0026f37e3d8bae2574a0c26: sources/research-hub/docs/data/registry.jsonld:16
   s-4db073a8b26cd08e3980571c94bfcad8f0cd8811f1153ad3dff56e7d0efdca26: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/CITATION.cff#L6-L12
   s-58dcb64544dcf7f0036aaa58910e883a6e45f0e82ab9b919bb8474835d6e918b: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/LICENSE
-  s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38: sources/ecosystem-map/docs/TEAM.md:25
   s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8: sources/ecosystem-map/docs/TEAM.md:43
 statements:
 - id: asrp.three-cores
@@ -90,7 +84,7 @@ statements:
     note: 'New version 2026-12-25: Say_en and say_ru now keep the limit of the claim (an internal summary, not a company statement)
       and no longer call all three ideas connected: the claim names a joining hypothesis only for cores 1 and 2.'
 - id: asrp.team-roles-stated
-  revision: ffd26dd2bd997715e729614ac1d28b40fba99e05849307aef8f19aa139fdc4af
+  revision: a617b69a0d88b894ea16b2aa25f32e108aa9731357e6983718b860434eaa35b5
   order:
   - id
   - claim
@@ -106,45 +100,35 @@ statements:
   - supersedes
   - origin
   - verified_by
-  - note
   assertion:
-    claim: 'As of 17 November 2026 (commit 5f75412) the leadership table of the ecosystem map listed seven people: two co-founders
-      (one of them Kapustin, CTO), a chief scientific officer, a senior AI engineer, a lead front-end developer, a lead back-end
-      developer and Banchenko (CEO, founder). The page names the asrp.tech team page as its source; the table was not compared
-      with it.'
+    claim: 'The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three
+      lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page
+      and was not compared with it.'
     status: stated
     external: 'no'
-    say_en: As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared
-      with the public team page it names as its source.
-    say_ru: На 17 ноября 2026 года таблица руководства в карте экосистемы называла семь человек; с публичной страницей команды,
-      которую она указывает как источник, её не сверяли.
+    say_en: The public team page names founders and five lead engineers and scientists.
+    say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.
   qualifiers:
     as_of: '2026-11-17'
-    checked: '2026-12-25'
+    checked: '2026-12-21'
   provenance:
     origin: fill:G1
-    supersedes: asrp.team-roles-stated@2026-11-17
+    supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-de92842274696ef765d833599fdd14609994a6ce807a6cfeda58f18f3ee498fd
+      source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-d4d11809e8e8e445d203f4dc051d3a6ad536c8af6108358d6dd125f65cfdf580
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
     - source_id: s-d1c3a718e61d8158f1ab9902d62055c00c34e67c37d677fcb22e9a45cb4ddf4b
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -154,12 +138,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Claim dated to the version of 17 November 2026 (commit 5f75412) and brought to its literal
-      titles; "copy" → "names as its source"; say_*: "the public team page … five" → the leadership table, seven people; source
-      TEAM.md:25 (current line, since reworded) → the table at commit 5f75412, lines 25-31.'
+    verified_by: provenance-auditor
 - id: asrp.whitepaper-seven-coauthors
-  revision: bc28be131c114b3966d9b6d0bcd166f7a11a4d356b067654c602889acbb95f2a
+  revision: fa6810a40f619bfa2f2bab1c48ec8f1d6cfef2df921af036ffc73fc60e8c9028
   order:
   - id
   - claim
@@ -174,23 +155,19 @@ statements:
   - supersedes
   - origin
   - verified_by
-  - also
-  - note
   assertion:
-    claim: 'The GMS/GFS whitepaper credits seven co-authors: four of the seven people on the ecosystem map''s leadership table
-      plus three more, whose roles are given per preprint credit (a CRO, a CPO, and the founder and CEO of the Stress Relief
-      Center "Strategy"). The map''s evidence list, checked on 17 November 2026, marks these three roles NOT VERIFIED and
-      names no external record.'
+    claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more
+      per preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
     status: stated
     external: 'no'
     say_en: The flagship whitepaper has seven credited authors, not only the founders.
     say_ru: У флагманского whitepaper семь указанных авторов, не только основатели.
   qualifiers:
     as_of: '2026-11-17'
-    checked: '2026-12-25'
+    checked: '2026-11-20'
   provenance:
     origin: fill:G1
-    supersedes: asrp.whitepaper-seven-coauthors@2026-11-17
+    supersedes: null
   measurement: {}
   evidence:
     source:
@@ -198,32 +175,7 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-5b92555816537989e0e91ceaac7499223c7d804992866569d00f55d571ac3c1b
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-59562807d626b6cd0adff5ff446983c8ceb7d27d6fc43d15bca230811fa580a3
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-22c9b1af4385d46f0f331e35d650e9c53f68ab040a1fd0109be5848909dba4a1
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -233,10 +185,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: "the four leadership members on the team table" → "four of the seven people on the leadership
-      table"; "no external record" is now attributed to the map''s evidence list of 17 November 2026; "a stress-clinic director"
-      → the literal title; TEAM.md:46, whitepaper/README.md and the article PDF added to the references.'
+    verified_by: provenance-auditor
 - id: asrp.ror-id
   revision: a8a47c63258e05768a5e4da44bedf47dffaec39b4e3178ac19260fc34281d017
   order:
@@ -417,4 +366,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     note: 'New version: the team table now reads "Founder, CBE" (old: "Co-Founder and CBE").'
-checksum: 38a7ca136ffceaf9b21b98dfe7b64b51264d000d70f6f63471ca1111bf50cf6d
+checksum: fa8619ac9e32bf6f492653161c4a8a5b20285a37b87690b229851ce0943bc2b2

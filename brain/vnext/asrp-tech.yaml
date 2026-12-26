@@ -14,7 +14,6 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
   s-4d3a419e397594ab78ea9acad2f7fa70f2f312fb37b1bc0997e7e7f6d91d2134: https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations
-  s-b31ddce35eb70e72fc9f158d8cb3b7102de96510aca6eb2c01e0b5e53b2b8c13: sources/ecosystem-map/README.md:455
   s-b70385db0ce21b2c693a3d2f97f765cf771c2f471c14b86a2e5fadfc11d8abe3: https://web.archive.org/web/20260712081219/https://asrp.tech/en/events
   s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
   s-8d294d8d7124970a0c2a2022b872ce78de202f37ba036d0ebd91f0de286a62b5: https://www.youtube.com/watch?v=8ubUtSxpi-g
@@ -102,7 +101,7 @@ statements:
       and /ru/contacts; the rest of the site was not tested.'
     verified_by: agent:relready-2026-12-25
 - id: asrp-tech.public-partner-count
-  revision: 0f492e81de7c82289f54834ebd55e323ec91f6bc64d32e2bcf748fe547e8dd87
+  revision: bfcb4dc747b168495439dfe29bc8bba5527cbb82ef7a319688ed274f43444429
   order:
   - id
   - claim
@@ -122,55 +121,41 @@ statements:
       Neiry; Medical Center ''Strategy''; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA;
       Neiry / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik;
       the Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system;
-      this is the page''s own statement. ASRP''s own ecosystem README describes the same two items as DARPA proposal-portal
-      access and a registration in a Tesla business-customer programme; it says that none of them is an award, certification,
-      contract or endorsement and that the Tesla item is not an accreditation or partnership.'
+      this is the page''s own statement.'
     status: proven
     external: ok
     say_en: The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them
       repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP
-      is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement. ASRP's own ecosystem
-      README describes the same two items as access to a DARPA proposal portal and a registration in a Tesla business-customer
-      programme, and says that none of them is an award, certification, contract or endorsement and that the Tesla item is
-      not an accreditation or partnership.
+      is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
     say_ru: На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров.
       Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница
-      пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP. README
-      экосистемы самой ASRP называет эти же два пункта доступом к порталу подачи заявок DARPA и регистрацией в программе Tesla
-      для корпоративных клиентов и пишет, что ни один из них не является наградой, сертификацией, контрактом или одобрением,
-      а пункт Tesla — не аккредитация и не партнёрство.
+      пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.
   qualifiers:
     as_of: '2026-12-25'
-    checked: '2026-12-26'
+    checked: '2026-12-25'
   provenance:
-    supersedes: asrp-tech.public-partner-count@2026-12-25
+    supersedes: asrp-tech.public-partner-count@2026-07-14
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4d3a419e397594ab78ea9acad2f7fa70f2f312fb37b1bc0997e7e7f6d91d2134
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-b31ddce35eb70e72fc9f158d8cb3b7102de96510aca6eb2c01e0b5e53b2b8c13
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -178,9 +163,7 @@ statements:
   extensions:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: ''Nine public partners'' → nine entries, two of which repeat names and two of which describe
-      accreditation; the history (was 7, two added 2026-07-14) removed, it has no source; the live page is now the source.
-      New version 2026-12-26: The page''s word "accredited" now stands next to what ASRP''s own ecosystem README says of the
-      same two items (README.md:455): registrations and accounts, none of them an award, certification, contract or endorsement.'
+      accreditation; the history (was 7, two added 2026-07-14) removed, it has no source; the live page is now the source.'
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
   revision: e106a571c5c2b5c8ec110a7bc25eeba8d42b97bacfd85710002bc54a1cc3e5b1
   order:
@@ -710,4 +693,4 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-checksum: 3bf3927e63957a88b33dd56b34e50a04013b585d7ca8c457d8266c486f7f79c8
+checksum: ee513aa4344fdcaa7bf78369950a8c42279bbc98fbf608491e6f4eafb83b887b

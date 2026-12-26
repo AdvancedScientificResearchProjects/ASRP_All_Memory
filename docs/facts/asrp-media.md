@@ -225,13 +225,13 @@ The dream-dictionary article has a 'Go to the Arcanum12th bot' step; the gadgets
 
 Agent comparison of topics, made on 21 November 2026: research with no outside coverage found - the DAAT crystal study, the hyperbolic-field yeast, plasma and plant experiments (2026), Inspira-X, the UAP study and its perception session, the ASRP.science journal itself; the press archive, as extended on 19 December 2026, has no entry on the first four either; for GFS the same archive lists only pieces by ASRP or its authors (LinkedIn, Habr and Astana Hub posts of 2025; a 2024 tproger.ru column also names it). Coverage for which the comparison found no ASRP research - health advice on LED lamps, melatonin pills and pineal calcification, expert comments on the lunar programme, FacePay, AI and religion, IQ decline, crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements (made in ASRP.media's own interview with Denis Banchenko); on pineal calcification the archive shows a link, since the postnews.ru piece dated 10 January 2024 there refers to ASRP's 2023 "Banchenko Algorithm" paper, which discusses calcification among its hypotheses. Covered and researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/README.md#L17-L88
-- **Say (EN):** An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on them either.
-- **Говорить (RU):** Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей о них тоже нет.
+- **Say (EN):** An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on the hyperbolic-field, DAAT or Inspira-X research either.
+- **Говорить (RU):** Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому полю, DAAT и Inspira-X тоже нет.
 - **Replaces:** `asrp-media.coverage-gaps-2026-11-21@2026-11-21`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

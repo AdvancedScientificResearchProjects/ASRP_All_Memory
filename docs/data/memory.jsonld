@@ -3641,15 +3641,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-daat-crystal.definition"
      },
-     "value": "current"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "next_review_at",
-     "valueReference": {
-      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-daat-crystal.definition"
-     },
-     "value": "2027-06-23"
+     "value": "unverifiable"
     },
     {
      "@type": "PropertyValue",
@@ -11745,7 +11737,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.patrons-and-course-loop"
      },
-     "value": "2027-06-23"
+     "value": "2027-05-20"
     },
     {
      "@type": "PropertyValue",
@@ -18510,13 +18502,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded"
    },
    "identifier": "asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded",
-   "text": "Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access being 'already active'.",
+   "text": "Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for 'already active'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L25",
-   "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L772",
+   "dateCreated": "2026-12-09",
+   "dateModified": "2026-12-09",
    "alternateName": "asrp:fact/asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded",
    "sameAs": [],
    "isPartOf": {
@@ -18524,7 +18516,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -18753,13 +18745,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-pages-limit-their-own-claims"
    },
    "identifier": "asrp-ecosystem-map.kc-pages-limit-their-own-claims",
-   "text": "Not for outside use (status: stated): Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.",
+   "text": "Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1884",
-   "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "dateCreated": "2026-12-09",
+   "dateModified": "2026-12-09",
    "alternateName": "asrp:fact/asrp-ecosystem-map.kc-pages-limit-their-own-claims",
    "sameAs": [],
    "isPartOf": {
@@ -18767,7 +18759,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -19050,13 +19042,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m"
    },
    "identifier": "asrp-ecosystem-map.model-repo-portfolio-1-81m",
-   "text": "Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17 sibling repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50 values of the sibling repositories' own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives 1.03 million as newly measured in that run). This is a cost basis, not a market value.",
+   "text": "Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L30",
    "dateCreated": "2026-12-01",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp-ecosystem-map.model-repo-portfolio-1-81m",
    "sameAs": [],
    "isPartOf": {
@@ -19064,7 +19056,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -19293,13 +19285,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters"
    },
    "identifier": "asrp-ecosystem-map.six-clusters",
-   "text": "The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families, none granted, and 3 US copyright registrations); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).",
+   "text": "The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal, research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L37-L44",
-   "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L39",
+   "dateCreated": "2026-11-20",
+   "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/asrp-ecosystem-map.six-clusters",
    "sameAs": [],
    "isPartOf": {
@@ -19307,7 +19299,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -19374,13 +19366,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-product-revenue-38240"
    },
    "identifier": "asrp-ecosystem-map.stated-product-revenue-38240",
-   "text": "The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so the README puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
+   "text": "The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L32",
    "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-ecosystem-map.stated-product-revenue-38240",
    "sameAs": [],
    "isPartOf": {
@@ -19388,7 +19380,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -22296,7 +22288,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/README.md#L17-L88",
    "dateCreated": "2026-11-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/asrp-media.coverage-gaps-2026-11-21",
    "sameAs": [],
    "isPartOf": {
@@ -24855,13 +24847,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-tech.md#asrp-tech.public-partner-count"
    },
    "identifier": "asrp-tech.public-partner-count",
-   "text": "The asrp.tech collaborations page has nine entries (read 2026-12-25; the same nine in the archived copy of 2026-08-07): Neiry; Medical Center 'Strategy'; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA; Neiry / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik; the Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system; this is the page's own statement. ASRP's own ecosystem README describes the same two items as DARPA proposal-portal access and a registration in a Tesla business-customer programme; it says that none of them is an award, certification, contract or endorsement and that the Tesla item is not an accreditation or partnership.",
+   "text": "The asrp.tech collaborations page has nine entries (read 2026-12-25; the same nine in the archived copy of 2026-08-07): Neiry; Medical Center 'Strategy'; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA; Neiry / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik; the Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system; this is the page's own statement.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-tech"
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-12-25",
-   "dateModified": "2026-12-26",
+   "dateModified": "2026-12-25",
    "alternateName": "asrp:fact/asrp-tech.public-partner-count",
    "sameAs": [],
    "isPartOf": {
@@ -24869,7 +24861,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: ok"
    ]
   },
@@ -25152,13 +25144,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-roles-stated"
    },
    "identifier": "asrp.team-roles-stated",
-   "text": "Not for outside use (status: stated): As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with the public team page it names as its source.",
+   "text": "Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp.team-roles-stated",
    "sameAs": [],
    "isPartOf": {
@@ -25166,7 +25158,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -25212,7 +25204,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L21",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/asrp.whitepaper-seven-coauthors",
    "sameAs": [],
    "isPartOf": {
@@ -25220,7 +25212,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -26691,13 +26683,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/daat-crystal.md#daat-crystal.definition"
    },
    "identifier": "daat-crystal.definition",
-   "text": "DAAT Crystal: a product name in the public ASRP ecosystem map, which describes it as a stack of crystal + Inspira-X + neurointerface [stated], links it to the patent applications KZ 2025/1095.1 (FBHFS) and KZ 2026/0347.1 (ASRP.drift), neither granted, and says that no results are published. The asrp.tech project pages read on 2026-12-25 present a DAAT Crystal study, not a product, and do not mention the stack. No spelled-out form of DAAT as an abbreviation was found in the public ASRP repositories searched on 2026-12-25; a school text dated 2020-10-21 uses the name \"DAAT or Artificial Sephira\" for an auction and shows a \"Crystal DAAT Ver. 2.0\", without saying whether it is the same product.",
+   "text": "DAAT Crystal: product name of a 'crystal' based on FBHFS; the stack crystal + Inspira-X + neurointerface is [stated] by the website; the expansion of DAAT is not found in the corpus.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-daat-crystal"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115",
-   "dateCreated": "2026-12-25",
-   "dateModified": "2026-12-25",
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-11-19",
+   "dateModified": "2026-11-19",
    "alternateName": "asrp:fact/daat-crystal.definition",
    "sameAs": [],
    "isPartOf": {
@@ -26705,7 +26697,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -27069,13 +27061,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid"
    },
    "identifier": "direct-sales-daat.stated-10-units-prepaid",
-   "text": "The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms. The README of the same map gives the total as at most 35,000 USD, since 3 of the 10 were below full price.",
+   "text": "The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-direct-sales-daat"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46",
    "dateCreated": "2026-12-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/direct-sales-daat.stated-10-units-prepaid",
    "sameAs": [],
    "isPartOf": {
@@ -27083,7 +27075,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -34440,13 +34432,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto"
    },
    "identifier": "mykhailo-kapustin.role-cto",
-   "text": "Kapustin is co-founder and CTO of ASRP per the team table; the Florida registry listing, as reproduced in the ecosystem map, names Kapustin as an authorized member of the LLC; the dream-matching AI model of the dream-research study is attributed to Kapustin in the paper.",
+   "text": "Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI model of the dream-research study is attributed to him.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-mykhailo-kapustin"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L26",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/mykhailo-kapustin.role-cto",
    "sameAs": [],
    "isPartOf": {
@@ -34454,7 +34446,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -34602,13 +34594,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/patrons.md#patrons.table-sums-164k"
    },
    "identifier": "patrons.table-sums-164k",
-   "text": "The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the page's evidence list calls the \"about $165k\" figure this sum rounded, while its metrics table says it is that sum rounded or includes gifts not itemised, to be confirmed by the owner.",
+   "text": "The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the \"about $165k\" figure is that sum rounded.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-patrons"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L95",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/patrons.table-sums-164k",
    "sameAs": [],
    "isPartOf": {
@@ -34616,7 +34608,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: not checked",
     "external use: ok"
    ]
   },
@@ -40953,7 +40945,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L52",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/public-claims.press-third-party-mentions",
    "sameAs": [],
    "isPartOf": {
@@ -46482,13 +46474,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tesla-business-program.md#tesla-business-program.accreditation"
    },
    "identifier": "tesla-business-program.accreditation",
-   "text": "ASRP's website says ASRP is accredited in the 'Tesla for Business corporate program' (collaborations page) and dates the Tesla Business Program accreditation to 2025-08-22 (chronology page). ASRP's ecosystem README, with the same date, calls the item a registration in a business-customer programme, not an accreditation, partnership or contract, and grades it NOT VERIFIED (both read on 2026-12-25).",
+   "text": "ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations page; it is an accreditation, not a contract.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tesla-business-program"
    },
    "citation": "https://asrp.tech/en/collaborations",
-   "dateCreated": "2026-12-25",
-   "dateModified": "2026-12-25",
+   "dateCreated": "2025-08-22",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/tesla-business-program.accreditation",
    "sameAs": [],
    "isPartOf": {
@@ -46496,7 +46488,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -46509,13 +46501,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22"
    },
    "identifier": "tesla-business-program.accredited-2025-08-22",
-   "text": "ASRP's ecosystem README lists a Tesla Business Program registration dated 2025-08-22, calls it a business-customer programme, not an accreditation or partnership, and grades it NOT VERIFIED (read on 2026-12-25).",
+   "text": "Tesla Business Program accreditation dated 2025-08-22.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tesla-business-program"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L460",
+   "citation": "source held in a closed ASRP repository",
    "dateCreated": "2025-08-22",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-19",
    "alternateName": "asrp:fact/tesla-business-program.accredited-2025-08-22",
    "sameAs": [],
    "isPartOf": {
@@ -46523,7 +46515,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -47757,7 +47749,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L218",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/uap-reverse-engineering.patrons-and-course-loop",
    "sameAs": [],
    "isPartOf": {
@@ -47765,7 +47757,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },

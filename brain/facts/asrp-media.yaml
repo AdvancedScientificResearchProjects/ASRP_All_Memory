@@ -1087,12 +1087,14 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/press-mentions/README.md:17-88
   as_of: '2026-11-21'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: caveat
   say_en: An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT,
-    Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on them either.
+    Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on the hyperbolic-field,
+    DAAT or Inspira-X research either.
   say_ru: Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому
-    полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей о них тоже нет.
+    полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому
+    полю, DAAT и Inspira-X тоже нет.
   supersedes: asrp-media.coverage-gaps-2026-11-21@2026-11-21
   origin: agent:2026-11-21
   basis: agent count over ASRP archives and web search
@@ -1109,7 +1111,8 @@ facts:
     narrowed to what the comparison found, and pineal calcification is qualified: a 2024 postnews.ru piece links to ASRP''s
     2023 paper; whether the paper bears out the wording of that piece is not judged here. The short lines now say that this
     was an agent''s comparison of topics and that the press archive has no entry on the four topics; the source points to
-    the list of entries instead of a navigation line.'
+    the list of entries instead of a navigation line. New version 2026-12-26: Say_en and say_ru: the words on the press archive
+    now cover only the topics the claim names for it, without the UAP study.'
 - id: asrp-media.tone-2026-11-21
   claim: 'Agent reading of tone: in 2021-2022 the founder appears as a mystic or psychokinetician (AiF Samara, kp.ru, Argumenty
     Nedeli), in AiF Samara of 2021-11-17 next to more cautious independent sleep specialists; 2023 is the CTO''s enthusiastic
