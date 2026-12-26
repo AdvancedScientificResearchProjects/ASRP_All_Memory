@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-composition.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,11 +16,11 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-The published medians 290 and 310 give −6.45%. The sign reverses under common class weights in an exploratory recalculation.
+The published medians for CH19 (290) and the control CH0 (310) give −6.45%. The sign reverses under common class weights in an exploratory recalculation.
 
 ### Aggregate cross-check
 
-Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 vs 250 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py).
+Recalculation of the printed ratio reproduces −6% at whole-percent precision. With the pooled class proportions imposed on each group, the sensitivity summary gives 300 for CH19 vs 250 for the control CH0 (+20%). The published table supplies the original medians only. The arithmetic annex checks both ratios, without reconstructing the weighted medians. The four rounded correlations agree with the reported values, but shared inputs limit independence. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/mix.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/yeast/reproduce.py).
 
 `ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study · reports/2026-06-09_density-analysis/report_en.md:123–126,138–141 @ ed9d059569a8ead0122d44e25c430f5781bfa598`
 
@@ -34,7 +34,7 @@ Use 100 × (group median / reference median − 1) for both summaries. Opposite 
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -44,10 +44,10 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F (exploratory analysis) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck) · `brain/facts/hyperbolic-saccharomyces.yaml:402` · caveat

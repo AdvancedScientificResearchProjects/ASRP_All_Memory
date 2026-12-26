@@ -1,6 +1,6 @@
 ---
 id: asrp-science
-kind: study
+kind: project
 title: "ASRP.science journal (self-published)"
 status: draft
 updated: 2026-11-21
@@ -37,11 +37,11 @@ The first DOI articles appear in 2026 [f:asrp-science.three-doi-articles](../../
 - External validation: none documented.
 
 ## Honest status
-- **Documented:** self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal); the July crawl found no editorial
-  pages [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
-- **Stated:** "peer-reviewed" on asrp.tech [f:asrp-tech.site-journal-called-peer-reviewed](../../docs/facts/asrp-tech.md#asrp-tech.site-journal-called-peer-reviewed); no review records are documented [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
+- **Documented:** self-published under ASRP's own DOI prefix [f:asrp-llc-florida.crossref-prefix](../../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix); the crawl of 9 July 2026 found no editorial board
+  listing or issue archive on the site [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
+- **Stated:** "peer-reviewed" in an earlier README of the journal repository; the journal is self-published and no review records are documented [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
 - **Documented (Crossref, 2026-11-20):** the three DOIs are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset); the six ASRP papers in outside journals are in no DOAJ or NLM Catalog listing, only the Moscow Economic Journal has a national listing [f:asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20).
-- **Open:** review records, ISSN, raw data; table errors in 001 [f:asrp-science.oq-jrn-1](../../docs/facts/asrp-science.md#asrp-science.oq-jrn-1);
+- **Open:** review records, ISSN, raw data; in article 001, 5 of 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3);
   003 holder wording [f:asrp-science.003-patent-holder-wording](../../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording).
 
 ## How to say it outside

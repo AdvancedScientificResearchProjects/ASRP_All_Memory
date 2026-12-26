@@ -20,4 +20,4 @@ Project card · [`hyperbolic-agricultural`](../../pages/projects/hyperbolic-agri
 
 Related claim history · [`hyperbolic-agricultural.c21-pilot`](hyperbolic-agricultural.c21-pilot.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

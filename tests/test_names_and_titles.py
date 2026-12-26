@@ -17,15 +17,46 @@ class Names(unittest.TestCase):
         self.assertEqual(linkmap.short_name(e, "en", 10 ** 6, 14), e["name"])
         self.assertEqual(b.short_name({"id": "x", "name": "Two words (a note: more)"}), "Two words")
 
-    def test_index_state_is_russian_only_on_russian_pages(self):
-        self.assertEqual([b.state_of({"status": "dormant"}, lang) for lang in ("en", "ru")], ["`dormant`", "затихло"])
+    def test_index_state_is_a_word_in_the_language_of_the_page(self):
+        self.assertEqual([b.state_of({"status": "dormant"}, lang) for lang in ("en", "ru")], ["dormant", "затихло"])
         D = b.load()
         for key in ("projects", "ideas", "flows"):
             pages = {lang: re.findall(r"^\| .*<br>(.+?) \| \d+ \|", b.index_page(D, key, lang), re.M) for lang in ("en", "ru")}
             self.assertTrue(pages["en"], key)
-            self.assertEqual([current_state.word(s.strip("`"), True) for s in pages["en"]], pages["ru"], key)
-            for lang, want in (("en", r"`[a-z]+`"), ("ru", r"[а-яё ]+")):
-                self.assertEqual([s for s in pages[lang] if not re.fullmatch(want, s)], [], (key, lang))
+            words = {en: ru for en, ru in current_state.WORDS.values()}
+            self.assertEqual([words.get(s) for s in pages["en"]], pages["ru"], key)
+
+
+class Indexes(unittest.TestCase):
+    def test_a_channel_named_like_the_journal_is_not_the_imprint(self):
+        self.assertNotIn("imprint", b.short_name({"id": "x", "kind": "channel", "name": "TikTok @asrp.science"}))
+        self.assertIn("imprint", b.short_name({"id": "x", "kind": "project", "name": "asrp.science"}))
+
+    def test_the_projects_index_names_the_cards_of_works(self):
+        page = "pages/projects/"
+        E = {"w": {"id": "w", "kind": "work", "name": "A paper", "home": page + "w.md"},
+             "r": {"id": "r", "kind": "work", "name": "A cited work", "home": None}, "p": {"id": "p", "kind": "project", "name": "P", "home": page + "p.md"}}
+        text = b.other_works(E, page + "README.md", "en")[0]
+        self.assertIn("1 page of kind", text)
+        self.assertIn("[A paper](w.md)", text)
+        self.assertNotIn("cited", text)
+
+    def test_a_page_line_never_cites_a_fact_kept_inside(self):
+        fact = {"id": "x.y", "_e": "x", "external": "no"}
+        self.assertEqual(b.fref(fact, "README.md"), "")
+        self.assertIn("[f:x.y]", b.fref({**fact, "external": "ok"}, "README.md"))
+        with self.assertRaises(ValueError):
+            b.fact_dates({"F": {"x.y": {**fact, "as_of": "2026-01-01"}}}, "pages/a.md", {"fact_dates": {"x.y": "Y"}})
+
+
+class EvidenceDay(unittest.TestCase):
+    def test_the_day_in_the_id_beats_the_day_of_the_last_check(self):
+        """A dated count re-read after the running record keeps its own, earlier day, so the running record wins."""
+        import evidence_chart
+        fact = lambda i, claim, day: {"id": i, "neuron": "c", "claim": claim, "as_of": day}  # noqa: E731
+        mem = {"neurons": [{"id": "c", "direction": None}],
+               "facts": [fact("c.k-evidence-2026-12-12", "E0 10, E1 2", "2026-12-25"), fact("c.k-evidence", "E0 9, E1 1", "2026-12-24")]}
+        self.assertEqual(evidence_chart.corner_levels(mem)[0]["fact"], "c.k-evidence")
 
 
 class JobTitle(unittest.TestCase):

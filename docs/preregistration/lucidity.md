@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-lucidity.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,19 +16,19 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-62→48 reports and 37.8%→23.8% give −14 pp.
+Lucid dreams went from 62 to 48 and their share from 37.8% to 23.8% (−14 pp).
 
 ## Design, variables and controls
 
 Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.
 
-Primary = change in the published share of lucid reports. A nonpositive result contradicts a descriptive increase. The abstract uses stability language. Request comparable totals by period. Counts alone and repeated reports cannot establish equivalence.
+Primary = change in the published share of lucid reports. A nonpositive result contradicts a descriptive increase. The abstract uses stability language. The paper gives the totals: 164 dreams in the 30 days before the start and 202 in the first 30 days after it. Counts alone and repeated reports cannot establish equivalence.
 
 ## Sampling plan and blinding
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -38,10 +38,10 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (observational aggregate or self-report) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:pub-dream-synchronisation.lucid-dreams-did-not-rise](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) · `brain/facts/pub-dream-synchronisation.yaml:102` · caveat

@@ -7,7 +7,9 @@
 
 # Hypothesis registry
 
-Each entry is one prediction with a rule for every result. Whether the rules were written before the data is stated for each group below. A prediction that came true does not make any fact documented and does not raise the strength of evidence: it can have another cause.
+Each entry is one prediction, or one check of a published record, with a rule for every result. Whether the rules were written before the data is stated for each group below. A prediction that came true does not make any fact documented and does not raise the strength of evidence: it can have another cause.
+
+Short forms used in the rules: FP, false positives; TN, true negatives; pp, percentage points; κ, Cohen's kappa, agreement beyond chance; Bin(n, p), the binomial distribution. A block is one independent, previously published aggregate comparison.
 
 [Research agenda](../pages/research-agenda.md)
 
@@ -15,15 +17,16 @@ Each entry is one prediction with a rule for every result. Whether the rules wer
 
 No prediction was fixed before the data. The share is not calculated.
 
-## Written after the data were seen
+## Written after the cited summaries were seen
 
-Not counted in the share.
+These rules were not fixed in advance, so a match with the figures already known confirms nothing. Not counted in the share.
 
 ### `detector.1` · Plasma · measurement error
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: False positives ≤5% on the reported negative controls.
+- Already known from the cited record: Reported false positives exceed 95%. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.
 - Came true: With a stated denominator that covers all reference-negative cases, FP / (FP + TN), or a published upper bound on it, is 5% or less.
 - Failed: With such a denominator, FP / (FP + TN), or a published lower bound on it, is above 5%.
 - Undetermined: Any other case: no such table or bound, an unclear or incomplete denominator, only a fraction among flagged results, or values that do not place the rate on one side of 5%.
@@ -32,9 +35,10 @@ Not counted in the share.
 
 ### `priming.1` · Plasma · label sensitivity
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Choice rates differ by ≤5 pp with labels disclosed.
+- Already known from the cited record: The paper reports that one AI model picked channel 19 in 53% of verdicts with labels hidden and in 0% with labels disclosed, on identical photos. The study report calls this the most extreme case.
 - Came true: For the same reported category and model, with matched denominators and identical batches, the masked and disclosed choice rates differ by no more than 5 pp.
 - Failed: Under the same matching conditions the two rates differ by more than 5 pp.
 - Undetermined: The two rates or their denominators are missing, the batches are not shown to be identical, or rounding does not allow the difference to be compared with 5 pp.
@@ -43,9 +47,10 @@ Not counted in the share.
 
 ### `frames.1` · Plants · classification
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Balanced accuracy ≥0.90 holds on independent groups.
+- Already known from the cited record: A classifier separating treated from control broccoli-leaf frames reported balanced accuracy 0.921 across 52 frames, with data leakage. The blind AI-model panel scored 51%, which is chance level. Neither score can be recomputed from the totals. Pseudoreplication prevents inferring a treatment effect.
 - Came true: On a documented disjoint test set with independent groups and reconciled labels, the mean of the class recalls is 0.90 or higher.
 - Failed: On such a test set the mean of the class recalls is below 0.90.
 - Undetermined: No such test set with group-separated counts, reconciled labels and both recalls is public, or rounding does not allow the value to be compared with 0.90.
@@ -53,9 +58,11 @@ Not counted in the share.
 
 ### `daat.1` · DAAT · recognition
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Correct choices exceed 55% in a block.
+- Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: The cited article is a literature-based argument. It reports no ASRP experiment and does not name DAAT. No direct outcome in the cited record.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: more than 55% correct in masked, position-balanced two-option recognition against a matched imitation.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -63,9 +70,11 @@ Not counted in the share.
 
 ### `synchrony.1` · Dreams · synchrony
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Excess same-night overlap ≥5 pp beyond control.
+- Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: Topic counts alone lack joint timing. Diary practice is a competing explanation.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: the excess of same-night door-tag overlap over a one-night shift is higher with shared viewing than with diary alone by at least 5 pp.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -73,9 +82,11 @@ Not counted in the share.
 
 ### `induction.1` · Lucid dreaming · induction
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Excess reporting ≥5 pp over diary alone.
+- Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: 7/18 completed (38.89%). The completers reported 19 lucid dreams in total, 2 of them shortly after the 68-day course ended. There is no valid control: the paper uses the dropouts as its control group.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: over the same 68-day window the share of starters reporting any lucid dream exceeds the diary-only share by at least 5 pp.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -84,9 +95,11 @@ Not counted in the share.
 
 ### `inspira.1` · Inspira-X · comparative change
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Relative RR decrease exceeds control by ≥5 pp.
+- Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: Before-and-after pilot, N = 77. The article describes neither a comparison group nor any recording from the device itself.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: over 4 weeks the percentage decrease in mean respiratory rate, 100 × (1 − after / before), exceeds that of the concurrent control by at least 5 pp.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -95,9 +108,11 @@ Not counted in the share.
 
 ### `gfs.1` · GFS · prediction
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Brier loss improves by ≥0.02.
+- Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: The 2024 forecasting paper cited for GFS (Global Forecasting System) notes selective recall: failed predictions are forgotten. Its regression on 10 rows found no significant link between dreams and share prices.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: for dated pre-outcome forecasts on a held-out period, loss at the training-period event rate minus model loss (mean squared probability error) is at least 0.02.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -105,9 +120,11 @@ Not counted in the share.
 
 ### `gms.1` · GMS · reproducible categories
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Agreement advantage ≥0.10 in κ.
+- Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: Mental Object is a concept from the 2025 whitepaper on GMS (Global Mental System) and GFS (Global Forecasting System). The citation gives no validation score.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, at least 231 are clear wins. A win: on an unseen corpus, unweighted Cohen κ of two masked classifications exceeds the mean κ under frequency-preserving label permutation by at least 0.10.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 182.
 - Undetermined: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -115,9 +132,11 @@ Not counted in the share.
 
 ### `art.1` · Art · recognizability
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Balanced accuracy ≥0.60 on unseen works.
+- Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: The cited record gives an interview about ASRP.art dated 2024-12-18 as the earliest located use of the term Mental Object. It supplies no accuracy table.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, at least 231 are clear wins. A win: mean recall for two preassigned motif classes on unseen works with hidden titles is at least 0.60.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 182.
 - Undetermined: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -125,9 +144,11 @@ Not counted in the share.
 
 ### `neuro.1` · Neurointegration · transfer
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Accuracy gain ≥5 pp over baseline.
+- Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: The registry lists neurointegration as a study family. The cited ASRP survey describes brain-computer interface devices made by other companies. Neither supplies this comparison.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, at least 231 are clear wins. A win: balanced accuracy on the same held-out group exceeds the prespecified baseline for the same task by at least 5 pp, with no leakage or tuning on the test set.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 182.
 - Undetermined: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -136,9 +157,11 @@ Not counted in the share.
 
 ### `ecp.1` · UAP · ECP agreement
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Exact matches exceed decoys by ≥10 pp.
+- Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: One ECP session (Extended Cognitive Perception, a perception-session protocol) gave 7 exact, 2 partial and 1 miss across 10 attributes. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: on a fixed attribute list with masked evaluation, the target exact-match rate exceeds the mean decoy rate by at least 10 pp, partial matches counting as misses.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -146,24 +169,27 @@ Not counted in the share.
 
 ### `qtdsa.1` · QTDSA · instability
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
 - Prediction: Balanced accuracy ≥0.75.
+- Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
+- Already known from the cited record: QTDSA (Quantum-Grade Time Deviation Sensor Array) is specified as a detector of oscillator instability, not a clock. The public repository holds documentation and helper scripts: no hardware, firmware, instrument software or data. No measurement series is available for recalculation.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, at least 231 are clear wins. A win: the mean recall of stable and unstable windows against independent masked reference labels is at least 0.75, with a fixed decision rule and no overlap with training.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 182.
 - Undetermined: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or selection on results.
 - Can be decided when: At least 318 eligible independent blocks are public, each with both denominators.
 
 
-## Checks of a document or table
+## Reconstructions: checks of a document or table
 
-Not counted in the share.
+Each entry recomputes or re-reads a published record. The rules were written after that record had been seen, so these are reconstructions, not predictions. An entry stays open until a role that did not write it records the outcome. Not counted in the share.
 
 ### `field.1` · Hyperbolic field · replication
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: At least 2 domains have independent positive replications.
+- Statement: At least 2 domains have independent positive replications.
+- Already known from the cited record: ASRP calls the observations preliminary. The cited record reports no independent replication and says external replication is not possible because the emitter is proprietary.
 - Came true: At least 2 of the three domains (yeast density, plasma choice, plant classification) have a qualifying external table: independent source and dataset, the same primary contrast against control, and an adjusted interval wholly above the null.
 - Failed: Fewer than 2 domains qualify, even if every domain whose eligibility cannot be settled is counted as qualifying.
 - Undetermined: Fewer than 2 domains clearly qualify, but counting the domains whose eligibility cannot be settled would give at least 2.
@@ -171,9 +197,10 @@ Not counted in the share.
 
 ### `density.1` · Yeast · density
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: The pooled contrast rounds to +83%.
+- Statement: The pooled contrast rounds to +83%.
+- Already known from the cited record: Mean cells per field, 205 for CH17 vs 112 for the control in cycles 2–3, give +83.04%. Cycle 1 has a different ranking and lacks the comparable count. The preregistration file postdates the data. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The pooled contrast 100 × (reported group mean / control mean − 1), computed from the printed values, lies in [82.5%, 83.5%).
 - Failed: That contrast lies below 82.5% or is 83.5% or higher.
 - Undetermined: The means or cycle weights needed for the pooled contrast are missing, or their rounding does not allow the value to be placed inside or outside the interval.
@@ -181,9 +208,10 @@ Not counted in the share.
 
 ### `composition.1` · Yeast · composition of the pooled table
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: The sign of the median contrast survives common weighting.
+- Statement: The sign of the median contrast survives common weighting.
+- Already known from the cited record: The published medians for CH19 (290) and the control CH0 (310) give −6.45%. The sign reverses under common class weights in an exploratory recalculation. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The pooled and the common-weight median contrasts, each 100 × (group median / reference median − 1), are both non-zero and have the same sign.
 - Failed: The two contrasts are both non-zero and have opposite signs.
 - Undetermined: Either contrast is unavailable or equal to zero, or rounding leaves its sign unclear.
@@ -191,9 +219,10 @@ Not counted in the share.
 
 ### `morphology.1` · Yeast · specificity
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: The group singled out for a shape change has the largest area decrease.
+- Statement: The group singled out for a shape change has the largest area decrease.
+- Already known from the cited record: The shape prediction for CH19 was unsupported. Area fell in all exposed groups (CH17 −12.7%, CH19 −7.6%, CH21 −6.1%). ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The area change vs control of the group singled out for a shape change, minus the smaller of the other two changes, is below 0 pp.
 - Failed: That difference is 0 pp or higher.
 - Undetermined: One of the three area changes is missing, or rounding does not allow the difference to be compared with 0 pp.
@@ -201,9 +230,10 @@ Not counted in the share.
 
 ### `plasma.1` · Plasma · model choice
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: Tested statement: an exact tail reproduces the reported p = 0.027. The recalculation below gives 0.024072.
+- Statement: Tested statement: an exact tail reproduces the reported p = 0.027. The recalculation below gives 0.024072.
+- Already known from the cited record: In one run, one AI model picked channel 19 in 11 of 19 photo sets. In the blinded triplet runs, the other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. A batch run gave 15 of 30 (50%). The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The public record confirms the count of 11 out of 19 and the reference of 1/3, and the exact upper tail of Bin(19, 1/3) from 11 through 19 lies in [0.0265, 0.0275).
 - Failed: The public record confirms the count and the reference, and that tail lies below 0.0265 or is 0.0275 or higher. This contradicts the exact-tail reconstruction only.
 - Undetermined: The public record does not allow the count of 11 out of 19 or the reference of 1/3 to be confirmed.
@@ -212,9 +242,10 @@ Not counted in the share.
 
 ### `radish.1` · Radish · agreement
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: Both methods report a positive contrast against the control side.
+- Statement: Both methods report a positive contrast against the control side.
+- Already known from the cited record: The vote total checks out (10/10 on one frame). Pixel metrics did not confirm the choice. Paired totals are missing. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: Both final summaries, panel and pixel, report a positive contrast against the control side.
 - Failed: At least one of the two final summaries, panel or pixel, is public and does not report a positive contrast against the control side.
 - Undetermined: No public summary contradicts the prediction, but one of the two is not public or the direction of its contrast cannot be established.
@@ -222,9 +253,10 @@ Not counted in the share.
 
 ### `plants.1` · Plants · planned comparison
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: All 13 table cells contain results.
+- Statement: All 13 table cells contain results.
+- Already known from the cited record: The planned randomized plant trial was not run. By the cited article, all 13 of its cells are empty.
 - Came true: In the published final table each of the 13 planned cells contains a numeric outcome with a denominator.
 - Failed: A final table is published and at least one of the 13 planned cells lacks a numeric outcome with a denominator.
 - Undetermined: No final table is public, or its cells cannot be matched to the 13 planned ones.
@@ -232,9 +264,10 @@ Not counted in the share.
 
 ### `fish.1` · Fish eggs · evidence availability
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: At least 1 comparative final table is cited.
+- Statement: At least 1 comparative final table is cited.
+- Already known from the cited record: The Research Hub says only that a preregistration on the Open Science Framework (OSF) was planned for 2026-04-22. It does not record whether it was made. No outcome is reported.
 - Came true: At least 1 cited published table has a designated endpoint and both group totals, including the control.
 - Failed: The check of the fixed record finds no table that qualifies or whose eligibility is open.
 - Undetermined: No table clearly qualifies, but the eligibility of at least one cited table cannot be settled.
@@ -242,9 +275,10 @@ Not counted in the share.
 
 ### `motifs.1` · Dream reports · motifs
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: Relative count ratio ≥2 for doors vs cars.
+- Statement: Relative count ratio ≥2 for doors vs cars.
+- Already known from the cited record: Doors appeared in 5 dreams before the shared viewing of a series and in 10 after it, cars in 8 and 4. This gives a ratio of 4. There was no group that only kept a diary. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: With matching reporting windows and fixed coding, (doors after / doors before) / (cars after / cars before) is 2 or higher.
 - Failed: Under the same conditions this ratio is below 2.
 - Undetermined: A count is missing, the ratio is undefined because of a zero, or matching windows and fixed coding are not documented.
@@ -252,9 +286,10 @@ Not counted in the share.
 
 ### `lucidity.1` · Shared viewing · lucidity
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: Reported share increases by >0 pp.
+- Statement: Reported share increases by >0 pp.
+- Already known from the cited record: Lucid dreams went from 62 to 48 and their share from 37.8% to 23.8% (−14 pp). ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The two periods are reported in comparable terms, and the published share of lucid reports after, minus the share before, is above 0 pp.
 - Failed: The two periods are reported in comparable terms, and that difference is 0 pp or lower.
 - Undetermined: Either share is missing, the two periods are not reported in comparable terms, or rounding leaves the sign of the difference unclear.
@@ -263,9 +298,10 @@ Not counted in the share.
 
 ### `percentages.1` · Inspira-X · arithmetic
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: All 12 percentages reconcile.
+- Statement: All 12 percentages reconcile.
+- Already known from the cited record: By the cited record, 5/12 percentages in the article do not follow from their own before and after values. For the respiratory rate (RR) the article prints 32.00%, recalculation gives 27.6%. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: All 12 published percentages agree with 100 × (after / before − 1) from their own rows, allowing half a last printed unit on each input and output. The published direction gives the sign; for a reduction printed without a sign the absolute values are compared.
 - Failed: For at least one row the allowed interval of the published percentage and that of the recomputed one do not overlap. The published direction gives the sign; for a reduction printed without a sign the absolute values are compared.
 - Undetermined: No row has disjoint intervals, but at least one row cannot be evaluated because a value is missing or the baseline is zero.
@@ -274,9 +310,10 @@ Not counted in the share.
 
 ### `artifact.1` · UAP · visual separation
 
-**open · open in 0 releases**
+**no outcome recorded yet · open in 0 releases**
 
-- Prediction: The score exceeds every reference score.
+- Statement: The score exceeds every reference score.
+- Already known from the cited record: The image of the object scored 0.8912, inside the 0.4441–0.9870 range of five sea-urchin fossils and above the negative controls. An image cannot establish composition or origin. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The published score minus the highest of the 5 reference scores is above 0.
 - Failed: That gap is 0 or lower.
 - Undetermined: The score or one of the 5 reference scores is missing, the scores are not matched, or rounding leaves the sign of the gap unclear.

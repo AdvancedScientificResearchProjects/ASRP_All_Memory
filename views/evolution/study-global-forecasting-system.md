@@ -24,4 +24,4 @@ Project card · [`global-forecasting-system`](../../pages/projects/global-foreca
 
 Related claim history · [`gfs.paper-2024-self-critique`](gfs.paper-2024-self-critique.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

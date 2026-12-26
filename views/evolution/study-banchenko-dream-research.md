@@ -15,9 +15,9 @@ Project card · [`banchenko-dream-research`](../../pages/projects/banchenko-drea
 
 | Date | Documentary event | Source |
 |---|---|---|
-| 2023-03-24 | Lucid dream induction paper published | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
+| 2023-03-24 | Lucid dream induction paper published (publisher's date; Crossref lists the issue under 2022) | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
 | 2024-01-29 | Dream synchronisation paper published | [`pages/projects/banchenko-dream-research.md:69`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L69) |
 
 Related claim history · [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](pub-dream-synchronisation.lucid-dreams-did-not-rise.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

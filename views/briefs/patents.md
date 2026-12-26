@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep the caveats when quoting them.
 
-Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).
+Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`). Not every application has its own line here; the full list, with a card for each application, is in the [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## Headlines (from the backing facts, with date and status)
 

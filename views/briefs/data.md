@@ -12,10 +12,12 @@
 - `memory.json` — JSON export of neurons, facts and links: [docs/data/memory.json](../../docs/data/memory.json) (latest version: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json))
 - `memory.jsonld` — JSON-LD graph: [docs/data/memory.jsonld](../../docs/data/memory.jsonld) (latest version: [raw](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld))
 - `llms.txt` — map for AI agents: [llms.txt](../../llms.txt)
+- `feed.json` — JSON Feed of releases and corrections: [docs/data/feed.json](../../docs/data/feed.json)
+- `grounds.json` — graph of what statements rest on: [docs/data/grounds.json](../../docs/data/grounds.json)
 
 ## Schema
 
-[rules/schema.md](../../rules/schema.md) — neurons, facts (status documented, stored as `proven` / stated / open / refuted; external ok / caveat / no), links, visibility.
+[rules/schema.md](../../rules/schema.md) — neurons, facts (status documented, stored as `proven` / stated / open / refuted; external `ok` = may be said outside as written, `caveat` = only with its caveat, `no` = do not quote outside), links, visibility.
 
 ## Licence
 

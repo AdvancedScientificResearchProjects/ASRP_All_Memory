@@ -19,4 +19,4 @@ Project card · [`hyperbolic-blood-plasma`](../../pages/projects/hyperbolic-bloo
 
 Related claim history · [`hyperbolic-blood-plasma.c19-data-unlocated`](hyperbolic-blood-plasma.c19-data-unlocated.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

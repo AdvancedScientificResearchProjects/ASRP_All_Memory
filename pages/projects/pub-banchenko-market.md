@@ -44,12 +44,12 @@ A 2023 essay in an economics journal proposing that lucid-dream research could b
 |---|---|---|---|
 | 7 of 18 | Participants who reported a lucid dream in the 2023 pilot, five of them between two and six times | 18 | Restated from the induction paper; matches its Table 2 [f:pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated) |
 | 13 | Devices in the comparison table | 13 devices | Prices are "last reported" and undated [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table) |
-| 38 working days | Average time to prepare a grant proposal (Herbert et al. 2013) | 285 respondents | The article attaches "285 biomedical researchers" to the wrong quantity; the 550 working years refer to 3,727 proposals [f:pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic) |
+| 38 working days | Average time to prepare a grant proposal (Herbert et al. 2013) | 285 respondents | The article writes "among 285 biomedical researchers", which is the survey's respondent count, and omits that the 550 working years refer to 3,727 proposals [f:pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic) |
 | 27 pages, 48 references, 6 authors | Size of the document | not applicable | Not a result [f:pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located) |
 | No funding number | No sale, token or money raised is reported | not applicable | [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
 
 ## Known problems recorded in memory
-- The grant-time statistic is misattributed: 285 is the survey's respondent count and 550 working years refer to 3,727 proposals [f:pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic).
+- The grant-time statistic is quoted incompletely: 285 is the survey's respondent count, and the article omits that the 550 working years refer to 3,727 proposals [f:pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic).
 - The device table's prices are undated [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table).
 - The publication fee was not found on the journal page fetched [f:pub-banchenko-market.venue-status-2026-11-20](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20).
 

@@ -7,299 +7,301 @@
 
 # Registry of contradictions and open questions
 
-Places where memory or its sources disagree, and questions without evidence yet. Only public sides are shown; a side that rests on non-public material is marked withheld. An open entry is not a verdict on which side is right. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).
+Places where memory or its sources disagreed when they were checked, places where one source is repeated as if it were several, and questions without evidence yet. Quotes and line numbers in the entries (`brain/…:N`) are from the memory as it was on 2026-12-21; the linked fact cards show the current wording, which may differ. Only public sides are shown; a side that rests on non-public material is marked withheld. An open entry is not a verdict on which side is right.
 
-Entries: 285 · open: 273 · resolved: 12
+Type codes: F-F, two facts or sources differ; P-F, a page and a fact; M-H, the memory and another ASRP repository; ST-W and `say`↔`claim`, a status or a short phrase and the full claim; F-VER, two versions or dates; SRC, a statement and its source; ECHO, one origin repeated; EN-RU, the two languages; Инструкция, an instruction inside a ready phrase. A note after M-H: новее, the other repository has a newer version; вне памяти, both sides lie outside the memory. Importance: H high, M medium, L low. `resolved:A` or `resolved:B`: that side holds; `resolved:A+B`: each side holds in its own scope or settles its own part. `round-2 register, row N` is a row of an internal table that cannot be opened. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).
 
-| id | type | importance | status | finding |
-|---|---|---|---|---|
-| [`P1`](#p1) | F-F, M-H | H | resolved:B |  |
-| [`P2`](#p2) | M-H, ST-W | H | open |  |
-| [`P3`](#p3) | P-F | H | resolved:A+B |  |
-| [`P4`](#p4) | P-F, M-H | M | open |  |
-| [`P5`](#p5) | P-F, M-H | M | resolved:B |  |
-| [`P6`](#p6) | F-F | M | open |  |
-| [`P7`](#p7) | ST-W | M | open |  |
-| [`P8`](#p8) | ST-W | M | open |  |
-| [`P9`](#p9) | M-H | M | open |  |
-| [`P10`](#p10) | F-VER | L | open |  |
-| [`P11`](#p11) | F-VER | L | open |  |
-| [`P12`](#p12) | SRC | L | resolved:A |  |
-| [`P13`](#p13) | F-F | L | open |  |
-| [`P14`](#p14) | P-F | M | open |  |
-| [`P15`](#p15) | ECHO | M | open |  |
-| [`P16`](#p16) | M-H (вне памяти) (RU) | M | open |  |
-| [`S1`](#s1) | F-VER | M | resolved:A+B |  |
-| [`S2`](#s2) | F-VER | H | resolved:A+B |  |
-| [`S3`](#s3) | F-VER | M | open |  |
-| [`S4`](#s4) | F-F | M | open |  |
-| [`S5`](#s5) | ST-W | M | open |  |
-| [`S6`](#s6) | P-F, M-H | M | open |  |
-| [`S7`](#s7) | F-F | L | open |  |
-| [`S9`](#s9) | P-F | M | open |  |
-| [`S11`](#s11) | SRC | L–M | open |  |
-| [`S12`](#s12) | F-F | M | open |  |
-| [`S13`](#s13) | M-H (новее) (RU) | H | resolved:B |  |
-| [`S14`](#s14) | M-H (новее) (RU) | L | resolved:A+B |  |
-| [`S15`](#s15) | ST-W | M | open |  |
-| [`S16`](#s16) | ECHO | M | open |  |
-| [`W1`](#w1) | F-F, ST-W | H | open |  |
-| [`W2`](#w2) | F-F, ST-W | H | open |  |
-| [`W3`](#w3) | ST-W (`say`↔`claim`) | H | open |  |
-| [`W4`](#w4) | EN-RU | H | open |  |
-| [`W5`](#w5) | EN-RU | M | open |  |
-| [`W6`](#w6) | EN-RU | M | open |  |
-| [`W7`](#w7) | EN-RU | M | open |  |
-| [`W8`](#w8) | ST-W | M | open |  |
-| [`W9`](#w9) | ST-W | M | resolved:A |  |
-| [`W10`](#w10) | `say`↔`claim` | M | resolved:A+B |  |
-| [`W11`](#w11) | `say`↔`claim` | M | resolved:B |  |
-| [`W12`](#w12) | `say`↔`claim` | M | open |  |
-| [`W13`](#w13) | `say`↔`claim` | M | open |  |
-| [`W14`](#w14) | `say`↔`claim` | M | open |  |
-| [`W15`](#w15) | ST-W | M | open |  |
-| [`W16`](#w16) | Инструкция (RU) | M | open |  |
-| [`B1`](#b1) | P-F, F-F | H | open |  |
-| [`B3`](#b3) | P-F, ST-W | M | open |  |
-| [`B4`](#b4) | F-F, ST-W | M | open |  |
-| [`B5`](#b5) | F-VER | M | open |  |
-| [`B6`](#b6) | F-VER, F-F | H | open |  |
-| [`B7`](#b7) | F-F | H | open |  |
-| [`B8`](#b8) | F-F, ST-W | M | open |  |
-| [`B9`](#b9) | ST-W | M | open |  |
-| [`B10`](#b10) | SRC | M | open |  |
-| [`B11`](#b11) | SRC | M | open |  |
-| [`B12`](#b12) | F-F | L | open |  |
-| [`B13`](#b13) | F-F | L | open |  |
-| [`B14`](#b14) | ECHO | M | open |  |
-| [`R1`](#r1) | F-F | H | open |  |
-| [`R2`](#r2) | F-F | L | open |  |
-| [`R3`](#r3) | ST-W | M | open |  |
-| [`R4`](#r4) | F-F, ST-W | H | open |  |
-| [`R5`](#r5) | F-F | M | open |  |
-| [`R6`](#r6) | ST-W | H | open |  |
-| [`R8`](#r8) | P-F | M | open |  |
-| [`R9`](#r9) | F-VER | L | open |  |
-| [`R10`](#r10) | ST-W, ECHO | M | open |  |
-| [`R11`](#r11) | ST-W | M | open |  |
-| [`R12`](#r12) | F-F | M | open |  |
-| [`U1`](#u1) | P-F | H | resolved:B |  |
-| [`U2`](#u2) | P-F | M | open |  |
-| [`U3`](#u3) | SRC, P-F | H | open |  |
-| [`U4`](#u4) | P-F | M | open |  |
-| [`U5`](#u5) | P-F | H | open |  |
-| [`U7`](#u7) | F-F | M | open |  |
-| [`U8`](#u8) | F-VER | M | open |  |
-| [`U9`](#u9) | SRC | H | open |  |
-| [`U10`](#u10) | SRC, M-H | M | open |  |
-| [`U12`](#u12) | P-F, M-H | M | open |  |
-| [`U13`](#u13) | F-F | L | open |  |
-| [`U14`](#u14) | EN-RU | M | open |  |
-| [`U15`](#u15) | F-F, ST-W | M | open |  |
-| [`U16`](#u16) | ECHO, ST-W | M | open |  |
-| [`U17`](#u17) | M-H, ECHO | M | open |  |
-| [`U18`](#u18) | M-H | M | open |  |
-| [`U19`](#u19) | ST-W | M | open |  |
-| [`U20`](#u20) | ECHO | M | open |  |
-| [`U21`](#u21) | F-F | L | open |  |
-| [`U22`](#u22) | P-F | L | open |  |
-| [`R3-F0013`](#r3-f0013) | SRC | M | open | open_question |
-| [`R3-F0014`](#r3-f0014) | SRC | M | open | open_question |
-| [`R3-F0026`](#r3-f0026) | SRC | M | open | open_question |
-| [`R3-F0029`](#r3-f0029) | SRC | M | open | documented_disagreement |
-| [`R3-F0031`](#r3-f0031) | SRC | M | open | documented_disagreement |
-| [`R3-F0034`](#r3-f0034) | SRC | M | open | open_question |
-| [`R3-F0037`](#r3-f0037) | SRC | M | open | open_question |
-| [`R3-F0051`](#r3-f0051) | SRC | M | open | open_question |
-| [`R3-F0066`](#r3-f0066) | ST-W | M | open | open_question |
-| [`R3-F0068`](#r3-f0068) | SRC | M | open | open_question |
-| [`R3-F0072`](#r3-f0072) | ST-W | M | open | open_question |
-| [`R3-F0075`](#r3-f0075) | ST-W | M | open | documented_disagreement |
-| [`R3-F0076`](#r3-f0076) | F-F | M | open | open_question |
-| [`R3-F0078`](#r3-f0078) | SRC | M | open | documented_disagreement |
-| [`R3-F0079`](#r3-f0079) | SRC | M | open | open_question |
-| [`R3-F0080`](#r3-f0080) | SRC | M | open | open_question |
-| [`R3-F0081`](#r3-f0081) | SRC | M | open | documented_disagreement |
-| [`R3-F0100`](#r3-f0100) | ST-W | M | open | open_question |
-| [`R3-F0101`](#r3-f0101) | ST-W | M | open | open_question |
-| [`R3-F0149`](#r3-f0149) | SRC | M | open | open_question |
-| [`R3-F0153`](#r3-f0153) | SRC | M | open | documented_disagreement |
-| [`R3-F0154`](#r3-f0154) | ST-W | M | open | documented_disagreement |
-| [`R3-F0157`](#r3-f0157) | F-F | M | open | open_question |
-| [`R3-F0160`](#r3-f0160) | F-F | M | open | open_question |
-| [`R3-F0163`](#r3-f0163) | F-F | M | open | open_question |
-| [`R3-F0168`](#r3-f0168) | SRC | M | open | open_question |
-| [`R3-F0169`](#r3-f0169) | ST-W | M | open | documented_disagreement |
-| [`R3-F0173`](#r3-f0173) | SRC | M | open | open_question |
-| [`R3-F0178`](#r3-f0178) | SRC | M | open | open_question |
-| [`R3-F0186`](#r3-f0186) | SRC | M | open | open_question |
-| [`R3-F0187`](#r3-f0187) | SRC | M | open | documented_disagreement |
-| [`R3-F0190`](#r3-f0190) | ST-W | M | open | documented_disagreement |
-| [`R3-F0193`](#r3-f0193) | EN-RU | M | open | documented_disagreement |
-| [`R3-F0195`](#r3-f0195) | SRC | M | open | open_question |
-| [`R3-F0197`](#r3-f0197) | ST-W | M | open | documented_disagreement |
-| [`R3-F0200`](#r3-f0200) | ST-W | M | open | open_question |
-| [`R3-F0222`](#r3-f0222) | F-F | M | open | documented_disagreement |
-| [`R3-F0242`](#r3-f0242) | EN-RU | M | open | documented_disagreement |
-| [`R3-F0245`](#r3-f0245) | ST-W | M | open | documented_disagreement |
-| [`R3-F0247`](#r3-f0247) | SRC | M | open | open_question |
-| [`R3-F0253`](#r3-f0253) | SRC | M | open | open_question |
-| [`R3-F0255`](#r3-f0255) | ST-W | M | open | documented_disagreement |
-| [`R3-F0260`](#r3-f0260) | ST-W | M | open | documented_disagreement |
-| [`R3-F0261`](#r3-f0261) | SRC | M | open | documented_disagreement |
-| [`R3-F0263`](#r3-f0263) | EN-RU | M | open | documented_disagreement |
-| [`R3-F0266`](#r3-f0266) | ST-W | M | open | documented_disagreement |
-| [`R3-F0267`](#r3-f0267) | ST-W | M | open | documented_disagreement |
-| [`R3-F0270`](#r3-f0270) | F-VER | M | open | documented_disagreement |
-| [`R3-F0273`](#r3-f0273) | ST-W | M | open | open_question |
-| [`R3-F0275`](#r3-f0275) | SRC | M | open | open_question |
-| [`R3-F0287`](#r3-f0287) | SRC | M | open | open_question |
-| [`R3-F0292`](#r3-f0292) | SRC | M | open | documented_disagreement |
-| [`R3-F0293`](#r3-f0293) | SRC | M | open | open_question |
-| [`R3-F0307`](#r3-f0307) | F-F | M | open | documented_disagreement |
-| [`R3-F0317`](#r3-f0317) | ST-W | M | open | open_question |
-| [`R3-F0318`](#r3-f0318) | ST-W | M | open | documented_disagreement |
-| [`R3-F0319`](#r3-f0319) | ST-W | M | open | documented_disagreement |
-| [`R3-F0324`](#r3-f0324) | ST-W | M | open | documented_disagreement |
-| [`R3-F0347`](#r3-f0347) | F-F | M | open | open_question |
-| [`R3-F0350`](#r3-f0350) | SRC | M | open | documented_disagreement |
-| [`R3-F0352`](#r3-f0352) | F-F | M | open | open_question |
-| [`R3-F0355`](#r3-f0355) | F-F | M | open | open_question |
-| [`R3-F0358`](#r3-f0358) | F-F | M | open | open_question |
-| [`R3-F0370`](#r3-f0370) | F-F | M | open | open_question |
-| [`R3-F0376`](#r3-f0376) | SRC | M | open | open_question |
-| [`R3-F0380`](#r3-f0380) | ST-W | M | open | open_question |
-| [`R3-F0381`](#r3-f0381) | ST-W | M | open | documented_disagreement |
-| [`R3-F0387`](#r3-f0387) | SRC | M | open | documented_disagreement |
-| [`R3-F0399`](#r3-f0399) | EN-RU | M | open | open_question |
-| [`R3-F0402`](#r3-f0402) | F-F | M | open | open_question |
-| [`R3-F0407`](#r3-f0407) | F-F | M | open | open_question |
-| [`R3-F0408`](#r3-f0408) | SRC | M | open | open_question |
-| [`R3-F0418`](#r3-f0418) | ST-W | M | open | documented_disagreement |
-| [`R3-F0419`](#r3-f0419) | ST-W | M | open | documented_disagreement |
-| [`R3-F0420`](#r3-f0420) | SRC | M | open | documented_disagreement |
-| [`R3-F0431`](#r3-f0431) | ST-W | M | open | documented_disagreement |
-| [`R3-F0441`](#r3-f0441) | F-F | M | open | open_question |
-| [`R3-F0442`](#r3-f0442) | ST-W | M | open | documented_disagreement |
-| [`R3-F0443`](#r3-f0443) | SRC | M | open | documented_disagreement |
-| [`R3-F0447`](#r3-f0447) | SRC | M | open | documented_disagreement |
-| [`R3-F0451`](#r3-f0451) | F-F | M | open | open_question |
-| [`R3-F0461`](#r3-f0461) | SRC | M | open | open_question |
-| [`R3-F0475`](#r3-f0475) | SRC | M | open | open_question |
-| [`R3-F0481`](#r3-f0481) | SRC | M | open | documented_disagreement |
-| [`R3-F0483`](#r3-f0483) | SRC | M | open | documented_disagreement |
-| [`R3-F0484`](#r3-f0484) | SRC | M | open | documented_disagreement |
-| [`R3-F0486`](#r3-f0486) | SRC | M | open | open_question |
-| [`R3-F0504`](#r3-f0504) | SRC | M | open | open_question |
-| [`R3-F0515`](#r3-f0515) | SRC | M | open | documented_disagreement |
-| [`R3-F0517`](#r3-f0517) | SRC | M | open | open_question |
-| [`R3-F0522`](#r3-f0522) | SRC | M | open | open_question |
-| [`R3-F0530`](#r3-f0530) | SRC | M | open | open_question |
-| [`R3-F0531`](#r3-f0531) | SRC | M | open | open_question |
-| [`R3-F0532`](#r3-f0532) | ST-W | M | open | documented_disagreement |
-| [`R3-F0534`](#r3-f0534) | SRC | M | open | open_question |
-| [`R3-F0556`](#r3-f0556) | ST-W | M | open | documented_disagreement |
-| [`R3-F0560`](#r3-f0560) | F-F | M | open | documented_disagreement |
-| [`R3-F0561`](#r3-f0561) | F-F | M | open | documented_disagreement |
-| [`R3-F0575`](#r3-f0575) | SRC | M | open | open_question |
-| [`R3-F0576`](#r3-f0576) | SRC | M | open | documented_disagreement |
-| [`R3-F0592`](#r3-f0592) | SRC | M | open | documented_disagreement |
-| [`R3-F0597`](#r3-f0597) | ST-W | M | open | documented_disagreement |
-| [`R3-F0606`](#r3-f0606) | SRC | M | open | documented_disagreement |
-| [`R3-F0607`](#r3-f0607) | SRC | M | open | documented_disagreement |
-| [`R3-F0635`](#r3-f0635) | ST-W | M | open | documented_disagreement |
-| [`R3-F0645`](#r3-f0645) | SRC | M | open | open_question |
-| [`R3-F0646`](#r3-f0646) | EN-RU | M | open | documented_disagreement |
-| [`R3-F0649`](#r3-f0649) | SRC | M | open | open_question |
-| [`R3-F0650`](#r3-f0650) | ST-W | M | open | documented_disagreement |
-| [`R3-F0660`](#r3-f0660) | F-F | M | open | open_question |
-| [`R3-F0673`](#r3-f0673) | SRC | M | open | documented_disagreement |
-| [`R3-F0674`](#r3-f0674) | ST-W | M | open | open_question |
-| [`R3-F0677`](#r3-f0677) | SRC | M | open | documented_disagreement |
-| [`R3-F0682`](#r3-f0682) | ST-W | M | open | open_question |
-| [`R3-F0690`](#r3-f0690) | ST-W | M | open | documented_disagreement |
-| [`R3-F0714`](#r3-f0714) | SRC | M | open | open_question |
-| [`R3-F0735`](#r3-f0735) | ST-W | M | open | documented_disagreement |
-| [`R3-F0744`](#r3-f0744) | ST-W | M | open | documented_disagreement |
-| [`R3-F0752`](#r3-f0752) | ST-W | M | open | open_question |
-| [`R3-F0754`](#r3-f0754) | ST-W | M | open | documented_disagreement |
-| [`R3-F0755`](#r3-f0755) | ST-W | M | open | documented_disagreement |
-| [`R3-F0757`](#r3-f0757) | ST-W | M | open | open_question |
-| [`R3-F0765`](#r3-f0765) | ST-W | M | open | documented_disagreement |
-| [`R3-F0769`](#r3-f0769) | SRC | M | open | open_question |
-| [`R3-F0770`](#r3-f0770) | ST-W | M | open | documented_disagreement |
-| [`R3-F0772`](#r3-f0772) | F-F | M | open | open_question |
-| [`R3-F0775`](#r3-f0775) | ST-W | M | open | open_question |
-| [`R3-F0782`](#r3-f0782) | SRC | M | open | open_question |
-| [`R3-F0783`](#r3-f0783) | F-F | M | open | open_question |
-| [`R3-F0784`](#r3-f0784) | ST-W | M | open | documented_disagreement |
-| [`R3-F0785`](#r3-f0785) | F-F | M | open | open_question |
-| [`R3-F0786`](#r3-f0786) | ST-W | M | open | documented_disagreement |
-| [`R3-F0787`](#r3-f0787) | F-F | M | open | open_question |
-| [`R3-F0792`](#r3-f0792) | SRC | M | open | open_question |
-| [`R3-F0797`](#r3-f0797) | SRC | M | open | open_question |
-| [`R3-F0800`](#r3-f0800) | SRC | M | open | open_question |
-| [`R3-F0809`](#r3-f0809) | SRC | M | open | open_question |
-| [`R3-F0810`](#r3-f0810) | F-F | M | open | open_question |
-| [`R3-F0811`](#r3-f0811) | F-F | M | open | open_question |
-| [`R3-F0818`](#r3-f0818) | F-F | M | open | open_question |
-| [`R3-F0821`](#r3-f0821) | SRC | M | open | open_question |
-| [`R3-F0823`](#r3-f0823) | F-F | M | open | open_question |
-| [`R3-F0825`](#r3-f0825) | F-F | M | open | open_question |
-| [`R3-F0829`](#r3-f0829) | SRC | M | open | open_question |
-| [`R3-F0843`](#r3-f0843) | ST-W | M | open | documented_disagreement |
-| [`R3-F0848`](#r3-f0848) | SRC | M | open | documented_disagreement |
-| [`R3-F0851`](#r3-f0851) | ST-W | M | open | documented_disagreement |
-| [`R3-F0859`](#r3-f0859) | F-F | M | open | open_question |
-| [`R3-F0876`](#r3-f0876) | SRC | M | open | open_question |
-| [`R3-F0879`](#r3-f0879) | F-F | M | open | open_question |
-| [`R3-F0882`](#r3-f0882) | SRC | M | open | documented_disagreement |
-| [`R3-F0885`](#r3-f0885) | SRC | M | open | open_question |
-| [`R3-F0899`](#r3-f0899) | F-F | M | open | open_question |
-| [`R3-F0904`](#r3-f0904) | SRC | M | open | documented_disagreement |
-| [`R3-F0906`](#r3-f0906) | ST-W | M | open | documented_disagreement |
-| [`R3-F0909`](#r3-f0909) | ST-W | M | open | open_question |
-| [`R3-F0912`](#r3-f0912) | ST-W | M | open | documented_disagreement |
-| [`R3-F0914`](#r3-f0914) | ST-W | M | open | open_question |
-| [`R3-F0938`](#r3-f0938) | ST-W | M | open | open_question |
-| [`R3-F0939`](#r3-f0939) | SRC | M | open | open_question |
-| [`R3-F0953`](#r3-f0953) | ST-W | M | open | documented_disagreement |
-| [`R3-F0973`](#r3-f0973) | ST-W | M | open | open_question |
-| [`R3-F0975`](#r3-f0975) | ST-W | M | open | open_question |
-| [`R3-F0979`](#r3-f0979) | SRC | M | open | open_question |
-| [`R3-F1003`](#r3-f1003) | ST-W | M | open | documented_disagreement |
-| [`R3-F1011`](#r3-f1011) | SRC | M | open | open_question |
-| [`R3-F1012`](#r3-f1012) | ST-W | M | open | documented_disagreement |
-| [`R3-F1015`](#r3-f1015) | SRC | M | open | open_question |
-| [`R3-F1018`](#r3-f1018) | ST-W | M | open | documented_disagreement |
-| [`R3-F1020`](#r3-f1020) | ST-W | M | open | open_question |
-| [`R3-F1024`](#r3-f1024) | SRC | M | open | open_question |
-| [`R3-F1027`](#r3-f1027) | EN-RU | M | open | documented_disagreement |
-| [`R3-F1028`](#r3-f1028) | SRC | M | open | open_question |
-| [`R3-F1039`](#r3-f1039) | SRC | M | open | open_question |
-| [`R3-F1053`](#r3-f1053) | SRC | M | open | open_question |
-| [`R3-F1058`](#r3-f1058) | SRC | M | open | open_question |
-| [`R3-F1065`](#r3-f1065) | ST-W | M | open | documented_disagreement |
-| [`R3-F1072`](#r3-f1072) | F-F | M | open | open_question |
-| [`R3-F1073`](#r3-f1073) | F-F | M | open | documented_disagreement |
-| [`R3-F1074`](#r3-f1074) | ST-W | M | open | documented_disagreement |
-| [`R3-F1076`](#r3-f1076) | F-F | M | open | documented_disagreement |
-| [`R3-F1077`](#r3-f1077) | ST-W | M | open | documented_disagreement |
-| [`R3-F1078`](#r3-f1078) | F-F | M | open | open_question |
-| [`R3-F1079`](#r3-f1079) | F-F | M | open | open_question |
-| [`R3-F1082`](#r3-f1082) | ST-W | M | open | open_question |
-| [`R3-F1083`](#r3-f1083) | F-F | M | open | open_question |
-| [`R3-F1097`](#r3-f1097) | SRC | M | open | documented_disagreement |
-| [`R3-F1105`](#r3-f1105) | SRC | M | open | open_question |
-| [`R3-F1106`](#r3-f1106) | SRC | M | open | documented_disagreement |
-| [`R3-F1108`](#r3-f1108) | SRC | M | open | documented_disagreement |
-| [`R3-F1118`](#r3-f1118) | SRC | M | open | documented_disagreement |
-| [`R3-F1130`](#r3-f1130) | F-F | M | open | open_question |
-| [`R3-F1136`](#r3-f1136) | SRC | M | open | documented_disagreement |
-| [`R3-F2001`](#r3-f2001) | F-F | L | open | documented_disagreement |
-| [`R3-F2002`](#r3-f2002) | F-F | M | open | documented_disagreement |
+Entries: 285 · open: 198 · resolved: 87
 
-## Resolved (12)
+| id | subject | type | importance | status | finding |
+|---|---|---|---|---|---|
+| [`P1`](#p1) | [`gfs.idea-first-text-2024-10-06`](../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06) | F-F, M-H | H | resolved:B |  |
+| [`P2`](#p2) | [Patents_Hub:kz-2025-1096-1.md#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-1096-1.md#L28) | M-H, ST-W | H | open |  |
+| [`P3`](#p3) | [`kazpatent.hub-7-applications-6-families`](../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families) | P-F | H | resolved:A+B |  |
+| [`P4`](#p4) | [All_Memory:README.md#L36](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/publications/README.md#L36) | P-F, M-H | M | open |  |
+| [`P5`](#p5) | [`kazpatent.hub-7-applications-6-families`](../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families) | P-F, M-H | M | resolved:B |  |
+| [`P6`](#p6) | [`us-copyrights.four-registrations`](../docs/facts/us-copyrights.md#us-copyrights.four-registrations) | F-F | M | open |  |
+| [`P7`](#p7) | [`banchenko-tarot-copyright.registration`](../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration) | ST-W | M | open |  |
+| [`P8`](#p8) | [`kazpatent.hub-7-applications-6-families`](../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families) | ST-W | M | open |  |
+| [`P9`](#p9) | [`kazpatent.no-grant-documented`](../docs/facts/kazpatent.md#kazpatent.no-grant-documented) | M-H | M | open |  |
+| [`P10`](#p10) | [`kazpatent.hub-7-applications-6-families`](../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families) | F-VER | L | open |  |
+| [`P11`](#p11) | [`inspira-x.kz-2025-0914-1-filing-open`](../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open) | F-VER | L | open |  |
+| [`P12`](#p12) | [`copyright-txu002116250.public-record`](../docs/facts/copyright-txu002116250.md#copyright-txu002116250.public-record) | SRC | L | resolved:A |  |
+| [`P13`](#p13) | [`copyright-txu002116250.public-record`](../docs/facts/copyright-txu002116250.md#copyright-txu002116250.public-record) | F-F | L | open |  |
+| [`P14`](#p14) | [All_Memory:entities.yaml#L892](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/entities.yaml#L892) | P-F | M | open |  |
+| [`P15`](#p15) | [`kazpatent.filed-by-individuals-no-assignment`](../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment) | ECHO | M | open |  |
+| [`P16`](#p16) | [Ecosystem_Marketing:RESEARCH_AND_IP.md#L41](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/RESEARCH_AND_IP.md#L41) | M-H (вне памяти) (RU) | M | open |  |
+| [`S1`](#s1) | [`arcanum12th-education.catalogue-14-courses`](../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses) | F-VER | M | resolved:A+B |  |
+| [`S2`](#s2) | [`arcanum12th-education.catalogue-lessons-62-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14) | F-VER | H | resolved:A+B |  |
+| [`S3`](#s3) | [`ai-agents.public-catalog-entry-2026-12-21`](../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21) | F-VER | M | open |  |
+| [`S4`](#s4) | [`arcanum12th-education.lessons-zero-8-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14) | F-F | M | open |  |
+| [`S5`](#s5) | [`arcanum12th-education.catalogue-lessons-62-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14) | ST-W | M | resolved:A |  |
+| [`S6`](#s6) | [`arcanum12th-education.hub-article-counts-disagree`](../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree) | P-F, M-H | M | resolved:B |  |
+| [`S7`](#s7) | [`arcanum12th-education.hub-article-counts-disagree`](../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree) | F-F | L | open |  |
+| [`S9`](#s9) | — | P-F | M | open |  |
+| [`S11`](#s11) | [Arcanum12th_Documents:content.en.md#L161-L165](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161-L165) | SRC | L–M | open |  |
+| [`S12`](#s12) | [`artifacts.course-shape`](../docs/facts/artifacts.md#artifacts.course-shape) | F-F | M | open |  |
+| [`S13`](#s13) | [`uap-reverse-engineering.course-in-development-2026-12-21`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21) | M-H (новее) (RU) | H | resolved:B |  |
+| [`S14`](#s14) | [`arcanum12th-education.courses-catalog-repo-public`](../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public) | M-H (новее) (RU) | L | resolved:A+B |  |
+| [`S15`](#s15) | [`arcanum12th-education.catalogue-14-courses`](../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses) | ST-W | M | open |  |
+| [`S16`](#s16) | — | ECHO | M | open |  |
+| [`W1`](#w1) | [`hyperbolic-daat-crystal.osf-m9h6g`](../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g) | F-F, ST-W | H | open |  |
+| [`W2`](#w2) | [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h) | F-F, ST-W | H | open |  |
+| [`W3`](#w3) | [`hyperbolic-saccharomyces.imaging-2026-04-19`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19) | ST-W (`say`↔`claim`) | H | open |  |
+| [`W4`](#w4) | [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4) | EN-RU | H | resolved:A |  |
+| [`W5`](#w5) | [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review) | EN-RU | M | resolved:A |  |
+| [`W6`](#w6) | — | EN-RU | M | resolved:A |  |
+| [`W7`](#w7) | [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5) | EN-RU | M | resolved:B |  |
+| [`W8`](#w8) | [`tesla-business-program.accreditation`](../docs/facts/tesla-business-program.md#tesla-business-program.accreditation) | ST-W | M | resolved:B |  |
+| [`W9`](#w9) | [`kazpatent.filed-by-individuals-no-assignment`](../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment) | ST-W | M | resolved:A |  |
+| [`W10`](#w10) | [`kazpatent.pct-deemed-withdrawn-2026-05-12`](../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12) | `say`↔`claim` | M | resolved:A+B |  |
+| [`W11`](#w11) | [`arcanum12th-education.lessons-zero-8-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14) | `say`↔`claim` | M | resolved:B |  |
+| [`W12`](#w12) | [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21) | `say`↔`claim` | M | resolved:B |  |
+| [`W13`](#w13) | — | `say`↔`claim` | M | open |  |
+| [`W14`](#w14) | — | `say`↔`claim` | M | open |  |
+| [`W15`](#w15) | — | ST-W | M | open |  |
+| [`W16`](#w16) | — | Инструкция (RU) | M | resolved:A |  |
+| [`B1`](#b1) | [All_Memory:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/README.md#L10) | P-F, F-F | H | open |  |
+| [`B3`](#b3) | [`asrp-science.self-published-journal`](../docs/facts/asrp-science.md#asrp-science.self-published-journal) | P-F, ST-W | M | resolved:A+B |  |
+| [`B4`](#b4) | [`pub-inspira-x-validation.no-device-signal-in-article`](../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article) | F-F, ST-W | M | open |  |
+| [`B5`](#b5) | [`pub-inspira-x-validation.c18-percent`](../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent) | F-VER | M | open |  |
+| [`B6`](#b6) | [`pub-lucid-dreaming-induction.doi`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.doi) | F-VER, F-F | H | open |  |
+| [`B7`](#b7) | [`banchenko-dream-research.s-drm-2`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2) | F-F | H | open |  |
+| [`B8`](#b8) | [`pub-chrono-regulatory.caveat-plants-rct-empty`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty) | F-F, ST-W | M | open |  |
+| [`B9`](#b9) | [`pub-chrono-regulatory.caveat-yeast-ch17`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17) | ST-W | M | open |  |
+| [`B10`](#b10) | [Research_Hub:paper.txt#L1-L3](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt#L1-L3) | SRC | M | open |  |
+| [`B11`](#b11) | [Research_Hub:metadata.yaml#L575-L578](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L575-L578) | SRC | M | open |  |
+| [`B12`](#b12) | [`asrp-science.self-published-journal`](../docs/facts/asrp-science.md#asrp-science.self-published-journal) | F-F | L | resolved:A+B |  |
+| [`B13`](#b13) | [`pub-forecasting-banchenko-technology.venue-status-2026-11-20`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20) | F-F | L | resolved:A+B |  |
+| [`B14`](#b14) | — | ECHO | M | open |  |
+| [`R1`](#r1) | [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h) | F-F | H | open |  |
+| [`R2`](#r2) | [`hyperbolic-blood-plasma.osf-prereg-8q42f`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f) | F-F | L | resolved:B |  |
+| [`R3`](#r3) | [`hyperbolic-blood-plasma.osf-prereg-8q42f`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f) | ST-W | M | open |  |
+| [`R4`](#r4) | [`pub-chrono-regulatory.self-verdict-not-proof`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof) | F-F, ST-W | H | open |  |
+| [`R5`](#r5) | [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity) | F-F | M | resolved:A+B |  |
+| [`R6`](#r6) | [`pub-chrono-regulatory.plasma-method-as-stated`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.plasma-method-as-stated) | ST-W | H | open |  |
+| [`R8`](#r8) | [Research_Hub:inspira-x.md#L48](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/docs/studies/inspira-x.md#L48) | P-F | M | open |  |
+| [`R9`](#r9) | [`qtdsa.c24-readme-only`](../docs/facts/qtdsa.md#qtdsa.c24-readme-only) | F-VER | L | resolved:A |  |
+| [`R10`](#r10) | [Hyperbolic_Field_Agricultural_Study:findings.yaml#L1438](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L1438) | ST-W, ECHO | M | open |  |
+| [`R11`](#r11) | [Research_Hub:claims.yaml#L190](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/claims.yaml#L190) | ST-W | M | open |  |
+| [`R12`](#r12) | [`pub-gms-gfs-whitepaper.submit-accept-2024-12`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12) | F-F | M | resolved:A+B |  |
+| [`U1`](#u1) | [All_Memory:START.md#L24](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/START.md#L24) | P-F | H | resolved:B |  |
+| [`U2`](#u2) | [`asrp-llc-florida.crossref-prefix`](../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix) | P-F | M | open |  |
+| [`U3`](#u3) | [Ecosystem_Marketing:LEGAL_ENTITIES.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L17) | SRC, P-F | H | open |  |
+| [`U4`](#u4) | [All_Memory:company.md#L36](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L36) | P-F | M | open |  |
+| [`U5`](#u5) | [All_Memory:company.md#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L55) | P-F | H | open |  |
+| [`U7`](#u7) | [`era-2020-school.press-mentions-2021-2024`](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024) | F-F | M | resolved:B |  |
+| [`U8`](#u8) | [`press-mentions-archive-2021-2024.live-count-by-reading`](../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.live-count-by-reading) | F-VER | M | resolved:A+B |  |
+| [`U9`](#u9) | [ASRP.press_Documents:article.en.md#L113](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113) | SRC | H | open |  |
+| [`U10`](#u10) | [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14) | SRC, M-H | M | resolved:B |  |
+| [`U12`](#u12) | — | P-F, M-H | M | open |  |
+| [`U13`](#u13) | — | F-F | L | open |  |
+| [`U14`](#u14) | [Ecosystem_Marketing:FUNDING.ru.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/FUNDING.ru.md#L21) | EN-RU | M | open |  |
+| [`U15`](#u15) | [`asrp-tech.public-partner-count`](../docs/facts/asrp-tech.md#asrp-tech.public-partner-count) | F-F, ST-W | M | open |  |
+| [`U16`](#u16) | [`tesla-business-program.accreditation`](../docs/facts/tesla-business-program.md#tesla-business-program.accreditation) | ECHO, ST-W | M | open |  |
+| [`U17`](#u17) | [`pub-dream-synchronisation.submit-accept-publish-2024`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.submit-accept-publish-2024) | M-H, ECHO | M | resolved:B |  |
+| [`U18`](#u18) | [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468) | M-H | M | open |  |
+| [`U19`](#u19) | [`press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld`](../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld) | ST-W | M | open |  |
+| [`U20`](#u20) | [`youtube-asrptech.main-reach`](../docs/facts/youtube-asrptech.md#youtube-asrptech.main-reach) | ECHO | M | resolved:A+B |  |
+| [`U21`](#u21) | [`public-claims.seven-person-sync-2024`](../docs/facts/public-claims.md#public-claims.seven-person-sync-2024) | F-F | L | resolved:B |  |
+| [`U22`](#u22) | — | P-F | L | open |  |
+| [`R3-F0013`](#r3-f0013) | [Arcanum12th_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L1-L8) | SRC | M | open | open_question |
+| [`R3-F0014`](#r3-f0014) | [Arcanum12th_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L1-L8) | SRC | M | open | open_question |
+| [`R3-F0026`](#r3-f0026) | [Arcanum12th_Documents:claims.yaml#L2029-L2030](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L2029-L2030) | SRC | M | open | open_question |
+| [`R3-F0029`](#r3-f0029) | [Arcanum12th_Documents:claims.yaml#L2580](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L2580) | SRC | M | open | documented_disagreement |
+| [`R3-F0031`](#r3-f0031) | [Arcanum12th_Documents:claims.yaml#L262-L265](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L262-L265) | SRC | M | open | documented_disagreement |
+| [`R3-F0034`](#r3-f0034) | [Arcanum12th_Documents:claims.yaml#L1054-L1057](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L1054-L1057) | SRC | M | open | open_question |
+| [`R3-F0037`](#r3-f0037) | [Arcanum12th_Documents:claims.yaml#L474](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L474) | SRC | M | open | open_question |
+| [`R3-F0051`](#r3-f0051) | [`arcanum12th-education.courses-catalog-repo-public`](../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public) | SRC | M | open | open_question |
+| [`R3-F0066`](#r3-f0066) | [`art-of-dreaming-first-gates-2020.assembly-point-fragmentarity`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-fragmentarity) | ST-W | M | resolved:A | open_question |
+| [`R3-F0068`](#r3-f0068) | [Arcanum12th_Documents:content.ru.md#L101-L103](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L101-L103) | SRC | M | open | open_question |
+| [`R3-F0072`](#r3-f0072) | [`art-of-dreaming-first-gates-2020.cocoon-thesis`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis) | ST-W | M | open | open_question |
+| [`R3-F0075`](#r3-f0075) | [`art-of-dreaming-first-gates-2020.dreams-lecture-network-claim`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0076`](#r3-f0076) | [Arcanum12th_Documents:content.ru.md#L108](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L108) | F-F | M | open | open_question |
+| [`R3-F0078`](#r3-f0078) | [Arcanum12th_Documents:content.en.md#L502](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L502) | SRC | M | open | documented_disagreement |
+| [`R3-F0079`](#r3-f0079) | [Arcanum12th_Documents:content.en.md#L133](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L133) | SRC | M | open | open_question |
+| [`R3-F0080`](#r3-f0080) | [`art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology) | SRC | M | resolved:B | open_question |
+| [`R3-F0081`](#r3-f0081) | [`art-of-dreaming-first-gates-2020.eleven-dimensions-thesis`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-thesis) | SRC | M | open | documented_disagreement |
+| [`R3-F0100`](#r3-f0100) | [`artifacts.tarot-as-tuning-glyphs`](../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs) | ST-W | M | resolved:A | open_question |
+| [`R3-F0101`](#r3-f0101) | [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024) | ST-W | M | resolved:A | open_question |
+| [`R3-F0149`](#r3-f0149) | [`asrp-ecosystem-map.studies-seven-stated`](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.studies-seven-stated) | SRC | M | open | open_question |
+| [`R3-F0153`](#r3-f0153) | [ASRP.media_Documents:content.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md#L3) | SRC | M | open | documented_disagreement |
+| [`R3-F0154`](#r3-f0154) | [`asrp-media-2023-lucid-wave.bylines`](../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.bylines) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0157`](#r3-f0157) | [ASRP.media_Documents:content.en.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L21) | F-F | M | open | open_question |
+| [`R3-F0160`](#r3-f0160) | [ASRP.media_Documents:content.en.md#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md#L13) | F-F | M | open | open_question |
+| [`R3-F0163`](#r3-f0163) | [ASRP.media_Documents:content.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L3) | F-F | M | open | open_question |
+| [`R3-F0168`](#r3-f0168) | [ASRP.media_Documents:content.en.md#L190](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190) | SRC | M | open | open_question |
+| [`R3-F0169`](#r3-f0169) | [`asrp-media-banchenko-uap-interview-2025.gem-physics`](../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.gem-physics) | ST-W | M | open | documented_disagreement |
+| [`R3-F0173`](#r3-f0173) | [`asrp-media-banchenko-uap-interview-2025.public-events-cited`](../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.public-events-cited) | SRC | M | open | open_question |
+| [`R3-F0178`](#r3-f0178) | [`asrp-media-blockjam-interviews-2025.what`](../docs/facts/asrp-media-blockjam-interviews-2025.md#asrp-media-blockjam-interviews-2025.what) | SRC | M | open | open_question |
+| [`R3-F0186`](#r3-f0186) | [ASRP.media_Documents:content.en.md#L272-L280](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L272-L280) | SRC | M | open | open_question |
+| [`R3-F0187`](#r3-f0187) | [ASRP.media_Documents:content.en.md#L198](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L198) | SRC | M | open | documented_disagreement |
+| [`R3-F0190`](#r3-f0190) | [`asrp-media-interview-2023-blokhin.no-em-telepathy`](../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.no-em-telepathy) | ST-W | M | open | documented_disagreement |
+| [`R3-F0193`](#r3-f0193) | [`asrp-media-interview-2023-blokhin.raduga-ufo-rem`](../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.raduga-ufo-rem) | EN-RU | M | open | documented_disagreement |
+| [`R3-F0195`](#r3-f0195) | [ASRP.media_Documents:content.en.md#L35](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L35) | SRC | M | open | open_question |
+| [`R3-F0197`](#r3-f0197) | [`asrp-media-interview-2023-dorokhov.academic-council`](../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.academic-council) | ST-W | M | open | documented_disagreement |
+| [`R3-F0200`](#r3-f0200) | [`asrp-media-interview-2023-dorokhov.keys-2021-comment`](../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment) | ST-W | M | open | open_question |
+| [`R3-F0222`](#r3-f0222) | [ASRP.media_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L1) | F-F | M | open | documented_disagreement |
+| [`R3-F0242`](#r3-f0242) | [`asrp-media.articles-2023-cluster`](../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster) | EN-RU | M | open | documented_disagreement |
+| [`R3-F0245`](#r3-f0245) | [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan) | ST-W | M | open | documented_disagreement |
+| [`R3-F0247`](#r3-f0247) | [ASRP.media_Documents:content.en.md#L35](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35) | SRC | M | open | open_question |
+| [`R3-F0253`](#r3-f0253) | [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21) | SRC | M | open | open_question |
+| [`R3-F0255`](#r3-f0255) | [`asrp-media.dubna-2025-12-09`](../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09) | ST-W | M | open | documented_disagreement |
+| [`R3-F0260`](#r3-f0260) | [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished) | ST-W | M | open | documented_disagreement |
+| [`R3-F0261`](#r3-f0261) | [`asrp-media.giza-ufo-skeptic`](../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic) | SRC | M | open | documented_disagreement |
+| [`R3-F0263`](#r3-f0263) | [`asrp-media.hyperbolic-fields-2025-03-12`](../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12) | EN-RU | M | resolved:B | documented_disagreement |
+| [`R3-F0266`](#r3-f0266) | [`asrp-media.journal-listed-as-channel`](../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel) | ST-W | M | open | documented_disagreement |
+| [`R3-F0267`](#r3-f0267) | [`asrp-media.landing-shell-no-100-articles-claim`](../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0270`](#r3-f0270) | [ASRP.media_Documents:documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/ee81dcdcb8396d389f593b320fb163722cd3647a/documents) | F-VER | M | open | documented_disagreement |
+| [`R3-F0273`](#r3-f0273) | [`asrp-media.outside-voices-register`](../docs/facts/asrp-media.md#asrp-media.outside-voices-register) | ST-W | M | resolved:A | open_question |
+| [`R3-F0275`](#r3-f0275) | [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14) | SRC | M | resolved:B | open_question |
+| [`R3-F0287`](#r3-f0287) | [ASRP.press_Documents:4-future-technologies-that-will-change-the-world.yaml#L44](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml#L44) | SRC | M | open | open_question |
+| [`R3-F0292`](#r3-f0292) | [ASRP.press_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L1-L8) | SRC | M | open | documented_disagreement |
+| [`R3-F0293`](#r3-f0293) | [ASRP.press_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L1-L8) | SRC | M | open | open_question |
+| [`R3-F0307`](#r3-f0307) | [ASRP.press_Documents:claims.yaml#L546-L547](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L546-L547) | F-F | M | open | documented_disagreement |
+| [`R3-F0317`](#r3-f0317) | [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset) | ST-W | M | resolved:A | open_question |
+| [`R3-F0318`](#r3-f0318) | [`asrp-science.external-venues-summary-2026-11-20`](../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0319`](#r3-f0319) | [`asrp-science.header-date-2025-09-13`](../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13) | ST-W | M | open | documented_disagreement |
+| [`R3-F0324`](#r3-f0324) | [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0347`](#r3-f0347) | [`banchenko-dream-research.induction-paper-consent-line`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line) | F-F | M | open | open_question |
+| [`R3-F0350`](#r3-f0350) | [Research_Hub:metadata.yaml#L551-L553](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L551-L553) | SRC | M | open | documented_disagreement |
+| [`R3-F0352`](#r3-f0352) | [`banchenko-dream-research.s-drm-2`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2) | F-F | M | open | open_question |
+| [`R3-F0355`](#r3-f0355) | [`banchenko-dream-research.sync-viewing-dates-2023`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023) | F-F | M | open | open_question |
+| [`R3-F0358`](#r3-f0358) | [`banchenko-tarot-copyright.registration`](../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration) | F-F | M | open | open_question |
+| [`R3-F0370`](#r3-f0370) | [Courses_Catalog:CHANGELOG.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/CHANGELOG.md#L21) | F-F | M | open | open_question |
+| [`R3-F0376`](#r3-f0376) | [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L1) | SRC | M | open | open_question |
+| [`R3-F0380`](#r3-f0380) | [`crystals-chakras-article-2025.lai-2012-checked-against-primary`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary) | ST-W | M | resolved:A | open_question |
+| [`R3-F0381`](#r3-f0381) | [`crystals-chakras-article-2025.lai-2012-eeg-as-reported`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported) | ST-W | M | resolved:A+B | documented_disagreement |
+| [`R3-F0387`](#r3-f0387) | [Arcanum12th_Documents:content.ru.md#L73](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L73) | SRC | M | open | documented_disagreement |
+| [`R3-F0399`](#r3-f0399) | [`denis-banchenko.long-term-uap-interest`](../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest) | EN-RU | M | open | open_question |
+| [`R3-F0402`](#r3-f0402) | [`denis-banchenko.role-founder-ceo`](../docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) | F-F | M | open | open_question |
+| [`R3-F0407`](#r3-f0407) | [`direct-sales-daat.stated-10-units-prepaid`](../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid) | F-F | M | open | open_question |
+| [`R3-F0408`](#r3-f0408) | [UAP_Reverse_Engineering_Study:README.md#L48](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48) | SRC | M | open | open_question |
+| [`R3-F0418`](#r3-f0418) | [`era-2020-school.first-gates-course-2020`](../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0419`](#r3-f0419) | [`era-2020-school.first-published-on-medium-facebook`](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0420`](#r3-f0420) | [`era-2020-school.press-mentions-2021-2024`](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024) | SRC | M | resolved:B | documented_disagreement |
+| [`R3-F0431`](#r3-f0431) | [`genetic-bracelet-episode.films-and-hollywood`](../docs/facts/genetic-bracelet-episode.md#genetic-bracelet-episode.films-and-hollywood) | ST-W | M | open | documented_disagreement |
+| [`R3-F0441`](#r3-f0441) | [`gfs.paper-2024-self-critique`](../docs/facts/gfs.md#gfs.paper-2024-self-critique) | F-F | M | open | open_question |
+| [`R3-F0442`](#r3-f0442) | [`gfs.publication-chain-cites`](../docs/facts/gfs.md#gfs.publication-chain-cites) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0443`](#r3-f0443) | [Research_Hub:metadata.yaml#L538-L545](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L538-L545) | SRC | M | open | documented_disagreement |
+| [`R3-F0447`](#r3-f0447) | [Hyperbolic_Field_Agricultural_Study:README_2026-11-19_pre-showcase.md#L60](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60) | SRC | M | open | documented_disagreement |
+| [`R3-F0451`](#r3-f0451) | [`hyperbolic-agricultural.incoming-batch-2026-07-08`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08) | F-F | M | resolved:B | open_question |
+| [`R3-F0461`](#r3-f0461) | [`hyperbolic-agricultural.microscopy-07-03-details`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details) | SRC | M | open | open_question |
+| [`R3-F0475`](#r3-f0475) | [`hyperbolic-agricultural.s-agr-3`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3) | SRC | M | resolved:A | open_question |
+| [`R3-F0481`](#r3-f0481) | [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L253](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L253) | SRC | M | open | documented_disagreement |
+| [`R3-F0483`](#r3-f0483) | [`hyperbolic-blood-plasma.c19-data-unlocated`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated) | SRC | M | resolved:B | documented_disagreement |
+| [`R3-F0484`](#r3-f0484) | [`hyperbolic-blood-plasma.c19-detector`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-detector) | SRC | M | open | documented_disagreement |
+| [`R3-F0486`](#r3-f0486) | [`hyperbolic-blood-plasma.c19-pvalue`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) | SRC | M | open | open_question |
+| [`R3-F0504`](#r3-f0504) | [`hyperbolic-blood-plasma.llm-report-2026-02-26`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.llm-report-2026-02-26) | SRC | M | open | open_question |
+| [`R3-F0515`](#r3-f0515) | [`hyperbolic-blood-plasma.s-blp-3`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3) | SRC | M | open | documented_disagreement |
+| [`R3-F0517`](#r3-f0517) | [`hyperbolic-blood-plasma.s-blp-5`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-5) | SRC | M | resolved:B | open_question |
+| [`R3-F0522`](#r3-f0522) | [`hyperbolic-daat-crystal.osf-m9h6g`](../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g) | SRC | M | resolved:B | open_question |
+| [`R3-F0530`](#r3-f0530) | [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h) | SRC | M | resolved:B | open_question |
+| [`R3-F0531`](#r3-f0531) | [`hyperbolic-plants.osf-prereg-jgt3h`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h) | SRC | M | resolved:B | open_question |
+| [`R3-F0532`](#r3-f0532) | [`hyperbolic-plants.pilot-data-lives-in-agricultural`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0534`](#r3-f0534) | [Hyperbolic_Field_SaccharomycesCerevisiae_Study:README_2026-11-19_pre-showcase.md#L237](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L237) | SRC | M | open | open_question |
+| [`R3-F0556`](#r3-f0556) | [`hyperbolic-saccharomyces.llm-median-crosscheck`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck) | ST-W | M | resolved:A+B | documented_disagreement |
+| [`R3-F0560`](#r3-f0560) | [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L205](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205) | F-F | M | open | documented_disagreement |
+| [`R3-F0561`](#r3-f0561) | [Hyperbolic_Field_SaccharomycesCerevisiae_Study:README.md#L369-L371](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L369-L371) | F-F | M | open | documented_disagreement |
+| [`R3-F0575`](#r3-f0575) | [`hyperbolic-saccharomyces.s-sac-4`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4) | SRC | M | open | open_question |
+| [`R3-F0576`](#r3-f0576) | [`hyperbolic-saccharomyces.s-sac-5`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5) | SRC | M | open | documented_disagreement |
+| [`R3-F0592`](#r3-f0592) | [`kapustin-dream-match-search.stage4-in-2024-paper`](../docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.stage4-in-2024-paper) | SRC | M | open | documented_disagreement |
+| [`R3-F0597`](#r3-f0597) | [`linkedin-asrp-llc.company-page`](../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page) | ST-W | M | open | documented_disagreement |
+| [`R3-F0606`](#r3-f0606) | [ASRP.media_Documents:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/knowledge/README.md#L10) | SRC | M | open | documented_disagreement |
+| [`R3-F0607`](#r3-f0607) | [ASRP.media_Documents:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/knowledge/README.md#L10) | SRC | M | open | documented_disagreement |
+| [`R3-F0635`](#r3-f0635) | [`mental-object.first-appearance`](../docs/facts/mental-object.md#mental-object.first-appearance) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0645`](#r3-f0645) | [`osf.prereg-jgt3h-2026-04-22`](../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22) | SRC | M | resolved:B | open_question |
+| [`R3-F0646`](#r3-f0646) | [`patrons.c4-165k`](../docs/facts/patrons.md#patrons.c4-165k) | EN-RU | M | open | documented_disagreement |
+| [`R3-F0649`](#r3-f0649) | [`pinterest-boards-planned.planned`](../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned) | SRC | M | open | open_question |
+| [`R3-F0650`](#r3-f0650) | [`portfolio.daat-product-not-a-row`](../docs/facts/portfolio.md#portfolio.daat-product-not-a-row) | ST-W | M | open | documented_disagreement |
+| [`R3-F0660`](#r3-f0660) | [ASRP.press_Documents:article.en.md#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L55) | F-F | M | open | open_question |
+| [`R3-F0673`](#r3-f0673) | [`press-2022-02-22-future-belongs-to-dreams.what`](../docs/facts/press-2022-02-22-future-belongs-to-dreams.md#press-2022-02-22-future-belongs-to-dreams.what) | SRC | M | resolved:B | documented_disagreement |
+| [`R3-F0674`](#r3-f0674) | [`press-2022-12-21-mospravda-insomnia.daylight-advice`](../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice) | ST-W | M | open | open_question |
+| [`R3-F0677`](#r3-f0677) | [ASRP.press_Documents:article.en.md#L35](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L35) | SRC | M | open | documented_disagreement |
+| [`R3-F0682`](#r3-f0682) | [`press-2023-06-16-tproger-ai-lucid-dreams.what`](../docs/facts/press-2023-06-16-tproger-ai-lucid-dreams.md#press-2023-06-16-tproger-ai-lucid-dreams.what) | ST-W | M | open | open_question |
+| [`R3-F0690`](#r3-f0690) | [`press-2024-06-10-economy-of-dreams.tdi-advertising`](../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0714`](#r3-f0714) | [ASRP.press_Documents:article.en.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L17) | SRC | M | open | open_question |
+| [`R3-F0735`](#r3-f0735) | [`pub-banchenko-market.venue-status-2026-11-20`](../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20) | ST-W | M | open | documented_disagreement |
+| [`R3-F0744`](#r3-f0744) | [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0752`](#r3-f0752) | [`pub-chrono-regulatory.priming-finding`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding) | ST-W | M | open | open_question |
+| [`R3-F0754`](#r3-f0754) | [`pub-chrono-regulatory.rejects-water-memory-morphic`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.rejects-water-memory-morphic) | ST-W | M | open | documented_disagreement |
+| [`R3-F0755`](#r3-f0755) | [`pub-chrono-regulatory.scale-gap-radical-pair`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.scale-gap-radical-pair) | ST-W | M | open | documented_disagreement |
+| [`R3-F0757`](#r3-f0757) | [`pub-chrono-regulatory.yeast-numbers-and-negative`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.yeast-numbers-and-negative) | ST-W | M | open | open_question |
+| [`R3-F0765`](#r3-f0765) | [`pub-dream-synchronisation.own-alternative-explanation`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation) | ST-W | M | open | documented_disagreement |
+| [`R3-F0769`](#r3-f0769) | [`pub-dream-synchronisation.train-example`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example) | SRC | M | open | open_question |
+| [`R3-F0770`](#r3-f0770) | [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0772`](#r3-f0772) | [Research_Hub:metadata.yaml#L553-L554](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L553-L554) | F-F | M | open | open_question |
+| [`R3-F0775`](#r3-f0775) | [`pub-forecasting-banchenko-technology.data-pipeline-as-stated`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.data-pipeline-as-stated) | ST-W | M | open | open_question |
+| [`R3-F0782`](#r3-f0782) | [`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited) | SRC | M | resolved:B | open_question |
+| [`R3-F0783`](#r3-f0783) | [`pub-forecasting-banchenko-technology.published-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.published-2024) | F-F | M | open | open_question |
+| [`R3-F0784`](#r3-f0784) | [`pub-forecasting-banchenko-technology.regression-tables-values`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values) | ST-W | M | open | documented_disagreement |
+| [`R3-F0785`](#r3-f0785) | [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024) | F-F | M | resolved:A+B | open_question |
+| [`R3-F0786`](#r3-f0786) | [`pub-forecasting-banchenko-technology.venue-status-2026-11-20`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20) | ST-W | M | open | documented_disagreement |
+| [`R3-F0787`](#r3-f0787) | [`pub-gms-gfs-whitepaper.doi`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) | F-F | M | open | open_question |
+| [`R3-F0792`](#r3-f0792) | [`pub-grivtsova-stress.doi`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi) | SRC | M | open | open_question |
+| [`R3-F0797`](#r3-f0797) | [`pub-grivtsova-stress.venue-status-2026-11-20`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20) | SRC | M | resolved:A | open_question |
+| [`R3-F0800`](#r3-f0800) | [Research_Hub:metadata.yaml#L414-L415](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L414-L415) | SRC | M | open | open_question |
+| [`R3-F0809`](#r3-f0809) | [`pub-lucid-dreaming-induction.control-group-is-dropouts`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts) | SRC | M | open | open_question |
+| [`R3-F0810`](#r3-f0810) | [`pub-lucid-dreaming-induction.date-2023-vs-2022`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022) | F-F | M | open | open_question |
+| [`R3-F0811`](#r3-f0811) | [`pub-lucid-dreaming-induction.doi`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.doi) | F-F | M | open | open_question |
+| [`R3-F0818`](#r3-f0818) | [`pub-lucid-dreaming-induction.published-2023`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023) | F-F | M | open | open_question |
+| [`R3-F0821`](#r3-f0821) | [`pub-lucid-dreaming-induction.routine-components`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components) | SRC | M | resolved:B | open_question |
+| [`R3-F0823`](#r3-f0823) | [`pub-lucid-dreaming-induction.submit-accept-publish-2023`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023) | F-F | M | open | open_question |
+| [`R3-F0825`](#r3-f0825) | [`pub-lucid-dreaming-induction.venue-status-2026-11-20`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20) | F-F | M | open | open_question |
+| [`R3-F0829`](#r3-f0829) | [`pub-reincarnation.doi`](../docs/facts/pub-reincarnation.md#pub-reincarnation.doi) | SRC | M | open | open_question |
+| [`R3-F0843`](#r3-f0843) | [`public-claims.dream-matching-database-2023`](../docs/facts/public-claims.md#public-claims.dream-matching-database-2023) | ST-W | M | resolved:A+B | documented_disagreement |
+| [`R3-F0848`](#r3-f0848) | [ASRP.media_Documents:content.en.md#L105-L109](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L105-L109) | SRC | M | open | documented_disagreement |
+| [`R3-F0851`](#r3-f0851) | [`public-claims.first-media-interviews-2023`](../docs/facts/public-claims.md#public-claims.first-media-interviews-2023) | ST-W | M | open | documented_disagreement |
+| [`R3-F0859`](#r3-f0859) | [`public-claims.induction-paper-doi`](../docs/facts/public-claims.md#public-claims.induction-paper-doi) | F-F | M | open | open_question |
+| [`R3-F0876`](#r3-f0876) | [ASRP.press_Documents:article.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L3) | SRC | M | open | open_question |
+| [`R3-F0879`](#r3-f0879) | [ASRP.press_Documents:article.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L3) | F-F | M | open | open_question |
+| [`R3-F0882`](#r3-f0882) | [ASRP.press_Documents:article.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L3) | SRC | M | open | documented_disagreement |
+| [`R3-F0885`](#r3-f0885) | [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L333-L336](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L333-L336) | SRC | M | open | open_question |
+| [`R3-F0899`](#r3-f0899) | [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L126](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126) | F-F | M | open | open_question |
+| [`R3-F0904`](#r3-f0904) | [`qtdsa.s-qtd-2`](../docs/facts/qtdsa.md#qtdsa.s-qtd-2) | SRC | M | open | documented_disagreement |
+| [`R3-F0906`](#r3-f0906) | [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0909`](#r3-f0909) | [`qtdsa.showcase-files-2026-11`](../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11) | ST-W | M | open | open_question |
+| [`R3-F0912`](#r3-f0912) | [`ref-aspy-2020-ildis.finding`](../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0914`](#r3-f0914) | [`ref-babcock-2024-superradiance.finding`](../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.finding) | ST-W | M | open | open_question |
+| [`R3-F0938`](#r3-f0938) | [`ref-jain-mills-2010-biofield.record`](../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record) | ST-W | M | resolved:A+B | open_question |
+| [`R3-F0939`](#r3-f0939) | [`ref-jorgensen-tyers-2004-growth-division.asrp-use`](../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.asrp-use) | SRC | M | resolved:B | open_question |
+| [`R3-F0953`](#r3-f0953) | [`ref-lakens-2017-equivalence-tests.reading`](../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.reading) | ST-W | M | open | documented_disagreement |
+| [`R3-F0973`](#r3-f0973) | [`ref-task-force-1996-hrv.reading`](../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.reading) | ST-W | M | open | open_question |
+| [`R3-F0975`](#r3-f0975) | [`ref-tegmark-2000-decoherence.finding`](../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding) | ST-W | M | resolved:A | open_question |
+| [`R3-F0979`](#r3-f0979) | [`ref-tononi-2008-iit.record-2026-11-20`](../docs/facts/ref-tononi-2008-iit.md#ref-tononi-2008-iit.record-2026-11-20) | SRC | M | open | open_question |
+| [`R3-F1003`](#r3-f1003) | [`researchgate-lab.profiles`](../docs/facts/researchgate-lab.md#researchgate-lab.profiles) | ST-W | M | open | documented_disagreement |
+| [`R3-F1011`](#r3-f1011) | [Arcanum12th_Documents:content.en.md#L19](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L19) | SRC | M | open | open_question |
+| [`R3-F1012`](#r3-f1012) | [`school-essays-magic-worldview-2020-2023.memoir-pieces`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F1015`](#r3-f1015) | [`school-essays-magic-worldview-2020-2023.secret-spell-dream-diary`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary) | SRC | M | open | open_question |
+| [`R3-F1018`](#r3-f1018) | [`school-essays-magic-worldview-2020-2023.totem-2021`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F1020`](#r3-f1020) | [`school-hub-tech-and-research-articles-2025-2026.adk-agent-course`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course) | ST-W | M | resolved:A | open_question |
+| [`R3-F1024`](#r3-f1024) | [`school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams) | SRC | M | open | open_question |
+| [`R3-F1027`](#r3-f1027) | [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review) | EN-RU | M | resolved:A | documented_disagreement |
+| [`R3-F1028`](#r3-f1028) | [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L1) | SRC | M | open | open_question |
+| [`R3-F1039`](#r3-f1039) | [Arcanum12th_Documents:content.en.md#L278](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L278) | SRC | M | open | open_question |
+| [`R3-F1053`](#r3-f1053) | [Arcanum12th_Documents:content.en.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L17) | SRC | M | open | open_question |
+| [`R3-F1058`](#r3-f1058) | [Arcanum12th_Documents:content.en.md#L36](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L36) | SRC | M | open | open_question |
+| [`R3-F1065`](#r3-f1065) | [`three-dimensional-time.kletetschka-reception`](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F1072`](#r3-f1072) | [UAP_Reverse_Engineering_Study:MASTER_claims.md#L65-L67](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/MASTER_claims.md#L65-L67) | F-F | M | open | open_question |
+| [`R3-F1073`](#r3-f1073) | [UAP_Reverse_Engineering_Study:MASTER_claims.md#L44-L45](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/MASTER_claims.md#L44-L45) | F-F | M | open | documented_disagreement |
+| [`R3-F1074`](#r3-f1074) | [`uap-literature-base.moscovium-half-lives`](../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F1076`](#r3-f1076) | [UAP_Reverse_Engineering_Study:lazar-dubna-connection.md#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L55) | F-F | M | open | documented_disagreement |
+| [`R3-F1077`](#r3-f1077) | [`uap-literature-base.odni-report-counts`](../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F1078`](#r3-f1078) | [UAP_Reverse_Engineering_Study:szydagis-uapx-2025.md#L18](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/uap-scientific-publications/sources/szydagis-uapx-2025.md#L18) | F-F | M | open | open_question |
+| [`R3-F1079`](#r3-f1079) | [`uap-literature-base.ubatuba-precedent`](../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent) | F-F | M | open | open_question |
+| [`R3-F1082`](#r3-f1082) | [`uap-reverse-engineering.ai-control-2026-04-09`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09) | ST-W | M | open | open_question |
+| [`R3-F1083`](#r3-f1083) | [`uap-reverse-engineering.ai-control-2026-04-09`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09) | F-F | M | open | open_question |
+| [`R3-F1097`](#r3-f1097) | [UAP_Reverse_Engineering_Study:README_2026-11-19_pre-showcase.md#L103](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L103) | SRC | M | open | documented_disagreement |
+| [`R3-F1105`](#r3-f1105) | `uap-reverse-engineering.repo-build-history` | SRC | M | open | open_question |
+| [`R3-F1106`](#r3-f1106) | [`uap-reverse-engineering.s-uap-1`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1) | SRC | M | open | documented_disagreement |
+| [`R3-F1108`](#r3-f1108) | [`uap-reverse-engineering.s-uap-3`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3) | SRC | M | open | documented_disagreement |
+| [`R3-F1118`](#r3-f1118) | [`us-copyrights.hub-three-related`](../docs/facts/us-copyrights.md#us-copyrights.hub-three-related) | SRC | M | open | documented_disagreement |
+| [`R3-F1130`](#r3-f1130) | [Arcanum12th_Documents:content.en.md#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L7) | F-F | M | open | open_question |
+| [`R3-F1136`](#r3-f1136) | [`way-home-series.unfinished`](../docs/facts/way-home-series.md#way-home-series.unfinished) | SRC | M | open | documented_disagreement |
+| [`R3-F2001`](#r3-f2001) | [`asrp-media.asrpart-what`](../docs/facts/asrp-media.md#asrp-media.asrpart-what) | F-F | L | resolved:B | documented_disagreement |
+| [`R3-F2002`](#r3-f2002) | [`asrp-media.no-independent-coverage-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21) | F-F | M | resolved:A+B | documented_disagreement |
+
+## Resolved (87)
 
 ### P1
 
@@ -418,7 +420,7 @@ Resolution (RU): A считает 14 карточек выдачи, B счита
 
 Basis: round-2 register, row 33; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L4-L15; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L196-L214 (reconstructed)
 
-Evidence needed (RU): Добавить дату и область в готовые фразы и сводки. Для сравнения выдачи с каталогом получить июльский список карточек и декабрьскую разбивку по статусу.
+Evidence needed (RU): Для сравнения выдачи с каталогом получить июльский список карточек и декабрьскую разбивку по статусу.
 
 Deciding role (RU): Редактор школьного каталога
 
@@ -444,9 +446,55 @@ Resolution (RU): Числа относятся к двум датам. B при�
 
 Basis: round-2 register, row 34; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L83-L100; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/lucid-dreams.yaml#L4-L24 (reconstructed)
 
-Evidence needed (RU): Подписать июльский и декабрьский срезы у чисел уроков. Для объяснения изменения найти датированные первичные карточки одних и тех же курсов.
+Evidence needed (RU): Для объяснения изменения найти датированные первичные карточки одних и тех же курсов.
 
 Deciding role (RU): Редактор карточек курсов
+
+### S5
+
+type `ST-W` · importance M · status `resolved:A`
+
+Origin: round-2 register, row 37
+
+- **A** (RU): `brain/facts/arcanum12th-education.yaml:117`, `views/briefs/grant.md:598` «two courses … carry most of the lessons»
+  - snapshot (RU): 2026-07-09, июльская сводка в памяти
+  - facts: [`arcanum12th-education.catalogue-lessons-62-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)
+  - legacy-source: [All_Memory:arcanum12th-education.yaml#L117-L131](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L117-L131) · [All_Memory:grant.md#L598](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/views/briefs/grant.md#L598)
+
+- **B** (RU): каталог: 56 + 25 из 201 (≈40 %)
+  - snapshot (RU): Декабрьский каталог в пересказе регистра
+  - register-only: round-2 register, row 37 — Отсутствуют версия каталога, перечень карточек и основание знаменателя 201. (RU)
+
+Resolution (RU): Готовая фраза теперь даёт число и дату: 58 из 62 видимых уроков на 09.07.2026. Знаменатель 201 стороны B не подтверждён источником, поэтому доля около 40 % не принята.
+
+Basis: round-2 register, row 37 (reconstructed)
+
+Evidence needed (RU): Определить знаменатель по датированному перечню программ каталога.
+
+Deciding role (RU): Редактор статистики курсов
+
+### S6
+
+type `P-F, M-H` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 38
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `brain/facts/arcanum12th-education.yaml:40` метаданные хаба: 65 статей
+  - facts: [`arcanum12th-education.hub-article-counts-disagree`](../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)
+  - legacy-source: [All_Memory:arcanum12th-education.yaml#L40-L59](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L40-L59)
+
+- **B** (RU): `sources/knowledge/arcanum12th-documents/metadata.yaml:31-34` 68
+  - legacy-source: [Arcanum12th_Documents:metadata.yaml#L31-L34](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L31-L34)
+
+Resolution (RU): Метаданные архива от 19.12.2026 называют 68 статей, столько же папок в таблице. В сводке README архива осталось 67.
+
+Basis: round-2 register, row 38 (reconstructed)
+
+Evidence needed (RU): Согласовать число 67 в сводке README архива с метаданными.
+
+Deciding role (RU): Куратор метаданных хаба документов
 
 ### S13
 
@@ -468,7 +516,7 @@ Resolution (RU): В 1.1.2 актуальная рамка research. В 1.1.1 б�
 
 Basis: round-2 register, row 45; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/uap-reverse-engineering.yaml#L581-L599; https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/uap-reverse-engineering.yaml#L8 (reconstructed)
 
-Evidence needed (RU): Указать research при ссылке на 1.1.2 и оставить esoteric в срезе 1.1.1. Привязать определение рамки к метаданным версии.
+Evidence needed (RU): Привязать определение рамки к метаданным версии каталога.
 
 Deciding role (RU): Куратор классификации курсов
 
@@ -488,13 +536,119 @@ Origin: round-2 register, row 46
   - snapshot (RU): Публичный каталог 1.1.2, 2026-12-21
   - legacy-source: [Courses_Catalog:metadata.yaml#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L12)
 
-Resolution (RU): Оба значения верны для своих коммитов. Для 1.1.2 требуется обновить указатели журнала и записать коммит рядом с календарной датой.
+Resolution (RU): Оба значения верны для своих коммитов: 1.1.1 — 6e1ce6f, 1.1.2 — c8c4bd8. Факт теперь называет версию 1.1.2, указатели на журнал изменений в записях курсов обновлены.
 
 Basis: round-2 register, row 46; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L132-L155; https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L12 (reconstructed)
 
-Evidence needed (RU): Записать оба коммита и обновить ссылки на журнал в 14 записях по соответствующей версии.
-
 Deciding role (RU): Куратор релизов каталога
+
+### W4
+
+type `EN-RU` · importance H · status `resolved:A`
+
+Origin: round-2 register, row 72
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): EN: стадия концепции
+  - facts: [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4)
+  - register-only: round-2 register, row 72 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): RU: служебная пометка об источнике
+  - facts: [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4)
+  - register-only: round-2 register, row 72 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Русская фраза больше не содержит служебной пометки: оба языка сообщают стадию концепции и проекта.
+
+Basis: round-2 register, row 72 (reconstructed)
+
+Deciding role (RU): Редактор двуязычной карточки QTDSA
+
+### W5
+
+type `EN-RU` · importance M · status `resolved:A`
+
+Origin: round-2 register, row 73
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): EN «argues»
+  - facts: [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)
+  - register-only: round-2 register, row 73 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): RU «доказывает»
+  - facts: [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)
+  - register-only: round-2 register, row 73 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Слово «доказывает» убрано: обе фразы говорят, что обзор предлагает направление на будущее.
+
+Basis: round-2 register, row 73 (reconstructed)
+
+Deciding role (RU): Научный редактор перевода обзора
+
+### W6
+
+type `EN-RU` · importance M · status `resolved:A`
+
+Origin: round-2 register, row 74
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): EN: аккредитация «stated, not documented here»
+  - register-only: round-2 register, row 74 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): в RU оговорки нет
+  - register-only: round-2 register, row 74 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Оговорка теперь есть в обеих готовых фразах: аккредитация заявлена, документа здесь нет. Само заявление этим не подтверждено, см. U16.
+
+Basis: round-2 register, row 74 (reconstructed)
+
+Deciding role (RU): Редактор заявлений об аккредитации
+
+### W7
+
+type `EN-RU` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 75
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): EN: статья «is speculative» целиком
+  - facts: [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5)
+  - register-only: round-2 register, row 75 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): RU и claim: спекулятивным назван один аспект
+  - facts: [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5)
+  - register-only: round-2 register, row 75 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Обе фразы теперь относят слово «спекулятивный» только к пятому аспекту статьи.
+
+Basis: round-2 register, row 75 (reconstructed)
+
+Deciding role (RU): Научный редактор карточки журнала
+
+### W8
+
+type `ST-W` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 76
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): «ASRP holds an accreditation…» без атрибуции
+  - facts: [`tesla-business-program.accreditation`](../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)
+  - register-only: round-2 register, row 76 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): Аккредитация — заявление ASRP: у факта статус stated.
+  - facts: [`tesla-business-program.accreditation`](../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)
+  - register-only: round-2 register, row 76 — Сторона B отсутствует в legacy-регистре. (RU)
+
+Resolution (RU): Готовая фраза теперь атрибутирована: «ASRP сообщает об аккредитации», с датой 22.08.2025. Решение касается только атрибуции. Само заявление не подтверждено, см. U16.
+
+Basis: round-2 register, row 76 (reconstructed)
+
+Deciding role (RU): Редактор карточки партнёрских программ
 
 ### W9
 
@@ -568,9 +722,206 @@ Resolution (RU): B даёт точное число 8 из 14 (57,1%). В гот
 
 Basis: round-2 register, row 79 (reconstructed)
 
-Evidence needed (RU): В обоих языках заменить округлённую фразу на 8 из 14 с датой наблюдения и проверить, какие карточки входят в знаменатель.
+Evidence needed (RU): Готовые фразы обоих языков уже дают 8 из 14 и дату. Осталось проверить, какие карточки входят в знаменатель.
 
 Deciding role (RU): Редактор статистики курсов
+
+### W12
+
+type ``say`↔`claim`` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 80
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): `say_en`: никто не освещал (абсолютно)
+  - facts: [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)
+  - register-only: round-2 register, row 80 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): claim: «не найдено» (ограничено поиском)
+  - facts: [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)
+  - register-only: round-2 register, row 80 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Готовая фраза ограничена поиском 21.11.2026: внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP не найдено.
+
+Basis: round-2 register, row 80 (reconstructed)
+
+Deciding role (RU): Редактор мониторинга прессы
+
+### W16
+
+type `Инструкция (RU)` · importance M · status `resolved:A`
+
+Origin: round-2 register, row 84
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): `say_en` «Never repeat.»
+  - register-only: round-2 register, row 84 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): в части записей директива только в EN
+  - register-only: round-2 register, row 84 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Указание «Never repeat» теперь есть в обоих языках у всех записей, где оно стоит в английской фразе. Решение касается только совпадения языков.
+
+Basis: round-2 register, row 84 (reconstructed)
+
+Deciding role (RU): Редактор шаблонов кратких ответов
+
+### B3
+
+type `P-F, ST-W` · importance M · status `resolved:A+B`
+
+Origin: round-2 register, row 91
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `pages/projects/asrp-science-journal.md:38` «**Proven:** self-published»
+  - legacy-source: [All_Memory:asrp-science-journal.md#L38](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/projects/asrp-science-journal.md#L38)
+
+- **B** (RU): `brain/facts/asrp-science.yaml:4` `status: stated`
+  - facts: [`asrp-science.self-published-journal`](../docs/facts/asrp-science.md#asrp-science.self-published-journal)
+  - legacy-source: [All_Memory:asrp-science.yaml#L4-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-science.yaml#L4-L16)
+
+Resolution (RU): Стороны говорят о разном. Самоиздание подтверждено: издателем DOI в Crossref указана Advanced Scientific Research Projects LLC, и репозиторий журнала называет его самоиздаваемым. Статус stated стоит у факта целиком, включая слова о рецензировании, и самоизданию не противоречит.
+
+Basis: round-2 register, row 91; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/README.md#L9; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L13 (reconstructed)
+
+Deciding role (RU): Редактор страницы журнала
+
+### B12
+
+type `F-F` · importance L · status `resolved:A+B`
+
+Origin: round-2 register, row 100
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `brain/facts/asrp-science.yaml:4` «ASRP Journal of Ontology & Complex Systems»
+  - facts: [`asrp-science.self-published-journal`](../docs/facts/asrp-science.md#asrp-science.self-published-journal)
+  - legacy-source: [All_Memory:asrp-science.yaml#L4-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-science.yaml#L4-L16)
+
+- **B** (RU): `:181` Crossref: «ASRP Science»
+  - facts: [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)
+  - legacy-source: [All_Memory:asrp-science.yaml#L181-L200](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-science.yaml#L181-L200)
+
+Resolution (RU): Оба названия точны для своих источников: на страницах статей журнал назван ASRP Journal of Ontology & Complex Systems, в Crossref — ASRP Science.
+
+Basis: round-2 register, row 100; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L15-L18 (reconstructed)
+
+Evidence needed (RU): Выбрать официальное название журнала; второе приводить как вариант с указанием источника.
+
+Deciding role (RU): Библиограф журнала
+
+### B13
+
+type `F-F` · importance L · status `resolved:A+B`
+
+Origin: round-2 register, row 101
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `brain/facts/pub-forecasting-banchenko-technology.yaml:228` Crossref «issued 2024-06-30»
+  - facts: [`pub-forecasting-banchenko-technology.venue-status-2026-11-20`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20)
+  - legacy-source: [All_Memory:pub-forecasting-banchenko-technology.yaml#L228-L249](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-forecasting-banchenko-technology.yaml#L228-L249)
+
+- **B** (RU): `:50` «published 2024-07-04»
+  - facts: [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)
+  - legacy-source: [All_Memory:pub-forecasting-banchenko-technology.yaml#L50-L64](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-forecasting-banchenko-technology.yaml#L50-L64)
+
+Resolution (RU): Даты взяты из разных источников: 30.06.2024 — онлайн-публикация по Crossref, 04.07.2024 — дата, напечатанная в статье. Датой публикации называть 04.07.2024.
+
+Basis: round-2 register, row 101 (reconstructed)
+
+Deciding role (RU): Библиограф публикации о прогнозировании
+
+### R2
+
+type `F-F` · importance L · status `resolved:B`
+
+Origin: round-2 register, row 109
+
+- **A** (RU): `brain/facts/hyperbolic-blood-plasma.yaml:4` регистрация «osf.io/8q42f (DOI … GWA9E)»
+  - snapshot (RU): Запись о регистрации 8q42f
+  - facts: [`hyperbolic-blood-plasma.osf-prereg-8q42f`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)
+  - legacy-source: [All_Memory:hyperbolic-blood-plasma.yaml#L4-L15](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-blood-plasma.yaml#L4-L15)
+
+- **B** (RU): `:286` «osf.io/gwa9e dated 2026-01-25»
+  - snapshot (RU): Запись с датой 2026-01-25 и GUID gwa9e
+  - facts: [`hyperbolic-blood-plasma.data-collection-2026-01-24`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)
+  - legacy-source: [All_Memory:hyperbolic-blood-plasma.yaml#L286-L304](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-blood-plasma.yaml#L286-L304)
+
+Resolution (RU): 8q42f — идентификатор проекта OSF, а 10.17605/OSF.IO/GWA9E — DOI регистрации. Дата 25.01.2026 относится к регистрации gwa9e.
+
+Basis: round-2 register, row 109 (reconstructed)
+
+Deciding role (RU): Куратор идентификаторов исследования
+
+### R5
+
+type `F-F` · importance M · status `resolved:A+B`
+
+Origin: round-2 register, row 112
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `brain/facts/pub-chrono-regulatory.yaml:41` «p = 0.027 (… 11/19)»
+  - facts: [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)
+  - legacy-source: [All_Memory:pub-chrono-regulatory.yaml#L41-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-chrono-regulatory.yaml#L41-L57)
+
+- **B** (RU): `brain/facts/hyperbolic-blood-plasma.yaml:378` точный биномиальный — 0,024; у 0,027 «no stated method»
+  - facts: [`hyperbolic-blood-plasma.comparative-llm-p-exact`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)
+  - legacy-source: [All_Memory:hyperbolic-blood-plasma.yaml#L378-L389](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-blood-plasma.yaml#L378-L389)
+
+Resolution (RU): В статье и отчёте напечатано 0,027. Названный в них односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024. Метод назван, но 0,027 не воспроизводится.
+
+Basis: round-2 register, row 112 (reconstructed)
+
+Evidence needed (RU): Получить от авторов расчёт, который даёт 0,027.
+
+Deciding role (RU): Статистический редактор исследовательской сводки
+
+### R9
+
+type `F-VER` · importance L · status `resolved:A`
+
+Origin: round-2 register, row 116
+
+- **A** (RU): `brain/facts/qtdsa.yaml:20` «single README», `:204` «24 tracked files»
+  - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+  - facts: [`qtdsa.c24-readme-only`](../docs/facts/qtdsa.md#qtdsa.c24-readme-only), [`qtdsa.showcase-files-2026-11`](../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11)
+  - legacy-source: [All_Memory:qtdsa.yaml#L20-L35](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/qtdsa.yaml#L20-L35) · [All_Memory:qtdsa.yaml#L204-L218](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/qtdsa.yaml#L204-L218)
+
+- **B** (RU): на пине в папке 115 файлов
+  - snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+  - register-only: round-2 register, row 116 — Отдельный публичный указатель в строке реестра отсутствует. (RU)
+
+Resolution (RU): Решение касается числа отслеживаемых файлов по дереву git. На метке pre-showcase-2026-11 (0b2bdfd) в репозитории один README, на 791127a — 24 файла, на закреплённом Research Hub коммите df2be4b — 41. Числа 115 нет ни на одном из этих коммитов, правило его подсчёта не указано.
+
+Basis: round-2 register, row 116; https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/0b2bdfdd0a0738a5133618c49c7222d8de9406a5/README.md; https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/README.md; https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/README.md
+
+Deciding role (RU): Куратор снимков проекта QTDSA
+
+### R12
+
+type `F-F` · importance M · status `resolved:A+B`
+
+Origin: round-2 register, row 119
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `sources/ecosystem-map/README.md:468` «Oct 2024, Whitepaper»
+  - legacy-source: [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468)
+
+- **B** (RU): `brain/facts/pub-gms-gfs-whitepaper.yaml:47` подано 2024-12-11, опубликовано 2025-01
+  - facts: [`pub-gms-gfs-whitepaper.submit-accept-2024-12`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)
+  - legacy-source: [All_Memory:pub-gms-gfs-whitepaper.yaml#L47-L61](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-gms-gfs-whitepaper.yaml#L47-L61)
+
+Resolution (RU): Карта экосистемы теперь различает события: октябрь 2024 — препринт GMS/GFS, январь 2025 — публикация в журнале JIBF.
+
+Basis: round-2 register, row 119 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L475
+
+Deciding role (RU): Библиограф whitepaper
 
 ### U1
 
@@ -591,11 +942,1207 @@ Resolution (RU): Patents Hub публичен на снимке раунда 2 �
 
 Basis: round-2 register, row 152; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/START.md#L24; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/rules/public-repos.yaml#L15 (reconstructed)
 
-Evidence needed (RU): Исправить START по публичному списку репозиториев, README и индексу заявок закреплённого хаба.
-
 Deciding role (RU): Редактор входной документации памяти
 
-## Open (273)
+### U7
+
+type `F-F` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 158
+
+Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A** (RU): `brain/facts/era-2020-school.yaml:58` `proven`: «29 third-party mentions» (источник — метаданные одной статьи)
+  - facts: [`era-2020-school.press-mentions-2021-2024`](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)
+  - legacy-source: [All_Memory:era-2020-school.yaml#L58-L70](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/era-2020-school.yaml#L58-L70)
+
+- **B** (RU): `brain/facts/public-claims.yaml:618-624`: это не 29 независимых публикаций; часть материалов написана людьми ASRP (в записи — «около половины», по новому счёту — 8 из 28 прочитанных)
+  - facts: [`public-claims.press-third-party-mentions`](../docs/facts/public-claims.md#public-claims.press-third-party-mentions)
+  - legacy-source: [All_Memory:public-claims.yaml#L618-L624](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/public-claims.yaml#L618-L624)
+
+Resolution (RU): Обе записи согласованы: это 29 материалов архива, а не 29 независимых публикаций; 8 из 28 прочитанных написаны людьми ASRP или при их участии.
+
+Basis: round-2 register, row 158 (reconstructed)
+
+Deciding role (RU): Редактор классификации пресс-упоминаний
+
+### U8
+
+type `F-VER` · importance M · status `resolved:A+B`
+
+Origin: round-2 register, row 159
+
+- **A** (RU): `brain/facts/press-mentions-archive-2021-2024.yaml:338` 28 материалов, 23 живых
+  - snapshot (RU): Архив 2021–2024 в отдельной записи памяти
+  - facts: [`press-mentions-archive-2021-2024.live-count-by-reading`](../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.live-count-by-reading)
+  - legacy-source: [All_Memory:press-mentions-archive-2021-2024.yaml#L338-L353](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/press-mentions-archive-2021-2024.yaml#L338-L353)
+
+- **B** (RU): `brain/facts/asrp-media.yaml:243` (29 / 24), `:691` (61 / 51)
+  - snapshot (RU): Два последующих счётчика пресс-архива, поздний за 2026-12-14 в памяти
+  - facts: [`asrp-media.press-archive-24-live-5-not-found`](../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found), [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)
+  - legacy-source: [All_Memory:asrp-media.yaml#L243-L254](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-media.yaml#L243-L254) · [All_Memory:asrp-media.yaml#L691-L704](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-media.yaml#L691-L704)
+
+Resolution (RU): Числа относятся к разным выборкам и датам: 24 из 29 исходных ссылок и 23 из 28 открытых материалов на 10.07.2026; 51 из 61 на 19.12.2026.
+
+Basis: round-2 register, row 159 (reconstructed)
+
+Deciding role (RU): Архивист версий пресс-указателя
+
+### U10
+
+type `SRC, M-H` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 161
+
+- **A** (RU): `brain/facts/asrp-media.yaml:691-695` → `sources/press/README.md:10`, «as of 2026-12-14»
+  - snapshot (RU): 2026-12-14 в памяти
+  - facts: [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)
+  - legacy-source: [All_Memory:asrp-media.yaml#L691-L695](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-media.yaml#L691-L695) · [ASRP.press_Documents:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L10)
+
+- **B** (RU): строка 10 пуста; на `:11` — «as of 2026-12-19»
+  - snapshot (RU): 2026-12-19 в закреплённом хабе
+  - legacy-source: [ASRP.press_Documents:README.md#L11](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11)
+
+Resolution (RU): Факт теперь указывает для проверки ссылок дату 19.12.2026, как строка 11 README архива.
+
+Basis: round-2 register, row 161 (reconstructed)
+
+Deciding role (RU): Редактор дат пресс-архива
+
+### U17
+
+type `M-H, ECHO` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 168
+
+- **A** (RU): `sources/ecosystem-map/README.md:457` «ASRP.drift peer-reviewed publication» (5 повторов в хабе)
+  - snapshot (RU): Маркетинговое заявление о публикации 2024 года
+  - register-only: round-2 register, row 168 — Отсутствует прямой указатель на заявленную рецензируемую статью ASRP.drift 2024 года. (RU)
+  - legacy-source: [Ecosystem_Marketing:README.md#L457](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L457)
+  - crosscheck: [Ecosystem_Marketing:RESEARCH_AND_IP.md#L101](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/RESEARCH_AND_IP.md#L101) · [Research_Hub:asrp-drift.ru.md#L23-L38](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/docs/studies/asrp-drift.ru.md#L23-L38)
+
+- **B** (RU): `brain/facts/pub-dream-synchronisation.yaml:33`, `:216`: это статья о синхронизации снов; журнал не индексируется
+  - snapshot (RU): Библиография статьи о синхронизации снов и проверка метаданных 2026-11-20
+  - facts: [`pub-dream-synchronisation.submit-accept-publish-2024`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.submit-accept-publish-2024), [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)
+  - legacy-source: [All_Memory:pub-dream-synchronisation.yaml#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-dream-synchronisation.yaml#L33) · [All_Memory:pub-dream-synchronisation.yaml#L216](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-dream-synchronisation.yaml#L216)
+
+Resolution (RU): Карта экосистемы больше не говорит о рецензируемой публикации ASRP.drift; в её хронологии за 2024 год стоит статья о синхронизации снов.
+
+Basis: round-2 register, row 168 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L475
+
+Deciding role (RU): Библиограф ASRP.drift
+
+### U20
+
+type `ECHO` · importance M · status `resolved:A+B`
+
+Origin: round-2 register, row 171
+
+- **A** (RU): Числа карты экосистемы — цели по каналам: «target: ≈1M viewers», «target: ≈100K readers» (раньше без слова «target», `sources/ecosystem-map/README.md:724`)
+  - snapshot (RU): Карта экосистемы на публичном gitlink
+  - legacy-source: [Ecosystem_Marketing:README.md#L724](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L724)
+
+- **B** (RU): `brain/facts/youtube-asrptech.yaml`: 447 подписчиков, 27 тыс. просмотров
+  - snapshot (RU): 2026-Q2, самоотчёт канала по записи памяти
+  - facts: [`youtube-asrptech.main-reach`](../docs/facts/youtube-asrptech.md#youtube-asrptech.main-reach)
+  - legacy-source: [All_Memory:youtube-asrptech.yaml#L4-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/youtube-asrptech.yaml#L4-L16)
+
+Resolution (RU): Числа карты экосистемы теперь помечены как цель (target), а не как охват. 447 подписчиков — самоотчёт канала за второй квартал 2026 года.
+
+Basis: round-2 register, row 171 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L749
+
+Deciding role (RU): Аудитор метрик медиа
+
+### U21
+
+type `F-F` · importance L · status `resolved:B`
+
+Origin: round-2 register, row 172
+
+- **A** (RU): «группа из семи человек» (`public-claims`, пресса)
+  - snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+  - facts: [`public-claims.seven-person-sync-2024`](../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)
+  - register-only: round-2 register, row 172 — Отдельный публичный указатель в строке реестра отсутствует. (RU)
+
+- **B** (RU): `brain/facts/banchenko-dream-research.yaml:41` — 8 участников
+  - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
+  - facts: [`banchenko-dream-research.dream-sync-experiment-2023`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)
+  - legacy-source: [All_Memory:banchenko-dream-research.yaml#L41-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/banchenko-dream-research.yaml#L41-L57)
+
+Resolution (RU): Статья 2024 года о синхронизации сообщает о восьми участниках. Число семь — слова интервью 10.06.2024, в фактах оно отмечено как заявленное. Почему названо семь, не установлено.
+
+Basis: round-2 register, row 172 (reconstructed)
+
+Evidence needed (RU): Уточнить у автора интервью, о какой группе из семи человек шла речь.
+
+Deciding role (RU): Научный редактор описания выборки
+
+### R3-F0066
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: по лекции, после сильного сдвига остаётся лишь воспоминание «или не остаётся даже воспоминаний, если память недостаточно тренирована».
+  - facts: [`art-of-dreaming-first-gates-2020.assembly-point-fragmentarity`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-fragmentarity)
+  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L152-L155](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L152-L155) · [Arcanum12th_Documents:content.ru.md#L219](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L219)
+
+- **B** (RU): Прежняя готовая фраза выводила отсюда правило: дневник снов надо писать сразу. В лекции этого вывода в указанной строке нет.
+  - facts: [`art-of-dreaming-first-gates-2020.assembly-point-fragmentarity`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-fragmentarity)
+  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L164-L165](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L164-L165) · [All_Memory:art-of-dreaming-first-gates-2020.yaml#L166-L167](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L166-L167)
+
+Resolution (RU): Готовая фраза изменена: она передаёт слова лекции о памяти после сдвига «точки сборки» и больше не выводит из них правило о дневнике снов.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L152-L155; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L219
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0075
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В поле claim и строках 7 и 9 автор утверждает, что сеть образуется у всех спящих во время фазы быстрого сна.
+  - facts: [`art-of-dreaming-first-gates-2020.dreams-lecture-network-claim`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim)
+  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L45-L47](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L45-L47) · [Arcanum12th_Documents:content.ru.md#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L7)
+
+- **B** (RU): Прежняя готовая фраза смягчала тезис («возможно, образуют единую сеть») и связывала его с исследованиями снов ASRP.
+  - facts: [`art-of-dreaming-first-gates-2020.dreams-lecture-network-claim`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim)
+  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L56-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L56-L57) · [All_Memory:art-of-dreaming-first-gates-2020.yaml#L58-L59](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L58-L59)
+
+Resolution (RU): Готовая фраза теперь передаёт тезис как утверждение автора и оговаривает, что измерений у людей в лекции нет.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L45-L47; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L7
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0080
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: сведения о шишковидной железе пересказаны «without references» (без ссылок).
+  - facts: [`art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology)
+  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L301-L303](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L301-L303)
+
+- **B** (RU): В строках 117 и 381 лекции стоят ссылки на статьи Википедии о триптофане, мелатонине и серотонине.
+  - crosscheck: [Arcanum12th_Documents:content.en.md#L117](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L117) · [Arcanum12th_Documents:content.en.md#L381](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L381)
+
+Resolution (RU): Факт исправлен: части о физиологии пересказаны со ссылками, в основном на энциклопедии, а не «без ссылок».
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L301-L303; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L117
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0100
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: подписи в лекции относятся к четырём показанным картам — 13, 15, 17 и 20.
+  - facts: [`artifacts.tarot-as-tuning-glyphs`](../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)
+  - crosscheck: [All_Memory:artifacts.yaml#L220-L223](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L220-L223) · [Arcanum12th_Documents:content.en.md#L207](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207)
+
+- **B** (RU): Прежняя готовая фраза говорила о каждом Старшем аркане.
+  - facts: [`artifacts.tarot-as-tuning-glyphs`](../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)
+  - crosscheck: [All_Memory:artifacts.yaml#L234](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L234) · [All_Memory:artifacts.yaml#L235](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L235)
+
+Resolution (RU): Готовая фраза ограничена четырьмя картами, которые показаны в лекции, и больше не относится ко всей колоде.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L220-L223; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0101
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Статус stated: слова о первом печатном упоминании ASRP.art — заявление, а не доказанный факт.
+  - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
+  - crosscheck: [All_Memory:asrp-art.yaml#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-art.yaml#L7)
+
+- **B** (RU): Прежний claim утверждал первое печатное упоминание без атрибуции: «First print mention of ASRP.art».
+  - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
+  - crosscheck: [All_Memory:asrp-art.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-art.yaml#L5-L6)
+
+Resolution (RU): Первенство было только заявлением и из факта убрано: он сообщает лишь о статье в журнале и её страницах.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-art.yaml#L7; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-art.yaml#L5-L6
+
+Deciding role (RU): Куратор доказательных статусов
+
+### R3-F0154
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim указывает на одну публикацию без строки о переводчике.
+  - facts: [`asrp-media-2023-lucid-wave.bylines`](../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.bylines)
+  - crosscheck: [All_Memory:asrp-media-2023-lucid-wave.yaml#L239-L241](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L239-L241)
+
+- **B** (RU): Поля en и ru распространяют подпись переводчика-редактора на статьи без оговорки об исключении.
+  - facts: [`asrp-media-2023-lucid-wave.bylines`](../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.bylines)
+  - crosscheck: [All_Memory:asrp-media-2023-lucid-wave.yaml#L248](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L248) · [All_Memory:asrp-media-2023-lucid-wave.yaml#L249](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L249)
+
+Resolution (RU): Готовая фраза теперь даёт счёт: подпись переводчика есть в 18 из 20 текстов, одно интервью подписано иначе, в статье о соннике подписи нет.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L239-L241; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L248
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0263
+
+type `EN-RU` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле en прямо называет март 2025 года первым появлением темы в медиа.
+  - facts: [`asrp-media.hyperbolic-fields-2025-03-12`](../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)
+  - crosscheck: [All_Memory:asrp-media.yaml#L70](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L70)
+
+- **B** (RU): Поле ru датирует появление темы в медиа мартом 2025 года без прямого утверждения о первенстве.
+  - facts: [`asrp-media.hyperbolic-fields-2025-03-12`](../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)
+  - crosscheck: [All_Memory:asrp-media.yaml#L71](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L71)
+
+Resolution (RU): Утверждение о первом появлении темы убрано из английской фразы. Обе фразы дают только дату интервью, 12.03.2025.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L70; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L71
+
+Deciding role (RU): Редактор двуязычных формулировок
+
+### R3-F0267
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: при обходе 09.07.2026 на главной и странице о проекте ASRP.media счётчика «100+ статей / 13 языков» нет.
+  - facts: [`asrp-media.landing-shell-no-100-articles-claim`](../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)
+  - crosscheck: [All_Memory:asrp-media.yaml#L212-L213](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L212-L213)
+
+- **B** (RU): Прежняя готовая фраза говорила обо всём сайте asrp.media и без даты.
+  - facts: [`asrp-media.landing-shell-no-100-articles-claim`](../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)
+  - crosscheck: [All_Memory:asrp-media.yaml#L221](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L221) · [All_Memory:asrp-media.yaml#L222](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L222)
+
+Resolution (RU): Готовая фраза ограничена обходом сайта 09.07.2026.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L212-L213; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L221
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0273
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim описывает участников разных профессий в 29 документах, включая организаторов и автора художественного текста.
+  - facts: [`asrp-media.outside-voices-register`](../docs/facts/asrp-media.md#asrp-media.outside-voices-register)
+  - crosscheck: [All_Memory:asrp-media.yaml#L543-L548](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L543-L548)
+
+- **B** (RU): Поля en и ru описывают интервью с исследователями с 2023 года. Для одного из приведённых интервью издатель указывает дату записи в 2021 году (строка 13 источника).
+  - facts: [`asrp-media.outside-voices-register`](../docs/facts/asrp-media.md#asrp-media.outside-voices-register)
+  - crosscheck: [All_Memory:asrp-media.yaml#L559-L560](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L559-L560) · [All_Memory:asrp-media.yaml#L561-L562](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L561-L562) · [ASRP.media_Documents:content.en.md#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L13)
+
+Resolution (RU): Фраза об интервью с 2023 года убрана: факт говорит о 29 прочитанных материалах.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L543-L548; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L559-L560
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0275
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: 51 рабочая ссылка из 61 — по проверке на 14.12.2026.
+  - facts: [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)
+  - crosscheck: [All_Memory:asrp-media.yaml#L692-L693](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L692-L693)
+
+- **B** (RU): В строке 11 те же счётчики приведены на 19.12.2026. Строка 20 также указывает эту дату для последней зарегистрированной проверки.
+  - crosscheck: [ASRP.press_Documents:README.md#L11](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11) · [ASRP.press_Documents:README.md#L20](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L20)
+
+Resolution (RU): Факт теперь указывает для проверки ссылок дату 19.12.2026.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L692-L693; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0317
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: три DOI в Crossref имеют тип dataset; регистрация в Crossref не означает рецензирования.
+  - facts: [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)
+  - crosscheck: [All_Memory:asrp-science.yaml#L182-L185](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L182-L185)
+
+- **B** (RU): В en и ru отсутствие рецензирования приписано самим трём публикациям.
+  - facts: [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)
+  - crosscheck: [All_Memory:asrp-science.yaml#L197](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L197) · [All_Memory:asrp-science.yaml#L198](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L198)
+
+Resolution (RU): Готовая фраза теперь говорит, что рецензирование не задокументировано, а не что его не было.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L182-L185; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L197
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0318
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: проверка 20.11.2026 шести журналов: ни один не найден в DOAJ и NLM Catalog; у одного есть российские перечни.
+  - facts: [`asrp-science.external-venues-summary-2026-11-20`](../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)
+  - crosscheck: [All_Memory:asrp-science.yaml#L202-L207](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L202-L207)
+
+- **B** (RU): Прежняя готовая фраза говорила о статьях ASRP вообще и называла журналы изданиями открытого доступа.
+  - facts: [`asrp-science.external-venues-summary-2026-11-20`](../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)
+  - crosscheck: [All_Memory:asrp-science.yaml#L218-L219](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L218-L219) · [All_Memory:asrp-science.yaml#L220-L221](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L220-L221)
+
+Resolution (RU): Готовая фраза теперь даёт дату проверки, число статей и названия каталогов.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L202-L207; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L218-L219
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0324
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim относит характеристику «спекулятивный» к пятому аспекту.
+  - facts: [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5)
+  - crosscheck: [All_Memory:asrp-science.yaml#L51-L52](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L51-L52)
+
+- **B** (RU): Поле en распространяет эту характеристику на статью в целом.
+  - facts: [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5)
+  - crosscheck: [All_Memory:asrp-science.yaml#L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L58)
+
+Resolution (RU): Обе фразы относят слово «спекулятивный» только к пятому аспекту статьи.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L51-L52; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L58
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0380
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле status помечает составную запись как refuted.
+  - facts: [`crystals-chakras-article-2025.lai-2012-checked-against-primary`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)
+  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L250](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L250)
+
+- **B** (RU): Строка 123 статьи подтверждает первую часть claim: статья действительно сообщает об усилении у 18 из 20. В строке 119 видна ссылка на доклад, но его собственная таблица результатов в выдержках отсутствует.
+  - facts: [`crystals-chakras-article-2025.lai-2012-checked-against-primary`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)
+  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L245-L249](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L245-L249) · [Arcanum12th_Documents:content.ru.md#L119](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L119) · [Arcanum12th_Documents:content.ru.md#L123](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L123)
+
+Resolution (RU): Поле claim теперь содержит только утверждение статьи, и статус refuted относится к нему. Числа первичного доклада (11, 7 и 2 из 20) приведены в готовой фразе.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L250; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L245-L249
+
+Deciding role (RU): Куратор доказательных статусов
+
+### R3-F0381
+
+type `ST-W` · importance M · status `resolved:A+B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: контрольный предмет и ослепление в статье не упомянуты. Прежние готовые фразы писали шире: контрольное условие не описано.
+  - facts: [`crystals-chakras-article-2025.lai-2012-eeg-as-reported`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported)
+  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L143-L145](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L143-L145)
+
+- **B** (RU): Строка 139 прямо называет контрольное условие. В видимых фрагментах контрольный предмет и ослепление не упомянуты.
+  - facts: [`crystals-chakras-article-2025.lai-2012-eeg-as-reported`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported)
+  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L155-L156](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L155-L156) · [All_Memory:crystals-chakras-article-2025.yaml#L157-L158](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L157-L158) · [Arcanum12th_Documents:content.ru.md#L139](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139)
+
+Resolution (RU): Готовая фраза теперь различает сравнение с записью без касания и отсутствие контрольного предмета, имитации и ослепления.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L143-L145; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L155-L156
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0418
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: курс «The First Gates» шёл с 27.06.2020 по 08.08.2020.
+  - facts: [`era-2020-school.first-gates-course-2020`](../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)
+  - crosscheck: [All_Memory:era-2020-school.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L5-L6) · [Arcanum12th_Documents:content.en.md#L139](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139)
+
+- **B** (RU): Прежняя готовая фраза называла этот курс первым курсом Банченко по сновидениям.
+  - facts: [`era-2020-school.first-gates-course-2020`](../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)
+  - crosscheck: [All_Memory:era-2020-school.yaml#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L12) · [All_Memory:era-2020-school.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L13)
+
+Resolution (RU): Слово «первый» убрано: готовая фраза даёт только даты курса по более поздним статьям.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L5-L6; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0419
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В claim совпадение времени названо признаком массового импорта. В строке 8 обоих файлов metadata.yaml совпадает время суток.
+  - facts: [`era-2020-school.first-published-on-medium-facebook`](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)
+  - crosscheck: [All_Memory:era-2020-school.yaml#L104-L106](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L104-L106) · [Arcanum12th_Documents:metadata.yaml#L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L8) · [Arcanum12th_Documents:metadata.yaml#L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml#L8)
+
+- **B** (RU): Краткая формулировка представляет перенос материала как состоявшееся событие.
+  - facts: [`era-2020-school.first-published-on-medium-facebook`](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)
+  - crosscheck: [All_Memory:era-2020-school.yaml#L116](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L116) · [All_Memory:era-2020-school.yaml#L117](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L117)
+
+Resolution (RU): Утверждение о переносе всех материалов убрано: факт относит публикацию на Medium к одному уроку.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L104-L106; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L8
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0420
+
+type `SRC` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim приводит запись как пример стороннего упоминания.
+  - facts: [`era-2020-school.press-mentions-2021-2024`](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)
+  - crosscheck: [All_Memory:era-2020-school.yaml#L59-L60](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L59-L60)
+
+- **B** (RU): В строке 19 эта запись помечена как asrp-publication.
+  - crosscheck: [ASRP.press_Documents:meta.yaml#L19](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L19)
+
+Resolution (RU): Факт больше не называет все 29 материалов сторонними: 8 из 28 прочитанных написаны людьми ASRP или при их участии.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L59-L60; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L19
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0442
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim перечисляет ссылки 30–32 статьи 2024 года и идентифицирует работу [1] в статье 2025 года.
+  - facts: [`gfs.publication-chain-cites`](../docs/facts/gfs.md#gfs.publication-chain-cites)
+  - crosscheck: [All_Memory:gfs.yaml#L69-L71](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L69-L71)
+
+- **B** (RU): Поля en и ru распространяют этот порядок цитирования на каждую последующую статью всей серии.
+  - facts: [`gfs.publication-chain-cites`](../docs/facts/gfs.md#gfs.publication-chain-cites)
+  - crosscheck: [All_Memory:gfs.yaml#L80](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L80) · [All_Memory:gfs.yaml#L81](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L81)
+
+Resolution (RU): Готовая фраза теперь перечисляет ссылки двух статей и не распространяет вывод на всю серию.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L69-L71; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L80
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0451
+
+type `F-F` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В строке 26 манифест передаёт первоначальную подпись группы для части снимков.
+  - facts: [`hyperbolic-agricultural.incoming-batch-2026-07-08`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)
+  - question-origin: [All_Memory:hyperbolic-agricultural.yaml#L328](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L328)
+  - crosscheck: [Hyperbolic_Field_Agricultural_Study:MANIFEST.md#L26](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L26)
+
+- **B** (RU): В строке 27 манифест передаёт исправление этой подписи. В строках 34–35 указано, что исправление учтено.
+  - crosscheck: [Hyperbolic_Field_Agricultural_Study:MANIFEST.md#L34-L38](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L34-L38)
+
+Resolution (RU): Решение касается подписи трёх кадров микроскопии. Манифест сам приводит исправление исследователя: «17+19+фрактал» следует читать как только канал 17; в строках 34–35 оно учтено. Строка 26 сохраняет исходную подпись как историю.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L26-L29; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L34-L38
+
+Deciding role (RU): Куратор сверки источников
+
+### R3-F0475
+
+type `SRC` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Факт сообщает, что различие по зелёному цвету из набора от 02.07 не воспроизвелось.
+  - facts: [`hyperbolic-agricultural.s-agr-3`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)
+  - crosscheck: [All_Memory:hyperbolic-agricultural.yaml#L84-L86](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L84-L86)
+
+- **B** (RU): В строке 19 отчёт сообщает, что 2 июля различия в цвете не обнаружили. Строка 68 также сообщает об отсутствии различия в текущем сравнении.
+  - crosscheck: [Hyperbolic_Field_Agricultural_Study:report_en.md#L19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L19) · [Hyperbolic_Field_Agricultural_Study:report_en.md#L68](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L68)
+  - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
+
+Resolution (RU): Верно, что различие по зелёному цвету из набора от 02.07 не воспроизвелось (строка 71 отчёта от 03.07). Строка 19 того же отчёта неточно пересказывает отчёт от 02.07: тот сообщал, что обработанные образцы зеленее.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L71
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0483
+
+type `SRC` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Прежний claim: число доноров и операторов в данных не найдено, отчёт говорит только о 19 наборах.
+  - facts: [`hyperbolic-blood-plasma.c19-data-unlocated`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)
+  - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L366-L367](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L366-L367)
+
+- **B** (RU): Строка 187 отчёта: модель обучают на фото четырёх других пациентов и проверяют на наборах исключённого.
+  - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L187](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L187)
+
+Resolution (RU): Факт исправлен: 19 триплетов получены от 5 доноров, как в отчёте. Число операторов по-прежнему не записано.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L366-L367; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L187
+
+Evidence needed (RU): Сверить с авторами: в статье 003 названы семь доноров с полными триплетами, в таблице отчёта — пять.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0517
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Прежний claim: за значением p = 0,027 стоит неслепой анализ без статистического теста.
+  - facts: [`hyperbolic-blood-plasma.s-blp-5`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-5)
+  - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L150-L152](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L150-L152)
+
+- **B** (RU): Отчёт (строки 11 и 260): слепые результаты — основное свидетельство, неслепые вынесены в раздел 6.
+  - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L11](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L11) · [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L260](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L260)
+
+Resolution (RU): Факт исправлен по отчётам: p = 0,027 получено в одном слепом прогоне, односторонний биномиальный тест назван. При пересчёте он даёт 0,024.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L150-L152; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L11
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0522
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: osf.io/m9h6g — протокол DAAT Crystal v1.3.
+  - facts: [`hyperbolic-daat-crystal.osf-m9h6g`](../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)
+  - crosscheck: [All_Memory:hyperbolic-daat-crystal.yaml#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-daat-crystal.yaml#L5)
+
+- **B** (RU): По API OSF m9h6g — учётная запись пользователя, а не протокол и не регистрация.
+  - facts: [`hyperbolic-daat-crystal.osf-m9h6g`](../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)
+  - question-origin: [All_Memory:hyperbolic-daat-crystal.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-daat-crystal.yaml#L4)
+
+Resolution (RU): Факт имеет статус refuted: m9h6g — учётная запись пользователя OSF, а не протокол и не регистрация.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-daat-crystal.yaml#L5; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-daat-crystal.yaml#L4
+
+Evidence needed (RU): Получить идентификатор самой регистрации, если она существует.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0530
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: предрегистрация 10.17605/OSF.IO/JGT3H охватывает и исследование икры.
+  - facts: [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)
+  - crosscheck: [All_Memory:hyperbolic-fish-caviar.yaml#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-fish-caviar.yaml#L5)
+
+- **B** (RU): По API OSF Jgt3h — проект об исследовании дрожжей, а не регистрация.
+  - facts: [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)
+  - question-origin: [All_Memory:hyperbolic-fish-caviar.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-fish-caviar.yaml#L4)
+
+Resolution (RU): Факт имеет статус refuted: osf.io/Jgt3h — проект OSF, а не регистрация. Идентификатор регистрации для исследования икры не задокументирован.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-fish-caviar.yaml#L5; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-fish-caviar.yaml#L4
+
+Evidence needed (RU): Получить идентификатор самой регистрации, если она существует.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0531
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: osf.io/Jgt3h — предрегистрация исследований растений и икры.
+  - facts: [`hyperbolic-plants.osf-prereg-jgt3h`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)
+  - crosscheck: [All_Memory:hyperbolic-plants.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L5-L6)
+
+- **B** (RU): По API OSF Jgt3h — проект об исследовании дрожжей, а не регистрация.
+  - facts: [`hyperbolic-plants.osf-prereg-jgt3h`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)
+  - question-origin: [All_Memory:hyperbolic-plants.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L4)
+
+Resolution (RU): Факт имеет статус refuted: osf.io/Jgt3h — проект OSF, а не регистрация. Идентификатор регистрации для исследования растений не задокументирован.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L5-L6; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L4
+
+Evidence needed (RU): Получить идентификатор самой регистрации, если она существует.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0532
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim ограничивает вывод материалами, найденными к 20 ноября 2026 года, и оставляет связь названий открытой.
+  - facts: [`hyperbolic-plants.pilot-data-lives-in-agricultural`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)
+  - crosscheck: [All_Memory:hyperbolic-plants.yaml#L19-L21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L19-L21)
+
+- **B** (RU): Поля en и ru относят все известные данные к пилоту. Строка 3 отдельно перечисляет более позднюю серию вне исторического подсчёта.
+  - facts: [`hyperbolic-plants.pilot-data-lives-in-agricultural`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)
+  - crosscheck: [All_Memory:hyperbolic-plants.yaml#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L28) · [All_Memory:hyperbolic-plants.yaml#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L29) · [Hyperbolic_Field_Agricultural_Study:PILOT.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L3)
+
+Resolution (RU): Готовая фраза ограничена материалами, найденными к 20.11.2026, и не относит их к пилоту.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L19-L21; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L28
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0556
+
+type `ST-W` · importance M · status `resolved:A+B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: корреляция счёта и слепой оценки на поле при 100× — 0,81; медианы слепой оценки: CH17 500, CH0 310, CH19 290, CH21 200.
+  - facts: [`hyperbolic-saccharomyces.llm-median-crosscheck`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)
+  - crosscheck: [All_Memory:hyperbolic-saccharomyces.yaml#L403-L405](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L403-L405)
+
+- **B** (RU): В таблице отчёта крайние позиции совпадают, а средние группы у счётчика и слепой оценки расположены в обратном порядке (строки 173, 176 и 178).
+  - facts: [`hyperbolic-saccharomyces.llm-median-crosscheck`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)
+  - crosscheck: [All_Memory:hyperbolic-saccharomyces.yaml#L411](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L411) · [All_Memory:hyperbolic-saccharomyces.yaml#L412](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L412) · [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L173-L176](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L173-L176)
+
+Resolution (RU): Верны и числа факта, и таблица отчёта: крайние группы совпадают, средние у счётчика и слепой оценки стоят в обратном порядке. Фраза об одинаковом порядке убрана.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L403-L405; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L411
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0635
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim ограничивает первенство найденными текстами корпуса и оставляет порядок публикаций открытым.
+  - facts: [`mental-object.first-appearance`](../docs/facts/mental-object.md#mental-object.first-appearance)
+  - crosscheck: [All_Memory:mental-object.yaml#L18-L20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L18-L20)
+
+- **B** (RU): Прежняя готовая фраза говорила без оговорки: идея впервые встречается в декабре 2024 года.
+  - facts: [`mental-object.first-appearance`](../docs/facts/mental-object.md#mental-object.first-appearance)
+  - crosscheck: [All_Memory:mental-object.yaml#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L29) · [All_Memory:mental-object.yaml#L30](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L30)
+
+Resolution (RU): Готовая фраза говорит о самом раннем найденном употреблении и оставляет порядок публикаций открытым.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L18-L20; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L29
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0645
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim называет запись пререгистрацией от 22 апреля 2026 года.
+  - facts: [`osf.prereg-jgt3h-2026-04-22`](../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)
+  - crosscheck: [All_Memory:osf.yaml#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/osf.yaml#L5)
+
+- **B** (RU): По API OSF Jgt3h — проект, созданный 28.03.2026, а не регистрация.
+  - facts: [`osf.prereg-jgt3h-2026-04-22`](../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)
+  - question-origin: [All_Memory:osf.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/osf.yaml#L4)
+
+Resolution (RU): Факт имеет статус refuted: osf.io/Jgt3h — проект OSF, созданный 28.03.2026, а не регистрация.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/osf.yaml#L5; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/osf.yaml#L4
+
+Evidence needed (RU): Получить идентификатор самой регистрации, если она существует.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0673
+
+type `SRC` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim приписывает архивной заметке упоминание института и NeuroIDSS.
+  - facts: [`press-2022-02-22-future-belongs-to-dreams.what`](../docs/facts/press-2022-02-22-future-belongs-to-dreams.md#press-2022-02-22-future-belongs-to-dreams.what)
+  - crosscheck: [All_Memory:press-2022-02-22-future-belongs-to-dreams.yaml#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2022-02-22-future-belongs-to-dreams.yaml#L5-L7)
+
+- **B** (RU): В полном значении status_note упомянут совместный проект с институтом. Название NeuroIDSS в этом поле отсутствует (строка 11 источника).
+  - crosscheck: [ASRP.press_Documents:meta.yaml#L10-L12](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L10-L12)
+
+Resolution (RU): Название NeuroIDSS убрано из факта. Остались слова о совместном проекте с институтом РАН.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2022-02-22-future-belongs-to-dreams.yaml#L5-L7; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L10-L12
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0690
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В claim и строке 43 документ назван эссе. Год в этой строке отсутствует, а численный результат сообщают представители компании.
+  - facts: [`press-2024-06-10-economy-of-dreams.tdi-advertising`](../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)
+  - crosscheck: [All_Memory:press-2024-06-10-economy-of-dreams.yaml#L56-L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L56-L58) · [ASRP.press_Documents:article.en.md#L43](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43)
+
+- **B** (RU): Поля en и ru называют документ открытым письмом 2021 года и опускают источник численного результата.
+  - facts: [`press-2024-06-10-economy-of-dreams.tdi-advertising`](../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)
+  - crosscheck: [All_Memory:press-2024-06-10-economy-of-dreams.yaml#L65-L66](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L65-L66) · [All_Memory:press-2024-06-10-economy-of-dreams.yaml#L67-L68](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L67-L68)
+
+Resolution (RU): Готовая фраза теперь называет документ эссе, не указывает год и оговаривает, что источник теста не назван.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L56-L58; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0744
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: p = 0,027 не выдерживает поправки на множественные сравнения.
+  - facts: [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)
+  - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L42-L43](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L42-L43)
+
+- **B** (RU): Прежняя готовая фраза говорила слабее: поправки не было.
+  - facts: [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)
+  - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L51](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L51) · [All_Memory:pub-chrono-regulatory.yaml#L52](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L52)
+
+Resolution (RU): Готовая фраза теперь говорит, что результат не выдерживает поправки на множественные сравнения.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L42-L43; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L51
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0770
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: журнал не найден в DOAJ и NLM Catalog; об открытом доступе ничего не сказано.
+  - facts: [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)
+  - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L216-L219](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L216-L219)
+
+- **B** (RU): Прежние готовые фразы называли весь журнал журналом открытого доступа.
+  - facts: [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)
+  - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L230-L231](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L230-L231) · [All_Memory:pub-dream-synchronisation.yaml#L232-L233](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L232-L233)
+
+Resolution (RU): Слова «журнал открытого доступа» убраны из готовых фраз; остались дата проверки и названия каталогов.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L216-L219; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L230-L231
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0782
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim утверждает, что номера ссылок в тексте сдвинуты на одну позицию.
+  - facts: [`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited)
+  - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L195-L199](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L195-L199)
+
+- **B** (RU): В статье номера [34], [35] и [36] стоят у Карденьи, Моссбридж с Радином и Бема — как в списке литературы.
+  - facts: [`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited)
+  - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L194](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L194)
+
+Resolution (RU): Факт исправлен: номера ссылок [34], [35] и [36] в тексте совпадают со списком литературы.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L195-L199; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L194
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0785
+
+type `F-F` · importance M · status `resolved:A+B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): На с. 1 указаны получение 21 июня, принятие 30 июня и публикация 4 июля 2024 года.
+  - facts: [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)
+  - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L50](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L50)
+  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
+
+- **B** (RU): Crossref указывает для той же статьи 30 июня 2024 года.
+  - facts: [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)
+  - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L50](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L50)
+
+Resolution (RU): 30.06.2024 — дата онлайн-публикации по Crossref, 04.07.2024 — дата публикации, напечатанная в статье.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L50
+
+Deciding role (RU): Куратор сверки источников
+
+### R3-F0797
+
+type `SRC` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: журнал не найден в DOAJ и NLM Catalog; об открытом доступе ничего не сказано.
+  - facts: [`pub-grivtsova-stress.venue-status-2026-11-20`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
+  - crosscheck: [All_Memory:pub-grivtsova-stress.yaml#L96-L99](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L96-L99)
+
+- **B** (RU): Прежние готовые фразы называли весь журнал журналом открытого доступа.
+  - facts: [`pub-grivtsova-stress.venue-status-2026-11-20`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
+  - question-origin: [All_Memory:pub-grivtsova-stress.yaml#L95](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L95)
+
+Resolution (RU): Слова «журнал открытого доступа» убраны из готовых фраз; остались дата проверки и названия каталогов.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L96-L99; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L95
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0821
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Прежний claim: проверка реальности каждый час и «handwritten» дневник снов.
+  - facts: [`pub-lucid-dreaming-induction.routine-components`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)
+  - crosscheck: [All_Memory:pub-lucid-dreaming-induction.yaml#L168-L172](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L168-L172)
+
+- **B** (RU): Статья, с. 6: каждый час только в первые два дня, затем каждые два и три часа.
+  - facts: [`pub-lucid-dreaming-induction.routine-components`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)
+  - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L167](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L167)
+
+Resolution (RU): Факт исправлен по с. 6 статьи: каждый час — только в первые два дня, затем каждые два и три часа. Слово «handwritten» убрано.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L168-L172; https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0843
+
+type `ST-W` · importance M · status `resolved:A+B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поля en и ru объявляют формулировку ненайденной на основании отсутствия численного размера базы.
+  - facts: [`public-claims.dream-matching-database-2023`](../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)
+  - crosscheck: [All_Memory:public-claims.yaml#L880](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L880)
+
+- **B** (RU): В строке 17 автор прямо пишет об обучении модели на «обширной базе». Указанный диапазон начинается с раздела о применении модели.
+  - facts: [`public-claims.dream-matching-database-2023`](../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)
+  - crosscheck: [All_Memory:public-claims.yaml#L886](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L886) · [All_Memory:public-claims.yaml#L887](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L887) · [ASRP.press_Documents:article.en.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L17)
+
+Resolution (RU): Готовая фраза теперь сообщает оба обстоятельства: статья называет базу обширной, но не указывает её размер.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L880; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L886
+
+Evidence needed (RU): Узнать у авторов размер базы снов.
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0906
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Согласно claim и строке 41 README, структуру запланировали, но ещё не создали.
+  - facts: [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4)
+  - crosscheck: [All_Memory:qtdsa.yaml#L82-L83](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L82-L83) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L41](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L41)
+
+- **B** (RU): Поле en описывает структуру как неопубликованную. Строка 44 относит этот статус к составу команды.
+  - facts: [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4)
+  - crosscheck: [All_Memory:qtdsa.yaml#L89](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L89) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L44](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L44)
+
+Resolution (RU): Готовая фраза исправлена: структура репозитория не создана, а состав команды не опубликован.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L82-L83; https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L41
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0912
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim говорит об отсутствии группы без вмешательства.
+  - facts: [`ref-aspy-2020-ildis.finding`](../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)
+  - crosscheck: [All_Memory:ref-aspy-2020-ildis.yaml#L19-L23](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L19-L23)
+
+- **B** (RU): Прежняя готовая фраза говорила шире: «контрольной группы не было».
+  - facts: [`ref-aspy-2020-ildis.finding`](../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)
+  - crosscheck: [All_Memory:ref-aspy-2020-ildis.yaml#L32-L33](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L32-L33) · [All_Memory:ref-aspy-2020-ildis.yaml#L34-L35](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L34-L35)
+
+Resolution (RU): Готовая фраза теперь говорит об отсутствии группы без вмешательства, а не контрольной группы вообще.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L19-L23; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L32-L33
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0938
+
+type `ST-W` · importance M · status `resolved:A+B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: статья вышла онлайн 24.10.2009; PubMed указывает исправление 2011 года.
+  - facts: [`ref-jain-mills-2010-biofield.record`](../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)
+  - crosscheck: [All_Memory:ref-jain-mills-2010-biofield.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L5-L6)
+
+- **B** (RU): Прежняя готовая фраза указывала только 2010 год и выпуск 17:1.
+  - facts: [`ref-jain-mills-2010-biofield.record`](../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)
+  - crosscheck: [All_Memory:ref-jain-mills-2010-biofield.yaml#L15](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L15) · [All_Memory:ref-jain-mills-2010-biofield.yaml#L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L16)
+
+Resolution (RU): Обе даты верны: онлайн-публикация 24.10.2009, выпуск 17(1) — 2010 год. Готовая фраза теперь приводит обе и исправление 2011 года.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L5-L6; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L15
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0939
+
+type `SRC` · importance M · status `resolved:B` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Прежний claim называл две статьи единственной внешней биологией в исследовании дрожжей.
+  - facts: [`ref-jorgensen-tyers-2004-growth-division.asrp-use`](../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.asrp-use)
+  - crosscheck: [All_Memory:ref-jorgensen-tyers-2004-growth-division.yaml#L21-L24](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jorgensen-tyers-2004-growth-division.yaml#L21-L24)
+
+- **B** (RU): Строка 203 отчёта ссылается ещё на две внешние работы.
+  - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L203](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203)
+
+Resolution (RU): Факт исправлен: тот же абзац отчёта ссылается ещё на две внешние работы, поэтому слов «единственные источники» больше нет.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jorgensen-tyers-2004-growth-division.yaml#L21-L24; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F0975
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: расчётные времена декогеренции 10⁻¹³–10⁻²⁰ с против динамических 10⁻³–10⁻¹ с.
+  - facts: [`ref-tegmark-2000-decoherence.finding`](../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)
+  - crosscheck: [All_Memory:ref-tegmark-2000-decoherence.yaml#L20-L22](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L20-L22)
+
+- **B** (RU): Прежняя готовая фраза обобщала: квантовые состояния распадаются «примерно в десять миллиардов раз быстрее, чем нужно для мышления».
+  - facts: [`ref-tegmark-2000-decoherence.finding`](../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)
+  - crosscheck: [All_Memory:ref-tegmark-2000-decoherence.yaml#L31-L32](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L31-L32) · [All_Memory:ref-tegmark-2000-decoherence.yaml#L33-L34](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L33-L34)
+
+Resolution (RU): Готовая фраза теперь приводит расчётные времена и вывод статьи с атрибуцией.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L20-L22; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L31-L32
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F1012
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim приписывает чтению перемену во взглядах автора и начало групповых опытов.
+  - facts: [`school-essays-magic-worldview-2020-2023.memoir-pieces`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)
+  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L212-L216](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L212-L216)
+
+- **B** (RU): Прежняя готовая фраза говорила, что интерес основателя к сновидениям начался с книги Кастанеды.
+  - facts: [`school-essays-magic-worldview-2020-2023.memoir-pieces`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)
+  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L228](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L228) · [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L229](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L229)
+
+Resolution (RU): Готовая фраза теперь сообщает только о ночи чтения и начале групповых опытов.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L212-L216; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L228
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F1018
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В claim и строке 109 выражение «терминал доступа» относится к связи предмета с тотемом.
+  - facts: [`school-essays-magic-worldview-2020-2023.totem-2021`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)
+  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L91-L94](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L91-L94) · [Arcanum12th_Documents:content.en.md#L109](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/totem-or-magical-animal-of-power/content.en.md#L109)
+
+- **B** (RU): Прежняя готовая фраза толковала «терминал доступа» как образ связи предмета с состоянием.
+  - facts: [`school-essays-magic-worldview-2020-2023.totem-2021`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)
+  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L106-L107](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L106-L107) · [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L108-L109](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L108-L109)
+
+Resolution (RU): Готовая фраза теперь связывает «терминал доступа» с тотемом, как в уроке.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L91-L94; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/totem-or-magical-animal-of-power/content.en.md#L109
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F1020
+
+type `ST-W` · importance M · status `resolved:A` · `open_question`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Claim относит испытания к образовательным сценариям. Строка 1 описывает прототип, строка 51 — применение результатов на собственной платформе.
+  - facts: [`school-hub-tech-and-research-articles-2025-2026.adk-agent-course`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)
+  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L58-L59](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L58-L59) · [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1) · [Arcanum12th_Documents:content.en.md#L51](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L51)
+
+- **B** (RU): Прежняя готовая фраза говорила, что агентов испытывали на самой школьной платформе.
+  - facts: [`school-hub-tech-and-research-articles-2025-2026.adk-agent-course`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)
+  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L68](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L68) · [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L69](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L69)
+
+Resolution (RU): Готовая фраза теперь говорит об образовательных сценариях и прототипе; работа агентов на платформе передана как слова автора.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L58-L59; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F1027
+
+type `EN-RU` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В поле en слово «argues» передаёт позицию обзора о будущем нейроинтерфейсов.
+  - facts: [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)
+  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L100-L101](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L100-L101)
+
+- **B** (RU): В поле ru слово «доказывает» приписывает тому же обзору доказательство этой позиции.
+  - facts: [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)
+  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L102-L103](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L102-L103)
+
+Resolution (RU): Слово «доказывает» убрано: обе фразы говорят, что обзор предлагает направление на будущее.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L100-L101; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L102-L103
+
+Deciding role (RU): Редактор двуязычных формулировок
+
+### R3-F1065
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim описывает поиск на 20 ноября 2026 года, при котором не нашли опубликованной независимой проверки конкретных утверждений.
+  - facts: [`three-dimensional-time.kletetschka-reception`](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)
+  - crosscheck: [All_Memory:three-dimensional-time.yaml#L44-L48](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L44-L48)
+
+- **B** (RU): Прежние готовые фразы говорили, что теорию никто не проверял.
+  - facts: [`three-dimensional-time.kletetschka-reception`](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)
+  - crosscheck: [All_Memory:three-dimensional-time.yaml#L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L57) · [All_Memory:three-dimensional-time.yaml#L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L58)
+
+Resolution (RU): Готовая фраза ограничена поиском 20.11.2026 и расчётами масс частиц.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L44-L48; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L57
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F1074
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): claim: измеренные периоды полураспада пяти известных изотопов — от 20 мс до примерно 0,65 с (в NUBASE2020 — 0,84 с).
+  - facts: [`uap-literature-base.moscovium-half-lives`](../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)
+  - crosscheck: [All_Memory:uap-literature-base.yaml#L22-L23](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L22-L23) · [UAP_Reverse_Engineering_Study:README.md#L46](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/README.md#L46) · [UAP_Reverse_Engineering_Study:README.md#L48-L52](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/README.md#L48-L52)
+
+- **B** (RU): Прежняя русская фраза говорила обо всех изотопах без слов «измеренные»; английская — «менее примерно одной секунды».
+  - facts: [`uap-literature-base.moscovium-half-lives`](../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)
+  - crosscheck: [All_Memory:uap-literature-base.yaml#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L33) · [All_Memory:uap-literature-base.yaml#L34](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L34)
+
+Resolution (RU): Готовая фраза теперь говорит об измеренных периодах полураспада пяти известных изотопов.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L22-L23; https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/README.md#L46
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F1077
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim относит категорию «шар или похожий объект» к 163 из 366 вновь учтённых сообщений. Отчёт оговаривает предварительность характеристики (строки 15-16 источника).
+  - facts: [`uap-literature-base.odni-report-counts`](../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)
+  - crosscheck: [All_Memory:uap-literature-base.yaml#L140-L142](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L140-L142) · [UAP_Reverse_Engineering_Study:odni2022.md#L15-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/odni2022.md#L15-L16)
+
+- **B** (RU): Прежняя готовая фраза говорила, что большинство охарактеризованных сообщений оказались обыденными.
+  - facts: [`uap-literature-base.odni-report-counts`](../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)
+  - crosscheck: [All_Memory:uap-literature-base.yaml#L152](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L152) · [All_Memory:uap-literature-base.yaml#L153-L154](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L153-L154)
+
+Resolution (RU): Готовая фраза теперь даёт счёт: 163 из 366 новых сообщений отнесены к шарам или похожим объектам.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L140-L142; https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/odni2022.md#L15-L16
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F2001
+
+type `F-F` · importance L · status `resolved:B` · `documented_disagreement`
+
+- **A** (RU): Память указывает страницы 67–69 для первой печатной статьи об ASRP.art.
+  - snapshot (RU): Память на 2026-12-24.
+  - facts: [`asrp-media.asrpart-what`](../docs/facts/asrp-media.md#asrp-media.asrpart-what)
+
+- **B** (RU): Архив прессы по странице издателя указывает страницы 66–69 того же номера; русская и английская карточки описывают одну статью.
+  - snapshot (RU): Архив прессы, снимок 1b5ad71. Русская карточка опирается на веб-копию страницы издателя от 2025-03-12, английская — на просмотр страницы в браузере 2026-12-14.
+  - crosscheck: [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/meta.yaml#L13) · [ASRP.press_Documents:README.md#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12)
+
+Resolution (RU): Факты теперь различают два источника: страница издателя указывает с. 66–69, интервью ASRP.media — с. 67–69. Для ссылки на статью использовать 66–69.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/meta.yaml#L13; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12
+
+Evidence needed (RU): Открыть печатный номер «Русская галерея-XXI век» № 6 (48), 2024, или его содержание у издателя и записать страницы статьи.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F2002
+
+type `F-F` · importance M · status `resolved:A+B` · `documented_disagreement`
+
+- **A** (RU): Поиск 2026-11-21 не нашёл независимых материалов об ASRP за 2024–2026 годы; все находки написаны людьми ASRP.
+  - snapshot (RU): Веб-поиск 2026-11-21.
+  - facts: [`asrp-media.no-independent-coverage-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)
+
+- **B** (RU): Архив прессы хранит тексты чужих изданий за те же годы, где ASRP или её основатель упомянуты: «Известия» 2024-09-04, РИА Новости 2025-06-20, колонка на forbes.ru 2026-02-26. Это упоминания и комментарии, а не материалы об ASRP.
+  - snapshot (RU): Архив прессы, снимок 1b5ad71.
+  - facts: [`asrp-press.izvestia-geomagnetic-comment-2024-09-04`](../docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04), [`asrp-press.ria-moon-phases-protocols-since-2021`](../docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021), [`asrp-press.forbes-column-names-asrp-2026-02-26`](../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26)
+  - crosscheck: [ASRP.press_Documents:meta.yaml#L14](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14) · [ASRP.press_Documents:article.ru.md#L75](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75) · [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml#L13)
+
+Resolution (RU): Факт теперь содержит обе части: независимых статей об ASRP поиск не нашёл, но отдельные издания цитируют или упоминают ASRP.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+## Open (198)
 
 ### P2
 
@@ -754,12 +2301,12 @@ type `F-F` · importance L · status `open`
 
 Origin: round-2 register, row 24
 
-- **A** (RU): `brain/facts/copyright-txu002116250.yaml:16-17` «registry page itself was not opened»
+- **A** (RU): `brain/facts/copyright-txu002116250.yaml:19-20` «registry page itself was not opened»
   - snapshot (RU): Проверка памяти 2026-12-19
   - facts: [`copyright-txu002116250.public-record`](../docs/facts/copyright-txu002116250.md#copyright-txu002116250.public-record)
-  - legacy-source: [All_Memory:copyright-txu002116250.yaml#L4-L17](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/copyright-txu002116250.yaml#L4-L17)
+  - legacy-source: [All_Memory:copyright-txu002116250.yaml#L4-L20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/copyright-txu002116250.yaml#L4-L20)
 
-- **B** (RU): `brain/facts/us-copyrights.yaml:22-23` та же запись «Re-opened … (searched 2026-12-20)»
+- **B** (RU): `brain/facts/us-copyrights.yaml:21` та же запись «Re-opened … (searched 2026-12-20)»
   - snapshot (RU): Повторное открытие каталога 2026-12-20 по записи памяти
   - facts: [`us-copyrights.four-registrations`](../docs/facts/us-copyrights.md#us-copyrights.four-registrations), [`us-copyrights.not-a-patent`](../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)
   - legacy-source: [All_Memory:us-copyrights.yaml#L4-L21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/us-copyrights.yaml#L4-L21)
@@ -836,7 +2383,7 @@ Origin: round-2 register, row 35
   - facts: [`ai-agents.public-catalog-entry-2026-12-21`](../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21), [`embedded-systems.public-catalog-entry-2026-12-21`](../docs/facts/embedded-systems.md#embedded-systems.public-catalog-entry-2026-12-21)
   - legacy-source: [All_Memory:ai-agents.yaml#L20-L41](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/ai-agents.yaml#L20-L41) · [All_Memory:embedded-systems.yaml#L19-L38](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/embedded-systems.yaml#L19-L38)
 
-Resolution (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
+Partial conclusion (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
 
 Basis: round-2 register, row 35 (reconstructed)
 
@@ -857,44 +2404,6 @@ Origin: round-2 register, row 36
 
 Deciding role (RU): Аудитор извлечения школьного каталога
 
-### S5
-
-type `ST-W` · importance M · status `open`
-
-Origin: round-2 register, row 37
-
-- **A** (RU): `brain/facts/arcanum12th-education.yaml:117`, `views/briefs/grant.md:598` «two courses … carry most of the lessons»
-  - snapshot (RU): 2026-07-09, июльская сводка в памяти
-  - facts: [`arcanum12th-education.catalogue-lessons-62-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)
-  - legacy-source: [All_Memory:arcanum12th-education.yaml#L117-L131](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L117-L131) · [All_Memory:grant.md#L598](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/views/briefs/grant.md#L598)
-
-- **B** (RU): каталог: 56 + 25 из 201 (≈40 %)
-  - snapshot (RU): Декабрьский каталог в пересказе регистра
-  - register-only: round-2 register, row 37 — Отсутствуют версия каталога, перечень карточек и основание знаменателя 201. (RU)
-
-Evidence needed (RU): Пересчитать долю по закреплённым карточкам обоих курсов и определить знаменатель по датированному перечню программ.
-
-Deciding role (RU): Редактор статистики курсов
-
-### S6
-
-type `P-F, M-H` · importance M · status `open`
-
-Origin: round-2 register, row 38
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `brain/facts/arcanum12th-education.yaml:40` метаданные хаба: 65 статей
-  - facts: [`arcanum12th-education.hub-article-counts-disagree`](../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)
-  - legacy-source: [All_Memory:arcanum12th-education.yaml#L40-L59](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L40-L59)
-
-- **B** (RU): `sources/knowledge/arcanum12th-documents/metadata.yaml:31-34` 68
-  - legacy-source: [Arcanum12th_Documents:metadata.yaml#L31-L34](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L31-L34)
-
-Evidence needed (RU): Привязать оба счётчика к коммитам метаданных и правилам включения статей. Подписать актуальную цифру в готовой фразе.
-
-Deciding role (RU): Куратор метаданных хаба документов
-
 ### S7
 
 type `F-F` · importance L · status `open`
@@ -909,9 +2418,9 @@ Origin: round-2 register, row 39
 
 - **B**: withheld (rests on non-public material)
 
-Resolution (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
+Partial conclusion (RU): Число «50 lines» верно для прежней версии файла. Сейчас в английском файле 49 строк, и последняя сообщает, что машинный перевод неполный. Публичный факт это уже учитывает.
 
-Basis: round-2 register, row 39 (reconstructed)
+Basis: round-2 register, row 39; https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md#L49 (reconstructed)
 
 Deciding role (RU): Куратор переводов хаба документов
 
@@ -937,7 +2446,7 @@ Origin: round-2 register, row 43
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): текст на соседней строке
+- **B** (RU): В статье о курсах строка 161 описывает «The Art of Dreaming - the First Gates», строка 165 — «Artifacts \| Amulets».
   - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
   - register-only: round-2 register, row 43 — Публичные якоря есть для примера. Полный список 21 смещённой ссылки отсутствует. (RU)
   - legacy-source: [Arcanum12th_Documents:content.en.md#L161-L165](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161-L165)
@@ -978,7 +2487,11 @@ Origin: round-2 register, row 47
   - snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
   - register-only: round-2 register, row 47 — Публичное первичное свидетельство отсутствует. (RU)
 
-Evidence needed (RU): Для обеих меток external: ok получить публичный снимок наблюдения или понизить доступность источника в метаданных.
+Partial conclusion (RU): Для лендинга публичный источник есть: главная страница школы ведёт на ASRP.media, её адрес добавлен в факт. Для числа 14 на 09.07.2026 публичного снимка в памяти по-прежнему нет.
+
+Basis: round-2 register, row 47 (reconstructed)
+
+Evidence needed (RU): Для факта о 14 курсах получить публичный снимок каталога на 09.07.2026 или понизить метку external.
 
 Deciding role (RU): Куратор публичной проверяемости школьных фактов
 
@@ -1013,7 +2526,7 @@ Origin: round-2 register, row 69
 
 - **B**: withheld (rests on non-public material)
 
-Resolution (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
+Partial conclusion (RU): Публичный факт исправлен и имеет статус refuted: API OSF возвращает для m9h6g учётную запись пользователя, а не протокол и не регистрацию.
 
 Basis: round-2 register, row 69 (reconstructed)
 
@@ -1032,7 +2545,7 @@ Origin: round-2 register, row 70
 
 - **B**: withheld (rests on non-public material)
 
-Resolution (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
+Partial conclusion (RU): Публичный факт исправлен и имеет статус refuted: osf.io/Jgt3h — проект OSF, а не регистрация, и назван как исследование брожения дрожжей.
 
 Basis: round-2 register, row 70 (reconstructed)
 
@@ -1055,119 +2568,13 @@ Origin: round-2 register, row 71
   - facts: [`hyperbolic-saccharomyces.osf-registration-2026-04-04`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-registration-2026-04-04)
   - legacy-source: [All_Memory:hyperbolic-saccharomyces.yaml#L250-L258](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-saccharomyces.yaml#L250-L258)
 
-Resolution (RU): Фраза «после сбора» выходит за пределы claim. Соседняя запись фиксирует один этап 19–22.04.2026. Полный порядок событий остаётся открытым из-за ограничения доступа к метаданным и неполных сведений о сборе.
+Partial conclusion (RU): Слова «после сбора данных» убраны. Факт сообщает подачу 04.04.2026 и принятие 07.04.2026 по протоколу исследования. Запись OSF не публична, поэтому порядок событий остаётся неподтверждённым.
 
-Basis: round-2 register, row 35 (reconstructed)
+Basis: round-2 register, row 71 (reconstructed)
 
-Evidence needed (RU): Уточнить готовые ответы по содержанию claim. Для порядка событий нужны датированная метаинформация регистрации и границы всего сбора данных.
+Evidence needed (RU): Для порядка событий нужны датированная метаинформация регистрации и границы всего сбора данных.
 
 Deciding role (RU): Куратор хронологии регистрации исследования
-
-### W4
-
-type `EN-RU` · importance H · status `open`
-
-Origin: round-2 register, row 72
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): EN: стадия концепции
-  - register-only: round-2 register, row 72 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): RU: служебная пометка об источнике
-  - register-only: round-2 register, row 72 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Evidence needed (RU): Уточнить ID и диапазон записи, сверить метку стадии с датированной спецификацией и перенести её в RU с той же оговоркой.
-
-Deciding role (RU): Редактор двуязычной карточки QTDSA
-
-### W5
-
-type `EN-RU` · importance M · status `open`
-
-Origin: round-2 register, row 73
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): EN «argues»
-  - register-only: round-2 register, row 73 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): RU «доказывает»
-  - register-only: round-2 register, row 73 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Evidence needed (RU): Привязать обе формулировки к абзацу обзора и передать одинаковую силу утверждения в EN и RU.
-
-Deciding role (RU): Научный редактор перевода обзора
-
-### W6
-
-type `EN-RU` · importance M · status `open`
-
-Origin: round-2 register, row 74
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): EN: аккредитация «stated, not documented here»
-  - register-only: round-2 register, row 74 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): в RU оговорки нет
-  - register-only: round-2 register, row 74 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Deciding role (RU): Редактор заявлений об аккредитации
-
-### W7
-
-type `EN-RU` · importance M · status `open`
-
-Origin: round-2 register, row 75
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): EN: статья «is speculative» целиком
-  - register-only: round-2 register, row 75 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): RU и claim: спекулятивным назван один аспект
-  - register-only: round-2 register, row 75 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Evidence needed (RU): Указать конкретный аспект, названный спекулятивным в исходном тексте, и выровнять область фразы в двух языках.
-
-Deciding role (RU): Научный редактор карточки журнала
-
-### W8
-
-type `ST-W` · importance M · status `open`
-
-Origin: round-2 register, row 76
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): «ASRP holds an accreditation…» без атрибуции
-  - register-only: round-2 register, row 76 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): Сторона в реестре отсутствует.
-  - register-only: round-2 register, row 76 — Сторона B отсутствует в legacy-регистре. (RU)
-
-Evidence needed (RU): Сохранить автора заявления в готовой фразе. Для повышения статуса приложить публичную запись программы об аккредитации.
-
-Deciding role (RU): Редактор карточки партнёрских программ
-
-### W12
-
-type ``say`↔`claim`` · importance M · status `open`
-
-Origin: round-2 register, row 80
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): `say_en`: никто не освещал (абсолютно)
-  - register-only: round-2 register, row 80 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): claim: «не найдено» (ограничено поиском)
-  - register-only: round-2 register, row 80 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Evidence needed (RU): Приложить дату, охват и условия поиска. Сформулировать отсутствие результатов только в пределах этого поиска.
-
-Deciding role (RU): Редактор мониторинга прессы
 
 ### W13
 
@@ -1221,22 +2628,6 @@ Snapshot (RU): Описание в регистре раунда 2. Снимок
 
 Deciding role (RU): Куратор статусов публичных заявлений
 
-### W16
-
-type `Инструкция (RU)` · importance M · status `open`
-
-Origin: round-2 register, row 84
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): `say_en` «Never repeat.»
-  - register-only: round-2 register, row 84 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): в части записей директива только в EN
-  - register-only: round-2 register, row 84 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Deciding role (RU): Редактор шаблонов кратких ответов
-
 ### B1
 
 type `P-F, F-F` · importance H · status `open`
@@ -1249,26 +2640,11 @@ Origin: round-2 register, row 89
 
 - **B**: withheld (rests on non-public material)
 
+Partial conclusion (RU): README репозитория журнала теперь говорит, что журнал издаёт сама ASRP и рецензирование не задокументировано. По записи памяти asrp-science.self-published-journal, рецензируемым его называла прежняя редакция этого README. Фраза стороны A «the journal states it is peer-reviewed» нынешнему README не соответствует.
+
+Basis: round-2 register, row 89; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/README.md#L9 (reconstructed)
+
 Deciding role (RU): Редактор сведений о рецензировании журнала
-
-### B3
-
-type `P-F, ST-W` · importance M · status `open`
-
-Origin: round-2 register, row 91
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `pages/projects/asrp-science-journal.md:38` «**Proven:** self-published»
-  - legacy-source: [All_Memory:asrp-science-journal.md#L38](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/projects/asrp-science-journal.md#L38)
-
-- **B** (RU): `brain/facts/asrp-science.yaml:4` `status: stated`
-  - facts: [`asrp-science.self-published-journal`](../docs/facts/asrp-science.md#asrp-science.self-published-journal)
-  - legacy-source: [All_Memory:asrp-science.yaml#L4-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-science.yaml#L4-L16)
-
-Evidence needed (RU): Указать самоиздание как атрибутированное утверждение и сверить издателя по регистрации DOI и выходным данным выпуска.
-
-Deciding role (RU): Редактор страницы журнала
 
 ### B4
 
@@ -1328,6 +2704,10 @@ Origin: round-2 register, row 95
 
 - **B**: withheld (rests on non-public material)
 
+Partial conclusion (RU): Факт исправлен: по статье 11 участников выбыли до середины исследования, а не остались. Далее та же статья пишет «of the remaining 11 participants, 7 completed», что не сходится с 18 − 11 = 7.
+
+Basis: round-2 register, row 95 (reconstructed)
+
 Deciding role (RU): Научный редактор выборки исследования снов
 
 ### B8
@@ -1342,6 +2722,10 @@ Origin: round-2 register, row 96
   - legacy-source: [All_Memory:pub-chrono-regulatory.yaml#L74-L89](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-chrono-regulatory.yaml#L74-L89)
 
 - **B**: withheld (rests on non-public material)
+
+Partial conclusion (RU): Готовая фраза изменена: в аннотации статьи есть измерения на растениях, но результата рандомизированного сравнения нет.
+
+Basis: round-2 register, row 96 (reconstructed)
 
 Deciding role (RU): Редактор статусов исследовательских публикаций
 
@@ -1388,46 +2772,6 @@ Origin: round-2 register, row 99
 
 Deciding role (RU): Редактор ссылок библиографии
 
-### B12
-
-type `F-F` · importance L · status `open`
-
-Origin: round-2 register, row 100
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `brain/facts/asrp-science.yaml:4` «ASRP Journal of Ontology & Complex Systems»
-  - facts: [`asrp-science.self-published-journal`](../docs/facts/asrp-science.md#asrp-science.self-published-journal)
-  - legacy-source: [All_Memory:asrp-science.yaml#L4-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-science.yaml#L4-L16)
-
-- **B** (RU): `:181` Crossref: «ASRP Science»
-  - facts: [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)
-  - legacy-source: [All_Memory:asrp-science.yaml#L181-L200](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-science.yaml#L181-L200)
-
-Evidence needed (RU): Сверить название издательской карточки и поля Crossref по конкретным DOI, затем нормализовать название с атрибуцией.
-
-Deciding role (RU): Библиограф журнала
-
-### B13
-
-type `F-F` · importance L · status `open`
-
-Origin: round-2 register, row 101
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `brain/facts/pub-forecasting-banchenko-technology.yaml:228` Crossref «issued 2024-06-30»
-  - facts: [`pub-forecasting-banchenko-technology.venue-status-2026-11-20`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20)
-  - legacy-source: [All_Memory:pub-forecasting-banchenko-technology.yaml#L228-L249](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-forecasting-banchenko-technology.yaml#L228-L249)
-
-- **B** (RU): `:50` «published 2024-07-04»
-  - facts: [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)
-  - legacy-source: [All_Memory:pub-forecasting-banchenko-technology.yaml#L50-L64](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-forecasting-banchenko-technology.yaml#L50-L64)
-
-Evidence needed (RU): Сопоставить поле issued в Crossref с датой публикации на странице издателя, указав тип каждой даты.
-
-Deciding role (RU): Библиограф публикации о прогнозировании
-
 ### B14
 
 type `ECHO` · importance M · status `open`
@@ -1459,31 +2803,11 @@ Origin: round-2 register, row 108
 
 - **B**: withheld (rests on non-public material)
 
-Resolution (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
+Partial conclusion (RU): Все три публичных факта исправлены и имеют статус refuted: osf.io/Jgt3h — проект OSF, созданный 28.03.2026, а не регистрация.
 
 Basis: round-2 register, row 108 (reconstructed)
 
 Deciding role (RU): Куратор регистраций OSF
-
-### R2
-
-type `F-F` · importance L · status `open`
-
-Origin: round-2 register, row 109
-
-- **A** (RU): `brain/facts/hyperbolic-blood-plasma.yaml:4` регистрация «osf.io/8q42f (DOI … GWA9E)»
-  - snapshot (RU): Запись о регистрации 8q42f
-  - facts: [`hyperbolic-blood-plasma.osf-prereg-8q42f`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)
-  - legacy-source: [All_Memory:hyperbolic-blood-plasma.yaml#L4-L15](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-blood-plasma.yaml#L4-L15)
-
-- **B** (RU): `:286` «osf.io/gwa9e dated 2026-01-25»
-  - snapshot (RU): Запись с датой 2026-01-25 и GUID gwa9e
-  - facts: [`hyperbolic-blood-plasma.data-collection-2026-01-24`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)
-  - legacy-source: [All_Memory:hyperbolic-blood-plasma.yaml#L286-L304](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-blood-plasma.yaml#L286-L304)
-
-Evidence needed (RU): Проверить тип и перекрёстные ссылки обоих GUID и DOI в публичных метаданных OSF и DataCite.
-
-Deciding role (RU): Куратор идентификаторов исследования
 
 ### R3
 
@@ -1515,26 +2839,6 @@ Origin: round-2 register, row 111
 
 Deciding role (RU): Рецензент выводов исследовательской сводки
 
-### R5
-
-type `F-F` · importance M · status `open`
-
-Origin: round-2 register, row 112
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `brain/facts/pub-chrono-regulatory.yaml:41` «p = 0.027 (… 11/19)»
-  - facts: [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)
-  - legacy-source: [All_Memory:pub-chrono-regulatory.yaml#L41-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-chrono-regulatory.yaml#L41-L57)
-
-- **B** (RU): `brain/facts/hyperbolic-blood-plasma.yaml:378` точный биномиальный — 0,024; у 0,027 «no stated method»
-  - facts: [`hyperbolic-blood-plasma.comparative-llm-p-exact`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)
-  - legacy-source: [All_Memory:hyperbolic-blood-plasma.yaml#L378-L389](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/hyperbolic-blood-plasma.yaml#L378-L389)
-
-Evidence needed (RU): Зафиксировать 11 из 19, вариант теста и поправки. Воспроизвести оба значения или указать, для какого метода описание отсутствует.
-
-Deciding role (RU): Статистический редактор исследовательской сводки
-
 ### R6
 
 type `ST-W` · importance H · status `open`
@@ -1562,26 +2866,11 @@ Origin: round-2 register, row 115
 
 - **B**: withheld (rests on non-public material)
 
+Partial conclusion (RU): По UAP карточка Research Hub изменилась: вместо «Planned, no results» теперь стоит «Descriptive results». Страницы Inspira-X и Banchenko Dream Research по-прежнему пишут «Planned: no findings recorded yet».
+
+Basis: round-2 register, row 115 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L284; https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/inspira-x.md#L48; https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L44
+
 Deciding role (RU): Куратор статусов Research Hub
-
-### R9
-
-type `F-VER` · importance L · status `open`
-
-Origin: round-2 register, row 116
-
-- **A** (RU): `brain/facts/qtdsa.yaml:20` «single README», `:204` «24 tracked files»
-  - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-  - facts: [`qtdsa.c24-readme-only`](../docs/facts/qtdsa.md#qtdsa.c24-readme-only), [`qtdsa.showcase-files-2026-11`](../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11)
-  - legacy-source: [All_Memory:qtdsa.yaml#L20-L35](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/qtdsa.yaml#L20-L35) · [All_Memory:qtdsa.yaml#L204-L218](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/qtdsa.yaml#L204-L218)
-
-- **B** (RU): на пине в папке 115 файлов
-  - snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-  - register-only: round-2 register, row 116 — Отдельный публичный указатель в строке реестра отсутствует. (RU)
-
-Evidence needed (RU): Установить путь репозитория и коммит каждого счёта, затем пересчитать файлы по единому правилу включения.
-
-Deciding role (RU): Куратор снимков проекта QTDSA
 
 ### R10
 
@@ -1591,7 +2880,7 @@ Origin: round-2 register, row 117
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): там же: все 20 находок помечены `circular: 'no'` (`sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1438`)
+- **B** (RU): Все 20 находок, которые опираются на обзор статьи о канале 17 (`study-channel17-article-review`), помечены `circular: 'no'`; одна из них — `sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1438`.
   - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
   - legacy-source: [Hyperbolic_Field_Agricultural_Study:findings.yaml#L1438](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L1438)
 
@@ -1605,30 +2894,11 @@ Origin: round-2 register, row 118
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): `sources/research-hub/knowledge/claims.yaml:190`: три «undermines»
+- **B** (RU): `sources/research-hub/knowledge/claims.yaml:190`: у этого тезиса шесть связей «undermines», из них три ведут на находки сельскохозяйственного исследования
   - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
   - legacy-source: [Research_Hub:claims.yaml#L190](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/claims.yaml#L190)
 
 Deciding role (RU): Редактор доказательных связей Research Hub
-
-### R12
-
-type `F-F` · importance M · status `open`
-
-Origin: round-2 register, row 119
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `sources/ecosystem-map/README.md:468` «Oct 2024, Whitepaper»
-  - legacy-source: [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468)
-
-- **B** (RU): `brain/facts/pub-gms-gfs-whitepaper.yaml:47` подано 2024-12-11, опубликовано 2025-01
-  - facts: [`pub-gms-gfs-whitepaper.submit-accept-2024-12`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)
-  - legacy-source: [All_Memory:pub-gms-gfs-whitepaper.yaml#L47-L61](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-gms-gfs-whitepaper.yaml#L47-L61)
-
-Evidence needed (RU): Привязать хронологию к DOI и выходным данным с отдельными датами подачи и публикации. Для октября найти самостоятельный снимок черновика.
-
-Deciding role (RU): Библиограф whitepaper
 
 ### U2
 
@@ -1658,9 +2928,9 @@ Origin: round-2 register, row 154
   - snapshot (RU): Пересказ хаба на gitlink раунда 2, Companies House проверен 2026-12-21
   - legacy-source: [Ecosystem_Marketing:LEGAL_ENTITIES.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L17) · [Ecosystem_Marketing:LEGAL_ENTITIES.md#L94](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L94)
 
-Resolution (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится.
+Partial conclusion (RU): Решение раунда 2 опирается на непубличную сторону и здесь не приводится. Карта экосистемы с тех пор исправлена: прежняя британская компания ликвидирована в 2019 году, восстановление не документировано. Слова стороны B о восстановлении устарели.
 
-Basis: round-2 register, row 154 (reconstructed)
+Basis: round-2 register, row 154 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L17
 
 Deciding role (RU): Куратор корпоративных источников
 
@@ -1672,7 +2942,7 @@ Origin: round-2 register, row 155
 
 Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
 
-- **A** (RU): `pages/company.md:35` «registry status not re-checked in this memory»
+- **A** (RU): `pages/company.md:36` «registry status not re-checked in this memory»
   - legacy-source: [All_Memory:company.md#L36](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/pages/company.md#L36)
 
 - **B** (RU): `LEGAL_ENTITIES.md:35-36` «Status ACTIVE», «REINSTATEMENT — 10 Jun 2025» (заявление проекта)
@@ -1700,46 +2970,6 @@ Evidence needed (RU): Указать, что самая ранняя подач�
 
 Deciding role (RU): Редактор корпоративной хронологии
 
-### U7
-
-type `F-F` · importance M · status `open`
-
-Origin: round-2 register, row 158
-
-Snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A** (RU): `brain/facts/era-2020-school.yaml:58` `proven`: «29 third-party mentions» (источник — метаданные одной статьи)
-  - facts: [`era-2020-school.press-mentions-2021-2024`](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)
-  - legacy-source: [All_Memory:era-2020-school.yaml#L58-L70](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/era-2020-school.yaml#L58-L70)
-
-- **B** (RU): `brain/facts/public-claims.yaml:618-624`: около половины — гостевые статьи людей ASRP
-  - facts: [`public-claims.press-third-party-mentions`](../docs/facts/public-claims.md#public-claims.press-third-party-mentions)
-  - legacy-source: [All_Memory:public-claims.yaml#L618-L624](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/public-claims.yaml#L618-L624)
-
-Evidence needed (RU): Разметить 29 материалов по изданию, авторской аффилиации и виду публикации и пересчитать внешние упоминания.
-
-Deciding role (RU): Редактор классификации пресс-упоминаний
-
-### U8
-
-type `F-VER` · importance M · status `open`
-
-Origin: round-2 register, row 159
-
-- **A** (RU): `brain/facts/press-mentions-archive-2021-2024.yaml:338` 28 материалов, 23 живых
-  - snapshot (RU): Архив 2021–2024 в отдельной записи памяти
-  - facts: [`press-mentions-archive-2021-2024.live-count-by-reading`](../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.live-count-by-reading)
-  - legacy-source: [All_Memory:press-mentions-archive-2021-2024.yaml#L338-L353](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/press-mentions-archive-2021-2024.yaml#L338-L353)
-
-- **B** (RU): `brain/facts/asrp-media.yaml:243` (29 / 24), `:691` (61 / 51)
-  - snapshot (RU): Два последующих счётчика пресс-архива, поздний за 2026-12-14 в памяти
-  - facts: [`asrp-media.press-archive-24-live-5-not-found`](../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found), [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)
-  - legacy-source: [All_Memory:asrp-media.yaml#L243-L254](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-media.yaml#L243-L254) · [All_Memory:asrp-media.yaml#L691-L704](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-media.yaml#L691-L704)
-
-Evidence needed (RU): Указать коммиты и даты проверки ссылок для всех трёх пар чисел. Сопоставить записи по ID и разметить добавленные материалы.
-
-Deciding role (RU): Архивист версий пресс-указателя
-
 ### U9
 
 type `SRC` · importance H · status `open`
@@ -1748,30 +2978,11 @@ Origin: round-2 register, row 160
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): текст на `:113`
+- **B** (RU): Слова интервью «We managed to combine dream elements in a group of seven people» стоят в строке 113 английского текста.
   - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
   - legacy-source: [ASRP.press_Documents:article.en.md#L113](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113)
 
 Deciding role (RU): Редактор ссылок пресс-архива
-
-### U10
-
-type `SRC, M-H` · importance M · status `open`
-
-Origin: round-2 register, row 161
-
-- **A** (RU): `brain/facts/asrp-media.yaml:691-695` → `sources/press/README.md:10`, «as of 2026-12-14»
-  - snapshot (RU): 2026-12-14 в памяти
-  - facts: [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)
-  - legacy-source: [All_Memory:asrp-media.yaml#L691-L695](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-media.yaml#L691-L695) · [ASRP.press_Documents:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L10)
-
-- **B** (RU): строка 10 пуста; на `:11` — «as of 2026-12-19»
-  - snapshot (RU): 2026-12-19 в закреплённом хабе
-  - legacy-source: [ASRP.press_Documents:README.md#L11](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11)
-
-Evidence needed (RU): Исправить якорь на строку 11 и согласовать дату проверки живых ссылок с выбранным снимком хаба.
-
-Deciding role (RU): Редактор дат пресс-архива
 
 ### U12
 
@@ -1781,7 +2992,7 @@ Origin: round-2 register, row 163
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): пересчёт по хабу: 108 строк-доказательств + 13 строк легенды
+- **B** (RU): Пересчёт таблиц карты экосистемы: 108 строк с доказательствами и 13 строк легенды. Список пересчитанных таблиц не приведён.
   - snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
   - register-only: round-2 register, row 163 — Для пересчёта 108 + 13 отсутствует перечень исходных таблиц и строк. (RU)
 
@@ -1849,31 +3060,6 @@ Evidence needed (RU): Получить публичное датированно
 
 Deciding role (RU): Куратор аккредитаций компании
 
-### U17
-
-type `M-H, ECHO` · importance M · status `open`
-
-Origin: round-2 register, row 168
-
-- **A** (RU): `sources/ecosystem-map/README.md:457` «ASRP.drift peer-reviewed publication» (5 повторов в хабе)
-  - snapshot (RU): Маркетинговое заявление о публикации 2024 года
-  - register-only: round-2 register, row 168 — Отсутствует прямой указатель на заявленную рецензируемую статью ASRP.drift 2024 года. (RU)
-  - legacy-source: [Ecosystem_Marketing:README.md#L457](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L457)
-  - crosscheck: [Ecosystem_Marketing:RESEARCH_AND_IP.md#L101](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/RESEARCH_AND_IP.md#L101) · [Research_Hub:asrp-drift.ru.md#L23-L38](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/docs/studies/asrp-drift.ru.md#L23-L38)
-
-- **B** (RU): `brain/facts/pub-dream-synchronisation.yaml:33`, `:216`: это статья о синхронизации снов; журнал не индексируется
-  - snapshot (RU): Библиография статьи о синхронизации снов и проверка метаданных 2026-11-20
-  - facts: [`pub-dream-synchronisation.submit-accept-publish-2024`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.submit-accept-publish-2024), [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)
-  - legacy-source: [All_Memory:pub-dream-synchronisation.yaml#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-dream-synchronisation.yaml#L33) · [All_Memory:pub-dream-synchronisation.yaml#L216](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-dream-synchronisation.yaml#L216)
-
-Resolution (RU): Сверка round-2 различает техобзор 2025 года и заявленную рецензируемую статью 2024 года. Связь найденной статьи о снах с ASRP.drift и её рецензирование остаются без прямого указателя.
-
-Basis: round-2 register, row 25 (reconstructed)
-
-Evidence needed (RU): Найти DOI или страницу журнала для заявления 2024 года. Сравнить название, предмет и проектную атрибуцию, отдельно от техобзора 2025 года.
-
-Deciding role (RU): Библиограф ASRP.drift
-
 ### U18
 
 type `M-H` · importance M · status `open`
@@ -1912,44 +3098,6 @@ Evidence needed (RU): Найти шесть записей и источники
 
 Deciding role (RU): Редактор атрибуции пресс-цитат
 
-### U20
-
-type `ECHO` · importance M · status `open`
-
-Origin: round-2 register, row 171
-
-- **A** (RU): «≈1M viewers», «≈100K readers» в `sources/ecosystem-map/README.md:724`
-  - snapshot (RU): Карта экосистемы на публичном gitlink
-  - legacy-source: [Ecosystem_Marketing:README.md#L724](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L724)
-
-- **B** (RU): `brain/facts/youtube-asrptech.yaml`: 447 подписчиков, 27 тыс. просмотров
-  - snapshot (RU): 2026-Q2, самоотчёт канала по записи памяти
-  - facts: [`youtube-asrptech.main-reach`](../docs/facts/youtube-asrptech.md#youtube-asrptech.main-reach)
-  - legacy-source: [All_Memory:youtube-asrptech.yaml#L4-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/youtube-asrptech.yaml#L4-L16)
-
-Evidence needed (RU): Установить канал, период, вид метрики и знаменатель для каждого числа. Сравнивать только одинаковые показатели на сопоставимых датах.
-
-Deciding role (RU): Аудитор метрик медиа
-
-### U21
-
-type `F-F` · importance L · status `open`
-
-Origin: round-2 register, row 172
-
-- **A** (RU): «группа из семи человек» (`public-claims`, пресса)
-  - snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-  - register-only: round-2 register, row 172 — Отдельный публичный указатель в строке реестра отсутствует. (RU)
-
-- **B** (RU): `brain/facts/banchenko-dream-research.yaml:41` — 8 участников
-  - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
-  - facts: [`banchenko-dream-research.dream-sync-experiment-2023`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)
-  - legacy-source: [All_Memory:banchenko-dream-research.yaml#L41-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/banchenko-dream-research.yaml#L41-L57)
-
-Evidence needed (RU): Найти публикацию и пресс-цитату, уточнить, относятся ли семь и восемь к набору, анализу или завершению одного исследования.
-
-Deciding role (RU): Научный редактор описания выборки
-
 ### U22
 
 type `P-F` · importance L · status `open`
@@ -1970,7 +3118,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): В этой версии зафиксирован показатель «2513 выводов».
+- **B** (RU): Манифест архива школы (версия 8c9d2df): 68 документов, 2513 выводов, 799 источников.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L1-L8)
   - missing (RU): ['Сначала подтвердить, что счётчики относятся к одному снимку корпуса.']
@@ -1983,9 +3131,9 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Версия распределяет записи по категориям: 1399 stated.
+- **B** (RU): Манифест корпуса даёт 2513 находок: 919 proven, 1399 stated, 195 open, 0 refuted.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-  - crosscheck: [Arcanum12th_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L1-L8) · [Arcanum12th_Documents:manifest.yaml#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L10)
+  - crosscheck: [Arcanum12th_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L1-L8) · [Arcanum12th_Documents:manifest.yaml#L12-L15](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/manifest.yaml#L12-L15)
   - missing (RU): ['Сначала подтвердить, что счётчики относятся к одному снимку корпуса.']
 
 Deciding role (RU): Редактор ссылок и атрибуции
@@ -1996,7 +3144,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **B** (RU): Заметка о проверке от 09.12.2026: карта в этой записи передана как гипотеза статьи о кристаллах; после сужения формулировки 19.12.2026 нужна повторная проверка.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:claims.yaml#L2029-L2030](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L2029-L2030)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
@@ -2009,7 +3157,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Запись архива школы: утверждение опирается на пять документов; факты выглядят обычными, источники не установлены.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:claims.yaml#L2580](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L2580)
 
@@ -2021,7 +3169,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Запись архива школы: четыре документа ссылаются на рецензируемые работы, не называя журнала; статья об артефактах называет работы Лентона.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:claims.yaml#L262-L265](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L262-L265)
 
@@ -2033,7 +3181,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Запись архива школы: одна статья даёт отставание науки примерно в 2000 лет, другая — в 8000 лет.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:claims.yaml#L1054-L1057](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L1054-L1057)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
@@ -2046,7 +3194,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона фиксирует ссылку на другой материал. Для оценки доказательной базы важен её тип и отношение к утверждению.
+- **B** (RU): Запись архива школы: сходная формулировка есть в четырёх документах, ссылка на собственный курс как источник — в двух из них.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:claims.yaml#L474](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/claims.yaml#L474)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
@@ -2059,7 +3207,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: публичный репозиторий ASRP_Courses_Catalog описывает курсы школы; уроков и материалов в нём нет.
   - facts: [`arcanum12th-education.courses-catalog-repo-public`](../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)
   - crosscheck: [All_Memory:arcanum12th-education.yaml#L133-L135](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/arcanum12th-education.yaml#L133-L135)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -2073,32 +3221,13 @@ Evidence needed (RU): Сопоставить датированные верси
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F0066
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
-  - facts: [`art-of-dreaming-first-gates-2020.assembly-point-fragmentarity`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-fragmentarity)
-  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L152-L155](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L152-L155) · [Arcanum12th_Documents:content.ru.md#L219](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L219)
-
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`art-of-dreaming-first-gates-2020.assembly-point-fragmentarity`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-fragmentarity)
-  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L164-L165](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L164-L165) · [All_Memory:art-of-dreaming-first-gates-2020.yaml#L166-L167](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L166-L167)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-Evidence needed (RU): Привязать оговорку к исходному фрагменту и сохранить степень уверенности источника. Найти публичный фрагмент с самим утверждением и указать строку либо страницу. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0068
 
 type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона фиксирует ссылку на другой материал. Для оценки доказательной базы важен её тип и отношение к утверждению.
+- **B** (RU): Лекция (строки 101–103) отсылает за подробностями к другому фрагменту курса того же автора — «Одиннадцать или всё двенадцать измерений Вашего сознания».
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:content.ru.md#L101-L103](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L101-L103)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
@@ -2115,30 +3244,12 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`art-of-dreaming-first-gates-2020.cocoon-thesis`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)
   - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L226-L228](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L226-L228) · [Arcanum12th_Documents:content.en.md#L23](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L23)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Готовые фразы приписывают подвижность точке восприятия живого существа.
   - facts: [`art-of-dreaming-first-gates-2020.cocoon-thesis`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)
   - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L237-L238](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L237-L238) · [All_Memory:art-of-dreaming-first-gates-2020.yaml#L239-L240](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L239-L240)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
 Evidence needed (RU): Строка 23 подтверждает подвижность кокона. Ссылка в строке 25 сама по себе не устанавливает свойств точки. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0075
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В поле claim и строках 7 и 9 автор утверждает, что сеть образуется у всех спящих во время фазы быстрого сна.
-  - facts: [`art-of-dreaming-first-gates-2020.dreams-lecture-network-claim`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim)
-  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L45-L47](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L45-L47) · [Arcanum12th_Documents:content.ru.md#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L7)
-
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
-  - facts: [`art-of-dreaming-first-gates-2020.dreams-lecture-network-claim`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim)
-  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L56-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L56-L57) · [All_Memory:art-of-dreaming-first-gates-2020.yaml#L58-L59](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L58-L59)
-
-Evidence needed (RU): Сохранить утвердительную форму как позицию автора. Её прямо передают строки 7 и 9.
 
 Deciding role (RU): Редактор кратких формулировок
 
@@ -2148,14 +3259,14 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона использует собственное значение счётчика или основание подсчёта.
+- **A** (RU): Строка 108: каждый опыт разбивали на 15 периодов.
   - crosscheck: [Arcanum12th_Documents:content.ru.md#L108](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L108)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 114: в 35 опытах получено 535 периодов. При 15 периодах на опыт было бы 525.
   - crosscheck: [Arcanum12th_Documents:content.ru.md#L114](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L114)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нужна безопасная публичная формулировка этой стороны.
+Evidence needed (RU): Сверить число периодов с первичной публикацией об опытах на кроликах.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -2184,24 +3295,6 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F0080
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Сторона описывает материал как изложенный без ссылок.
-  - facts: [`art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology)
-  - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L301-L303](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L301-L303)
-
-- **B** (RU): Сторона фиксирует ссылку на другой материал. Для оценки доказательной базы важен её тип и отношение к утверждению.
-  - crosscheck: [Arcanum12th_Documents:content.en.md#L117](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L117) · [Arcanum12th_Documents:content.en.md#L381](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L381)
-  - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
-
-Evidence needed (RU): Разметить ссылки в указанном фрагменте и уточнить, идёт ли речь о любых ссылках или о первичных источниках. Ревью оставило область или интерпретацию неопределённой.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
 ### R3-F0081
 
 type `SRC` · importance M · status `open` · `documented_disagreement`
@@ -2212,50 +3305,12 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`art-of-dreaming-first-gates-2020.eleven-dimensions-thesis`](../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-thesis)
   - crosscheck: [All_Memory:art-of-dreaming-first-gates-2020.yaml#L279-L283](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/art-of-dreaming-first-gates-2020.yaml#L279-L283)
 
-- **B** (RU): В строке 2:532 лекция называет функцию неясной и описывает возможную ключевую роль как предположение.
+- **B** (RU): В строке 532 лекция называет функцию неясной и описывает возможную ключевую роль как предположение.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L532](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L532)
 
-Evidence needed (RU): Для передачи позиции лекции использовать явную оговорку из строки 2:532. Ссылка на статью в строке 0:45 относится к модели нейронных связей.
+Evidence needed (RU): Для передачи позиции лекции использовать явную оговорку из строки 532. Ссылка на статью в строке 45 относится к модели нейронных связей.
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0100
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`artifacts.tarot-as-tuning-glyphs`](../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)
-  - crosscheck: [All_Memory:artifacts.yaml#L220-L223](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L220-L223) · [Arcanum12th_Documents:content.en.md#L207](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207)
-
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`artifacts.tarot-as-tuning-glyphs`](../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)
-  - crosscheck: [All_Memory:artifacts.yaml#L234](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L234) · [All_Memory:artifacts.yaml#L235](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/artifacts.yaml#L235)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0101
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле status присваивает утверждению о первенстве статус stated.
-  - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
-  - crosscheck: [All_Memory:asrp-art.yaml#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-art.yaml#L7)
-
-- **B** (RU): Краткая формулировка передаёт вывод без исходного условия или атрибуции.
-  - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
-  - crosscheck: [All_Memory:asrp-art.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-art.yaml#L5-L6)
-  - missing (RU): ['Нужно подтверждение несовпадения статуса с доказательством; доступность источника — отдельный вопрос.']
-
-Evidence needed (RU): Сохраните атрибуцию заявления о первенстве. Библиографические сведения об одной публикации сами по себе устанавливают только факт её выхода. Нужно подтверждение несовпадения статуса с доказательством; доступность источника — отдельный вопрос.
-
-Deciding role (RU): Куратор доказательных статусов
 
 ### R3-F0149
 
@@ -2263,7 +3318,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **A** (RU): claim: на странице экосистемы названы 5 публичных исследований из 14; о девяти сказано, что они закрыты.
   - facts: [`asrp-ecosystem-map.studies-seven-stated`](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.studies-seven-stated)
   - crosscheck: [All_Memory:asrp-ecosystem-map.yaml#L781-L786](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-ecosystem-map.yaml#L781-L786)
 
@@ -2282,29 +3337,11 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Статья приписывает Аристотелю мысли о физиологии сна, об осознанности и управлении во сне и о предсказаниях в снах.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:content.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md#L3) · [ASRP.media_Documents:content.en.md#L20](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md#L20) · [ASRP.media_Documents:content.en.md#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md#L28)
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0154
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim указывает на одну публикацию без строки о переводчике.
-  - facts: [`asrp-media-2023-lucid-wave.bylines`](../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.bylines)
-  - crosscheck: [All_Memory:asrp-media-2023-lucid-wave.yaml#L239-L241](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L239-L241)
-
-- **B** (RU): Поля en и ru распространяют подпись переводчика-редактора на статьи без оговорки об исключении.
-  - facts: [`asrp-media-2023-lucid-wave.bylines`](../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.bylines)
-  - crosscheck: [All_Memory:asrp-media-2023-lucid-wave.yaml#L248](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L248) · [All_Memory:asrp-media-2023-lucid-wave.yaml#L249](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L249)
-
-Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F0157
 
@@ -2312,14 +3349,18 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): Строка 21 интервью с китайскими исследователями — подпись участников: профессора Fan и Tan.
   - crosscheck: [ASRP.media_Documents:content.en.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L21)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 21 другого интервью — вопрос участнику исследования о дневнике снов и самом необычном сне.
   - crosscheck: [ASRP.media_Documents:content.en.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md#L21)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
 
-Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Найти публичный фрагмент с самим утверждением и указать строку либо страницу. Нужна безопасная публичная формулировка этой стороны.
+Partial conclusion (RU): По указанным строкам расхождение не видно: в них нет утверждений об одном и том же свойстве.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L21; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md#L21
+
+Evidence needed (RU): Назвать спорное свойство и указать строки, где оно стоит, или удалить запись.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -2329,10 +3370,10 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): В этой версии зафиксирован показатель «13 статья».
+- **A** (RU): Строка 13 называет раздел книги «Experiments with Dreams».
   - crosscheck: [ASRP.media_Documents:content.en.md#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md#L13)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 23 называет тот же раздел «Experiments with Books».
   - crosscheck: [ASRP.media_Documents:content.en.md#L23-L24](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md#L23-L24)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
@@ -2346,14 +3387,18 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): Строка 3 интервью — вопрос о «песочнице».
   - crosscheck: [ASRP.media_Documents:content.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L3)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строки 5–7 — ответ: «песочница» — внутренний личный мир, куда человек попадает, осознав себя во сне.
   - crosscheck: [ASRP.media_Documents:content.en.md#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L5-L7)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
 
-Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нужна безопасная публичная формулировка этой стороны.
+Partial conclusion (RU): По указанным строкам расхождение не видно: строка 3 — вопрос, строки 5–7 — ответ на него.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L3; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L5-L7
+
+Evidence needed (RU): Назвать спорное свойство и указать строки, где оно стоит, или удалить запись.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -2363,7 +3408,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): В интервью основатель ASRP называет существование высокоразвитых внеземных цивилизаций установленным фактом. Это слова собеседника.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:content.en.md#L190](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190) · [ASRP.media_Documents:content.en.md#L207](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L207) · [ASRP.media_Documents:content.en.md#L235](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L235)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
@@ -2380,7 +3425,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`asrp-media-banchenko-uap-interview-2025.gem-physics`](../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.gem-physics)
   - crosscheck: [All_Memory:asrp-media-banchenko-uap-interview-2025.yaml#L163-L165](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-banchenko-uap-interview-2025.yaml#L163-L165) · [ASRP.media_Documents:content.en.md#L301](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L301)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Готовые фразы возражают: «скрывается официальной наукой» неверно, гравитоэлектромагнетизм — учебная общая теория относительности.
   - facts: [`asrp-media-banchenko-uap-interview-2025.gem-physics`](../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.gem-physics)
   - crosscheck: [All_Memory:asrp-media-banchenko-uap-interview-2025.yaml#L172-L173](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-banchenko-uap-interview-2025.yaml#L172-L173) · [All_Memory:asrp-media-banchenko-uap-interview-2025.yaml#L174-L175](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-banchenko-uap-interview-2025.yaml#L174-L175)
 
@@ -2394,12 +3439,12 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: проект «Галилео» (2021) финансируется частно; слова интервью о поддержке NASA неточны.
   - facts: [`asrp-media-banchenko-uap-interview-2025.public-events-cited`](../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.public-events-cited)
   - crosscheck: [All_Memory:asrp-media-banchenko-uap-interview-2025.yaml#L100-L103](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-banchenko-uap-interview-2025.yaml#L100-L103)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Интервью (строка 248): проект работает «при поддержке NASA и частных инвесторов».
   - crosscheck: [ASRP.media_Documents:content.en.md#L248](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L248)
   - missing (RU): ['Нужен фрагмент с явным утверждением о том же свойстве и в той же области.']
 
@@ -2413,7 +3458,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): claim: два коротких интервью с организаторами хакатона BlockJam в Берлине вышли 10.09.2025 и 07.10.2025.
   - facts: [`asrp-media-blockjam-interviews-2025.what`](../docs/facts/asrp-media-blockjam-interviews-2025.md#asrp-media-blockjam-interviews-2025.what)
   - crosscheck: [All_Memory:asrp-media-blockjam-interviews-2025.yaml#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-blockjam-interviews-2025.yaml#L5-L7)
 
@@ -2445,7 +3490,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **B** (RU): Строка 198 говорит, что учёные ещё не выяснили, зачем человеку сон и какие нейробиологические процессы за него отвечают, и что изучение этого началось с ЭЭГ спящего человека, которую сделал Х. Бергер в 1928 году.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:content.en.md#L198](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L198)
 
@@ -2461,7 +3506,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`asrp-media-interview-2023-blokhin.no-em-telepathy`](../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.no-em-telepathy)
   - crosscheck: [All_Memory:asrp-media-interview-2023-blokhin.yaml#L84-L86](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L84-L86)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Готовые фразы говорят твёрже: сигналы слишком слабы, чтобы выйти за пределы тела, и «телепатию» ими не объяснить.
   - facts: [`asrp-media-interview-2023-blokhin.no-em-telepathy`](../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.no-em-telepathy)
   - crosscheck: [All_Memory:asrp-media-interview-2023-blokhin.yaml#L93-L95](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L93-L95) · [All_Memory:asrp-media-interview-2023-blokhin.yaml#L96-L98](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L96-L98)
 
@@ -2483,7 +3528,11 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`asrp-media-interview-2023-blokhin.raduga-ufo-rem`](../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.raduga-ufo-rem)
   - crosscheck: [All_Memory:asrp-media-interview-2023-blokhin.yaml#L132-L133](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L132-L133)
 
-Evidence needed (RU): До сверки полной ссылки и описания результата убрать утверждение о воспроизведении из en. Видимая часть строки 67 обрывается до изложения результата.
+Partial conclusion (RU): Слово «reproduced» в en подтверждает аннотация статьи (DOI 10.11588/ijodr.2021.2.78599): 114 из 152 добровольцев сообщили, что смогли вызвать такое переживание в осознанном сне. Поле ru этого не говорит.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L130-L131; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-blokhin.yaml#L132-L133
+
+Evidence needed (RU): Дополнить ru тем, что участники работы намеренно воспроизводили такие переживания. Интервью (строка 67) приводит только название статьи, без её результата.
 
 Deciding role (RU): Редактор двуязычных формулировок
 
@@ -2510,7 +3559,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`asrp-media-interview-2023-dorokhov.academic-council`](../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.academic-council)
   - crosscheck: [All_Memory:asrp-media-interview-2023-dorokhov.yaml#L42-L45](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-dorokhov.yaml#L42-L45)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Готовые фразы: со слов Дорохова, тему утвердили после первоначального отказа.
   - facts: [`asrp-media-interview-2023-dorokhov.academic-council`](../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.academic-council)
   - crosscheck: [All_Memory:asrp-media-interview-2023-dorokhov.yaml#L52-L54](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-dorokhov.yaml#L52-L54) · [All_Memory:asrp-media-interview-2023-dorokhov.yaml#L55-L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-interview-2023-dorokhov.yaml#L55-L57)
 
@@ -2543,10 +3592,10 @@ type `F-F` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Вводный текст в 0:1 относит полевую работу ко времени после защиты.
+- **A** (RU): Вводный текст (строка 1) относит полевую работу ко времени после защиты.
   - crosscheck: [ASRP.media_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L1)
 
-- **B** (RU): В ответе 0:13 собеседник относит полевую работу к периоду подготовки диссертации. Вопрос в 0:9 также связывает диссертацию с этой работой.
+- **B** (RU): В ответе (строка 13) собеседник относит полевую работу к периоду подготовки диссертации. Вопрос в строке 9 также связывает диссертацию с этой работой.
   - crosscheck: [ASRP.media_Documents:content.en.md#L9](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L9) · [ASRP.media_Documents:content.en.md#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L13)
 
 Evidence needed (RU): Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта.
@@ -2566,6 +3615,10 @@ Snapshot (RU): Память раунда 3 и снимки источников 
 - **B** (RU): Поле ru указывает более широкий период — вторую половину 2024 года.
   - facts: [`asrp-media.articles-2023-cluster`](../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster)
   - crosscheck: [All_Memory:asrp-media.yaml#L27](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L27)
+
+Partial conclusion (RU): Обе фразы о переходе к другим темам убраны. Факт приводит только счёт папок по годам. Когда сменились темы, не установлено.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L26; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L27
 
 Evidence needed (RU): Обе версии добавляют хронологию перехода. Уточнить период можно по датированному перечню публикаций с указанием тем.
 
@@ -2595,7 +3648,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Интервью (строки 35, 39): на этом этапе используют портативные нейроинтерфейсы Neiry, а ASRP названа среди партнёров Neiry.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:content.en.md#L35](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35) · [ASRP.media_Documents:content.en.md#L39](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L39)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
@@ -2608,15 +3661,19 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): claim: GFS упоминается только в собственном отчёте ASRP на Habr.
   - facts: [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)
   - crosscheck: [All_Memory:asrp-media.yaml#L657-L662](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L657-L662)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 62 каталога прессы: запись в LinkedIn о хакатоне Theta Network от 14.09.2025; это публикация ASRP.
   - crosscheck: [ASRP.press_Documents:README.md#L62](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/README.md#L62)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-Evidence needed (RU): Найти публичный фрагмент с самим утверждением и указать строку либо страницу. Нужна безопасная публичная формулировка этой стороны.
+Partial conclusion (RU): Готовая фраза ограничена поиском 21.11.2026 и четырьмя темами. Слова claim о том, что GFS есть только в отчёте на Habr, остаются неточными.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L657-L662; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/README.md#L62
+
+Evidence needed (RU): Исправить в claim перечень публикаций о GFS.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -2626,11 +3683,11 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **A** (RU): claim: статья о Дубне от 09.12.2025 — последний датированный материал о технологиях.
   - facts: [`asrp-media.dubna-2025-12-09`](../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)
   - crosscheck: [All_Memory:asrp-media.yaml#L100](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L100)
 
-- **B** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **B** (RU): Готовые фразы говорят шире: последний датированный материал зеркала — декабрь 2025 года.
   - facts: [`asrp-media.dubna-2025-12-09`](../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)
   - crosscheck: [All_Memory:asrp-media.yaml#L106](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L106) · [All_Memory:asrp-media.yaml#L107](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L107)
 
@@ -2673,31 +3730,13 @@ Evidence needed (RU): Передать каждую часть с той сте�
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F0263
-
-type `EN-RU` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле en прямо называет март 2025 года первым появлением темы в медиа.
-  - facts: [`asrp-media.hyperbolic-fields-2025-03-12`](../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)
-  - crosscheck: [All_Memory:asrp-media.yaml#L70](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L70)
-
-- **B** (RU): Поле ru датирует появление темы в медиа мартом 2025 года без прямого утверждения о первенстве.
-  - facts: [`asrp-media.hyperbolic-fields-2025-03-12`](../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)
-  - crosscheck: [All_Memory:asrp-media.yaml#L71](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L71)
-
-Evidence needed (RU): Строки 1, 4 и 11 подтверждают тему, жанр и дату конкретного интервью. Первенство требует сравнения с более ранними публикациями.
-
-Deciding role (RU): Редактор двуязычных формулировок
-
 ### R3-F0266
 
 type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона использует собственное значение счётчика или основание подсчёта.
+- **A** (RU): claim: карта экосистемы ставит ASRP.science в ряд каналов для длинных текстов, «for peer-style articles».
   - facts: [`asrp-media.journal-listed-as-channel`](../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)
   - crosscheck: [All_Memory:asrp-media.yaml#L154](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L154)
 
@@ -2709,73 +3748,18 @@ Evidence needed (RU): Для описания карты использоват�
 
 Deciding role (RU): Редактор кратких формулировок
 
-### R3-F0267
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`asrp-media.landing-shell-no-100-articles-claim`](../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)
-  - crosscheck: [All_Memory:asrp-media.yaml#L212-L213](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L212-L213)
-
-- **B** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
-  - facts: [`asrp-media.landing-shell-no-100-articles-claim`](../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)
-  - crosscheck: [All_Memory:asrp-media.yaml#L221](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L221) · [All_Memory:asrp-media.yaml#L222](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L222)
-
-Evidence needed (RU): Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0270
 
 type `F-VER` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): В закреплённом дереве 31 английский текст. Оба URL ASRP.science встречаются в одном исключённом интервью. DOI с префиксом 10.66082 отсутствуют.
+- **B** (RU): В закреплённом дереве 31 английский текст. Оба URL ASRP.science стоят в одном из них, в интервью с Денисом Банченко. DOI с префиксом 10.66082 отсутствуют.
   - snapshot (RU): Медиахаб в снимке раунда 3, ee81dcdcb8396d389f593b320fb163722cd3647a.
   - git-tree: [ASRP.media_Documents:documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/ee81dcdcb8396d389f593b320fb163722cd3647a/documents)
   - crosscheck: [ASRP.media_Documents:content.en.md#L3-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7)
 
 Deciding role (RU): Куратор версий медиархива
-
-### R3-F0273
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim описывает участников разных профессий в 29 документах, включая организаторов и автора художественного текста.
-  - facts: [`asrp-media.outside-voices-register`](../docs/facts/asrp-media.md#asrp-media.outside-voices-register)
-  - crosscheck: [All_Memory:asrp-media.yaml#L543-L548](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L543-L548)
-
-- **B** (RU): Поля en и ru описывают интервью с исследователями с 2023 года. Для одного из приведённых интервью издатель указывает дату записи в 2021 году (3:13).
-  - facts: [`asrp-media.outside-voices-register`](../docs/facts/asrp-media.md#asrp-media.outside-voices-register)
-  - crosscheck: [All_Memory:asrp-media.yaml#L559-L560](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L559-L560) · [All_Memory:asrp-media.yaml#L561-L562](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L561-L562) · [ASRP.media_Documents:content.en.md#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L13)
-  - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
-
-Evidence needed (RU): Различать состав участников, дату записи и дату публикации. Отдельные осторожные ответы подтверждены, общий вывод об одобрении методов остаётся открытым. Ревью оставило область или интерпретацию неопределённой.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0275
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`asrp-media.press-archive-61-entries-2026-12-14`](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)
-  - crosscheck: [All_Memory:asrp-media.yaml#L692-L693](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L692-L693)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-- **B** (RU): В строке 11 те же счётчики приведены на 19.12.2026. Строка 20 также указывает эту дату для последней зарегистрированной проверки.
-  - crosscheck: [ASRP.press_Documents:README.md#L11](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11) · [ASRP.press_Documents:README.md#L20](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L20)
-
-Evidence needed (RU): Для цитируемой сводки использовать 19.12.2026. Для значений на 14.12.2026 нужен снимок соответствующей версии.
-
-Deciding role (RU): Редактор ссылок и атрибуции
 
 ### R3-F0287
 
@@ -2796,7 +3780,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Манифест базы знаний пресс-архива: 55 документов, 875 выводов, из них 161 основной, 188 источников.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.press_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L1-L8) · [ASRP.press_Documents:manifest.yaml#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L10)
 
@@ -2808,7 +3792,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): В этой версии зафиксирован показатель «55 документов».
+- **B** (RU): Манифест базы знаний пресс-архива (версия 1aa6154): 55 документов.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.press_Documents:manifest.yaml#L1-L8](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L1-L8)
   - missing (RU): ['Сначала подтвердить, что счётчики относятся к одному снимку корпуса.']
@@ -2831,50 +3815,13 @@ Evidence needed (RU): Привязать стадию к датированно�
 
 Deciding role (RU): Куратор сверки источников
 
-### R3-F0317
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)
-  - crosscheck: [All_Memory:asrp-science.yaml#L182-L185](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L182-L185)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-- **B** (RU): В en и ru отсутствие рецензирования приписано самим трём публикациям.
-  - facts: [`asrp-science.crossref-records-typed-dataset`](../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)
-  - crosscheck: [All_Memory:asrp-science.yaml#L197](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L197) · [All_Memory:asrp-science.yaml#L198](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L198)
-
-Evidence needed (RU): Регистрационные записи подтверждают библиографические поля. Редакционные сведения о каждой публикации нужны для вывода о рецензировании.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0318
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Эта формулировка оставляет сравниваемое свойство без явного указания.
-  - facts: [`asrp-science.external-venues-summary-2026-11-20`](../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)
-  - crosscheck: [All_Memory:asrp-science.yaml#L202-L207](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L202-L207)
-
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`asrp-science.external-venues-summary-2026-11-20`](../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)
-  - crosscheck: [All_Memory:asrp-science.yaml#L218-L219](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L218-L219) · [All_Memory:asrp-science.yaml#L220-L221](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L220-L221)
-
-Evidence needed (RU): Сохранить флаги OpenAlex в пределах одной записи. Источник 3 подтверждает заявление журнала о двух российских перечнях. Общие результаты по шести журналам, дате проверки, цитированиям и срокам принятия остаются неподтверждёнными.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0319
 
 type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): Статус proven стоит у всей записи, включая напечатанную в шапке дату 13.09.2025.
   - facts: [`asrp-science.header-date-2025-09-13`](../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)
   - crosscheck: [All_Memory:asrp-science.yaml#L151](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L151)
 
@@ -2886,39 +3833,21 @@ Evidence needed (RU): Сопоставить датированные верси
 
 Deciding role (RU): Куратор доказательных статусов
 
-### R3-F0324
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim относит характеристику «спекулятивный» к пятому аспекту.
-  - facts: [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5)
-  - crosscheck: [All_Memory:asrp-science.yaml#L51-L52](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L51-L52)
-
-- **B** (RU): Поле en распространяет эту характеристику на статью в целом.
-  - facts: [`asrp-science.s-jrn-5`](../docs/facts/asrp-science.md#asrp-science.s-jrn-5)
-  - crosscheck: [All_Memory:asrp-science.yaml#L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L58)
-
-Evidence needed (RU): Найти абзац, который относит оговорку к конкретному аспекту, и сохранить эту область в обеих кратких версиях.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0347
 
 type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): В metadata.yaml для этого DOI указан март 2023 года (1:577–579).
+- **A** (RU): В metadata.yaml для этого DOI указан март 2023 года (строки 577–579 источника).
   - crosscheck: [Research_Hub:metadata.yaml#L575-L579](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L575-L579)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Факт относит согласие участников к статье 2023 года об индукции.
   - facts: [`banchenko-dream-research.induction-paper-consent-line`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)
   - question-origin: [All_Memory:banchenko-dream-research.yaml#L93](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-dream-research.yaml#L93)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Обе языковые версии верно передают заявление о согласии, но опускают сравнение двух статей. Год следует указывать с источником. Нет подтверждённого публичного якоря для всей формулировки B.
+Evidence needed (RU): Год статьи указывать с источником, см. R3-F0810.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -2928,7 +3857,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Метаданные Research Hub: у статьи о методологии синхронизации сновидений DOI 10.33140/iimj.02.01.06.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Research_Hub:metadata.yaml#L551-L553](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L551-L553)
 
@@ -2940,17 +3869,21 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Статья сообщает о наборе 18 добровольцев и выбытии 11 до середины исследования (0:351–353, 370–371).
+- **A** (RU): Статья сообщает о наборе 18 добровольцев и выбытии 11 до середины исследования (строки 351–353, 370–371 источника).
   - facts: [`banchenko-dream-research.s-drm-2`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)
   - question-origin: [All_Memory:banchenko-dream-research.yaml#L23](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-dream-research.yaml#L23)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Прежний claim: из 18 добровольцев остались 11, завершили 7.
   - facts: [`banchenko-dream-research.s-drm-2`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)
   - question-origin: [All_Memory:banchenko-dream-research.yaml#L23](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-dream-research.yaml#L23)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Ревью оставило область или интерпретацию неопределённой.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Сохранить расхождение до появления уточнения издателя о составе группы. Строка 449 также не устанавливает общее число завершивших независимо от результата. Нет подтверждённого публичного якоря для всей формулировки B.
+Partial conclusion (RU): Факт исправлен по статье: начали 18, выбыли 11, завершили 7. Далее статья пишет «of the remaining 11 participants, 7 completed», что не сходится с 18 − 11 = 7.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-dream-research.yaml#L23
+
+Evidence needed (RU): Сохранить расхождение до уточнения издателя о составе группы.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -2960,12 +3893,12 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **A** (RU): Даты просмотра в статье — с 4 по 24 июня 2023 года, это 21 календарный день.
   - facts: [`banchenko-dream-research.sync-viewing-dates-2023`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)
   - question-origin: [All_Memory:banchenko-dream-research.yaml#L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-dream-research.yaml#L58)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Текст той же статьи говорит о 16 днях.
   - facts: [`banchenko-dream-research.sync-viewing-dates-2023`](../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)
   - question-origin: [All_Memory:banchenko-dream-research.yaml#L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-dream-research.yaml#L58)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Ревью оставило область или интерпретацию неопределённой.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
@@ -2999,10 +3932,10 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Журнал изменений версии 1.1.1 сообщает, что черновые темы больше нигде в каталоге не показаны (5:21, 5:24).
+- **A** (RU): Журнал изменений версии 1.1.1 сообщает, что черновые темы больше нигде в каталоге не показаны (строки 21, 24 источника).
   - crosscheck: [Courses_Catalog:CHANGELOG.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/CHANGELOG.md#L21) · [Courses_Catalog:CHANGELOG.md#L23-L24](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/CHANGELOG.md#L23-L24)
 
-- **B** (RU): Эта формулировка оставляет сравниваемое свойство без явного указания.
+- **B** (RU): В карточке курса о дыхании программа состоит из одного модуля «Вступление» (строки 25–29), но ниже остаются темы вроде «Breathing physiology: CO2 and O2» (строки 53, 59, 83).
   - crosscheck: [Courses_Catalog:breathing-practices.yaml#L25-L29](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/breathing-practices.yaml#L25-L29) · [Courses_Catalog:breathing-practices.yaml#L53](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/breathing-practices.yaml#L53) · [Courses_Catalog:breathing-practices.yaml#L59](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/breathing-practices.yaml#L59) · [Courses_Catalog:breathing-practices.yaml#L83](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/breathing-practices.yaml#L83)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
 
@@ -3016,49 +3949,12 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Английский файл статьи помечен «English translation pending», его текст остаётся русским оригиналом.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L1) · [Arcanum12th_Documents:content.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L3) · [Arcanum12th_Documents:content.ru.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L1)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0380
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле status помечает составную запись как refuted.
-  - facts: [`crystals-chakras-article-2025.lai-2012-checked-against-primary`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)
-  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L250](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L250)
-
-- **B** (RU): Строка 0:123 подтверждает первую часть claim: статья действительно сообщает об усилении у 18 из 20. В 1:119 видна ссылка на доклад, но его собственная таблица результатов в выдержках отсутствует.
-  - facts: [`crystals-chakras-article-2025.lai-2012-checked-against-primary`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)
-  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L245-L249](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L245-L249) · [Arcanum12th_Documents:content.ru.md#L119](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L119) · [Arcanum12th_Documents:content.ru.md#L123](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L123)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-Evidence needed (RU): Атрибуция подтверждена. Поправка остаётся непроверенной до сверки показателей в докладе. Дополнительно, 2:139 упоминает контрольное условие, поэтому формулировка «без контроля» шире утверждения об отсутствии контрольного объекта. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Куратор доказательных статусов
-
-### R3-F0381
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В поле claim речь об отсутствии упоминания контрольного предмета. В полях en и ru сказано, что не описано контрольное условие.
-  - facts: [`crystals-chakras-article-2025.lai-2012-eeg-as-reported`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported)
-  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L143-L145](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L143-L145)
-
-- **B** (RU): Строка 139 прямо называет контрольное условие. В видимых фрагментах контрольный предмет и ослепление не упомянуты.
-  - facts: [`crystals-chakras-article-2025.lai-2012-eeg-as-reported`](../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported)
-  - crosscheck: [All_Memory:crystals-chakras-article-2025.yaml#L155-L156](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L155-L156) · [All_Memory:crystals-chakras-article-2025.yaml#L157-L158](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/crystals-chakras-article-2025.yaml#L157-L158) · [Arcanum12th_Documents:content.ru.md#L139](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139)
-
-Evidence needed (RU): Для описания контроля использовать строку 139. Результат на строке 123 атрибутировать статье как пересказ сторонней работы.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F0387
 
@@ -3078,12 +3974,12 @@ type `EN-RU` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): Английская фраза: интерес к UAP длится десятилетиями («decades-long»).
   - facts: [`denis-banchenko.long-term-uap-interest`](../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest)
   - crosscheck: [All_Memory:denis-banchenko.yaml#L161](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/denis-banchenko.yaml#L161)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Краткая версия опускает условие, присутствующее в полном утверждении.
+- **B** (RU): Русская фраза: «многолетний» личный интерес.
   - facts: [`denis-banchenko.long-term-uap-interest`](../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest)
   - crosscheck: [All_Memory:denis-banchenko.yaml#L162](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/denis-banchenko.yaml#L162)
 
@@ -3131,63 +4027,10 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): README исследования UAP: обращения к ведомствам и компаниям показаны только узлами графа, лабораторного анализа нет.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [UAP_Reverse_Engineering_Study:README.md#L48](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48) · [UAP_Reverse_Engineering_Study:README.md#L112](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L112)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0418
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`era-2020-school.first-gates-course-2020`](../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)
-  - crosscheck: [All_Memory:era-2020-school.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L5-L6) · [Arcanum12th_Documents:content.en.md#L139](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139)
-
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
-  - facts: [`era-2020-school.first-gates-course-2020`](../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)
-  - crosscheck: [All_Memory:era-2020-school.yaml#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L12) · [All_Memory:era-2020-school.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L13)
-
-Evidence needed (RU): Строка 139 подтверждает обе даты. Порядковое место курса в истории преподавания по ней установить нельзя.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0419
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В claim совпадение времени названо признаком массового импорта. В строках 1:8 и 2:8 совпадает время суток.
-  - facts: [`era-2020-school.first-published-on-medium-facebook`](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)
-  - crosscheck: [All_Memory:era-2020-school.yaml#L104-L106](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L104-L106) · [Arcanum12th_Documents:metadata.yaml#L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L8) · [Arcanum12th_Documents:metadata.yaml#L8](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml#L8)
-
-- **B** (RU): Краткая формулировка представляет перенос материала как состоявшееся событие.
-  - facts: [`era-2020-school.first-published-on-medium-facebook`](../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)
-  - crosscheck: [All_Memory:era-2020-school.yaml#L116](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L116) · [All_Memory:era-2020-school.yaml#L117](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L117)
-
-Evidence needed (RU): Ограничить вывод совпадением времени. Для утверждения о переносе нужна запись импорта с указанием источника и места назначения.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0420
-
-type `SRC` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim приводит запись как пример стороннего упоминания.
-  - facts: [`era-2020-school.press-mentions-2021-2024`](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)
-  - crosscheck: [All_Memory:era-2020-school.yaml#L59-L60](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/era-2020-school.yaml#L59-L60)
-
-- **B** (RU): В строке 19 эта запись помечена как asrp-publication.
-  - crosscheck: [ASRP.press_Documents:meta.yaml#L19](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L19)
-
-Evidence needed (RU): Для показанной записи учитывать атрибуцию из строки 19 и дату 2023-09-03 из строки 5. Общее число сторонних записей и крайние даты архива остаются открытыми.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3201,7 +4044,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`genetic-bracelet-episode.films-and-hollywood`](../docs/facts/genetic-bracelet-episode.md#genetic-bracelet-episode.films-and-hollywood)
   - crosscheck: [All_Memory:genetic-bracelet-episode.yaml#L91](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/genetic-bracelet-episode.yaml#L91) · [All_Memory:genetic-bracelet-episode.yaml#L92](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/genetic-bracelet-episode.yaml#L92) · [Arcanum12th_Documents:content.en.md#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L33)
 
-- **B** (RU): Краткая версия опускает условие, присутствующее в полном утверждении.
+- **B** (RU): claim называет два экранных произведения: «District 9» и сериал «Taken»; фильмами оба он не называет.
   - facts: [`genetic-bracelet-episode.films-and-hollywood`](../docs/facts/genetic-bracelet-episode.md#genetic-bracelet-episode.films-and-hollywood)
   - crosscheck: [All_Memory:genetic-bracelet-episode.yaml#L81-L82](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/genetic-bracelet-episode.yaml#L81-L82) · [Arcanum12th_Documents:content.en.md#L35](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L35)
 
@@ -3220,32 +4063,18 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - question-origin: [All_Memory:gfs.yaml#L102](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L102)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): На с. 10 та же статья пишет, что связь снов с событиями показана («has been demonstrated»).
   - facts: [`gfs.paper-2024-self-critique`](../docs/facts/gfs.md#gfs.paper-2024-self-critique)
   - question-origin: [All_Memory:gfs.yaml#L102](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L102)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Нет подтверждённого публичного якоря для всей формулировки B.
+Partial conclusion (RU): Факт передаёт оба места статьи и добавляет, что её регрессия на десяти строках значимого эффекта не показывает.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L102
+
+Evidence needed (RU): Спросить авторов, как совместить вывод с. 10 с оговоркой с. 9 и регрессией без значимых коэффициентов.
 
 Deciding role (RU): Куратор сверки источников
-
-### R3-F0442
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim перечисляет ссылки 30–32 статьи 2024 года и идентифицирует работу [1] в статье 2025 года.
-  - facts: [`gfs.publication-chain-cites`](../docs/facts/gfs.md#gfs.publication-chain-cites)
-  - crosscheck: [All_Memory:gfs.yaml#L69-L71](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L69-L71)
-
-- **B** (RU): Поля en и ru распространяют этот порядок цитирования на каждую последующую статью всей серии.
-  - facts: [`gfs.publication-chain-cites`](../docs/facts/gfs.md#gfs.publication-chain-cites)
-  - crosscheck: [All_Memory:gfs.yaml#L80](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L80) · [All_Memory:gfs.yaml#L81](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/gfs.yaml#L81)
-
-Evidence needed (RU): Сохранить проверенные связи. На с. 18 работы 2025 года видны также ссылки 20–22, но полного перечня публикаций серии нет.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F0443
 
@@ -3253,7 +4082,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Метаданные Research Hub: статья «Forecasting via Banchenko-Technology», DOI 10.33425/2690-8077.1119, июль 2024 года.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Research_Hub:metadata.yaml#L538-L545](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L538-L545)
 
@@ -3265,30 +4094,11 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): В доступном документе сравниваемый факт или оговорка не установлены.
+- **B** (RU): Архивный README: протокол версии 8.3 готов, количественных результатов ещё нет.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Hyperbolic_Field_Agricultural_Study:README_2026-11-19_pre-showcase.md#L60](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60)
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0451
-
-type `F-F` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В строке 26 манифест передаёт первоначальную подпись группы для части снимков.
-  - facts: [`hyperbolic-agricultural.incoming-batch-2026-07-08`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)
-  - question-origin: [All_Memory:hyperbolic-agricultural.yaml#L328](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L328)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
-
-- **B** (RU): В строке 27 манифест передаёт исправление этой подписи. В строках 34–35 указано, что исправление учтено.
-  - crosscheck: [Hyperbolic_Field_Agricultural_Study:MANIFEST.md#L34-L38](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L34-L38)
-  - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
-
-Evidence needed (RU): Установить SHA каждой сводки и повторить подсчёт на одном корпусе с одинаковыми правилами включения. Ревью оставило область или интерпретацию неопределённой.
-
-Deciding role (RU): Куратор сверки источников
 
 ### R3-F0461
 
@@ -3300,31 +4110,12 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`hyperbolic-agricultural.microscopy-07-03-details`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details)
   - crosscheck: [All_Memory:hyperbolic-agricultural.yaml#L313-L316](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L313-L316) · [Hyperbolic_Field_Agricultural_Study:report_en.md#L6](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L6)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): claim: по манифесту партии, исследователь поправил подпись — кадры с меткой «17+19+фрактал» относятся только к каналу 17.
   - facts: [`hyperbolic-agricultural.microscopy-07-03-details`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details)
   - question-origin: [All_Memory:hyperbolic-agricultural.yaml#L312](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L312)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.']
 
 Evidence needed (RU): Строка 6 устанавливает исходную подпись. Текст поправки и её привязка к тем же кадрам в предоставленных материалах отсутствуют. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0475
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`hyperbolic-agricultural.s-agr-3`](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)
-  - crosscheck: [All_Memory:hyperbolic-agricultural.yaml#L84-L86](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-agricultural.yaml#L84-L86)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-- **B** (RU): В строке 19 отчёт сообщает, что 2 июля различия в цвете не обнаружили. Строка 68 также сообщает об отсутствии различия в текущем сравнении.
-  - crosscheck: [Hyperbolic_Field_Agricultural_Study:report_en.md#L19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L19) · [Hyperbolic_Field_Agricultural_Study:report_en.md#L68](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L68)
-  - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
-
-Evidence needed (RU): Для описания предыдущего отчёта использовать пересказ в строке 19. Если claim отсылает к иному наблюдению от той же даты, нужна ссылка именно на него. Ревью оставило область или интерпретацию неопределённой.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3334,26 +4125,9 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Отчёт от 14.03.2026: сигнал DINOv2 «suggestive but inconclusive»; значимость на 19 наборах показывает только Gemini (57,9 %, p = 0,027).
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L253](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L253) · [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L313](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L313)
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0483
-
-type `SRC` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`hyperbolic-blood-plasma.c19-data-unlocated`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)
-  - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L366-L367](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L366-L367)
-
-- **B** (RU): В этой версии зафиксирован показатель «0481 строка».
-  - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L187](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L187)
-
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3363,14 +4137,18 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): claim: цифры −37 % и −42 % получены детектором с долей ложных срабатываний «95 %+».
   - facts: [`hyperbolic-blood-plasma.c19-detector`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-detector)
   - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L48](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L48)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Таблица отчёта от 26.02.2026: 95 %+ указаны у анализа сегментов (строка 228), а счёт сгустков стоит отдельной строкой (229) с пометкой «detects glass artifacts».
   - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L228-L229](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228-L229)
 
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта.
+Partial conclusion (RU): Руководство исследования (METHODS.md, строка 15) описывает один детектор: SAM-2 выделяет область плазмы, правила HSV считают сгустки, и долю 95 %+ относит к нему. Таблица отчёта пишет эти этапы двумя строками.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228-L229; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/METHODS.md#L15
+
+Evidence needed (RU): Уточнить по отчёту от 25.02.2026, к какому этапу относится доля 95 %+.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3380,11 +4158,11 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): claim: значение p = 0,027 дал один прогон одной модели, другие модели на уровне случайности.
   - facts: [`hyperbolic-blood-plasma.c19-pvalue`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)
   - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L61-L63](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L61-L63)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Страница доказательств: большинство слепых прогонов на уровне случайности или ниже (GPT-5 — 23,6 %, Groq — 33,3 %).
   - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:EVIDENCE.md#L46](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L46)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
@@ -3398,15 +4176,19 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): claim: репозиторий отвергает детектор сгустков из-за 95 %+ ложных срабатываний.
   - facts: [`hyperbolic-blood-plasma.llm-report-2026-02-26`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.llm-report-2026-02-26)
   - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L306](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L306)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Таблица отчёта (строки 228–230) ставит 95 %+ у анализа сегментов, а у счёта сгустков — «detects glass artifacts».
   - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L228-L230](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228-L230)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Нужна безопасная публичная формулировка этой стороны.
+Partial conclusion (RU): Руководство исследования (METHODS.md, строка 15) описывает один детектор: SAM-2 выделяет область плазмы, правила HSV считают сгустки, и долю 95 %+ относит к нему. Таблица отчёта пишет эти этапы двумя строками.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228-L229; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/METHODS.md#L15
+
+Evidence needed (RU): Уточнить по отчёту от 25.02.2026, к какому этапу относится доля 95 %+.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3416,111 +4198,16 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): claim: сигнал DINOv2 — это контекст пробирки, при обрезке до плазмы он исчезает.
   - facts: [`hyperbolic-blood-plasma.s-blp-3`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3)
   - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L122-L123](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L122-L123)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Отчёт (строка 311): контекст пробирки «contributes to the signal»; обрезка снижает точность с 47,8 % до 34,3 %.
   - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L311](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L311)
 
 Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Найти публичный фрагмент с самим утверждением и указать строку либо страницу.
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0517
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
-  - facts: [`hyperbolic-blood-plasma.s-blp-5`](../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-5)
-  - crosscheck: [All_Memory:hyperbolic-blood-plasma.yaml#L150-L152](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-blood-plasma.yaml#L150-L152)
-
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - crosscheck: [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L11](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L11) · [Hyperbolic_Field_BloodPlasma_Study:report_en.md#L260](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L260)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
-
-Evidence needed (RU): Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0522
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`hyperbolic-daat-crystal.osf-m9h6g`](../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)
-  - crosscheck: [All_Memory:hyperbolic-daat-crystal.yaml#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-daat-crystal.yaml#L5)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
-  - facts: [`hyperbolic-daat-crystal.osf-m9h6g`](../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)
-  - question-origin: [All_Memory:hyperbolic-daat-crystal.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-daat-crystal.yaml#L4)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0530
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)
-  - crosscheck: [All_Memory:hyperbolic-fish-caviar.yaml#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-fish-caviar.yaml#L5)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-- **B** (RU): Доступно описание записи или карточки. Сравниваемое утверждение в самом документе остаётся непроверенным.
-  - facts: [`hyperbolic-fish-caviar.osf-prereg-jgt3h`](../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)
-  - question-origin: [All_Memory:hyperbolic-fish-caviar.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-fish-caviar.yaml#L4)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0531
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Вывод сформулирован с большей определённостью, чем допускает исходная оговорка.
-  - facts: [`hyperbolic-plants.osf-prereg-jgt3h`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)
-  - crosscheck: [All_Memory:hyperbolic-plants.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L5-L6)
-
-- **B** (RU): Доступно описание записи или карточки. Сравниваемое утверждение в самом документе остаётся непроверенным.
-  - facts: [`hyperbolic-plants.osf-prereg-jgt3h`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)
-  - question-origin: [All_Memory:hyperbolic-plants.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L4)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Привязать стадию к датированной карточке и проверить, относится ли статус к одному полю или всему утверждению. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0532
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim ограничивает вывод материалами, найденными к 20 ноября 2026 года, и оставляет связь названий открытой.
-  - facts: [`hyperbolic-plants.pilot-data-lives-in-agricultural`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)
-  - crosscheck: [All_Memory:hyperbolic-plants.yaml#L19-L21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L19-L21)
-
-- **B** (RU): Поля en и ru относят все известные данные к пилоту. Строка 3 отдельно перечисляет более позднюю серию вне исторического подсчёта.
-  - facts: [`hyperbolic-plants.pilot-data-lives-in-agricultural`](../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)
-  - crosscheck: [All_Memory:hyperbolic-plants.yaml#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L28) · [All_Memory:hyperbolic-plants.yaml#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-plants.yaml#L29) · [Hyperbolic_Field_Agricultural_Study:PILOT.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L3)
-
-Evidence needed (RU): Сохранить дату исходного утверждения. Перечень пилота дан в строке 19, а строка 17 содержит только закрывающий тег.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F0534
 
@@ -3528,29 +4215,11 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Архивный README (строка 237): в первой партии микроскопии от 09.06.2026 красителя жизнеспособности не было.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:README_2026-11-19_pre-showcase.md#L237](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L237)
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0556
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Сторона использует собственное значение счётчика или основание подсчёта.
-  - facts: [`hyperbolic-saccharomyces.llm-median-crosscheck`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)
-  - crosscheck: [All_Memory:hyperbolic-saccharomyces.yaml#L403-L405](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L403-L405)
-
-- **B** (RU): В таблице отчёта крайние позиции совпадают, а средние группы у счётчика и слепой оценки расположены в обратном порядке (строки 173, 176 и 178).
-  - facts: [`hyperbolic-saccharomyces.llm-median-crosscheck`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)
-  - crosscheck: [All_Memory:hyperbolic-saccharomyces.yaml#L411](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L411) · [All_Memory:hyperbolic-saccharomyces.yaml#L412](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L412) · [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L173-L176](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L173-L176)
-
-Evidence needed (RU): Для полного порядка использовать таблицу. Строка 128 поясняет совпадение через крайние группы.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F0560
 
@@ -3558,7 +4227,7 @@ type `F-F` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Отчёт (строка 205): направленный сигнал есть в циклах 2–3, цикл 1 его обращает; это «not yet a reproducible effect».
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L205](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205)
 
@@ -3570,10 +4239,10 @@ type `F-F` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **A** (RU): Строка 369 README: объединённой группы CH17+CH19 нет ни в условиях файла OSF, ни в данных.
   - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:README.md#L369-L371](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L369-L371)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Строка 95 README: зарегистрированный план содержит 11 гипотез и пять групп, в данных их четыре.
   - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:README.md#L95](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L95)
 
 Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта.
@@ -3586,12 +4255,12 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim приводит заявление о «reproducible directional effect» и отмечает, что отчёт его не подтверждает.
   - facts: [`hyperbolic-saccharomyces.s-sac-4`](../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4)
   - crosscheck: [All_Memory:hyperbolic-saccharomyces.yaml#L128-L130](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/hyperbolic-saccharomyces.yaml#L128-L130)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Отчёт (строки 113 и 205): цикл 1 обращает эффект, поэтому он пока не воспроизводим.
   - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L113](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113) · [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L205](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205)
   - missing (RU): ['Нужен фрагмент с явным утверждением о том же свойстве и в той же области.']
 
@@ -3626,10 +4295,10 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`kapustin-dream-match-search.stage4-in-2024-paper`](../docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.stage4-in-2024-paper)
   - crosscheck: [All_Memory:kapustin-dream-match-search.yaml#L16-L18](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/kapustin-dream-match-search.yaml#L16-L18)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - crosscheck: [Research_Hub:metadata.yaml#L538-L545](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L538-L545)
+- **B** (RU): Статья, с. 5: алгоритм маркеров выделяет элементы, а индекс сходства вычисляет Kapustin's AI Dream Matching Model.
+  - crosscheck: [Research_Hub:metadata.yaml#L538-L545](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L538-L545) · [Research_Hub:forecasting-banchenko-technology.pdf](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf)
 
-Evidence needed (RU): Описание этапа и распределение функций передавать по с. 5 исходной статьи.
+Evidence needed (RU): Исправить claim по с. 5 статьи.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3643,7 +4312,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`linkedin-asrp-llc.company-page`](../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page)
   - crosscheck: [All_Memory:linkedin-asrp-llc.yaml#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/linkedin-asrp-llc.yaml#L5-L7)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Готовые фразы называют 50+ подписчиков без оговорки, что число не проверено.
   - facts: [`linkedin-asrp-llc.company-page`](../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page)
   - crosscheck: [All_Memory:linkedin-asrp-llc.yaml#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/linkedin-asrp-llc.yaml#L17) · [All_Memory:linkedin-asrp-llc.yaml#L18](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/linkedin-asrp-llc.yaml#L18)
 
@@ -3657,7 +4326,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): В этой версии зафиксирован показатель «1153 вывода».
+- **B** (RU): README базы знаний: 1153 вывода, из них 239 основных и 914 необработанных.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/knowledge/README.md#L10)
 
@@ -3669,46 +4338,9 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): В этой версии зафиксирован показатель «1153 вывода».
+- **B** (RU): README базы знаний: 1153 вывода, из них 239 основных и 914 необработанных.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/knowledge/README.md#L10)
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0635
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim ограничивает первенство найденными текстами корпуса и оставляет порядок публикаций открытым.
-  - facts: [`mental-object.first-appearance`](../docs/facts/mental-object.md#mental-object.first-appearance)
-  - crosscheck: [All_Memory:mental-object.yaml#L18-L20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L18-L20)
-
-- **B** (RU): Краткая формулировка передаёт вывод без исходного условия или атрибуции.
-  - facts: [`mental-object.first-appearance`](../docs/facts/mental-object.md#mental-object.first-appearance)
-  - crosscheck: [All_Memory:mental-object.yaml#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L29) · [All_Memory:mental-object.yaml#L30](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/mental-object.yaml#L30)
-
-Evidence needed (RU): Строки 0:25 и 1:29 подтверждают употребление термина в доступном тексте. Метаданные датируют публикацию и последующее обновление. Строка 0:63 упоминает препринт без даты.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0645
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim называет запись пререгистрацией от 22 апреля 2026 года.
-  - facts: [`osf.prereg-jgt3h-2026-04-22`](../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)
-  - crosscheck: [All_Memory:osf.yaml#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/osf.yaml#L5)
-
-- **B** (RU): Доступно описание записи или карточки. Сравниваемое утверждение в самом документе остаётся непроверенным.
-  - facts: [`osf.prereg-jgt3h-2026-04-22`](../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)
-  - question-origin: [All_Memory:osf.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/osf.yaml#L4)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Тип указанной записи определяют метаданные OSF. Дата создания проекта не устанавливает дату отдельной регистрации. Нет подтверждённого публичного якоря для всей формулировки B.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -3736,7 +4368,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: доски Pinterest и ряд каналов запланированы, но не запущены.
   - facts: [`pinterest-boards-planned.planned`](../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned)
   - crosscheck: [All_Memory:pinterest-boards-planned.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pinterest-boards-planned.yaml#L5-L6)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -3756,7 +4388,7 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): Готовые фразы говорят обо всём сайте: DAAT Crystal представлен там только исследованием.
   - facts: [`portfolio.daat-product-not-a-row`](../docs/facts/portfolio.md#portfolio.daat-product-not-a-row)
   - crosscheck: [All_Memory:portfolio.yaml#L86](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/portfolio.yaml#L86) · [All_Memory:portfolio.yaml#L87](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/portfolio.yaml#L87)
 
@@ -3774,33 +4406,20 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): Строка 55: первая публикация о биологических системах связи относится к 1966 году; книга названа в одном переводе.
   - crosscheck: [ASRP.press_Documents:article.en.md#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L55)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 39: тот же 1966 год; книга 1981 года названа «Weak Radiations in Intercellular Interactions».
   - crosscheck: [ASRP.media_Documents:content.en.md#L39](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L39)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-Evidence needed (RU): Написание названия можно сверить по библиографической записи издания. Видимая часть ответа в 1:43 обсуждает действие полей и не подтверждает приписанный вывод о выходе сигналов за пределы тела. Нужна безопасная публичная формулировка этой стороны.
+Partial conclusion (RU): Оба текста дают 1966 год первой публикации и 1981 год книги. Различается перевод названия книги.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L55; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L39
+
+Evidence needed (RU): Сверить название книги по библиографической записи издания.
 
 Deciding role (RU): Куратор сверки источников
-
-### R3-F0673
-
-type `SRC` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim приписывает архивной заметке упоминание института и NeuroIDSS.
-  - facts: [`press-2022-02-22-future-belongs-to-dreams.what`](../docs/facts/press-2022-02-22-future-belongs-to-dreams.md#press-2022-02-22-future-belongs-to-dreams.what)
-  - crosscheck: [All_Memory:press-2022-02-22-future-belongs-to-dreams.yaml#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2022-02-22-future-belongs-to-dreams.yaml#L5-L7)
-
-- **B** (RU): В полном значении status_note упомянут совместный проект с институтом. Название NeuroIDSS в этом поле отсутствует (0:11).
-  - crosscheck: [ASRP.press_Documents:meta.yaml#L10-L12](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L10-L12)
-
-Evidence needed (RU): Для содержания заметки принять 0:11 и убрать атрибуцию NeuroIDSS. Наличие полного текста в архиве по одной карточке не установлено.
-
-Deciding role (RU): Редактор ссылок и атрибуции
 
 ### R3-F0674
 
@@ -3852,24 +4471,6 @@ Evidence needed (RU): Для должности использовать под�
 
 Deciding role (RU): Редактор кратких формулировок
 
-### R3-F0690
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В claim и строке 43 документ назван эссе. Год в этой строке отсутствует, а численный результат сообщают представители компании.
-  - facts: [`press-2024-06-10-economy-of-dreams.tdi-advertising`](../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)
-  - crosscheck: [All_Memory:press-2024-06-10-economy-of-dreams.yaml#L56-L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L56-L58) · [ASRP.press_Documents:article.en.md#L43](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43)
-
-- **B** (RU): Поля en и ru называют документ открытым письмом 2021 года и опускают источник численного результата.
-  - facts: [`press-2024-06-10-economy-of-dreams.tdi-advertising`](../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)
-  - crosscheck: [All_Memory:press-2024-06-10-economy-of-dreams.yaml#L65-L66](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L65-L66) · [All_Memory:press-2024-06-10-economy-of-dreams.yaml#L67-L68](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/press-2024-06-10-economy-of-dreams.yaml#L67-L68)
-
-Evidence needed (RU): Строка 43 устанавливает, как документ и результат представлены в интервью. Отождествление эссе с датированным письмом остаётся открытым.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0714
 
 type `SRC` · importance M · status `open` · `open_question`
@@ -3889,7 +4490,7 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): По полю claim и источнику 2 журнал указывает ВАК К3 и РИНЦ на своём сайте.
+- **A** (RU): По полю claim, журнал сам указывает ВАК К3 и РИНЦ на своём сайте (qje.su).
   - facts: [`pub-banchenko-market.venue-status-2026-11-20`](../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20)
   - crosscheck: [All_Memory:pub-banchenko-market.yaml#L32-L35](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-banchenko-market.yaml#L32-L35)
 
@@ -3897,25 +4498,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`pub-banchenko-market.venue-status-2026-11-20`](../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20)
   - crosscheck: [All_Memory:pub-banchenko-market.yaml#L46-L47](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-banchenko-market.yaml#L46-L47) · [All_Memory:pub-banchenko-market.yaml#L48-L49](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-banchenko-market.yaml#L48-L49)
 
-Evidence needed (RU): Источник 2 подтверждает заявление журнала. Само включение можно проверить по записям соответствующих перечней.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0744
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Краткая формулировка передаёт вывод без исходного условия или атрибуции.
-  - facts: [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)
-  - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L42-L43](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L42-L43)
-
-- **B** (RU): Вывод сформулирован с большей определённостью, чем допускает исходная оговорка.
-  - facts: [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)
-  - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L51](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L51) · [All_Memory:pub-chrono-regulatory.yaml#L52](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L52)
-
-Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка.
+Evidence needed (RU): Сайт журнала (qje.su) подтверждает только заявление самого журнала. Включение можно проверить по записям соответствующих перечней.
 
 Deciding role (RU): Редактор кратких формулировок
 
@@ -3925,11 +4508,11 @@ type `ST-W` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **A** (RU): claim: в статье сдвиг из-за подсказки меток показан на одной модели.
   - facts: [`pub-chrono-regulatory.priming-finding`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L144-L146](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L144-L146)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Готовые фразы говорят о моделях ИИ во множественном числе.
   - facts: [`pub-chrono-regulatory.priming-finding`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L155-L156](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L155-L156) · [All_Memory:pub-chrono-regulatory.yaml#L157](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L157)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -3944,7 +4527,7 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона использует собственное значение счётчика или основание подсчёта.
+- **A** (RU): claim: раздел 7 отвергает влияние намерения, слов и музыки на замерзание воды, «морфический резонанс» и «эффект пирамиды»; «памяти воды» в нём нет.
   - facts: [`pub-chrono-regulatory.rejects-water-memory-morphic`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.rejects-water-memory-morphic)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L244-L246](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L244-L246)
 
@@ -3962,11 +4545,11 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): claim: статья сравнивает свои величины с границей механизма радикальных пар и называет разрыв необъяснённым.
   - facts: [`pub-chrono-regulatory.scale-gap-radical-pair`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.scale-gap-radical-pair)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L224-L228](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L224-L228)
 
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **B** (RU): Готовые фразы говорят шире: известная физика не объясняет эффекты такого масштаба.
   - facts: [`pub-chrono-regulatory.scale-gap-radical-pair`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.scale-gap-radical-pair)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L237](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L237) · [All_Memory:pub-chrono-regulatory.yaml#L238](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L238)
 
@@ -3980,12 +4563,12 @@ type `ST-W` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: в циклах 2–3 CH17 дал +83 % клеток на поле, цикл 1 обратный, удлинение клеток CH19 не найдено.
   - facts: [`pub-chrono-regulatory.yeast-numbers-and-negative`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.yeast-numbers-and-negative)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L163-L167](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L163-L167)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Готовые фразы говорят без имён каналов: одна настройка, два прогона из трёх, одно предсказание не подтвердилось.
   - facts: [`pub-chrono-regulatory.yeast-numbers-and-negative`](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.yeast-numbers-and-negative)
   - crosscheck: [All_Memory:pub-chrono-regulatory.yaml#L176-L177](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L176-L177) · [All_Memory:pub-chrono-regulatory.yaml#L178-L179](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-chrono-regulatory.yaml#L178-L179)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
@@ -4004,7 +4587,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`pub-dream-synchronisation.own-alternative-explanation`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation)
   - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L85-L88](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L85-L88)
 
-- **B** (RU): Эта формулировка оставляет сравниваемое свойство без явного указания.
+- **B** (RU): Готовые фразы говорят коротко: «группы сравнения не было», не поясняя, какой именно.
   - facts: [`pub-dream-synchronisation.own-alternative-explanation`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation)
   - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L97-L98](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L97-L98) · [All_Memory:pub-dream-synchronisation.yaml#L99](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L99)
 
@@ -4022,7 +4605,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`pub-dream-synchronisation.train-example`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example)
   - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L69-L71](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L69-L71)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Статья, с. 11: у участника было яркое переживание, связанное с поездом, и это «suggests», что поезда стали видом тега-мема.
   - facts: [`pub-dream-synchronisation.train-example`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example)
   - question-origin: [All_Memory:pub-dream-synchronisation.yaml#L68](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L68)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
@@ -4031,31 +4614,13 @@ Evidence needed (RU): Приложить датированные списки �
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F0770
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поля en и ru называют весь журнал журналом открытого доступа. В исходном claim этого утверждения нет.
-  - facts: [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)
-  - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L216-L219](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L216-L219)
-
-- **B** (RU): Вывод сформулирован с большей определённостью, чем допускает исходная оговорка.
-  - facts: [`pub-dream-synchronisation.venue-status-2026-11-20`](../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)
-  - crosscheck: [All_Memory:pub-dream-synchronisation.yaml#L230-L231](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L230-L231) · [All_Memory:pub-dream-synchronisation.yaml#L232-L233](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-dream-synchronisation.yaml#L232-L233)
-
-Evidence needed (RU): Отнести лицензионную помету к статье, а флаг OpenAlex к журналу. Для вывода о политике журнала нужна его редакционная политика.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0772
 
 type `F-F` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Метаданные Research Hub: у статьи DOI 10.33140/iimj.02.01.06 и запись osf.io/mgpxn.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Research_Hub:metadata.yaml#L553-L554](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L553-L554)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
@@ -4068,11 +4633,11 @@ type `ST-W` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): В доступном документе сравниваемый факт или оговорка не установлены.
+- **A** (RU): claim: числа пользователей, совпадений и подтверждений в статье не приведены.
   - facts: [`pub-forecasting-banchenko-technology.data-pipeline-as-stated`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.data-pipeline-as-stated)
   - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L119-L123](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L119-L123)
 
-- **B** (RU): Эта формулировка оставляет сравниваемое свойство без явного указания.
+- **B** (RU): Готовые фразы говорят шире: результатов работы системы в статье нет.
   - facts: [`pub-forecasting-banchenko-technology.data-pipeline-as-stated`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.data-pipeline-as-stated)
   - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L132-L133](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L132-L133) · [All_Memory:pub-forecasting-banchenko-technology.yaml#L134-L135](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L134-L135)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
@@ -4081,32 +4646,13 @@ Evidence needed (RU): Приложить датированные списки �
 
 Deciding role (RU): Редактор кратких формулировок
 
-### R3-F0782
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim утверждает, что номера ссылок в тексте сдвинуты на одну позицию.
-  - facts: [`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited)
-  - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L195-L199](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L195-L199)
-
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
-  - facts: [`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited)
-  - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L194](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L194)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Разметить ссылки в указанном фрагменте и уточнить, идёт ли речь о любых ссылках или о первичных источниках. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
 ### R3-F0783
 
 type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **A** (RU): claim: статья опубликована в 2024 году, DOI 10.33425/2690-8077.1119.
   - facts: [`pub-forecasting-banchenko-technology.published-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.published-2024)
   - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L39](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L39)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
@@ -4126,11 +4672,11 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Поля en и ru называют регрессию по десяти наблюдениям единственной статистикой статьи и распространяют вывод о значимости на связь снов с ценами акций.
+- **A** (RU): claim: в таблицах 2 и 3 нет значимых коэффициентов на уровне 0,05; на рисунке 7 R² = 0,111. О связи снов с ценами claim прямо не говорит.
   - facts: [`pub-forecasting-banchenko-technology.regression-tables-values`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values)
   - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L66-L69](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L66-L69)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Готовые фразы: единственная статистика статьи, регрессия на десяти случаях, не показала значимой связи снов с ценами акций.
   - facts: [`pub-forecasting-banchenko-technology.regression-tables-values`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values)
   - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L79-L80](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L79-L80) · [All_Memory:pub-forecasting-banchenko-technology.yaml#L81-L82](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L81-L82)
 
@@ -4138,41 +4684,21 @@ Evidence needed (RU): Сохранить число строк, диапазон
 
 Deciding role (RU): Редактор кратких формулировок
 
-### R3-F0785
-
-type `F-F` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): На с. 1 указаны получение 21 июня, принятие 30 июня и публикация 4 июля 2024 года.
-  - facts: [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)
-  - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L50](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L50)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
-
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
-  - facts: [`pub-forecasting-banchenko-technology.submit-accept-publish-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)
-  - question-origin: [All_Memory:pub-forecasting-banchenko-technology.yaml#L50](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L50)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Куратор сверки источников
-
 ### R3-F0786
 
 type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Поля en и ru называют весь журнал журналом открытого доступа. Исходный claim такого статуса не указывает.
+- **A** (RU): claim: журнал не найден в DOAJ и NLM Catalog; об открытом доступе ничего не сказано.
   - facts: [`pub-forecasting-banchenko-technology.venue-status-2026-11-20`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20)
   - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L229-L233](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L229-L233)
 
-- **B** (RU): В этой версии зафиксирован показатель «1 статьи».
+- **B** (RU): Поля en и ru: «open-access journal not indexed in PubMed or DOAJ» («журнале открытого доступа»).
   - facts: [`pub-forecasting-banchenko-technology.venue-status-2026-11-20`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20)
   - crosscheck: [All_Memory:pub-forecasting-banchenko-technology.yaml#L244-L245](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L244-L245) · [All_Memory:pub-forecasting-banchenko-technology.yaml#L246-L247](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-forecasting-banchenko-technology.yaml#L246-L247)
 
-Evidence needed (RU): Привести флаги с атрибуцией OpenAlex и отдельно указать лицензию статьи. Для утверждения об индексации в PubMed нужен соответствующий источник.
+Evidence needed (RU): Убрать из готовых фраз слова об открытом доступе, как в R3-F0770.
 
 Deciding role (RU): Редактор кратких формулировок
 
@@ -4182,12 +4708,12 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: связь препринта osf.io/yq5wt с журнальной статьёй не подтверждена.
   - facts: [`pub-gms-gfs-whitepaper.doi`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)
   - question-origin: [All_Memory:pub-gms-gfs-whitepaper.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-gms-gfs-whitepaper.yaml#L4)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.', 'Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Метаданные Research Hub ставят DOI статьи и osf.io/yq5wt в одну запись.
   - crosscheck: [Research_Hub:metadata.yaml#L503-L508](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L503-L508)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
@@ -4201,35 +4727,16 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): Факт указывает DOI регистрации OSF 10.17605/OSF.IO/JGUBD.
   - facts: [`pub-grivtsova-stress.doi`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)
   - crosscheck: [All_Memory:pub-grivtsova-stress.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L5-L6)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Метаданные Research Hub указывают для той же статьи osf.io/trbq5.
   - crosscheck: [Research_Hub:metadata.yaml#L517-L521](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L517-L521)
   - missing (RU): ['Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Ревью оставило область или интерпретацию неопределённой.']
 
-Evidence needed (RU): Найти публичный фрагмент с самим утверждением и указать строку либо страницу. Нужен фрагмент с явным утверждением о том же свойстве и в той же области.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F0797
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поля en и ru называют журнал изданием открытого доступа.
-  - facts: [`pub-grivtsova-stress.venue-status-2026-11-20`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
-  - crosscheck: [All_Memory:pub-grivtsova-stress.yaml#L96-L99](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L96-L99)
-
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
-  - facts: [`pub-grivtsova-stress.venue-status-2026-11-20`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
-  - question-origin: [All_Memory:pub-grivtsova-stress.yaml#L95](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-grivtsova-stress.yaml#L95)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Для описания записи OpenAlex использовать значение её флага. Для утверждения о доступе к журналу нужна политика доступа за соответствующий период. Нет подтверждённого публичного якоря для всей формулировки B.
+Evidence needed (RU): Установить, чем являются JGUBD и trbq5: регистрацией, проектом или препринтом.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -4256,12 +4763,13 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`pub-lucid-dreaming-induction.control-group-is-dropouts`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts)
   - crosscheck: [All_Memory:pub-lucid-dreaming-induction.yaml#L86-L88](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L86-L88)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Статья, с. 4, называет причины, по которым участники выбыли.
   - facts: [`pub-lucid-dreaming-induction.control-group-is-dropouts`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L85](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L85)
+  - crosscheck: [Research_Hub:banchenko-lucid-dreaming-induction.pdf](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Ревью оставило область или интерпретацию неопределённой.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нет подтверждённого публичного якоря для всей формулировки B.
+Evidence needed (RU): Уточнить в claim, каких именно данных о выбывших нет.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -4271,10 +4779,10 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): В статье напечатана дата публикации 24 марта 2023 года (0:18-19). В файле метаданных указан март 2023 года (1:579).
+- **A** (RU): В статье напечатана дата публикации 24 марта 2023 года (строки 18-19 источника). В файле метаданных указан март 2023 года (строка 579 источника).
   - crosscheck: [Research_Hub:metadata.yaml#L577-L579](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L577-L579)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Crossref указывает для того же DOI 2022 год: и issued, и published-online.
   - facts: [`pub-lucid-dreaming-induction.date-2023-vs-2022`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L21)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
@@ -4289,15 +4797,15 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): В claim указаны том 8 и дата 24 марта 2023 года. Строка 0:4 подтверждает печатный год, а 1:579 — месяц и год.
+- **A** (RU): В claim указаны том 8 и дата 24 марта 2023 года. Статья подтверждает печатный год (строка 4), метаданные Research Hub — месяц и год (строка 579).
   - crosscheck: [Research_Hub:metadata.yaml#L575-L579](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L575-L579)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Факт приводит DOI 10.15761/JBN.1000134; его запись в Crossref указывает 2022 год.
   - facts: [`pub-lucid-dreaming-induction.doi`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.doi)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L4)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Обе краткие версии точно воспроизводят DOI, но опускают спорные реквизиты. Полная печатная дата видна в F0818, 0:18–19. Для тома 8 нужен выходной блок выпуска. Нет подтверждённого публичного якоря для всей формулировки B.
+Evidence needed (RU): Получить ответ издателя о томе и годе публикации.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -4307,12 +4815,12 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **A** (RU): Реестр Research Hub указывает для статьи 2023 год.
   - facts: [`pub-lucid-dreaming-induction.published-2023`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L37](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L37)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Crossref указывает для той же статьи 2022 год.
   - facts: [`pub-lucid-dreaming-induction.published-2023`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L37](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L37)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
@@ -4321,42 +4829,27 @@ Evidence needed (RU): Сохранить статус open для единого
 
 Deciding role (RU): Куратор сверки источников
 
-### R3-F0821
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`pub-lucid-dreaming-induction.routine-components`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)
-  - crosscheck: [All_Memory:pub-lucid-dreaming-induction.yaml#L168-L172](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L168-L172)
-
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
-  - facts: [`pub-lucid-dreaming-induction.routine-components`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)
-  - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L167](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L167)
-  - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
-
-Evidence needed (RU): Для периодичности использовать оговорку со с. 6. Эта же страница подтверждает, что авторы описали три ежедневных измерения. Обе языковые версии их опускают. Нет подтверждённого публичного якоря для всей формулировки B.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
 ### R3-F0823
 
 type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Статья указывает получение 10 марта, принятие 21 марта и публикацию 24 марта 2023 года (0:18–19). Том 8 указан в claim.
+- **A** (RU): Статья указывает получение 10 марта, принятие 21 марта и публикацию 24 марта 2023 года (строки 18–19 источника). Том 8 указан в claim.
   - facts: [`pub-lucid-dreaming-induction.submit-accept-publish-2023`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L55)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Факт приводит те же три даты без тома.
   - facts: [`pub-lucid-dreaming-induction.submit-accept-publish-2023`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L55)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Статус stated применим к напечатанным датам. Обе краткие версии передают их точно, но опускают спорный том и источник даты публикации. Нет подтверждённого публичного якоря для всей формулировки B.
+Partial conclusion (RU): Даты сторон совпадают: получена 10.03, принята 21.03, опубликована 24.03.2023. Том 8 напечатан в самой статье, но вопрос о томе остаётся открытым.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L55
+
+Evidence needed (RU): Получить ответ издателя о томе и годе публикации.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -4366,17 +4859,17 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): В печатной строке статьи указан 2023 год (0:4). Обе языковые версии называют его годом публикации без атрибуции.
+- **A** (RU): В печатной строке статьи указан 2023 год (строка 4 источника). Обе языковые версии называют его годом публикации без атрибуции.
   - facts: [`pub-lucid-dreaming-induction.venue-status-2026-11-20`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L240](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L240)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки A.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): claim: Crossref указывает для той же статьи 2022 год.
   - facts: [`pub-lucid-dreaming-induction.venue-status-2026-11-20`](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20)
   - question-origin: [All_Memory:pub-lucid-dreaming-induction.yaml#L240](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-lucid-dreaming-induction.yaml#L240)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки. Привязать стадию к датированной карточке и проверить, относится ли статус к одному полю или всему утверждению. Нет подтверждённого публичного якоря для всей формулировки B.
+Evidence needed (RU): Указывать год с источником: 2023 — в статье, 2022 — в Crossref.
 
 Deciding role (RU): Куратор сверки источников
 
@@ -4390,7 +4883,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`pub-reincarnation.doi`](../docs/facts/pub-reincarnation.md#pub-reincarnation.doi)
   - crosscheck: [All_Memory:pub-reincarnation.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/pub-reincarnation.yaml#L5-L6)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Метаданные Research Hub: самостоятельная публикация с названием «Реинкарнация как объект междисциплинарного исследования», тип DOI в Crossref — dataset.
   - crosscheck: [Research_Hub:metadata.yaml#L584-L592](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L584-L592)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
 
@@ -4398,31 +4891,13 @@ Evidence needed (RU): Сопоставить датированные верси
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F0843
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поля en и ru объявляют формулировку ненайденной на основании отсутствия численного размера базы.
-  - facts: [`public-claims.dream-matching-database-2023`](../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)
-  - crosscheck: [All_Memory:public-claims.yaml#L880](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L880)
-
-- **B** (RU): В строке 17 автор прямо пишет об обучении модели на «обширной базе». Указанный диапазон начинается с раздела о применении модели.
-  - facts: [`public-claims.dream-matching-database-2023`](../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)
-  - crosscheck: [All_Memory:public-claims.yaml#L886](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L886) · [All_Memory:public-claims.yaml#L887](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L887) · [ASRP.press_Documents:article.en.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L17)
-
-Evidence needed (RU): Строка 17 подтверждает качественную характеристику в публикации. Количество записей остаётся неизвестным.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0848
 
 type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Статья толкует паузу собеседника как невербальное подтверждение. Это толкование авторов, а не слова собеседника.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.media_Documents:content.en.md#L105-L109](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L105-L109)
 
@@ -4434,7 +4909,7 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): Статус proven стоит у всего перечня интервью 2023 года.
   - facts: [`public-claims.first-media-interviews-2023`](../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)
   - crosscheck: [All_Memory:public-claims.yaml#L899](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L899)
 
@@ -4452,10 +4927,10 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Для указанного DOI в печатной строке статьи стоит 2023 год (0:4), а в локальной записи — март 2023 года (1:577–579).
+- **A** (RU): Для указанного DOI в печатной строке статьи стоит 2023 год (строка 4 источника), а в локальной записи — март 2023 года (строки 577–579 источника).
   - crosscheck: [Research_Hub:metadata.yaml#L574-L579](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L574-L579)
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Факт сообщает: в Crossref указан 2022 год, в PDF — 2023 год.
   - facts: [`public-claims.induction-paper-doi`](../docs/facts/public-claims.md#public-claims.induction-paper-doi)
   - question-origin: [All_Memory:public-claims.yaml#L915](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/public-claims.yaml#L915)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
@@ -4470,7 +4945,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Архив помечает текст postnews.ru от 10.01.2024 как материал третьего лица.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.press_Documents:article.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L3)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -4481,7 +4956,7 @@ Deciding role (RU): Редактор ссылок и атрибуции
 
 type `F-F` · importance M · status `open` · `open_question`
 
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **A** (RU): Архив помечает статью на tproger.ru от 02.09.2023 как публикацию ASRP: автор из ASRP, площадка сторонняя.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [ASRP.press_Documents:article.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L3)
 
@@ -4520,11 +4995,11 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): Строки 126 и 275 README: минимум 8 каналов.
   - crosscheck: [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L126](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L274-L276](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L274-L276)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **B** (RU): Строка 218 README: на фазе 1 предусмотрено 4–8 каналов.
   - crosscheck: [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L216-L218](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L216-L218)
   - missing (RU): ['Ревью оставило область или интерпретацию неопределённой.']
 
@@ -4549,58 +5024,22 @@ Evidence needed (RU): Воспроизвести обозначение из с�
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F0906
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Согласно claim и строке 41 README, структуру запланировали, но ещё не создали.
-  - facts: [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4)
-  - crosscheck: [All_Memory:qtdsa.yaml#L82-L83](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L82-L83) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L41](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L41)
-
-- **B** (RU): Поле en описывает структуру как неопубликованную. Строка 44 относит этот статус к составу команды.
-  - facts: [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4)
-  - crosscheck: [All_Memory:qtdsa.yaml#L89](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L89) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L44](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L44)
-
-Evidence needed (RU): Использовать отдельный статус из каждой строки README.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0909
 
 type `ST-W` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **A** (RU): claim: в репозитории 24 файла — документы, схемы, инструменты и тесты; оборудования, прошивки и данных нет.
   - facts: [`qtdsa.showcase-files-2026-11`](../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11)
   - crosscheck: [All_Memory:qtdsa.yaml#L205-L208](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L205-L208) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:EVIDENCE.md#L18-L19](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L18-L19) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:EVIDENCE.md#L66-L67](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L66-L67)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Готовые фразы: репозиторий содержит только документацию.
   - facts: [`qtdsa.showcase-files-2026-11`](../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11)
   - crosscheck: [All_Memory:qtdsa.yaml#L214](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L214) · [All_Memory:qtdsa.yaml#L215](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L215)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
 Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0912
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim говорит об отсутствии группы без вмешательства.
-  - facts: [`ref-aspy-2020-ildis.finding`](../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)
-  - crosscheck: [All_Memory:ref-aspy-2020-ildis.yaml#L19-L23](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L19-L23)
-
-- **B** (RU): Эта формулировка оставляет сравниваемое свойство без явного указания.
-  - facts: [`ref-aspy-2020-ildis.finding`](../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)
-  - crosscheck: [All_Memory:ref-aspy-2020-ildis.yaml#L32-L33](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L32-L33) · [All_Memory:ref-aspy-2020-ildis.yaml#L34-L35](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-aspy-2020-ildis.yaml#L34-L35)
-
-Evidence needed (RU): Привязать оговорку к исходному фрагменту и сохранить степень уверенности источника.
 
 Deciding role (RU): Редактор кратких формулировок
 
@@ -4614,7 +5053,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`ref-babcock-2024-superradiance.finding`](../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.finding)
   - crosscheck: [All_Memory:ref-babcock-2024-superradiance.yaml#L20-L22](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-babcock-2024-superradiance.yaml#L20-L22)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): Готовые фразы говорят об эффекте, найденном в эксперименте, и не отделяют его от теоретического предсказания.
   - facts: [`ref-babcock-2024-superradiance.finding`](../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.finding)
   - crosscheck: [All_Memory:ref-babcock-2024-superradiance.yaml#L31-L32](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-babcock-2024-superradiance.yaml#L31-L32) · [All_Memory:ref-babcock-2024-superradiance.yaml#L33-L34](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-babcock-2024-superradiance.yaml#L33-L34)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -4622,43 +5061,6 @@ Snapshot (RU): Память раунда 3 и снимки источников 
 Evidence needed (RU): Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нужна безопасная публичная формулировка этой стороны.
 
 Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0938
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
-  - facts: [`ref-jain-mills-2010-biofield.record`](../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)
-  - crosscheck: [All_Memory:ref-jain-mills-2010-biofield.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L5-L6)
-
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
-  - facts: [`ref-jain-mills-2010-biofield.record`](../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)
-  - crosscheck: [All_Memory:ref-jain-mills-2010-biofield.yaml#L15](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L15) · [All_Memory:ref-jain-mills-2010-biofield.yaml#L16](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jain-mills-2010-biofield.yaml#L16)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
-
-Evidence needed (RU): Раздельные издательские даты онлайн-публикации и выпуска позволят установить, совместимы ли обе датировки. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0939
-
-type `SRC` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`ref-jorgensen-tyers-2004-growth-division.asrp-use`](../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.asrp-use)
-  - crosscheck: [All_Memory:ref-jorgensen-tyers-2004-growth-division.yaml#L21-L24](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-jorgensen-tyers-2004-growth-division.yaml#L21-L24)
-
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:report_en.md#L203](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор ссылок и атрибуции
 
 ### R3-F0953
 
@@ -4670,7 +5072,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`ref-lakens-2017-equivalence-tests.reading`](../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.reading)
   - crosscheck: [All_Memory:ref-lakens-2017-equivalence-tests.yaml#L20-L21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-lakens-2017-equivalence-tests.yaml#L20-L21)
 
-- **B** (RU): Краткая формулировка передаёт вывод без исходного условия или атрибуции.
+- **B** (RU): Готовые фразы: тесты эквивалентности позволяют сформулировать нулевой результат как вывод; условие о «существенном различии» опущено.
   - facts: [`ref-lakens-2017-equivalence-tests.reading`](../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.reading)
   - crosscheck: [All_Memory:ref-lakens-2017-equivalence-tests.yaml#L27](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-lakens-2017-equivalence-tests.yaml#L27) · [All_Memory:ref-lakens-2017-equivalence-tests.yaml#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-lakens-2017-equivalence-tests.yaml#L28)
 
@@ -4684,35 +5086,16 @@ type `ST-W` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: работа — стандарт измерения ВСР и не поддерживает эффект кристаллов или полей.
   - facts: [`ref-task-force-1996-hrv.reading`](../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.reading)
   - crosscheck: [All_Memory:ref-task-force-1996-hrv.yaml#L20-L21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-task-force-1996-hrv.yaml#L20-L21)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **B** (RU): Готовые фразы говорят шире: «не доказательство эффекта».
   - facts: [`ref-task-force-1996-hrv.reading`](../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.reading)
   - crosscheck: [All_Memory:ref-task-force-1996-hrv.yaml#L27](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-task-force-1996-hrv.yaml#L27) · [All_Memory:ref-task-force-1996-hrv.yaml#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-task-force-1996-hrv.yaml#L28)
 
 Evidence needed (RU): В пересказах сохранить исходное ограничение. Метаданные удостоверяют тему и дату статьи.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0975
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`ref-tegmark-2000-decoherence.finding`](../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)
-  - crosscheck: [All_Memory:ref-tegmark-2000-decoherence.yaml#L20-L22](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L20-L22)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-- **B** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
-  - facts: [`ref-tegmark-2000-decoherence.finding`](../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)
-  - crosscheck: [All_Memory:ref-tegmark-2000-decoherence.yaml#L31-L32](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L31-L32) · [All_Memory:ref-tegmark-2000-decoherence.yaml#L33-L34](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tegmark-2000-decoherence.yaml#L33-L34)
-
-Evidence needed (RU): Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка.
 
 Deciding role (RU): Редактор кратких формулировок
 
@@ -4731,7 +5114,7 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - question-origin: [All_Memory:ref-tononi-2008-iit.yaml#L20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/ref-tononi-2008-iit.yaml#L20)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Ревью оставило область или интерпретацию неопределённой.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
-Evidence needed (RU): Для предоставленной записи использовать 1070 без даты. Различие значений не опровергает историческое число без подтверждения, что снимки относятся к одному моменту. Нет подтверждённого публичного якоря для всей формулировки B.
+Evidence needed (RU): Нужен сохранённый ответ Crossref от 20 ноября 2026 года с числом цитирующих работ. Счётчик растёт, поэтому более позднее значение число на эту дату не опровергает.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -4741,11 +5124,11 @@ type `ST-W` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
+- **A** (RU): claim: страница ответила кодом 403, профиль не проверен.
   - facts: [`researchgate-lab.profiles`](../docs/facts/researchgate-lab.md#researchgate-lab.profiles)
   - crosscheck: [All_Memory:researchgate-lab.yaml#L5-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/researchgate-lab.yaml#L5-L6)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Готовые фразы утверждают без оговорки: профиль лаборатории есть.
   - facts: [`researchgate-lab.profiles`](../docs/facts/researchgate-lab.md#researchgate-lab.profiles)
   - crosscheck: [All_Memory:researchgate-lab.yaml#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/researchgate-lab.yaml#L12) · [All_Memory:researchgate-lab.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/researchgate-lab.yaml#L13)
 
@@ -4759,29 +5142,11 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Две статьи школы объявляют серию текстов о «магических технологиях».
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L19](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L19) · [Arcanum12th_Documents:content.ru.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/magical-technologies-part-one/content.ru.md#L3)
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F1012
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim приписывает чтению перемену во взглядах автора и начало групповых опытов.
-  - facts: [`school-essays-magic-worldview-2020-2023.memoir-pieces`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)
-  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L212-L216](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L212-L216)
-
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
-  - facts: [`school-essays-magic-worldview-2020-2023.memoir-pieces`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)
-  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L228](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L228) · [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L229](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L229)
-
-Evidence needed (RU): Строка 1:29 подтверждает рассказ о перемене во взглядах и о вопросах, занимавших автора годами. Момент возникновения интереса остаётся неизвестным. Строка 3:7 упоминает совместные занятия и автобиографический сценарий, а 4:61 прямо объясняет выбор сложного и развёрнутого изложения.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F1015
 
@@ -4789,54 +5154,17 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: по статье, перечитывание дневника снов сдвигает «точку сборки».
   - facts: [`school-essays-magic-worldview-2020-2023.secret-spell-dream-diary`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary)
   - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L71-L75](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L71-L75)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Строка 109 статьи: архитекторы двух миров вступают в контакт через сны.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L109](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L109)
 
 Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка.
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F1018
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В claim и строке 109 выражение «терминал доступа» относится к связи предмета с тотемом.
-  - facts: [`school-essays-magic-worldview-2020-2023.totem-2021`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)
-  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L91-L94](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L91-L94) · [Arcanum12th_Documents:content.en.md#L109](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/totem-or-magical-animal-of-power/content.en.md#L109)
-
-- **B** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
-  - facts: [`school-essays-magic-worldview-2020-2023.totem-2021`](../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)
-  - crosscheck: [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L106-L107](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L106-L107) · [All_Memory:school-essays-magic-worldview-2020-2023.yaml#L108-L109](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-essays-magic-worldview-2020-2023.yaml#L108-L109)
-
-Evidence needed (RU): Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F1020
-
-type `ST-W` · importance M · status `open` · `open_question`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Claim относит испытания к образовательным сценариям. Строка 1 описывает прототип, строка 51 — применение результатов на собственной платформе.
-  - facts: [`school-hub-tech-and-research-articles-2025-2026.adk-agent-course`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)
-  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L58-L59](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L58-L59) · [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1) · [Arcanum12th_Documents:content.en.md#L51](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L51)
-
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
-  - facts: [`school-hub-tech-and-research-articles-2025-2026.adk-agent-course`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)
-  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L68](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L68) · [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L69](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L69)
-  - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
-
-Evidence needed (RU): По строке 51 платформу можно назвать местом применения агентов. Место испытаний в статье не указано. Нужна безопасная публичная формулировка этой стороны.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F1024
 
@@ -4844,35 +5172,17 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): claim: анализ снов назван среди исследовательских интересов автора.
   - facts: [`school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)
   - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L73-L74](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L73-L74)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 9 статьи: «We conduct applied research… including dream analysis» — речь о компании.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L9](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md#L9)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
 Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Приложить фрагмент с явной атрибуцией и отделить заявление источника от документально подтверждённого факта. Нужна безопасная публичная формулировка этой стороны.
 
 Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F1027
-
-type `EN-RU` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В поле en слово «argues» передаёт позицию обзора о будущем нейроинтерфейсов.
-  - facts: [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)
-  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L100-L101](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L100-L101)
-
-- **B** (RU): В поле ru слово «доказывает» приписывает тому же обзору доказательство этой позиции.
-  - facts: [`school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review`](../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)
-  - crosscheck: [All_Memory:school-hub-tech-and-research-articles-2025-2026.yaml#L102-L103](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/school-hub-tech-and-research-articles-2025-2026.yaml#L102-L103)
-
-Evidence needed (RU): Строка 35 называет подход возможным решением, а строка 51 — перспективным направлением. Эту степень уверенности точнее передаёт поле en.
-
-Deciding role (RU): Редактор двуязычных формулировок
 
 ### R3-F1028
 
@@ -4906,7 +5216,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Воспоминание автора: объект пересёк небо за 10–20 секунд, временами замирал и делал полный оборот.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L17)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -4926,34 +5236,16 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-### R3-F1065
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim описывает поиск на 20 ноября 2026 года, при котором не нашли опубликованной независимой проверки конкретных утверждений.
-  - facts: [`three-dimensional-time.kletetschka-reception`](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)
-  - crosscheck: [All_Memory:three-dimensional-time.yaml#L44-L48](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L44-L48)
-
-- **B** (RU): Поля en и ru говорят, что теорию вообще никто не проверял. В доступном пресс-релизе (0) сообщается лишь о предполагаемых проверках.
-  - facts: [`three-dimensional-time.kletetschka-reception`](../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)
-  - crosscheck: [All_Memory:three-dimensional-time.yaml#L57](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L57) · [All_Memory:three-dimensional-time.yaml#L58](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/three-dimensional-time.yaml#L58)
-
-Evidence needed (RU): Сохранить дату, предмет и пределы поиска. По пресс-релизу можно установить только содержание самого сообщения.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F1072
 
 type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **A** (RU): Разбор материалов Дубны: ни один изотоп в диапазоне элементов 113–118 не превышает примерно 1 секунды; отметка Verified.
   - crosscheck: [UAP_Reverse_Engineering_Study:MASTER_claims.md#L65-L67](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/MASTER_claims.md#L65-L67)
 
-- **B** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **B** (RU): NUBASE2020: у нихония-286 период полураспада 12 с, у флеровия-289 — 2,1 с.
   - crosscheck: [UAP_Reverse_Engineering_Study:nubase2020.md#L14-L19](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/nubase2020.md#L14-L19)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
@@ -4967,33 +5259,15 @@ type `F-F` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона использует собственное значение счётчика или основание подсчёта.
+- **A** (RU): Разбор материалов Дубны: теннессин (Z = 117) засчитан ОИЯИ, Ок-Риджу, Университету Вандербильта и LLNL.
   - crosscheck: [UAP_Reverse_Engineering_Study:MASTER_claims.md#L44-L45](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/MASTER_claims.md#L44-L45)
 
-- **B** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **B** (RU): Сообщение IUPAC от 30.12.2015: критериям для Z = 115 и 117 отвечает сотрудничество ОИЯИ, LLNL и Ок-Риджа; Университет Вандербильта не назван.
   - crosscheck: [UAP_Reverse_Engineering_Study:iupac2015.md#L5](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/iupac2015.md#L5) · [UAP_Reverse_Engineering_Study:iupac2015.md#L14](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/iupac2015.md#L14)
 
 Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки.
 
 Deciding role (RU): Куратор сверки источников
-
-### R3-F1074
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
-  - facts: [`uap-literature-base.moscovium-half-lives`](../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)
-  - crosscheck: [All_Memory:uap-literature-base.yaml#L22-L23](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L22-L23) · [UAP_Reverse_Engineering_Study:README.md#L46](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/README.md#L46) · [UAP_Reverse_Engineering_Study:README.md#L48-L52](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/README.md#L48-L52)
-
-- **B** (RU): Формулировка ограничивает вывод отдельным случаем или частью материала.
-  - facts: [`uap-literature-base.moscovium-half-lives`](../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)
-  - crosscheck: [All_Memory:uap-literature-base.yaml#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L33) · [All_Memory:uap-literature-base.yaml#L34](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L34)
-
-Evidence needed (RU): Указать область исходного утверждения и сверить, на какие записи её распространяет готовая формулировка. Привязать оговорку к исходному фрагменту и сохранить степень уверенности источника.
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F1076
 
@@ -5001,33 +5275,15 @@ type `F-F` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт вывод как гипотезу, допущение или ограниченное наблюдение.
+- **A** (RU): Разбор материалов Дубны: слова Лазара о 115-м элементе названы нетривиальным предсказанием 1989 года.
   - crosscheck: [UAP_Reverse_Engineering_Study:lazar-dubna-connection.md#L55](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L55)
 
-- **B** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **B** (RU): Конспект Giuliani 2019: долгоживущие элементы вблизи Z = 114 предсказывали в печати с 1966 года.
   - crosscheck: [UAP_Reverse_Engineering_Study:giuliani2019.md#L14-L15](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/giuliani2019.md#L14-L15) · [UAP_Reverse_Engineering_Study:giuliani2019.md#L28](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/giuliani2019.md#L28)
 
 Evidence needed (RU): Приложить датированные списки и пересчитать показатель по одинаковому правилу включения. Сопоставить датированные версии и отдельно подписать дату события, публикации и сверки.
 
 Deciding role (RU): Куратор сверки источников
-
-### R3-F1077
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim относит категорию «шар или похожий объект» к 163 из 366 вновь учтённых сообщений. Отчёт оговаривает предварительность характеристики (2:15-16).
-  - facts: [`uap-literature-base.odni-report-counts`](../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)
-  - crosscheck: [All_Memory:uap-literature-base.yaml#L140-L142](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L140-L142) · [UAP_Reverse_Engineering_Study:odni2022.md#L15-L16](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/odni2022.md#L15-L16)
-
-- **B** (RU): Вывод сформулирован с большей определённостью, чем допускает исходная оговорка.
-  - facts: [`uap-literature-base.odni-report-counts`](../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)
-  - crosscheck: [All_Memory:uap-literature-base.yaml#L152](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L152) · [All_Memory:uap-literature-base.yaml#L153-L154](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L153-L154)
-
-Evidence needed (RU): Сохранить группу из 366 сообщений и формулировку отчёта о предварительно отмеченных признаках (2:15-16).
-
-Deciding role (RU): Редактор кратких формулировок
 
 ### R3-F1078
 
@@ -5035,10 +5291,10 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона привязывает утверждение к своей дате или редакции документа.
+- **A** (RU): Карточка статьи Szydagis (2025) даёт DOI 10.1016/j.paerosci.2025.101096.
   - crosscheck: [UAP_Reverse_Engineering_Study:szydagis-uapx-2025.md#L18](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/uap-scientific-publications/sources/szydagis-uapx-2025.md#L18) · [UAP_Reverse_Engineering_Study:powell-2022-ubatuba-isotope.md#L17-L19](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/uap-scientific-publications/sources/powell-2022-ubatuba-isotope.md#L17-L19)
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Конспект той же статьи даёт DOI 10.1016/j.paerosci.2025.101099 и указывает, что DOI карточки принадлежит другой статье.
   - crosscheck: [UAP_Reverse_Engineering_Study:szydagis2025.md#L17](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/szydagis2025.md#L17) · [UAP_Reverse_Engineering_Study:szydagis2025.md#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/szydagis2025.md#L29) · [UAP_Reverse_Engineering_Study:powell2022.md#L14](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/powell2022.md#L14)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
@@ -5052,11 +5308,11 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): Конспект статьи (2022): магний в земных пределах, по следовым элементам вывода нет, связь образцов с событием не установлена.
   - crosscheck: [UAP_Reverse_Engineering_Study:powell2022.md#L14-L17](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/references/notes/powell2022.md#L14-L17)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+- **B** (RU): Готовая фраза: проверка нашла земные соотношения магния и показала, зачем нужны две профильные лаборатории.
   - facts: [`uap-literature-base.ubatuba-precedent`](../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent)
   - question-origin: [All_Memory:uap-literature-base.yaml#L157](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-literature-base.yaml#L157)
   - missing (RU): ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
@@ -5071,12 +5327,12 @@ type `ST-W` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: классификатор не отличает окаменелость от небиологического двойника.
   - facts: [`uap-reverse-engineering.ai-control-2026-04-09`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)
   - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L177-L178](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L177-L178)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Отчёт: в проведённом тесте объект явно отделён от небиологических образцов (строка 141), но строка 157 оговаривает, что двойника с такой же поверхностью модель не отличит.
   - facts: [`uap-reverse-engineering.ai-control-2026-04-09`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)
   - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L184](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L184) · [All_Memory:uap-reverse-engineering.yaml#L185](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L185) · [UAP_Reverse_Engineering_Study:AI-2026-04-09-control-test.md#L141](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L141) · [UAP_Reverse_Engineering_Study:AI-2026-04-09-control-test.md#L157](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L157)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -5091,11 +5347,11 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): Таблица отчёта называет B1 (0,209) высшим отрицательным контролем, а строка 141 относит 0,209 к непохожим биологическим образцам.
   - crosscheck: [UAP_Reverse_Engineering_Study:AI-2026-04-09-control-test.md#L119-L120](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L119-L120)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): claim: классификатор не отличает окаменелость от небиологического двойника.
   - facts: [`uap-reverse-engineering.ai-control-2026-04-09`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)
   - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L177-L178](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L177-L178)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
@@ -5110,7 +5366,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 - **A**: withheld (rests on non-public material)
 
-- **B** (RU): Формулировка распространяет вывод на более широкую совокупность материалов.
+- **B** (RU): Архивный README: корпус интервью Герштейна — около 62 интервью; все одиннадцать направлений доступны.
   - snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
   - crosscheck: [UAP_Reverse_Engineering_Study:README_2026-11-19_pre-showcase.md#L103](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L103) · [UAP_Reverse_Engineering_Study:README_2026-11-19_pre-showcase.md#L106](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L106)
 
@@ -5122,7 +5378,7 @@ type `SRC` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): claim: репозиторий создан в апреле–мае 2026 года и переписан в ноябре 2026 года.
   - facts: `uap-reverse-engineering.repo-build-history`
   - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L355-L360](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L355-L360)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
@@ -5142,7 +5398,7 @@ type `SRC` · importance M · status `open` · `documented_disagreement`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Сторона передаёт утверждение как заявление автора или издателя.
+- **A** (RU): claim: сам отчёт отвергает независимую сходимость; ослепление нарушено у двух из трёх перципиентов.
   - facts: [`uap-reverse-engineering.s-uap-1`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)
   - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L5-L7)
 
@@ -5193,11 +5449,11 @@ type `F-F` · importance M · status `open` · `open_question`
 
 Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
 
-- **A** (RU): Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+- **A** (RU): Строка 7 текста: первое послание отправили советские учёные в начале 1960-х годов.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L7)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.']
 
-- **B** (RU): Точную формулировку B и границу расхождения нужно уточнить по привязанному полю или документу.
+- **B** (RU): Строка 13: эксперимент не ставил целью связь с внеземными цивилизациями и считается лишь предшественником посланий.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L13)
   - missing (RU): ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
 
@@ -5215,42 +5471,9 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - facts: [`way-home-series.unfinished`](../docs/facts/way-home-series.md#way-home-series.unfinished)
   - crosscheck: [All_Memory:way-home-series.yaml#L70](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/way-home-series.yaml#L70)
 
-- **B** (RU): В F1133 путь источника 8 обозначает отдельный файл части 10 II, а строка 1 содержит его текст.
+- **B** (RU): В архиве есть отдельная статья «Part ten Part II» от 30.06.2021.
   - crosscheck: [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L1)
 
-Evidence needed (RU): Строка 65 подтверждает финальную фразу части 10. Наличие части 10 II опровергает утверждение об отсутствии продолжения в наборе. Завершённость серии остаётся открытым вопросом.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F2001
-
-type `F-F` · importance L · status `open` · `documented_disagreement`
-
-- **A** (RU): Память указывает страницы 67–69 для первой печатной статьи об ASRP.art.
-  - snapshot (RU): Память на 2026-12-24.
-  - facts: [`asrp-media.asrpart-what`](../docs/facts/asrp-media.md#asrp-media.asrpart-what)
-
-- **B** (RU): Архив прессы по странице издателя указывает страницы 66–69 того же номера; русская и английская карточки описывают одну статью.
-  - snapshot (RU): Архив прессы, снимок 1b5ad71. Русская карточка опирается на веб-копию страницы издателя от 2025-03-12, английская — на просмотр страницы в браузере 2026-12-14.
-  - crosscheck: [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/meta.yaml#L13) · [ASRP.press_Documents:README.md#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12)
-
-Evidence needed (RU): Открыть печатный номер «Русская галерея-XXI век» № 6 (48), 2024, или его содержание у издателя и записать страницы статьи.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F2002
-
-type `F-F` · importance M · status `open` · `documented_disagreement`
-
-- **A** (RU): Поиск 2026-11-21 не нашёл независимых материалов об ASRP за 2024–2026 годы; все находки написаны людьми ASRP.
-  - snapshot (RU): Веб-поиск 2026-11-21.
-  - facts: [`asrp-media.no-independent-coverage-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)
-
-- **B** (RU): Архив прессы хранит тексты чужих изданий за те же годы, где ASRP или её основатель упомянуты: «Известия» 2024-09-04, РИА Новости 2025-06-20, колонка на forbes.ru 2026-02-26. Это упоминания и комментарии, а не материалы об ASRP.
-  - snapshot (RU): Архив прессы, снимок 1b5ad71.
-  - facts: [`asrp-press.izvestia-geomagnetic-comment-2024-09-04`](../docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04), [`asrp-press.ria-moon-phases-protocols-since-2021`](../docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021), [`asrp-press.forbes-column-names-asrp-2026-02-26`](../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26)
-  - crosscheck: [ASRP.press_Documents:meta.yaml#L14](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14) · [ASRP.press_Documents:article.ru.md#L75](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75) · [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml#L13)
-
-Evidence needed (RU): Решить, что считать независимой публикацией об ASRP, отдельно от упоминания или комментария в чужом тексте, и по проверке происхождения записей архива прессы уточнить формулировку для внешнего ответа.
+Evidence needed (RU): Исправить факт way-home-series.unfinished: после части 10 в архиве есть «Part ten Part II».
 
 Deciding role (RU): Редактор ссылок и атрибуции

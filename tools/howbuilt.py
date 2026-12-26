@@ -210,7 +210,7 @@ def words(lang: str, s: dict) -> dict:
             kicker="ASRP MEMORY MAP · HOW IT IS BUILT",
             title="How the memory is built",
             sub=("Five layers, from the thing to its proof. Each number lives in one fact, each fact names its "
-                 "source as path:line, and pages only cite facts."),
+                 "source, and pages only cite facts."),
             L=[
                 dict(name="Neurons", path="brain/entities.yaml", unit="public neurons",
                      rules=["One row per thing: a project, a work, an idea, a person in a public role.",
@@ -254,7 +254,7 @@ def words(lang: str, s: dict) -> dict:
                                            if s["lstatus"].get(k)),
             h_kinds="kinds: " + " · ".join(f"{k} {v}" for k, v in s["hkinds"]),
             src_lbl=dict(sources="sources/ (submodules)", web="web address", v1="v1 snapshot in git history",
-                         ext="ext/<repo> on GitHub", closed="closed ASRP repo, named only",
+                         ext="ext/<repo> on GitHub", closed="closed ASRP materials, not named",
                          owner="owner decision (log)", other="other"),
             src_note="Where the source of each public fact points.",
             show_t="Show ≠ say: two separate questions",
@@ -279,7 +279,7 @@ def words(lang: str, s: dict) -> dict:
             pp_rules=["A public page points to a closed fact only as [f:private]: no id, no text, no number.",
                       "A link to a closed neuron is not shipped.",
                       "views/, graph/, llms.txt and docs/data/ are built from the public tree only.",
-                      "tools/check_visibility.py checks it (V1–V5)."],
+                      "tools/check_visibility.py checks it (V0–V5, V7)."],
             foot=f"Counts: docs/data/memory.json · tools/build_public.py · fingerprint {s['fp']}",
             asof=f"As of {s['as_of']}",
         )
@@ -287,7 +287,7 @@ def words(lang: str, s: dict) -> dict:
         kicker="КАРТА ПАМЯТИ ASRP · КАК ОНА УСТРОЕНА",
         title="Как устроена память",
         sub=("Пять слоёв: от вещи к её доказательству. Каждое число живёт в одном факте, каждый факт называет "
-             "источник как путь:строка, а страницы только ссылаются на факты."),
+             "источник, а страницы только ссылаются на факты."),
         L=[
             dict(name="Нейроны", path="brain/entities.yaml",
                  unit=plural_ru(s["n"], "публичный нейрон", "публичных нейрона", "публичных нейронов"),
@@ -302,7 +302,7 @@ def words(lang: str, s: dict) -> dict:
                         "Изменение — новая версия с supersedes; история сохраняется."]),
             dict(name="Связи", path="brain/links/strong.yaml · weak.yaml",
                  unit=plural_ru(s["l"], "связь", "связи", "связей"),
-                 rules=["Курированные связи — из закрытого списка типов (схема §3), у каждой источник и статус.",
+                 rules=["Курируемые связи — из закрытого списка типов (схема §3), у каждой источник и статус.",
                         "У предполагаемой связи есть вес, «почему» и улики; вес меняет только tools/learn.py.",
                         "Предполагаемая связь подсказывает, где искать. Доказательством она не бывает."]),
             dict(name="Страницы", path="pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/",
@@ -318,7 +318,7 @@ def words(lang: str, s: dict) -> dict:
                         "ext/<repo> — GitHub-репозиторий организации, а не папка здесь."]),
         ],
         conn=["у каждого факта один дом-нейрон: brain/facts/<neuron-id>.yaml",
-              "связь соединяет два нейрона; у курированной связи свой источник и статус",
+              "связь соединяет два нейрона; у курируемой связи свой источник и статус",
               "страница рассказывает о нейроне по его связям и ссылается на факты [f:<id>]",
               "факт за каждой ссылкой [f:<id>] указывает на строку документа"],
         n_page=f"нейронов со страницей {s['with_page']}", n_nopage=f"без страницы {s['n'] - s['with_page']}",
@@ -328,15 +328,15 @@ def words(lang: str, s: dict) -> dict:
                 f"открыто {st['open']} — не решено",
                 f"опровергнуто {st['refuted']} — документ это опровергает"],
         ex_head="пример факта",
-        l_strong=f"{s['l']} {plural_ru(s['l'], 'курированная связь', 'курированные связи', 'курированных связей')}",
-        l_hyp=f"{s['h']} {plural_ru(s['h'], 'слабая', 'слабые', 'слабых')}",
+        l_strong=f"{s['l']} {plural_ru(s['l'], 'курируемая связь', 'курируемые связи', 'курируемых связей')}",
+        l_hyp=f"{s['h']} {plural_ru(s['h'], 'предполагаемая связь', 'предполагаемые связи', 'предполагаемых связей')}",
         l_types="типы: " + " · ".join(f"{k} {v}" for k, v in s["ltypes"][:5])
                 + f" · ещё {len(s['ltypes']) - 5} {plural_ru(len(s['ltypes']) - 5, 'тип', 'типа', 'типов')}",
         l_stat="статус: " + " · ".join(f"{fact_support.label(k, 'ru')} {s['lstatus'][k]}" for k in ("proven", "stated", "open")
                                        if s["lstatus"].get(k)),
         h_kinds="виды: " + " · ".join(f"{k} {v}" for k, v in s["hkinds"]),
         src_lbl=dict(sources="sources/ (сабмодули)", web="веб-адрес", v1="снимок v1 в истории git",
-                     ext="ext/<repo> на GitHub", closed="закрытый репозиторий ASRP", owner="решение владельца (лог)",
+                     ext="ext/<repo> на GitHub", closed="закрытые материалы ASRP, без названия", owner="решение владельца (лог)",
                      other="прочее"),
         src_note="Куда указывает источник каждого публичного факта.",
         show_t="Показать ≠ сказать: два разных вопроса",
@@ -356,7 +356,7 @@ def words(lang: str, s: dict) -> dict:
         pub_c=[f"{s['n']} {plural_ru(s['n'], 'нейрон', 'нейрона', 'нейронов')}",
                f"{s['f']} {plural_ru(s['f'], 'факт', 'факта', 'фактов')}",
                f"{s['l']} {plural_ru(s['l'], 'связь', 'связи', 'связей')}",
-               f"{s['h']} {plural_ru(s['h'], 'слабая', 'слабые', 'слабых')}",
+               f"{s['h']} {plural_ru(s['h'], 'предполагаемая связь', 'предполагаемые связи', 'предполагаемых связей')}",
                f"{s['pages']} {plural_ru(s['pages'], 'страница', 'страницы', 'страниц')}"],
         prv_h="private/", prv_v="закрытый сабмодуль",
         prv_c=["internal + closed", "факты, нейроны, страницы", "owner/: вопросы", "у большинства читателей нет"],
@@ -364,7 +364,7 @@ def words(lang: str, s: dict) -> dict:
         pp_rules=["Публичная страница ссылается на закрытый факт только как [f:private]: без id, текста и числа.",
                   "Связь с закрытым нейроном в публичное дерево не попадает.",
                   "views/, graph/, llms.txt и docs/data/ строятся только из публичного дерева.",
-                  "Проверяет tools/check_visibility.py (V1–V5)."],
+                  "Проверяет tools/check_visibility.py (V0–V5, V7)."],
         foot=f"Счёт: docs/data/memory.json · tools/build_public.py · отпечаток {s['fp']}",
         asof=f"На {s['as_of']}",
     )
@@ -617,6 +617,8 @@ def _pub_priv(c, x, y, w, s, T, M, mobile):
     yy = c.para(bx1 + 12, by + 24, T["pub_h"], M["body"], bw - 24, M["lh"], weight=700)
     yy = c.para(bx1 + 12, yy, T["pub_v"], M["small"], bw - 24, M["lh"] - 2, mono=True, cls="mut") + 2
     for ln in T["pub_c"]:
+        if not mobile:
+            ln = ln.replace("предполагаем", "предпола- гаем")  # the word is wider than the desktop box: break it at a syllable
         yy = c.para(bx1 + 12, yy, ln, M["small"], bw - 24, M["lh"] - 2)
     e1 = yy
     if mobile:

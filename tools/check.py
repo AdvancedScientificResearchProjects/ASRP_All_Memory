@@ -182,6 +182,38 @@ def cites():
     return 1 if bad else 0
 
 
+# Pages that still cite a fact with `external: no`: the replacement touches patents, roles, money or an outside legal entity,
+# so the owner decides on the wording. In pages/company.md the DAAT sales and the course price are restored wording that waits for the owner.
+# The list only shrinks: an entry whose page no longer cites the fact is an error.
+EXTERNAL_NO_WAITS_FOR_OWNER = {
+    "pages/company.md": ("asrp-ecosystem-map.claims-vs-evidence-count", "asrp-ecosystem-map.uk-reinstatement-claim", "asrp-science.003-patent-holder-wording", "asrp.team-roles-stated", "asrp.whitepaper-seven-coauthors", "direct-sales-daat.c6-realised", "era-2020-school.course-format-and-price", "patrons.payments-not-documented",),
+    "pages/directions/consciousness-dreams.md": ("asrp-science.003-patent-holder-wording",),
+    "pages/flows/research-to-journal.md": ("asrp-science.003-patent-holder-wording",),
+    "pages/people/denis-banchenko.md": ("asrp.team-roles-stated",),
+    "pages/people/mykhailo-kapustin.md": ("asrp.team-roles-stated",),
+    "pages/projects/arcanum12th-documents.md": ("arcanum12th-documents.kc-chakra-gland-map",),
+    "pages/projects/asrp-science-journal.md": ("asrp-science.003-patent-holder-wording",),
+}
+
+
+def page_external(rel, text, fext, waits=None):
+    """A page cites only facts that may be said outside (external ok | caveat)."""
+    waits = EXTERNAL_NO_WAITS_FOR_OWNER if waits is None else waits
+    waiting = waits.get(str(rel), ())
+    cited = {r for r in re.findall(r"\[f:([^\]\s]+)\]", text) if fext.get(r, "ok") not in ("ok", "caveat")}
+    return [f"{rel}: page cites [f:{r}] with external: {fext[r]}; use a fact marked ok | caveat" for r in sorted(cited - set(waiting))] + [
+        f"tools/check.py: EXTERNAL_NO_WAITS_FOR_OWNER lists [f:{r}] for {rel}, which no longer cites it: remove it" for r in sorted(set(waiting) - cited)]
+
+
+STATE_LINE = re.compile(r"^###[^\n]*\[\[([a-z0-9][a-z0-9\-.]*)\]\]\s*\n+((?:Type|Тип):[^\n]*)", re.M)
+
+
+def state_lines(rel, text, fids):
+    """The state of an entry on a definitions page comes from the fact `<neuron>.current-status` when there is one."""
+    return [f"{rel}: state of [[{n}]] must cite [f:{n}.current-status]" for n, line in STATE_LINE.findall(text)
+            if f"{n}.current-status" in fids and f"[f:{n}.current-status]" not in line]
+
+
 def page_ref_links(f: Path, t: str, fent: dict) -> list:
     """Page refs come as `[f:id]` or `[f:id](relative/path/docs/facts/<entity>.md#id)`; the link form must point at the fact's own entity page and anchor."""
     out = []
@@ -644,10 +676,9 @@ def schema(nested=True):
             if re.match(r"---\n(?:.*\n)*?type:\s*(?:index|reference)\s*\n(?:.*\n)*?---\n", t):
                 # index page (generated, ADR-0011) or reference page (glossary, chronology, definitions): no neuron of its
                 # own; its fact refs must exist, and a reference page may cite only facts allowed outside (ok | caveat)
+                err += page_external(rel, t, fext)
                 if re.match(r"---\n(?:.*\n)*?type:\s*reference\s*\n", t):
-                    for r in sorted(set(re.findall(r"\[f:([^\]\s]+)\]", t))):
-                        if r in fext and fext[r] not in ("ok", "caveat"):
-                            err.append(f"{rel}: reference page cites [f:{r}] with external: {fext[r]}")
+                    err += state_lines(rel, t, fext)
                     for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
                         if r not in ids:
                             err.append(f"{rel}: [[{r}]] is not a neuron")
@@ -665,7 +696,7 @@ def schema(nested=True):
             for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
                 if r not in fent and r != "private":  # [f:private] = stub for a non-public fact (ADR-0009 D4)
                     err.append(f"{rel}: fact ref [f:{r}] does not exist")
-            err += page_ref_links(f, t, fent)
+            err += page_external(rel, t, fext) + page_ref_links(f, t, fent)
             for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
                 if r not in ids:
                     warn.append(f"{rel}: [[{r}]] is not a neuron")
@@ -675,6 +706,8 @@ def schema(nested=True):
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
+    for f in sorted((ROOT / "publications").glob("*.md")):  # generated index of works: no neuron and no front matter
+        err += page_external(f.relative_to(ROOT), f.read_text(), fext)
     cerr, ncon = conflicts(fids, fext, fvis)
     err.extend(cerr)
     if not err:

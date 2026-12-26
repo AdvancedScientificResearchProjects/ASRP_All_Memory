@@ -7,21 +7,21 @@
 
 # История свидетельств
 
-Даты обозначают срез записи и её проверку. Сверка с источником не доказывает эффект.
+Каждая строка — одна записанная формулировка со ссылкой на её историю. После неё две пометки. Сначала уровень свидетельства: E0 — только заявлено, документа с данными нет; E1 — документ есть, но данные не показаны или не воспроизводимы; E2 — показано на данных, анализ воспроизводим; E3 — показано с предрегистрацией, сделанной до данных; E4 — независимый повтор. Затем — что даёт для этой формулировки указанный источник. Сверка с источником не доказывает эффект.
 
 [Хронология исследований](evolution/research-projects.md)
 
-- [`gfs.paper-2024-self-critique`](evolution/gfs.paper-2024-self-critique.md) · E1 · partial
-- [`hyperbolic-agricultural.c21-pilot`](evolution/hyperbolic-agricultural.c21-pilot.md) · E1 · partial
-- [`hyperbolic-blood-plasma.c19-data-unlocated`](evolution/hyperbolic-blood-plasma.c19-data-unlocated.md) · E1 · partial
-- [`hyperbolic-saccharomyces.c20-flip`](evolution/hyperbolic-saccharomyces.c20-flip.md) · E1 · supports
-- [`hyperbolic-saccharomyces.c20-n2`](evolution/hyperbolic-saccharomyces.c20-n2.md) · E1 · supports
-- [`hyperbolic-saccharomyces.c20-prereg`](evolution/hyperbolic-saccharomyces.c20-prereg.md) · E1 · supports
-- [`kazpatent.pct-deemed-withdrawn-2026-05-12`](evolution/kazpatent.pct-deemed-withdrawn-2026-05-12.md) · unknown · supports
-- [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md) · E1 · supports
-- [`public-claims.inspira-x-clinical-validation-2026`](evolution/public-claims.inspira-x-clinical-validation-2026.md) · E0 · unknown
-- [`public-claims.inspira-x-rr-25-percent-2026`](evolution/public-claims.inspira-x-rr-25-percent-2026.md) · E0 · unknown
-- [`qtdsa.c24-readme-only`](evolution/qtdsa.c24-readme-only.md) · E1 · partial
-- [`uap-reverse-engineering.s-uap-1`](evolution/uap-reverse-engineering.s-uap-1.md) · E1 · partial
+- Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает. ([история](evolution/gfs.paper-2024-self-critique.md)) · E1 · источник: подтверждает частично
+- Пилотные отчёты по агро не доказывают эффекта обработки. ([история](evolution/hyperbolic-agricultural.c21-pilot.md)) · E1 · источник: подтверждает частично
+- Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано. ([история](evolution/hyperbolic-blood-plasma.c19-data-unlocated.md)) · E1 · источник: подтверждает частично
+- Один из трёх циклов по дрожжам противоречит результату. ([история](evolution/hyperbolic-saccharomyces.c20-flip.md)) · E1 · источник: подтверждает
+- Заявленные +83 % — разность счёта клеток на снимках только двух циклов. ([история](evolution/hyperbolic-saccharomyces.c20-n2.md)) · E1 · источник: подтверждает
+- Файл пререгистрации по дрожжам закоммичен после данных, это не проспективная пререгистрация. ([история](evolution/hyperbolic-saccharomyces.c20-prereg.md)) · E1 · источник: подтверждает
+- По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration. ([история](evolution/kazpatent.pct-deemed-withdrawn-2026-05-12.md)) · уровень не указан · источник: подтверждает
+- Совместный просмотр не увеличил число осознанных снов: 62 до и 48 после. В аннотации статьи частота названа стабильной. ([история](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md)) · E1 · источник: подтверждает
+- Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана. ([история](evolution/public-claims.inspira-x-clinical-validation-2026.md)) · E0 · источник: не проверено
+- Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности. ([история](evolution/public-claims.inspira-x-rr-25-percent-2026.md)) · E0 · источник: не проверено
+- QTDSA существует только как спецификация и не связан с патентными заявками ASRP. ([история](evolution/qtdsa.c24-readme-only.md)) · E1 · источник: подтверждает частично
+- Сессия ECP дала только описательные совпадения: из 10 параметров 7 точных, 2 частичных, 1 промах. У двух перципиентов ослепление нарушено, первый ранее видел объект. Уровень случайных совпадений не задан; отчёт отвергает независимую сходимость. ([история](evolution/uap-reverse-engineering.s-uap-1.md)) · E1 · источник: подтверждает частично
 
 [Истории гипотез в повестке](../../pages/research-agenda.ru.md)

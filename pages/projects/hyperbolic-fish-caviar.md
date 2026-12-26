@@ -31,12 +31,12 @@ The fish caviar study is named in ASRP's hyperbolic-field study family. The rese
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) is an OSF project on yeast, not a registration. It does not establish pre-registration of this study. |
+| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) (DOI 10.17605/OSF.IO/JGT3H) is an OSF project titled as the yeast fermentation study, not a registration. It does not establish pre-registration of this study [f:hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h). |
 | Raw data public | Not documented in public facts. |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
 | Publication | Not documented in public facts. |
-| State | Planned, as the hub mentions it [f:hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared). |
+| State | Planned; only a plan is documented: a pre-registration was planned for 2026-04-22, and the Research Hub does not record whether it was made [f:hyperbolic-fish-caviar.current-status](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.current-status). |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |

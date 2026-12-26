@@ -11,9 +11,9 @@
 
 The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026.
 
-Fact as of (`as_of`) 2026-05-12 · Source checked 2026-12-24 · Journal cutoff 2026-12-24
+Fact as of (`as_of`) 2026-05-12 · Source checked 2026-12-24 · Journal cutoff 2026-12-26
 
-unknown · supports · caveat · normal
+Evidence level: not set · source: supports · outside use: only with the caveat of the [fact record](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12) · record: in use
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

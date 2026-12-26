@@ -9,9 +9,15 @@
 
 These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep the caveats when quoting them.
 
-This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 10 facts with health wording are left out.
+This brief makes no medical or health claim and is not medical advice. Lines that say a course is on sale come from the public course catalog; the others describe other records of the school, such as older lectures, texts, the site and channels. Check the school page before buying. 10 facts with health wording are left out.
 
-## Courses and status (facts: 68)
+## Courses and status (facts: 70)
+
+<details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules; the Russian description says 8); details and purchase on the school site. (caveat) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
+
+</details>
 
 <details><summary><b>Arcanum12th school documents (texts of the school; knowledge corner)</b> (1)</summary>
 
@@ -159,10 +165,11 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
-<details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (6)</summary>
+<details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (7)</summary>
 
 - ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
 - A school article says Docling was explored while automating manuscript submissions for ASRP.science. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
+- The school has beginner lessons on digital electronics in Russian. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
 - ASRP's engineering articles name dream analysis among its research fields. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
 - ASRP's CTO publishes practical engineering articles on the school site. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.kapustin-authored](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.kapustin-authored)</sub>
 - A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
@@ -202,21 +209,11 @@ This brief makes no medical or health claim and is not medical advice; course de
 </details>
 
 
-## Language (facts: 2)
+## Language
 
-<details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
-
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules; the Russian description says 8); details and purchase on the school site. (caveat) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
-
-</details>
-
-<details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (1)</summary>
-
-- The school has beginner lessons on digital electronics in Russian. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
-
-</details>
+This memory keeps no list of course languages: check the page of the course on the school site before buying.
 
 
 ## Catalog
 
-The public course catalog is described by the `arcanum12th-education.courses-catalog-*` facts above (courses themselves stay closed).
+The public course catalog is [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog); the `arcanum12th-education.courses-catalog-*` facts above describe it. Courses are sold on the school site; their teaching materials are not public.

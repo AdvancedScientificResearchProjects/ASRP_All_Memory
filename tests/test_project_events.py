@@ -66,6 +66,9 @@ class ProjectHistoryTest(unittest.TestCase):
             self.assertEqual(stamp.strip(), day)
             for key, line in changed.items():
                 self.assertEqual(data.splitlines()[line - 1], f'  "{key}": {{')
+            for key in changed:
+                moved = bool(prior) and any(cards[key][lang]["prediction"] != prior[key][lang]["prediction"] for lang in ("en", "ru"))
+                self.assertEqual(moved, (revision, key) in agenda_history.PREDICTION_CHANGES)
             prior = cards
         self.assertEqual(prior, json.loads((ROOT / agenda_history.SOURCE).read_text()),
                          "record the changed agenda entries in the journal and pin the source revision")

@@ -20,4 +20,4 @@ Project card · [`hyperbolic-saccharomyces`](../../pages/projects/hyperbolic-sac
 
 Related claim history · [`hyperbolic-saccharomyces.c20-flip`](hyperbolic-saccharomyces.c20-flip.md), [`hyperbolic-saccharomyces.c20-n2`](hyperbolic-saccharomyces.c20-n2.md), [`hyperbolic-saccharomyces.c20-prereg`](hyperbolic-saccharomyces.c20-prereg.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

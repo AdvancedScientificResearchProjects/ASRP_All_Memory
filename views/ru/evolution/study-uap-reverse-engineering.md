@@ -15,8 +15,8 @@ E1 относится только к указанным документаль�
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2026-05-22 | Датированный выпуск внешнего архива | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
+| 2026-05-22 | Внешнее событие: выпуск 02 архива PURSUE (64 записи), который исследование использует как материал | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
 
 История связанных утверждений · [`uap-reverse-engineering.s-uap-1`](uap-reverse-engineering.s-uap-1.md)
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

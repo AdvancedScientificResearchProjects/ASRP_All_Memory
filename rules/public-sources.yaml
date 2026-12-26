@@ -12,7 +12,7 @@ public:
 - path: sources/legal/patents-hub   # ASRP_Patents_Hub, public since 2026-12-21 (closed parts in ASRP_Patents_Hub_Sensitive)
 - path: sources/press
 - path: sources/research-hub
-  nested: [studies/*, journal/documents]
+  nested: [studies/*, journal/documents]   # journal/documents is public, but it is cited as sources/science-documents
 - path: sources/research-hub/studies/hyperbolic-agricultural
 - path: sources/research-hub/studies/hyperbolic-blood-plasma
 - path: sources/research-hub/studies/hyperbolic-saccharomyces

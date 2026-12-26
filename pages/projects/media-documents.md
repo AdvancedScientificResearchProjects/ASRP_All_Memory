@@ -23,76 +23,58 @@ visibility: public
 **What it is.** The articles and interviews of [[asrp-media]], mostly about lucid dreaming and consciousness, with a
 machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008): what each text says, what it rests on,
 and how it links to other texts and to ASRP research. Memory holds only the top layer: counts, the hub claims that
-passed a second agent's check, and links. Everything here is `stated` and `external: no`.
+passed a second agent's check, and links. This page retells only facts that may be quoted, with their caveats. Cards marked "Not for outside use" in the [fact cards](../../docs/facts/media-documents.md) are for reading, not for quoting.
 
 ## The corpus in numbers
-- Document records, findings, record status, basis, sources and runs: [f:media-documents.k-corpus](../../docs/facts/media-documents.md#media-documents.k-corpus). Own voice
-  dominates: most findings are the text speaking for itself, the rest retell a source.
-- Evidence levels: [f:media-documents.k-evidence](../../docs/facts/media-documents.md#media-documents.k-evidence) - nothing above E1.
-- Earlier counts (2026-12-12), kept as history: [f:media-documents.k-corpus-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-corpus-2026-12-12), evidence levels
-  [f:media-documents.k-evidence-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-evidence-2026-12-12); the corner's own hub text still shows the older total.
-- Hub claims passed, failed and routed to the owner: [f:media-documents.k-claims](../../docs/facts/media-documents.md#media-documents.k-claims).
+- Size: on 2026-11-21 the migrated archive held 29 documents, while the ASRP.media site itself counted 31 articles by 12 writers [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21). The newest article on the site is dated 2025-12-09 (checked 2026-12-24) [f:asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status).
+- Dates: of the 29 article folders with a publication date, 20 are dated 2023, three 2024 and six 2025 [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
+- The 2023 wave: twenty lucid-dream pieces, of them ten interviews (seven with outside researchers) and ten short explainers [f:asrp-media-2023-lucid-wave.composition](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.composition).
 
-## Main themes (passing hub claims only)
-**Lucid dreaming: practice and evidence.** MILD is taught the same way without its source
-[f:media-documents.kc-mild-taught-the-same-way-without-source](../../docs/facts/media-documents.md#media-documents.kc-mild-taught-the-same-way-without-source); ASRP practice texts say induction is open to anyone
-while the researchers interviewed say it is hard and rare [f:media-documents.kc-accessible-to-anyone-vs-hard-and-rare](../../docs/facts/media-documents.md#media-documents.kc-accessible-to-anyone-vs-hard-and-rare);
-induction devices are promised while an interviewed researcher says none is reliable
-[f:media-documents.kc-induction-devices-promised-vs-not-reliable](../../docs/facts/media-documents.md#media-documents.kc-induction-devices-promised-vs-not-reliable); "studies show" brain imaging confirms lucidity,
-with no study named [f:media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies](../../docs/facts/media-documents.md#media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies); clinical use for
-nightmares and PTSD is named, with one paper cited [f:media-documents.kc-clinical-use-nightmares-and-ptsd](../../docs/facts/media-documents.md#media-documents.kc-clinical-use-nightmares-and-ptsd);
-rehearsal in lucid dreams improves simple skills, within stated limits
-[f:media-documents.kc-lucid-rehearsal-improves-skills](../../docs/facts/media-documents.md#media-documents.kc-lucid-rehearsal-improves-skills).
+## What the texts cover
+**Lucid dreaming in the interviews.** These are the interviewees' own words to ASRP.media, never an endorsement. Reuse on a campaign page needs the interviewee's permission.
+- Two Chinese researchers said in 2023 that the main obstacle in lucid-dream research is how hard lucidity is to induce and keep, which keeps samples small [f:asrp-media-2023-lucid-wave.fan-tan-interview](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.fan-tan-interview).
+- Daniel Erlacher said that no cue device guarantees a lucid dream and that there is still no easy way in; it takes practice [f:asrp-media-interview-2023-erlacher.no-perfect-device](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.no-perfect-device).
+- Erlacher also said that the group's own studies showed that practice in lucid dreams can improve simple movements such as finger tapping [f:asrp-media-interview-2023-erlacher.motor-learning](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.motor-learning).
+- Michael Schredl pointed to two studies of 2021: one on real-time dialogue with dreamers, and Schredl's own one-session imagery-rehearsal study for nightmares [f:asrp-media-interview-2023-schredl.two-key-works](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.two-key-works).
 
-**ASRP's programme retold.** The Banchenko algorithm is presented as a working method with no measure
-[f:media-documents.kc-banchenko-algorithm-presented-as-working-method](../../docs/facts/media-documents.md#media-documents.kc-banchenko-algorithm-presented-as-working-method), more strongly than the study behind it
-[f:media-documents.kc-algorithm-articles-stronger-than-study](../../docs/facts/media-documents.md#media-documents.kc-algorithm-articles-stronger-than-study), and what it is drifts across documents
-[f:media-documents.kc-algorithm-content-drifts-across-documents](../../docs/facts/media-documents.md#media-documents.kc-algorithm-content-drifts-across-documents). Arcanum12th is presented as a research product with
-no evaluation [f:media-documents.kc-arcanum12th-presented-as-research-product](../../docs/facts/media-documents.md#media-documents.kc-arcanum12th-presented-as-research-product). Dream synchronisation appears as an aim,
-not a result [f:media-documents.kc-dream-sync-retold-as-aim-not-result](../../docs/facts/media-documents.md#media-documents.kc-dream-sync-retold-as-aim-not-result), and as brain-rhythm synchronisation the pilot
-did not measure [f:media-documents.kc-sync-brain-rhythms-stronger-than-pilot](../../docs/facts/media-documents.md#media-documents.kc-sync-brain-rhythms-stronger-than-pilot). Predictive dreams recur with no hit
-rate [f:media-documents.kc-predictive-dreams-recur-without-accuracy](../../docs/facts/media-documents.md#media-documents.kc-predictive-dreams-recur-without-accuracy); GFS/GMS data flows are asserted from ASRP's side
-only [f:media-documents.kc-gfs-gms-dataflow-asserted](../../docs/facts/media-documents.md#media-documents.kc-gfs-gms-dataflow-asserted); the EEG-matched alpha method is retold without its limits
-[f:media-documents.kc-grivtsova-method-retold-without-limits](../../docs/facts/media-documents.md#media-documents.kc-grivtsova-method-retold-without-limits).
+**ASRP's programme in the texts.**
+- The Banchenko Algorithm was published in a paper that the publisher dates 24 March 2023, while Crossref lists the issue under 2022; the ASRP.media article about it is dated 2023-09-15 [f:banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance).
+- According to the explainers, the 2023 Telegram bot stores dreams and shows symbols shared across users [f:asrp-media-2023-lucid-wave.dream-dictionary-bot](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.dream-dictionary-bot).
+- On dream synchronisation, ASRP's own paper reports that shared viewing did not increase lucid dreams: 62 before, 48 after; its abstract describes the frequency as stable [f:pub-dream-synchronisation.lucid-dreams-did-not-rise](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise).
+- An October 2024 text framed the forecasting idea about a year before the patent application for GFS (Global Forecasting System), filed in November 2025 [f:asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06).
+- A December 2024 interview presents a binaural-beat stress method used alongside the lucid-dream induction programme [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what).
 
-**Hidden knowledge and the nature of dreams.** Lazar's element-115 story frames two pieces
-[f:media-documents.kc-lazar-element-115-shared-frame](../../docs/facts/media-documents.md#media-documents.kc-lazar-element-115-shared-frame); shared dreams are reported but not accepted by the
-researchers asked [f:media-documents.kc-shared-dreams-reported-but-not-accepted](../../docs/facts/media-documents.md#media-documents.kc-shared-dreams-reported-but-not-accepted); what a dream is differs by speaker
-[f:media-documents.kc-what-a-dream-is-differs](../../docs/facts/media-documents.md#media-documents.kc-what-a-dream-is-differs); Castaneda supplies vocabulary, not evidence
-[f:media-documents.kc-castaneda-as-vocabulary](../../docs/facts/media-documents.md#media-documents.kc-castaneda-as-vocabulary).
+**Other topics.**
+- A physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and they live for fractions of a second [f:asrp-media-dubna-interview-2025.no-practical-use](../../docs/facts/asrp-media-dubna-interview-2025.md#asrp-media-dubna-interview-2025.no-practical-use).
+- On shared dreams an outside scientist urged caution: an academic vote is not proof, and the hypothesis must first be stated and tested (Gorelik, 2023) [f:asrp-media-interview-2023-gorelik.skeptic-on-shared-dream](../../docs/facts/asrp-media-interview-2023-gorelik.md#asrp-media-interview-2023-gorelik.skeptic-on-shared-dream).
+- Schredl calls a dream a subjective experience during sleep, not a separate reality, yet a real experience for the dreamer [f:asrp-media-interview-2023-schredl.dream-is-real-experience](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.dream-is-real-experience).
 
-**How the corpus speaks.** Guests decline the premises of the editor's questions
-[f:media-documents.kc-guests-decline-the-questions-premises](../../docs/facts/media-documents.md#media-documents.kc-guests-decline-the-questions-premises); the explainer cluster cites itself
-[f:media-documents.kc-explainer-cluster-cites-itself](../../docs/facts/media-documents.md#media-documents.kc-explainer-cluster-cites-itself); history pieces name figures but quote no passage
-[f:media-documents.kc-history-pieces-name-figures-not-passages](../../docs/facts/media-documents.md#media-documents.kc-history-pieces-name-figures-not-passages); several texts contradict themselves
-[f:media-documents.kc-texts-contradict-themselves](../../docs/facts/media-documents.md#media-documents.kc-texts-contradict-themselves); health benefits are claimed with no measure
-[f:media-documents.kc-health-claims-without-evidence](../../docs/facts/media-documents.md#media-documents.kc-health-claims-without-evidence).
+**How to use the texts.**
+- Read with care: in several texts health benefits are claimed with no measure. Clinical use for nightmares and PTSD is named, with one paper cited, and the EEG-matched alpha method is retold without its limits.
+- No endorsement of ASRP's methods by outside researchers was found in the 29 documents [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
+- Of the short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham, only the LaBerge and Freud pieces are safe to reuse without re-checking [f:asrp-media-2023-lucid-wave.history-explainers](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.history-explainers).
+- On substances and foods for lucid dreaming, Schredl said the evidence is inconclusive and gave no recommendations [f:asrp-media-interview-2023-schredl.no-food-substance-advice](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.no-food-substance-advice).
 
 ## What the corpus rests on
-Interviews rest on the speakers' own words; explainers rest on unnamed "studies" and on each other; ASRP's programme
-rests on ASRP's own reports. Source resolution: [f:media-documents.k-corpus](../../docs/facts/media-documents.md#media-documents.k-corpus).
+ASRP.media is ASRP's own outlet: ASRP says it built it to give independent researchers a voice [f:asrp-media-banchenko-uap-interview-2025.why-own-media](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.why-own-media).
+What each text rests on is recorded text by text in the library's own knowledge corner; this page does not summarise it.
 
 ## Bridges to research
-- Record-level links to research corners, by relation and target: [f:media-documents.k-bridges](../../docs/facts/media-documents.md#media-documents.k-bridges); newer count
-  (2026-12-13) [f:media-documents.k-bridges-2026-12-13](../../docs/facts/media-documents.md#media-documents.k-bridges-2026-12-13).
-- Checks of attributions against the cited sources, by result: [f:media-documents.k-checks-2026-12-13](../../docs/facts/media-documents.md#media-documents.k-checks-2026-12-13).
-- Strong links from passing claims: the research hub, the dream-research study and the UAP study qualify or
-  undermine statements of this corpus; two retellings are recorded as `describes` (corpus to research hub) - a
+- Strong links in memory (`brain/links/strong.yaml`, content-corner block): one study, [[uap-reverse-engineering]],
+  qualifies a statement of this corpus. A
   retelling of a study is not support (ADR-0008 D5).
 
 ## Known limits
 - Agent-written and agent-verified; no human review yet. Failed claims are not in memory.
 - Some topics are not in the public map.
 - One source and the findings naming a private person were removed from the corner in a privacy sweep.
-- The corner lives on an unmerged branch; the `sources/knowledge/media-documents` pin does not contain it yet.
+- The records are in the `knowledge/` folder of the library's repository, pinned in memory as `sources/knowledge/media-documents`.
 
 ## Built on
 - [[asrp-media]] - the outlet whose texts these are (part_of).
-- Research that qualifies or undermines the corpus: [[research-hub]], [[banchenko-dream-research]],
-  [[uap-reverse-engineering]].
+- Research that qualifies one of its statements: [[uap-reverse-engineering]].
 
 ## Leads to
-- [[asrp-press]] - both corpora retell the Banchenko algorithm and meet the same research claims on dream
-  synchronisation and the AI dream model (hypothesis, weak link).
-- [[arcanum12th-documents]] - shared outside figures, Castaneda and Lazar (hypothesis, weak link).
+- [[asrp-press]] - a possible connection between the two collections of texts (hypothesis, weak link).
+- [[arcanum12th-documents]] - a possible connection between the two collections of texts (hypothesis, weak link).
 - [[school-media-journal]] - the direction.

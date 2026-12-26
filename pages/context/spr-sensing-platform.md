@@ -17,7 +17,7 @@ visibility: public
 
 ## What ASRP states
 - ASRP states that "SPR" means "Sensing Platform of Reactions", the website's and ecosystem map's wording for the ASRP.art method; the application title is expanded as "Axionetic Sensing Reactions Platform in Art". [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
-- The abbreviation "SPR" is also used in physics and biochemistry for surface plasmon resonance, a different subject; the ASRP fact does not name a sensing principle.
+- The abbreviation "SPR" is also used in physics and biochemistry for surface plasmon resonance, a different subject; ASRP's definition of the name does not state a sensing principle. The ASRP.art study design announced in December 2024 is to record the artist's sleep, then brain activity (EEG) while painting, then the EEG of viewers in front of the canvas [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan).
 - ASRP has published no measurement for this platform in the sources opened.
 
 ## What published research reports
@@ -39,7 +39,7 @@ Numeric detection limits are not stated in the abstracts read and are not given 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| SPR in the literature read = refractive-index sensing of molecular binding | "SPR" is the name of a method for art reactions; the fact names no sensing principle [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | a stated sensing principle, analyte or signal, limit of detection, calibration, n |
+| SPR in the literature read = refractive-index sensing of molecular binding | "SPR" is the website's name for the ASRP.art method [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); the announced study design is to record the EEG of the artist and of viewers [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan) | a stated sensing principle, analyte or signal, limit of detection, calibration, n |
 | Biosensor reports give limit of detection, selectivity and response time | ASRP has published no measurement on this | measured performance data |
 
 ## In one sentence

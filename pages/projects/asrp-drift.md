@@ -23,7 +23,7 @@ visibility: public
 # ASRP.drift (PlayOne)
 
 ## What it is
-ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The neuron has no facts of its own, so this page is built from public facts about neighbouring records. The ecosystem map lists ASRP.drift in its Consciousness Technology cluster [f:asrp-ecosystem-map.six-clusters](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters) and names Inspira-X as an ASRP.drift module [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). The [project index](README.md) records the status as `unknown`. “Development” is the label on the asrp.tech research page [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). The 184-page BCI review covers other companies’ devices. It reports no experiment on ASRP.drift [f:pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.what-it-is).
+ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The Research Hub lists it as planned and holds no data on it [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status); the rest of this page comes from public facts about neighbouring records. The ecosystem map lists ASRP.drift in its Consciousness Technology cluster [f:asrp-ecosystem-map.six-clusters](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters) and names Inspira-X as an ASRP.drift module [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). “Development” is the label on the asrp.tech research page [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine); it is the site's own wording, not a state established by this memory. The 184-page review of brain-computer interfaces (BCI) covers other companies’ devices. It reports no experiment on ASRP.drift [f:pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.what-it-is).
 
 ## Study card
 | Field | Value |
@@ -39,7 +39,7 @@ ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The neur
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
 | Publication | No own publication. Neighbouring record: BCI review, a technical report without a DOI [f:pub-bci-neural-review.no-doi](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.no-doi), dated October 2025 [f:pub-bci-neural-review.dated-2025-10](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.dated-2025-10); peer-review record: not documented |
-| State | asrp.tech label Development [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). A channel for asrp.drift is listed as planned, not launched [f:pinterest-boards-planned.planned](../../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned). The Patents Hub lists [[drift-patent]] as application KZ 2026/0347.1 [f:drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number). The hub documents no grant for any of its filings [f:kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented) |
+| State | Planned in the Research Hub, which holds no data on it [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status). The label on asrp.tech is "Development" [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). A channel for asrp.drift is listed as planned, not launched [f:pinterest-boards-planned.planned](../../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned). The Patents Hub lists [[drift-patent]] as application KZ 2026/0347.1 [f:drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number). The hub documents no grant for any of its filings [f:kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented) |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
@@ -48,12 +48,13 @@ ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The neur
 | None | No ASRP.drift result is recorded | not applicable | Not documented in public facts |
 
 ## Known problems recorded in memory
-- The neuron has no facts of its own; every statement above comes from neighbouring records.
+- The neuron has one fact of its own, its current status [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status); the other statements above come from neighbouring records.
 - The ecosystem map's statement that Inspira-X is an ASRP.drift module is the map's own statement [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack).
 - The two Astana Hub blog posts, one of which points to the BCI review, are unresolved: dates, authors and text were not found [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
 
 ## What it does not show
-Not documented in public facts.
+- Any result: the Research Hub holds no data on ASRP.drift [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status).
+- Prototypes: the ecosystem map's own check of 17 November 2026 marks the statement that ASRP.drift has prototypes as not verified [f:asrp-ecosystem-map.not-verified-prototypes-recruitment-domain](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.not-verified-prototypes-recruitment-domain).
 
 ## Not documented
 - What ASRP.drift does, who uses it, any product or result.

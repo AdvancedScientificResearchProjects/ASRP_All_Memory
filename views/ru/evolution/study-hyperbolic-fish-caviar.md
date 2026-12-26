@@ -18,4 +18,4 @@ E1 относится только к указанным документаль�
 | 2026-04-22 | Целевая дата заявленного плана предрегистрации OSF, статус не зафиксирован | [`docs/families/hyperbolic-field.md:43`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L43) |
 | 2026-12-21 | Исправлена трактовка OSF: JGT3H — проект по дрожжам. Регистрация исследований рыбы и растений не подтверждена. | [`pages/projects/hyperbolic-fish-caviar.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-fish-caviar.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

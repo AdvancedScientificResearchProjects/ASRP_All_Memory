@@ -7,21 +7,21 @@
 
 # Evidence history
 
-Dates mark the scope of the record and its check. A source check does not establish the effect.
+Each line is one recorded statement with a link to its history. After it stand two marks. First, the evidence level: E0, claimed only, no document shows data; E1, a document exists, but the data are not shown or not reproducible; E2, shown on data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication. Then what the cited source does for the recorded wording. A source check does not establish the effect.
 
 [Research project history](evolution/research-projects.md)
 
-- [`gfs.paper-2024-self-critique`](evolution/gfs.paper-2024-self-critique.md) · E1 · partial
-- [`hyperbolic-agricultural.c21-pilot`](evolution/hyperbolic-agricultural.c21-pilot.md) · E1 · partial
-- [`hyperbolic-blood-plasma.c19-data-unlocated`](evolution/hyperbolic-blood-plasma.c19-data-unlocated.md) · E1 · partial
-- [`hyperbolic-saccharomyces.c20-flip`](evolution/hyperbolic-saccharomyces.c20-flip.md) · E1 · supports
-- [`hyperbolic-saccharomyces.c20-n2`](evolution/hyperbolic-saccharomyces.c20-n2.md) · E1 · supports
-- [`hyperbolic-saccharomyces.c20-prereg`](evolution/hyperbolic-saccharomyces.c20-prereg.md) · E1 · supports
-- [`kazpatent.pct-deemed-withdrawn-2026-05-12`](evolution/kazpatent.pct-deemed-withdrawn-2026-05-12.md) · unknown · supports
-- [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md) · E1 · supports
-- [`public-claims.inspira-x-clinical-validation-2026`](evolution/public-claims.inspira-x-clinical-validation-2026.md) · E0 · unknown
-- [`public-claims.inspira-x-rr-25-percent-2026`](evolution/public-claims.inspira-x-rr-25-percent-2026.md) · E0 · unknown
-- [`qtdsa.c24-readme-only`](evolution/qtdsa.c24-readme-only.md) · E1 · partial
-- [`uap-reverse-engineering.s-uap-1`](evolution/uap-reverse-engineering.s-uap-1.md) · E1 · partial
+- The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. ([history](evolution/gfs.paper-2024-self-critique.md)) · E1 · source: supports in part
+- Agricultural pilot reports are not proof of a treatment effect. ([history](evolution/hyperbolic-agricultural.c21-pilot.md)) · E1 · source: supports in part
+- The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded. ([history](evolution/hyperbolic-blood-plasma.c19-data-unlocated.md)) · E1 · source: supports in part
+- One of three yeast cycles contradicts the result. ([history](evolution/hyperbolic-saccharomyces.c20-flip.md)) · E1 · source: supports
+- The reported +83% is a difference in image cell counts from two cycles only. ([history](evolution/hyperbolic-saccharomyces.c20-n2.md)) · E1 · source: supports
+- The yeast preregistration file was committed after the data, so it is not a prospective preregistration. ([history](evolution/hyperbolic-saccharomyces.c20-prereg.md)) · E1 · source: supports
+- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. ([history](evolution/kazpatent.pct-deemed-withdrawn-2026-05-12.md)) · level not set · source: supports
+- Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper's abstract describes the frequency as stable. ([history](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md)) · E1 · source: supports
+- Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. ([history](evolution/public-claims.inspira-x-clinical-validation-2026.md)) · E0 · source: not checked
+- Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. ([history](evolution/public-claims.inspira-x-rr-25-percent-2026.md)) · E0 · source: not checked
+- QTDSA exists only as a specification; it is not tied to any ASRP patent filing. ([history](evolution/qtdsa.c24-readme-only.md)) · E1 · source: supports in part
+- The ECP session gave descriptive matches only: of 10 parameters, 7 exact, 2 partial, 1 miss. Blinding was broken for two percipients, and the first had seen the object. No chance baseline was given; the report rejects independent convergence. ([history](evolution/uap-reverse-engineering.s-uap-1.md)) · E1 · source: supports in part
 
 [Hypothesis histories in the research agenda](../pages/research-agenda.md)

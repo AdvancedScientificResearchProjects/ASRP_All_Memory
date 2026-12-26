@@ -17,4 +17,4 @@ Project card · [`asrp-art`](../../pages/projects/asrp-art.md)
 |---|---|---|
 | 2024-12-18 | Dated media interview | [`pages/projects/asrp-art.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/asrp-art.md#L37) |
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

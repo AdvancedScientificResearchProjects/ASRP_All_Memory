@@ -15,9 +15,9 @@ E1 относится только к указанным документаль�
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2023-03-24 | Опубликована статья об индукции осознанных сновидений | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
+| 2023-03-24 | Опубликована статья об индукции осознанных сновидений (дата издателя; в Crossref выпуск отнесён к 2022 году) | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
 | 2024-01-29 | Опубликована статья о синхронизации сновидений | [`pages/projects/banchenko-dream-research.md:69`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L69) |
 
 История связанных утверждений · [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](pub-dream-synchronisation.lucid-dreams-did-not-rise.md)
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

@@ -9,7 +9,7 @@
 
 [История свидетельств](../evolution.md)
 
-Даты относятся к указанным документальным событиям. Хронология не оценивает эффекты.
+Избранные документальные события с полной датой; это не полная история исследования. Другие датированные факты — в [хронологии](../timeline.md) и в карточках проектов. Эффекты здесь не оцениваются.
 
 ## asrp-art
 
@@ -19,7 +19,7 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2024-12-18 | Датированное интервью | [`pages/projects/asrp-art.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/asrp-art.md#L37) |
+| 2024-12-18 | Датированное интервью в СМИ | [`pages/projects/asrp-art.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/asrp-art.md#L37) |
 
 ## asrp-drift
 
@@ -37,7 +37,7 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2023-03-24 | Опубликована статья об индукции осознанных сновидений | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
+| 2023-03-24 | Опубликована статья об индукции осознанных сновидений (дата издателя; в Crossref выпуск отнесён к 2022 году) | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
 | 2024-01-29 | Опубликована статья о синхронизации сновидений | [`pages/projects/banchenko-dream-research.md:69`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L69) |
 
 История связанных утверждений · [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](pub-dream-synchronisation.lucid-dreams-did-not-rise.md)
@@ -160,7 +160,7 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2025-09-13 | Дата в шапке статьи | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
+| 2025-09-13 | Дата в шапке статьи ASRP.science об Inspira-X; запись в журнале создана в апреле 2026 года | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
 
 ## qtdsa
 
@@ -182,7 +182,7 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2026-05-22 | Датированный выпуск внешнего архива | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
+| 2026-05-22 | Внешнее событие: выпуск 02 архива PURSUE (64 записи), который исследование использует как материал | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
 
 История связанных утверждений · [`uap-reverse-engineering.s-uap-1`](uap-reverse-engineering.s-uap-1.md)
 
@@ -192,6 +192,6 @@
 
 [Запись публичного реестра](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
 
-В памяти нет отдельной карточки этого проекта.
+В реестре Research Hub это запланированное исследование. Его репозиторий не опубликован, о результатах не заявлено. Отдельной карточки в этой памяти нет.
 
 В проверенных источниках нет подходящего события с полной датой.

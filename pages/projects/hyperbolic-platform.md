@@ -23,11 +23,11 @@ visibility: public
 # Hyperbolic field platform study
 
 ## What it is
-The entity record names it "Hyperbolic Field Platform Study", with the alias "FBHFS umbrella". No public fact is recorded under this study itself. Public neighbour facts: the hyperbolic field is a hypothesis under study and no effect has been independently demonstrated [f:hyperbolic-field-theory.definition](../../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.definition); results so far are preliminary, self-published, and not independently replicated [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication).
+The entity record names it "Hyperbolic Field Platform Study", also "Hyperbolic Field Platform Study (FBHFS umbrella)"; FBHFS is the name of a patent application on the hyperbolic field, filed on 2025-11-08 [f:hyperbolic-field-theory.first-appearance-asrp-text](../../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.first-appearance-asrp-text). The Research Hub lists the study as a planned theoretical umbrella over the field studies, with no results claimed [f:hyperbolic-platform.current-status](../../docs/facts/hyperbolic-platform.md#hyperbolic-platform.current-status). Public neighbour facts: the hyperbolic field is a hypothesis under study and no effect has been independently demonstrated [f:hyperbolic-field-theory.definition](../../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.definition); results so far are preliminary, self-published, and not independently replicated [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication).
 
 ## Not documented
 - Question, design, sample, intervention and outcomes.
-- Pre-registration, data, code, publication and state.
+- Pre-registration, data, code and publication.
 - Field parameters (not disclosed) [f:hyperbolic-field-theory.definition](../../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.definition).
 
 ## Built on

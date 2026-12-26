@@ -9,7 +9,7 @@
 
 [Evidence history](../evolution.md)
 
-Dates refer to the named documentary events. This chronology does not assess effects.
+Selected documentary events with a full date; this is not the full history of a study. More dated facts are in the [timeline](../timeline.md) and on the project cards. The chronology does not assess effects.
 
 ## asrp-art
 
@@ -37,7 +37,7 @@ Project card · [`banchenko-dream-research`](../../pages/projects/banchenko-drea
 
 | Date | Documentary event | Source |
 |---|---|---|
-| 2023-03-24 | Lucid dream induction paper published | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
+| 2023-03-24 | Lucid dream induction paper published (publisher's date; Crossref lists the issue under 2022) | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
 | 2024-01-29 | Dream synchronisation paper published | [`pages/projects/banchenko-dream-research.md:69`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L69) |
 
 Related claim history · [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](pub-dream-synchronisation.lucid-dreams-did-not-rise.md)
@@ -160,7 +160,7 @@ Project card · [`inspira-x`](../../pages/projects/inspira-x.md)
 
 | Date | Documentary event | Source |
 |---|---|---|
-| 2025-09-13 | Date in the article header | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
+| 2025-09-13 | Date in the header of the ASRP.science article on Inspira-X; the journal record was created in April 2026 | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
 
 ## qtdsa
 
@@ -182,7 +182,7 @@ Project card · [`uap-reverse-engineering`](../../pages/projects/uap-reverse-eng
 
 | Date | Documentary event | Source |
 |---|---|---|
-| 2026-05-22 | Dated release of an external archive | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
+| 2026-05-22 | Outside event: Release 02 of the PURSUE archive (64 records), used by the study as material | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
 
 Related claim history · [`uap-reverse-engineering.s-uap-1`](uap-reverse-engineering.s-uap-1.md)
 
@@ -192,6 +192,6 @@ Related claim history · [`uap-reverse-engineering.s-uap-1`](uap-reverse-enginee
 
 [Public registry entry](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
 
-There is no separate project card in this memory.
+The Research Hub lists it as a planned study. Its repository is not published and no results are claimed. This memory has no separate card for it.
 
 No eligible event with a full date in the checked sources.

@@ -3,9 +3,13 @@
 
 [Company](../pages/company.md) · [Directions](../pages/directions/README.md) · [Ideas](../pages/ideas/README.md) · [Projects](../pages/projects/README.md) · [Publications](../publications/README.md) · [People](../pages/people/README.md) · **Views** · [Link map](../docs/graph/README.md)
 
-[ASRP memory map](../README.md) › [Views](../views/catalog.md) › **Open questions**
+[ASRP memory map](../README.md) › [Views](../views/catalog.md) › **Open questions (88)**
 
-# Open questions
+# Open questions (88)
+
+Statements that this memory could not settle: a public claim with no evidence found, sources that disagree, a state that nobody could check, or work not yet done. An open question does not mean that a statement is false. *Not confirmed* and *not found* mean that this memory holds no supporting document.
+
+The label at the start of a line says how the text may be used outside. *Do not cite externally*: do not repeat it as a statement of ASRP; you may link to the record. *Cite only with the caveat*: quote it together with the limits in the fact card.
 
 - **Open question. Do not cite externally.** ASRP Ecosystem map (self-portrait repository) — The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and 1,537 addresses, its total line says 1,448, and the summary says 122 pages and 1,360 addresses. Do not quote one figure until it is recounted. [`asrp-ecosystem-map.site-crawl-url-totals-disagree`](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.site-crawl-url-totals-disagree) ⟵ `sources/ecosystem-map/docs/VALUATION.md:240`
 - **Open question. Do not cite externally.** ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) — Do not reuse the claim that Ibn al-Haytham described lucid dreams: the explainer gives no reference, and no such section of the Book of Optics is known in the scholarly literature. [`asrp-media-2023-lucid-wave.ibn-al-haytham-unverified`](../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.ibn-al-haytham-unverified) ⟵ `sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:8-23`

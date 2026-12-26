@@ -18,4 +18,4 @@ Project card · [`hyperbolic-fish-caviar`](../../pages/projects/hyperbolic-fish-
 | 2026-04-22 | Target date in the stated OSF preregistration plan; status unrecorded | [`docs/families/hyperbolic-field.md:43`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L43) |
 | 2026-12-21 | OSF interpretation corrected: JGT3H is a yeast project. Fish and plant registrations remain unconfirmed. | [`pages/projects/hyperbolic-fish-caviar.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-fish-caviar.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

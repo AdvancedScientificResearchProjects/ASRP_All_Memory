@@ -18,28 +18,30 @@ visibility: public
 
 # UAP media to the UAP study
 
-**What it is.** Two media items on UAP (an interview with Banchenko and a Dubna article) appear in 2025 [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10) [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09), before the
-2026 UAP study and course. The question is whether the media prepared or fed the study.
+**What it is.** Three ASRP.media pieces of 2025 touch on UAP: an interview with Pavlov [f:asrp-media.giza-what](../../docs/facts/asrp-media.md#asrp-media.giza-what), an interview with Banchenko [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10) and a Dubna article, also an interview [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09) [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). They appear before the
+2026 UAP study (its AI control test is dated 2026-04-09 [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)). A UAP course is in development and not on sale as of 2026-12-21 [f:uap-reverse-engineering.course-in-development-2026-12-21](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21). The question is whether the media prepared or fed the study.
 
 ## Evidence status
-- **file:** both items exist with metadata dates [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10) [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09); the study's
-  ECP session gave only descriptive matches [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
-- **self-report:** the interview claims EG&G heirs "continue reverse engineering UAP technologies"
-  [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims); the study's outreach claims are unsourced [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5).
-- **claim only:** any citation from the study back to these articles. None is documented.
+- **file:** the Banchenko interview and the Dubna article carry publication dates [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10) [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09); the study's
+  ECP (Extended Cognitive Perception) session gave only descriptive matches [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
+- **self-report:** the study's outreach and funding-target claims are graph nodes without a source
+  [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5).
+- **file (study uses media):** the study keeps the ASRP.media Dubna interview as material of one of its 11 tracks [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven).
+- **claim only:** any citation from the study back to the Banchenko interview. None is documented.
 
 ## How it came to be
-The Banchenko interview, which discusses UAP among other topics, is dated 2025-08-10; the topic label "UAP and Cosmology" is on an interview of 2025-03-12 [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); the study session was in 2026 [f:ecp-2026-04-04-session.session-2026-04-04](../../docs/facts/ecp-2026-04-04-session.md#ecp-2026-04-04-session.session-2026-04-04). The shared node is
-Bob Lazar and EG&G.
+The Banchenko interview, which discusses UAP among other topics, is dated 2025-08-10; the topic label "UAP and Cosmology" is on an interview of 2025-03-12 [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); the AI control test of the study is dated 2026-04-09 [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09). A shared thread is
+EG&G: the Dubna article covers EG&G and its successors [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09), and the study has a layer on corporate genealogy from EG&G to Amentum [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven).
 
 ## Built on
-- The UAP interview claims [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims); (hypothesis) the same thread in the Dubna article.
+- The Banchenko interview that discusses UAP [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10) and the Dubna article on EG&G and its successors [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09).
 
 ## Leads to
-- The UAP study and course (hypothesis, weak link only) [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5).
+- The UAP study: the Dubna interview is material of one of its tracks (documented) [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven); a lead from the Banchenko interview to the study is a hypothesis (weak link).
+- The UAP course, in development and not on sale as of 2026-12-21 [f:uap-reverse-engineering.course-in-development-2026-12-21](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21) (hypothesis).
 
 ## Honest status
-Interview statements are unverified; the study itself does not rely on them [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
+Statements inside the interviews are unverified. The study keeps the Dubna interview as material of one of its tracks; its only experiment is a separate track [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven), and the ECP session gave descriptive matches only [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
 
 ## How to say it outside
-"Media published interviews on the topic"; do not repeat the EG&G lineage claims [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims).
+Say "ASRP.media published pieces that touch on the topic in 2025" [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10) [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09). Do not repeat statements from inside the interviews as facts.

@@ -24,70 +24,45 @@ visibility: public
 technical articles) with a machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008). The texts stay
 the canon; the corner records what each text says, what it rests on and how it links to other texts and to ASRP
 research. Memory holds only the top layer: counts, the hub claims that passed a second agent's check, and links.
-Everything here is `stated` and `external: no`: an agent wrote it and another agent checked it; no person has yet.
+An agent wrote these records and another agent checked them; no person has yet. This page retells only facts that may be quoted, with their caveats. Cards marked "Not for outside use" in the [fact cards](../../docs/facts/arcanum12th-documents.md) are for reading, not for quoting.
 
 ## The corpus in numbers
-- Document records, findings (core and raw), record status, basis, sources and runs: [f:arcanum12th-documents.k-corpus](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus).
-- Evidence levels of findings and of the core: [f:arcanum12th-documents.k-evidence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence). No finding of this corpus is
-  above E1, and every teaching is E0 by rule: *documented* on the school's own text means only "the document really says
+- Size (archive metadata of 2026-12-19): 68 articles. By files, 47 exist in English and Russian, 20 only in Russian and 1 only in English. The summary above the archive's own table still says 67 [f:arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree).
+- Content (as of 2026-11-20): the esoteric courses of 2020-2021, a memoir series on UAP (unidentified aerial phenomena), the crystal hypothesis texts and recent engineering articles [f:arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers).
+- How to read a status: every teaching has evidence level E0 (claimed only) by rule. *Documented* on the school's own text means only "the document really says
   this", never "this is true".
-- Newer counts (2026-12-12, after the corner grew): [f:arcanum12th-documents.k-corpus-2026-12-12](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus-2026-12-12), evidence levels
-  [f:arcanum12th-documents.k-evidence-2026-12-12](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence-2026-12-12). Counts after the last partly source checks were recorded
-  (2026-12-13): [f:arcanum12th-documents.k-corpus-2026-12-13](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus-2026-12-13), evidence levels
-  [f:arcanum12th-documents.k-evidence-2026-12-13](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence-2026-12-13); checks of attributions against the cited sources, by result
-  [f:arcanum12th-documents.k-checks-2026-12-13](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-checks-2026-12-13). Newest counts (2026-12-19, corner main at c7f83ad (same counts at 0e7df17) after its
-  verification): [f:arcanum12th-documents.k-corpus-2026-12-19](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus-2026-12-19), evidence levels
-  [f:arcanum12th-documents.k-evidence-2026-12-19](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence-2026-12-19). The English file of the society-of-magi text is incomplete and ends
-  with a note pointing to the Russian original [f:arcanum12th-documents.society-of-magi-en-truncated](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.society-of-magi-en-truncated).
-- Hub claims: how many passed, how many failed and stay open, how many memory routes to the owner instead of keeping
-  as facts [f:arcanum12th-documents.k-claims](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-claims).
+- Access: public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence [f:arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence).
 
-## Main themes (passing hub claims only)
-**The Magic system, as taught in the earlier school texts.**
-- Castes: the basis of the doctrine shifts between texts, from axiom to brain anatomy to zodiac stages
-  [f:arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy).
-- Earth as a conscious superorganism (Gaia), with a status that drifts from "proven hypothesis" to "axiom"
-  [f:arcanum12th-documents.kc-gaia-conscious-planet](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-gaia-conscious-planet); peer-reviewed proof is said to exist elsewhere, with no journal
-  named [f:arcanum12th-documents.kc-gaia-peer-review-deferred](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-gaia-peer-review-deferred).
-- The assembly point as the master variable of the teaching [f:arcanum12th-documents.kc-assembly-point-central](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-assembly-point-central); the
-  term is Castaneda's, the chakra scale and caste link are the author's additions
-  [f:arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras); gradual vs sudden shifts are told differently
-  [f:arcanum12th-documents.kc-assembly-point-gradual-vs-sudden](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-assembly-point-gradual-vs-sudden).
-- Seven bodies [f:arcanum12th-documents.kc-seven-bodies](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-seven-bodies); brains linked into one planet-wide system
-  [f:arcanum12th-documents.kc-planet-wide-brain-sync](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-planet-wide-brain-sync); the Totem and earthquake teaching told the same way twice
-  [f:arcanum12th-documents.kc-totem-earthquake-consistent](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-totem-earthquake-consistent).
+## What the texts cover
+These are examples of what the texts say, not findings of this memory.
 
-**How the teaching argues.** Missing evidence and critics are explained by suppression or ignorance
-[f:arcanum12th-documents.kc-critics-explained-by-suppression](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-critics-explained-by-suppression); key mechanisms are deferred to the author's other
-articles and courses [f:arcanum12th-documents.kc-mechanisms-deferred-to-own-articles](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-mechanisms-deferred-to-own-articles); Castaneda is the outside author
-the corpus leans on most [f:arcanum12th-documents.kc-castaneda-most-named-outside-author](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-castaneda-most-named-outside-author); one memoir series measures
-its events against Lazar's account [f:arcanum12th-documents.kc-lazar-reference-point](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-lazar-reference-point). The corpus gives two
-incompatible figures for how far Magic is ahead of science [f:arcanum12th-documents.kc-magic-lead-2000-vs-8000-years](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-magic-lead-2000-vs-8000-years).
+**School courses and essays, 2020-2023.** In its course catalogue the school presents esoteric courses as practice and tradition, not as a scientifically confirmed method [f:arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames).
+- Essays: about twenty essays from the 2020-2023 school years are kept on the school site as an archive [f:school-essays-magic-worldview-2020-2023.what-it-is](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is).
+- Dreaming course: six lecture fragments of the 2020 course are published on the school site [f:art-of-dreaming-first-gates-2020.fragments-on-hub](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.fragments-on-hub).
+- The course's lecture on the "assembly point" explains it with a camera obscura: we see only the part of the world our viewpoint lets through [f:art-of-dreaming-first-gates-2020.assembly-point-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-thesis).
+- The cocoon lecture says a person is seven bodies, six subtle plus the physical [f:art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies).
+- In a 2020 lecture the author claims that sleepers in REM (rapid eye movement) sleep join one network; the lecture offers no measurement of it in humans [f:art-of-dreaming-first-gates-2020.dreams-lecture-network-claim](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim).
+- A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species [f:school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021).
+
+**Memoir texts.** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding and started group experiments [f:school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces).
+The series "How I found my way home" came out in June 2021 in 11 installments [f:way-home-series.publication](../../docs/facts/way-home-series.md#way-home-series.publication); parts six and seven cover Area 51 and the Bob Lazar story [f:way-home-series.part6-7-area51](../../docs/facts/way-home-series.md#way-home-series.part6-7-area51).
 
 **ASRP research retold.** The chakra-gland map of the crystals and chakras article is stated in the article's own
 voice [f:arcanum12th-documents.kc-chakra-gland-map](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-chakra-gland-map). The two earlier statements about the "time as medicine" essay and
 the crystal-EEG reading were dropped from the corner registry after its 2026-12-19 verification and are no longer facts.
 The two articles are not set against each other here (memory hold B).
 
-**How ASRP is presented.** ASRP is described differently from text to text
-[f:arcanum12th-documents.kc-asrp-self-description-varies](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-asrp-self-description-varies).
-
-**Technical articles.** Agent decomposition "improved quality" with no metric
-[f:arcanum12th-documents.kc-decomposition-without-metric](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-decomposition-without-metric); the LM Studio guide exists twice with the same unmeasured
-claim [f:arcanum12th-documents.kc-lm-studio-guide-twice](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-lm-studio-guide-twice); the electronics lessons rest on unidentified sources
-[f:arcanum12th-documents.kc-electronics-lessons-unsourced](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.kc-electronics-lessons-unsourced).
+**Technical articles.** Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony [f:school-hub-tech-and-research-articles-2025-2026.what-it-is](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.what-it-is).
+It has beginner lessons on digital electronics in Russian [f:school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons).
 
 ## What the corpus rests on
-The teaching rests on the author's own voice, his other articles and courses, Castaneda for vocabulary and an unnamed
-tradition; definitions and history rest on encyclopedia pages; real papers are named and used by analogy. Source
-resolution (resolved, probable, unresolved) is in [f:arcanum12th-documents.k-corpus](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus); the basis split of the core
-(retelling vs own text) is in [f:arcanum12th-documents.k-evidence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence).
+What each text rests on is recorded text by text in the library's own knowledge corner; this page does not summarise it. Two examples:
+- The 2020 lecture on the "assembly point" uses optics and extra-dimension physics as analogies for perception [f:art-of-dreaming-first-gates-2020.assembly-point-physics-analogy](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-physics-analogy).
+- A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper it cites is about connectivity, not about extra dimensions of space [f:art-of-dreaming-first-gates-2020.eleven-dimensions-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-thesis).
 
 ## Bridges to research
-- Record-level links from document records to research corners, by relation, strength and target corner:
-  [f:arcanum12th-documents.k-bridges](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-bridges). Most are thematic; no school text retells an ASRP study by name.
-- Strong links memory takes from passing claims: the research hub and the DAAT crystal, hyperbolic platform and UAP
-  studies qualify or undermine statements of this corpus (`brain/links/strong.yaml`, content-corner block). A
+- Strong links in memory (`brain/links/strong.yaml`, content-corner block): one study, [[uap-reverse-engineering]],
+  qualifies a statement of this corpus. A
   retelling of a study is never counted as support for it (ADR-0008 D5).
 
 ## Known limits
@@ -95,16 +70,14 @@ resolution (resolved, probable, unresolved) is in [f:arcanum12th-documents.k-cor
   and are not in memory.
 - Sources used by the core are mostly not appraised: appraisal of named works belongs to the research corners.
 - Personal data, funding, valuation and legal-entity content were removed from the corner in a privacy sweep.
-- The corner lives on an unmerged branch of its repository; the `sources/knowledge/arcanum12th-documents` pin does
-  not contain it yet, so the fact sources resolve only after the pin is bumped.
+- The records are in the `knowledge/` folder of the library's repository, pinned in memory as
+  `sources/knowledge/arcanum12th-documents`.
 - Some topics are not in the public map.
 
 ## Built on
 - [[arcanum12th-education]] - the school whose texts these are (part_of).
-- The research corners that qualify or undermine its statements: [[research-hub]], [[hyperbolic-daat-crystal]],
-  [[hyperbolic-platform]], [[uap-reverse-engineering]].
+- Research that qualifies one of its statements: [[uap-reverse-engineering]].
 
 ## Leads to
-- [[media-documents]] - the same outside figures (Castaneda, Lazar) and the assembly point recur in passing claims of
-  both corpora, and both meet one UAP research claim (hypothesis, weak link).
+- [[media-documents]] - a possible connection between the two collections of texts (hypothesis, weak link).
 - [[school-media-journal]] - the direction this corpus belongs to.

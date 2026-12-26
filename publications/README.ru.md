@@ -25,7 +25,7 @@
 | ◆ | [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](../pages/projects/pub-chrono-regulatory.md) (EN)<br>собственный импринт ASRP (asrp.science) · 2026 [[f:pub-chrono-regulatory.published-2026-07-19]](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19) · [10.66082/<wbr>asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) [[f:pub-chrono-regulatory.doi-first-hyperbolic-pub]](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub) |
 | ◆ | [Реинкарнация как объект междисциплинарного исследования](../pages/projects/pub-reincarnation.md) (EN)<br>собственный импринт ASRP (asrp.science) · 2026 [[f:pub-reincarnation.published-2026-05-17]](../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17) · [10.66082/<wbr>asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) [[f:pub-reincarnation.doi]](../docs/facts/pub-reincarnation.md#pub-reincarnation.doi) |
 
-asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; журнал заявляет, что статьи рецензируются; записи о рецензировании не задокументированы.
+asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; журнал самоиздаваемый; рецензирование не задокументировано.
 
 ## Патентные заявки
 
@@ -60,20 +60,20 @@ asrp.science (DOI-префикс `10.66082`) — собственный импр
 | Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis…"<br>2010 · [10.1007/<wbr>s12529-009-9062-4](https://doi.org/10.1007/s12529-009-9062-4) |
 | Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable…"<br>2010 · [10.1371/<wbr>journal.pone.0015591](https://doi.org/10.1371/journal.pone.0015591) |
 | Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy…"<br>2012 · [10.1109/<wbr>ICSAI.2012.6223314](https://doi.org/10.1109/ICSAI.2012.6223314) |
-| Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate…"<br>2012 · [10.1371/<wbr>journal.pone.0033423](https://doi.org/10.1371/journal.pone.0033423) [[f:ref-ritchie-2012-failing-the-future.result]](../docs/facts/ref-ritchie-2012-failing-the-future.md#ref-ritchie-2012-failing-the-future.result) |
+| Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate…"<br>2012 · [10.1371/<wbr>journal.pone.0033423](https://doi.org/10.1371/journal.pone.0033423) |
 | Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review…"<br>2012 · [10.1016/<wbr>j.concog.2012.07.003](https://doi.org/10.1016/j.concog.2012.07.003) |
 | Button et al., "Power failure: why small sample size undermines the reliability of…"<br>2013 · [10.1038/<wbr>nrn3475](https://doi.org/10.1038/nrn3475) |
 | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from…"<br>2015 · [10.1016/<wbr>j.biopsycho.2014.11.004](https://doi.org/10.1016/j.biopsycho.2014.11.004) |
 | Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and…"<br>2015 · [10.1038/<wbr>nrn3976](https://doi.org/10.1038/nrn3976) |
 | Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis…"<br>2016 · [10.1016/<wbr>j.concog.2016.06.002](https://doi.org/10.1016/j.concog.2016.06.002) |
 | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and…"<br>2017 · [10.1177/<wbr>1948550617697177](https://doi.org/10.1177/1948550617697177) |
-| Storm et al., "On the correspondence between dream content and target material under…"<br>2017 · [10.11588/<wbr>ijodr.2017.2.34888](https://doi.org/10.11588/ijodr.2017.2.34888) [[f:ref-storm-2017-dream-esp-meta.pooled-effect]](../docs/facts/ref-storm-2017-dream-esp-meta.md#ref-storm-2017-dream-esp-meta.pooled-effect) |
+| Storm et al., "On the correspondence between dream content and target material under…"<br>2017 · [10.11588/<wbr>ijodr.2017.2.34888](https://doi.org/10.11588/ijodr.2017.2.34888) |
 | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream…"<br>2020 · [10.3389/<wbr>fpsyg.2020.01746](https://doi.org/10.3389/fpsyg.2020.01746) |
 | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep…"<br>2020 · [10.3389/<wbr>fpsyg.2020.01383](https://doi.org/10.3389/fpsyg.2020.01383) |
 | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search…"<br>2020 · [10.22363/<wbr>2224-7580-2020-4-115-125](https://doi.org/10.22363/2224-7580-2020-4-115-125) |
 | Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM…"<br>2021 · [10.1016/<wbr>j.cub.2021.01.026](https://doi.org/10.1016/j.cub.2021.01.026) |
 | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search…"<br>2022 · [10.1016/<wbr>j.plrev.2022.05.004](https://doi.org/10.1016/j.plrev.2022.05.004) |
-| Kekecs et al., "Raising the value of research studies in psychological science by…"<br>2023 · [10.1098/<wbr>rsos.191375](https://doi.org/10.1098/rsos.191375) [[f:ref-kekecs-2023-transparent-psi.result]](../docs/facts/ref-kekecs-2023-transparent-psi.md#ref-kekecs-2023-transparent-psi.result) |
+| Kekecs et al., "Raising the value of research studies in psychological science by…"<br>2023 · [10.1098/<wbr>rsos.191375](https://doi.org/10.1098/rsos.191375) |
 | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in…"<br>2024 · [10.1021/<wbr>acs.jpcb.3c07936](https://doi.org/10.1021/acs.jpcb.3c07936) |
 | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety…"<br>2025 · [10.1017/<wbr>S1092852925100515](https://doi.org/10.1017/S1092852925100515) |
 
