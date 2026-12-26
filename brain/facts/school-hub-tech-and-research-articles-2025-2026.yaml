@@ -85,20 +85,21 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
   - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/metadata.yaml:9
   as_of: '2025-10-16'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested
-    Google ADK in educational scenarios and built a prototype knowledge-assessment system, and LLM agents were by then already
-    supporting students on the Arcanum12th platform.
+    Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by then
+    already supporting students on the Arcanum12th platform.
   say_ru: По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google
     ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам
     на платформе Arcanum12th.
-  supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09
+  supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16
   origin: agent:2026-11-20
   note: 'New version 2026-12-25: As_of 2026-07-09 → 2025-10-16 (date of the article record); the say lines now give that date
     and attribute both statements to the article, so "already" is not read as the state of today; what was tested is Google
-    ADK, as the source says.'
+    ADK, as the source says. New version 2026-12-26: Say_en: "built a prototype" → "was building a prototype", as the article
+    and say_ru have it.'
 - id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
   claim: The Jambonz article, by ASRP's CTO, says that ASRP conducts applied research in artificial intelligence, neurointerfaces
     and cognitive technologies, "including dream analysis and modeling human perception".

@@ -788,13 +788,13 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:86
   as_of: '2026-12-07'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: 'no'
-  say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference
-    was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+  say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the parameters
+    were scored after the reference was disclosed, some matches lacked a corresponding reference value and blinding was compromised.
   say_ru: Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер,
-    поскольку эталон оценивался после раскрытия, для части совпадений не было соответствующего эталонного значения, а ослепление
-    было нарушено.
+    поскольку параметры оценивались после раскрытия эталона, для части совпадений не было соответствующего эталонного значения,
+    а ослепление было нарушено.
   note: 'Global id uap-reverse-engineering:p-ecp-matches-descriptive; supports: uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive.
     New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New
     version 2026-12-21 (round 4 narrowing): EN now says "the reference was scored after disclosure" as the source premise
@@ -803,7 +803,8 @@ facts:
     chain is kept. New version 2026-12-25: "Shows 7 of 10 matching exactly" → the report''s summary says 7/10 (line 87) but
     its per-parameter table marks 6 as exact (lines 71-75 and 80); the partial blinding of the first percipient (line 36)
     is added so that the fact agrees with oq-uap-2; primary lines added to also; say_en and say_ru give no count and stay
-    unchanged.'
+    unchanged. New version 2026-12-26: Say_en and say_ru follow the claim: the parameters were scored after the reference
+    was disclosed (ecp_validation_report.md:87).'
   supersedes: uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07
   origin: corner:uap-reverse-engineering:p-ecp-matches-descriptive
   also:

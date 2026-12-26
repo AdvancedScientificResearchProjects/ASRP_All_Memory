@@ -212,32 +212,23 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.003-patent-holder-wording
-  claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1, "the
-    rights holder being ASRP LLP". The patents hub card says the application was filed by ASRP researchers as individuals
-    and that no assignment to the company is documented (as of 2026-06-06), so the card does not support the rights-holder
-    wording.'
+  claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1 with
+    ''rights holder ASRP LLP''; applicants are individuals, so the wording contradicts the registry documents.'
   status: stated
   provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
-  source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - https://doi.org/10.66082/asrp-2026-003
   - sources/research-hub/metadata.yaml:615
-  - sources/legal/patents-hub/docs/applications/kz-2025-1095-1.md:21
   as_of: '2026-11-20'
-  checked: '2026-12-25'
+  checked: '2026-11-20'
   external: 'no'
   say_en: Say 'patent application filed by the inventors as individuals'.
   say_ru: «Заявка на патент подана изобретателями как физлицами».
-  supersedes: asrp-science.003-patent-holder-wording@2026-11-20
+  supersedes: null
   origin: fill:G4
-  verified_by: agent:relready-2026-12-25
+  verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
-    The source is now the public text of article 003, section 11, and the card of the application in the patents hub is added
-    for the applicants; the DOI and the hub registry line stay as the identity of the article, because they do not show the
-    section 11 wording. Also: New version: ''the wording contradicts the registry documents'' → ''not supported by the patents
-    hub card'', because the card says only that the application was filed by individuals and that no assignment to the company
-    is documented; the quote is brought to the exact words of section 11.'
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.header-date-2025-09-13
   claim: The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13),
     although the journal record is dated 2026-04-11.

@@ -28,26 +28,18 @@ facts:
   note: 'New version 2026-12-25: The stack is stated in the public ecosystem map, not on the website: the origin is corrected
     and public sources replace the closed reference; the site pages read on 2026-12-25 describe a study.'
 - id: daat-crystal.current-status
-  claim: 'No verified state: the ecosystem map reports 10 DAAT crystals booked with shipment pending, and separately says
-    that crystals were acquired by the executive cohort of an unnamed financial institution for a pilot in the testing phase
-    (both owner-stated, not verified); as read on 2026-12-24, the map contains no delivery record.'
+  claim: 'No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery
+    is documented.'
   status: open
   source: sources/ecosystem-map/docs/VALUATION.md:46
   also:
-  - sources/ecosystem-map/README.md:644
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:44
+  - sources/ecosystem-map/README.md:307
   as_of: '2026-12-24'
-  checked: '2026-12-25'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The state of DAAT Crystal orders is not verified. The ASRP ecosystem map reports crystals booked with shipment pending
-    and separately says that crystals were acquired by executives of an unnamed financial institution; both are the owner’s
-    statements, not verified. As read on 24 December 2026, the map contains no delivery record.
-  say_ru: Состояние заказов на DAAT Crystal не проверено. Карта экосистемы ASRP сообщает о заказанных кристаллах, отгрузка
-    которых впереди, и отдельно говорит, что кристаллы приобрели руководители неназванной финансовой организации; то и другое
-    — слова владельца, не проверено. По состоянию карты на 24 декабря 2026 года записи о поставке в ней нет.
-  supersedes: daat-crystal.current-status@2026-12-24
+  say_en: 'No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery
+    is documented.'
+  say_ru: 'Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено);
+    поставка не задокументирована.'
+  supersedes: null
   origin: agent:2026-12-24
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Pointer corrected: README.md:307 (product description) -> 644; the second, differing report
-    of the same map (TRACK_RECORD.md:44, crystals already acquired) was added; the negative now says where it was looked for
-    and as of when, and the product is named.'

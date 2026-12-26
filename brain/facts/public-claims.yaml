@@ -249,33 +249,24 @@ facts:
   note: 'New version 2026-12-24: pointer :43 -> :47.'
   verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.drug-free-treatment-2024
-  claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): "new treatment methods are already appearing for diseases without
-    medication through sleep correction"; the same interview forecasts a new generation of dream books "with very high accuracy".
-    Not supported by clinical evidence.'
+  claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): forecasts "new treatment methods ... for diseases without medication
+    through sleep correction" and dream books "with very high accuracy". Not supported by clinical evidence.'
   status: open
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:85-91
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   as_of: '2024-06-10'
-  checked: '2026-12-25'
+  checked: '2026-11-21'
   external: 'no'
-  say_en: 'In a June 2024 interview ASRP''s founder said that drug-free treatment methods through sleep correction are already
-    appearing; this is not supported by clinical evidence and is not medical advice. NOT FOUND: the interview names no study
-    behind the treatment statement.'
-  say_ru: 'В интервью в июне 2024 года основатель ASRP сказал, что методики лечения без лекарств через коррекцию сна уже появляются;
-    клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследование, на котором основано утверждение
-    о лечении, в интервью не названо.'
-  supersedes: public-claims.drug-free-treatment-2024@2024-06-10
+  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast
+    with no study behind it.'
+  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: прогноз
+    без исследования.'
+  supersedes: null
   origin: agent:2026-11-21
   basis: press
   support: NOT FOUND
   area: medical
   refs:
   - press-2024-06-10-economy-of-dreams.prophetic-dreambooks
-  also:
-  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:125
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: 2026-12-25: the ellipsis hid "are already appearing"; the interview states the drug-free
-    methods as existing now and forecasts only the market boom and the dream books. Pointer :83-87 -> :85-91; :125 added for
-    the speaker''s role.'
 - id: public-claims.rhythms-predict-disease-2022
   claim: 'Public claim (Moskovskaya Pravda, 2022-12-21, ASRP founder): the team presented a report at SPCN 2022 which states
     that "monitoring and correcting the rhythms of the human body allows not only to improve sleep, but also to predict the

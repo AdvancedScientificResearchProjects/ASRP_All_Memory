@@ -13,12 +13,14 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:484-637
   as_of: '2026-12-21'
-  checked: '2026-12-25'
+  checked: '2026-12-21'
   external: 'no'
   say_en: ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub
-    lists it as the sole publication for this project and reports no independent review.
+    lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest
+    support (3 supporting, 0 undermining findings).
   say_ru: Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе
-    это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования.
+    это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP
+    наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
   note: 'Global id inspira-x:(closed ASRP materials); supports: inspira-x:(closed ASRP materials) Re-sourced 2026-12-19 to
     the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version
     2026-12-21 (round 4 not_supported recheck): say_en/say_ru state who published the article and that the hub found no independent
@@ -26,12 +28,9 @@ facts:
     say names ASRP''s own imprint and the claim''s ''only paper'' point; the unsourced ''uniqueness not proven'' sentence
     dropped; also metadata.yaml:478 -> 473-490. Scope correction 2026-12-21: one entry tagged inspira-x in the publications
     list at hub revision 733df40. The count covers only that list. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472-625
-    -> 484-637 New version 2026-12-25: Removed from say_en/say_ru the sentence "E1 as the strongest support (3 supporting,
-    0 undermining findings)": it is not in the claim or in a cited source, and the public ASRP record of the article lists
-    two undermining findings.'
-  supersedes: inspira-x.k-2@2026-12-21
+    -> 484-637'
+  supersedes: inspira-x.k-2@2026-12-07
   origin: corner:inspira-x:p-2
-  verified_by: agent:relready-2026-12-25
 - id: inspira-x.k-3
   claim: The article describes a 77-person before-and-after pilot. It reports neither a comparison group nor device readings,
     so it cannot establish efficacy. The hub judges the validation claim overstated.

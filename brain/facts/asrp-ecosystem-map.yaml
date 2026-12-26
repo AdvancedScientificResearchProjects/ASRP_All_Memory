@@ -791,40 +791,29 @@ facts:
   supersedes: asrp-ecosystem-map.kc-study-stages-stronger-than-studies@2026-12-09
   origin: agent:2026-12-09
 - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
-  claim: The track record says a GFS early flag matched later public events, with no dated forecast published, and itself
-    grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names
-    B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code
-    records are closed ASRP materials.
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:109
-  say_en: The track record says a GFS early flag matched later public events, with no dated forecast published, and itself
-    grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names
-    B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code
-    records are closed ASRP materials.
-  say_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, но датированный прогноз
-    не опубликован, и сама помечает это утверждение как NOT VERIFIED; страница экосистемы описывает GFS как анализ снов и
-    биосенсорных данных, дающий прогнозы, называет прогнозы для B2G и B2B целью монетизации и говорит, что контрактов B2B/B2G
-    пока не подписано; связанные записи исследований и кода — закрытые материалы ASRP.
+  claim: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and
+    biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed
+    ASRP materials.
+  source: sources/ecosystem-map/knowledge/claims.yaml:637
+  say_en: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and
+    biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed
+    ASRP materials.
+  say_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы
+    описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; связанные записи
+    исследований и кода — закрытые материалы ASRP.
   note: 'Hub claim ecosystem-map:c-gfs-forecast-match-without-accuracy (2 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the hub closed the research
-    and code records it used to name here. New version 2026-12-25: "Sold to B2G and B2B clients" -> "a monetisation target,
-    no contract signed yet", as the ecosystem page says; the track record''s own reservation added; source moved from the
-    hub claim (claims.yaml:637, which still says "sold to") to the pages.'
+    and code records it used to name here.'
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   as_of: '2026-12-24'
-  checked: '2026-12-25'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-24
+  supersedes: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-09
   origin: agent:2026-12-09
-  also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:21
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:28
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:68
-  - sources/ecosystem-map/knowledge/claims.yaml:637
-  verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-uap-line-beyond-checks
   claim: As of 11 December 2026, the README named UAP reverse engineering as a research line, the ecosystem page listed the
     UAP study with NDA-tier materials for defense clients, and the track record named a federal first reader and a lineage

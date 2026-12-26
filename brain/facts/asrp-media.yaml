@@ -822,18 +822,19 @@ facts:
   also:
   - https://asrp.media/en/about
   as_of: '2026-07-09'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: On its about page ASRP.media calls itself "an independent platform for interdisciplinary research". That it closely
     collaborates with leading scientists and research groups is the page's own statement.
-  say_ru: На странице «О нас» ASRP.media называет себя независимой платформой о междисциплинарных исследованиях. О тесном
+  say_ru: На странице «О нас» ASRP.media называет себя независимой платформой для междисциплинарных исследований. О тесном
     сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
   supersedes: asrp-media.site-about-scope@2026-07-09
   origin: agent:2026-11-20
   note: 'New version 2026-12-25: Say_en and say_ru were an editing instruction with an unfinished phrase and a quote that
     is not on the page; now they give the page''s words as its own statement. Wording advice for authors: instead of ''collaborates
-    with leading scientists'' say that ASRP.media has interviewed researchers, and name them.'
+    with leading scientists'' say that ASRP.media has interviewed researchers, and name them. New version 2026-12-26: Say_ru:
+    «платформой о» → «платформой для», as the page and say_en have it.'
 - id: asrp-media.site-support-block
   claim: 'The asrp.media landing has a "Support the Media" block: support "to ensure regular interviews with leading scientists"
     in return for an internal currency that "can be spent on subscriptions and other projects".'
@@ -860,7 +861,8 @@ facts:
     use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method.
     One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two
     Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution
-    is unclear.'
+    is unclear. Apart from that passage, no statement of support for ASRP''s own methods by an outside researcher was found
+    in these texts.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-24
@@ -873,16 +875,17 @@ facts:
   - sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
   - sources/knowledge/media-documents/guide/INTERVIEWS.md:24-41
   as_of: '2025-12-09'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: In the 29 documents several outside interviewees answer cautiously. One interview prints a favourable description
-    of practices from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed
-    in another interview as someone else's words, so it should not be quoted as outside support until its origin is checked.
-  say_ru: В 29 материалах несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик
-    из исследования под руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст
-    в другом интервью напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено
-    его происхождение.
+  say_en: In the 29 documents no clearly attributed statement of support for ASRP's own methods by an outside researcher was
+    found, and several outside interviewees answer cautiously. One interview prints a favourable description of practices
+    from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed in another
+    interview as someone else's words, so it should not be quoted as outside support until its origin is checked.
+  say_ru: В 29 материалах не найдено ясно атрибутированных заявлений внешних исследователей в поддержку методов ASRP, а несколько
+    внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под руководством
+    Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью напечатан как
+    слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
   supersedes: asrp-media.outside-voices-register@2025-12-09
   origin: agent:2026-11-20
   note: 'New version 2026-12-25: "In every case more cautious" and "none of the texts contains a statement of support" were
@@ -891,7 +894,9 @@ facts:
     interview of Anna Budanova; references to these three places added. Also: three descriptions of speakers brought to the
     words of the texts: "nuclear physicist" → representative of JINR, "biophysicist-inventor" → researcher of weak electromagnetic
     fields and sleep (Blokhin), "physicist-engineer" → Candidate of Technical Sciences and institute director (Pavlov); a
-    reference to the table of speakers added.'
+    reference to the table of speakers added. New version 2026-12-26: The conclusion of the reading is back in a narrower
+    form: apart from the one passage of unclear attribution, the texts hold no statement of support for ASRP''s own methods
+    by an outside researcher.'
 - id: asrp-media.site-live-2026-11-21
   claim: 'Live asrp.media landing, 2026-11-21: title still "Scientific Articles on the Latest Medical Brain Research"; header
     counter "All time: 31 articles, 12 writers" (the migrated archive holds 29); the language selector label shows the current
