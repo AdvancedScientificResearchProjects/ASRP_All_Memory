@@ -61,16 +61,36 @@ def count_lines(b: bytes):
     return {"n": len(ls), "blank": ",".join(rng)} if rng else len(ls)
 
 
-def sources(root):
+def citation_facts(root):
     d = json.loads((root / "docs/data/memory.json").read_text(encoding="utf-8"))
-    public_ids = {f["id"] for f in d["facts"] if "id" in f}
-    citations = [f.get("source") for f in d["facts"]]
+    facts = d["facts"]
+    public = {f["id"]: f for f in facts if "id" in f}
     closed = Closed(root)
     for path in sorted((root / "brain/facts").glob("*.yaml")):
         for fact in (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("facts") or []:
-            if fact["id"] in public_ids:
-                citations.extend(s for s in fact.get("also") or [] if not closed.refs(s))
-    return [s for s in citations if str(s or "").startswith(("sources/", "ext/"))]
+            if fact["id"] in public:
+                public[fact["id"]]["also"] = [s for s in fact.get("also") or [] if not closed.refs(s)]
+    return facts
+
+
+def sources(root, *, facts=None):
+    facts = citation_facts(root) if facts is None else facts
+    return [s for f in facts for s in [f.get("source"), *(f.get("also") or [])]
+            if str(s or "").startswith(("sources/", "ext/"))]
+
+
+def ext_citation_facts(facts, public):
+    cited = {}
+    for f in facts:
+        repos = {}
+        for src in [f.get("source"), *(f.get("also") or [])]:
+            m = re.match(r"ext/([A-Za-z0-9._-]+)/", str(src or ""))
+            if m and m.group(1).lower() in public:
+                repo = public[m.group(1).lower()]
+                repos[repo] = None
+        for repo in repos:
+            cited.setdefault(repo, []).append(f)
+    return cited
 
 
 def dump(path, head, data):
@@ -83,7 +103,8 @@ def main():
     ap.add_argument("--repin", action="append", default=[], help="repo name or `all`; prints the facts affected")
     ap.add_argument("--report")
     a = ap.parse_args()
-    srcs = sources(ROOT)
+    facts = citation_facts(ROOT)
+    srcs = sources(ROOT, facts=facts)
     lock = yaml.safe_load((ROOT / SL.LINES).read_text(encoding="utf-8")) if (ROOT / SL.LINES).exists() else {}
     lock = lock or {}
     modules, files = lock.get("modules") or {}, lock.get("files") or {}
@@ -93,27 +114,30 @@ def main():
     pub = {r.lower(): r for r in L.public_repos()}
     # 1. ext pins: the commit the facts were checked at. Not recorded per fact, so the rule is the newest commit dated
     #    <= the end of the latest `checked` day of the facts citing the repo; a manual pin (basis: manual ...) wins.
-    facts = json.loads((ROOT / "docs/data/memory.json").read_text(encoding="utf-8"))["facts"]
     basis = (pinsd or {}).get("basis") or {}
-    cited = {}
-    for f in facts:
-        m = re.match(r"ext/([A-Za-z0-9._-]+)/", str(f.get("source", "")))
-        if m and m.group(1).lower() in pub:
-            cited.setdefault(m.group(1), []).append(f)
-    repin = set(cited) if "all" in a.repin else set(a.repin)
+    cited = ext_citation_facts(facts, pub)
+    requested = {r.lower() for r in a.repin}
+    repin = {r.lower() for r in cited} if "all" in requested else requested
+    pin_names = {r.lower(): r for r in pins}
+    basis_names = {r.lower(): r for r in basis}
     for repo, fs in sorted(cited.items()):
-        if repo in pins and repo not in repin:
+        name = repo.lower()
+        pin = pin_names.get(name, repo)
+        basis_key = basis_names.get(name, pin)
+        if pin in pins and name not in repin:
             continue
-        if str(basis.get(repo, "")).startswith("manual") and repo not in a.repin:
+        if str(basis.get(basis_key, "")).startswith("manual") and name not in requested:
             continue
-        last = max(str(f["checked"]) for f in fs)
-        out = gh(f"repos/{ORG}/{pub[repo.lower()]}/commits?per_page=1&until={last}T23:59:59Z")
+        last = max((str(f["checked"]) for f in fs if f.get("checked")), default=None)
+        if last is None:
+            continue
+        out = gh(f"repos/{ORG}/{repo}/commits?per_page=1&until={last}T23:59:59Z")
         j = json.loads(out) if out else []
         if j:
-            if repo in pins and pins[repo] != j[0]["sha"]:
-                print(f"repin {repo}: {pins[repo][:7]} -> {j[0]['sha'][:7]}; affects {len(fs)} facts: " + ", ".join(sorted(f["id"] for f in fs)))
-            pins[repo] = j[0]["sha"]
-            basis[repo] = f"rule: newest commit <= end of {last} (latest `checked` of the {len(fs)} facts citing it)"
+            if pin in pins and pins[pin] != j[0]["sha"]:
+                print(f"repin {repo}: {pins[pin][:7]} -> {j[0]['sha'][:7]}; affects {len(fs)} facts: " + ", ".join(sorted(f["id"] for f in fs)))
+            pins[pin] = j[0]["sha"]
+            basis[basis_key] = f"rule: newest commit <= end of {last} (latest `checked` of the {len(fs)} facts citing it)"
     dump(ROOT / SL.PINS, "# Fixed commit for public `ext/<repo>/...` citations (tools/source_links.py): the commit the facts were checked at.\n"
          "# Derived by tools/refresh_source_lines.py (newest commit dated <= the latest `checked` day of the citing facts) unless `basis`\n"
          "# says manual. Move one with `python3 tools/refresh_source_lines.py --repin <repo|all>` (prints the facts it affects).\n",

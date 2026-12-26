@@ -11,16 +11,24 @@
 
 ### `pub-grivtsova-stress.article-sample-and-follow-up`
 
-В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей, созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Авторы считают гипотезы подтверждёнными и призывают увеличить выборку и провести более строгие лабораторные исследования. По оценке проверяющего ASRP Memory, исследование не устанавливает клиническую эффективность.
+В статье указаны 25 участников центра «Стратегия». В тексте возрастной диапазон составляет 7–60 лет, в таблице 1 — 6–78 лет. Участники ежедневно слушали записи, созданные на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Авторы считают гипотезы подтверждёнными и призывают увеличить выборку и провести более строгие лабораторные исследования. По оценке проверяющего ASRP Memory, исследование не устанавливает клиническую эффективность.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 5 сентября 2024 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 5 сентября 2024 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L364-L384> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L480-L485> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L528-L540> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L565-L568> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L749-L754>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
+
+  </details>
+
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 26 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
+The article reports 25 participants at the Strategy centre. The text gives ages 7 to 60, while Table 1 lists ages 6 to 78. Participants listened daily to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
 
 </details>
 

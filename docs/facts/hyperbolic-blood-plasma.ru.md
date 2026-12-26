@@ -456,7 +456,7 @@ Not for outside use (status: stated): According to the plasma study record, regi
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L3
-- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/sources.yaml#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/tools/import_corners.py#L117-127>
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/sources.yaml#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/tools/import_corners.py#L117-L127>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

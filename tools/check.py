@@ -563,6 +563,7 @@ def schema(nested=True):
     fvis = {}  # fact id -> visibility of its file (None = public)
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     hub_lines = source_links.Links(ROOT)
+    also_warn = []
     kc_text = []   # [public claims.yaml text | None], fetched once and only when a kc fact exists
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
@@ -594,6 +595,8 @@ def schema(nested=True):
             if not x.get("claim"):
                 err.append(f"{f.name}:{fid}: empty claim")
             src = str(x.get("source") or "")
+            if public:
+                also_warn.extend(hub_lines.also_warnings(x))
             if public and src.startswith(("sources/", "ext/")) and eid in ids:
                 citations[fid] = (eid, src)
             if not SRC.match(src):
@@ -759,6 +762,7 @@ def schema(nested=True):
         err.append("study and hypothesis history checks failed")
     if nested and nested_tests("test_evolution.py"):
         err.append("evidence replay checks failed")
+    warn = also_warn + warn
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)

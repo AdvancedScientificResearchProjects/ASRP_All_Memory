@@ -1694,7 +1694,7 @@ def open_text(s):
     `ext/<repo>/…` path of a repository that is not public."""
     if s is None:
         return None
-    s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
+    s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1).casefold() in PUBLIC_REPO_NAMES else f"[{CLOSED}]", str(s))
     return re.sub(ORG_REPO_URL.pattern + r"\S*",
                   lambda m: m.group(0) if m[2].casefold() in PUBLIC_REPO_NAMES else f"[{CLOSED}]", s, flags=re.I)
 
@@ -1710,9 +1710,11 @@ def public_cite(src) -> str:
         return repo[1] + PUBLIC_REPO_NAMES[repo[2].casefold()] + s[repo.end():] if repo else s
     if s.startswith(("sources/", "ext/")):
         return LINKS.url(s) or CLOSED
-    path = s.split(":")[0]
-    if path and not path.startswith(("sources/", "ext/", "v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
-        return BLOB + s.replace(":", "#L", 1) if ":" in s else BLOB + s
+    parsed = source_links.parse(s)
+    if parsed:
+        path, first, last = parsed
+        if not path.startswith(("v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
+            return BLOB + path + source_links.line_fragment(first, last)
     return CLOSED
 
 
