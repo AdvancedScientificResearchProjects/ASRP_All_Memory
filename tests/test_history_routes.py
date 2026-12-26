@@ -156,9 +156,10 @@ class HistoryRoutes(unittest.TestCase):
                     self.assertIn(project_events.RESEARCH_HUB + project_events.REGISTRY_ONLY[key], text)
                     self.assertNotIn(f"pages/projects/{key}.md", text)
                 else:
-                    card = ROOT / "pages/projects" / (key + ".md")
+                    ext = ".ru.md" if folder.name == "ru" else ".md"
+                    card = ROOT / "pages/projects" / (key + ext)
                     self.assertIn(f"](../../{page.relative_to(ROOT)})", card.read_text())
-                    self.assertIn(f"pages/projects/{key}.md)", text)
+                    self.assertIn(f"pages/projects/{key}{ext})", text)
                 dates = sorted(e["date"] for e in self.rows if key in e.get("projects", []))
                 self.assertEqual(dates, re.findall(r"(?m)^\| (\d{4}-\d\d-\d\d) \|", text))
 

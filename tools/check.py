@@ -199,7 +199,10 @@ EXTERNAL_NO_WAITS_FOR_OWNER = {
 def page_external(rel, text, fext, waits=None):
     """A page cites only facts that may be said outside (external ok | caveat)."""
     waits = EXTERNAL_NO_WAITS_FOR_OWNER if waits is None else waits
-    waiting = waits.get(str(rel), ())
+    page = str(rel)
+    if page.endswith(".ru.md"):
+        page = page.removesuffix(".ru.md") + ".md"
+    waiting = waits.get(page, ())
     cited = {r for r in re.findall(r"\[f:([^\]\s]+)\]", text) if fext.get(r, "ok") not in ("ok", "caveat")}
     return [f"{rel}: page cites [f:{r}] with external: {fext[r]}; use a fact marked ok | caveat" for r in sorted(cited - set(waiting))] + [
         f"tools/check.py: EXTERNAL_NO_WAITS_FOR_OWNER lists [f:{r}] for {rel}, which no longer cites it: remove it" for r in sorted(set(waiting) - cited)]
@@ -669,7 +672,8 @@ def schema(nested=True):
         fent[old] = fent[target]
         fext[old] = fext[target]
     pages = 0
-    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
+    reference_pages = ("company", "glossary", "chronology", "definitions")
+    for d in (*(f"pages/{stem}{ext}" for stem in reference_pages for ext in (".md", ".ru.md")), "pages/context",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
@@ -690,7 +694,8 @@ def schema(nested=True):
                         err.append(f"{rel}: fact ref [f:{r}] does not exist")
                 err += page_ref_links(f, t, fent)
                 continue
-            pages += 1
+            ru = f.name.endswith(".ru.md")
+            pages += not ru
             m = re.search(r"^id:\s*(\S+)", t, re.M)
             if not m or m.group(1) not in ids:
                 err.append(f"{rel}: frontmatter id missing or unknown")
@@ -703,10 +708,12 @@ def schema(nested=True):
                     warn.append(f"{rel}: [[{r}]] is not a neuron")
             if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
                 err.append(f"{rel}: placeholder text")
-            if d not in ("pages/people", "pages/company.md"):
-                for sec in ("## Built on", "## Leads to"):
-                    if sec not in t:
-                        warn.append(f"{rel}: missing section {sec}")
+            if d not in ("pages/people", "pages/company.md", "pages/company.ru.md"):
+                sections = (("## Основания", "## На чём основано"), ("## Что из этого следует", "## К чему ведёт")) if ru else (
+                    ("## Built on",), ("## Leads to",))
+                for headings in sections:
+                    if not any(f"\n{heading}\n" in t for heading in headings):
+                        warn.append(f"{rel}: missing section {headings[0]}")
     for f in sorted((ROOT / "publications").glob("*.md")):  # generated index of works: no neuron and no front matter
         err += page_external(f.relative_to(ROOT), f.read_text(), fext)
     cerr, ncon = conflicts(fids, fext, fvis)

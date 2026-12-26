@@ -109,7 +109,14 @@ def nm(e, ru=False):
 
 def link(e, ru=False):
     base = "../../" if ru else "../"
-    return f"[{nm(e, ru)}]({base}{e['home']})" if e.get("home") else nm(e, ru)
+    home = e.get("home")
+    if not home:
+        return nm(e, ru)
+    if ru:
+        candidate = str(Path(home).with_suffix(".ru.md"))
+        if (ROOT / candidate).is_file():
+            home = candidate
+    return f"[{nm(e, ru)}]({base}{home})"
 
 
 def card(x, out, text=None):

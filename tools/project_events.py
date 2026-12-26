@@ -160,7 +160,7 @@ def render_project_history(rows, visible_claims, tr, root_relative, pages=None, 
             ])
         else:
             lines.extend([tr("Project card", "Карточка проекта") +
-                          f" · [`{key}`]({root_relative}pages/projects/{key}.md)", ""])
+                          f" · [`{key}`]({root_relative}pages/projects/{key}{tr('.md', '.ru.md')})", ""])
         if group:
             lines.extend([tr("| Date | Documentary event | Source |", "| Дата | Документальное событие | Источник |"),
                           "|---|---|---|"])
