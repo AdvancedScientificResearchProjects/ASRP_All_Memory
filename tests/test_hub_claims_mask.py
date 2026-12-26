@@ -236,6 +236,21 @@ class RefreshGuard(unittest.TestCase):
                 {"source": "closed ASRP materials"}]}))
             self.assertEqual(RS.sources(Path(t)), ["sources/a/b.md:1", "ext/R/x:2"])
 
+    def test_refresh_reads_additional_sources_of_exported_facts(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            (root / "docs/data").mkdir(parents=True)
+            (root / "brain/facts").mkdir(parents=True)
+            (root / "rules").mkdir()
+            (root / "docs/data/memory.json").write_text(json.dumps({"facts": [
+                {"id": "demo.public", "source": "sources/public/main.md:1"}]}))
+            (root / "rules/public-sources.yaml").write_text("public: [{path: sources/public}]\n")
+            (root / "brain/facts/demo.yaml").write_text(yaml.safe_dump({"facts": [
+                {"id": "demo.public", "also": ["sources/public/extra.md:2", "sources/closed/details.md:3"]},
+                {"id": "demo.internal", "also": ["sources/public/internal.md:4"]},
+            ]}))
+            self.assertEqual(RS.sources(root), ["sources/public/main.md:1", "sources/public/extra.md:2"])
+
 
 if __name__ == "__main__":
     unittest.main()

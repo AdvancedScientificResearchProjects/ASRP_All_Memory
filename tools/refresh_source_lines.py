@@ -27,7 +27,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import source_links as SL  # noqa: E402
-from closed_sources import ORG  # noqa: E402
+from closed_sources import Closed, ORG  # noqa: E402
 
 ROOT = SL.ROOT
 
@@ -63,9 +63,9 @@ def count_lines(b: bytes):
 
 def sources(root):
     d = json.loads((root / "docs/data/memory.json").read_text(encoding="utf-8"))
-    public_ids = {f["id"] for f in d["facts"]}
+    public_ids = {f["id"] for f in d["facts"] if "id" in f}
     citations = [f.get("source") for f in d["facts"]]
-    closed = SL.Links(root).closed
+    closed = Closed(root)
     for path in sorted((root / "brain/facts").glob("*.yaml")):
         for fact in (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("facts") or []:
             if fact["id"] in public_ids:
