@@ -410,7 +410,7 @@ def derive(D: dict) -> None:
         rl = [l for l in D["strong"] if l["from"] == i and l["type"] == "role"]
         rf = [x for x in D["by_e"].get(i, []) if ".role" in x["id"]]
         people.append({"id": i, "name": e["name"], "name_ru": e.get("name_ru") or e["name"], "links": rl, "fact": rf[0] if rf else None,
-                       "type": str(e.get("v1_type") or ""), "orcid": (e.get("ids") or {}).get("orcid")})
+                       "type": str(e.get("person_type") or ""), "orcid": (e.get("ids") or {}).get("orcid")})
     D["people"] = people
     # publications: neurons with a DOI; patent applications: neurons with a KZ application number
     pubs = []

@@ -37,11 +37,11 @@ One list, one row per thing you can think about. `id` is stable, kebab-case, nev
 `<corner>:<local-id>`, `home` = the corner's `knowledge/findings.yaml`; memory never edits it — ADR-0006 D1, D3,
 [knowledge standard](knowledge-standard.md) §11). A source stays kind `work`.
 
-`v1_extra` (and `v1`): paths of the neuron in the retired v1 map (`maps/…`, old `pages/…`); a record of origin. Most do
-not exist in this tree (there is no `maps/`); an old `pages/…` path may coincide with a current page — do not rely on them.
+`person_type` (only `kind: person`): `team` — shown on the generated pages as an ASRP team member; `external` — a person outside
+the team.
 
 Retired ids: a neuron folded into another keeps its id in the parent's `folded` list and in `rules/id-aliases.yaml`
-(`id`, `folded_into`, `name`, `kind`); the id is never reused (ADR-0010 D3; `tools/check.py` verifies).
+(`id`, `folded_into`, `name`, `kind`; `v1`, `v1_status` are a record of origin there); the id is never reused (ADR-0010 D3; `tools/check.py` verifies).
 
 ## 2. Facts — `brain/facts/<entity-id>.yaml`
 Everything checkable about one neuron. A fact has exactly one home (ADR-0002).
