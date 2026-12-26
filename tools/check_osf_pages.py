@@ -8,7 +8,8 @@ POSITIVE = re.compile(r"regist(?:er|ration)|регистр|пререгист|pr
 NEGATED = re.compile(
     r"not a protocol|does not identify a DAAT protocol|не указывает на протокол DAAT"
     r"|not (?:a )?(?:pre-?)?registration|не (?:является )?(?:пред|пре)?регистраци\w*"
-    r"|does not establish pre-registration|neither record establishes a registration", re.I)
+    r"|does not establish pre-registration|neither record establishes a registration"
+    r"|не является протоколом|не подтверждает предрегистраци\w*|нельзя установить дату регистрации", re.I)
 
 
 def violations(text):
