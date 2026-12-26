@@ -140,8 +140,9 @@
 
 </details>
 
-<details><summary><b>Гривцова — диагностика и управление стрессом</b> (4)</summary>
+<details><summary><b>Гривцова — диагностика и управление стрессом</b> (5)</summary>
 
+- В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей, созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Исследование не устанавливает клиническую эффективность. (с оговоркой) <sub>[pub-grivtsova-stress.article-sample-and-follow-up](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up)</sub>
 - Статья о методике Гривцовой для диагностики стресса и управления им опубликована в 2024 году в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9. В PDF указана дата публикации 5 сентября 2024 года, на странице журнала — 26 августа 2024 года. (с оговоркой) <sub>[pub-grivtsova-stress.dates-and-pages](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages)</sub>
 - Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD. (с оговоркой) <sub>[pub-grivtsova-stress.doi](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
 - Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206). (с оговоркой) <sub>[pub-grivtsova-stress.published-2024](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024)</sub>
@@ -158,10 +159,11 @@
 
 </details>
 
-<details><summary><b>Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)</b> (9)</summary>
+<details><summary><b>Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)</b> (11)</summary>
 
 - По описанию в портфолио самой ASRP, платформа ИИ-агентов из анонимизированного кейса собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-functions](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-functions)</sub>
 - Портфолио ASRP ведёт кейс платформы ИИ-агентов с 2025 года и отмечает его как работающий в продакшне; этот статус последний раз проверяли 20 августа 2026 года. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-in-production](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-in-production)</sub>
+- В обезличенном описании платформы ИИ-агентов ASRP указывает журналы действий и аудита, пошаговую запись выполнения и документированный API. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-observability](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-observability)</sub>
 - ASRP сообщает, что работала над мультитенантной платформой ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
 - Кейс по телефонии заявляет только объём работ: без показателей продакшн-масштаба и без утверждений о системе после июля 2026 года. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-limits](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits)</sub>
 - Портфолио указывает для кейса облачной телефонии период с ноября 2025 по июль 2026 года; последний записанный статус, на 11 июля 2026 года, — пилот. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-period](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-period)</sub>
@@ -169,6 +171,7 @@
 - ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. Кейс помечен как пилот. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
 - В поставку по телефонии вошёл фреймворк самотестирования голосового агента на сценарных сессиях. Показателей качества на промышленном трафике кейс не приводит. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-voice-self-test](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-voice-self-test)</sub>
 - В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP. (с оговоркой) <sub>[engineering-portfolio.two-anonymized-cases](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases)</sub>
+- По словам ASRP, разбор тестовых прогонов голосового агента выявил ошибки распознавания цифр и разбора дат. Описанный тестовый фреймворк сохранял расшифровки, события и инструкции при прогонах напрямую через модель и через телефонию. Для обработки относительных дат команда добавила текущую дату и разобранные примеры, такие как «в следующую пятницу». Тесты маршрутизации проверяют, что при одновременном ответе двух операторов блокировку получает один, а при сбое дозвона запускается запасной маршрут. (с оговоркой) <sub>[engineering-portfolio.voice-agent-testing](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.voice-agent-testing)</sub>
 
 </details>
 
@@ -490,9 +493,10 @@
 
 </details>
 
-<details><summary><b>ASRP.drift (PlayOne) — нейроинтеграция</b> (1)</summary>
+<details><summary><b>ASRP.drift (PlayOne) — нейроинтеграция</b> (2)</summary>
 
 - Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development. (с оговоркой) <sub>[asrp-drift.current-status](../../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
+- ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. Это назначение продукта по карте. Формулировка исследовательского вопроса не документирована. (с оговоркой) <sub>[asrp-drift.ecosystem-map-intended-use](../../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 
@@ -604,7 +608,7 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study — агро-исследование: план рандомизированного опыта и предварительные пилотные данные</b> (24)</summary>
+<details><summary><b>Hyperbolic Field Agricultural Study — агро-исследование: план рандомизированного опыта и предварительные пилотные данные</b> (26)</summary>
 
 - В README аграрного исследования ASRP (Hyperbolic Field Agricultural Study, версия, сохранённая 19 ноября 2026 года) сказано, что количественных результатов пока нет и что отдельных IP-притязаний само исследование не заявляет. В пилотных отчётах того же репозитория числа есть, но это не результаты запланированного испытания. <sub>[hyperbolic-agricultural.c21-no-results](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Пилотные отчёты по агро не доказывают эффекта обработки. <sub>[hyperbolic-agricultural.c21-pilot](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
@@ -613,11 +617,13 @@
 - Более поздняя партия фото растений, включая два намеренно неподписанных тестовых кадра, ждёт анализа. (с оговоркой) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
 - Репозиторий сельскохозяйственного исследования открыт на GitHub. (с оговоркой) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
 - Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили. (с оговоркой) <sub>[hyperbolic-agricultural.llm-blind-panel-2026-06-16](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.llm-blind-panel-2026-06-16)</sub>
+- В пилоте по микросъёмке от 2 июля учтены восемь уникальных кадров. В описи прямо указан дубликат. По метрике округлости различий не обнаружено. Без калибровки масштаба и надёжной сегментации размер клеток по этим кадрам измерить не удалось. (с оговоркой) <sub>[hyperbolic-agricultural.microscopy-07-02-limits](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-02-limits)</sub>
 - В пилотном анализе аграрного исследования ASRP классификатор отличил 18 кадров микроскопии обработанной микрозелени брокколи от 34 контрольных, но отчёт называет это предварительным результатом и говорит, что дело может быть в разнице между образцами или сеансами съёмки, а не в воздействии. (с оговоркой) <sub>[hyperbolic-agricultural.microscopy-07-03-details](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details)</sub>
 - Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку завышенной. (с оговоркой) <sub>[hyperbolic-agricultural.pattern-embedding-2026-07-03](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.pattern-embedding-2026-07-03)</sub>
 - В наборе исследования из 23 фотографий лотков с растениями (май — июнь 2026 года) только одна пара подписана в кадре как «облучённые» и «не облучённые», а в описи снимков на одном из трёх лотков контрольного кадра, с микрозеленью, отмечена обильная белая плесень и сказано, что сравнения по этому кадру делать нельзя. (с оговоркой) <sub>[hyperbolic-agricultural.photo-set-labelled-pair](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-set-labelled-pair)</sub>
 - Предварительные фото агро-исследования охватывают 2 мая - 10 июня 2026; партия «earlier samples» поступила 8 июля 2026. (с оговоркой) <sub>[hyperbolic-agricultural.photo-window-2026](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026)</sub>
 - В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где облучённые и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); отчёт говорит, что эти прогоны не независимы. (с оговоркой) <sub>[hyperbolic-agricultural.radish-frame-design](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design)</sub>
+- Скрипт пилота с редисом готовит исходный и зеркальный кадры и суммирует записанные вердикты модели по сохранённым признакам правильности. Модель запускается отдельно. (с оговоркой) <sub>[hyperbolic-agricultural.radish-panel-script](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-panel-script)</sub>
 - Для доли площади ядер на кадрах микроскопии вывод зависит от поправки на три показателя. По пересчёту опубликованных покадровых данных p = 0,082916 с поправкой Бонферрони и 0,027639 с поправкой Холма. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне растений. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-area](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area)</sub>
 - Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-classifier](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier)</sub>
 - Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-coherence](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence)</sub>
@@ -973,11 +979,14 @@
 
 ## Образование
 
-<details><summary><b>Arcanum12th.education — образовательная платформа</b> (17)</summary>
+<details><summary><b>Arcanum12th.education — образовательная платформа</b> (20)</summary>
 
 - Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных. (с оговоркой) <sub>[arcanum12th-education.about-page-self-description](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
+- По данным каталога, у курса дыхательных практик есть собственная памятка. Она предостерегает от задержек дыхания, гипервентиляции и интенсивных практик при беременности, сердечно-сосудистых или неврологических рисках, панических состояниях либо без разрешения врача. Каталог не приводит клинической оценки рисков. В нём сказано, что учебный материал не заменяет врача и перед началом занятий следует обсудить противопоказания с квалифицированным специалистом. (с оговоркой) <sub>[arcanum12th-education.breathing-catalogue-safety](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.breathing-catalogue-safety)</sub>
 - 09.07.2026 каталог показывал 14 курсов. <sub>[arcanum12th-education.catalogue-14-courses](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
 - 09.07.2026 на 14 карточках публичного каталога школы Arcanum12th было указано всего 62 урока, из них 58 — в курсах по осознанным снам и таро. (с оговоркой) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными школой списками. Для каждой программы указан один вводный модуль и статус «в разработке». Объём полного планируемого курса по этому списку неизвестен. В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей. (с оговоркой) <sub>[arcanum12th-education.catalogue-programme-revisions](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-programme-revisions)</sub>
+- При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком. По счётчику нельзя определить доступность уроков. (с оговоркой) <sub>[arcanum12th-education.catalogue-technical-course-details](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-technical-course-details)</sub>
 - На 21.12.2026 школа Arcanum12th продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
 - По собственным правилам каталога курсов ASRP в нём нет цен и числа студентов, а ссылка в нём на исследование ASRP не подтверждает утверждений курса. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
 - Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-frames](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
@@ -1361,8 +1370,9 @@
 
 </details>
 
-<details><summary><b>Архив прессы ASRP (asrp.press: материалы других изданий и собственные публикации ASRP, 2021-2026; уголок знаний `press`)</b> (10)</summary>
+<details><summary><b>Архив прессы ASRP (asrp.press: материалы других изданий и собственные публикации ASRP, 2021-2026; уголок знаний `press`)</b> (11)</summary>
 
+- По данным архива прессы на 19 декабря 2026 года 39 из 61 карточки ссылались на копию в Web Archive, а для восьми материалов сохранено 24 изображения. Архив сообщает, что пометки об авторстве стояли на всех 25 страницах публикаций ASRP и всех 36 страницах материалов сторонних изданий. Единственная недатированная запись — карточка CAMERTON в Википедии с метаданными и ссылкой. (с оговоркой) <sub>[asrp-press.archive-copies-and-labels](../../../docs/facts/asrp-press.md#asrp-press.archive-copies-and-labels)</sub>
 - Денис Банченко опубликовал колонку об исследованиях осознанных снов и представлениях о сознании на своём канале в «Дзене» 7 мая 2025 года. Это собственная публикация, а не внешнее освещение. (с оговоркой) <sub>[asrp-press.dzen-founder-column-2025-05-07](../../../docs/facts/asrp-press.md#asrp-press.dzen-founder-column-2025-05-07)</sub>
 - Из 61 записи архива прессы полный русский текст есть у 28, у 33 только карточка. Из 25 публикаций ASRP 4 вышли на собственных каналах, 21 написана авторами ASRP на сторонних площадках. (с оговоркой) <sub>[asrp-press.entries-full-text-and-own-split](../../../docs/facts/asrp-press.md#asrp-press.entries-full-text-and-own-split)</sub>
 - Гостевая колонка о социальном джетлаге на forbes.ru (26 февраля 2026) в одном месте ссылается на исследования сна ASRP; ссылка ведёт на статью на tproger.ru. Колонка не об ASRP, сотрудники ASRP в ней не цитируются. (с оговоркой) <sub>[asrp-press.forbes-column-names-asrp-2026-02-26](../../../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26)</sub>
@@ -1392,8 +1402,17 @@
 
 </details>
 
-<details><summary><b>Документы школы Arcanum12th (тексты школы; уголок знаний)</b> (1)</summary>
+<details><summary><b>Документы ASRP.media (статьи и интервью; уголок знаний)</b> (2)</summary>
 
+- По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа описывают архив. (с оговоркой) <sub>[media-documents.public-archive-inventory](../../../docs/facts/media-documents.md#media-documents.public-archive-inventory)</sub>
+- По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила, у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась. (с оговоркой) <sub>[media-documents.public-verification-limits](../../../docs/facts/media-documents.md#media-documents.public-verification-limits)</sub>
+
+</details>
+
+<details><summary><b>Документы школы Arcanum12th (тексты школы; уголок знаний)</b> (3)</summary>
+
+- У девяти текстов есть предупреждение о здоровье. Оно предостерегает от замены или отсрочки лечения и отмены назначенных лекарств. Указаны риски обморока, утопления, судорог и переохлаждения. Людей с психозом, биполярным расстройством, травмой или расстройством сна предостерегают от практик изменения сознания. ASRP не рекомендует эти практики. (с оговоркой) <sub>[arcanum12th-documents.public-health-notice](../../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-health-notice)</sub>
+- В архиве указан жанр каждого из 68 текстов. На карточках 32 из них в обеих языковых версиях есть отдельное предупреждение или примечание. Авторский текст сохранён. В указателе архива 11 карточек с редакционным примечанием об ошибках и четыре с пометкой «Гипотеза ASRP, данных нет». В примечании к фрагменту курса об адренохроме редакция оспаривает категоричность автора. Саморегуляцию планеты она называет гипотезой, а представление о Земле как суперорганизме считает неустановленным. (с оговоркой) <sub>[arcanum12th-documents.public-reading-notices](../../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices)</sub>
 - Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы третьих лиц лицензия не распространяется. (с оговоркой) <sub>[arcanum12th-documents.public-release-1-0-0-and-licence](../../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence)</sub>
 
 </details>

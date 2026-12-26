@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Arcanum12th school documents - the school's texts as a knowledge corner**
 
-> Neuron `arcanum12th-documents` · kind `work` · 37 public facts (2 documented, 35 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `arcanum12th-documents` · kind `work` · 39 public facts (4 documented, 35 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#arcanum12th-school-documents--arcanum12th-documents)
 
@@ -33,6 +33,9 @@ An agent wrote these records and another agent checked them; no person has yet. 
   this", never "this is true".
 - Access: public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence [f:arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence).
 
+- Reading notices: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. [f:arcanum12th-documents.public-reading-notices](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices)
+- Health notice: Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices. [f:arcanum12th-documents.public-health-notice](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-health-notice)
+
 ## What the texts cover
 These are examples of what the texts say, not findings of this memory.
 
@@ -43,6 +46,8 @@ These are examples of what the texts say, not findings of this memory.
 - The cocoon lecture says a person is seven bodies, six subtle plus the physical [f:art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies).
 - In a 2020 lecture the author claims that sleepers in REM (rapid eye movement) sleep join one network; the lecture offers no measurement of it in humans [f:art-of-dreaming-first-gates-2020.dreams-lecture-network-claim](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim).
 - A 2021 school lesson says "magical civilizations" made idols or figurines of a specific material to serve as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species [f:school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021).
+
+- An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished. [f:arcanum12th-documents.public-reading-notices](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices)
 
 **Memoir texts.** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" changed the author's understanding; the memoir then describes later group experiments in Baikonur [f:school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces).
 The series "How I found my way home" came out in June 2021 in 11 installments [f:way-home-series.publication](../../docs/facts/way-home-series.md#way-home-series.publication); parts six and seven cover Area 51 and the Bob Lazar story [f:way-home-series.part6-7-area51](../../docs/facts/way-home-series.md#way-home-series.part6-7-area51).

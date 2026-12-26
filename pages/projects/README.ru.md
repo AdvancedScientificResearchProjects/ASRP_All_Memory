@@ -31,11 +31,11 @@ generated: tools/build_public.py
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
 | Arcanum12th BOT — дневник снов<br>действует | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education — образовательная платформа<br>действует | 18 | ■ 16 · □ 2 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education — образовательная платформа<br>действует | 21 | ■ 19 · □ 2 · ┄ 0 · ✕ 0 |
 | Портфолио проектов ASRP<br>действует | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | Хаб исследований ASRP<br>действует | 24 | ■ 7 · □ 17 · ┄ 0 · ✕ 0 |
 | [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>действует | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
-| [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>запланировано | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>запланировано | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP.fashion<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>затихло | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
@@ -47,7 +47,7 @@ generated: tools/build_public.py
 | DAAT Crystal<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Глобальная система прогнозирования<br>запланировано | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
 | [Global Mental System](gms.md) (EN)<br>запланировано | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Agricultural Study — агро-исследование](hyperbolic-agricultural.md) (EN)<br>запланировано | 39 | ■ 16 · □ 18 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field Agricultural Study — агро-исследование](hyperbolic-agricultural.md) (EN)<br>запланировано | 41 | ■ 18 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.md) (EN)<br>действует | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>не установлено | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
 | [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md) (EN)<br>запланировано | 3 | ■ 2 · □ 0 · ┄ 0 · ✕ 1 |

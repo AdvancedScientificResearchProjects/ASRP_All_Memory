@@ -119,6 +119,8 @@ sources:
   s-6ed34ea75564a8964390bb1e1f68736c90c0e0c5e2fa1787d87f544831b75407: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52-54
   s-bb116424b9cd85ddf3377c7b5bb49e25d2ffcd27a6b588d02b7f5745f0faf2ba: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
   s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4: sources/press/knowledge/claims.yaml:1897
+  s-89e479e0a56c28ad11a5317edeb3c5fcc52d369a77b1fe0e7688c5c5f044d1e4: sources/press/README.md:94
+  s-bf391906200329a1118649d8275aa8db9561762e2db1d40e91dc4e1d57995efa: sources/press/guide/CATALOG.md:105-109
 statements:
 - id: asrp-press.forbes-column-names-asrp-2026-02-26
   revision: ce30afbe4666b12fe5d0e9d8b2a884545425b964cf990afe9c08ce2dbe9747de
@@ -2929,4 +2931,58 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:fullcheck-2026-12-24
-checksum: 0f1fa6530c667d85bb14ffcbb828c39bebd9103acf3a88f0bf5462df2c9d8002
+- id: asrp-press.archive-copies-and-labels
+  revision: a540f71013227de52d84f0a1e7c5c6c2551aa1e68cfebcad9ea20f3d4a8662e3
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained
+      24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their
+      respective attribution label. The catalog has one undated CAMERTON Wikipedia entry with metadata and a link only.
+    status: proven
+    external: caveat
+    say_en: On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it
+      retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried
+      their respective attribution label. The catalog has one undated CAMERTON Wikipedia entry with metadata and a link only.
+    say_ru: По данным архива прессы на 19 декабря 2026 года 39 из 61 карточки ссылались на копию в Web Archive, а для восьми
+      материалов сохранено 24 изображения. Архив сообщает, что пометки об авторстве стояли на всех 25 страницах публикаций
+      ASRP и всех 36 страницах материалов сторонних изданий. Единственная недатированная запись — карточка CAMERTON в Википедии
+      с метаданными и ссылкой.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-89e479e0a56c28ad11a5317edeb3c5fcc52d369a77b1fe0e7688c5c5f044d1e4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bf391906200329a1118649d8275aa8db9561762e2db1d40e91dc4e1d57995efa
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 1c561bb44ac1d6c6854b5168ff0127069d0bdd930d9f38b8e702cdfb91c07bdd

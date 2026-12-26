@@ -31,11 +31,11 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Neuron | Facts | By status |
 |---|--:|---|
 | Arcanum12th BOT<br>active | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education<br>active | 18 | ■ 16 · □ 2 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education<br>active | 21 | ■ 19 · □ 2 · ┄ 0 · ✕ 0 |
 | ASRP project portfolio<br>active | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | ASRP research hub<br>active | 24 | ■ 7 · □ 17 · ┄ 0 · ✕ 0 |
 | [ASRP.art](asrp-art.md)<br>active | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
-| [ASRP.drift (PlayOne)](asrp-drift.md)<br>planned | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| [ASRP.drift (PlayOne)](asrp-drift.md)<br>planned | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP.fashion<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [ASRP.media](asrp-media.md)<br>dormant | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
@@ -47,7 +47,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | DAAT Crystal<br>not established | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Global Forecasting System (project)<br>planned | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
 | [Global Mental System](gms.md)<br>planned | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>planned | 39 | ■ 16 · □ 18 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>planned | 41 | ■ 18 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study](hyperbolic-blood-plasma.md)<br>active | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study](hyperbolic-daat-crystal.md)<br>not established | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
 | [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md)<br>planned | 3 | ■ 2 · □ 0 · ┄ 0 · ✕ 1 |

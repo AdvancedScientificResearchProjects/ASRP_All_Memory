@@ -9,9 +9,9 @@
 
 Every line links to its fact card: source, date and status. A line marked (caveat) may be quoted only together with its caveat; the others may be quoted as written.
 
-This brief makes no medical or health claim and is not medical advice. Lines that say a course is on sale come from the public course catalog; the others describe other records of the school, such as older lectures, texts, the site and channels. Check the school page before buying. 10 facts with health wording are left out.
+This brief makes no medical or health claim and is not medical advice. Lines that say a course is on sale come from the public course catalog; the others describe other records of the school, such as older lectures, texts, the site and channels. Check the school page before buying. 12 facts with health wording are left out.
 
-## Courses and status (facts: 71)
+## Courses and status (facts: 74)
 
 <details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
 
@@ -19,17 +19,20 @@ This brief makes no medical or health claim and is not medical advice. Lines tha
 
 </details>
 
-<details><summary><b>Arcanum12th school documents (texts of the school; knowledge corner)</b> (1)</summary>
+<details><summary><b>Arcanum12th school documents (texts of the school; knowledge corner)</b> (2)</summary>
 
+- The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished. (caveat) <sub>[arcanum12th-documents.public-reading-notices](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices)</sub>
 - The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence. (caveat) <sub>[arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence)</sub>
 
 </details>
 
-<details><summary><b>Arcanum12th.education</b> (15)</summary>
+<details><summary><b>Arcanum12th.education</b> (17)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - The catalogue showed 14 courses on 9 July 2026. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
 - On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total; 58 of them were in the lucid dreaming and tarot courses. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses. (caveat) <sub>[arcanum12th-education.catalogue-programme-revisions](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-programme-revisions)</sub>
+- In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability. (caveat) <sub>[arcanum12th-education.catalogue-technical-course-details](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-technical-course-details)</sub>
 - As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
 - The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
 - Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>

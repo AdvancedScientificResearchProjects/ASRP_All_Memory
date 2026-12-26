@@ -192,3 +192,42 @@ facts:
   supersedes: null
   origin: agent:2026-12-24
   note: "ASRP's own account; the client is not named and no public document backs it. Do not guess the client."
+- id: engineering-portfolio.voice-agent-testing
+  claim: ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors.
+    The described test framework logged transcripts, events and instructions for runs both directly against the model
+    and through telephony. The team says it addressed relative-date errors by including the current date and worked
+    examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer
+    together and that fallback routing starts when dialling fails.
+  status: proven
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:214-216
+  also:
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:193
+  as_of: '2026-12-24'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing
+    errors. The described test framework logged transcripts, events and instructions for runs both directly against
+    the model and through telephony. The team says it addressed relative-date errors by including the current date
+    and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock
+    when two answer together and that fallback routing starts when dialling fails.
+  say_ru: По словам ASRP, разбор тестовых прогонов голосового агента выявил ошибки распознавания цифр и разбора дат.
+    Описанный тестовый фреймворк сохранял расшифровки, события и инструкции при прогонах напрямую через модель и через
+    телефонию. Для обработки относительных дат команда добавила текущую дату и разобранные примеры, такие как «в следующую
+    пятницу». Тесты маршрутизации проверяют, что при одновременном ответе двух операторов блокировку получает один,
+    а при сбое дозвона запускается запасной маршрут.
+  supersedes: null
+  origin: agent:2026-12-26
+- id: engineering-portfolio.ai-agent-platform-observability
+  claim: ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a
+    documented API.
+  status: proven
+  source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:89-90
+  as_of: '2026-12-24'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a
+    documented API.
+  say_ru: В обезличенном описании платформы ИИ-агентов ASRP указывает журналы действий и аудита, пошаговую запись выполнения
+    и документированный API.
+  supersedes: null
+  origin: agent:2026-12-26

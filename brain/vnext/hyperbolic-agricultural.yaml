@@ -28,6 +28,8 @@ sources:
   s-9a6dcbb45bfbf3288a305379eb93b0f599437b0114b74a15c3722e3c020877af: sources/research-hub/studies/hyperbolic-agricultural/README.md:146-150
   s-cdf5704c4cd1f9a5897b7a306ffbc7261488c68a1af96eb358ba22348120d4ea: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md
   s-4465830c0822934c57f783743012bcf45eb58d39fa6eebfd317041cdecdb5783: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
+  s-16a4f8b7b04c7f1a9e847c3b1ecebe14a80023df00e88ff777be790373e09629: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:26-31
+  s-91e14d322d58a76f84cad2a6f6c8d318786dc3f322d386f9840f9b2181f6a55b: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:67-71
   s-f39c301d5fa9503b46c63c3eae2a325dd3b395b78dc89b3990643cf8ee94f157: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:24
   s-c18557f70e9a29cffd81a91150853d2fc4d8f7b9797aa07656c14d864916c5b2: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
   s-7b970b4b43f2a7590218ce62b96c0026a37f251c8c6a7e33a3fd4c4204ec3802: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:67-68
@@ -35,6 +37,9 @@ sources:
   s-c27c973d66cb45c8aeeb5c61c19b4920d614452fa0bacf50b10a32dc702babc0: sources/research-hub/studies/hyperbolic-agricultural/README.md:127
   s-27ff5cd7591dfe4a01dd4468ebf3d044924630d72460457318d7c13497a90e54: sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:41-42
   s-81f1fdd78329f1e20d57eeb7e213ec8adf97e8c44c827ef52521892e22b5bca0: sources/research-hub/studies/hyperbolic-agricultural/README.md:109
+  s-c7f36ce3357760c3c8311f8df7d052f074e3c3521a6ff11067a74949fa75114c: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:9
+  s-6431b056ee9c40b6477235f8af5d96f0aed563e35709ed622443425ed9b3dfc2: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:90-98
+  s-f81e322c6b50db8d3784932c1b2642f4c0f7e3ed049b9c595e95aa6ff8626119: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:112-123
   s-19020db5a3e26730fa315658744e19aced0ff760ff8bc4c2a8fb80c18b9b72ea: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:29
   s-e5371eee9820efc60665e528fd608493e4830c88c028bd4be75ecd01fc904b3c: sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:43-45
   s-b4379217377a7f15284d144d74895e57c2e043845563cc82f43a3d80aefa2e75: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:5
@@ -64,6 +69,7 @@ sources:
   s-6726b08757a43428c9f7bd7a8981bf69a80abcce27771e1c26be42a02307a452: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:25
   s-c0338e4fe50bdce710314a4236d56fd7aef6ec072032a81186b70199b145a140: sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:37-41
   s-1cada7a9a44a1ac8cbd10a749e6d68fbf116aab660df0cc036a25e16b3b798aa: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:95
+  s-fce40ad81483a726d64d3cc1c029d543d2f3ecdf6e7accfdf4883e886743c7b9: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:101
   s-1533ced5f7fc59ad18616047365ee57877d7e6aa6484a69af57a2003694f4e01: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:85
   s-7b1d200488c2a819613b2fb404cff6a758add62508e5eb8688454c544b86feb6: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
@@ -101,7 +107,6 @@ sources:
   s-e199ceaf127d66ba5b1b87a6e750479a7546c9bd4c27dc6dfba24258e12251d4: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:308
   s-fabfe617e922d933cdf5b6586fff6b7702f6cf47d91c8174f5fae2c161aa3159: sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:328
   s-7037de1f2655065491a7866b838ebeafb0ea5f7cb3708cef31a7d1d256db6d74: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:94
-  s-fce40ad81483a726d64d3cc1c029d543d2f3ecdf6e7accfdf4883e886743c7b9: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:101
   s-c01eb3884f0a251ff5f59526faa6f73134e5f9472e54347620ea7d76f4cca12a: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:102
   s-8adbe8e0a943ff8ef1e0ee742200ca46fdd1afdde5a7e6d123d268c67aee5505: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:4
   s-9c1c5d3318b43720f8c2047c400c1aaaacb3cfa3acc325cc91c492c035036c43: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:3
@@ -127,6 +132,10 @@ sources:
   s-9e3116f93006f6d6a4f40eacc62b779f2a8640796c37b445078c1398c46d3492: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
   s-a3c8d6b0d557a0c4e609ef58623c5fb84f04648cc916cc5ceb44a388aea111ee: sources/research-hub/docs/studies/hyperbolic-agricultural.md:34
   s-1d789543b79f9664b01fc1ff8ab7174cd318c4288049e0ae79abcf8c95ced393: sources/research-hub/docs/studies/hyperbolic-agricultural.md:26
+  s-ea8524ffb6c8f229d962727896bd335c132024e33340e822d288197cfdaf33c5: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:5-19
+  s-3e89b979eda554b1685bf1b9b9d4852ea3a45131d2f6bcd12a66df26d2e7d1e7: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:43-57
+  s-ec0b21a1dbf7de0b8fc9c6d37da24b31676e137d525034985637822db68a07f1: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:38-41
+  s-e160d45de6a04939c5d1ee4ba83758bd6462c9e83fcaaae316d3fa70f6970156: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:55-58
 statements:
 - id: hyperbolic-agricultural.c21-claim
   revision: af671716b971ad3e24378ca3aca12c7514712b936a5ec068d4ae812b7d67ad4e
@@ -481,7 +490,7 @@ statements:
   extensions:
     ledger: S-AGR-2
 - id: hyperbolic-agricultural.s-agr-3
-  revision: b1326f4c0b7610b95bb248946a0625f117e487838b6590c29105e6cb6b84ee65
+  revision: e76d226795177e47eab0b2320009954e66b796082e05b9ac0a020750afd147be
   order:
   - id
   - claim
@@ -527,6 +536,18 @@ statements:
       inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-16a4f8b7b04c7f1a9e847c3b1ecebe14a80023df00e88ff777be790373e09629
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-91e14d322d58a76f84cad2a6f6c8d318786dc3f322d386f9840f9b2181f6a55b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-f39c301d5fa9503b46c63c3eae2a325dd3b395b78dc89b3990643cf8ee94f157
       relation: cited
       support: partial
@@ -635,7 +656,7 @@ statements:
       because the repository also records a separate germination experiment that was laid down and has no result yet. Checked
       on the copy of the study repository dated 2026-12-19.'
 - id: hyperbolic-agricultural.s-agr-5
-  revision: 77370550cc08ca65ff5235e88114a0711f187c36857a0c4f85b60cd66377f34e
+  revision: f7056d9260921eb4d305fe28e9803a8eebe374826e65fba6b355d8ad97c573e7
   order:
   - id
   - claim
@@ -683,6 +704,24 @@ statements:
       inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-c7f36ce3357760c3c8311f8df7d052f074e3c3521a6ff11067a74949fa75114c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6431b056ee9c40b6477235f8af5d96f0aed563e35709ed622443425ed9b3dfc2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f81e322c6b50db8d3784932c1b2642f4c0f7e3ed049b9c595e95aa6ff8626119
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-19020db5a3e26730fa315658744e19aced0ff760ff8bc4c2a8fb80c18b9b72ea
       relation: cited
       support: partial
@@ -1167,7 +1206,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: hyperbolic-agricultural.pattern-embedding-2026-07-03
-  revision: bfe4b45f62f2f19679420e6fedbfeeffa0cf655ff0c6418a653cd407dd09f168
+  revision: 8b57f3b6e0bf003c09aee550c10cd91dba8ecf9b67f05f25a3fcbd255d6153d0
   order:
   - id
   - claim
@@ -1210,6 +1249,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-fce40ad81483a726d64d3cc1c029d543d2f3ecdf6e7accfdf4883e886743c7b9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-1533ced5f7fc59ad18616047365ee57877d7e6aa6484a69af57a2003694f4e01
       relation: cited
       support: unknown
@@ -2833,4 +2878,106 @@ statements:
     note: 'New version 2026-12-25: The name of the study and the date were added to the quotable lines, together with the
       study''s own statement that no effect is established. The pilot data are now described as including photographs and
       image analyses, because they have other parts as well.'
-checksum: 3fe6c6b926f17478b0242254f0f15a536c3fa1004b7224425c233ddd7024e40d
+- id: hyperbolic-agricultural.radish-panel-script
+  revision: 0c39b8de2512133fd889318cf2b8dbe27453c50a22c345bd5805126544cf7d41
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from
+      stored correctness flags. The model runs are performed separately.
+    status: proven
+    external: caveat
+    say_en: The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from
+      stored correctness flags. The model runs are performed separately.
+    say_ru: Скрипт пилота с редисом готовит исходный и зеркальный кадры и суммирует записанные вердикты модели по сохранённым
+      признакам правильности. Модель запускается отдельно.
+  qualifiers:
+    as_of: '2026-06-16'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ea8524ffb6c8f229d962727896bd335c132024e33340e822d288197cfdaf33c5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-3e89b979eda554b1685bf1b9b9d4852ea3a45131d2f6bcd12a66df26d2e7d1e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: hyperbolic-agricultural.microscopy-07-02-limits
+  revision: 9f277c00e7f7a9d05b594701c054cb3760e0e3d51aab783645d6e5b54b314bb2
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory.
+      The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented
+      measurement of cell size on these frames.
+    status: proven
+    external: caveat
+    say_en: The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory.
+      The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented
+      measurement of cell size on these frames.
+    say_ru: В пилоте по микросъёмке от 2 июля учтены восемь уникальных кадров. В описи прямо указан дубликат. По метрике округлости
+      различий не обнаружено. Без калибровки масштаба и надёжной сегментации размер клеток по этим кадрам измерить не удалось.
+  qualifiers:
+    as_of: '2026-07-02'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ec0b21a1dbf7de0b8fc9c6d37da24b31676e137d525034985637822db68a07f1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e160d45de6a04939c5d1ee4ba83758bd6462c9e83fcaaae316d3fa70f6970156
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: dc4ccab1fc0a5e252bdd4f4f82618ca5ba9d4326b399c743e9507e710892da09

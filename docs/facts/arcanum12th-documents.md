@@ -571,6 +571,32 @@ Not for outside use (status: stated): The Covid memoir (2020-10) and the Totem l
 - **Replaces:** `arcanum12th-documents.kc-totem-earthquake-consistent@2026-12-09`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
+<a id="f-arcanum12th-documents.public-health-notice"></a>
+<a id="arcanum12th-documents.public-health-notice"></a>
+
+### `arcanum12th-documents.public-health-notice`
+
+Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.
+- **Говорить (RU):** У девяти текстов есть предупреждение о здоровье. Оно предостерегает от замены или отсрочки лечения и отмены назначенных лекарств. Указаны риски обморока, утопления, судорог и переохлаждения. Людей с психозом, биполярным расстройством, травмой или расстройством сна предостерегают от практик изменения сознания. ASRP не рекомендует эти практики.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
+<a id="f-arcanum12th-documents.public-reading-notices"></a>
+<a id="arcanum12th-documents.public-reading-notices"></a>
+
+### `arcanum12th-documents.public-reading-notices`
+
+The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L29-L32
+- **Say (EN):** The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished.
+- **Говорить (RU):** В архиве указан жанр каждого из 68 текстов. На карточках 32 из них в обеих языковых версиях есть отдельное предупреждение или примечание. Авторский текст сохранён. В указателе архива 11 карточек с редакционным примечанием об ошибках и четыре с пометкой «Гипотеза ASRP, данных нет». В примечании к фрагменту курса об адренохроме редакция оспаривает категоричность автора. Саморегуляцию планеты она называет гипотезой, а представление о Земле как суперорганизме считает неустановленным.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
 <a id="f-arcanum12th-documents.public-release-1-0-0-and-licence"></a>
 <a id="arcanum12th-documents.public-release-1-0-0-and-licence"></a>
 

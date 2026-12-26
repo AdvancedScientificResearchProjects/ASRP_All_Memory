@@ -894,3 +894,37 @@ facts:
   - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
   - sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
   verified_by: agent:relready-2026-12-25
+- id: media-documents.public-archive-inventory
+  claim: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
+    nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
+    counts describe the archive.
+  status: proven
+  source: sources/knowledge/media-documents/README.md:36-39
+  as_of: '2026-12-19'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
+    nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
+    counts describe the archive.
+  say_ru: По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью,
+    девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку
+    todo. Числа описывают архив.
+  supersedes: null
+  origin: agent:2026-12-26
+- id: media-documents.public-verification-limits
+  claim: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left
+    the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier.
+    Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
+  status: proven
+  source: sources/knowledge/media-documents/knowledge/README.md:21-34
+  as_of: '2026-12-19'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left
+    the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier.
+    Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
+  say_ru: По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила,
+    у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые
+    записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.
+  supersedes: null
+  origin: agent:2026-12-26

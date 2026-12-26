@@ -32,10 +32,11 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`)</b> (9)</summary>
+<details><summary><b>ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`)</b> (11)</summary>
 
 - By ASRP's own portfolio description, the AI-agent platform in its anonymized case builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited. (caveat) <sub>[engineering-portfolio.ai-agent-platform-functions](../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-functions)</sub>
 - ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last checked on 20 August 2026. (caveat) <sub>[engineering-portfolio.ai-agent-platform-in-production](../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-in-production)</sub>
+- ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a documented API. (caveat) <sub>[engineering-portfolio.ai-agent-platform-observability](../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-observability)</sub>
 - ASRP says it worked on a client's multi-tenant AI-agent platform: backend, operator dashboard and agent deployment. (caveat) <sub>[engineering-portfolio.ai-agent-platform-scope](../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
 - The telephony case claims engineering scope only: no production-scale figures, and nothing about the system after July 2026. (caveat) <sub>[engineering-portfolio.cloud-telephony-limits](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits)</sub>
 - The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status, on 11 July 2026, is pilot. (caveat) <sub>[engineering-portfolio.cloud-telephony-period](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-period)</sub>
@@ -43,6 +44,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - ASRP says it delivered three subsystems of a client's cloud-telephony platform: external phone-system integration, call routing and voice AI. The case is marked as a pilot. (caveat) <sub>[engineering-portfolio.cloud-telephony-scope](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
 - The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case reports no quality figures from production traffic. (caveat) <sub>[engineering-portfolio.cloud-telephony-voice-self-test](../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-voice-self-test)</sub>
 - The public engineering portfolio of ASRP holds two anonymized cases, told by ASRP itself. (caveat) <sub>[engineering-portfolio.two-anonymized-cases](../../docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases)</sub>
+- ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged transcripts, events and instructions for runs both directly against the model and through telephony. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails. (caveat) <sub>[engineering-portfolio.voice-agent-testing](../../docs/facts/engineering-portfolio.md#engineering-portfolio.voice-agent-testing)</sub>
 
 </details>
 
@@ -144,8 +146,9 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>Grivtsova stress diagnostics & management</b> (4)</summary>
+<details><summary><b>Grivtsova stress diagnostics & management</b> (5)</summary>
 
+- The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study does not establish clinical efficacy. (caveat) <sub>[pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up)</sub>
 - The paper on Grivtsova's method for diagnosing and managing stress was published in 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9. The PDF gives 5 September 2024 as the publication date; the journal's web page gives 26 August 2024. (caveat) <sub>[pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages)</sub>
 - Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD. (caveat) <sub>[pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
 - The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). (caveat) <sub>[pub-grivtsova-stress.published-2024](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024)</sub>
@@ -349,9 +352,10 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>ASRP.drift (PlayOne)</b> (1)</summary>
+<details><summary><b>ASRP.drift (PlayOne)</b> (2)</summary>
 
 - The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development. (caveat) <sub>[asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
+- ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented. (caveat) <sub>[asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 
@@ -514,7 +518,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study</b> (24)</summary>
+<details><summary><b>Hyperbolic Field Agricultural Study</b> (26)</summary>
 
 - The README of ASRP's Hyperbolic Field Agricultural Study (version archived on 19 November 2026) says that no quantitative results exist yet and that the study asserts no separate IP claim of its own. Pilot reports in the same repository give numbers, but these are not results of the planned trial. <sub>[hyperbolic-agricultural.c21-no-results](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Agricultural pilot reports are not proof of a treatment effect. <sub>[hyperbolic-agricultural.c21-pilot](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
@@ -523,11 +527,13 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. (caveat) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
 - The agricultural study repository is public on GitHub. (caveat) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
 - A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it. (caveat) <sub>[hyperbolic-agricultural.llm-blind-panel-2026-06-16](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.llm-blind-panel-2026-06-16)</sub>
+- The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames. (caveat) <sub>[hyperbolic-agricultural.microscopy-07-02-limits](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-02-limits)</sub>
 - In a pilot analysis of the ASRP agricultural study, a classifier told 18 microscope frames of treated broccoli microgreens from 34 control frames, but the report calls this preliminary and says it may be a difference between samples or imaging sessions rather than a treatment effect. (caveat) <sub>[hyperbolic-agricultural.microscopy-07-03-details](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details)</sub>
 - A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. (caveat) <sub>[hyperbolic-agricultural.pattern-embedding-2026-07-03](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.pattern-embedding-2026-07-03)</sub>
 - In the study's set of 23 plant tray photos (May to June 2026) only one pair carries irradiated and non-irradiated labels in the frame, and the study's inventory records heavy white mould on one of the three trays in the control photo, the microgreen tray, and says that no comparison should be drawn from that frame. (caveat) <sub>[hyperbolic-agricultural.photo-set-labelled-pair](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-set-labelled-pair)</sub>
 - The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. (caveat) <sub>[hyperbolic-agricultural.photo-window-2026](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026)</sub>
 - In a pilot of the ASRP agricultural study, one AI vision model was shown a single photo of radish trays, treated and control side by side, ten times without being told which were treated (five times mirrored); the report says these runs are not independent. (caveat) <sub>[hyperbolic-agricultural.radish-frame-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design)</sub>
+- The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately. (caveat) <sub>[hyperbolic-agricultural.radish-panel-script](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-panel-script)</sub>
 - For nuclear area fraction in microscopy frames, the result depends on the adjustment across three metrics. Recalculated from the published per-frame data, adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of frames does not establish a plant-level effect. (caveat) <sub>[hyperbolic-agricultural.reanalysis-area](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area)</sub>
 - The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone. (caveat) <sub>[hyperbolic-agricultural.reanalysis-classifier](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier)</sub>
 - The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials. (caveat) <sub>[hyperbolic-agricultural.reanalysis-coherence](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence)</sub>
@@ -784,11 +790,14 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>Arcanum12th.education</b> (17)</summary>
+<details><summary><b>Arcanum12th.education</b> (20)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
+- According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting. (caveat) <sub>[arcanum12th-education.breathing-catalogue-safety](../../docs/facts/arcanum12th-education.md#arcanum12th-education.breathing-catalogue-safety)</sub>
 - The catalogue showed 14 courses on 9 July 2026. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
 - On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total; 58 of them were in the lucid dreaming and tarot courses. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses. (caveat) <sub>[arcanum12th-education.catalogue-programme-revisions](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-programme-revisions)</sub>
+- In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability. (caveat) <sub>[arcanum12th-education.catalogue-technical-course-details](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-technical-course-details)</sub>
 - As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
 - The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
 - Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
@@ -1137,14 +1146,17 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>Arcanum12th school documents (texts of the school; knowledge corner)</b> (1)</summary>
+<details><summary><b>Arcanum12th school documents (texts of the school; knowledge corner)</b> (3)</summary>
 
+- Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices. (caveat) <sub>[arcanum12th-documents.public-health-notice](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-health-notice)</sub>
+- The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished. (caveat) <sub>[arcanum12th-documents.public-reading-notices](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices)</sub>
 - The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence. (caveat) <sub>[arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence)</sub>
 
 </details>
 
-<details><summary><b>ASRP press archive (asrp.press: pieces by other outlets and ASRP's own publications, 2021-2026; knowledge corner `press`)</b> (10)</summary>
+<details><summary><b>ASRP press archive (asrp.press: pieces by other outlets and ASRP's own publications, 2021-2026; knowledge corner `press`)</b> (11)</summary>
 
+- On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalog has one undated CAMERTON Wikipedia entry with metadata and a link only. (caveat) <sub>[asrp-press.archive-copies-and-labels](../../docs/facts/asrp-press.md#asrp-press.archive-copies-and-labels)</sub>
 - Denis Banchenko published a column on lucid-dream research and ideas of consciousness on his own Dzen channel on 7 May 2025. It is an own publication, not outside coverage. (caveat) <sub>[asrp-press.dzen-founder-column-2025-05-07](../../docs/facts/asrp-press.md#asrp-press.dzen-founder-column-2025-05-07)</sub>
 - Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only a record card. Of the 25 ASRP publications, 4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms. (caveat) <sub>[asrp-press.entries-full-text-and-own-split](../../docs/facts/asrp-press.md#asrp-press.entries-full-text-and-own-split)</sub>
 - A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage; the passage links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted. (caveat) <sub>[asrp-press.forbes-column-names-asrp-2026-02-26](../../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26)</sub>
@@ -1155,6 +1167,13 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - The press archive was released publicly as version 1.0.0 on 19 December 2026. ASRP's own material in it is under CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP. (caveat) <sub>[asrp-press.public-release-1-0-0-and-licence](../../docs/facts/asrp-press.md#asrp-press.public-release-1-0-0-and-licence)</sub>
 - A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols on lucid dreaming and astronomical cycles since 2021. The article does not show the protocols. (caveat) <sub>[asrp-press.ria-moon-phases-protocols-since-2021](../../docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021)</sub>
 - A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who says that ASRP's dream research began as a pet project. (caveat) <sub>[asrp-press.tproger-expert-roundup-2024-03-25](../../docs/facts/asrp-press.md#asrp-press.tproger-expert-roundup-2024-03-25)</sub>
+
+</details>
+
+<details><summary><b>ASRP.media documents (articles and interviews; knowledge corner)</b> (2)</summary>
+
+- The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive. (caveat) <sub>[media-documents.public-archive-inventory](../../docs/facts/media-documents.md#media-documents.public-archive-inventory)</sub>
+- The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised. (caveat) <sub>[media-documents.public-verification-limits](../../docs/facts/media-documents.md#media-documents.public-verification-limits)</sub>
 
 </details>
 
