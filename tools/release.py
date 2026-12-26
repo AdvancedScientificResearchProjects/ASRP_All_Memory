@@ -31,6 +31,7 @@ GH = f"https://github.com/{REPO}"
 VERSION = re.compile(r"\d{4}\.\d{2}\.[1-9]\d*")
 ATTACHED = ("SHA256SUMS", "RELEASE.json", "fact-versions.jsonl")
 UPLOADED = (*ATTACHED, "NOTES.md")
+NOTES_LIMIT = 120_000  # characters of the list in NOTES.md; GitHub accepts 125,000 for the whole text of a release
 FIRST_COMMIT = {"2026.12": "a032b19a7af5fde62f09e7c7c6559fc18f974ac3"}  # published before releases had tags
 # generated files that carry the sentence "the reader test did not pass": they change together with a result that has an exception
 NOTICE = ("docs/data/feed.json", "views/corrections.md", "views/ru/corrections.md")
@@ -205,14 +206,30 @@ def entries(doc, cls):
     return [e for e in (doc or {}).get("entries") or [] if e.get("class") == cls]
 
 
+def shorten(lines, limit=NOTES_LIMIT):
+    """GitHub refuses a longer text. Only the last `Weakened` lines may go, and the text says how many; refuted and corrected facts always stay."""
+    weak = [n for n, line in enumerate(lines) if line.startswith("- Weakened: ")]
+    kept, size = len(weak), sum(len(line) + 1 for line in lines)
+    while size > limit and kept:
+        kept -= 1
+        size -= len(lines[weak[kept]]) + 1
+    if size > limit:
+        raise Refused("the refuted and corrected entries alone are longer than the text GitHub accepts: shorten() needs a decision")
+    if kept == len(weak):
+        return lines
+    gone = set(weak[kept:])
+    note = f"- Not shown here for length: {len(gone)} more weakened entries. The list of all changes below has every one of them."
+    return [note if n == weak[kept] else line for n, line in enumerate(lines) if n == weak[kept] or n not in gone]
+
+
 def notes(version, commit, tree):
-    """The public text of the release: the item of the feed (ADR-0019 D5), so both say the same."""
+    """The public text of the release: the item of the feed (ADR-0019 D5), cut to the length GitHub accepts."""
     path = tree / "docs/data/feed.json"
     feed = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"items": []}
     item = next((i for i in feed["items"] if i["id"] == f"asrp-memory:{version}"), None)
     if not item or not (tree / f"docs/data/changes/{version}.json").exists():
         raise Refused(f"docs/data has no feed item or list of changes for {version}: run tools/build_public.py")
-    text = "\n".join("- " + re.sub(r"([\\`*_\[\]<>|~@#])", r"\\\1", line) for line in item["content_text"].splitlines())
+    text = "\n".join(shorten(["- " + re.sub(r"([\\`*_\[\]<>|~@#])", r"\\\1", line) for line in item["content_text"].splitlines()]))
     here = f"{GH}/blob/{tag_of(version)}"
     return "\n".join([f"ASRP memory {version}: public facts with source and status.", "", text, "",
                       f"All changes: [docs/data/changes/{version}.json]({here}/docs/data/changes/{version}.json)",

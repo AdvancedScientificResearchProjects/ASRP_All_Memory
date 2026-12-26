@@ -280,6 +280,36 @@ class Texts(Repo):
         self.assertIn("- Refuted: Not \\*so\\* (e.a)\n- 1 more.", text)
         self.assertNotIn("e.b", text + json.dumps(R.release_json(V, "c", "t", None, res, {})))
 
+    def long_notes(self, corrected, weakened):
+        lines = ["Refuted: Not so. (e.a)", *(f"Value corrected: {'v' * 200} (e.v-{n})" for n in range(corrected)),
+                 *(f"Weakened: {'w' * 200} (e.w-{n})" for n in range(weakened)), "Clarified: 250.", "Not listed here."]
+        self.put(f"docs/data/changes/{V}.json", "{}")
+        self.put("docs/data/feed.json", json.dumps({"items": [{"id": f"asrp-memory:{V}", "content_text": "\n".join(lines)}]}))
+        return R.notes(V, "c", self.root)
+
+    def test_long_notes_lose_only_the_last_weakened_entries_and_say_so(self):
+        text = self.long_notes(300, 700)
+        shown = text.count("- Weakened: ")
+        self.assertLess(len(text), 125_000)
+        self.assertTrue(0 < shown < 700)
+        self.assertEqual(text.count("- Value corrected: "), 300)
+        self.assertIn(f"(e.w-{shown - 1})\n- Not shown here for length: {700 - shown} more weakened entries.", text)
+        for kept in ("- Refuted: Not so. (e.a)", "- Clarified: 250.", "- Not listed here."):
+            self.assertIn(kept, text)
+
+    def test_all_weakened_entries_can_go(self):
+        lines = ["- Refuted: a. (e.a)", "- Value corrected: b. (e.b)", "- Weakened: c. (e.c)", "- Weakened: d. (e.d)", "- Clarified: 1."]
+        cut = R.shorten(lines, sum(len(line) + 1 for line in lines if "Weakened" not in line))
+        self.assertEqual([*cut[:2], cut[3]], [*lines[:2], lines[4]])
+        self.assertIn("2 more weakened entries", cut[2])
+
+    def test_corrected_entries_are_never_dropped(self):
+        with self.assertRaisesRegex(R.Refused, "refuted and corrected"):
+            self.long_notes(700, 10)
+
+    def test_short_notes_stay_whole(self):
+        self.assertNotIn("Not shown here", self.long_notes(3, 3))
+
 
 if __name__ == "__main__":
     unittest.main()
