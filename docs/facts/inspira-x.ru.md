@@ -29,19 +29,19 @@ The Research Hub lists the Inspira-X study as planned, while the ecosystem map l
 
 ### `inspira-x.k-2`
 
-Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования.
+Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 21 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 21 декабря 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Издатель:** ASRP.science
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
-- **Заменяет:** `inspira-x.k-2@2026-12-21`
+- **Заменяет:** `inspira-x.k-2@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): ASRP&#x27;s own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review.
+Not for outside use (status: stated): ASRP&#x27;s own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).
 
 </details>
 

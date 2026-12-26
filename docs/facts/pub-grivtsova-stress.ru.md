@@ -1,6 +1,6 @@
 **[English](pub-grivtsova-stress.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/projects/pub-grivtsova-stress.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/projects/pub-grivtsova-stress.ru.md) › [Бинауральные ритмы, ЭЭГ и стресс](../../pages/context/grivtsova-stress-method.ru.md) › **Карточка фактов**
 
 # Гривцова — диагностика и управление стрессом — факты
 

@@ -221,9 +221,9 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 
 ### `media-documents.kc-algorithm-articles-stronger-than-study`
 
-Не для внешнего использования (статус: заявлено): Тексты ASRP.media говорят, что алгоритм Банченко не требует особой склонности и предварительной подготовки, что он «ведущий метод» в своей области и полезен для здоровья. Исследование алгоритма (Brain and Nerves, 2023) тоже говорит, что склонность к осознанным снам и особая подготовка не нужны; оно проведено без ЭЭГ, 11 из 18 добровольцев выбыли, а о своих положительных результатах в нём сказано, что их «можно также считать субъективными». В отдельном интервью ASRP.media профессора Фань и Тань говорят, что в лабораторных условиях вызвать осознанные сновидения им пока не удалось.
+Не для внешнего использования (статус: заявлено): Тексты ASRP.media говорят, что алгоритм Банченко не требует особой склонности и предварительной подготовки, что он «ведущий метод» в своей области и полезен для здоровья. Исследование алгоритма (Brain and Nerves, 2023) тоже говорит, что склонность к осознанным снам и особая подготовка не нужны; оно проведено без ЭЭГ, 11 из 18 добровольцев выбыли, а о своих положительных результатах в нём сказано, что их «можно также считать субъективными»; в утверждении самого хаба сказано, что об успехе в исследовании судили по самоотчёту. В отдельном интервью ASRP.media профессора Фань и Тань говорят, что в лабораторных условиях вызвать осознанные сновидения им пока не удалось.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 9 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 9 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -233,7 +233,7 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is &#x27;the leading method&#x27; in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results &#x27;can also be considered subjective&#x27;. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
+Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is &#x27;the leading method&#x27; in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results &#x27;can also be considered subjective&#x27;; the hub&#x27;s own claim on this point says that the study judged success by self-report. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
 
 </details>
 

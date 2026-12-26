@@ -11,7 +11,7 @@
 
 ### `asrp-press.archive-copies-and-labels`
 
-По данным архива прессы на 19 декабря 2026 года 39 из 61 карточки ссылались на копию в Web Archive, а для восьми материалов сохранено 24 изображения. Архив сообщает, что пометки об авторстве стояли на всех 25 страницах публикаций ASRP и всех 36 страницах материалов сторонних изданий. Единственная недатированная запись — карточка CAMERTON в Википедии с метаданными и ссылкой.
+По данным архива прессы на 19 декабря 2026 года 39 из 61 карточки ссылались на копию в Web Archive, а для восьми материалов сохранено 24 изображения. Архив сообщает, что пометки об авторстве стояли на всех 25 страницах публикаций ASRP и всех 36 страницах материалов сторонних изданий. В каталоге 60 датированных записей и одна недатированная — карточка CAMERTON в Википедии с метаданными и ссылкой.
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/README.md#L94
@@ -19,7 +19,7 @@
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalog has one undated CAMERTON Wikipedia entry with metadata and a link only.
+On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalogue lists 60 dated entries and one undated CAMERTON Wikipedia entry with metadata and a link only.
 
 </details>
 

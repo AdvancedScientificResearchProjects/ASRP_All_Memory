@@ -232,15 +232,15 @@ Not for outside use (status: documented): Do not reuse the article&#x27;s statem
 
 ### `pub-banchenko-market.what-it-is`
 
-Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; сумм и данных о продажах для такого финансирования в нём нет.
+Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 20 ноября 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Заменяет:** `pub-banchenko-market.what-it-is@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research on the sale of authors&#x27; own NFT tokens; its body proposes the &#x27;NFT Creator&#x27; model. It describes a &#x27;Banchenko Market&#x27; made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among &#x27;notable examples utilizing NFTs for partial project financing&#x27;, but the article gives no amount, token or sale record for it.
+The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of authors&#x27; own NFT tokens, and describes a &#x27;Banchenko Market&#x27; as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.
 
 </details>

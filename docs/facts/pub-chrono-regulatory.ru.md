@@ -11,16 +11,15 @@
 
 ### `pub-chrono-regulatory.caveat-affiliation-proprietary`
 
-Авторы раскрывают конфликт интересов, связанный с использованным устройством: они аффилированы с ТОО ПНИР (ASRP LLP). В публичной патентной карточке ASRP сказано, что заявку на это устройство подали исследователи ASRP как физические лица (по состоянию на 6 июня 2026 г.). Как сказано в самой статье, сторонняя группа не может воспроизвести работу по опубликованным данным.
+Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.66082/asrp-2026-003
-- **Заменяет:** `pub-chrono-regulatory.caveat-affiliation-proprietary@2026-11-19`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 20 ноября 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The authors disclose that they are affiliated with ASRP LLP, which the article names as the rights holder of application KZ 2025/1095.1; the public patent card says the application was filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 2026-06-06). The emitter is proprietary; in the authors&#x27; own words, independent reproduction by an external group from the published data is precluded.
+Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication is excluded by the authors&#x27; own words.
 
 </details>
 

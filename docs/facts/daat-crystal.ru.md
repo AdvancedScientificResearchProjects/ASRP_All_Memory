@@ -11,16 +11,15 @@
 
 ### `daat-crystal.current-status`
 
-Состояние заказов на DAAT Crystal не проверено. Карта экосистемы ASRP сообщает о заказанных кристаллах, отгрузка которых впереди, и отдельно говорит, что кристаллы приобрели руководители неназванной финансовой организации; то и другое — слова владельца, не проверено. По состоянию карты на 24 декабря 2026 года записи о поставке в ней нет.
+Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено); поставка не задокументирована.
 
-- **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** открыто · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
-- **Заменяет:** `daat-crystal.current-status@2026-12-24`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-No verified state: the ecosystem map reports 10 DAAT crystals booked with shipment pending, and separately says that crystals were acquired by the executive cohort of an unnamed financial institution for a pilot in the testing phase (both owner-stated, not verified); as read on 2026-12-24, the map contains no delivery record.
+No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented.
 
 </details>
 
@@ -29,18 +28,17 @@ No verified state: the ecosystem map reports 10 DAAT crystals booked with shipme
 
 ### `daat-crystal.definition`
 
-DAAT Crystal — продуктовая концепция, описанная в публичной карте экосистемы ASRP; на страницах проектов asrp.tech, прочитанных 25.12.2026, представлено исследование DAAT Crystal, а не продукт. Это не подтверждённый продукт.
+DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 19 ноября 2026 г. · **проверено:** 19 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** не указан
-- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115
-- **Заменяет:** `daat-crystal.definition@2026-11-19`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **Источник:** источник хранится в закрытом репозитории ASRP
+- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-DAAT Crystal: a product name in the public ASRP ecosystem map, which describes it as a stack of crystal + Inspira-X + neurointerface [stated], links it to the patent applications KZ 2025/1095.1 (FBHFS) and KZ 2026/0347.1 (ASRP.drift), neither granted, and says that no results are published. The asrp.tech project pages read on 2026-12-25 present a DAAT Crystal study, not a product, and do not mention the stack. No spelled-out form of DAAT as an abbreviation was found in the public ASRP repositories searched on 2026-12-25; a school text dated 2020-10-21 uses the name &quot;DAAT or Artificial Sephira&quot; for an auction and shows a &quot;Crystal DAAT Ver. 2.0&quot;, without saying whether it is the same product.
+DAAT Crystal: product name of a &#x27;crystal&#x27; based on FBHFS; the stack crystal + Inspira-X + neurointerface is [stated] by the website; the expansion of DAAT is not found in the corpus.
 
 </details>

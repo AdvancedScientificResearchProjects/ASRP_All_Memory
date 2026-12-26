@@ -139,9 +139,9 @@ The study labels itself preliminary results and states that its irradiation and 
 
 ### `hyperbolic-saccharomyces.cycle1-occupancy-recomputed`
 
-В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против 0,141 по 24 контрольным), хотя в нейтральной среде CH17 немного его опережал (0,196 против 0,187). Это противоречит двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу, поэтому сравнение ограничено.
+В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против 0,141 по 24 контрольным); в отчёте есть только эти два средних, остальные числа пересчитал агент ASRP по таблице данных исследования. По этому пересчёту в нейтральной среде CH17 немного опережал CH21 (0,196 против 0,187). Это противоречит двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу, поэтому сравнение ограничено.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
@@ -555,16 +555,16 @@ Not for outside use (status: open): The yeast preregistration file already conta
 
 ### `hyperbolic-saccharomyces.oq-sac-2`
 
-Не для внешнего использования (статус: открыто): Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; вовне эти данные не приводить.
+Не для внешнего использования (статус: открыто): Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
 
-- **Статус:** открыто · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** открыто · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L18-L20
 - **Заменяет:** `hyperbolic-saccharomyces.oq-sac-2@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect &#x27;reproducible&#x27;, while the report says &#x27;not yet a reproducible effect&#x27;; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; do not cite these data outside.
+Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect &#x27;reproducible&#x27;, while the report says &#x27;not yet a reproducible effect&#x27;; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
 
 </details>
 

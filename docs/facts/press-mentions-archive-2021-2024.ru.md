@@ -347,7 +347,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 15 сентября 2023 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 15 сентября 2023 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -357,7 +357,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
+Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements about third parties stay internal.
 
 </details>
 
@@ -408,9 +408,9 @@ Digest &quot;Will synchronizing brain biorhythms allow for entering a shared dre
 
 ### `press-mentions-archive-2021-2024.live-count-by-reading`
 
-Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
+Из 29 материалов исходного архива прессы 24 были отмечены как имеющие живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 10 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 10 июля 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

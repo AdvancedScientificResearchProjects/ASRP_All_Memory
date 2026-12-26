@@ -247,9 +247,9 @@ Not for outside use (status: documented): The workspace record for &quot;Time as
 
 ### `hyperbolic-blood-plasma.gwa9e-timing-field`
 
-Не для внешнего использования (статус: задокументировано): В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента в README исследования начинается 2026-01-24; записи расходятся на один день.
+Не для внешнего использования (статус: задокументировано): В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента в README исследования начинается 2026-01-24; записи расходятся на один день. Это не предрегистрация позднее описанных результатов.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 ноября 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Состояние источника** https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/: Автоматическая проверка не выполнена
 - **Заменяет:** `hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21`
@@ -257,7 +257,7 @@ Not for outside use (status: documented): The workspace record for &quot;Time as
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day.
+Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of the results reported later.
 
 </details>
 

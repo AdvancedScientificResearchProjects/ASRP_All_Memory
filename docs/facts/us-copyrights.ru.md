@@ -31,9 +31,9 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 
 ### `us-copyrights.hub-three-related`
 
-В патентном хабе ASRP перечислены три регистрации авторских прав США; две из них хаб связывает с семействами патентных заявок, а о третьей, Body Food System, пишет, что патентная заявка не подтверждена (на 21.12.2026). В более широком перечне этой памяти есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
+Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Значение:** 3 count
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11
 - **Заменяет:** `us-copyrights.hub-three-related@2026-12-21`
@@ -41,7 +41,7 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The ASRP Patents Hub lists 3 US Copyright Office registrations and says that a copyright registration registers a work and is not a patent or a patent application. It relates two of them to application families: TXu002114560 (Global Foresight System) to Global Forecasting System (GFS) and VAu001586295 (Bearer of Souls) to ASRP.art. For TXu002116250 (Body Food System) it gives no family: &quot;no patent application is confirmed for this work&quot;. Memory&#x27;s wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not list.
+The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work, not a patent or patent application; memory&#x27;s wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not link to a family.
 
 </details>
 

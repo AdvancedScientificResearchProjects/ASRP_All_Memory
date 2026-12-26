@@ -277,9 +277,9 @@ The dream-dictionary article has a &#x27;Go to the Arcanum12th bot&#x27; step; t
 
 ### `asrp-media.coverage-gaps-2026-11-21`
 
-Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей о них тоже нет.
+Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому полю, DAAT и Inspira-X тоже нет.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 21 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 21 ноября 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -726,9 +726,9 @@ Agent tally of outside items 2021-2025 (29 archived plus 5 found on the web 2026
 
 ### `asrp-media.outside-voices-register`
 
-В 29 материалах несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
+В 29 материалах не найдено ясно атрибутированных заявлений внешних исследователей в поддержку методов ASRP, а несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 9 декабря 2025 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 9 декабря 2025 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -738,7 +738,7 @@ Agent tally of outside items 2021-2025 (29 archived plus 5 found on the web 2026
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin), a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution is unclear.
+Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin), a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution is unclear. Apart from that passage, no statement of support for ASRP&#x27;s own methods by an outside researcher was found in these texts.
 
 </details>
 
@@ -831,9 +831,9 @@ ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its 
 
 ### `asrp-media.site-about-scope`
 
-На странице «О нас» ASRP.media называет себя независимой платформой о междисциплинарных исследованиях. О тесном сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
+На странице «О нас» ASRP.media называет себя независимой платформой для междисциплинарных исследований. О тесном сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 9 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 9 июля 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Заменяет:** `asrp-media.site-about-scope@2026-07-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —

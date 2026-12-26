@@ -406,19 +406,18 @@ Not for outside use (status: stated): The repository&#x27;s &#x27;~$40M a year p
 
 ### `asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded`
 
-Не для внешнего использования (статус: заявлено): На 2026-12-11 страница экосистемы утверждала, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business Program; README и страница исследований и IP уже тогда говорили, что пункт DARPA — доступ к порталу, а не награда. С 2026-12-21 страница экосистемы называет пункт Tesla регистрацией в клиентской программе, а не знаком одобрения, а страница исследований и IP говорит, что это не аккредитация. И на 2026-12-11, и на 2026-12-24 все три страницы помечали оба пункта как NOT VERIFIED, а рыночные страницы на 2026-12-24 не находят публичного источника для того, что доступ DARPA «уже активен».
+Не для внешнего использования (статус: заявлено): Страница экосистемы утверждает, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business Program, тогда как README и страница исследований и IP оценивают оба пункта как NOT VERIFIED и говорят, что пункт DARPA — доступ к порталу, а не награда; рыночные страницы не находят публичного источника для «уже активен».
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 9 декабря 2026 г. · **проверено:** 9 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L25
-- **Заменяет:** `asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded@2026-12-09`
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L772
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access being &#x27;already active&#x27;.
+Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for &#x27;already active&#x27;.
 
 </details>
 
@@ -448,19 +447,19 @@ Not for outside use (status: stated): At least seven pages of the ecosystem map 
 
 ### `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy`
 
-Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, но датированный прогноз не опубликован, и сама помечает это утверждение как NOT VERIFIED; страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы, называет прогнозы для B2G и B2B целью монетизации и говорит, что контрактов B2B/B2G пока не подписано; связанные записи исследований и кода — закрытые материалы ASRP.
+Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; связанные записи исследований и кода — закрытые материалы ASRP.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L109
-- **Заменяет:** `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-24`
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L637
+- **Заменяет:** `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): The track record says a GFS early flag matched later public events, with no dated forecast published, and itself grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code records are closed ASRP materials.
+Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed ASRP materials.
 
 </details>
 
@@ -593,19 +592,18 @@ Not for outside use (status: stated): Across the README, the ecosystem page and 
 
 ### `asrp-ecosystem-map.kc-pages-limit-their-own-claims`
 
-Не для внешнего использования (статус: заявлено): Несколько страниц сами ограничивают свои утверждения: README в состоянии на 2026-12-24 говорит, что признанная выручка не опубликована, договоров B2B/B2G не подписано, а клинических и регуляторных утверждений он не делает, и предупреждает, что подробные страницы местами сильнее показанных данных; страница исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами пилотного уровня, а не стадией выручки.
+Не для внешнего использования (статус: заявлено): Несколько страниц сами ограничивают свои утверждения: README не заявляет аудированной выручки, подписанных клиентов, клинических или регуляторных утверждений и предупреждает, что подробные страницы местами сильнее показанных данных; страница исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами пилотного уровня, а не стадией выручки.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 9 декабря 2026 г. · **проверено:** 9 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1884
-- **Заменяет:** `asrp-ecosystem-map.kc-pages-limit-their-own-claims@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
+Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
 
 </details>
 
@@ -824,20 +822,19 @@ Model scenario in the ecosystem valuation page: the ecosystem aggregate, base sc
 
 ### `asrp-ecosystem-map.model-repo-portfolio-1-81m`
 
-Страница оценки самого проекта даёт для его репозиториев затратную базу около $1,81 млн на 1 декабря 2026 года (затратный подход плюс опубликованные медианные значения собственных моделей проекта); это модельная оценка, а не рыночная цена.
+Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 1 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 1 декабря 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Значение:** 1810000 USD
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L30
-- **Заменяет:** `asrp-ecosystem-map.model-repo-portfolio-1-81m@2026-12-01`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17 sibling repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50 values of the sibling repositories&#x27; own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives 1.03 million as newly measured in that run). This is a cost basis, not a market value.
+Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.
 
 </details>
 
@@ -1012,19 +1009,18 @@ Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites
 
 ### `asrp-ecosystem-map.six-clusters`
 
-Карта экосистемы ASRP называет шесть ключевых кластеров: образование; наука; медиа; R&D / Deep Tech; технологии сознания; коммерция и lifestyle.
+ASRP описывает себя как шесть кластеров.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L37-L44
-- **Заменяет:** `asrp-ecosystem-map.six-clusters@2026-11-20`
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L39
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families, none granted, and 3 US copyright registrations); Media (official outlet); R&amp;D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce &amp; Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).
+The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal, research repositories, IP portfolio); Media (official outlet); R&amp;D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce &amp; Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).
 
 </details>
 
@@ -1075,20 +1071,20 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 
 ### `asrp-ecosystem-map.stated-product-revenue-38240`
 
-По словам владельца, заказы и продажи продуктов - $38 240, если считать все 10 кристаллов DAAT по прейскурантной цене $3500: кристаллы — по договорам и предоплатам, ещё не отгружены (не более $35 000, так как 3 из 10 — ниже полной цены), плюс около $3240 от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
+По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 24 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Значение:** 38240 USD
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L32
-- **Заменяет:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-24`
+- **Заменяет:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so the README puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
 
 </details>
 

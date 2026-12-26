@@ -143,9 +143,9 @@ Not for outside use (status: stated): Independent literature on the study&#x27;s
 
 ### `uap-reverse-engineering.k-ecp-matches-descriptive`
 
-Не для внешнего использования (статус: заявлено): Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку эталон оценивался после раскрытия, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
+Не для внешнего использования (статус: заявлено): Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку параметры оценивались после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 7 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 7 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
@@ -155,7 +155,7 @@ Not for outside use (status: stated): Independent literature on the study&#x27;s
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the parameters were scored after the reference was disclosed, some matches lacked a corresponding reference value and blinding was compromised.
 
 </details>
 
@@ -357,15 +357,14 @@ Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan)
 
 ### `uap-reverse-engineering.patrons-and-course-loop`
 
-Исследование UAP просит поддержки меценатов и планирует курс. На 20 ноября 2026 г. его главная страница называет цепочку от исследования и курса до дохода от меценатов и инвестиций заявленной моделью, а не результатом, и не утверждает, что курс запущен.
+Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L218
-- **Заменяет:** `uap-reverse-engineering.patrons-and-course-loop@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 20 мая 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 

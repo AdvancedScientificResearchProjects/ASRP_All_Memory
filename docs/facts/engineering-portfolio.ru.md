@@ -60,7 +60,7 @@ ASRP&#x27;s portfolio dates the AI-agent platform case from 2025 and marks it as
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a documented API.
+ASRP’s anonymised AI-agent platform case describes activity and audit logs, step-by-step execution traces and a documented API.
 
 </details>
 
@@ -210,7 +210,7 @@ The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are AS
 
 ### `engineering-portfolio.voice-agent-testing`
 
-По словам ASRP, разбор тестовых прогонов голосового агента выявил ошибки распознавания цифр и разбора дат. Описанный тестовый фреймворк сохранял расшифровки, события и инструкции при прогонах напрямую через модель и через телефонию. Для обработки относительных дат команда добавила текущую дату и разобранные примеры, такие как «в следующую пятницу». Тесты маршрутизации проверяют, что при одновременном ответе двух операторов блокировку получает один, а при сбое дозвона запускается запасной маршрут.
+По словам ASRP, разбор тестовых прогонов голосового агента выявил ошибки распознавания цифр и разбора дат. Описанный тестовый фреймворк сохранял расшифровку, события и точные инструкции, действовавшие в каждом прогоне напрямую через модель или через полный тракт телефонии. Для обработки относительных дат команда добавила текущую дату и разобранные примеры, такие как «в следующую пятницу». Тесты маршрутизации проверяют, что при одновременном ответе двух операторов блокировку получает один, а при сбое дозвона запускается запасной маршрут.
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L214-L216
@@ -218,6 +218,6 @@ The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are AS
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged transcripts, events and instructions for runs both directly against the model and through telephony. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.
+ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged the transcript, events and exact instructions in force for runs directly against the model or through the full telephony pipeline. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.
 
 </details>

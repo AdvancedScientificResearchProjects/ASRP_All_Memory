@@ -70,19 +70,18 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 
 ### `asrp.team-roles-stated`
 
-Не для внешнего использования (статус: заявлено): На 17 ноября 2026 года таблица руководства в карте экосистемы называла семь человек; с публичной страницей команды, которую она указывает как источник, её не сверяли.
+Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 17 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 17 ноября 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31
-- **Заменяет:** `asrp.team-roles-stated@2026-11-17`
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with the public team page it names as its source.
+Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 
 </details>
 
@@ -114,12 +113,11 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 
 Не для внешнего использования (статус: заявлено): У флагманского whitepaper семь указанных авторов, не только основатели.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 17 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 17 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L21
-- **Заменяет:** `asrp.whitepaper-seven-coauthors@2026-11-17`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

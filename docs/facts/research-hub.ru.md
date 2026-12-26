@@ -464,6 +464,23 @@ The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plas
 
 </details>
 
+<a id="f-research-hub.review-of-blinded-image-comparisons"></a>
+<a id="research-hub.review-of-blinded-image-comparisons"></a>
+
+### `research-hub.review-of-blinded-image-comparisons`
+
+В разделе Unreleased журнала изменений ASRP Research Hub указано, что в knowledge/claims.yaml исправили четыре отношения и удалили две связи. По внутренней оценке хаба, перечисленные слепые сравнения изображений обработанных и контрольных образцов поддерживают вывод о результате на уровне случайного выбора или близко к нему. Для результата 10 из 10 по редису в записи отдельно сказано, что прогоны использовали один кадр.
+
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/CHANGELOG.md#L18-L19
+- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+The ASRP Research Hub’s Unreleased changelog reports four corrected relationships and two removed links in knowledge/claims.yaml. The hub now describes the near-chance result as supported in its own assessment of the listed blinded comparisons of treated and control images. The claim record qualifies the radish result of 10 out of 10: the runs used one frame.
+
+</details>
+
 <a id="f-research-hub.two-large-studies-by-pointer"></a>
 <a id="research-hub.two-large-studies-by-pointer"></a>
 

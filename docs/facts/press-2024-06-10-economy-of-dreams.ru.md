@@ -95,19 +95,19 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 
 ### `press-2024-06-10-economy-of-dreams.prophetic-dreambooks`
 
-Не для внешнего использования (статус: заявлено): Прогноз из интервью 2024 года о сонниках «с очень высокой точностью» и утверждение, что методики лечения без лекарств уже появляются, не доказаны; не повторять.
+Не для внешнего использования (статус: заявлено): Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 10 июня 2024 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 10 июня 2024 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L85-L87
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-Not for outside use (status: stated): The 2024 interview&#x27;s forecast of dream books &quot;with very high accuracy&quot; and its statement that drug-free treatment methods are already appearing are unproven; do not repeat.
+Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 
 </details>
 

@@ -479,16 +479,16 @@ Preliminary photos span 2026-05-02..2026-06-10; 2026-07-07 working summary on &#
 
 ### `hyperbolic-agricultural.radish-frame-design`
 
-В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где облучённые и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); отчёт говорит, что эти прогоны не независимы.
+В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где облучённые и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); во всех десяти прогонах она отнесла более сильный на вид рост к облучённой стороне. Отчёт называет это предварительным сигналом, который предварительные пиксельные метрики не подтвердили, и говорит, что прогоны не независимы.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 16 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 16 июня 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L29-L46
 - **Заменяет:** `hyperbolic-agricultural.radish-frame-design@2026-06-16`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that harvested biomass is &#x27;tracked separately&#x27; and not used; no biomass file is in the repository.
+The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that harvested biomass is &#x27;tracked separately&#x27; and not used; no biomass file is in the repository. The report&#x27;s conclusion says that the model placed the more vigorous-looking growth on the treated side in 10 of 10 runs and that preliminary pixel metrics did not confirm this signal.
 
 </details>
 

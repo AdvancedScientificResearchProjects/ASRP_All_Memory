@@ -181,7 +181,7 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 
 Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results 'can also be considered subjective'; the hub's own claim on this point says that the study judged success by self-report. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-26 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-26 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

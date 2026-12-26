@@ -17,7 +17,7 @@ visibility: public
 
 > Нейрон `pub-grivtsova-stress` · вид `work` · публичных фактов: 8 (5 задокументировано, 2 заявлено, 0 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/pub-grivtsova-stress.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
-> См. также: [определение](../definitions.ru.md#статья-о-диагностике-стресса-метод-гривцовой--pub-grivtsova-stress) · [хронология](../chronology.ru.md) (событий с датой: 1)
+> См. также: [определение](../definitions.ru.md#статья-о-диагностике-стресса-метод-гривцовой--pub-grivtsova-stress) · [хронология](../chronology.ru.md) (событий с датой: 1) · научный контекст: [Бинауральные ритмы, ЭЭГ и стресс](../context/grivtsova-stress-method.ru.md)
 
 <!-- /build_public:nav -->
 

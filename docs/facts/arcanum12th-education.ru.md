@@ -98,7 +98,7 @@ Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draf
 
 ### `arcanum12th-education.catalogue-technical-course-details`
 
-При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком. По счётчику нельзя определить доступность уроков.
+При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком. Отдельные уроки по робототехнике в каталоге не перечислены.
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 21 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/README.md#L94-L102
@@ -106,7 +106,7 @@ Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draf
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page&#x27;s lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability.
+In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page&#x27;s lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue did not list individual lessons for Robotics.
 
 </details>
 
