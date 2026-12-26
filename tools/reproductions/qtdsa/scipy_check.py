@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Дополнительная независимая арифметическая сверка. Требует SciPy."""
 from collections import Counter
 from pathlib import Path

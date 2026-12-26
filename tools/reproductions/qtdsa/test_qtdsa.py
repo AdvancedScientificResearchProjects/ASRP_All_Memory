@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Автономные тесты QTDSA, только стандартная библиотека."""
 import csv
 import importlib.util

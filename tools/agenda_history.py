@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Index editorial records separately from evidence about a prediction."""
 import csv
 import hashlib

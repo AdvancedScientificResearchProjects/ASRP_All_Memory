@@ -1426,8 +1426,8 @@ def memory_jsonld(D: dict) -> dict:
                "temporalCoverage": f"2017/{D['as_of']}",
                "url": GH, "inLanguage": ["en", "ru"], "creator": {"@id": ROR}, "publisher": {"@id": ROR},
                "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": D["as_of"], "version": version(D),
-               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BLOB}docs/data/memory.json"},
-                                {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{BLOB}docs/data/memory.jsonld"}]}]
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{RAW}docs/data/memory.json"},
+                                {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{RAW}docs/data/memory.jsonld"}]}]
     for i in sorted(E):
         e = E[i]
         node = {"@type": "Thing", "alternateName": f"asrp:entity/{i}", "@id": nid(i), "identifier": i, "name": e["name"], "additionalType": e["kind"]}
@@ -1480,7 +1480,8 @@ def memory_jsonld(D: dict) -> dict:
                   "dateCreated": str(x.get("as_of")),
                   **({"dateModified": x["last_verified_at"]} if x["last_verified_at"] else {}),
                   "alternateName": f"asrp:fact/{x['id']}",
-                  "sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"].get(x["id"], [])],
+                  **({"sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"][x["id"]]]}
+                     if D["aliases_by_fact"].get(x["id"]) else {}),
                   "isPartOf": {"@id": f"{GH}#memory-map"},
                   "keywords": [f"status: {SW('en', x.get('status'))}", f"source support: {fact_support.words(support_of(x))}",
                                f"external use: {x.get('external')}"]})
