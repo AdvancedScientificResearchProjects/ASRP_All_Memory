@@ -55,7 +55,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 
 Not for outside use (status: documented): The paper charts EEG readings of selected participants and values by group of participants, without statistical tests or group sizes; it does not establish that the method works.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper charts EEG readings of selected participants and values by group of participants, without statistical tests or group sizes; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье на графиках приведены показатели ЭЭГ отдельных участников и значения по группам участников, без статистических проверок и без численности групп; эффективность метода она не устанавливает.

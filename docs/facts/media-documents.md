@@ -557,7 +557,7 @@ Not for outside use (status: stated): Interviewees in ASRP.media describe dreams
 The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/README.md#L36-L39
 - **Say (EN):** The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.
 - **Говорить (RU):** По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа описывают архив.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
