@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.science documents - journal articles as a knowledge corner**
 
-> Neuron `science-documents` · kind `work` · 13 public facts (2 documented, 11 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/science-documents.yaml`](../../brain/facts/science-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `science-documents` · kind `work` · 13 public facts (2 documented, 11 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/science-documents.yaml`](../../brain/facts/science-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpscience-documents--science-documents)
 
@@ -30,7 +30,7 @@ visibility: public
 - Article 001 (Inspira-X) claims a significant effect without a described comparison arm or statistical method; 5 of its 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3).
 - Article 002 (reincarnation) admits the absence of unambiguous empirical proof [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5).
 - Article 003 (hyperbolic field) calls its own result preliminary; the reported result of one blind AI-model run does not survive correction for multiple comparisons [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
-- Article 003 says in its section 10 that no ethics-committee approval and no documented donor consent are on record for the plasma line [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
+- Article 003 (June 2026) says in its section 10 that, when the report was prepared, the available project documentation contained no records of ethics-committee approval or of documented informed donor consent for the plasma line [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
 
 ## Known limits
 - Agent-written; no human review yet.

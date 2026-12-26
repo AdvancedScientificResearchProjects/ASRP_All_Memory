@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.media**
 
-> Neuron `asrp-media` · kind `project` · 47 public facts (8 documented, 38 stated, 1 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-media` · kind `project` · 47 public facts (8 documented, 38 stated, 1 open, 0 refuted), as of 2026-12-26, in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpmedia--asrp-media) · [chronology](../chronology.md) (3 dated events)
 
@@ -33,10 +33,10 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.m
   2025-12-09, and the title still promises "medical" brain research [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 ## External media activity, 2021-2026 (the whole picture)
-The review of 28 archive items found no independent reporting on ASRP research [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology).
-A separate search on 2026-11-21 found no independent coverage of ASRP for 2024–2026 [f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
+The review of the original 29 archive items (six have no saved text) found no independent reporting on ASRP research by a journalist who was not given the text [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology).
+A separate, non-exhaustive search on 2026-11-21 found no independent coverage for 2024–2026, but it was not complete: ASRP's press archive lists as third-party a June 2024 interview with Denis Banchenko in Argumenty i Fakty - Samara [f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
 
-**By year.** The table is the count of 2026-11-21: 29 archived press items plus four items found on the web. The press archive grew later. Its 61 entries (2026-12-19) date 7 items to 2021, 7 to 2022, 15 to 2023, 12 to 2024, 15 to 2025 (13 of them ASRP's own publications) and 4 to 2026, 60 of the 61 in all [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21):
+**By year.** The table is the count of 2026-11-21: 29 archived press items plus five items found on the web (two of them, the Astana Hub posts, are not in the yearly totals). The press archive grew later. Its 61 entries (2026-12-19) date 7 items to 2021, 7 to 2022, 15 to 2023, 12 to 2024, 15 to 2025 (13 of them ASRP's own publications) and 4 to 2026, 60 of the 61 in all [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21):
 
 | Year | Outside outlets | ASRP.media | What dominates |
 |---|---|---|---|
@@ -84,7 +84,7 @@ medical claims is supported. See the public claims register ([`views/claims.md`]
 
 ## Honest status
 - **Documented:** article call-to-action [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
-- **Documented:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
+- **Stated (from a reading of the texts):** in the places cited, four of the outside people interviewed answer cautiously or in the negative, and one speaks categorically about their own method; one interview prints a favourable description of practices from a study led by Denis Banchenko, but nearly the same passage is printed in another interview as someone else's words, so it should not be quoted as outside support until its origin is checked [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
 - **Stated:** what interviewees say. For example, the ASRPART interview of 18 December 2024 said that a large-scale study was being prepared
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18).
 

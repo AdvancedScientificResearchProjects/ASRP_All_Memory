@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.media documents - articles and interviews as a knowledge corner**
 
-> Neuron `media-documents` · kind `work` · 33 public facts (0 documented, 33 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `media-documents` · kind `work` · 33 public facts (0 documented, 33 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpmedia-documents--media-documents)
 
@@ -51,12 +51,12 @@ passed a second agent's check, and links. This page retells only facts that may 
 
 **How to use the texts.**
 - Read with care: in several texts health benefits are claimed with no measure. Clinical use for nightmares and PTSD is named, with one paper cited, and the EEG-matched alpha method is retold without its limits.
-- No endorsement of ASRP's methods by outside researchers was found in the 29 documents [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
-- Of the short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham, only the LaBerge and Freud pieces are safe to reuse without re-checking [f:asrp-media-2023-lucid-wave.history-explainers](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.history-explainers).
+- One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed in another interview as someone else's words, so it should not be quoted as outside support until its origin is checked [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
+- The short history piece on LaBerge says participants could "freely communicate" with researchers; the abstract of the 1981 paper by LaBerge and co-authors reports only signals agreed before sleep, from 5 selected subjects [f:asrp-media-2023-lucid-wave.history-explainers](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.history-explainers).
 - On substances and foods for lucid dreaming, Schredl said the evidence is inconclusive and gave no recommendations [f:asrp-media-interview-2023-schredl.no-food-substance-advice](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.no-food-substance-advice).
 
 ## What the corpus rests on
-ASRP.media is ASRP's own outlet: ASRP says it built it to give independent researchers a voice [f:asrp-media-banchenko-uap-interview-2025.why-own-media](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.why-own-media).
+ASRP.media is ASRP's own outlet: Denis Banchenko says ASRP created its own media system "to give a voice to everyone who has something to say" [f:asrp-media-banchenko-uap-interview-2025.why-own-media](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.why-own-media).
 What each text rests on is recorded text by text in the library's own knowledge corner; this page does not summarise it.
 
 ## Bridges to research

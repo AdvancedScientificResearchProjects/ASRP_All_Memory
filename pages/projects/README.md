@@ -20,7 +20,7 @@ generated: tools/build_public.py
 
 Under each name: the neuron's own state as recorded in the memory; "not established" means that no state is recorded.
 
-This folder also holds 8 pages of kind `work`, not counted here: [Arcanum12th school documents](arcanum12th-documents.md), [ASRP.media documents](media-documents.md), [ASRP.science documents (ASRP's own imprint)](science-documents.md), [Banchenko-Market — Funding for Fundamental Science via Blockchain](pub-banchenko-market.md), [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](pub-chrono-regulatory.md), [Grivtsova stress diagnostics & management](pub-grivtsova-stress.md), [Press corpus about ASRP](asrp-press.md), [Reincarnation as an Object of Interdisciplinary Research](pub-reincarnation.md).
+This folder also holds 8 pages of kind `work`, not counted here: [Arcanum12th school documents](arcanum12th-documents.md), [ASRP press archive](asrp-press.md), [ASRP.media documents](media-documents.md), [ASRP.science documents (ASRP's own imprint)](science-documents.md), [Banchenko-Market — Funding for Fundamental Science via Blockchain](pub-banchenko-market.md), [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](pub-chrono-regulatory.md), [Grivtsova stress diagnostics & management](pub-grivtsova-stress.md), [Reincarnation as an Object of Interdisciplinary Research](pub-reincarnation.md).
 
 ## `project` (27)
 
@@ -37,7 +37,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | ASRP.exchange / ASRP Market<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP.fashion<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [ASRP.media](asrp-media.md)<br>dormant | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
-| [ASRP.science (ASRP's own imprint)](asrp-science-journal.md)<br>active | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
+| [ASRP.science — ASRP's journal (ASRP's own imprint)](asrp-science-journal.md)<br>active | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
 | asrp.tech<br>active | 10 | ■ 6 · □ 4 · ┄ 0 · ✕ 0 |
 | ASRPshop<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md)<br>planned | 11 | ■ 8 · □ 3 · ┄ 0 · ✕ 0 |
@@ -70,7 +70,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| [Global forecasting system study](global-forecasting-system.md)<br>planned | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| [Global Forecasting System Study](global-forecasting-system.md)<br>planned | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | [Hyperbolic Field Platform Study](hyperbolic-platform.md)<br>planned | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `channel` (24)
@@ -107,6 +107,6 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-24**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-26**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

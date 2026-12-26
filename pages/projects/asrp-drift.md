@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.drift (PlayOne)**
 
-> Neuron `asrp-drift` · kind `project` · 1 public fact (1 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-drift.yaml`](../../brain/facts/asrp-drift.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-drift` · kind `project` · 1 public fact (1 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/asrp-drift.yaml`](../../brain/facts/asrp-drift.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpdrift-playone--asrp-drift)
 
@@ -50,7 +50,7 @@ ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The Rese
 ## Known problems recorded in memory
 - The neuron has one fact of its own, its current status [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status); the other statements above come from neighbouring records.
 - The ecosystem map's statement that Inspira-X is an ASRP.drift module is the map's own statement [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack).
-- The two Astana Hub blog posts, one of which points to the BCI review, are unresolved: dates, authors and text were not found [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
+- Of the two Astana Hub blog posts, an archived copy of the innovation post is dated 27 October 2025 and names Mykhailo Kapustin as author. The post that points to the BCI review is unresolved: its date, author and full text were not found by automated fetch as of 25 December 2026 [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
 
 ## What it does not show
 - Any result: the Research Hub holds no data on ASRP.drift [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status).

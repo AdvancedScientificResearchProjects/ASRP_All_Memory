@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [People](README.md) › **Mykhailo Kapustin**
 
-> Neuron `mykhailo-kapustin` · kind `person` · 3 public facts (1 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/mykhailo-kapustin.yaml`](../../brain/facts/mykhailo-kapustin.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `mykhailo-kapustin` · kind `person` · 3 public facts (1 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/mykhailo-kapustin.yaml`](../../brain/facts/mykhailo-kapustin.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

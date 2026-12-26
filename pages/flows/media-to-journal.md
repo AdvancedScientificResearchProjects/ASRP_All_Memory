@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Flows](README.md) › **Flow: media to journal**
 
-> Neuron `media-to-journal` · kind `flow` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-24, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `media-to-journal` · kind `flow` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-26, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

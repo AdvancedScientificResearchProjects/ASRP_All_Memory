@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Reincarnation as an Object of Interdisciplinary Research**
 
-> Neuron `pub-reincarnation` · kind `work` · 8 public facts (6 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/pub-reincarnation.yaml`](../../brain/facts/pub-reincarnation.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `pub-reincarnation` · kind `work` · 8 public facts (6 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/pub-reincarnation.yaml`](../../brain/facts/pub-reincarnation.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#reincarnation-article-asrpscience-002--pub-reincarnation) · [chronology](../chronology.md) (1 dated event) · research context: [Reincarnation](../context/reincarnation-cases.md)
 
@@ -21,7 +21,7 @@ visibility: public
 # Reincarnation as an Object of Interdisciplinary Research
 
 ## What it is
-A theoretical article by 7 authors, dated 2026-05-17, with the self-published DOI 10.66082/asrp-2026-002 [f:pub-reincarnation.doi](../../docs/facts/pub-reincarnation.md#pub-reincarnation.doi). The full text exists only as a 34-page Russian PDF; it is a review essay on how different disciplines discuss reincarnation and reports no experiment or data of ASRP's own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
+A theoretical article by 7 authors, dated 2026-05-17, with the self-published DOI 10.66082/asrp-2026-002 [f:pub-reincarnation.doi](../../docs/facts/pub-reincarnation.md#pub-reincarnation.doi). The full text exists only as a 34-page Russian PDF; it is a review essay on how different disciplines discuss reincarnation and presents no new experiment [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
 
 ## Study card
 | Field | Value |
@@ -33,10 +33,10 @@ A theoretical article by 7 authors, dated 2026-05-17, with the self-published DO
 | Intervention | None [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 | Outcome measures | None [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 | Pre-registration | The article cites an OSF framework preregistration (osf.io/gwa9e) among ASRP's own earlier work [f:pub-reincarnation.cites-own-papers](../../docs/facts/pub-reincarnation.md#pub-reincarnation.cites-own-papers); for the article itself: not documented in public facts |
-| Raw data public | Not applicable; no data of its own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
+| Raw data public | Not applicable; no new experiment [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 | Code public | Not applicable |
 | Independent replication | Not applicable; no experiment [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
-| Publication | DOI 10.66082/asrp-2026-002, self-published by ASRP, dated 2026-05-17, no independent peer review documented [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17). ASRP.science is ASRP's own journal; peer review is not documented: no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
+| Publication | DOI 10.66082/asrp-2026-002, self-published by ASRP, dated 2026-05-17, no independent peer review documented [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17). ASRP.science is ASRP's own journal; peer review is not documented: the journal repo holds no reviewers and no submission or acceptance dates, and Crossref recorded no ISSN when checked on 2026-12-22 [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
 | State | Published theoretical article; the journal DOI list holds three articles with ASRP DOIs [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles) |
 
 ## Reported numbers
@@ -45,7 +45,7 @@ A theoretical article by 7 authors, dated 2026-05-17, with the self-published DO
 | 34 pages, about 200,000 characters | Length of the Russian PDF | not applicable | Only a Russian text exists [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 | up to 216 | Reference numbers | not applicable | Review essay [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 | 7 | Authors | not applicable | Not documented beyond the count [f:pub-reincarnation.doi](../../docs/facts/pub-reincarnation.md#pub-reincarnation.doi) |
-| No empirical number | No ASRP result is reported | not applicable | The article reports no experiment or data [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
+| No new empirical number | No new experiment is presented | not applicable | The article refers to results of other ASRP work [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) |
 
 ## Known problems recorded in memory
 - The fifth aspect is boxed as "not an empirically confirmed scientific theory", with no direct experimental verification, treated as a philosophical-metaphysical ontology; every subsection of section 7 is headed as speculative [f:pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.md#pub-reincarnation.speculative-disclaimer).
@@ -57,7 +57,7 @@ A theoretical article by 7 authors, dated 2026-05-17, with the self-published DO
 ## What it does not show
 - Any experimental verification: the article says its metaphysical model has none [f:pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.md#pub-reincarnation.speculative-disclaimer).
 - Any predictive power of tarot: the article makes no such claim [f:pub-reincarnation.tarot-section-no-predictive-claim](../../docs/facts/pub-reincarnation.md#pub-reincarnation.tarot-section-no-predictive-claim).
-- Any experiment or data of ASRP's own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
+- Any new experiment: the article presents none and only refers to results of other ASRP work [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
 
 ## Not documented
 - An English full text.

@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Ideas
 
-26 neurons of kind `idea`, `concept`, `method`. Counts are public facts by status.
+24 neurons of kind `idea`, `concept`, `method`. Counts are public facts by status.
 
 Under each name: the neuron's own state as recorded in the memory; "not established" means that no state is recorded.
 
@@ -31,7 +31,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Blokhin's Dreaming Cell Concept<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Channel-19 / Channel-21 taxonomy<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Grivtsova stress diagnosis and correction method<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Hyperbolic field (idea)<br>not established | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| Hyperbolic field theory<br>not established | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Hypothesis "brain as an antenna of the H-field"<br>active | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Mental Object<br>not established | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
 | [Mnemonic Dream Synchronization Method](mnemonic-dream-synchronization.md)<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
@@ -39,7 +39,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Sealed Log<br>planned | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | SPR — Sensing Platform of Reactions<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Temporal-desynchronization hypothesis<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Three-Dimensional Time framework<br>not established | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
+| Three-Dimensional Time framework by Kletetschka<br>not established | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
 
 ## `concept` (8)
 
@@ -56,20 +56,18 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | study hub<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | study repo<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
-## `method` (4)
+## `method` (2)
 
 Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| DOHOO — multi-platform publisher class<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Pinterest hourly-automation<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Shared study toolchain<br>active | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | Vidrush — AI production class<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-24**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-26**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

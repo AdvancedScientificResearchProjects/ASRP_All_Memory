@@ -26,13 +26,13 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 |---|--:|---|
 | Flow: ASRP's public claims to outside audiences<br>active | 50 | ■ 2 · □ 11 · ┄ 31 · ✕ 6 |
 | [Flow: media to journal](media-to-journal.md)<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| [Flow: one account across media, school and journal](media-to-school-to-journal.md)<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| [Flow: media, school and journal](media-to-school-to-journal.md)<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Flow: school to research participants and data<br>not established | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
 | [Flow: studies to journal articles](research-to-journal.md)<br>active | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | [Flow: UAP interviews to the UAP study](uap-media-to-study.md)<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-24**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-26**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

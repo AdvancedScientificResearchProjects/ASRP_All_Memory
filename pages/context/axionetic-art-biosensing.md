@@ -16,7 +16,7 @@ visibility: public
 # Biosignals and reactions to art: published research context
 
 ## What ASRP states
-- ASRP states that "SPR" (Sensing Platform of Reactions) is the website's name for the ASRP.art method; the application title is expanded as "Axionetic Sensing Reactions Platform in Art". [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
+- ASRP states that "SPR" (Sensing Platform of Reactions) is the ecosystem map's name for the measurable layer of ASRP.art; the application title is expanded as "Axionetic Sensing Reactions Platform in Art". [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
 - An article on art and lucid dreams, whose annotation names ASRP, was printed in "Russkaya Galereya XXI" no. 6, 2024 (pp. 66-69). [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
 - ASRP has published no measurement on what is sensed or measured in reactions to art, in the sources opened.
 

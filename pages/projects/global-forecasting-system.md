@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Global Forecasting System study**
 
-> Neuron `global-forecasting-system` · kind `study` · 2 public facts (1 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/global-forecasting-system.yaml`](../../brain/facts/global-forecasting-system.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `global-forecasting-system` · kind `study` · 2 public facts (1 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/global-forecasting-system.yaml`](../../brain/facts/global-forecasting-system.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#gfs-study--global-forecasting-system)
 
@@ -44,7 +44,7 @@ GFS is ASRP's system concept for forecasting from dream and biosensor data; the 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
 |---|---|---|---|
-| R2 = 0.111 | Regression of price change on dream indicators | 10 rows | No coefficient significant at 0.05; every 95 % interval includes zero [f:pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values) |
+| R2 = 0.111 | Regression of price change on dream indicators | 10 rows | No coefficient with a printed p-value is significant at 0.05; every printed 95 % interval includes zero [f:pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values) |
 | p = 0.788 / 0.230 / 0.339 / 0.906 / 0.928 | Table 3: stock index, inflation rate, key rate, political events, "Black Swans" | 10 rows | None significant [f:pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values) |
 | 158 (86 + 34 + 16) | Dreams analysed by time reference | 158 | The groups sum to 136; 22 are not classified [f:gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) |
 | g = 0.09 (90 experiments, z = 6.40) | Outside meta-analysis the paper paraphrases (not ASRP data) | 90 experiments | In-text citation numbers match the reference list [f:pub-forecasting-banchenko-technology.psi-meta-analyses-cited](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited) |
@@ -53,12 +53,12 @@ GFS is ASRP's system concept for forecasting from dream and biosensor data; the 
 - The paper's Discussion says correlations "have been demonstrated" while its regression has no significant coefficient [f:gfs.paper-2024-self-critique](../../docs/facts/gfs.md#gfs.paper-2024-self-critique).
 - The paper itself says coincidences "are most likely the result of extremely unlikely coincidences" noticed because failed predictions are forgotten [f:gfs.paper-2024-self-critique](../../docs/facts/gfs.md#gfs.paper-2024-self-critique).
 - The dream counts do not add up (136 of 158 classified) [f:gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown).
-- Two names are in use; the one-line description on asrp.tech differs from what the repositories document [f:portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows).
+- Two names are in use; the asrp.tech project list describes energy flows, while the site's GFS page describes forecasting from inputs including dream narratives [f:portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows).
 - The earliest ASRP.media text that voices the idea is an interview of October 2024, later than the forecasting paper of July 2024: a statement of the idea, not a validated result [f:gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06).
 - The ecosystem map marks the Kapusta mechanism and the student raw-data claim NOT VERIFIED [f:asrp-ecosystem-map.designed-data-flow](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.designed-data-flow).
 
 ## What it does not show
-- A significant link between dreams and share prices: no coefficient in the paper's regression tables is significant at 0.05 [f:pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values).
+- A significant link between dreams and share prices: no coefficient with a printed p-value in the paper's regression tables is significant at 0.05 [f:pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values).
 - The 2024 paper describes the design of a system; it reports no results from that system [f:pub-forecasting-banchenko-technology.data-pipeline-as-stated](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.data-pipeline-as-stated).
 - The forecasting routes are not available in the product [f:gfs.definition](../../docs/facts/gfs.md#gfs.definition).
 
