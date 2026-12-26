@@ -59,7 +59,7 @@ visibility: public
 - В разделе о Таро сказано, что авторы не заявляют ни самостоятельной предсказательной силы, ни эмпирической проверяемости [f:pub-reincarnation.tarot-section-no-predictive-claim](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.tarot-section-no-predictive-claim).
 - В основу гипотез легли три более ранние статьи ASRP о сновидениях [f:pub-reincarnation.cites-own-papers](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.cites-own-papers).
 - Статья издана самой ASRP. Независимое рецензирование не задокументировано [f:pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.published-2026-05-17).
-- ASRP.science издаётся самой ASRP. В прежней версии README репозитория журнал называли рецензируемым. Рецензирование не задокументировано [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.ru.md#asrp-science.self-published-journal).
+- ASRP.science издаётся самой ASRP. В прежней версии README репозитория журнал называли рецензируемым, но рецензирование не задокументировано [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.ru.md#asrp-science.self-published-journal).
 
 ## Чего работа не показывает
 
