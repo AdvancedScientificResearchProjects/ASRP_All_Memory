@@ -654,6 +654,13 @@ NULL_REPORT_TEXT = {
 }
 
 
+NULL_REPORT_SOURCES = {
+    "hyperbolic-saccharomyces.s-sac-4": (
+        "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201"
+    ),
+}
+
+
 def null_results(facts, ents, ru, out):
     """The short list of null results in the evidence brief; a fact that is no longer cleared drops out."""
     by_id = {x["id"]: x for _, x in _cleared(facts, ents, ("proven", "stated"))}
@@ -666,7 +673,10 @@ def null_results(facts, ents, ru, out):
         fid = fact["id"]
         if fid in NULL_REPORT_TEXT:
             say = NULL_REPORT_TEXT[fid][ru]
-            url = links.url(fact["source"])
+            source = NULL_REPORT_SOURCES.get(fid, fact["source"])
+            if source != fact["source"] and source not in fact.get("also", ()):
+                raise ValueError(f"{fid}: the evidence brief report must be cited by the fact")
+            url = links.url(source)
             if not url:
                 raise ValueError(f"{fid}: the evidence brief requires a verified public report link")
             reference = f"[{'Отчёт' if ru else 'Report'}]({url})"
