@@ -57,7 +57,7 @@ visibility: public
 ### ASRP.drift (PlayOne) — [[asrp-drift]]
 Тип: проект · Состояние: в Research Hub проект числится запланированным, данных о нём там нет (проверка 2026-12-24); на сайте у него метка «Development» [f:asrp-drift.current-status](../docs/facts/asrp-drift.ru.md#asrp-drift.current-status)
 
-Сайт ASRP помечает ASRP.drift (PlayOne) как «Development» — одну из двух программ с такой меткой. [f:portfolio.site-status-labels-nine](../docs/facts/portfolio.ru.md#portfolio.site-status-labels-nine) В [карточке проекта](projects/asrp-drift.md) нет экспериментальных данных по самой ASRP.drift. Карта экосистемы называет Inspira-X модулем ASRP.drift. [f:asrp-ecosystem-map.inspira-in-daat-stack](../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.inspira-in-daat-stack)
+Сайт ASRP помечает ASRP.drift (PlayOne) как «Development» — одну из двух программ с такой меткой. [f:portfolio.site-status-labels-nine](../docs/facts/portfolio.ru.md#portfolio.site-status-labels-nine) В [карточке проекта](projects/asrp-drift.ru.md) нет экспериментальных данных по самой ASRP.drift. Карта экосистемы называет Inspira-X модулем ASRP.drift. [f:asrp-ecosystem-map.inspira-in-daat-stack](../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.inspira-in-daat-stack)
 
 ### Сельскохозяйственное исследование — [[hyperbolic-agricultural]]
 Тип: проект · Состояние: рандомизированное испытание запланировано, результатов нет; пилотные фотографии и анализ снимков есть, они предварительные; у одного опыта по всхожести результата пока нет (проверка 2026-12-24) [f:hyperbolic-agricultural.current-status](../docs/facts/hyperbolic-agricultural.ru.md#hyperbolic-agricultural.current-status)
@@ -207,7 +207,7 @@ ASRP заявляет, что гиперболическое поле — неи
 ### Документы ASRP.media — [[media-documents]]
 Тип: работа · [Карточки фактов и ограничения на цитирование](../docs/facts/media-documents.ru.md)
 
-В коллекции — статьи и интервью ASRP.media. Из 29 датированных папок со статьями 20 датированы 2023 годом и посвящены в основном сну и осознанным снам. [f:asrp-media.articles-2023-cluster](../docs/facts/asrp-media.ru.md#asrp-media.articles-2023-cluster) [Открыть описание коллекции](projects/media-documents.md)
+В коллекции — статьи и интервью ASRP.media. Из 29 датированных папок со статьями 20 датированы 2023 годом и посвящены в основном сну и осознанным снам. [f:asrp-media.articles-2023-cluster](../docs/facts/asrp-media.ru.md#asrp-media.articles-2023-cluster) [Открыть описание коллекции](projects/media-documents.ru.md)
 
 ### Статья о реинкарнации (ASRP.science 002) — [[pub-reincarnation]]
 Тип: работа · Состояние: самоиздана, датирована 2026-05-17 [f:pub-reincarnation.published-2026-05-17](../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.published-2026-05-17)
