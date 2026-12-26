@@ -18,6 +18,7 @@ class External(unittest.TestCase):
         waits = {"p.md": ("a.closed",)}
         self.assertEqual(check.page_external("p.md", "[f:a.closed](x)", FEXT, waits), [])
         self.assertEqual(len(check.page_external("other.md", "[f:a.closed](x)", FEXT, waits)), 1)
+        self.assertEqual(len(check.page_external("p.ru.md", "[f:a.closed](x)", FEXT, waits)), 1)
         self.assertIn("remove it", check.page_external("p.md", "[f:a.open](x)", FEXT, waits)[0])
 
 

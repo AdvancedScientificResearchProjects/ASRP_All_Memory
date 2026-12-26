@@ -7,9 +7,16 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import source_links
+import build_public
 
 
 class SourceExports(unittest.TestCase):
+    def test_public_citation_matches_github_repository_case_insensitively(self):
+        url = ("https://github.com/AdvancedScientificResearchProjects/"
+               "ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23")
+        self.assertEqual(build_public.public_cite(url), url.replace("ASRP_ecosystem_marketing", "ASRP_Ecosystem_Marketing"))
+        self.assertEqual(build_public.public_cite(url.replace("ASRP_ecosystem_marketing", "closed-demo")), build_public.CLOSED)
+
     def test_pinned_source_in_three_exports(self):
         link = "https://example.org/blob/committed/source.md#L2"
         with TemporaryDirectory() as temp, patch.object(source_links, "Links") as resolver:

@@ -584,23 +584,35 @@ def record_errors(r, mode):
 CAPTURE = "https://web.archive.org/web/"
 
 
-def reader_note(r):
+def reader_note(r, ru=False):
     """What a reader sees next to a source (ADR-0020 D3), or None when there is nothing to say."""
     day, state, caps = r.get("checked"), r["state"], r.get("wayback") or []
     if state == "changed":
-        return f"the page changed after our check (last visit {day})"
+        return f"Страница изменилась после проверки (последняя проверка {day})" if ru else f"the page changed after our check (last visit {day})"
     if state == "moved":
-        return f"moved to {r['checks'][-1]['final_url']} (checked {day})"
+        destination = r["checks"][-1]["final_url"]
+        return f"Материал перенесён на {destination} (проверено {day})" if ru else f"moved to {destination} (checked {day})"
     if state == "not_checked" and r.get("pending"):  # the first request failed; that says nothing yet
-        return "not yet checked"
+        return "Пока не проверено" if ru else "not yet checked"
     if state in ("not_checked", "refused"):
-        return "not checked automatically" + (f" (last visit {day})" if day else "")
-    if state == "gone_with_capture":
-        t = str(max(caps))
-        return f"source no longer opens (checked {day}); archived capture of {t[:4]}-{t[4:6]}-{t[6:8]}: {CAPTURE}{t}/{r['url']}"
-    if state == "gone":
+        label = "Автоматическая проверка не выполнена" if ru else "not checked automatically"
+        visit = "последняя проверка" if ru else "last visit"
+        return label + (f" ({visit} {day})" if day else "")
+    if state in ("gone_with_capture", "gone"):
+        note = f"Источник больше не открывается (проверено {day})" if ru else f"source no longer opens (checked {day})"
+        if state == "gone_with_capture":
+            t = str(max(caps))
+            date = f"{t[:4]}-{t[4:6]}-{t[6:8]}"
+            capture = "архивная копия от" if ru else "archived capture of"
+            return f"{note}; {capture} {date}: {CAPTURE}{t}/{r['url']}"
         known = next((c["text_sha256"] for c in reversed(r["checks"]) if c["text_sha256"]), None)
-        return f"source no longer opens (checked {day})" + (f"; SHA-256 of the {'text' if r['class'] == 'page' else 'record'} we saw: {known}" if known else "")
+        if known:
+            if ru:
+                kind = "текста" if r["class"] == "page" else "записи"
+                return f"{note}; SHA-256 {kind} на момент проверки: {known}"
+            kind = "text" if r["class"] == "page" else "record"
+            return f"{note}; SHA-256 of the {kind} we saw: {known}"
+        return note
     return None
 
 

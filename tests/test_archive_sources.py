@@ -266,6 +266,17 @@ class Reader(Base):
         self.assertEqual(A.reader_note(self.go(PAGE, None, {})), "not yet checked")
         self.assertIn("of the record we saw", A.reader_note({"class": "doi", "state": "gone", "checked": "2026-12-24", "checks": r["checks"]}))
 
+    def test_russian_notes_keep_the_source_evidence(self):
+        relocated = "https://example.org/new"
+        digest = "f" * 64
+        record = {"class": "page", "url": PAGE, "checked": "2026-12-24",
+                  "checks": [{"final_url": relocated, "text_sha256": digest}]}
+        self.assertIn(relocated, A.reader_note(dict(record, state="moved"), ru=True))
+        self.assertIn(record["checked"], A.reader_note(dict(record, state="changed"), ru=True))
+        self.assertIn(digest, A.reader_note(dict(record, state="gone"), ru=True))
+        gone = dict(record, state="gone_with_capture", wayback=[20240101000000, 20250921015906])
+        self.assertIn(f"https://web.archive.org/web/20250921015906/{PAGE}", A.reader_note(gone, ru=True))
+
     def test_of_fact(self):
         recs = {PAGE: {"url": PAGE}, DOI: {"url": DOI}}
         self.assertEqual(A.of_fact({"source": PAGE + "#p2", "also": [DOI, "sources/x.md:1", PAGE]}, recs), [recs[PAGE], recs[DOI]])

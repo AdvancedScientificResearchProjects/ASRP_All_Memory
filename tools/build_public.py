@@ -1215,9 +1215,13 @@ def also_line(path: str, i: str, lang="en") -> str:
         out.append(("научный контекст: " if ru else "research context: ") +
                    ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
     else:
-        heading = "Научный контекст" if ru else "Research context"
-        if (ROOT / path).exists() and re.search(rf"^## {heading}$", (ROOT / path).read_text(encoding="utf-8"), re.M):
-            out.append(f"[{heading.lower()}](#{gh_slug(heading)})")
+        headings = ("Научный контекст", "Контекст исследований") if ru else ("Research context",)
+        if (ROOT / path).exists():
+            text = (ROOT / path).read_text(encoding="utf-8")
+            for heading in headings:
+                if re.search(rf"^## {heading}$", text, re.M):
+                    out.append(f"[{heading.lower()}](#{gh_slug(heading)})")
+                    break
     return ("> См. также: " if ru else "> Also: ") + " · ".join(out) if out else ""
 
 
@@ -1238,9 +1242,10 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
     if e:
         c = D["cnt"][i]
         if ru:
-            where = f" · [карточка фактов]({rel(path, f'docs/facts/{i}.ru.md')})" if e["nf"] else ""
+            where = (f"[карточка фактов]({rel(path, f'docs/facts/{i}.ru.md')})" if e["nf"]
+                     else "файла публичных фактов пока нет")
             lines.append(f"> Нейрон `{i}` · вид `{e['kind']}` · публичных фактов: {e['nf']} ({counts(c, 'ru')}) "
-                         f"· данные на {D['as_of']}{where}")
+                         f"· данные на {D['as_of']} · {where} · [Справки на русском]({rel(path, 'views/ru/catalog.md')})")
         else:
             where = (f"in [`brain/facts/{i}.yaml`]({rel(path, f'brain/facts/{i}.yaml')})" if (ROOT / f"brain/facts/{i}.yaml").exists()
                      else "(no public fact file yet)")
@@ -1262,6 +1267,15 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         lines.extend([dates, ""])
     lines.append(NAV_B)
     return "\n".join(lines) + "\n"
+
+
+def update_chronology_count(text, ru=False):
+    """Count the dated rows in the event table above the date-conflict section."""
+    events = text.split("\n## ", 1)[0]
+    count = len(re.findall(r"^\| \d{4}(?!\d)[^|]*\|", events, re.M))
+    pattern = r"^Всего событий в таблице: \d+\.$" if ru else r"^Counts: \d+ events$"
+    summary = f"Всего событий в таблице: {count}." if ru else f"Counts: {count} events"
+    return re.sub(pattern, summary, text, count=1, flags=re.M)
 
 
 def with_region(text: str, region: str) -> str:
@@ -1403,13 +1417,10 @@ RU_MONTHS = ("января", "февраля", "марта", "апреля", "м
              "июля", "августа", "сентября", "октября", "ноября", "декабря")
 RU_MONTH_NAMES = ("январь", "февраль", "март", "апрель", "май", "июнь",
                   "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь")
-RU_CLOSED = "источник хранится в закрытом репозитории ASRP"
+RU_CLOSED = quotations.RU_CLOSED_SOURCE
 RU_EXTERNAL = {"ok": "разрешено", "caveat": "с оговоркой", "no": "не разрешено"}
 RU_REVIEW = {"current": "срок не истёк", "due": "срок наступил", "overdue": "срок истёк",
              "unverifiable": "срок не определён"}
-RU_SOURCE = {"changed": "страница изменилась после проверки", "moved": "страница перемещена",
-             "not_checked": "автоматическая проверка не выполнена", "refused": "источник отклонил запрос",
-             "gone_with_capture": "доступна архивная копия", "gone": "источник не открывается"}
 
 
 def date_ru(value):
@@ -1450,14 +1461,11 @@ def fact_page_ru(D, e, facts):
              f"# {name} — факты", "",
              "Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение "
              "есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы "
-             "подтверждают формулировку. При цитировании указывайте дату факта. Дата проверки и срок следующей проверки указаны отдельно.", ""]
+             "подтверждают формулировку. Для цитирования выбирайте записи, разрешённые для внешнего использования. "
+             "Сохраняйте указанные оговорки и приводите дату факта. Дата проверки и срок следующей проверки указаны отдельно.", ""]
     for x in facts:
         lines += fact_heading(x["id"], D["aliases_by_fact"])
-        say = export_say(x, True)
-        if say:
-            lines += [say.replace(CLOSED, RU_CLOSED), ""]
-        else:
-            lines += [quotations.verdict(x, True) + "Русская формулировка отсутствует.", ""]
+        lines += [quotations.ru_card_text(x, export_say(x, True)), ""]
         lines.append(f"- **Статус:** {SW('ru', x['status'])} · **поддержка источников:** {fact_support.words(support_of(x), 'ru')} "
                      f"· **дата факта:** {date_ru(x.get('as_of'))} · **проверено:** {date_ru(x['last_verified_at'])} "
                      f"· **внешнее использование:** {RU_EXTERNAL[x['external']]}")
@@ -1477,11 +1485,15 @@ def fact_page_ru(D, e, facts):
         elif source == CLOSED:
             source = RU_CLOSED
         lines.append(f"- **Источник:** {source}")
+        if x["id"] == "asrp-uk-entity.mf15-uk":
+            for related in x.get("also") or []:
+                if related.startswith("https://find-and-update.company-information.service.gov.uk/company/"):
+                    lines.append(f"- **Подтверждение поправки:** {public_cite(related)}")
         records = archive_sources.of_fact(x, source_records())
         for record in records:
-            state = RU_SOURCE.get(record["state"])
-            if state:
-                lines.append(f"- **Состояние источника** {record['url']}: {state} · проверено {date_ru(record.get('checked'))}")
+            note = archive_sources.reader_note(record, ru=True)
+            if note:
+                lines.append(f"- **Состояние источника** {record['url']}: {note}")
         if x.get("supersedes"):
             lines.append(f"- **Заменяет:** `{x['supersedes']}`")
         lines.append(f"- **График проверки** (на {date_ru(D['review_as_of'])}): {RU_REVIEW[x['review_status']]} "
@@ -1647,7 +1659,9 @@ def export_say(x, ru=False):
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
-CLOSED = "source held in a closed ASRP repository"
+PUBLIC_REPO_NAMES = {name.casefold(): name for name in PUBLIC_REPOS}
+ORG_REPO_URL = re.compile(r"(https?://github\.com/AdvancedScientificResearchProjects/)([A-Za-z0-9._-]+)", re.I)
+CLOSED = quotations.CLOSED_SOURCE
 LINKS = source_links.Links(ROOT)   # public sources/ext paths -> link at a pinned commit (tools/source_links.py)
 
 
@@ -1657,8 +1671,8 @@ def open_text(s):
     if s is None:
         return None
     s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
-    return re.sub(r"https?://github\.com/AdvancedScientificResearchProjects/([A-Za-z0-9._-]+)\S*",
-                  lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
+    return re.sub(ORG_REPO_URL.pattern + r"\S*",
+                  lambda m: m.group(0) if m[2].casefold() in PUBLIC_REPO_NAMES else f"[{CLOSED}]", s, flags=re.I)
 
 
 def public_cite(src) -> str:
@@ -1666,7 +1680,9 @@ def public_cite(src) -> str:
     closed module is named as such, never as a path."""
     s = str(src or "")
     if re.match(r"https?://", s):
-        return s if open_text(s) == s else CLOSED
+        if open_text(s) != s:
+            return CLOSED
+        return ORG_REPO_URL.sub(lambda m: m[1] + PUBLIC_REPO_NAMES[m[2].casefold()], s, count=1)
     if s.startswith(("sources/", "ext/")):
         return LINKS.url(s) or CLOSED
     path = s.split(":")[0]
@@ -1921,7 +1937,10 @@ def render(review_as_of=None) -> dict[Path, str]:
     out[ROOT / ".asrp/project.yaml"] = project_yaml(D)
     for path, fm in list(D["pages"].items()) + list(D["refpages"].items()):
         p = ROOT / path
-        out[p] = with_region(p.read_text(encoding="utf-8"), nav_region(D, path, fm))
+        body = p.read_text(encoding="utf-8")
+        if path in ("pages/chronology.md", "pages/chronology.ru.md"):
+            body = update_chronology_count(body, ru=path.endswith(".ru.md"))
+        out[p] = with_region(body, nav_region(D, path, fm))
     gen_views.HEADER = view_head
     for p, t in gen_views.render().items():
         out[p] = t

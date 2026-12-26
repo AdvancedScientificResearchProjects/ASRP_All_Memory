@@ -232,10 +232,19 @@ class IsolatedQuotes(unittest.TestCase):
                     "docs/data/memory.jsonld": json.dumps({"@graph": [
                         {"@type": "Claim", "identifier": fact["id"], "text": fact["claim"]}]}),
                     "docs/facts/demo.md": "### `demo.bad`\n\nOriginal claim refuted. Correction — wrong body\n\n- **Status:** refuted",
+                    "docs/facts/demo.ru.md": "### `demo.bad`\n\n"
+                    "Исходное утверждение опровергнуто. Поправка — Русская формулировка отсутствует.\n\n"
+                    "- **Статус:** опровергнуто",
                     "llms.txt": "", "views/claims.md": "", "views/ru/claims.md": ""}.items():
                 (root / path).parent.mkdir(parents=True, exist_ok=True)
                 (root / path).write_text(value)
             self.assertEqual(q.check(root), ["demo.bad: missing verdict in fact card"])
+            ru_card = root / "docs/facts/demo.ru.md"
+            ru_card.write_text(ru_card.read_text().replace("Исходное утверждение опровергнуто. Поправка — ", ""))
+            self.assertEqual(q.check(root), [
+                "demo.bad: missing verdict in fact card",
+                "demo.bad: missing verdict or wording in Russian fact card",
+            ])
 
     def test_qualified_cell(self):
         self.assertTrue(q.unsafe("JGT3H prereg"))

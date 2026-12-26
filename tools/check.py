@@ -199,10 +199,7 @@ EXTERNAL_NO_WAITS_FOR_OWNER = {
 def page_external(rel, text, fext, waits=None):
     """A page cites only facts that may be said outside (external ok | caveat)."""
     waits = EXTERNAL_NO_WAITS_FOR_OWNER if waits is None else waits
-    page = str(rel)
-    if page.endswith(".ru.md"):
-        page = page.removesuffix(".ru.md") + ".md"
-    waiting = waits.get(page, ())
+    waiting = waits.get(str(rel), ())
     cited = {r for r in re.findall(r"\[f:([^\]\s]+)\]", text) if fext.get(r, "ok") not in ("ok", "caveat")}
     return [f"{rel}: page cites [f:{r}] with external: {fext[r]}; use a fact marked ok | caveat" for r in sorted(cited - set(waiting))] + [
         f"tools/check.py: EXTERNAL_NO_WAITS_FOR_OWNER lists [f:{r}] for {rel}, which no longer cites it: remove it" for r in sorted(set(waiting) - cited)]
