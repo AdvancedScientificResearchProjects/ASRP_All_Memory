@@ -24,6 +24,8 @@ WORDS |= {"одна": "1", "одно": "1", "одну": "1", "одной": "1", 
 WORDS |= {word: str(n) for names in ("thirty forty fifty sixty seventy eighty ninety hundred", "тридцать сорок пятьдесят шестьдесят семьдесят восемьдесят девяносто сто",
                                      "тридцати сорока пятидесяти шестидесяти семидесяти восьмидесяти девяноста ста")
           for n, word in zip(range(30, 101, 10), names.split())}
+# A clause that names one of these takes its numbers from the facts of that neuron, not from any fact of the row.
+TOPICS = {r"patent|патент": "kazpatent", r"arcanum12th": "arcanum12th-education", r"asrp\.media": "asrp-media", r"asrp\.science": "asrp-science"}
 
 
 def numbers(text):
@@ -62,6 +64,13 @@ class Intro(unittest.TestCase):
                 known |= {day[:4] for day in known if re.fullmatch(r"\d{4}-\d\d-\d\d", day)}
                 with self.subTest(row=key, lang=lang):
                     self.assertLessEqual(numbers(row[lang][1]), known)
+                for clause in re.split(r"[.;:!?](?:\s|$)", row[lang][1]):
+                    own = [f for f in cited if any(re.search(t, clause, re.I) and f["id"].startswith(n + ".") for t, n in TOPICS.items())]
+                    if own:
+                        known = numbers(" ".join(f"{f[say]} {f['claim']} {f['as_of']}" for f in own))
+                        known |= {day[:4] for day in known if re.fullmatch(r"\d{4}-\d\d-\d\d", day)}
+                        with self.subTest(row=key, lang=lang, clause=clause):
+                            self.assertLessEqual(numbers(clause), known)
 
     def test_both_languages_print_the_same_facts_first_on_the_page(self):
         self.assertEqual(set(DOC["rows"]), {k for keys in DOC["briefs"].values() for k in keys})
