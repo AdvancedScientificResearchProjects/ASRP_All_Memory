@@ -82,9 +82,6 @@ facts:
   status: proven
   source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
   also:
-  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:364-384
-  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:528-540
-  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:565-568
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p9
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
