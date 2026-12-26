@@ -2625,7 +2625,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.public-reading-notices
-  revision: a4da4d0cfc67b864c59411be0081f08f9628147957b77ce23c40be2a921da38b
+  revision: 1112e541224bb9d33112ce0ddcecced77c8a332fadee1acb24da770740aafd99
   order:
   - id
   - claim
@@ -2641,15 +2641,15 @@ statements:
   - origin
   assertion:
     claim: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian,
-      preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the
-      label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty
+      preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four cards with
+      the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty
       about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism
       remains unestablished.
     status: proven
     external: caveat
     say_en: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian,
-      preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the
-      label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty
+      preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four cards with
+      the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty
       about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism
       remains unestablished.
     say_ru: В архиве указан жанр каждого из 68 текстов. На карточках 32 из них в обеих языковых версиях есть отдельное предупреждение
@@ -2733,4 +2733,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 4e5b197dfbb604a050f077a373c96a657036eff476c80ab7624109f30c763389
+checksum: e91434b79bd890c56a4cff7cf5786363136160c7773f2adf62557cba6350832c

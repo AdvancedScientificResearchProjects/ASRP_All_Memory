@@ -10783,6 +10783,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.review-of-blinded-image-comparisons"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.two-large-studies-by-pointer"
      },
      "value": "unverifiable"
@@ -16241,7 +16249,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices"
    },
    "identifier": "arcanum12th-documents.public-reading-notices",
-   "text": "The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished.",
+   "text": "The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four cards with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
    },
@@ -16475,7 +16483,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-technical-course-details"
    },
    "identifier": "arcanum12th-education.catalogue-technical-course-details",
-   "text": "In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability.",
+   "text": "In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue did not list individual lessons for Robotics.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
    },
@@ -23183,7 +23191,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.archive-copies-and-labels"
    },
    "identifier": "asrp-press.archive-copies-and-labels",
-   "text": "On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalog has one undated CAMERTON Wikipedia entry with metadata and a link only.",
+   "text": "On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalogue lists 60 dated entries and one undated CAMERTON Wikipedia entry with metadata and a link only.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
    },
@@ -27187,7 +27195,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-observability"
    },
    "identifier": "engineering-portfolio.ai-agent-platform-observability",
-   "text": "ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a documented API.",
+   "text": "ASRP’s anonymised AI-agent platform case describes activity and audit logs, step-by-step execution traces and a documented API.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
@@ -27395,7 +27403,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.voice-agent-testing"
    },
    "identifier": "engineering-portfolio.voice-agent-testing",
-   "text": "ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged transcripts, events and instructions for runs both directly against the model and through telephony. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.",
+   "text": "ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged the transcript, events and exact instructions in force for runs directly against the model or through the full telephony pipeline. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
    },
@@ -43841,6 +43849,32 @@
    "keywords": [
     "status: documented",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.review-of-blinded-image-comparisons",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/research-hub.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.review-of-blinded-image-comparisons"
+   },
+   "identifier": "research-hub.review-of-blinded-image-comparisons",
+   "text": "The ASRP Research Hub’s Unreleased changelog reports four corrected relationships and two removed links in knowledge/claims.yaml. The hub now describes the near-chance result as supported in its own assessment of the listed blinded comparisons of treated and control images. The claim record qualifies the radish result of 10 out of 10: the runs used one frame.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/CHANGELOG.md#L18-L19",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/research-hub.review-of-blinded-image-comparisons",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
     "external use: caveat"
    ]
   },

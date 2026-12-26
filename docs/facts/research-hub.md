@@ -370,6 +370,19 @@ The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plas
 - **Replaces:** `research-hub.registry-status-split-2026-12-19@2026-12-19`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
+<a id="f-research-hub.review-of-blinded-image-comparisons"></a>
+<a id="research-hub.review-of-blinded-image-comparisons"></a>
+
+### `research-hub.review-of-blinded-image-comparisons`
+
+The ASRP Research Hub’s Unreleased changelog reports four corrected relationships and two removed links in knowledge/claims.yaml. The hub now describes the near-chance result as supported in its own assessment of the listed blinded comparisons of treated and control images. The claim record qualifies the radish result of 10 out of 10: the runs used one frame.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-26 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/CHANGELOG.md#L18-L19
+- **Say (EN):** The ASRP Research Hub’s Unreleased changelog reports four corrected relationships and two removed links in knowledge/claims.yaml. The hub now describes the near-chance result as supported in its own assessment of the listed blinded comparisons of treated and control images. The claim record qualifies the radish result of 10 out of 10: the runs used one frame.
+- **Говорить (RU):** В разделе Unreleased журнала изменений ASRP Research Hub указано, что в knowledge/claims.yaml исправили четыре отношения и удалили две связи. По внутренней оценке хаба, перечисленные слепые сравнения изображений обработанных и контрольных образцов поддерживают вывод о результате на уровне случайного выбора или близко к нему. Для результата 10 из 10 по редису в записи отдельно сказано, что прогоны использовали один кадр.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
 <a id="f-research-hub.two-large-studies-by-pointer"></a>
 <a id="research-hub.two-large-studies-by-pointer"></a>
 

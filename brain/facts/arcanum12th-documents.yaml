@@ -913,7 +913,7 @@ facts:
 - id: arcanum12th-documents.public-reading-notices
   claim: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and
     Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and
-    four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges
+    four cards with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges
     the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that
     Earth is a superorganism remains unestablished.
   status: proven
@@ -926,7 +926,7 @@ facts:
   external: caveat
   say_en: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and
     Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and
-    four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges
+    four cards with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges
     the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that
     Earth is a superorganism remains unestablished.
   say_ru: В архиве указан жанр каждого из 68 текстов. На карточках 32 из них в обеих языковых версиях есть отдельное

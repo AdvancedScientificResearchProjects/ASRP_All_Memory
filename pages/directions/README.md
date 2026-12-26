@@ -27,11 +27,11 @@ generated: tools/build_public.py
 
 ## Facts by direction tag
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1273 facts by direction: 461 documented, 698 stated, 88 open, 26 refuted; 2026-12-26"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1274 facts by direction: 462 documented, 698 stated, 88 open, 26 refuted; 2026-12-26"></picture>
 
 <details><summary>Figure description</summary>
 
-1273 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 461 documented · 698 stated · 88 open · 26 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 71 stated · 0 open · 0 refuted; Hyperbolic field: 11 documented · 8 stated · 1 open · 2 refuted; School, media and journal direction: 21 documented · 147 stated · 36 open · 6 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 2 documented · 53 stated · 1 open · 1 refuted; tag: commerce: 4 documented · 11 stated · 0 open · 0 refuted; tag: consciousness: 5 documented · 11 stated · 1 open · 0 refuted; tag: education: 97 documented · 37 stated · 2 open · 1 refuted; tag: media: 15 documented · 63 stated · 6 open · 0 refuted; tag: rnd: 114 documented · 128 stated · 26 open · 8 refuted; tag: science: 27 documented · 30 stated · 4 open · 1 refuted; no direction tag: 142 documented · 139 stated · 9 open · 4 refuted.
+1274 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 462 documented · 698 stated · 88 open · 26 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 71 stated · 0 open · 0 refuted; Hyperbolic field: 11 documented · 8 stated · 1 open · 2 refuted; School, media and journal direction: 21 documented · 147 stated · 36 open · 6 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 2 documented · 53 stated · 1 open · 1 refuted; tag: commerce: 4 documented · 11 stated · 0 open · 0 refuted; tag: consciousness: 5 documented · 11 stated · 1 open · 0 refuted; tag: education: 97 documented · 37 stated · 2 open · 1 refuted; tag: media: 15 documented · 63 stated · 6 open · 0 refuted; tag: rnd: 114 documented · 128 stated · 26 open · 8 refuted; tag: science: 27 documented · 30 stated · 4 open · 1 refuted; no direction tag: 143 documented · 139 stated · 9 open · 4 refuted.
 
 </details>
 
@@ -50,7 +50,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | tag: media | 21 | ■ 15 · □ 63 · ┄ 6 · ✕ 0 |
 | tag: rnd | 33 | ■ 114 · □ 128 · ┄ 26 · ✕ 8 |
 | tag: science | 15 | ■ 27 · □ 30 · ┄ 4 · ✕ 1 |
-| no direction tag | 82 | ■ 142 · □ 139 · ┄ 9 · ✕ 4 |
+| no direction tag | 82 | ■ 143 · □ 139 · ┄ 9 · ✕ 4 |
 
 ## Flows between directions
 

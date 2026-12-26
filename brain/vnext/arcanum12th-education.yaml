@@ -1374,7 +1374,7 @@ statements:
       publisher: arcanum12th.education
       archive: unknown
 - id: arcanum12th-education.catalogue-technical-course-details
-  revision: 081a089b350238a29b106508738604b1b899fbc370a3c52ebc5b9a30c17bff0e
+  revision: 50d950273a5f08afe23efd9edd3370c39a54fb805e1b4d9b75601f2c10b2f61a
   order:
   - id
   - claim
@@ -1391,18 +1391,18 @@ statements:
   assertion:
     claim: 'In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded
       Systems and 26 for AI Agents. The Robotics page''s lesson counter showed zero, while its published syllabus named four
-      modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter
-      does not establish lesson availability.'
+      modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue
+      did not list individual lessons for Robotics.'
     status: proven
     external: caveat
     say_en: 'In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded
       Systems and 26 for AI Agents. The Robotics page''s lesson counter showed zero, while its published syllabus named four
-      modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter
-      does not establish lesson availability.'
+      modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue
+      did not list individual lessons for Robotics.'
     say_ru: 'При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем»
       и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа
       называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком.
-      По счётчику нельзя определить доступность уроков.'
+      Отдельные уроки по робототехнике в каталоге не перечислены.'
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-26'
@@ -1533,4 +1533,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: cf2c7f8edb3e73406c21c41fe5f4fd8d6d761011e6a6a6a3864c87deeede538c
+checksum: 1e26fdbe83817d6076d65f2c047411f0bdfc38a58b22946ea3681ba49601a447

@@ -769,7 +769,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 148 facts, not rated.
+Neurons without a direction: 149 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 
