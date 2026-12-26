@@ -330,7 +330,7 @@ Not for outside use (status: stated): The repository's '~$40M a year per technol
 
 Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for 'already active'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -480,7 +480,7 @@ Not for outside use (status: stated): Across the README, the ecosystem page and 
 
 Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -666,7 +666,7 @@ Model scenario in the ecosystem valuation page: the ecosystem aggregate, base sc
 
 Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -817,7 +817,7 @@ Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites
 
 The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal, research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -867,7 +867,7 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 
 The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

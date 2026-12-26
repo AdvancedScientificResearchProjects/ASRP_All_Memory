@@ -140,22 +140,22 @@ statements:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4d3a419e397594ab78ea9acad2f7fa70f2f312fb37b1bc0997e7e7f6d91d2134
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -693,4 +693,4 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-checksum: ee513aa4344fdcaa7bf78369950a8c42279bbc98fbf608491e6f4eafb83b887b
+checksum: b6c4f8bb96f04043a4b586b4809514200e2624271f26d888ade1b483cf428388

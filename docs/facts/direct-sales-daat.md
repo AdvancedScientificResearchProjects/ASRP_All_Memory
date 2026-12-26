@@ -28,7 +28,7 @@ Not for outside use (status: stated): The owner reports DAAT crystal orders on c
 
 The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

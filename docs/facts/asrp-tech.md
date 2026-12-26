@@ -75,7 +75,7 @@ The asrp.tech events page lists 'Showcasing GFS at the Hackathon', Berlin, 11 Se
 
 The asrp.tech collaborations page has nine entries (read 2026-12-25; the same nine in the archived copy of 2026-08-07): Neiry; Medical Center 'Strategy'; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA; Neiry / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik; the Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system; this is the page's own statement.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
 - **Говорить (RU):** На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров. Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.

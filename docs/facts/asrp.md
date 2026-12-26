@@ -58,7 +58,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 
 Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -91,7 +91,7 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 
 Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-11-20 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

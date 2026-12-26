@@ -42,7 +42,7 @@ Not for outside use (status: stated): Kapustin is called 'CTO' in his author byl
 
 Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI model of the dream-research study is attributed to him.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

@@ -44,7 +44,7 @@ Not for outside use (status: stated): Patron contributions are founder-disclosed
 
 The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the "about $165k" figure is that sum rounded.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-21 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-17 · checked 2026-12-21 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L95
 - **Say (EN):** The patron figure is the sum of the public list on the company site.
 - **Говорить (RU):** Цифра по патронам - сумма публичного списка.
