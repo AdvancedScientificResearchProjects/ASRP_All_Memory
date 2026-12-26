@@ -29,7 +29,7 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 | Question as stated | Not documented in public facts |
 | Kind | Not documented in public facts |
 | Design | Not documented in public facts |
-| Sample | The article reports 25 participants at the Strategy centre, aged 7 to 60. The sample describes this study. It does not establish clinical efficacy. [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up) |
+| Sample | The article reports 25 participants at the Strategy centre, aged 7 to 60. [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up) |
 | Intervention | The article describes daily listening to tracks generated from EEG data [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). The separate ASRP.media interview describes individually selected binaural-beat tracks [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what). |
 | Outcome measures | The article describes EEG monitoring and three intended laboratory visits: at baseline, after a month and at about two months. Its figures give selected alpha-range readings. The authors report that some participants did not return and provide reports in the final phase [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). |
 | Pre-registration | An OSF registration with DOI 10.17605/OSF.IO/JGUBD is recorded as live [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi); timing against data collection: not documented in public facts |
@@ -44,14 +44,16 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 |---|---|---|---|
 | 10 days | Receipt to acceptance | not applicable | A venue indicator, not a result [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages) |
 | 0 | Cited-by count in Crossref | not applicable | At the web check [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20) |
-| Selected EEG readings | The article charts alpha-range readings for selected participants | 25 participants overall. Subgroup sizes are unreported | The article reports no separate control group or statistical tests. The study does not establish clinical efficacy [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). |
+| Selected EEG readings | The article charts alpha-range readings for selected participants | 25 participants overall. Subgroup sizes are unreported | The article reports no separate control group or statistical tests. [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). |
 
 ## Known problems recorded in memory
 - The venue was not in PubMed or DOAJ on 2026-11-20; the fee charged was not found [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20).
 - The citation line gives pages 1-11 while the PDF has 15 pages [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages).
 
 ## What it does not show
-Not documented in public facts.
+The authors consider their hypotheses confirmed and call for a larger group and more rigorous laboratory studies. [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up)
+
+The ASRP Memory reviewer concludes that this study does not establish clinical efficacy.
 
 ## Not documented
 - Study question and design in the public fact cards.

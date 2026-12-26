@@ -900,20 +900,22 @@ facts:
   - sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
   verified_by: agent:relready-2026-12-25
 - id: media-documents.public-archive-inventory
-  claim: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18
-    interviews, nine articles and two research pieces. Separately, the hub copies the source platform''s status labels
-    as recorded: four published and 25 todo.'
+  claim: The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine
+    articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate
+    knowledge manifest counts 31 document records.
   status: proven
   source: sources/knowledge/media-documents/README.md:36-39
-  as_of: '2026-12-19'
+  also:
+  - sources/knowledge/media-documents/knowledge/manifest.yaml:4-5
+  as_of: '2026-12-25'
   checked: '2026-12-26'
   external: caveat
-  say_en: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as
-    18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform''s status
-    labels as recorded: four published and 25 todo.'
-  say_ru: 'Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью,
-    девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации:
-    четыре published и 25 todo.'
+  say_en: The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine
+    articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate
+    knowledge manifest counts 31 document records.
+  say_ru: В каталоге перенесённых материалов 29 двуязычных документов по девяти темам, в том числе 18 интервью,
+    девять статей и два исследовательских материала. Из исходной платформы перенесены статусы четырёх записей published
+    и 25 записей todo. Отдельный манифест раздела знаний насчитывает 31 запись о документах.
   supersedes: null
   origin: agent:2026-12-26
 - id: media-documents.public-verification-limits
@@ -922,7 +924,7 @@ facts:
     Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
   status: proven
   source: sources/knowledge/media-documents/knowledge/README.md:21-34
-  as_of: '2026-12-19'
+  as_of: '2026-12-25'
   checked: '2026-12-26'
   external: caveat
   say_en: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left

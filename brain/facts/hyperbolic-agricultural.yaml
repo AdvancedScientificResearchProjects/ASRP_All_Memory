@@ -132,8 +132,7 @@ facts:
   ledger: S-AGR-3
   supersedes: hyperbolic-agricultural.s-agr-3@2026-12-24
   also:
-  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:26-31
-  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:67-71
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:27-31
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:24
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:67-68
@@ -176,8 +175,8 @@ facts:
   source: sources/research-hub/studies/hyperbolic-agricultural/README.md:109
   also:
   - sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:9
-  - sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:90-98
-  - sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:112-123
+  - sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:92-97
+  - sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:123
   - sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:29
   - sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:43-45
   - sources/research-hub/studies/hyperbolic-agricultural/README.md:72
@@ -340,7 +339,6 @@ facts:
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
   also:
-  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:101
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:85
   as_of: '2026-07-03'
   checked: 2026-11-20
@@ -956,6 +954,8 @@ facts:
   source: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:5-19
   also:
   - sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:43-57
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:5
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:63
   as_of: '2026-06-16'
   checked: '2026-12-26'
   external: caveat
@@ -972,6 +972,7 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:38-41
   also:
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:5-6
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:55-58
   as_of: '2026-07-02'
   checked: '2026-12-26'

@@ -435,7 +435,7 @@ facts:
 - id: arcanum12th-education.catalogue-programme-revisions
   claim: Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and
     Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both
-    programmes as in development. The single listed module does not establish the scope of the full planned course.
+    published programmes as in development.
     On the same date the catalogue also records replacing draft syllabuses with the school's published module lists
     for seven courses.
   status: proven
@@ -447,12 +447,12 @@ facts:
   external: caveat
   say_en: Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and
     Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both
-    programmes as in development. The single listed module does not establish the scope of the full planned course.
+    published programmes as in development.
     On the same date the catalogue also records replacing draft syllabuses with the school's published module lists
     for seven courses.
   say_ru: В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили
-    опубликованными школой списками. Для каждой программы указан один вводный модуль и статус «в разработке». Объём
-    полного планируемого курса по этому списку неизвестен. В тот же день каталог зафиксировал замену черновых программ
+    опубликованными школой списками. В опубликованной программе каждой карточки указан один вводный модуль. Обе карточки
+    помечены «в разработке». В тот же день каталог зафиксировал замену черновых программ
     семи курсов опубликованными школой списками модулей.
   supersedes: null
   origin: agent:2026-12-26
