@@ -50,7 +50,7 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D (доклиническо
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:pub-chrono-regulatory.yeast-numbers-and-negative](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.yeast-numbers-and-negative) · `brain/facts/pub-chrono-regulatory.yaml:162` · caveat
-- [f:hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle) · `brain/facts/hyperbolic-saccharomyces.yaml:376` · caveat
-- [f:hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip) · `brain/facts/hyperbolic-saccharomyces.yaml:59` · ok
-- [f:hyperbolic-saccharomyces.c20-prereg](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg) · `brain/facts/hyperbolic-saccharomyces.yaml:72` · ok
+- [f:pub-chrono-regulatory.yeast-numbers-and-negative](../../docs/facts/pub-chrono-regulatory.ru.md#pub-chrono-regulatory.yeast-numbers-and-negative) · `brain/facts/pub-chrono-regulatory.yaml:162` · caveat
+- [f:hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.counts-per-cycle) · `brain/facts/hyperbolic-saccharomyces.yaml:376` · caveat
+- [f:hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.c20-flip) · `brain/facts/hyperbolic-saccharomyces.yaml:59` · ok
+- [f:hyperbolic-saccharomyces.c20-prereg](../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.c20-prereg) · `brain/facts/hyperbolic-saccharomyces.yaml:72` · ok

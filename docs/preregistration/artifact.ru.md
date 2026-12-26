@@ -44,7 +44,7 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (в этих источн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers) · `brain/facts/uap-reverse-engineering.yaml:325` · caveat
-- [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09) · `brain/facts/uap-reverse-engineering.yaml:176` · ok
-- [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2) · `brain/facts/uap-reverse-engineering.yaml:25` · ok
-- [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3) · `brain/facts/uap-reverse-engineering.yaml:42` · ok
+- [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.control-test-numbers) · `brain/facts/uap-reverse-engineering.yaml:325` · caveat
+- [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.ai-control-2026-04-09) · `brain/facts/uap-reverse-engineering.yaml:176` · ok
+- [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.s-uap-2) · `brain/facts/uap-reverse-engineering.yaml:25` · ok
+- [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.s-uap-3) · `brain/facts/uap-reverse-engineering.yaml:42` · ok

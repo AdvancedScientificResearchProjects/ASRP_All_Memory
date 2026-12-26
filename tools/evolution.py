@@ -478,6 +478,7 @@ def render(root, facts, public, out, write, tr):
         "данных, анализ воспроизводим; E3 — показано с предрегистрацией, сделанной до данных; E4 — независимый повтор. "
         "Затем — что даёт для этой формулировки указанный источник. Сверка с источником не "
         "доказывает эффект."), ""]
+    ext = tr(".md", ".ru.md")
     project_path = out / "evolution" / "research-projects.md"
     index.extend([f"[{tr(*project_events.TITLE)}](evolution/research-projects.md)", ""])
     visible_claims = set()
@@ -497,7 +498,7 @@ def render(root, facts, public, out, write, tr):
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
                  tr(check_quotations.verdict(f) + f["say_en"], check_quotations.verdict(f, True) + f["say_ru"]), "",
                  record_dates(f, as_at, tr), "",
-                 state_words(state, "../" * (len(out.relative_to(root).parts) + 1) + f"docs/facts/{f['_e']}.md#{key}", tr), "",
+                 state_words(state, "../" * (len(out.relative_to(root).parts) + 1) + f"docs/facts/{f['_e']}{ext}#{key}", tr), "",
                  *late_check(f, group, tr),
                  tr("Documentary support concerns the recorded statement. Replication requires its own event.",
                     "Опора относится к формулировке записи. Для повтора нужно отдельное событие."), "",

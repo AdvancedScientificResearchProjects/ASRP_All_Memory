@@ -1414,16 +1414,16 @@ statements:
     source:
       source_id: s-2c90f57de0119e0a44156edbe2f7dad429651ed6b31cffb0b8f25f5bb5d1c406
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-4de6c2cb80c882351860cda198a58dd9e63b3a91b1868dfd4465731a628c37cc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1469,16 +1469,16 @@ statements:
     source:
       source_id: s-70fd8d6bb5c799ef71626de4c2d4adb9c8c16eeaa07a8ead506ae12d04d32b80
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-666c39ef61923bdfec912a2c9b73381341134deb425096bbc5d2c20639ab8e2e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1524,12 +1524,12 @@ statements:
     source:
       source_id: s-a608fe5cb26e5e73f53649adf058a8ce6605b981719c8b19ff805b58284e4581
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 28ce603cdc5621eb3606efa2b48abba15b564018dd6740c69c82a8864b59839d
+checksum: 8e5c66f62e2ace86bbe48720f7d7b343dbdbce024f2e7d380e8ef2624cf5c34e

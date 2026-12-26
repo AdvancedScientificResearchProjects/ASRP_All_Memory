@@ -51,6 +51,7 @@ def checked(fact):
 
 
 def brief(facts, ru):
+    ext = ".ru.md" if ru else ".md"
     title = 'Воспроизводится ли расчёт?' if ru else 'Does the calculation reproduce?'
     note = ('Сверка опубликованных чисел. Совпадение не подтверждает эффект независимо.'
             if ru else 'Arithmetic checks on published numbers. Agreement is not independent replication.')
@@ -64,6 +65,6 @@ def brief(facts, ru):
         labels, code, row = checked(f)
         desc = f['say_ru' if ru else 'say_en']
         items.append(f"- **[{labels[int(ru)]}]({up}{row})** · {desc} "
-                     f"[`{f['id']}`]({up}docs/facts/{f['_e']}.md#{f['id']}) · "
+                     f"[`{f['id']}`]({up}docs/facts/{f['_e']}{ext}#{f['id']}) · "
                      f"[{'код' if ru else 'code'}]({up}{code})")
     return '\n'.join(items)

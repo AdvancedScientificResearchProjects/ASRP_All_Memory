@@ -107,7 +107,8 @@ class Agenda(unittest.TestCase):
                     elif label.startswith("f:"):
                         fid = label[2:]
                         self.assertEqual(anchor, fid)
-                        self.assertEqual(target, ROOT / "docs/facts" / (fid.split(".")[0] + ".md"))
+                        ext = ".ru.md" if path.name.endswith(".ru.md") else ".md"
+                        self.assertEqual(target, ROOT / "docs/facts" / (fid.split(".")[0] + ext))
                         self.assertIn(f'<a id="{fid}"></a>', target.read_text())
                     else:
                         self.assertFalse(anchor)

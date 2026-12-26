@@ -44,6 +44,6 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:pub-dream-synchronisation.tag-meme-table](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) · `brain/facts/pub-dream-synchronisation.yaml:48` · caveat
-- [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation) · `brain/facts/pub-dream-synchronisation.yaml:84` · caveat
-- [f:pub-dream-synchronisation.model-limits-stated](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.model-limits-stated) · `brain/facts/pub-dream-synchronisation.yaml:119` · caveat
+- [f:pub-dream-synchronisation.tag-meme-table](../../docs/facts/pub-dream-synchronisation.ru.md#pub-dream-synchronisation.tag-meme-table) · `brain/facts/pub-dream-synchronisation.yaml:48` · caveat
+- [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.ru.md#pub-dream-synchronisation.own-alternative-explanation) · `brain/facts/pub-dream-synchronisation.yaml:84` · caveat
+- [f:pub-dream-synchronisation.model-limits-stated](../../docs/facts/pub-dream-synchronisation.ru.md#pub-dream-synchronisation.model-limits-stated) · `brain/facts/pub-dream-synchronisation.yaml:119` · caveat

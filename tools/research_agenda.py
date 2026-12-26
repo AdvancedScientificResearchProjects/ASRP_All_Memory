@@ -46,7 +46,7 @@ def render(root: Path) -> dict[Path, str]:
 
     def link(key, prefix):
         fid, path, _, _ = refs[key]
-        return f"[f:{fid}]({prefix}docs/facts/{Path(path).stem}.md#{fid})"
+        return f"[f:{fid}]({prefix}docs/facts/{Path(path).stem}{ext}#{fid})"
 
     def cite(keys, prefix):
         return " ".join(link(key, prefix) for key in keys)

@@ -218,6 +218,7 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
     """Page refs come as `[f:id]` or `[f:id](relative/path/docs/facts/<entity>.md#id)`; the link form must point at the fact's own entity page and anchor."""
     out = []
     rel = f.relative_to(ROOT)
+    ext = ".ru.md" if f.name.endswith(".ru.md") else ".md"
     for r, href in re.findall(r"\[f:([^\]\s]+)\]\(([^)\s]*)\)", t):
         path, _, anchor = href.partition("#")
         if r == "private":
@@ -226,13 +227,13 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
         want = fent.get(r)
         if want is None:
             continue  # unknown id is reported by the existence check
-        if (f.parent / path).resolve() != (ROOT / "docs/facts" / f"{want}.md").resolve():
-            out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}.md")
+        if (f.parent / path).resolve() != (ROOT / "docs/facts" / f"{want}{ext}").resolve():
+            out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}{ext}")
         if anchor not in (r, f"f-{r}"):
             out.append(f"{rel}: [f:{r}] link anchor #{anchor} must be #{r} or #f-{r}")
-        card = ROOT / "docs/facts" / f"{want}.md"
+        card = ROOT / "docs/facts" / f"{want}{ext}"
         if not card.exists() or f'<a id="{anchor}">' not in card.read_text(encoding="utf-8"):
-            out.append(f"{rel}: [f:{r}] has no anchor in docs/facts/{want}.md (no public card)")
+            out.append(f"{rel}: [f:{r}] has no anchor in docs/facts/{want}{ext} (no public card)")
     return out
 
 
@@ -562,6 +563,7 @@ def schema(nested=True):
     fvis = {}  # fact id -> visibility of its file (None = public)
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     hub_lines = source_links.Links(ROOT)
+    also_warn = []
     kc_text = []   # [public claims.yaml text | None], fetched once and only when a kc fact exists
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
@@ -593,6 +595,8 @@ def schema(nested=True):
             if not x.get("claim"):
                 err.append(f"{f.name}:{fid}: empty claim")
             src = str(x.get("source") or "")
+            if public:
+                also_warn.extend(hub_lines.also_warnings(x))
             if public and src.startswith(("sources/", "ext/")) and eid in ids:
                 citations[fid] = (eid, src)
             if not SRC.match(src):
@@ -668,7 +672,8 @@ def schema(nested=True):
         fent[old] = fent[target]
         fext[old] = fext[target]
     pages = 0
-    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
+    reference_pages = ("company", "glossary", "chronology", "definitions")
+    for d in (*(f"pages/{stem}{ext}" for stem in reference_pages for ext in (".md", ".ru.md")), "pages/context",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
@@ -689,7 +694,8 @@ def schema(nested=True):
                         err.append(f"{rel}: fact ref [f:{r}] does not exist")
                 err += page_ref_links(f, t, fent)
                 continue
-            pages += 1
+            ru = f.name.endswith(".ru.md")
+            pages += not ru
             m = re.search(r"^id:\s*(\S+)", t, re.M)
             if not m or m.group(1) not in ids:
                 err.append(f"{rel}: frontmatter id missing or unknown")
@@ -702,10 +708,12 @@ def schema(nested=True):
                     warn.append(f"{rel}: [[{r}]] is not a neuron")
             if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
                 err.append(f"{rel}: placeholder text")
-            if d not in ("pages/people", "pages/company.md"):
-                for sec in ("## Built on", "## Leads to"):
-                    if sec not in t:
-                        warn.append(f"{rel}: missing section {sec}")
+            if d not in ("pages/people", "pages/company.md", "pages/company.ru.md"):
+                sections = (("## Основания", "## На чём основано"), ("## Что из этого следует", "## К чему ведёт")) if ru else (
+                    ("## Built on",), ("## Leads to",))
+                for headings in sections:
+                    if not any(f"\n{heading}\n" in t for heading in headings):
+                        warn.append(f"{rel}: missing section {headings[0]}")
     for f in sorted((ROOT / "publications").glob("*.md")):  # generated index of works: no neuron and no front matter
         err += page_external(f.relative_to(ROOT), f.read_text(), fext)
     cerr, ncon = conflicts(fids, fext, fvis)
@@ -754,6 +762,7 @@ def schema(nested=True):
         err.append("study and hypothesis history checks failed")
     if nested and nested_tests("test_evolution.py"):
         err.append("evidence replay checks failed")
+    warn.extend(also_warn)
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)

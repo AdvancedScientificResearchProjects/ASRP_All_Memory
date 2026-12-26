@@ -56,5 +56,5 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (в этих источн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits) · `brain/facts/qtdsa.yaml:190` · caveat
-- [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11) · `brain/facts/qtdsa.yaml:204` · caveat
+- [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.ru.md#qtdsa.self-stated-limits) · `brain/facts/qtdsa.yaml:190` · caveat
+- [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.ru.md#qtdsa.showcase-files-2026-11) · `brain/facts/qtdsa.yaml:204` · caveat

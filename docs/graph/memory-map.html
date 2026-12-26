@@ -97,7 +97,7 @@
                    ['strong', 'курируемая связь'], ['weak', 'предполагаемая связь']],
           st: { proven: 'задокументировано — так написано в документе', stated: 'заявлено — так кто-то говорит', open: 'открыто — не решено', refuted: 'опровергнуто — документ противоречит' } }
   };
-  let lang = 'en';
+  let lang = window.location.hash === '#ru' ? 'ru' : 'en';
   const G = { page: ['ellipse', 'accent', 'text'], nopage: ['ellipse', 'bg', 'accent'], own: ['diamond', 'implemented', 'implemented'],
               doi: ['ellipse', 'accent', 'accent'], preprint: ['ellipse', 'bg', 'text'], patent: ['triangle', 'accent2', 'accent2'] };
   const els = [];
@@ -181,9 +181,12 @@
     h += '<p>' + total + ' ' + t.facts + '</p><p>';
     ['proven', 'stated', 'open', 'refuted'].forEach(s => { h += '<span class="st">' + stGlyph(s) + n.facts[s] + ' ' + esc(t.st[s].split(' — ')[0]) + '</span>'; });
     h += '</p>';
-    if (n.home) h += '<p><a href="../../' + esc(n.home) + '">' + t.page + '</a></p>';
+    if (n.home) {
+      const home = lang === 'ru' ? n.home.replace(/\.md$/, '.ru.md') : n.home;
+      h += '<p><a href="../../' + esc(home) + '">' + t.page + '</a></p>';
+    }
     if (total > 0) {
-      h += '<p><a href="../facts/' + esc(n.id) + '.md">' + t.cards + '</a></p>';
+      h += '<p><a href="../facts/' + esc(n.id) + (lang === 'ru' ? '.ru.md' : '.md') + '">' + t.cards + '</a></p>';
       h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
     }
     if (n.doi) h += '<p>DOI <a href="https://doi.org/' + esc(n.doi) + '">' + esc(n.doi) + '</a></p>';

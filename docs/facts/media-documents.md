@@ -608,7 +608,7 @@ Not for outside use (status: stated): Interviewees in ASRP.media describe dreams
 
 The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate knowledge manifest counts 31 document records.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/README.md#L36-L39
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/manifest.yaml#L4-L5>
 - **Say (EN):** The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate knowledge manifest counts 31 document records.
@@ -622,7 +622,7 @@ The migration catalogue lists 29 bilingual documents across nine topics, compris
 
 The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L21-L34
 - **Say (EN):** The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
 - **Говорить (RU):** По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила, у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.

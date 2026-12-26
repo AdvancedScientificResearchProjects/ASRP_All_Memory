@@ -38,7 +38,8 @@ class IsolatedQuotes(unittest.TestCase):
                                       say_ru=build_public.export_say(fact, True))}
         for ru in (False, True):
             up = "../../" if ru else "../"
-            link = f"[record]({up}docs/facts/demo.md#demo.prize)"
+            ext = ".ru.md" if ru else ".md"
+            link = f"[record]({up}docs/facts/demo{ext}#demo.prize)"
             marker = "_(опровергнуто)_" if ru else "_(refuted)_"
             for timeline, template in ((True, "- **2025** · {} " + marker + " · Team " + link),
                                        (False, "- {} " + link)):
@@ -49,7 +50,7 @@ class IsolatedQuotes(unittest.TestCase):
                     self.assertFalse(q.index_correction(valid.replace("2025", "2024"), exported, ru, timeline))
                 for bad in (valid.replace("docs/facts/", "../docs/facts/"), template.format(fact["claim"]), template.format(q.verdict(fact, ru) + fact["claim"]),
                             template.format(fact["claim"] + " — " + quote), valid.replace(link, ""),
-                            valid.replace(link, fact["claim"]), valid.replace("demo.md", "other.md")):
+                            valid.replace(link, fact["claim"]), valid.replace("demo" + ext, "other" + ext)):
                     self.assertFalse(q.index_correction(bad, exported, ru, timeline))
         self.assertNotIn(fact["claim"], index_text(dict(fact, say_ru=None), True))
 
@@ -89,7 +90,7 @@ class IsolatedQuotes(unittest.TestCase):
             self.assertIn("_(открыто)_" if ru else "_(open)_", line)
             self.assertIn(" — НЕ ПОДТВЕРЖДЕНО: " if ru else " — NOT CONFIRMED: ", line)
             self.assertIn("публичные заявления ASRP" if ru else "ASRP's public claims to outside audiences", line)
-            self.assertIn("собственная статья ASRP" if ru else "ASRP's own paper", line)
+            self.assertIn("собственная статья asrp" if ru else "asrp's own paper", line.casefold())
             self.assertNotIn(quote, line)
 
     def test_paired_prompts(self):
@@ -189,13 +190,16 @@ class IsolatedQuotes(unittest.TestCase):
         import yaml
         doc = yaml.safe_load((ROOT / "brain/facts/inspira-x.yaml").read_text())
         fact = next(x for x in doc["facts"] if x["id"] == "inspira-x.k-2")
-        for ru, source, counts in ((False, "own imprint", "3 supporting, 0 undermining"),
-                                   (True, "собственное издание", "3 поддерживающих, 0 подрывающих")):
+        for ru, source, review, counts in (
+            (False, "own imprint", "reports no independent review", "3 supporting, 0 undermining"),
+            (True, "собственное издание", "не проходила независимого рецензирования",
+             "3 поддерживающих, 0 подрывающих"),
+        ):
             exported = build_public.export_say(fact, ru)
             cells = q.CELL_DIVIDER.split(claim_row(fact, "Inspira-X", ru))
             for quote in (exported, cells[2].strip(), cells[5].strip()):
                 self.assertTrue(quote.startswith(q.verdict(fact, ru)))
-                for expected in (source, "10.66082/asrp-2026-001", "E1", counts):
+                for expected in (source, "10.66082/asrp-2026-001", review, "E1", counts):
                     self.assertIn(expected, quote)
                 self.assertNotIn("clinically validated", quote)
                 self.assertFalse(q.unsafe(quote))
@@ -230,10 +234,19 @@ class IsolatedQuotes(unittest.TestCase):
                     "docs/data/memory.jsonld": json.dumps({"@graph": [
                         {"@type": "Claim", "identifier": fact["id"], "text": fact["claim"]}]}),
                     "docs/facts/demo.md": "### `demo.bad`\n\nOriginal claim refuted. Correction — wrong body\n\n- **Status:** refuted",
+                    "docs/facts/demo.ru.md": "### `demo.bad`\n\n"
+                    "Исходное утверждение опровергнуто. Поправка — Русская формулировка отсутствует.\n\n"
+                    "- **Статус:** опровергнуто",
                     "llms.txt": "", "views/claims.md": "", "views/ru/claims.md": ""}.items():
                 (root / path).parent.mkdir(parents=True, exist_ok=True)
                 (root / path).write_text(value)
             self.assertEqual(q.check(root), ["demo.bad: missing verdict in fact card"])
+            ru_card = root / "docs/facts/demo.ru.md"
+            ru_card.write_text(ru_card.read_text().replace("Исходное утверждение опровергнуто. Поправка — ", ""))
+            self.assertEqual(q.check(root), [
+                "demo.bad: missing verdict in fact card",
+                "demo.bad: missing verdict or wording in Russian fact card",
+            ])
 
     def test_qualified_cell(self):
         self.assertTrue(q.unsafe("JGT3H prereg"))

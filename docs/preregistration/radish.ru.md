@@ -50,4 +50,4 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F (разведочный �
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:hyperbolic-agricultural.s-agr-2](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-2) · `brain/facts/hyperbolic-agricultural.yaml:68` · ok
+- [f:hyperbolic-agricultural.s-agr-2](../../docs/facts/hyperbolic-agricultural.ru.md#hyperbolic-agricultural.s-agr-2) · `brain/facts/hyperbolic-agricultural.yaml:68` · ok

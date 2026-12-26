@@ -42,5 +42,5 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D (доклиническо
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding) · `brain/facts/pub-chrono-regulatory.yaml:143` · caveat
-- [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) · `brain/facts/hyperbolic-blood-plasma.yaml:60` · ok
+- [f:pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.ru.md#pub-chrono-regulatory.priming-finding) · `brain/facts/pub-chrono-regulatory.yaml:143` · caveat
+- [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.ru.md#hyperbolic-blood-plasma.c19-pvalue) · `brain/facts/hyperbolic-blood-plasma.yaml:60` · ok

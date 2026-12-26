@@ -243,13 +243,19 @@ class RefreshGuard(unittest.TestCase):
             (root / "brain/facts").mkdir(parents=True)
             (root / "rules").mkdir()
             (root / "docs/data/memory.json").write_text(json.dumps({"facts": [
-                {"id": "demo.public", "source": "sources/public/main.md:1"}]}))
+                {"id": "demo.public", "source": "sources/public/main.md:1", "checked": "2026-12-26"}]}))
             (root / "rules/public-sources.yaml").write_text("public: [{path: sources/public}]\n")
+            (root / "rules/public-repos.yaml").write_text("public: [AlsoRepo]\n")
             (root / "brain/facts/demo.yaml").write_text(yaml.safe_dump({"facts": [
-                {"id": "demo.public", "also": ["sources/public/extra.md:2", "sources/closed/details.md:3"]},
+                {"id": "demo.public", "also": ["sources/public/extra.md:2", "sources/closed/details.md:3",
+                                               "ext/alsorepo/Guide.md:4"]},
                 {"id": "demo.internal", "also": ["sources/public/internal.md:4"]},
             ]}))
-            self.assertEqual(RS.sources(root), ["sources/public/main.md:1", "sources/public/extra.md:2"])
+            self.assertEqual(RS.sources(root), ["sources/public/main.md:1", "sources/public/extra.md:2",
+                                                "ext/alsorepo/Guide.md:4"])
+            facts = RS.citation_facts(root)
+            self.assertEqual(RS.ext_citation_facts(facts, {"alsorepo": "AlsoRepo"}), {"AlsoRepo": [facts[0]]})
+            self.assertEqual(facts[0]["checked"], "2026-12-26")
 
 
 if __name__ == "__main__":

@@ -44,5 +44,5 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent) · `brain/facts/pub-inspira-x-validation.yaml:69` · caveat
-- [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) · `brain/facts/pub-inspira-x-validation.yaml:50` · ok
+- [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.c18-percent) · `brain/facts/pub-inspira-x-validation.yaml:69` · caveat
+- [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.c18-design) · `brain/facts/pub-inspira-x-validation.yaml:50` · ok

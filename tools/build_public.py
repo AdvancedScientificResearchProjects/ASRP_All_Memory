@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import functools
 import hashlib
+from html import escape as html_escape
 import json
 import os
 import re
@@ -120,7 +121,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
     ],
     "ru": [
         ("Журналист", "[Справка для прессы](views/ru/briefs/media.md)",
-         "только факты, допущенные наружу, утверждённая формулировка, оговорки", "[Архив прессы (EN)](pages/projects/asrp-press.md)"),
+         "только факты, допущенные наружу, утверждённая формулировка, оговорки", "[Архив прессы](pages/projects/asrp-press.ru.md)"),
         ("Исследователь", "[Публикации](publications/README.ru.md)",
          "работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки",
          "[Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md)"),
@@ -129,7 +130,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("ИИ-агент с терминалом", "[`START.md`](START.md)", "как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)",
          "[`brain/facts/`](brain/facts/)"),
         ("Новичок", "[Справка для новичка](views/ru/briefs/newcomer.md)", "вводная справка по-русски",
-         "[Компания (EN)](pages/company.md)"),
+         "[Компания](pages/company.ru.md)"),
         ("Партнёр", "[Справка для партнёра](views/ru/briefs/partner.md)", "допущенные факты о продуктах и коммерции",
          f"[хаб экосистемы ASRP]({_HUB}) · [Контакты](#контакты)"),
         ("Инвестор / меценат", "[Справка для инвестора](views/ru/briefs/investor.md)", "допущенные факты о юрлицах и ИС; **ждёт юриста**", "[Патентная справка](views/ru/briefs/patents.md)"),
@@ -147,7 +148,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
 ROUTE = [
     ("What is this thing or term?", "Что это за сущность или термин?",
      [("Definitions", "Определения", "pages/definitions.md", "pages/definitions.ru.md"),
-      ("Glossary", "Глоссарий (EN+RU)", "pages/glossary.md", "pages/glossary.md")]),
+      ("Glossary", "Глоссарий", "pages/glossary.md", "pages/glossary.ru.md")]),
     ("What does a direction state, and how far up the evidence ladder is it?", "Что заявляет направление и до какой ступени доказательств дошло?",
      [("Directions", "Направления", "pages/directions/README.md", "pages/directions/README.ru.md"),
       ("Evidence map", "Карта доказательств", "views/evidence-map.md", "views/ru/evidence-map.md")]),
@@ -158,7 +159,7 @@ ROUTE = [
     ("What is happening with project or channel X now?", "Что сейчас с проектом или каналом X?",
      [("Current state", "Текущее состояние", "views/current-state.md", "views/ru/current-state.md")]),
     ("When did it happen, and what is the documentary record of a statement?", "Когда это произошло и какова документальная история утверждения?",
-     [("Chronology", "Хронология (EN)", "pages/chronology.md", "pages/chronology.md"),
+     [("Chronology", "Хронология", "pages/chronology.md", "pages/chronology.ru.md"),
       ("Evidence history", "История свидетельств", "views/evolution.md", "views/ru/evolution.md")]),
     ("What is planned, and what result would count?", "Что запланировано и какой результат будет засчитан?",
      [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md"),
@@ -173,7 +174,7 @@ ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; gene
              "The record itself is `brain/facts/<neuron>.yaml`. \"Claims vs documents\" gives the source path:line instead of a fact link: "
              "find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.",
              "Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые представления (views) дают ссылку на сам идентификатор факта. "
-             "Обе ссылки открывают карточку факта `docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
+             "Обе ссылки открывают карточку факта `docs/facts/<neuron>.ru.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
              "Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: "
              "факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.")
 
@@ -367,7 +368,7 @@ def derive(D: dict) -> None:
     ns = Counter(x["status"] for x in facts)
     D["n_status"] = ns
     D["n"] = {"neurons": len(E), "facts": len(facts), **{s: ns[s] for s in STATUSES},
-              "strong": len(D["strong"]), "weak": len(D["weak"]), "pages": len(D["pages"])}
+              "strong": len(D["strong"]), "weak": len(D["weak"]), "pages": sum(not p.endswith(".ru.md") for p in D["pages"])}
     M = {a["id"]: {b["id"]: 0 for b in D["clusters"]} for a in D["clusters"]}
     for a, b in D["strong_e"]:
         M[E[a]["_cl"]][E[b]["_cl"]] += 1
@@ -442,7 +443,7 @@ L = {
     "ru": {"map": "Карта памяти ASRP", "switch": "**[English]({en}) | Русский**", "fig": "Описание рисунка",
            "directions": "Направления", "projects": "Проекты", "publications": "Публикации", "people": "Люди",
            "linkmap": "Карта связей", "standard": "Стандарт", "ideas": "Идеи", "flows": "Потоки",
-           "company": "Компания (EN)", "views": "Справки и списки"},
+           "company": "Компания", "views": "Справки и списки"},
 }
 SECTIONS = {  # nav key -> (EN path, RU path), from the repository root
     "directions": ("pages/directions/README.md", "pages/directions/README.ru.md"),
@@ -453,7 +454,7 @@ SECTIONS = {  # nav key -> (EN path, RU path), from the repository root
     "standard": ("README.md#the-memory-standard", "README.ru.md#стандарт-памяти"),
     "ideas": ("pages/ideas/README.md", "pages/ideas/README.ru.md"),
     "flows": ("pages/flows/README.md", "pages/flows/README.ru.md"),
-    "company": ("pages/company.md", "pages/company.md"),
+    "company": ("pages/company.md", "pages/company.ru.md"),
     "views": ("views/catalog.md", "views/ru/catalog.md"),
 }
 NAV_KEYS = ("company", "directions", "ideas", "projects", "publications", "people", "views", "linkmap")
@@ -570,15 +571,23 @@ def fref(x, frm: str) -> str:
     one with external: no is not cited on a page."""
     if not x or x.get("external") not in gen_views.CLEARED:
         return ""
-    return f" [[f:{x['id']}]]({rel(frm, 'docs/facts/' + x['_e'] + '.md#' + x['id'])})"
+    ext = ".ru.md" if frm.endswith(".ru.md") else ".md"
+    return f" [[f:{x['id']}]]({rel(frm, 'docs/facts/' + x['_e'] + ext + '#' + x['id'])})"
 
 
 def page_link(frm: str, e: dict, lang: str, full: bool = False) -> str:
     ru = lang == "ru" and e["kind"] != "person"  # people keep the Latin form of their name in both languages
     name = esc(full_name(e, ru) if full else short_name(e, ru))
-    if not e.get("home"):
-        return name
-    return f"[{name}]({rel(frm, e['home'])})" + (" (EN)" if lang == "ru" else "")
+    home = e.get("home")
+    if lang == "en":
+        return f"[{name}]({rel(frm, home)})" if home else name
+    if home:
+        page_ru = str(Path(home).with_suffix(".ru.md"))
+        name = (f"[{name}]({rel(frm, page_ru)})" if (ROOT / page_ru).exists()
+                else f"[{name}]({rel(frm, home)}) (EN)")
+    if e["nf"]:
+        name += f" · [факты]({rel(frm, 'docs/facts/' + e['id'] + '.ru.md')})"
+    return name
 
 
 def full_name(e: dict, ru: bool = False) -> str:
@@ -649,7 +658,7 @@ def readme(D: dict, lang: str) -> str:
               f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)} "
               "Этот репозиторий — её публичная память: что записано о работе группы, с источником у каждого утверждения."
               "\n\n**Быстрые ссылки:** [Справка для новичка](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
-              "[Исследования снов](pages/context/dream-synchronisation.ru.md) · [Inspira-X](pages/context/inspira-x-breathing-training.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
+              "[Исследования снов](pages/directions/consciousness-dreams.ru.md) · [Inspira-X](pages/projects/inspira-x.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
     out.append(T(
         f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} entries (\"neurons\": projects, works, people, ideas), "
         f"{n['facts']} facts ({n['proven']} documented, {n['stated']} stated, {n['open']} open, {n['refuted']} refuted), "
@@ -680,8 +689,8 @@ def readme(D: dict, lang: str) -> str:
         out.append(f"| **{who}** | {first}: {what}<br>→ {then} |")
     S = lambda k: SECTIONS[k][0 if en else 1]
     rows = [
-        ("ecosystem", L[lang]["company"], "pages/company.md",
-         T("The whole picture: idea cores, entities, people, eras, directions", "Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN)")),
+        ("ecosystem", L[lang]["company"], S("company"),
+         T("The whole picture: idea cores, entities, people, eras, directions", "Вся картина: ядра идей, юрлица, люди, эпохи, направления")),
         ("direction", L[lang]["directions"], S("directions"),
          T("Research directions, direction tags, flows between them", "Направления, метки направлений, потоки между ними")),
         ("neuron", L[lang]["ideas"], S("ideas"),
@@ -748,7 +757,7 @@ def readme(D: dict, lang: str) -> str:
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Предполагаемые связи** ({n['weak']}): слабые, с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
-        f"Справочные страницы: [глоссарий (EN+RU)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
+        f"Справочные страницы: [глоссарий](pages/glossary.ru.md), [хронология](pages/chronology.ru.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
     # Directions
     out += [T("## Find an answer", "## Как найти ответ"), "",
             T("One route: question → page → fact.", "Один маршрут: вопрос → страница → факт."), "", *route_md(lang), ""]
@@ -838,7 +847,7 @@ def readme(D: dict, lang: str) -> str:
             T("├── START.md, AGENTS.md       entry for agents; the contract", "├── START.md, AGENTS.md       вход для агентов; контракт"),
             T("├── brain/                    neurons, facts, links, usage log (source of truth)", "├── brain/                    нейроны, факты, связи, журнал использования (источник истины)"),
             T("│   └── vnext/                generated v-next copy of the facts with link verdicts from the journal vnext-edge-events.jsonl (ADR-0014); do not edit", "│   └── vnext/                сгенерированная копия фактов v-next с вердиктами связей из vnext-edge-events.jsonl (ADR-0014); не править"),
-            T("├── pages/                    for people: stories on directions, projects, people (EN)", "├── pages/                    для людей: рассказы о направлениях, проектах, людях (EN)"),
+            T("├── pages/                    for people: stories on directions, projects, people (EN and RU)", "├── pages/                    для людей: рассказы о направлениях, проектах, людях (EN и RU)"),
             T("├── publications/             works with a DOI and patent applications (generated)", "├── publications/             работы с DOI и патентные заявки (генерируется)"),
             T("├── views/                    for people: lists and briefs; Russian in views/ru/", "├── views/                    для людей: списки и справки; русские в views/ru/"),
             T("├── docs/                     fact cards, link map, study plans; figures and data for machines (generated)", "├── docs/                     карточки фактов, карта связей, планы исследований; рисунки и данные для машин (генерируется)"),
@@ -1103,7 +1112,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
               f"no network and no CDN (Cytoscape from `graph/libs/`). It shows the same {len(D['lm_nodes'])} neurons and "
               f"{len(D['lm_edges'])} links, the same legend and the same dashing for suggested links. It works with the keyboard "
               f"(Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.",
-              f"**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html) — откройте его из клона (двойной щелчок); "
+              f"**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html#ru) — откройте его из клона (двойной щелчок); "
               f"сеть и CDN не нужны (Cytoscape из `graph/libs/`). В нём те же {len(D['lm_nodes'])} нейронов и {len(D['lm_edges'])} связей, "
               f"та же легенда и тот же пунктир для предполагаемых связей. Он работает с клавиатуры "
               f"(Tab — к поиску, переключателю и кнопкам соседей). GitHub не запускает HTML, поэтому главная карта — SVG выше."), "",
@@ -1122,7 +1131,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
 def page_section(path: str) -> tuple[str | None, str | None]:
     d = Path(path).parent.name
     return {"directions": ("directions", "directions"), "projects": ("projects", "projects"), "people": ("people", "people"),
-            "ideas": ("ideas", "ideas"), "flows": (None, "flows")}.get(d, ("company", None) if path == "pages/company.md" else (None, None))
+            "ideas": ("ideas", "ideas"), "flows": (None, "flows")}.get(d, ("company", None) if path in SECTIONS["company"] else (None, None))
 
 
 def fact_dates(D: dict, path: str, fm: dict) -> str:
@@ -1140,7 +1149,8 @@ def fact_dates(D: dict, path: str, fm: dict) -> str:
             raise ValueError(f"{path}: no dated public fact for {fid}")
         if fact.get("external") not in gen_views.CLEARED:
             raise ValueError(f"{path}: {fid} is external: no, a page does not cite it")
-        target = rel(path, f"docs/facts/{fact['_e']}.md#{fid}")
+        ext = ".ru.md" if ru else ".md"
+        target = rel(path, f"docs/facts/{fact['_e']}{ext}#{fid}")
         entries.append(f"[{esc(label)}]({target}) {fact['as_of']}")
     return f"> {heading} " + " · ".join(entries)
 
@@ -1153,96 +1163,121 @@ def gh_slug(heading: str) -> str:
 _XREF = None
 
 
-def cross_refs() -> dict:
-    """neuron id -> where the reference layers speak about it: definition anchor, chronology rows, research-context pages.
-    Read from the reference pages themselves (headings and `[[id]]` marks, `[f:<id>.…]` refs), so it cannot drift from them."""
+def cross_refs(lang="en") -> dict:
+    """Map neurons to definition anchors, dated events and pages that cite their facts."""
     global _XREF
     if _XREF is None:
+        _XREF = {}
+    if lang not in _XREF:
         x = {"def": {}, "chron": Counter(), "ctx": defaultdict(list), "story": defaultdict(list)}
-        d = ROOT / "pages/definitions.md"
+        ext = ".ru.md" if lang == "ru" else ".md"
+        d = ROOT / f"pages/definitions{ext}"
         if d.exists():
             for h, i in re.findall(r"^### (.*\[\[([a-z0-9-]+)\]\].*)$", d.read_text(encoding="utf-8"), re.M):
                 x["def"].setdefault(i, gh_slug(h))
-        c = ROOT / "pages/chronology.md"
+        c = ROOT / f"pages/chronology{ext}"
         if c.exists():
             for row in c.read_text(encoding="utf-8").splitlines():
                 if row.startswith("|"):
                     for i in set(re.findall(r"\[\[([a-z0-9-]+)\]\]", row)):
                         x["chron"][i] += 1
-        for f in sorted((ROOT / "pages/context").glob("*.md")):
-            if f.name.startswith("README") or f.name.endswith(".ru.md"):
-                continue
-            text = f.read_text(encoding="utf-8")
-            m = re.search(r'^title: "?(.*?)"?$', text, re.M)
-            title = (m.group(1) if m else f.stem).replace('\\"', '"').split(":")[0]
-            per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
-            for i in sorted(i for i, n in per.items() if n >= 2):  # one stray citation does not make the topic about the neuron
-                x["ctx"][i].append((title, f"pages/context/{f.name}"))
-        for f in sorted([ROOT / "pages/company.md", *(q for s in ("directions", "projects", "ideas", "flows")
-                                                         for q in (ROOT / "pages" / s).glob("*.md"))]):
-            if not f.exists() or f.name.startswith("README"):
-                continue
-            text = f.read_text(encoding="utf-8")
-            m = re.search(r'^title: "?(.*?)"?$', text, re.M)
-            title = (m.group(1) if m else f.stem).replace('\\"', '"')
-            per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
-            for i, n in per.items():
-                if n >= 2:  # same threshold as the research context
-                    x["story"][i].append((-n, title, str(f.relative_to(ROOT))))
-        _XREF = x
-    return _XREF
+        context = sorted((ROOT / "pages/context").glob("*.md"))
+        story = sorted([ROOT / f"pages/company{ext}", *(q for s in ("directions", "projects", "ideas", "flows")
+                                                       for q in (ROOT / "pages" / s).glob("*.md"))])
+        for kind, pages in (("ctx", context), ("story", story)):
+            for f in pages:
+                if not f.exists() or f.name.startswith("README") or f.name.endswith(".ru.md") != (lang == "ru"):
+                    continue
+                text = f.read_text(encoding="utf-8")
+                m = re.search(r'^title: "?(.*?)"?$', text, re.M)
+                title = (m.group(1) if m else f.stem).replace('\"', '"')
+                per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
+                for i in sorted(i for i, count in per.items() if count >= 2):
+                    path = f.relative_to(ROOT).as_posix()
+                    entry = (title.split(":")[0], path) if kind == "ctx" else (-per[i], title, path)
+                    x[kind][i].append(entry)
+        _XREF[lang] = x
+    return _XREF[lang]
 
 
-def also_line(path: str, i: str) -> str:
-    """One generated line on a story page: the same neuron in the definitions, the chronology and the research context."""
-    x, out = cross_refs(), []
+def also_line(path: str, i: str, lang="en") -> str:
+    """Link to the same neuron in the definitions, chronology and research context."""
+    x, out = cross_refs(lang), []
+    ru = lang == "ru"
+    ext = ".ru.md" if ru else ".md"
     if i in x["def"]:
-        out.append(f"[definition]({rel(path, 'pages/definitions.md')}#{x['def'][i]})")
+        out.append(f"[{'определение' if ru else 'definition'}]({rel(path, 'pages/definitions' + ext)}#{x['def'][i]})")
     if x["chron"][i]:
         n = x["chron"][i]
-        out.append(f"[chronology]({rel(path, 'pages/chronology.md')}) ({n} dated event{'s' if n != 1 else ''})")
+        count = f"событий с датой: {n}" if ru else f"{n} dated event{'s' if n != 1 else ''}"
+        out.append(f"[{'хронология' if ru else 'chronology'}]({rel(path, 'pages/chronology' + ext)}) ({count})")
     if x["ctx"].get(i):
-        out.append("research context: " + ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
-    elif (ROOT / path).exists() and re.search(r"^## Research context$", (ROOT / path).read_text(encoding="utf-8"), re.M):
-        out.append("[research context](#research-context)")  # the page has its own hand-written section
-    return "> Also: " + " · ".join(out) if out else ""
+        out.append(("научный контекст: " if ru else "research context: ") +
+                   ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
+    else:
+        headings = ("Научный контекст", "Контекст исследований") if ru else ("Research context",)
+        if (ROOT / path).exists():
+            text = (ROOT / path).read_text(encoding="utf-8")
+            for heading in headings:
+                if re.search(rf"^## {heading}$", text, re.M):
+                    out.append(f"[{heading.lower()}](#{gh_slug(heading)})")
+                    break
+    return ("> См. также: " if ru else "> Also: ") + " · ".join(out) if out else ""
 
 
 def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
     e = D["E"].get(i)
-    lang = "ru" if path.endswith(".ru.md") else "en"
-    trail = [(L[lang][crumb], SECTIONS[crumb][lang == "ru"])] if crumb else []
+    ru = path.endswith(".ru.md")
+    lang = "ru" if ru else "en"
+    trail = [(L[lang][crumb], SECTIONS[crumb][ru])] if crumb else []
     if path in ("pages/context/README.md", "pages/context/README.ru.md"):
         trail = []
     elif path.startswith("pages/context/"):
-        trail = [("Научный контекст", "pages/context/README.ru.md") if lang == "ru" else ("Research context", "pages/context/README.md")]
-    trail.append((esc(fm.get("title") or (short_name(e) if e else path)), None))
-    p_en = path.replace(".ru.md", ".md")
-    p_ru = p_en[:-3] + ".ru.md"
-    sw = [switch(p_en, p_ru, lang), ""] if (ROOT / p_en).exists() and (ROOT / p_ru).exists() else []
-    lines = [NAV_A, *sw, nav(path, lang, here), "", crumbs(path, lang, trail), ""]
+        trail = [("Научный контекст", "pages/context/README.ru.md") if ru else ("Research context", "pages/context/README.md")]
+    trail.append((esc(fm.get("title") or (short_name(e, ru) if e else path)), None))
+    en_path = path.removesuffix(".ru.md") + ".md" if ru else path
+    ru_path = path if ru else str(Path(path).with_suffix(".ru.md"))
+    choice = [switch(en_path, ru_path, lang), ""] if (ROOT / (en_path if ru else ru_path)).is_file() else []
+    lines = [NAV_A, *choice, nav(path, lang, here), "", crumbs(path, lang, trail), ""]
     if e:
         c = D["cnt"][i]
-        where = (f"in [`brain/facts/{i}.yaml`]({rel(path, f'brain/facts/{i}.yaml')})" if (ROOT / f"brain/facts/{i}.yaml").exists()
-                 else "(no public fact file yet)")
-        lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public fact{'' if e['nf'] == 1 else 's'} ({counts(c, 'en')}), as of {D['as_of']}, {where} · Russian views: "
-                     f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
+        if ru:
+            where = (f"[карточка фактов]({rel(path, f'docs/facts/{i}.ru.md')})" if e["nf"]
+                     else "файла публичных фактов пока нет")
+            lines.append(f"> Нейрон `{i}` · вид `{e['kind']}` · публичных фактов: {e['nf']} ({counts(c, 'ru')}) "
+                         f"· данные на {D['as_of']} · {where} · [Справки на русском]({rel(path, 'views/ru/catalog.md')})")
+        else:
+            where = (f"in [`brain/facts/{i}.yaml`]({rel(path, f'brain/facts/{i}.yaml')})" if (ROOT / f"brain/facts/{i}.yaml").exists()
+                     else "(no public fact file yet)")
+            lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public fact{'' if e['nf'] == 1 else 's'} ({counts(c, 'en')}), as of {D['as_of']}, {where} · Russian views: "
+                         f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
-    if e:
-        also = also_line(path, i)
+        also = also_line(path, i, lang)
         if also:
             lines.extend([also, ""])
-    if i in project_events.PROJECTS and path == f"pages/projects/{i}.md":
+    if i in project_events.PROJECTS and en_path == f"pages/projects/{i}.md":
         history = f"evolution/study-{i}.md"
-        lines.extend([f"> Study history · [English]({rel(path, 'views/' + history)}) · "
-                      f"[Русский]({rel(path, 'views/ru/' + history)})", ""])
+        if ru:
+            lines.extend([f"> [История исследования]({rel(path, 'views/ru/' + history)})", ""])
+        else:
+            lines.extend([f"> Study history · [English]({rel(path, 'views/' + history)}) · "
+                          f"[Русский]({rel(path, 'views/ru/' + history)})", ""])
     dates = fact_dates(D, path, fm)
     if dates:
         lines.extend([dates, ""])
     lines.append(NAV_B)
     return "\n".join(lines) + "\n"
+
+
+def update_chronology_count(text, ru=False):
+    """Count the dated rows in the event table above the date-conflict section."""
+    events = text.split("\n## ", 1)[0]
+    count = len(re.findall(r"^\| \d{4}(?!\d)[^|]*\|", events, re.M))
+    pattern = r"^Всего событий в таблице: \d+\.$" if ru else r"^Counts: \d+ events$"
+    summary = f"Всего событий в таблице: {count}." if ru else f"Counts: {count} events"
+    return re.sub(pattern, summary, text, count=1, flags=re.M)
 
 
 def with_region(text: str, region: str) -> str:
@@ -1373,7 +1408,111 @@ def fact_url(x) -> str:
     return f"{BLOB}docs/facts/{x['_e']}.md#{x['id']}"
 
 
-def also_source_rows(fact: dict) -> list[str]:
+def fact_heading(fid, aliases_by_fact):
+    anchors = [f'<a id="f-{fid}"></a>']
+    for alias in aliases_by_fact.get(fid, []):
+        anchors += [f'<a id="f-{alias}"></a>', f'<a id="{alias}"></a>']
+    return anchors + [f'<a id="{fid}"></a>', "", f"### `{fid}`", ""]
+
+
+RU_MONTHS = ("января", "февраля", "марта", "апреля", "мая", "июня",
+             "июля", "августа", "сентября", "октября", "ноября", "декабря")
+RU_MONTH_NAMES = ("январь", "февраль", "март", "апрель", "май", "июнь",
+                  "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь")
+RU_CLOSED = quotations.RU_CLOSED_SOURCE
+RU_EXTERNAL = {"ok": "разрешено", "caveat": "с оговоркой", "no": "не разрешено"}
+RU_REVIEW = {"current": "срок не истёк", "due": "срок наступил", "overdue": "срок истёк",
+             "unverifiable": "срок не определён"}
+
+
+def date_ru(value):
+    text = str(value or "")
+    day = iso_day(text)
+    if day:
+        return f"{day.day} {RU_MONTHS[day.month - 1]} {day.year} г."
+    month = re.fullmatch(r"(\d{4})-(0[1-9]|1[0-2])", text)
+    if month:
+        return f"{RU_MONTH_NAMES[int(month[2]) - 1]} {month[1]} г."
+    return f"{text} г." if re.fullmatch(r"\d{4}", text) else text or "—"
+
+
+def english_details(label, text):
+    return ["", f"<details><summary>{label} (на английском)</summary>", "",
+            html_escape(str(text).strip()), "", "</details>"]
+
+
+def fact_page_ru(D, e, facts):
+    neuron = e["id"]
+    frm = f"docs/facts/{neuron}.ru.md"
+    name = e.get("name_ru") or e["name"]
+    home = e.get("home")
+    back = []
+    if home:
+        page_ru = str(Path(home).with_suffix(".ru.md"))
+        if (ROOT / page_ru).exists():
+            back.append(("Страница нейрона", page_ru))
+        else:
+            section = page_section(home)[1]
+            if section:
+                back.append((L["ru"][section], SECTIONS[section][1]))
+    back.extend(cross_refs("ru")["ctx"].get(neuron, []))
+    if not back:
+        back.append(("Реестр фактов", "views/ru/claims.md"))
+    lines = [switch(f"{neuron}.md", frm, "ru"), "",
+             crumbs(frm, "ru", [*back, ("Карточка фактов", None)]), "",
+             f"# {name} — факты", "",
+             "Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение "
+             "есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы "
+             "подтверждают формулировку. Для цитирования выбирайте записи, разрешённые для внешнего использования. "
+             "Сохраняйте указанные оговорки и приводите дату факта. Дата проверки и срок следующей проверки указаны отдельно.", ""]
+    for x in facts:
+        lines += fact_heading(x["id"], D["aliases_by_fact"])
+        lines += [quotations.ru_card_text(x, export_say(x, True)), ""]
+        lines.append(f"- **Статус:** {SW('ru', x['status'])} · **поддержка источников:** {fact_support.words(support_of(x), 'ru')} "
+                     f"· **дата факта:** {date_ru(x.get('as_of'))} · **проверено:** {date_ru(x['last_verified_at'])} "
+                     f"· **внешнее использование:** {RU_EXTERNAL[x['external']]}")
+        for field, value in exported_provenance(x).get("provenance", {}).items():
+            label = {"author": "Автор", "publisher": "Издатель", "archive": "Архив"}[field]
+            value = {CLOSED: RU_CLOSED, "unknown": "не указан"}.get(value, value)
+            lines.append(f"- **{label}:** {value}")
+        if x.get("value") is not None:
+            lines.append(f"- **Значение:** {x['value']} {x.get('unit') or ''}".rstrip())
+        if x.get("reproduction"):
+            import reproduction_links
+            labels, code, result = reproduction_links.checked(x)
+            lines.append(f"- **Воспроизведение расчёта:** {labels[1]} · [код](../../{code}) · [результат](../../{result})")
+        source = source_label(x.get("source"))
+        if source.startswith("owner ruling "):
+            source = "решение владельца от " + date_ru(source.removeprefix("owner ruling "))
+        elif source == CLOSED:
+            source = RU_CLOSED
+        lines.append(f"- **Источник:** {source}")
+        if x["id"] == "asrp-uk-entity.mf15-uk":
+            for related in x.get("also") or []:
+                if related.startswith("https://find-and-update.company-information.service.gov.uk/company/"):
+                    lines.append(f"- **Подтверждение поправки:** {public_cite(related)}")
+        lines.extend(also_source_rows(x, ru=True))
+        records = archive_sources.of_fact(x, source_records())
+        for record in records:
+            note = archive_sources.reader_note(record, ru=True)
+            if note:
+                lines.append(f"- **Состояние источника** {record['url']}: {note}")
+        if x.get("supersedes"):
+            lines.append(f"- **Заменяет:** `{x['supersedes']}`")
+        lines.append(f"- **График проверки** (на {date_ru(D['review_as_of'])}): {RU_REVIEW[x['review_status']]} "
+                     f"· **следующая проверка:** {date_ru(x['next_review_at'])}")
+        claim = claim_text(x)
+        if claim:
+            lines += english_details("Формулировка записи", claim)
+        for record in records:
+            quote = record.get("quote")
+            if quote:
+                lines += english_details("Цитата источника", open_text(quote["text"]))
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def also_source_rows(fact: dict, *, ru: bool = False) -> list[str]:
     links = []
     for source in fact.get("also") or []:
         if LINKS.closed.refs(source):
@@ -1383,10 +1522,12 @@ def also_source_rows(fact: dict) -> list[str]:
             links.append(f"<{url}>")
     if not links:
         return []
-    rows = ["- **Also / Также:** " + " · ".join(links[:5])]
+    label = "Также" if ru else "Also / Также"
+    rows = [f"- **{label}:** " + " · ".join(links[:5])]
     if len(links) > 5:
         more = len(links) - 5
-        rows += ["", "  <details>", f"  <summary>Show {more} more / Ещё {more}</summary>", "",
+        summary = f"Ещё {more}" if ru else f"Show {more} more / Ещё {more}"
+        rows += ["", "  <details>", f"  <summary>{summary}</summary>", "",
                  *(f"  - {link}" for link in links[5:]), "", "  </details>", ""]
     return rows
 
@@ -1416,11 +1557,8 @@ def fact_pages(D: dict) -> dict:
         L += ["Around these facts: " + " · ".join(here) + ". Facts with `external: no` (shown as \"Not for outside use\", or as the "
               "correction of a refuted claim): read them, do not quote them outside.", ""]
         for x in fs:
-            for alias in [x["id"], *D["aliases_by_fact"].get(x["id"], [])]:
-                L.append(f'<a id="f-{alias}"></a>')
-                if alias != x["id"]:
-                    L.append(f'<a id="{alias}"></a>')
-            L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(claim_text(x) or "").strip(), "",
+            L += fact_heading(x["id"], D["aliases_by_fact"])
+            L += [str(claim_text(x) or "").strip(), "",
                   f"- **Status:** {SW('en', x.get('status'))} · **source support:** {fact_support.words(support_of(x))} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
             for field, value in exported_provenance(x).get("provenance", {}).items():
                 L.append(f"- **{field.title()}:** {value}")
@@ -1446,6 +1584,7 @@ def fact_pages(D: dict) -> dict:
             L.append(f"- **Review schedule** (snapshot {D['review_as_of']}; not a date of the fact): {x['review_status']} · next {x['next_review_at'] or '—'}")
             L.append("")
         out[ROOT / "docs/facts" / f"{i}.md"] = "\n".join(L).rstrip() + "\n"
+        out[ROOT / "docs/facts" / f"{i}.ru.md"] = fact_page_ru(D, e, fs)
     return out
 
 
@@ -1544,7 +1683,9 @@ def export_say(x, ru=False):
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
-CLOSED = "source held in a closed ASRP repository"
+PUBLIC_REPO_NAMES = {name.casefold(): name for name in PUBLIC_REPOS}
+ORG_REPO_URL = re.compile(r"(https?://github\.com/AdvancedScientificResearchProjects/)([A-Za-z0-9._-]+)", re.I)
+CLOSED = quotations.CLOSED_SOURCE
 LINKS = source_links.Links(ROOT)   # public sources/ext paths -> link at a pinned commit (tools/source_links.py)
 
 
@@ -1553,9 +1694,9 @@ def open_text(s):
     `ext/<repo>/…` path of a repository that is not public."""
     if s is None:
         return None
-    s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
-    return re.sub(r"https?://github\.com/AdvancedScientificResearchProjects/([A-Za-z0-9._-]+)\S*",
-                  lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
+    s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1).casefold() in PUBLIC_REPO_NAMES else f"[{CLOSED}]", str(s))
+    return re.sub(ORG_REPO_URL.pattern + r"\S*",
+                  lambda m: m.group(0) if m[2].casefold() in PUBLIC_REPO_NAMES else f"[{CLOSED}]", s, flags=re.I)
 
 
 def public_cite(src) -> str:
@@ -1563,12 +1704,17 @@ def public_cite(src) -> str:
     closed module is named as such, never as a path."""
     s = str(src or "")
     if re.match(r"https?://", s):
-        return s if open_text(s) == s else CLOSED
+        if open_text(s) != s:
+            return CLOSED
+        repo = ORG_REPO_URL.match(s)
+        return repo[1] + PUBLIC_REPO_NAMES[repo[2].casefold()] + s[repo.end():] if repo else s
     if s.startswith(("sources/", "ext/")):
         return LINKS.url(s) or CLOSED
-    path = s.split(":")[0]
-    if path and not path.startswith(("sources/", "ext/", "v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
-        return BLOB + s.replace(":", "#L", 1) if ":" in s else BLOB + s
+    parsed = source_links.parse(s)
+    if parsed:
+        path, first, last = parsed
+        if not path.startswith(("v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
+            return BLOB + path + source_links.line_fragment(first, last)
     return CLOSED
 
 
@@ -1818,7 +1964,10 @@ def render(review_as_of=None) -> dict[Path, str]:
     out[ROOT / ".asrp/project.yaml"] = project_yaml(D)
     for path, fm in list(D["pages"].items()) + list(D["refpages"].items()):
         p = ROOT / path
-        out[p] = with_region(p.read_text(encoding="utf-8"), nav_region(D, path, fm))
+        body = p.read_text(encoding="utf-8")
+        if path in ("pages/chronology.md", "pages/chronology.ru.md"):
+            body = update_chronology_count(body, ru=path.endswith(".ru.md"))
+        out[p] = with_region(body, nav_region(D, path, fm))
     gen_views.HEADER = view_head
     for p, t in gen_views.render().items():
         out[p] = t
@@ -1837,6 +1986,11 @@ def validate(files: dict[Path, str]) -> list[str]:
     import subprocess
     known = set(subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n"))
     known |= {str(p.relative_to(ROOT)) for p in files}
+    for path in sorted((ROOT / "pages").rglob("*.md")):
+        name = path.relative_to(ROOT).as_posix()
+        pair = name.removesuffix(".ru.md") + ".md" if name.endswith(".ru.md") else name.removesuffix(".md") + ".ru.md"
+        if pair not in known:
+            errs.append(f"missing page pair for {name}: {pair}")
     dirs = {str(a) for k in known for a in Path(k).parents}
     for p, text in files.items():
         if p.suffix != ".md":

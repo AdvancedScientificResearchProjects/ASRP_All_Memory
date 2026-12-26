@@ -90,7 +90,8 @@ def quotation_errors(path, text):
 
 def index_correction(line, facts, ru=False, timeline=False):
     """The verdict and correction must precede titles and links in refuted entries."""
-    matches = re.findall(r"\]\(((?:\.\./)+)docs/facts/([a-z0-9.-]+)\.md#([a-z0-9.-]+)\)", line)
+    ext = r"\.ru\.md" if ru else r"\.md"
+    matches = re.findall(rf"\]\(((?:\.\./)+)docs/facts/([a-z0-9.-]+){ext}#([a-z0-9.-]+)\)", line)
     if len(matches) != 1:
         return False
     up, neuron, fid = matches[0]
@@ -109,6 +110,16 @@ def index_correction(line, facts, ru=False, timeline=False):
     if timeline:
         return line.startswith(f"- **{fact['as_of']}** · {quote} {marker} · ")
     return line.startswith(f"- {quote} [")
+
+
+CLOSED_SOURCE = "source held in a closed ASRP repository"
+RU_CLOSED_SOURCE = "источник хранится в закрытом репозитории ASRP"
+
+
+def ru_card_text(fact, exported_say):
+    if exported_say:
+        return exported_say.replace(CLOSED_SOURCE, RU_CLOSED_SOURCE)
+    return verdict(fact, True) + "Русская формулировка отсутствует."
 
 
 def check(root):
@@ -130,6 +141,13 @@ def check(root):
                     ("say_en", "- **Say (EN):** "), ("say_ru", "- **Говорить (RU):** "))
                 if x.get(key)):
                 errors.append(f"{fid}: missing verdict in fact card")
+            ru_path = path.with_suffix(".ru.md")
+            if ru_path not in cards:
+                cards[ru_path] = ru_path.read_text() if ru_path.is_file() else ""
+            ru_section = cards[ru_path].partition("### `" + fid + "`")[2]
+            wording, status_line, _ = ru_section.partition("\n\n- **Статус:**")
+            if not status_line or wording.strip() != ru_card_text(x, x.get("say_ru")).strip():
+                errors.append(f"{fid}: missing verdict or wording in Russian fact card")
         for key in ("say_en", "say_ru", "claim"):
             value = x.get(key)
             prefix = verdict(x, ru=key == "say_ru")

@@ -50,5 +50,5 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:gfs.paper-2024-self-critique](../../docs/facts/gfs.md#gfs.paper-2024-self-critique) · `brain/facts/gfs.yaml:105` · caveat
-- [f:gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) · `brain/facts/gfs.yaml:88` · caveat
+- [f:gfs.paper-2024-self-critique](../../docs/facts/gfs.ru.md#gfs.paper-2024-self-critique) · `brain/facts/gfs.yaml:105` · caveat
+- [f:gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.ru.md#gfs.paper-2024-dream-count-breakdown) · `brain/facts/gfs.yaml:88` · caveat
