@@ -66,22 +66,22 @@ statements:
     source:
       source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-00538d94ad2d60f7dbb58623127f6cd33fa76d163de2345a1e6717caeee4be5f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -134,22 +134,22 @@ statements:
     source:
       source_id: s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-1ec6845f09fc316b127416a70817a45c99aa6bde3981459f09c44b24f1c6ab63
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -266,40 +266,40 @@ statements:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-23e0473fb19ab475f57b02b864e0ab931df13ea603d56c1fd5cf8b48db45fa66
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ddc88eaddcdb984d7a3526a555fb7135c6405d798fda92ec8ebc7797f41b00b9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-527bd18016443094b964a9176e965cdaf6ca8a7245242f8d26a60dbfff894894
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e45fc0a7ed51caa009b85222e81ae85643b0f8cfbfa4787fd7df7c8fb017914a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -311,4 +311,4 @@ statements:
       study lists a publicly readable registration (gwa9e). Also: say_ru brought to say_en and the claim: the last sentence
       spoke of all hyperbolic-field studies, now only of the three identifiers checked; vxkum is named as a registration identifier.
       The API gives the same state on 2026-12-26.'
-checksum: 9f28569f4f5adb6eff6bd495d6daf840d73659d2f576b9cd1f79d9a384d4be05
+checksum: 24b301c7bb92b822be5dc1acae1f7daedd77be67d10acc362e5a58f401316443

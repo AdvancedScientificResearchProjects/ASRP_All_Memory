@@ -9,14 +9,13 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `daat-crystal.current-status`
 
-No verified state: the ecosystem map reports 10 DAAT crystals booked with shipment pending, and separately says that crystals were acquired by the executive cohort of an unnamed financial institution for a pilot in the testing phase (both owner-stated, not verified); as read on 2026-12-24, the map contains no delivery record.
+No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
-- **Say (EN):** The state of DAAT Crystal orders is not verified. The ASRP ecosystem map reports crystals booked with shipment pending and separately says that crystals were acquired by executives of an unnamed financial institution; both are the owner’s statements, not verified. As read on 24 December 2026, the map contains no delivery record.
-- **Говорить (RU):** Состояние заказов на DAAT Crystal не проверено. Карта экосистемы ASRP сообщает о заказанных кристаллах, отгрузка которых впереди, и отдельно говорит, что кристаллы приобрели руководители неназванной финансовой организации; то и другое — слова владельца, не проверено. По состоянию карты на 24 декабря 2026 года записи о поставке в ней нет.
-- **Replaces:** `daat-crystal.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Say (EN):** No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented.
+- **Говорить (RU):** Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено); поставка не задокументирована.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-daat-crystal.definition"></a>
 <a id="daat-crystal.definition"></a>
@@ -25,7 +24,7 @@ No verified state: the ecosystem map reports 10 DAAT crystals booked with shipme
 
 DAAT Crystal: a product name in the public ASRP ecosystem map, which describes it as a stack of crystal + Inspira-X + neurointerface [stated], links it to the patent applications KZ 2025/1095.1 (FBHFS) and KZ 2026/0347.1 (ASRP.drift), neither granted, and says that no results are published. The asrp.tech project pages read on 2026-12-25 present a DAAT Crystal study, not a product, and do not mention the stack. No spelled-out form of DAAT as an abbreviation was found in the public ASRP repositories searched on 2026-12-25; a school text dated 2020-10-21 uses the name "DAAT or Artificial Sephira" for an auction and shows a "Crystal DAAT Ver. 2.0", without saying whether it is the same product.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

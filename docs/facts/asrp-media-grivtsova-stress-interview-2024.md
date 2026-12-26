@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 In an ASRP.media interview Irina Grivtsova says that stress management is an important part of preparing for lucid dreams in the Banchenko algorithm, which includes her methodology, because "excessive tension can hinder the achievement of the necessary level of awareness during sleep".
 
-- **Status:** stated · **source support:** supports · **as of** 2024-12-26 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2024-12-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -28,7 +28,7 @@ In an ASRP.media interview Irina Grivtsova says that stress management is an imp
 
 Not for outside use (status: stated): The stress method is individually selected binaural-beat audio after an EEG, in 30-minute sessions; its effectiveness is the author's claim from her own practice, with no controlled study cited.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-26 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2024-12-26 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -45,7 +45,7 @@ Not for outside use (status: stated): The stress method is individually selected
 
 Not for outside use (status: stated): This interview has two statements that conflict, as worded, with standard neurophysiology: the spindle band in the sleep passage and a brain that "functions at a frequency of 20 Hz" in the stress passage. Its 1928 date for Berger's EEG of a sleeping person needs checking. The corrections are not sourced here, so do not reuse these statements without correction.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-26 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2024-12-26 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -62,7 +62,7 @@ Not for outside use (status: stated): This interview has two statements that con
 
 Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers "neurotraining with alpha rhythm" (binaural rhythms with individually selected frequencies, after EEG diagnostics); bylines: two ASRP.media authors, translation and editing Mykhailo Kapustin.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2024-12-26 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2024-12-26 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L308-L312
 - **Say (EN):** In December 2024 ASRP.media published an interview with the author of a binaural-rhythm method for working with stress; the interviewee says that the Banchenko algorithm for inducing lucid dreams includes this method.
 - **Говорить (RU):** В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах; по словам автора метода, алгоритм Банченко для вызывания осознанных снов включает этот метод.

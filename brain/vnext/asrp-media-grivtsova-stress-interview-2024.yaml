@@ -59,46 +59,46 @@ statements:
     source:
       source_id: s-279f09c7b7f0baba56106f3293c1b4ec9bf01862fa4df875e0dc18cf05e52ffe
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f07824dac1aa263b98377121a31786ec6019667cb5bd5e971c6182e61aa17135
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b5dae7f534c01555eb5264589e52c4dd4183bba45542a78a05077d5620b3b5de
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-fcefaf57a618353e2eaa6fd189b662f1b0ae9ab42da644b10622cd1dbf9c0648
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e092c82fc2c267725754d8743bf1f4742c99fb693a3c715069dab4ef2afffde6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-151b92e3babdd293f8b0e885b97181576393e2b865585d54598c0d15cce06b4f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -149,16 +149,16 @@ statements:
     source:
       source_id: s-d1ee4e1828cc53d477f317eb66ebd5e1b7311f0a5227ca302cfb0ecf87ae641c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -210,9 +210,9 @@ statements:
     source:
       source_id: s-c0e19404acdf15f29f9ac8b7f4880af97be7d27e263ab9d35ecd3b3feff50853
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -272,22 +272,22 @@ statements:
     source:
       source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -303,4 +303,4 @@ statements:
       sources. New version 2026-12-25: The interview dates "the EEG of a sleeping person" by Berger to 1928, not the first
       human EEG, so the date is no longer listed as an established error; the "20 Hz" sentence is placed in the stress passage
       (line 21) with its beta-rhythm wording, not in the sleep passage.'
-checksum: ec1f60039f8fe53df61b252e96118150c6d02bf6b47ecc96f65f572ca222b726
+checksum: 5b464e3a129bc667a142f51d68f40a341be9e791db778e717a1c29befc709120

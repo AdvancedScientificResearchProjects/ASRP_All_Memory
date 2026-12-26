@@ -55,28 +55,28 @@ statements:
     source:
       source_id: s-79c089d66988fa91c7101d8adbfa9a333b6a5e2131009781fd7b3e851d767d35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-a544099756929aab9ad187d15e92a2e91cc696920b21e80f2a5f3c0e9f0ff289
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cdbb3f20b7e9711acf07e8853d182e97b6da965ca2eab16baca0412ee61ec2f5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-09546ab1ecc950b318396dfe59c38bd45176c6168a30d3f59096119ad3bf1582
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -127,28 +127,28 @@ statements:
     source:
       source_id: s-a10675d4ff06f536d76676ce7168fb45bac1369b1093c1c236632ee0154842ac
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-931dab30e3c9dc704e8e6407093901a710c8cd7df5128678e4701a1a30843511
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bacb64e20885c0a42b73aed4d24ba62a337796a95b65ce8a6321463f2e79538e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c643a87c53c3f59c5c85ad570010d94d5974ac255e1de172c9801186ad0ebe18
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -162,4 +162,4 @@ statements:
     note: 'New version 2026-12-25: Siamon Piazolo says "This year’s hackathon was our very first", while Chang Cao says they
       saw the first Theta Hackathon in Prague the year before; these are statements of two different organisers. The questions
       and answers of these two interviews do not show whether ASRP took part in the hackathon.'
-checksum: c0b40fab26075f00284d30b3b173023ca6af290448d01fcdb359a8d0f9458867
+checksum: 1e4f3008faec649c047309ab49eff61b177805e71715fe3fa6042846108c7199

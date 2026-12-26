@@ -28,7 +28,7 @@ The paper gives the X-ray crystal structure of copper sulphate pentahydrate (CuS
 
 Crossref: Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934; 86 citing works in Crossref on 2026-11-20. An X-ray structure of copper sulfate pentahydrate.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1098/rspa.1934.0173
 - **Say (EN):** External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570.
 - **Говорить (RU):** Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A 146:570.

@@ -109,40 +109,40 @@ statements:
     source:
       source_id: s-c4fb25deb84bba02b2e8adc433b20f4dee2784c2a431067984ed97e33346b9db
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-154ce1ba0f1f0dda4bbca8d9bc4f98dd0f22bf69a6022e0243cd001d085a9650
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e4d9845326cf2019232aa3713b3803c8845661decb75a198bcb403f98a4752cb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-15f995c0084fd946a988967549205e562fa544434a3e073f65c0d36c3d87d7d0
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6143bd510f89d7c6270cec19b3024c7bb5d1cd54ef1d8c5879941f34d7827c77
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -152,4 +152,4 @@ statements:
       short versions now name the course; the pointer CHANGELOG.md:31 stays, it is right in the version the fact was pinned
       to on 2026-12-21 (commit c8c4bd8) and moved to line 36 only on 2026-12-24.'
     verified_by: agent:relready-2026-12-25
-checksum: b2d03d7e9d3b50a709c527559923b9ad21a8f840b67eb91c2118cf5062a92225
+checksum: 7095428d96cfb9fc241ebf9e5b64ea35235cdc45f1616c370c5654a4ad259095

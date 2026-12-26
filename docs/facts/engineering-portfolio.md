@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-08-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-08-20 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
@@ -140,7 +140,7 @@ The telephony delivery included a self-testing framework for the voice agent, ba
 
 The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP's own account and have not been independently verified. It is not the project list on asrp.tech (neuron portfolio), which shows 19 projects (as of 2026-12-25).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public

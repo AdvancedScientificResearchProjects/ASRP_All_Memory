@@ -55,46 +55,46 @@ statements:
     source:
       source_id: s-fd6344dcd4aa904b1f0d4ef5ca399f024f9df9313f4f305c787c8593a80167a6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-3eb60e44ed3a6fe21d6dcffef77a74d18e318aad57936b604e241b15c69c6c39
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-45932f39b8d332e013f9e59ce766125f5ce121a4a3feafa73ed819b1123ad24c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -149,21 +149,21 @@ statements:
     source:
       source_id: s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-91c115cf06f8872612747287878bb4cf4943942b6d950f13c09f874acd91263c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -174,4 +174,4 @@ statements:
     note: 'New version 2026-12-25: "No post date is recorded" was untrue: the press archive holds one post of the company
       page, of about 14 September 2025 (meta.yaml:5-12, live page checked 2026-12-25); references meta.yaml:5-12 and MEDIA_AND_CHANNELS.md:217
       added.'
-checksum: 0c968ba8ca54cf67a436e211c304e3bc2f645815bd18a18f2612b434ad7a7f99
+checksum: 4609b4e19fb6dcf04f3c9dcec25b15071b368b897a36a341eb380a25fb51fd32

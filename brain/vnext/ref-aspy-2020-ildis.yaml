@@ -50,16 +50,16 @@ statements:
     source:
       source_id: s-a0f68d15f66f6fff66a9fb0f18967d671eeab6dcdcda6aa66a0532fbe8e67de8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5f9c2ddd3f2409a3df6b4709c7dde3da0585fbe8797f0af399b8fae15a8e8f45
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -166,16 +166,16 @@ statements:
     source:
       source_id: s-a0f68d15f66f6fff66a9fb0f18967d671eeab6dcdcda6aa66a0532fbe8e67de8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-65d1da5a67cc38b246edbb9fa77b8c388106cf4216c088feb9811df790349a99
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -184,4 +184,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The editor instruction in say_en and say_ru is replaced by the finding itself: MILD after
       an alarm set 5 h after going to bed, 16.5 % on average over four groups, about one night in six.'
-checksum: fe64f558ed4f90c67f6502a4468117fee40af3b69375ba7309422ac89e450425
+checksum: d1a15006df76f884ee9af483b5229b159e717c1bbc96ce11be7d93ffb42e38da

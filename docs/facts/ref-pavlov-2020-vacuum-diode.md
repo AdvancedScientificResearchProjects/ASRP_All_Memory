@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The publisher page abstract says the article describes experiments on the high-current pulsed electron accelerator Terek-2 which "in their main features, reproduce the results obtained earlier in the Proton-21 laboratory", motivated by an attempt to test the hyperbolic-lens idea from an earlier paper by two of the same authors. The paper reports observations (anode destruction, elements not in the listed electrode composition), calls the finding on elements preliminary and leaves the mechanism open. It does not report a detected hyperbolic field. The standing of the Proton-21 results it reproduces was not checked in this pass.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **State of the source** https://journals.rudn.ru/metaphysics/article/view/26242: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** The authors of a 2020 paper on experiments at the Terek-2 electron accelerator report, on the destroyed anodes, chemical elements that were not found in the original anode material, and call this finding preliminary. They leave the question of the mechanism open and report no detection of a hyperbolic field. The Proton-21 results, which they say they reproduced, were not independently checked in this review.
@@ -26,7 +26,7 @@ The publisher page abstract says the article describes experiments on the high-c
 
 The article, in the journal Metafizika of the Peoples' Friendship University of Russia, reports exploratory accelerator experiments motivated by the idea of a "hyperbolic lens". Its authors say the experiments reproduce, in their main features, earlier results of the Proton-21 laboratory and leave the physical mechanism open, so it is not experimental confirmation of a hyperbolic field. A search of Crossref and OpenAlex on 2026-12-25 found no later publication that repeats these experiments.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** D. G Pavlov; S. S Kokarev; Yu. V Gorlova; A. V Lapshin; M. S Panchelyuga; V. A Panchelyuga
 - **Publisher:** Peoples' Friendship University of Russia
 - **Archive:** unknown
@@ -43,7 +43,7 @@ The article, in the journal Metafizika of the Peoples' Friendship University of 
 
 Crossref shows the paper in Metafizika (Metaphysics, RUDN University, ISSN 2224-7580), 2020 No. 4, pp. 115-125, 15 Dec 2020, six authors; 0 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **Say (EN):** External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.
 - **Говорить (RU):** Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.

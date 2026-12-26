@@ -47,7 +47,7 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -170,4 +170,4 @@ statements:
     note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-21
       (round 4 not_supported recheck): sample described as mainly students; group sizes and nights per Table 1 and Participants
       (MILD groups 11, 15 and 14, one night each; control 11, two non-consecutive nights).'
-checksum: ab17b312d10f2ea57fb903b8747a7ba7df5e7d43aade1b554cf06a585e881c69
+checksum: db8fec9b1dc0a3e89e7d916632b840ab8b6aff676d42b9f9030203efce421043

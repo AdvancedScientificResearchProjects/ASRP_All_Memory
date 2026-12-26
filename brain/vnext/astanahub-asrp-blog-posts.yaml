@@ -55,22 +55,22 @@ statements:
     source:
       source_id: s-4c16a503e294c8993a1818be0c92bec03a6df6dcc4ae8ca1b2871376e20adc90
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9823ecb13b1c5d5e065efd47ad01989b4d96335d4baa50f0ea7a4c11388a4b10
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-25eddf0cad11a2d38de93619c8b25c7d804535263b4370a78d17df4fe3b1e09e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -128,27 +128,27 @@ statements:
       source_id: s-6fdbb7c70606fec6f377e98c5991f2388ecb261ec2ba5b70787b3b9c8db8bf12
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-1f1ee7b765585d91f37ee289b7bb416bdf5edf4688896eae1333a00f8a2b0016
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -161,4 +161,4 @@ statements:
     note: 'New version 2026-12-25: Tproger date 2023-09-05 → 2023-10-05 (datePublished of the page); "dates, authors and full
       text NOT FOUND" now holds only for the BCI post, since the archived copy of the other gives its date, author and text;
       say_* name the two posts.'
-checksum: ebbd9dfea8866d312b8dd487503c3f345a7cdebd869cadce8635cdd8daae0225
+checksum: 02a36cf49b8ae05d5e93080be766355e300243442d93f55374a2dfc9de73b731

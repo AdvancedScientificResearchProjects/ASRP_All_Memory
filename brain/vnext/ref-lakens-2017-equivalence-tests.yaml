@@ -46,16 +46,16 @@ statements:
     source:
       source_id: s-39560b6738d8648f7a9d382a158889a6eac5a81373cc7a1208190396dd4e81ff
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unavailable
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: true
+      availability: pointer_off
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -103,9 +103,9 @@ statements:
     source:
       source_id: s-39560b6738d8648f7a9d382a158889a6eac5a81373cc7a1208190396dd4e81ff
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -119,4 +119,4 @@ statements:
       "Introduces" → "explains" (the paper is a primer on the procedure), and the say lines now carry the condition: a separate
       test against bounds from the smallest effect size of interest, not a nonsignificant result alone.'
     verified_by: agent:relready-2026-12-25
-checksum: 057fcc9521dfab78821b6303f676d12beaef0c5be940b26679e0a1f0e378b4c2
+checksum: 0d53942af21406055c044f6738707ed3e7141a9f894aac16ff9980cd34dfa74f

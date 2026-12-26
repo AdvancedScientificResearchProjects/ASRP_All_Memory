@@ -54,9 +54,9 @@ statements:
     source:
       source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
@@ -67,27 +67,27 @@ statements:
       level: LEVEL_U
     - source_id: s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -97,4 +97,4 @@ statements:
       One open reference added at the end: the Crossref record of the paper, which carries the issue year 2022; the wording
       is unchanged.'
     verified_by: agent:relready-2026-12-25
-checksum: 7eb01470ffa1ffcd9df0cbe27f51a352c2eaa0c84a7408b1c3da053c321ee57c
+checksum: 72fa07f44aad35608a01e00111e34a9b564d2b4a0dfec0d4322c7229ebeeecb1

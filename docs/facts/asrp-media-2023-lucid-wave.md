@@ -28,7 +28,7 @@ Not for outside use (status: stated): The induction method is described publicly
 
 Not for outside use (status: open): Safe to say: Aristotle noted that a sleeper can be aware that what he sees is a dream (On Dreams). Do not reuse the rest of the explainer.
 
-- **Status:** open · **source support:** supports in part · **as of** 2023-09-17 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2023-09-17 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md#L1-L28
 - **Say (EN):** Not for outside use (status: open): Safe to say: Aristotle noted that a sleeper can be aware that what he sees is a dream (On Dreams). Do not reuse the rest of the explainer.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Можно говорить: Аристотель отмечал, что спящий может сознавать, что видит сон («О сновидениях»). Остальное из статьи не использовать.
@@ -42,7 +42,7 @@ Not for outside use (status: open): Safe to say: Aristotle noted that a sleeper 
 
 Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko (co-author of the Blokhin interview); in the English texts 18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview "Mikhail Kapustin", and the dream-dictionary explainer carries no translator line.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2023-11-06 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L89-L91
 - **Say (EN):** In the English texts of the 20 ASRP.media pieces dated 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview spells the name Mikhail Kapustin, and the dream-dictionary article has no translator credit.
 - **Говорить (RU):** В английских версиях 20 материалов ASRP.media 2023 года перевод и редактура в 18 случаях подписаны Mykhailo Kapustin, в интервью Радуги имя написано как Mikhail Kapustin, а в статье о соннике подписи переводчика нет.
@@ -70,7 +70,7 @@ Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interv
 
 The dream-dictionary explainer presents the Arcanum12th Telegram bot as an electronic dream diary that stores dreams, keeps statistics, compares a user's dreams with those of other users and shows shared symbols; it says the bot "can also draw your attention to suppressed emotional state or stress". The gadgets explainer (2023-09-20) dates the bot's release to 2023 and lists it ninth after masks, EEG headbands, audio devices, apps, trackers, smart masks, VR and "dream manipulation devices".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-09-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -87,7 +87,7 @@ The dream-dictionary explainer presents the Arcanum12th Telegram bot as an elect
 
 Not for outside use (status: documented): Internal: a paragraph printed as the answer of Fan and Tan is nearly the same as a course participant's answer in another ASRP.media interview; probably an editing error, the cause is not stated. Do not use it as evidence that the Chinese researchers worked under Denis Banchenko's guidance.
 
-- **Status:** documented · **source support:** supports · **as of** 2023-06-01 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2023-06-01 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L21-L24
 - **Say (EN):** Not for outside use (status: documented): Internal: a paragraph printed as the answer of Fan and Tan is nearly the same as a course participant's answer in another ASRP.media interview; probably an editing error, the cause is not stated. Do not use it as evidence that the Chinese researchers worked under Denis Banchenko's guidance.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Внутреннее: абзац, напечатанный как ответ Фань и Тань, почти совпадает с ответом участницы курса в другом интервью ASRP.media; вероятно, это ошибка редактирования, причина в источниках не указана. Не использовать его как доказательство того, что китайские исследователи работали под руководством Дениса Банченко.
@@ -101,7 +101,7 @@ Not for outside use (status: documented): Internal: a paragraph printed as the a
 
 Interview "In the future, dreams will be prescribed as medicine" (2023-06-01, byline Irina Bukach) with two Chinese researchers named only as Professors Fan and Tan: they have worked on lucid dreaming about two years, have not yet induced a lucid dream in the laboratory, expect a combination of methods "from all four sections of the classification system" to work best, and name the main obstacle: "the difficulty in inducing lucid dreams and maintaining lucidity, which limits the size of our sample". The headline promise ("prescribed as medicine") does not appear in their answers.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-06-01 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2023-06-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -118,7 +118,7 @@ Interview "In the future, dreams will be prescribed as medicine" (2023-06-01, by
 
 Four history explainers of September 2023 on ASRP.media: Freud and LaBerge ("The History of Lucid Dreaming Research", 2023-09-16); Aristotle (2023-09-17); Ibn al-Haytham (2023-09-21); "Stephen LaBerge" (2023-09-27: MILD, reality checks, waking early and going back to sleep). The LaBerge piece says participants of his experiments "were able to freely communicate with researchers from a state of lucid dreaming" and names no study; the abstract of the 1981 paper by LaBerge and co-authors reports something narrower: 5 selected subjects gave signals agreed before sleep.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-27 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2023-09-27 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -165,7 +165,7 @@ Explainer "Blockchain, NFTs and science..." (2023-10-04) summarises the Moscow E
 
 Not for outside use (status: stated): The methods explainer has no references; cite the primary studies instead.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-10-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2023-10-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -182,7 +182,7 @@ Not for outside use (status: stated): The methods explainer has no references; c
 
 Not for outside use (status: stated): A 2023 interview with a lucid-dream fiction author describes dream-map folklore; both the English and the Russian versions mislabel the speaker. Practitioner lore, not research.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-05-18 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2023-05-18 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -215,7 +215,7 @@ Not for outside use (status: stated): A participant of the 2022 induction study 
 
 Not for outside use (status: stated): Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British journal".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2023-09-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

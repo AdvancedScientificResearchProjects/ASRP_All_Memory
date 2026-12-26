@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: stated): An AiF Samara item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the URL in the archive card leads to a different article, and the original page was found on 25 December 2026.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2022-01-18 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

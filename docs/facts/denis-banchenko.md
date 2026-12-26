@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/people/denis-banchenko.md) · [chro
 
 The author (Denis Banchenko) says that in 1996 he was among students of an experimental Kazakhstan specialty 'Non-Traditional and Renewable Energy Sources'.
 
-- **Status:** stated · **source support:** supports in part · **as of** 1996 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 1996 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -28,7 +28,7 @@ The author (Denis Banchenko) says that in 1996 he was among students of an exper
 
 In the series the author's name appears with the title 'Lord' (as 'Lord Denis Banchenko' / #LordDenisBanchenko).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -45,7 +45,7 @@ In the series the author's name appears with the title 'Lord' (as 'Lord Denis Ba
 
 The author (Denis Banchenko) says his childhood events took place in the city of Jambyl (now Taraz), Kazakh SSR.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -62,7 +62,7 @@ The author (Denis Banchenko) says his childhood events took place in the city of
 
 The author (Denis Banchenko) says he read Soviet popular-science magazines as a child and was fascinated by brochures of the Znanie publishing house, the first being on the destroyer 'Eldridge' in the 'Question Mark' series.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -79,7 +79,7 @@ The author (Denis Banchenko) says he read Soviet popular-science magazines as a 
 
 The author (Denis Banchenko) says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-22 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-22 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -96,7 +96,7 @@ The author (Denis Banchenko) says an acquaintance introduced him to Nikolai Kozy
 
 The author (Denis Banchenko) writes that later, after an event in his childhood, he 'would immerse myself in this topic completely' (the topic of UFOs), and in another part that he 'delved into' the issue of the reply to the Arecibo message 'as part of a serious scientific study'.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -127,7 +127,7 @@ Banchenko's ORCID iD is 0000-0002-1286-2981.
 
 The series embeds, in parts six and seven, a two-part podcast ('Podcast Lord Denis Banchenko') interview with a psychologist about higher and extraterrestrial civilizations.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2021-06-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -175,7 +175,7 @@ In 2020 Banchenko wrote about running an online course "The Art of Dreaming - Th
 
 The author (Denis Banchenko) says he later lived for about seven years close to wild nature, keeping his own owl, falcon and hawk.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -192,7 +192,7 @@ The author (Denis Banchenko) says he later lived for about seven years close to 
 
 Banchenko is named as the author of the 'How I found my way home' series (June 2021).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

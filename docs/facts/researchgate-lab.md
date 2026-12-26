@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
 - **State of the source** https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko: not checked automatically
 - **Say (EN):** Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy.
@@ -26,7 +26,7 @@ Whether the ASRP lab page on ResearchGate is currently active is not established
 
 ASRP's public pages link a ResearchGate lab page (reach: academic) and a founder profile of Denis Banchenko, and the Research Hub says that author profiles exist there; the lab page returned 403 to the automated check of 2026-11-17, so it was not verified.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

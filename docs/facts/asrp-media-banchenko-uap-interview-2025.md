@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 He says: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed" and names Mozart, Bach, Beethoven and contemporary composers and poets, adding: "It seems to me that we will be evaluated based on them."
 
-- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -44,7 +44,7 @@ Not for outside use (status: stated): Risky money framing for ASRP.art (art as i
 
 Not for outside use (status: stated): Risky: the 2025 interview asserts extraterrestrial contact, hidden bases and a secret artefact market as fact, with no evidence. Never quote on a campaign page.
 
-- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -61,7 +61,7 @@ Not for outside use (status: stated): Risky: the 2025 interview asserts extrater
 
 On gravity he presents gravitoelectromagnetism (the weak-field analogy with electromagnetism in general relativity) as "proven" and "confirmed by the Gravity Probe B mission" (the 'dragging' of space by the rotating Earth), then adds that "official science hides this topic" and links electrogravity papers, one of which he calls "a hypothesis"; "two types of gravity" is his phrasing for the gravitoelectric and gravitomagnetic parts.
 
-- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -78,7 +78,7 @@ On gravity he presents gravitoelectromagnetism (the weak-field analogy with elec
 
 Not for outside use (status: stated): Risky health framing (extrasensory competence in medicine); keep out of campaigns.
 
-- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -95,7 +95,7 @@ Not for outside use (status: stated): Risky health framing (extrasensory compete
 
 Not for outside use (status: stated): Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -112,7 +112,7 @@ Not for outside use (status: stated): Do not repeat statements that named compan
 
 Speaking of the article on dream synchronisation, he says "we try to use the scientific 'meme theory' to synchronize brain rhythms among groups of people" but do not take existing memes: "we create our own memes. The initial idea was this. In closed groups, we came up with our own jokes, our own short phrases, and took little-known works of art."
 
-- **Status:** stated · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -161,7 +161,7 @@ Not for outside use (status: stated): Short-video figures (15-45 s, ~40% memory)
 
 Long first-person interview with publication_date 2025-08-10 (topic tag "Lucid Dreaming", no byline in the English text) covering short-video attention capture, "blocked" science topics, prehistoric civilisations, races, extraterrestrial civilisations, UAP reverse engineering and the EG&G company lineage, ASRP.art, gravitoelectromagnetism and time travel. The interviewee is Denis Banchenko, Founder & CEO of ASRP, and ASRP.media is ASRP's own media.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L1-L331
 - **Say (EN):** In August 2025 ASRP.media, ASRP's own media outlet, published a long interview with ASRP's founder on attention, UAP and art.
 - **Говорить (RU):** В августе 2025 года ASRP.media, собственное медиа ASRP, опубликовало большое интервью основателя ASRP о внимании, UAP и искусстве.

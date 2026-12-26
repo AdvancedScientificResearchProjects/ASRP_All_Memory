@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/pub-grivtsova-stress.md) �
 
 American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9. The PDF prints: received 15 Aug 2024, accepted 25 Aug 2024 (ten days from receipt to acceptance), published 5 Sep 2024; the publisher's article page gives 26 Aug 2024 as the publication date (checked 2026-12-25). The citation line in the PDF gives pages 1-11, while the PDF has 15 pages and the publisher's page and Crossref give 1-15. The PDF names five authors.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** The paper on Grivtsova's method for diagnosing and managing stress was published in 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9. The PDF gives 5 September 2024 as the publication date; the journal's web page gives 26 August 2024.
 - **Говорить (RU):** Статья о методике Гривцовой для диагностики стресса и управления им опубликована в 2024 году в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9. В PDF указана дата публикации 5 сентября 2024 года, на странице журнала — 26 августа 2024 года.
@@ -25,7 +25,7 @@ American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 20
 
 Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD; ResearchGate 394039715.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
@@ -42,7 +42,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 
 Not for outside use (status: documented): The paper charts EEG readings of selected participants and values by group of participants, without statistical tests or group sizes; it does not establish that the method works.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper charts EEG readings of selected participants and values by group of participants, without statistical tests or group sizes; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье на графиках приведены показатели ЭЭГ отдельных участников и значения по группам участников, без статистических проверок и без численности групп; эффективность метода она не устанавливает.
@@ -56,7 +56,7 @@ Not for outside use (status: documented): The paper charts EEG readings of selec
 
 Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers HTTP 404); its earlier state is not known.
 
-- **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
 - **State of the source** https://doi.org/10.31219/osf.io/trbq5: source no longer opens (checked 2026-12-24)
 - **Say (EN):** Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers HTTP 404); its earlier state is not known.
@@ -71,7 +71,7 @@ Original claim refuted. Correction — The preprint is online at https://osf.io/
 
 Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
@@ -88,7 +88,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 
 Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.

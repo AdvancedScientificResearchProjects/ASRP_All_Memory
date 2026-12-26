@@ -123,15 +123,15 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-bb2b57d3f98336cca172968f533808d4bc02cb6902d0d7859331babca7f12b30
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -268,4 +268,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: 262f676c884354ca5fec856a4dcec8f41186557ef99b769549675ca2212be72e
+checksum: c2c1e9262e95398ac108255ac5b5d1f7346c230d256a5ba7c2aed8de4eb9cacd

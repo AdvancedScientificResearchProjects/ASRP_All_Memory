@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Kapusta.money is described on its site page as a means of settlement and a cryptocurrency, and in the ASRP ecosystem map also as a rating system; according to the same map, as read on 2026-12-25, no token is issued and no exchange is live. What is recorded as existing in internal ASRP materials is an internal activity counter.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -28,12 +28,11 @@ Kapusta.money is described on its site page as a means of settlement and a crypt
 
 Kapusta: an internal activity counter in ASRP services (code: integer balance, +1 per published dream); 'rating substrate on QRL' is [design], not implemented.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** In ASRP's services Kapusta is recorded as an internal activity counter (as of 19 November 2026). The asrp.tech page also describes a blockchain-based cryptocurrency version, in the present tense, but ASRP's own public ecosystem map (second quarter of 2026) marks Kapusta.money and its quantum-resistant ledger as a concept.
-- **Говорить (RU):** В сервисах ASRP Kapusta записана как внутренний счётчик активности (на 19 ноября 2026 года). На странице asrp.tech описана, в настоящем времени, и версия с криптовалютой на блокчейне, но открытая карта экосистемы самой ASRP (второй квартал 2026 года) помечает Kapusta.money и её квантово-устойчивый реестр как концепцию.
-- **Replaces:** `kapusta-money.definition@2026-11-19`
+- **Say (EN):** Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
+- **Говорить (RU):** Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

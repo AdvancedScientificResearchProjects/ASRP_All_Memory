@@ -290,22 +290,22 @@ statements:
     source:
       source_id: s-750a71b6c826599ad8ae2c249e09c91a1d5f86eacd6114648f534e6dfb17ecb1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-fd53d141ffc5a233ed3ade5cbe71f8927bbf8ecbe89f217d8be523b1613a9886
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ce6a93ad42aa3a409ccd4bf057c9e1a7405d07e22bd8365d2fbacaa57c618123
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -319,4 +319,4 @@ statements:
     note: 'New version 2026-12-25: "Silicon-based life research from 1969" corrected: the 1969 work named in the text is about
       silicon in carbon-based life, silicon-hydrogen life is mentioned apart as theories without a date; "human-like" → "identical
       to the human one", as in the text.'
-checksum: 9272cae46e1bda73fc4a9cd05ed8fd71aa6608ef9bac6229ba4b76eb02a91296
+checksum: 7ba3b8d59b52f9aab8f1ce991518a13c994e0286f2ada90671b1df8ba0be7d9b

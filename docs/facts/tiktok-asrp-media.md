@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The account shows 10 videos; the newest is from 2025-08-13 (date derived from the video ID), more than a year before the check.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** tiktok.com
 - **Archive:** unknown

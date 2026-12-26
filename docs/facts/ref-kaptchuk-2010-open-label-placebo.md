@@ -25,7 +25,7 @@ The abstract reports a two-group, three-week randomised trial at one centre with
 
 The trial was run at one centre with 80 patients with irritable bowel syndrome over three weeks, on self-reported symptoms. Patients openly given placebo pills with a persuasive rationale improved more than patients given no treatment with the same contact with practitioners; the trial did not test expectation separately. It is no basis for a health promise about any object.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Ted J. Kaptchuk; Elizabeth Friedlander; John M. Kelley; M. Norma Sanchez; Efi Kokkotou; Joyce P. Singer; Magda Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo
 - **Publisher:** Public Library of Science (PLoS)
 - **Archive:** unknown

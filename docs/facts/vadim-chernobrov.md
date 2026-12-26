@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 RU patent application 2003110067, which names A. V. Frolov and V. A. Chernobrov as inventors, was discontinued (2005) and not granted; this is an archive statement.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/README.md#L224
 - **Say (EN):** According to the archive, proceedings on RU application 2003110067, which names Frolov and Chernobrov as inventors, ended in 2005 without a grant.
 - **Говорить (RU):** По архиву, делопроизводство по заявке RU 2003110067, где изобретателями указаны Фролов и Чернобров, прекращено в 2005 году, патент не выдан.

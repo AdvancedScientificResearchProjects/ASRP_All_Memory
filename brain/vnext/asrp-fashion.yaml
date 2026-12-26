@@ -55,34 +55,34 @@ statements:
     source:
       source_id: s-3689d4c9ab094c65062ff220ed3256bf6f0305b230f4b287c598fed840dbeb8b
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bd488f12ae6e04e44255ec1875c2508da14ed4b25a78973def00edb22dee0d99
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c1f0b30739ce3f5f5cbccab77abe4928fe2d792e3130672719bb277c07a39424
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f99d8a8de45658d1747fba822095dbd7c6921839e71826b3050e73ceec4317e3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -96,4 +96,4 @@ statements:
     note: 'New version 2026-12-25: The text did not name the product, said "no prototype is documented" without place or date,
       and left out that the map also states such textiles are produced (stated, not re-checked there); added, with the two
       map lines.'
-checksum: f51de200ef3aa055940285b87cb7c10644c6b5a5cf1b37afb1116894444bce89
+checksum: 6e3e090de96e5bd5b24c4e91ae958b3d7d1ec1110ea33f512816d009e5a28930

@@ -60,26 +60,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     - source_id: s-c6788038bc7bc6b452c166622b4a0ce02b7558a71bdcc8deaec67212eeb22928
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: pointer_off
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -137,22 +137,22 @@ statements:
     source:
       source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c6788038bc7bc6b452c166622b4a0ce02b7558a71bdcc8deaec67212eeb22928
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f3733cd656bcc3c209ccc049aef52795bdcd089e22ceff8b9dad47f73443a34e
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -220,4 +220,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
-checksum: f93d67ff018e83bb1f3a93ed6eeb0a2a51f530df97d9318364f69123e337fe6d
+checksum: 3c59b16223d515448cd584d045739ebc954a88d42be69b84be54df57a34b65a8

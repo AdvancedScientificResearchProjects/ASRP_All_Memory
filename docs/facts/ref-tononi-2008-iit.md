@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008 has DOI 10.2307/25470707 (Crossref-verified 2026-07-14: title, author and year match); an external work, NOT an ASRP work.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-14 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-14 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.2307/25470707
 - **Say (EN):** External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707.
 - **Говорить (RU):** Внешняя работа: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707.

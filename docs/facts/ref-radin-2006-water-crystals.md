@@ -22,7 +22,7 @@ Not for outside use (status: documented): See the correction in the linked recor
 
 Radin et al. 2006 (M. Emoto is a co-author) is a pilot test under double-blind conditions: 100 independent judges rated images of ice crystals for aesthetic appeal, and the abstract reports higher scores for the "treated" water (P = .001, one-tailed), "lending support to the hypothesis". ASRP's critical reading differs from the authors' conclusion: one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Dean Radin; Gail Hayssen; Masaru Emoto; Takashige Kizu
 - **Publisher:** Elsevier BV
 - **Archive:** unknown
@@ -39,7 +39,7 @@ Radin et al. 2006 (M. Emoto is a co-author) is a pilot test under double-blind c
 
 Crossref and PubMed (PMID 16979104): Explore (NY) 2(5):408-411, Sept 2006; M. Emoto is a co-author.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
 - **Say (EN):** External reference: Radin et al. 2006, Explore 2:408.
 - **Говорить (RU):** Внешняя работа: Radin и др., 2006, Explore 2:408.

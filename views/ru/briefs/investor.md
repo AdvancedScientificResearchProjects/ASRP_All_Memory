@@ -90,7 +90,7 @@
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- Хаб патентов ASRP указывает, что заявки поданы исследователями ASRP как физическими лицами и что передача прав компании не задокументирована (на 6 июня 2026 года). (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена. (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
 - Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты. (с оговоркой) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - В ASRP Patents Hub перечислены 7 патентных заявок, а не патентов; ни по одной из них выдача патента не задокументирована на дату источника в каждой карточке (самая поздняя — 14 июля 2026 года), после этих дат ничего не подтверждено. (с оговоркой) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration. (с оговоркой) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
@@ -157,7 +157,7 @@
 
 <details><summary><b>Товарный знак ASRP, свидетельство РК № 94456</b> (1)</summary>
 
-- По сообщению собственного медиа ASRP, логотип ASRP зарегистрирован как товарный знак в Казахстане, свидетельство № 94456 от 30 сентября 2024 года; речь о логотипе, а не о продукте. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
+- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
 
 </details>
 
@@ -167,7 +167,7 @@
 <details><summary><b>US-копирайты</b> (3)</summary>
 
 - Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>[us-copyrights.four-registrations](../../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
-- В патентном хабе ASRP перечислены три регистрации авторских прав США; две из них хаб связывает с семействами патентных заявок, а о третьей, Body Food System, пишет, что патентная заявка не подтверждена (на 21.12.2026). В более широком перечне этой памяти есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 - TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>[us-copyrights.not-a-patent](../../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>

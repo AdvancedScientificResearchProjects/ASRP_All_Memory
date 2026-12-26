@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ASRP's website says ASRP is accredited in the 'Tesla for Business corporate program' (collaborations page) and dates the Tesla Business Program accreditation to 2025-08-22 (chronology page). ASRP's ecosystem README, with the same date, calls the item a registration in a business-customer programme, not an accreditation, partnership or contract, and grades it NOT VERIFIED (both read on 2026-12-25).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -28,7 +28,7 @@ ASRP's website says ASRP is accredited in the 'Tesla for Business corporate prog
 
 ASRP's ecosystem README lists a Tesla Business Program registration dated 2025-08-22, calls it a business-customer programme, not an accreditation or partnership, and grades it NOT VERIFIED (read on 2026-12-25).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2025-08-22 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-22 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

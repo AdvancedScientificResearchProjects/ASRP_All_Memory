@@ -27,7 +27,7 @@ A public site is online with a catalogue of three works and no creation records;
 
 The article 'Awakening of art: creativity through lucid dreams...' appeared in the magazine 'Russkaya Galereya XXI' no. 6/2024, pp. 66-69 (panor.ru). The published annotation names ASRP; whether the text names ASRP.art was not checked.
 
-- **Status:** stated · **source support:** supports · **as of** 2024 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2024 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

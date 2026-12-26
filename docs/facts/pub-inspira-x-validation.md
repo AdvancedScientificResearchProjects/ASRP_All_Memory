@@ -24,7 +24,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 5 of 12 percentages checked in tables 1-3 do not recompute when the change is divided by the value before (tolerance 0.5 percentage points; for example RR in table 3: stated 32.00 %, recomputed 27.6 %). Four of the five, all in table 3, match the change divided by the midpoint of before and after; the fifth, QoL in table 2 (stated 19.11 %), fits neither rule, and the article names no rule. The Inspira-X row of table 4 differs from the changes in tables 1-2.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** In the Inspira-X article, 5 of 12 percentages checked in its tables do not recompute from the value before: four of them match another base (the midpoint of before and after), one fits neither, and the article does not name the base it uses.
 - **Говорить (RU):** В статье об Inspira-X 5 из 12 проверенных процентов в таблицах не сходятся при пересчёте от значения «до»: четыре из них соответствуют другой базе (середине между «до» и «после»), один не подходит ни к той, ни к другой, а сама статья базу расчёта не называет.
@@ -38,7 +38,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 Original claim refuted. Correction — The ASRP Science article on Inspira-X describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Original claim refuted. Correction — The ASRP Science article on Inspira-X describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В статье ASRP Science об Inspira-X описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства.
@@ -52,7 +52,7 @@ Original claim refuted. Correction — The ASRP Science article on Inspira-X des
 
 'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback' has self-published DOI 10.66082/asrp-2026-001 (article header 'Sept. 13, 2025', journal DB record 2026-04-11; title checked against Crossref).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -69,7 +69,7 @@ Original claim refuted. Correction — The ASRP Science article on Inspira-X des
 
 The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries the year 2026.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -85,7 +85,7 @@ The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 
 
 The article reports no output identified as coming from the Inspira-X device itself: no belt trace, no chest-to-abdomen ratio, no adherence or session log. It gives SpO2, respiratory rate, heart rate, spirometry, dyspnea (mMRC scale) and quality-of-life results without naming the measuring devices or saying who measured, so it does not show whether any reading, respiratory rate for example, was taken from Inspira-X.
 
-- **Status:** documented · **source support:** supports · **as of** 2025-09-13 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-13 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** The pilot article on Inspira-X reports no output identified as coming from the device itself and does not say which devices its physiological readings were measured with.
 - **Говорить (RU):** В статье о пилотном исследовании Inspira-X нет данных, обозначенных как полученные с самого устройства, и не указано, какими приборами измерены физиологические показатели.
@@ -99,7 +99,7 @@ The article reports no output identified as coming from the Inspira-X device its
 
 Not for outside use (status: documented): The article computes its percent changes two different ways in two tables.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: documented): The article computes its percent changes two different ways in two tables.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
@@ -112,7 +112,7 @@ Not for outside use (status: documented): The article computes its percent chang
 
 ASRP's public publication list gives ResearchGate publication id 404163473 for the self-published article 'Clinical Validation of the Inspira-X System'. The ResearchGate page itself could not be opened for checking (HTTP 403 on 2026-12-25).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** www.researchgate.net
 - **Archive:** unknown
@@ -130,7 +130,7 @@ ASRP's public publication list gives ResearchGate publication id 404163473 for t
 
 Not for outside use (status: documented): The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-09-13 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-13 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: documented): The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.

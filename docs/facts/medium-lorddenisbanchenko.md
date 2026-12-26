@@ -28,7 +28,7 @@ The newest post in the account feed at the check was dated 2023-05-28.
 
 Not for outside use (status: stated): A dormant Medium mirror of interviews.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

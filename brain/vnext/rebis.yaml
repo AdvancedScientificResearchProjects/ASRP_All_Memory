@@ -43,9 +43,9 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -58,4 +58,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: "No repo docs" removed: the cited page does not say it, and public ASRP repositories do
       hold texts that name Rebis (2026-12-25).'
-checksum: c7ca580a218232384ec094648a381ff70b6761363145729aac10db9f992e81a0
+checksum: e9b00d8deb5afce4773cd329514fa295b49370e00206b5d61fd853b8790746fe

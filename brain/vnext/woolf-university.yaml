@@ -45,9 +45,9 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -60,4 +60,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Statement about a repository "woolf" removed (not in the cited source); "partner" → the
       literal wording of the page, "has collaborated with Woolf"; page re-read 2026-12-25.'
-checksum: 684c010d7308668c9d3e171b0216c2b716236650272ec30b37c1bea5bec619fb
+checksum: 5451c5b0704a17a78f804bd8034e1bc77bfbd9514ec5cd41d578205f7f970c74

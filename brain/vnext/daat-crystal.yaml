@@ -14,8 +14,7 @@ sources:
   s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:141
   s-216ae5694d02bc05a53c5fe2cae4dbf921e84205e8ac5a688435a59415fe49ee: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:143
   s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f: sources/ecosystem-map/docs/VALUATION.md:46
-  s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9: sources/ecosystem-map/README.md:644
-  s-2fa47401b70257baa25fbea17c8af193bba30ffaa402ae36037cef8152aea95d: sources/ecosystem-map/docs/TRACK_RECORD.md:44
+  s-523857b7b732697d2896b0bb68c32235a27f84afd48193091bbaa18b3a50dee3: sources/ecosystem-map/README.md:307
 statements:
 - id: daat-crystal.definition
   revision: 6c9dacf9dd23025014dcd55aa6d205b659cbcbd2653c36d955f663e515c3b766
@@ -57,33 +56,33 @@ statements:
     source:
       source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-1055b3ba58b8bf4bff3f1d162bd04e7ac1756a42d4bc2472c7a44914b4583e3c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-161b044467dcc58bfac34891d3c37f668e0750eee966fcae6291d0742aa79473
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-216ae5694d02bc05a53c5fe2cae4dbf921e84205e8ac5a688435a59415fe49ee
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -98,7 +97,7 @@ statements:
     note: 'New version 2026-12-25: The stack is stated in the public ecosystem map, not on the website: the origin is corrected
       and public sources replace the closed reference; the site pages read on 2026-12-25 describe a study.'
 - id: daat-crystal.current-status
-  revision: df9b71c688999fe9fbd48e8d4b02ec3db55fae5add52f68c7465c13080d597eb
+  revision: c1c390bcca00437885f7eee5ba9b05b53d1490421079cc27b4951462f641845d
   order:
   - id
   - claim
@@ -112,54 +111,39 @@ statements:
   - say_ru
   - supersedes
   - origin
-  - verified_by
-  - note
   assertion:
-    claim: 'No verified state: the ecosystem map reports 10 DAAT crystals booked with shipment pending, and separately says
-      that crystals were acquired by the executive cohort of an unnamed financial institution for a pilot in the testing phase
-      (both owner-stated, not verified); as read on 2026-12-24, the map contains no delivery record.'
+    claim: 'No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no
+      delivery is documented.'
     status: open
     external: caveat
-    say_en: The state of DAAT Crystal orders is not verified. The ASRP ecosystem map reports crystals booked with shipment
-      pending and separately says that crystals were acquired by executives of an unnamed financial institution; both are
-      the owner’s statements, not verified. As read on 24 December 2026, the map contains no delivery record.
-    say_ru: Состояние заказов на DAAT Crystal не проверено. Карта экосистемы ASRP сообщает о заказанных кристаллах, отгрузка
-      которых впереди, и отдельно говорит, что кристаллы приобрели руководители неназванной финансовой организации; то и другое
-      — слова владельца, не проверено. По состоянию карты на 24 декабря 2026 года записи о поставке в ней нет.
+    say_en: 'No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no
+      delivery is documented.'
+    say_ru: 'Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не
+      проверено); поставка не задокументирована.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-25'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-24
-    supersedes: daat-crystal.current-status@2026-12-24
+    supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9
+    - source_id: s-523857b7b732697d2896b0bb68c32235a27f84afd48193091bbaa18b3a50dee3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-2fa47401b70257baa25fbea17c8af193bba30ffaa402ae36037cef8152aea95d
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions:
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Pointer corrected: README.md:307 (product description) -> 644; the second, differing report
-      of the same map (TRACK_RECORD.md:44, crystals already acquired) was added; the negative now says where it was looked
-      for and as of when, and the product is named.'
-checksum: 087c78a95fdcb7124187788c18705224d1886bf951650fb50a2bcdfa17cf461a
+  extensions: {}
+checksum: 45cc1736d47fe7b98aa15d9e72d013e165acf8305e5e9d14ccf21543ac39d697

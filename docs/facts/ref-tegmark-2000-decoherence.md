@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain, against dynamical time scales of about 10^-3 to 10^-1 s, for neuron firing and for microtubule excitations, and concludes that this "disagrees with suggestions by Penrose and others that the brain acts as a quantum computer". Hagan, Hameroff and Tuszynski (2002) disputed the microtubule estimate and, for the Penrose-Hameroff (orch. OR) model, calculated 10^-5 to 10^-4 s.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed the estimate for microtubules in a 2002 paper and calculated 10⁻⁵–10⁻⁴ s for the Penrose–Hameroff model.
 - **Говорить (RU):** По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский в статье 2002 года оспорили оценку для микротрубочек и получили 10⁻⁵–10⁻⁴ с для модели Пенроуза — Хамероффа.

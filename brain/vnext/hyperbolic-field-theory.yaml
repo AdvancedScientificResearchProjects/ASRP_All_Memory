@@ -63,34 +63,34 @@ statements:
     source:
       source_id: s-48f592eeff72e4be7e99e31974bd7134519107a0d364cefc920d5549466990ba
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -145,64 +145,64 @@ statements:
     source:
       source_id: s-493f6c50eec047055423e42269857b7a050574db034b57eebaf4e33aeaf80d06
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-5bf259603c6a69f0670615bb794cf27095f74af9506fb0268d65499631e99da7
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-fb44c76c21af8773b065f323b84ff94852a9e439d3953fea119a5b0f3e137015
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-0d88f79ed45f06ca3ebe38c505b2dd09d334121f97b7e3a9f1d346b745819aee
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -212,4 +212,4 @@ statements:
     note: 'New version 2026-12-25: "the next ASRP texts are" the interview of 2025-03-12 and the filing of 2025-11-08 → "later
       ASRP texts include", with the interview of 2025-08-10 and the article of 2025-09-29 that were left out; "earliest" and
       "first" → "earliest found", with the place and date of the search; public references added for each date.'
-checksum: 532629c368294c9675adc08180ab1e5479d9e2cc299565233b120015793c55ef
+checksum: 5677bd39692f10825cfdc1e9d28bd3ec7f4376a59172346d735ba6703ba67c22

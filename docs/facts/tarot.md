@@ -24,7 +24,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 ASRP_Courses_Catalog lists the course "Tarot: Semiotics and Hermeneutics" (the catalog's short name; the full title is on the school site) as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is a multi-module programme (6 modules, 25 lessons).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/tarot.yaml#L6
 - **Say (EN):** As of 21 Dec 2026 the course "Tarot: Semiotics and Hermeneutics" is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. The ASRP course catalog describes it as practice and the school's author's approach, not a scientifically confirmed method.
 - **Говорить (RU):** На 21.12.2026 курс «Таро: семиотика и герменевтика» продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый метод.

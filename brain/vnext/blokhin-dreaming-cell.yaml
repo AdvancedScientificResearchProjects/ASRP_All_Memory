@@ -58,39 +58,39 @@ statements:
     source:
       source_id: s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-730113d16a13872cb66321827cc870e35d822c1dc4ccaf82ae3816852fb9d63f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-10f1d5bd9f127a925c5073500ec289f5ca749c2a47de2e24966c3359b02fac95
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-39cf57d0e0ef724e6cf560db812ce06a26e50279990c3ef14c76cda7c0772937
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -105,4 +105,4 @@ statements:
     note: 'New version 2026-12-25: The co-authors are separated: Tsesarsky for the theory behind the concept, Dorokhov only
       for Blokhin''s sleep studies; the concept is described in the paper''s words, and public sources replace the closed
       reference.'
-checksum: 13d7b021880623851e411c1aba2623e9685c19256a6d4a0f64c6c243db9aac05
+checksum: a8d52817d02042ee1fc77cdb83f6a969a4527ea5fe8be198c43e8dec9f9ba566

@@ -117,9 +117,9 @@ statements:
     source:
       source_id: s-41e9f10c12ecac8be344ca2f7b6dc0646ee31bd42bbfa3247fc5e6aecce0d939
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -169,9 +169,9 @@ statements:
     source:
       source_id: s-3cda544db0fff5a702cf2862b33f0f66eb372d60d51efc538a6063e111a25455
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -225,16 +225,16 @@ statements:
     source:
       source_id: s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-58a79fb89339aad8382009accc309ebf42333cd75e55c58f4e8ebe3904bdc621
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -286,9 +286,9 @@ statements:
     source:
       source_id: s-45276a1f3ccee96ad9782f9545681d90f2054759c0b19e6249c9fa67fe2bd0f2
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -341,16 +341,16 @@ statements:
     source:
       source_id: s-3780ef95a3bf9d2472d9a61cd86eeaad72578e6e8ce9c6546c63f6df786ee70c
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5889e185cfa9a6ec98faf44f8788a36a1825499924b4749ed76f2718dc88119f
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -454,9 +454,9 @@ statements:
     source:
       source_id: s-d9fb3b5f8c05f61fd9f331dcab4ffd53c8a7b30ef4d8b0c504502893e410152c
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -470,4 +470,4 @@ statements:
     note: 'New version 2026-12-25: Say_en/say_ru now name the language question, keep his hedge ("should in principle be possible"
       instead of a flat "could at most rehearse") and give his own disclaimer instead of "speaks as a sport scientist"; the
       claim and the source are unchanged.'
-checksum: 7651535c5f82a7c99dd5a21f8a18f14de55078392820ccc0aa8c25be7621ae8f
+checksum: ee0c99dace99e1e48d3f822d5e3cecf42c8aed62baaa860b635915e9c6ccb1fe

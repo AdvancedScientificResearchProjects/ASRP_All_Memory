@@ -41,7 +41,7 @@ Not for outside use (status: stated): The 2020 lecture on adrenochrome names fou
 
 Not for outside use (status: documented): Two lectures of the dreaming course quote Castaneda's books and refer to him when they introduce the assembly point and the cocoon.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-03-15 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2021-03-15 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L85
 - **Say (EN):** Not for outside use (status: documented): Two lectures of the dreaming course quote Castaneda's books and refer to him when they introduce the assembly point and the cocoon.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Две лекции курса по сновидениям цитируют книги Кастанеды и ссылаются на него, когда вводят «точку сборки» и «кокон».
@@ -55,7 +55,7 @@ Not for outside use (status: documented): Two lectures of the dreaming course qu
 
 The lecture "Assembly Point" (course "The Art of Dreaming", "First Gates", hub date 2020-11-07) distinguishes degrees of shift: a slight shift changes opinions and is "easily achieved" through another person or even food; a stronger shift changes how the everyday world is seen and is linked to psychoactive substances; a very strong "shift" is said to move a person into another world; madness is "random and uncontrolled" shift, magic is "conscious and controlled management" of it. Three kinds of attention are then listed, the second with "up to 600 positions".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -72,7 +72,7 @@ The lecture "Assembly Point" (course "The Art of Dreaming", "First Gates", hub d
 
 The lecture names "fragmentarity": after a strong shift the previous world and perception become unavailable and only a memory remains "or not even memories, if memory is not trained enough"; in certain strong altered states, such as sleep, lucid dreaming, deep meditation or the action of strong psychotropic substances, and in any other state that causes a strong shift of the assembly point, a person may lose full self-identification together with the memories of life before the shift, because of breaks in awareness, memory and perception.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L219
 - **Say (EN):** A 2020 lecture says that after a strong "assembly point" shift even memories of the previous world may be gone if memory is not trained enough.
 - **Говорить (RU):** По лекции 2020 года, после сильного сдвига «точки сборки» от прежнего мира может не остаться даже воспоминаний, если память недостаточно тренирована.
@@ -86,7 +86,7 @@ The lecture names "fragmentarity": after a strong shift the previous world and p
 
 About half of the lecture is a Wikipedia-linked tour of the camera obscura in history (Mozi, Ibn al-Haytham, Roger Bacon) and of extra dimensions (Kaluza 1919, Klein 1926, string theory, Calabi-Yau, branes), ending in the analogy "like a gravitating mass curving space, the assembly point gathers the world threads onto itself". It is an analogy, not a derivation.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L211
 - **Say (EN):** The lecture "Assembly point" from the course "The Art of Dreaming" compares its "assembly point" with the hole of a camera obscura and with a gravitating mass, and retells the physics of extra dimensions alongside; these are analogies, not a derivation.
 - **Говорить (RU):** Лекция «Точка сборки» из курса «Искусство сновидения» сравнивает «точку сборки» с отверстием камеры-обскуры и с гравитационной массой и попутно пересказывает физику дополнительных измерений; это аналогии, а не вывод.
@@ -117,7 +117,7 @@ Not for outside use (status: stated): The lecture links psychoactive substances 
 
 The lecture "Assembly point" explains the term through the camera obscura: perception is assembled through a small opening that shows only a fragment of the whole; "the assembly point works like the hole of a camera obscura, only the hole is multidimensional". The position of the point is said to decide which part of reality a person perceives (their "picture of the world").
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-11-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L79
 - **Say (EN):** The school's lecture "Assembly point" compares the "assembly point" to the hole of a camera obscura: by its account, a person sees only the part of reality that the position of this point lets through.
 - **Говорить (RU):** Лекция школы «Точка сборки» сравнивает «точку сборки» с отверстием камеры-обскуры: согласно лекции, человек видит лишь ту часть реальности, которую пропускает положение этой точки.
@@ -144,7 +144,7 @@ Not for outside use (status: documented): In the school's teaching each of 22 nu
 
 The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical), the bodies from Anahata to Sahasrara forming the "monad"; it refers to the author's tarot book and Udemy tarot course for the detail and embeds a four-part YouTube seminar "Basics of extrasensory perception" and the lecture "Tarot as a science" (Saint Petersburg).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-03-15 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2021-03-15 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L31
 - **Say (EN):** The lecture "What is Cocoon" from the course "The Art of Dreaming" describes a person as seven "subtle-multidimensional bodies", one of them the physical body, and refers to the author's tarot course on Udemy for the same model.
 - **Говорить (RU):** Лекция «Что такое Кокон» из курса «Искусство сновидения» описывает человека как семь «тонких-многомерных тел», одно из которых физическое, и ссылается на ту же модель в курсе автора по таро на Udemy.
@@ -158,7 +158,7 @@ The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six 
 
 The lecture "What is Cocoon" says every object has an egg-shaped energy structure woven of threads that fill the universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static (it does not change or changes extremely slowly) and has none; the world "consists of unevenly distributed information in space" whose density gradient forms the threads.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-03-15 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-03-15 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -191,7 +191,7 @@ The lecture "Consciousness, access to the subconscious and direct control of the
 
 The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). The school's article on the pandemic (2020-10-09) gives the total: "a total of six cycles in the course or six weekends". Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135
 - **Say (EN):** Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the school's article of 9 October 2020 counts six cycles, one per weekend.
 - **Говорить (RU):** Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; статья школы от 9 октября 2020 года насчитывает шесть циклов, по одному на выходные.
@@ -205,7 +205,7 @@ The course "The Art of Dreaming - The First Gates" is described in its lecture f
 
 The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres and subcortex of all sleeping people "are joined by means of biological communication systems into a single network", forming "a kind of biological mainframe". This is the author's thesis; the lecture offers no measurement of it in humans.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -222,7 +222,7 @@ The lecture "What are dreams" opens with the author's claim that during REM slee
 
 Not for outside use (status: stated): The 2020 lecture leans on Soviet animal experiments as it retells them; the original publications were not opened. They are history of the idea, not evidence ASRP can vouch for.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -239,7 +239,7 @@ Not for outside use (status: stated): The 2020 lecture leans on Soviet animal ex
 
 Not for outside use (status: documented): The lecture draws on popular and parapsychology books, a 1981 book on ultra-weak emissions in intercellular interactions and a 2011 TV programme.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L15
 - **Say (EN):** Not for outside use (status: documented): The lecture draws on popular and parapsychology books, a 1981 book on ultra-weak emissions in intercellular interactions and a 2011 TV programme.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекция опирается на популярные и парапсихологические книги, книгу 1981 года о сверхслабых излучениях в межклеточных взаимодействиях и телепередачу 2011 года.
@@ -282,7 +282,7 @@ Not for outside use (status: documented): ASRP materials state this; it is not s
 
 The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion at puberty and decline with age. The links in these passages go mostly to encyclopedia pages.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-09-28 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2020-09-28 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -299,7 +299,7 @@ The lecture gives a long textbook-style account of the pineal gland: size not ab
 
 The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 2020-09-28, 560 lines) starts from the Blue Brain paper in Frontiers in Computational Neuroscience, which it retells as structures of up to 11 dimensions in a model of a cortical column (the paper itself reports directed simplices of dimensions up to 6 or 7), and itself explains that "dimension" there is a mathematical term for how many elements each element is connected to; it then calls the pineal gland "the Organ of Multidimensional Perception", says that DMT is synthesised most actively in that gland during REM sleep, and reports an assumption that DMT "may play a key role in the occurrence of dreams".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-09-28 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2020-09-28 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -317,7 +317,7 @@ The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 20
 
 Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness", "Adrenochrome, or how to become a superhuman", and "Consciousness access to the subconscious and direct control of the body". Dates are hub publish dates; one of them, "What are dreams", says it was first published on Medium.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-03-15 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2021-03-15 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L13
 - **Say (EN):** Six lecture fragments of the 2020 dreaming course are published on the school site.
 - **Говорить (RU):** На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.

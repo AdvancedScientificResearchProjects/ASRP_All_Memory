@@ -104,40 +104,40 @@ statements:
     source:
       source_id: s-8078ea0af865e46b7d034d30d6536b8a4a3d1f1746076373522e3f62e3cf2b98
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-3b37753c87f9f8e257c9bcaca4536be2430780fc9681a7d0617e72c62aff139c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c38f5f24d6f3c39b0094c98393103c790b8c3c65e060a296cfa1fbe7e3ff7c16
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-13b39d59933b176b149dabd559032712421484ad3d93de35ee14c6d8b63baf82
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e670bb9d9caeb97329fff54594faa8a44499eb76ee32e32f6b285c5f297f46ff
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -146,4 +146,4 @@ statements:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
       short lines now name the course; the references are unchanged, CHANGELOG.md:31 is right at the pinned commit d08cf18.'
     verified_by: agent:relready-2026-12-25
-checksum: 5abb251a028c3d4552dd32e6052d1dbbc912b7fce5ec271e123b4928c6c4591c
+checksum: adfed25f936af1e5795150a2c599145653eee69830f2f494589c8b196e9c6059

@@ -59,28 +59,28 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-9bd319b80498242f3d18d880a032546f4df3dbd7429c43ee476a8338e0e495df
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ca2110cde9d974abd01b2c3a520345599f4fa844d06fdd64141d0d2b3b0ebcae
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -128,16 +128,16 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b5e00d550d07bedae332ade7280c4d6e6002037b415ad2f684baea43cff5fb59
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -189,28 +189,28 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: false
+      support: partial
+      availability: available
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b5e00d550d07bedae332ade7280c4d6e6002037b415ad2f684baea43cff5fb59
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     - source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: false
+      support: partial
+      availability: available
+      inferred: null
       level: LEVEL_U
     - source_id: s-68b251aebb75109882e3773bab8445d613e317bec107e078bb862f446b51e55a
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -259,27 +259,27 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-a4d2a35c9814064ada8423d780797772e1205b92539502adc1c2f78d14819dd9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -289,7 +289,7 @@ statements:
     note: 'New version 2026-12-25: 27 pages was the count of a closed copy, the publisher''s open PDF has 26; the public PDF
       is now the source; the reports folder also holds metadata files; the location of the closed copy is no longer named.'
 - id: pub-banchenko-market.what-it-is
-  revision: 0b873807c35471df95781ea5b294fb3da569c67d12f1c4906788c86151e880a0
+  revision: 60bd7d5375fb32085b4c09b888d663299f3f4019915426268ad459130f7896e3
   order:
   - id
   - claim
@@ -307,20 +307,19 @@ statements:
   - note
   assertion:
     claim: 'The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace;
-      company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research
-      on the sale of authors'' own NFT tokens; its body proposes the ''NFT Creator'' model. It describes a ''Banchenko Market''
-      made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential
-      oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among ''notable examples
-      utilizing NFTs for partial project financing'', but the article gives no amount, token or sale record for it.'
+      company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of
+      authors'' own NFT tokens, and describes a ''Banchenko Market'' as the sum of adjacent markets (induction devices, breathing
+      trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no
+      money raised.'
     status: proven
     external: caveat
     say_en: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers'
-      own digital tokens; it gives no amounts or sale records for such funding.
+      own digital tokens; it describes an idea, not a result.
     say_ru: Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей
-      авторских цифровых токенов; сумм и данных о продажах для такого финансирования в нём нет.
+      авторских цифровых токенов; описана идея, а не результат.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-25'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-banchenko-market.what-it-is@2026-11-20
@@ -329,39 +328,31 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
-      relation: cited
-      support: supports
-      availability: available
-      inferred: false
-      level: LEVEL_U
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     - source_id: s-9f8ac7e9dbfae1d66d6ba0e912ac9c395bd2ef98808f482bbb746ad4a1ae49e7
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:relready-2026-12-25
+    verified_by: agent:fullcheck-2026-12-24
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
-      the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model. New version 2026-12-25: "reports
-      no sale, no token and no money raised" replaced, because the abstract names a study as an example of partial NFT financing
-      (without amount, token or sale record); medicines added to the markets; the "NFT Creator" model of the body added.'
+      the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model.'
 - id: pub-banchenko-market.device-comparison-table
   revision: 05c592b3b78ad231d55208832bf9b5f6288374a5f3bc515497a4bc51c1c437fb
   order:
@@ -403,16 +394,16 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -587,16 +578,16 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -702,22 +693,22 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-99061c7b4764308d551e69e379723b47992f677515dada9e24a688e862aa0369
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -772,28 +763,28 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-1a42db1e06693561eab0527928514fd39bc20e10a119500223336c09f642fd13
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-965515fb78cb115bf3e9abcf685f8588a82a782dadba638189d648b14a00dc1f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -850,21 +841,21 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-034f443e16aab640d49d8b1dfc985843fcf97583417c971b4ec6982250b22319
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b7ff02194352131fe10a48bba25f06a9faa71d3969155a4b1fe9efe4bff2b800
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -877,4 +868,4 @@ statements:
       27 on average); the Australian setting of 2012 is added to say_*. Also: 285 is no longer called the respondent count
       of the survey: 446 researchers started it, and 285 gave the proposal numbers the study needed; the open full text is
       added.'
-checksum: b882de612ed68435028ab03841c02066ef18c6a07045a8b1745299058cad25df
+checksum: e53266fb74adce3c5c498d87dbb9e1ef21131231a41869e09150677115e5fff8

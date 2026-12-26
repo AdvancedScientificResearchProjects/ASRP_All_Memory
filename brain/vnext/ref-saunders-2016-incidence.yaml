@@ -44,9 +44,9 @@ statements:
     source:
       source_id: s-d5a2efc135029156ab12751cefe21dc4741a1923d16f61b036d34a4ecb56c14b
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unavailable
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -154,4 +154,4 @@ statements:
       publisher: Elsevier BV
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 736f4d968cf77e3cdf274ba4d6d5fca6bebd96f547b0823e331ebbd1a3d2a51a
+checksum: fe9aec2ca9a8117b16261e266b353e36f93f190bfc1e32e97c5d598d62901766

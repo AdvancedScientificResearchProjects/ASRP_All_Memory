@@ -51,28 +51,28 @@ statements:
     source:
       source_id: s-11ecea26b9fd026f154ec51248dae95a5257855ff54769f75b3e81201a73ef3a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-88bb2f78d188ff25c9e2a6967da978171571ce417f4c4f943a366da86d3ac867
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-34d86d206d7be09655722335009a30973225b152832e86054a14ad2b8297a253
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-a733d9aad6d104d097c789ce4cfc149d0c87fca5a68fe4b2046e781994f1a361
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -133,4 +133,4 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: 2fd0ba8d92c94de53ff703a043d2f1efbf976f24cca971e632367d8100e578d3
+checksum: 71098da14fb341f1d0dcde45dfefb66adcf331791d4034993b75cbd2ff8e0475

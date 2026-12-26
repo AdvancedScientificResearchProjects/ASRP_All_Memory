@@ -49,9 +49,9 @@ statements:
     source:
       source_id: s-1a4e5c10b30424cad7797fe307f8e704e96ead5feb37904ed125fd73a3d351b9
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -98,15 +98,15 @@ statements:
     source:
       source_id: s-3a00e2f8561df74b265fbba492257f4b0afccb08c8bf7f2294c7e2edc7089a2d
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -223,9 +223,9 @@ statements:
     source:
       source_id: s-6f1be7cc12406d6620fc88467b816bfe0bedd7b9a648802729e4a05310c065e5
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -279,9 +279,9 @@ statements:
     source:
       source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -376,9 +376,9 @@ statements:
     source:
       source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -393,4 +393,4 @@ statements:
       is not in the text. New version 2026-12-25: 2026-12-25: the wordings now say who speaks and what was to be explained
       (unclear without the card); the claim is unchanged.'
     verified_by: agent:relready-2026-12-25
-checksum: 2f10986cb44a33589dd6636328a968673011a8b5db96ff10b92fe4f453024942
+checksum: 33dd13bd253297f4828d632d9e9be8b5ffa700c58d2d7f68adc5136fc7a72679

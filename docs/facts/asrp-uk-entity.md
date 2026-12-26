@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Original claim refuted. Correction — The UK entity was dissolved on 26 March 2019 (Companies House). The earlier statement that it is being reinstated is refuted.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — The UK entity was dissolved on 26 March 2019 (Companies House). The earlier statement that it is being reinstated is refuted.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британская компания ликвидирована 26 марта 2019 года (Companies House). Прежнее заявление о том, что её восстанавливают, опровергнуто.

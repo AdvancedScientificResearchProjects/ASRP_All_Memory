@@ -113,64 +113,64 @@ statements:
     source:
       source_id: s-9adf0e2b01fcfe5f02bdfe5408360647b357ba6edf9adbb42cddc0a3565558c5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-65774701c43ef27232dc6ca2b6a1920ab69c0e0f4e5754a390f61b138c95d00d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f47d7fc5188a468f50bb69b68f51af610784662de0b09bfddcb7c7e6c7cc755a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b25ec2e1666d0e6eb2ed7c4a001948c40e5924e48f72b255538e36445c08956e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-53c01338b917787d2cdf3333c998bc04c2ee121de3b1a8baad33c6e4d660b0af
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-24a7f0ddda929b2c0b406f5adcc95c40fa0a5bc37e9c3e8cea76f4d981f530c4
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d6d49efc5f1fc57bd35f94453f6eda446c4d0600ec51945e1e77eca8b35b7062
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-821cc3120450a2a7fbb0f2e6d86fd71bb93b002a0a077d1d758e75b222bdf5f9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -181,4 +181,4 @@ statements:
       (tarot.yaml:156); references added for group, frame, short name and frame text; CHANGELOG.md:31 kept, it is right at
       the pinned commit d08cf18.'
     verified_by: agent:relready-2026-12-25
-checksum: 88eb5fae9cb21f53b61d175679cfdde886d92663befe761731ea6e2a5a84d71b
+checksum: f8c9d9321d67a090592606e705a61ae91d6f2184ceeeaab4051a2b59124a9d9f

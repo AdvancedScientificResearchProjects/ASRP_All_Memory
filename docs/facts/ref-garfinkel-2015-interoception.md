@@ -27,7 +27,7 @@ The paper separates interoceptive accuracy (objective performance), sensibility 
 
 Crossref: Biological Psychology 104:65-74, January 2015; authors Garfinkel, Seth, Barrett, Suzuki, Critchley; 1 554 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.biopsycho.2014.11.004
 - **Say (EN):** External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65.
 - **Говорить (RU):** Внешняя работа: Garfinkel и др., 2015, Biol. Psychol. 104:65.

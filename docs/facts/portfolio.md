@@ -11,7 +11,7 @@ Around these facts: cited on: [Global Forecasting System study](../../pages/proj
 
 The project page of the site is online and opened at the check on 2026-12-25; it lists the projects with a one-line description each and has no separate state label for them (one description, of the Fractal Biomedical Hyperbolic Field System, begins with the word "Patented"); state labels (Patented, Active, Development) are on the site's research page, for the programmes listed there.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown
@@ -28,7 +28,7 @@ The project page of the site is online and opened at the check on 2026-12-25; it
 
 The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while the ecosystem map lists DAAT Crystal as its own product component.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115
 - **Say (EN):** In the projects list on asrp.tech (as of 25 December 2026) DAAT Crystal appears only as a study, not as a separate product.
 - **Говорить (RU):** В списке проектов на asrp.tech (на 25 декабря 2026 года) DAAT Crystal представлен только исследованием, отдельной строки для продукта нет.
@@ -42,7 +42,7 @@ The projects list has no separate row for the DAAT Crystal product (only the DAA
 
 ASRP.dance is described by the ecosystem map (statuses as of 2026-Q2) as being at the research-project stage with no published study yet; its activation target is a target, not a result; the map's own evidence table marks this as stated.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -59,7 +59,7 @@ ASRP.dance is described by the ecosystem map (statuses as of 2026-Q2) as being a
 
 ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grown ... under hyperbolic + quantum field exposure' under Active Development, and the map's product page says that it produces such textiles; no record of an experiment or a prototype for it was found in the public ASRP repositories as of 2026-12-25, and the product page names the Fractal Biomedical Hyperbolic Field System patent application (not granted) as its scientific base.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -76,7 +76,7 @@ ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grow
 
 The project list of the site describes the Global Foresight (Forecasting) System in one line as "Monitoring and optimization of energy flows for sustainable development", without mentioning forecasting from dreams; the site's own GFS page describes forecasting of social, geopolitical and economic events, including extraction of events from dream narratives (pages read on 2026-12-25).
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 25 December 2026 the project list on asrp.tech described GFS in one line as monitoring and optimization of energy flows, while the GFS page of the same site described event forecasting that includes extracting events from dream narratives.
 - **Говорить (RU):** На 25 декабря 2026 года в списке проектов на asrp.tech система GFS описана одной строкой как мониторинг и оптимизация энергетических потоков, а страница GFS на том же сайте описывает прогнозирование событий, в том числе извлечение событий из записей снов.
@@ -90,7 +90,7 @@ The project list of the site describes the Global Foresight (Forecasting) System
 
 The asrp.tech /en/projects page showed 19 project cards under the heading "Our Projects" when read on 2026-12-25; the Wayback Machine copy of 2026-08-07 shows the same 19 cards.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The asrp.tech projects page listed 19 projects on 25 December 2026.
 - **Говорить (RU):** На 25 декабря 2026 года на странице проектов asrp.tech было перечислено 19 проектов.
@@ -104,7 +104,7 @@ The asrp.tech /en/projects page showed 19 project cards under the heading "Our P
 
 On 2026-12-25 the asrp.tech projects page listed 19 projects, and ten of them were on the research page, each with a status label. The other nine were not on the research page and so had no label there: ASRP.media, ASRP.exchange, ASRP.fashion, ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System and Inspira-X.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 25 December 2026, nine of the 19 projects listed on asrp.tech had no status label on its research page, because that page did not include them.
 - **Говорить (RU):** На 25 декабря 2026 года у девяти из 19 проектов, перечисленных на asrp.tech, не было ярлыка статуса на странице исследований: на этой странице их нет.
@@ -118,7 +118,7 @@ On 2026-12-25 the asrp.tech projects page listed 19 projects, and ten of them we
 
 The project cards on asrp.tech/en/projects have no group headings (19 cards, read 2026-12-25): cards 1-13 are products, platforms and channels (GFS ... Inspira-X), cards 14-17 and 19 are the five studies whose names end in 'Study', and card 18 is the Fractal Biomedical Hyperbolic Field System; the grouping is by order and name only. The archived copy of 2026-08-07 has the same order.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 25 December 2026 the asrp.tech projects page listed 13 products or platforms first, then five research studies, with the Fractal Biomedical Hyperbolic Field System between the fourth and the fifth.
 - **Говорить (RU):** На 25 декабря 2026 года страница проектов asrp.tech сначала перечисляла 13 продуктов и платформ, затем пять исследований, а между четвёртым и пятым из них — систему Fractal Biomedical Hyperbolic Field System.
@@ -132,7 +132,7 @@ The project cards on asrp.tech/en/projects have no group headings (19 cards, rea
 
 On 2026-12-25 the asrp.tech research page gave a status label to ten programmes: Active for DAAT Crystal, Blood Plasma, Saccharomyces, Agriculture, UAP, GFS and ASRP.art (seven); Development for ASRP.drift (PlayOne) and Global Mental System (two); Patented for the Fractal Biomedical Hyperbolic Field System (one). 'Patented' is the site's own label: the ASRP Patents Hub lists this system as application KZ 2025/1095.1, under substantive examination as of 2026-07-14, and documents no decision to grant for any filing. The archived copy of 2026-07-12 shows only the first nine, with the same labels.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 25 December 2026 the asrp.tech research page marked seven programmes 'Active', two 'Development' and one 'Patented'. The last is the site's own label: ASRP's patents hub lists that system as an application (as of 14 July 2026), with no decision to grant documented.
 - **Говорить (RU):** На 25 декабря 2026 года страница исследований asrp.tech помечала семь программ как Active, две как Development и одну как Patented. Последнее — ярлык самого сайта: в патентном хабе ASRP эта система значится заявкой (на 14 июля 2026 года), решение о выдаче патента не задокументировано.

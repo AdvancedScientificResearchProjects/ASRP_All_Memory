@@ -41,7 +41,7 @@ Many surveyed samples in the meta-analysis were students, so the estimate should
 
 Crossref and PubMed (PMID 27337287): Consciousness and Cognition 43:197-215, July 2016.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
 - **Say (EN):** External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.
 - **Говорить (RU):** Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.

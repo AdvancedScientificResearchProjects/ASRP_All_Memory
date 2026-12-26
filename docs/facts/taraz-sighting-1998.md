@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · r
 
 The author reports that the day after the sighting of April 21-22, 1998 near Taraz State University he and the friend, with an acquaintance, calculated the object's parameters from the observations.
 
-- **Status:** stated · **source support:** supports in part · **as of** 1998-04-22 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 1998-04-22 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -45,7 +45,7 @@ The author reports that on April 21-22, 1998 he and a friend saw an unusual obje
 
 Not for outside use (status: stated): He describes a fast object shaped like an incomplete bagel that periodically paused and rotated.
 
-- **Status:** stated · **source support:** supports in part · **as of** 1998-04-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 1998-04-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

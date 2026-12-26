@@ -25,7 +25,7 @@ Agricultural run_blind_panel.py defines a blind LLM photo protocol: neutral file
 
 The multi-provider vision-LLM layer of the blood-plasma study was adapted from the asrp.science-llm app; its header lists 8 providers, while its configuration has 9 entries (Perplexity is missing from the header). The provider layer of the yeast study is modelled on it and has 3 entries, of which only the Anthropic / Claude Opus 4.8 entry is active.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/providers.py#L3-L4
 - **Say (EN):** The image-scoring code of the yeast study was modelled on the plasma study's code.
 - **Говорить (RU):** Код оценки изображений в исследовании дрожжей построен по образцу кода исследования плазмы.

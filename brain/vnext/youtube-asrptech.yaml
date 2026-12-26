@@ -47,16 +47,16 @@ statements:
     source:
       source_id: s-bab493d82f9c31c930b34063170b77fcdd6659980aa556115094cabc68c8418f
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5971c7cb90138fa505b90bc45de0f25aa6b315e7d60eaa16a0b946ae058e08a9
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -104,16 +104,16 @@ statements:
     source:
       source_id: s-19eb8ea16c8c51df5702b4474bfa35537a7d3830e17556fc9735518d27c3bd37
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-dace6647d7db3f3ca7e434c61fc7369ca528b11c05e2f681de514f8d6ed66695
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -127,4 +127,4 @@ statements:
     note: 'New version 2026-12-25: The text now names the channel and the date of the check, and "publishes" -> "has published
       videos", because the newest video was more than six months old at the check; the public feed with the exact date is
       added.'
-checksum: 33ca3b52822c4b268c70001a6a8676400bd6835e391d2ba9d66cc6d9d1c2c9b6
+checksum: 23059390f0714a1db3ee013be5d6e9ab0e65a4f0e463694ea2db3783d5e648c5

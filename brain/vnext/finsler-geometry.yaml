@@ -54,15 +54,15 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5ced8bfc1d2c66841d5bc6fbd959aff4ca1df149d99dfa261d0bd7b0e50d198c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -110,40 +110,40 @@ statements:
     source:
       source_id: s-9558301903ba55df9b7f14020e8e862d127e1054b4d261257df077cf1b29784d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-bf8f1bcd86e48d3a918ba2a00a127fc39ae72d545dd57aaa8c88db0995d25a81
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-078b386913d19bbac7b1b4a0255dbe6278ddaaf4889560a61faee0a0b6b2f9ff
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-895e9640141bcff0556123effb4346b182ea93290e5234cb4e515a9fdedfef27
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-0b9bf44cc6e6ed0d48e9f9018fd711ccb30c4b29324f51cfa97afee265a09ee3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -153,4 +153,4 @@ statements:
       now name the course, so that the line can be quoted alone. CHANGELOG.md:31 is kept: it is right at the pinned commit
       d08cf18.'
     verified_by: agent:relready-2026-12-25
-checksum: 16e4da3e8e51dfc52bf5a839c7e1d42269a82281ba956db1a0add4c894defdff
+checksum: 477e0efc018a9984c22bbf6a4d91c93bbaa7c66b58757a4d62960c441e9927f3

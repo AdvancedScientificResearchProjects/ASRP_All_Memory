@@ -48,16 +48,16 @@ statements:
     source:
       source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c2ced0390443c6a9293fe2a436fc52944e3ef0a379a39e174ba85c95d8893378
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -112,16 +112,16 @@ statements:
     source:
       source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ea3ace349a71f06f015abd5cddcd8eac66a4e56cbc1a1d56357a7e620cc8bb78
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -170,16 +170,16 @@ statements:
     source:
       source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-330f23d24da59cb97d4e7c2d4c7abd6e5f3662ae4e6b5499806fd096d31696c6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -194,4 +194,4 @@ statements:
       and OpenAlex search, with the authors'' own statement that they reproduce Proton-21 results; the open mechanism is now
       cited to the article''s conclusion (p. 124-125, archive copy).'
     verified_by: agent:relready-2026-12-25
-checksum: 5a67c8b3a07d8c43808c0018c79f865507690fa8dfeb5061922fe66da654ab72
+checksum: 36141ea2ec6c1dd9d57143d87a91cb0b907f125c8aedbdf24493af4b4093740d

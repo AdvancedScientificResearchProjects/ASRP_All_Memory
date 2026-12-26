@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Body Food System is registered with the US Copyright Office as TXu002116250 (a copyright record, not a patent); the public record is publicrecords.copyright.gov record 30445851, linked from the 2021 press item on Body Food System.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** publicrecords.copyright.gov
 - **Archive:** unknown

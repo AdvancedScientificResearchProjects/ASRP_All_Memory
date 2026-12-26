@@ -61,15 +61,15 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f6a97b94187c5a492d1c56d3fabfd54a7485bf684072a89369da7213e0dff8af
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -121,76 +121,76 @@ statements:
     source:
       source_id: s-f5e0f1c48c0fcb5f61691f085531b0adc416b2860f93447393520a91adb55b72
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f34bf4b041bd924ea054d0711aac9fe61a0f41829bf91f3a26852d92d2dc155e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-809796a61d72622b11471718e7c0c3c0d49219613401c1f8180c0806bd683622
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-de9e9cc665857cd69c3b81704ed3807de6024c302cc0cd172a378bbd3d7c4a7a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-310c99860a6ea2f30cf8e1a033aee12ebb7baeb0a57a1d8226287d8d8c07d146
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-7cca8696e23061825288f9b9f780b41aa1bd1a58e46dbcebb3e2c53d2ba868bb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b74fac09c42931cf4122896670bba55f1dc1775d0f2af78bc04d1e1be8c2dfcf
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f4dcdcdcc51ae3e51870323572ed6077d331b021bd8e924541c4f5492407a640
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-076518911b1b0222669ad4ec82156a15144da558d0c0d899e69b544ebfad15b6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-aeca94a7cfa7980fd29684e04d9e3e73c0b6b694b8658570fc4df3dd9dc94f5a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e541a4db3aa7dcdd599ec17fb036ea639862f76e7813f2bdcb1501bad11d9ad3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -201,4 +201,4 @@ statements:
       added. CHANGELOG.md:31 and breathing-practices.yaml:149 stay: they are right at the pinned commit d08cf18; the readers
       had opened the newer working copy.'
     verified_by: agent:relready-2026-12-25
-checksum: 6b7f06dcbbcb2dd1dead56ce6ff1f916fdf1d5894221134373dc11459653cd13
+checksum: 5f27eb21620a926fa1782532aaf6ed6ce2add53b132460cef5ca5b6f0fd5cced

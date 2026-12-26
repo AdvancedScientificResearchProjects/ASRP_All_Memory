@@ -28,7 +28,7 @@ Banchenko's advice in the interview: night-sleep quality depends on daytime natu
 
 Not for outside use (status: stated): Health claims in 2022-2024 press materials (LED damage to melatonin synthesis, pharmacy melatonin that can lead to cancer, pineal calcification as the main cause of sleep disturbance in relatively healthy elderly people) are unsupported; never repeat.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2022-12-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2022-12-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -45,7 +45,7 @@ Not for outside use (status: stated): Health claims in 2022-2024 press materials
 
 The newspaper's lead cites a Sber EAPTEKA / SberHealth study: in November sales of sleeping pills rose 43% and sedatives 50% against summer, and visits to sleep specialists rose 22%.
 
-- **Status:** stated · **source support:** supports · **as of** 2022-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2022-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -62,7 +62,7 @@ The newspaper's lead cites a Sber EAPTEKA / SberHealth study: in November sales 
 
 Not for outside use (status: stated): A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
 
-- **Status:** stated · **source support:** supports · **as of** 2022-12-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2022-12-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -79,7 +79,7 @@ Not for outside use (status: stated): A conference report at SPCN 2022 is stated
 
 Interview in Moskovskaya Pravda (mospravda.ru), 2022-12-21, conducted by Alena Bodrienko; archive status live on 2026-07-10. The archive copy also contains a long explainer on insomnia that is not on the newspaper page (checked 2026-12-25). A self-hosted text with largely the same explainer is dated 2023-02-28, with no outside original found.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml#L5-L11
 - **Say (EN):** In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia.
 - **Говорить (RU):** В декабре 2022 года «Московская правда» опубликовала интервью с Денисом Банченко о сне и бессоннице.

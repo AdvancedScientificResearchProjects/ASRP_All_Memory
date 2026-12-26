@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam and cites a 2008 article on the US DOE OSTI site by "William Larson", without its title; an OSTI record fits the reference: C. William Larson, "Perspective on One Decade of Laser Propulsion Research at Air Force Research Laboratory", 2008-04-28, which reports flight tests of a model Laser Lightcraft vehicle (record read on 2026-12-25). The interview itself does not use the word Lightcraft.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -28,7 +28,7 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 
 Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-08-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: no
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -45,7 +45,7 @@ Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefac
 
 The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellular Interactions" (1981) for work on biological communication systems first published in 1966, and N.V. Krasnogorskaya (ed.), "Electromagnetic Fields in the Biosphere" (1984) for rabbit experiments of 1965-1967. The same references are put as a question to Ilya Blokhin in an ASRP.media interview of 2023. He does not comment on the rabbit experiments; he says that electromagnetic communication between cells can exist only in the far visible and ultraviolet ranges, is very weak and does not go beyond the body, and that weak electromagnetic fields do have a biological effect.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -62,7 +62,7 @@ The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellu
 
 The interview uses the term "progressive aerospace transport (UAPTF)" in 2021, the earliest press use of the PAT wording in this archive.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L25
 - **Say (EN):** The phrase "progressive aerospace transport" appears in press as early as August 2021.
 - **Говорить (RU):** Выражение «прогрессивный аэрокосмический транспорт» встречается в прессе уже в августе 2021 года.
@@ -76,7 +76,7 @@ The interview uses the term "progressive aerospace transport (UAPTF)" in 2021, t
 
 AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 2026-07-10. It is the earliest-dated item in the press archive and introduces the interviewee as head of the European office of a robotics company.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml#L11
 - **Say (EN):** The earliest dated item in the ASRP press archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
 - **Говорить (RU):** Самый ранний из датированных материалов пресс-архива ASRP — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.

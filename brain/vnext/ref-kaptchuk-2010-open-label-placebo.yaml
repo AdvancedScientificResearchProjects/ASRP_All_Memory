@@ -47,22 +47,22 @@ statements:
     source:
       source_id: s-76bba1398046bfe153c6a6521f897333c208a857243e8dca10e00ba9365b3a93
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     - source_id: s-3a689edae54a6bf4fbef336a2296593df6fc825aaadfd8437367e8003a4484f2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -163,9 +163,9 @@ statements:
     source:
       source_id: s-76bba1398046bfe153c6a6521f897333c208a857243e8dca10e00ba9365b3a93
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -180,4 +180,4 @@ statements:
       "It shows that expectation can change symptoms" replaced by the comparison the trial made (open-label placebo against
       no treatment); expectation was not tested separately.'
     verified_by: agent:relready-2026-12-25
-checksum: 3748bbd598dd4ab928372b7bb45e93be0863a865acbbccae1a75e6c707a65efb
+checksum: 8a37654f093fe7561b3975213ced6d331f7183799307e265bc720891e0b0b660

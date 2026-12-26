@@ -49,28 +49,28 @@ statements:
     source:
       source_id: s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ee6302f4a9e8efdd5b0961e98cd2e867e03304ef40cfd65730010b2f379f1eba
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -84,4 +84,4 @@ statements:
     note: 'New version 2026-12-25: "Publication #4" is a row number in an archived ASRP list, not something the DOI carries:
       now said so and referenced; the say lines name the article instead of the number; the centre ''Strategy'' is referenced
       to p. 8 of the article.'
-checksum: 120fac6077b41a97eedbbad83c12063d2400769bb3d96cc2e583c23edbacccbf
+checksum: 9a23ac7cddba2ebcbbdd0a70a7b0db9278e565bc2b938b7134ddcec16c17f6b8

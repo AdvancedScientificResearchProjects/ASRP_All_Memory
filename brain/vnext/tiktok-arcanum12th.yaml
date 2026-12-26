@@ -44,9 +44,9 @@ statements:
     source:
       source_id: s-290a85bc8d6278d770fa8582e9e5c04758bf924f2fb361dd9c8242f6a5f45304
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -59,4 +59,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The quotable lines now name the account and the date of the check (2026-12-24); the content
       is unchanged.'
-checksum: e4a650ff11f18c9342b4e79810e03315134339e62075f251b001d09815ec63ae
+checksum: b3286e18b9aef2e0a8c32b859adaeb6bc6e05cd2ee94f4018d165fd049f04778

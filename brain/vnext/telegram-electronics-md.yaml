@@ -47,9 +47,9 @@ statements:
     source:
       source_id: s-e14d1b027ed16a4651b3fad9ea7467cdfdb52db1d5c102e1225b68603f4d34bc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -64,4 +64,4 @@ statements:
       gives the channel''s public address, not the date; the address itself is not written here because the visibility rule
       of the memory keeps messenger addresses out of public files.'
     verified_by: agent:relready-2026-12-25
-checksum: cbc687c18c409d9bd1c22833dc49b28d51e8bbe243f59a8c212d688af0eb07ea
+checksum: eb976276626cff19a8f3cd651c6ac2a37eca71c0d12bc7b9ad71f050b68cb221

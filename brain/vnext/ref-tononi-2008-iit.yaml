@@ -44,9 +44,9 @@ statements:
     source:
       source_id: s-e357355e52b2d80f8f50796815d386af676a37e45c2dadbcd1341e406de75ece
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -98,4 +98,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 925f9a174b3b78ca46e8f70fbb6188d2cf3217e666aa500288b50eeb0cfe6730
+checksum: d70ff3916525aff8bd54574d4bb8ae722165e0e2df9e3332c810103bd3d21268

@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (2 dated events) · 
 
 Not for outside use (status: stated): Do not reuse: the editorial note reads changes in the interviewee's speech as confirmation of involvement in reverse engineering and suggests classified work. The interviewee did not say this; the answer was only that practical application is not yet possible. It is an insinuation about a named institute.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2025-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -28,7 +28,7 @@ Not for outside use (status: stated): Do not reuse: the editorial note reads cha
 
 Not for outside use (status: stated): Page correction: element 115 was first synthesised in 2003 (reported 2004), not 2010; "155th element" is a typo for 115th.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2025-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -45,7 +45,7 @@ Not for outside use (status: stated): Page correction: element 115 was first syn
 
 In an interview recorded on 28 September 2021 and published by ASRP.media in December 2025, an unnamed representative of the Joint Institute for Nuclear Research (JINR) in Dubna, asked about practical use, answers that there will be no practical application for the superheavy elements themselves: "We obtain single atoms that live for fractions of a second." Asked about the claim that element 115 could be spacecraft fuel, the representative says that a gram of substance contains about 10^23 atoms, that "We only obtain units" and that "practical application is not yet possible".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-09-28 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-09-28 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -62,7 +62,7 @@ In an interview recorded on 28 September 2021 and published by ASRP.media in Dec
 
 The interviewee's statements: elements 114 to 118 were discovered at JINR in experiments from the late 1990s; atoms are obtained one at a time; the Superheavy Element Factory ran its first experiment in November 2020 on moscovium, "in 40 days, with interruptions, about 70 atoms", then flerovium, "About 100 atoms"; the longest-lived known isotopes exist "for about a second, even a little less"; representatives from 18 countries work at JINR; side technologies include radiation testing of electronics, medical radioisotopes and track membranes. The publication's own summary gives 65 moscovium atoms, not about 70.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-09-28 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-09-28 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -79,7 +79,7 @@ The interviewee's statements: elements 114 to 118 were discovered at JINR in exp
 
 The study repeats the JINR (Dubna) interviewee's 2021 figure "approximately 70 atoms in 40 days" of moscovium (element 115) for the first Superheavy Element Factory experiment. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; the 40 days could not be checked from the abstract.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
@@ -96,7 +96,7 @@ The study repeats the JINR (Dubna) interviewee's 2021 figure "approximately 70 a
 
 Article with publication_date 2025-12-09, topic "UAP and Cosmology": an interview with an unnamed "representative of the Joint Institute for Nuclear Research" which the editorial note says was recorded on 2021-09-28 and held back for years; names are concealed. No byline in the English text.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-12-09 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L1-L13
 - **Say (EN):** In December 2025 ASRP.media published an interview about superheavy elements with an unnamed representative of the Joint Institute for Nuclear Research in Dubna; according to the editors, it was recorded on 28 September 2021.
 - **Говорить (RU):** В декабре 2025 года ASRP.media опубликовало интервью о сверхтяжёлых элементах с неназванным представителем Объединённого института ядерных исследований в Дубне; по словам редакции, оно записано 28 сентября 2021 года.

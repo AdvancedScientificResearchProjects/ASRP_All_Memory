@@ -39,7 +39,7 @@ The paper reports 355 participants with an interest in lucid dreaming who kept a
 
 Crossref and PubMed (PMID 32765385, PMC7379166): Frontiers in Psychology 11:1746, 17 July 2020, single author, University of Adelaide. Both registries now list the author under the name "Adventure-Heart DJ" (Crossref: Denholm Jay Adventure-Heart). On 2026-12-25 the copyright line on the article page and in PMC read "© 2020 Adventure-Heart", while the PubMed abstract still carried "Copyright © 2020 Aspy." On the same date a Crossref author search for "Aspy" did not return the record: cite the DOI.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01746
 - **Say (EN):** External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.
 - **Говорить (RU):** Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.

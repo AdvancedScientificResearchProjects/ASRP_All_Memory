@@ -58,58 +58,58 @@ statements:
     source:
       source_id: s-e238cb777cf05c34d5845d259a2a70acaf3fa738211a6454d90a5a05472e4feb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5dd41bd8ad7844d4f31352f98e425853ac162fffb50d79f2cf4145900e88e673
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-2559571c9ddd21ae57234a002a61d244877fed0638abd868ef5d9dbf03ce9212
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e056cfe30e6c7d4ebf556e6db897ba2c026180609c74c84759fe6200048a55b8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-7b5c041d67b66cbc1fc290ae598aff7abd375e3437fb53b053b5c28ed68e61f6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -122,4 +122,4 @@ statements:
       to an unnamed presenter; the catalog lines with that framing added (metadata.yaml:77, :82). CHANGELOG.md:31 is kept:
       it is right at the pinned commit d08cf18.'
     verified_by: agent:relready-2026-12-25
-checksum: fd24eff8eac510cc775b6d5a9fd2e4de0e0702070cb463a5525b1e0d6572ab9b
+checksum: 54cc1c181323eff30be3fae416323e8678cda805457c7cf63f0d15ad5815bde3

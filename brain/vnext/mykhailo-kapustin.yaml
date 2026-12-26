@@ -95,22 +95,22 @@ statements:
     source:
       source_id: s-8b2857bb98eca14154f7845c854893907d5d690b7e63f92f016dca441d996f96
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-103809986a6bd6bc5c44f0f45d8ffa50d1fea99694a30ed76645908e7cd1c962
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -162,33 +162,33 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-55f070c39bd6366cade1c28d1304ef1014f57c42a768f6f840fb4e7ebe6402ff
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-a25e41e514ba61c004631e4b9a1ad0b466b3bbf79cbea07ac811e3920c03f05d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cfe8afc06272fcf2a8cfc434d7fd731af147adcd6535a2b10e89d504b96915f3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-440fc0784ba61180962cc3da6f49eeeaac02b7d729db38f5b47b9c01b3b21b18
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -202,4 +202,4 @@ statements:
       director'' is the interviewee''s wording, so the text no longer attributes the titles to the press. The recorded dates
       of two PRIME items differ from the dates on the live pages (2023-10-01 against 2023-07-31; 2023-08-18 against 2023-07-18).'
     verified_by: agent:relready-2026-12-25
-checksum: 93daadbe9f9e568d2e91f696b205de3b4c56e0887be47aa013aa23ac8e935ba8
+checksum: 6b9d4dac7de23ab046b127e968ce0e7505d9d42052fb3aceb451e22171656bbb

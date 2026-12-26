@@ -39,7 +39,7 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 
 The article about Covid-19 and creating courses, which describes the 2020 courses and an artifact auction, is dated 2020-10-09 in the archive metadata. It is not the earliest text in the Arcanum12th document archive: the essay "Why am I so complicated" is dated 2020-09-18, and the earliest text titled as a course fragment ("Adrenochrome, or how to become a superhuman") is dated 2020-09-25.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
 - **Say (EN):** The article about Covid-19 and creating courses is dated 9 October 2020 in the metadata of the Arcanum12th document archive. The earliest date in that metadata is 18 September 2020; some texts there have no date.
 - **Говорить (RU):** Статья о Covid-19 и создании курсов датирована в метаданных архива документов Arcanum12th 9 октября 2020 года. Самая ранняя дата в этих метаданных — 18 сентября 2020 года; у части текстов даты нет.
@@ -53,7 +53,7 @@ The article about Covid-19 and creating courses, which describes the 2020 course
 
 Not for outside use (status: stated): The earliest use of the name DAAT found in the memory's sources is an auction linked in a school-archive article dated 9 October 2020; that article does not identify the artifact with the later DAAT Crystal product.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -100,7 +100,7 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 
 One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is also its hub publish date. Some other texts of that layer only name the author's Medium or Facebook profile as the source to credit, others carry no such line; none of them states its own first-publication date. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is not informative.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
 - **Say (EN):** One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Some of the other 2020 texts name the author's Medium or Facebook page as the source to credit; none states when it was first published.
 - **Говорить (RU):** Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Часть остальных текстов 2020 года называет источником страницу автора в Medium или Facebook; когда они впервые опубликованы, в них не сказано.
@@ -114,7 +114,7 @@ One 2020 lesson ("What are dreams") states that it was first published on Medium
 
 The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. The archive's README called its content third-party press coverage, but the archive's own records now class 11 of the 29 as ASRP's own texts: eight have a recorded ASRP byline or co-byline, and three archived Russian texts carry the line "Author: Denis Banchenko" (in Russian), which no outlet page found so far confirms.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
 - **Say (EN):** ASRP's original press archive lists 29 items dated August 2021 to June 2024. They are not 29 independent reports: at least eight were written or co-written by ASRP people.
 - **Говорить (RU):** В исходном пресс-архиве ASRP 29 материалов с августа 2021 по июнь 2024 года. Это не 29 независимых публикаций: не менее восьми из них написаны людьми ASRP или при их участии.
@@ -142,7 +142,7 @@ Not for outside use (status: documented): The numbered-channel idea is older tha
 
 Four similar ideas can be found in the 2020 school texts and in later ASRP texts (a comparison made for this record; the sources do not state a line of descent): a made object meant to have a "registrable" effect on a person (2020 artifact definition; later the DAAT crystal offer in the ecosystem map, which lists EEG, heart-rate variability and electrodermal response as measurements, study results pending); a specially grown crystal (2020: growth of crystals in the "Magic Machine" to create "DAAT Ver. 2.0"; 2026: crystals "grown under conditions that generate complex morphology"); numbered channels (2020: the 6th system channel described by the 6th Major Arcanum; later: channels 14, 17, 19 and 21 in the agricultural study; no cited source says the numbers mean the same); the body's centres (2020: chakras "similar to computer ports"; 2025: chakras matched with nerve plexuses and endocrine structures). The 2020 passages cited here state these ideas without reservation; the two crystal texts of 2025-2026 call some of their statements hypotheses or ask for further validation, and state others strongly.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-01-11 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-01-11 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
 - **Say (EN):** Several ideas in ASRP's 2025-2026 crystal texts resemble ideas already present in the 2020 school texts. The 2025-2026 texts call some of their statements hypotheses or ask for further validation, but state others strongly.
 - **Говорить (RU):** Несколько идей из текстов ASRP о кристаллах 2025-2026 годов похожи на идеи, которые уже были в текстах школы 2020 года. Тексты 2025-2026 годов называют часть своих утверждений гипотезами или говорят о необходимости дальнейшей проверки, но другие утверждения формулируют категорично.

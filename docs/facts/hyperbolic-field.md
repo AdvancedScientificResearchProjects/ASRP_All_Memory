@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/directions/hyperbolic-field.md) · 
 
 The field results are published in a self-published article, DOI 10.66082/asrp-2026-003 (June 2026); its authors call the conclusions preliminary, name small samples and the sign-flipped yeast cycle among the fundamental limits, and state that, because the field physics is proprietary and the key emitter parameters are not disclosed, independent reproduction by an external group from the published data is precluded. For the blood-plasma part the article says that no independent multi-laboratory reproduction exists yet.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137
 - **Say (EN):** ASRP's hyperbolic-field results are published in a self-published article of June 2026 (DOI 10.66082/asrp-2026-003). Its authors call the conclusions preliminary and say that an outside group cannot reproduce the work from the published data. For the blood-plasma part the article says that no independent multi-laboratory reproduction exists yet.
 - **Говорить (RU):** Результаты ASRP по гиперболическому полю изданы в самоопубликованной статье за июнь 2026 г. (DOI 10.66082/asrp-2026-003). Авторы называют выводы предварительными и пишут, что по опубликованным данным внешняя группа не может воспроизвести работу. О части с плазмой крови в статье сказано, что независимого воспроизведения в нескольких лабораториях пока нет.
@@ -25,7 +25,7 @@ The field results are published in a self-published article, DOI 10.66082/asrp-2
 
 Not for outside use (status: open): Checked through the public OSF API on 20 November 2026: jgt3h is a public OSF project of the yeast study, not a registration; the record of vxkum is not publicly readable; m9h6g is a user account. None of the three identifiers shows a publicly readable registration.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
 - **State of the source** https://api.osf.io/v2/guids/vxkum/: not checked automatically (last visit 2026-12-24)
 - **State of the source** https://api.osf.io/v2/nodes/jgt3h/registrations/: not checked automatically
@@ -42,7 +42,7 @@ Not for outside use (status: open): Checked through the public OSF API on 20 Nov
 
 Wording differs: the yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21 (channels of the hyperbolic-field emitter); the plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import).
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235
 - **Say (EN):** The README of ASRP's yeast study says it depends on the blood plasma study for the meaning of channels 19 and 21 of the hyperbolic-field emitter. The README of the plasma study says the studies are siblings and no code or data from one is imported into another. Both can hold: the first is about what the channels mean, the second about code and data.
 - **Говорить (RU):** В README исследования дрожжей ASRP сказано, что оно зависит от исследования плазмы крови в том, что означают каналы 19 и 21 излучателя гиперболического поля. В README исследования плазмы сказано, что эти исследования родственные и ни код, ни данные одного не импортируются в другое. Оба утверждения могут быть верны: первое — о значении каналов, второе — о коде и данных.

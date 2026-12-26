@@ -51,16 +51,16 @@ statements:
     source:
       source_id: s-c80803c3a06a987bda74a8c3b97efe60107ea47e4ff8d23049066ee42105ba19
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-caee1f4957c0cc02c8c00d46560cb502f8e2fa6839e5caf819ff5e9ba6bee081
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -73,4 +73,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Say lines were an instruction to the writer with no content of their own; now they state
       what the map says and whose statement it is; ECOSYSTEM.md:11 added for the "not independently re-verified" part.'
-checksum: 91094ecb33a013bb282c36ee234366bb50c7764d102f7d86b408c8985712b518
+checksum: ab24f3837c7fb0634463cf63ea95094c60b65be02b869bb4220f2b3da1a696c8

@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Raduga describes the dream world as "a full-fledged alternative reality, where, unlike virtual reality, there are all sensations" and names as the most fantastic technology communication between people in lucid dreams and access "through a button".
 
-- **Status:** stated · **source support:** supports · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -28,7 +28,7 @@ Raduga describes the dream world as "a full-fledged alternative reality, where, 
 
 Asked about the future market, Raduga says: until there is a "magical" device that lets anyone easily enter a lucid dream, it will always be a niche topic with a relatively small market.
 
-- **Status:** stated · **source support:** supports · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -77,7 +77,7 @@ Not for outside use (status: stated): The "no more than 20 researchers" figure i
 
 Short Q&A interview (6 questions) with phase-state researcher Michael Raduga, publication_date 2023-03-10, topic tag "Technology and AI"; byline: an ASRP.media author, translation and editing Mikhail Kapustin. The English text renders the Russian abbreviation for lucid dreams (ОС) as "OS" or "operating system(s)" in several questions and answers (a mistranslation).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L3-L52
 - **Say (EN):** ASRP.media published a short interview with Michael Raduga in March 2023.
 - **Говорить (RU):** ASRP.media опубликовало короткое интервью с Михаилом Радугой в марте 2023 года.

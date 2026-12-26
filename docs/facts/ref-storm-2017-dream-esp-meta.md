@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
 
-- **Status:** stated · **source support:** supports · **as of** 2017 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2017 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** International Journal of Dream Research
 - **Archive:** unknown

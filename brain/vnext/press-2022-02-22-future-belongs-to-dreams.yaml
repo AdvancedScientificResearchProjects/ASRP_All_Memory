@@ -103,28 +103,28 @@ statements:
     source:
       source_id: s-c2f53cd9cf382336cbd65dd0955233ee80aa7e5d529a7060bd29433e95e648cd
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-808190fbdda2bd669f639a40fe2aeeb5ae9767f5b075ac3571a81f87eace660c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-15d6fb0179821ec217a1c525f8a42f4accd608d879de27e873c864b1347ee88f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-db9eb83f97ecc54963e6ba7d800bfb78be0acec9112435886499705c8a9fb150
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -139,4 +139,4 @@ statements:
       4 narrowing): say marked as the item''s own statement. New version 2026-12-25: "PROBABLE match needing manual check"
       -> "Probable match, not confirmed by a text comparison" (the card''s current words), and the original AiF Samara page
       of 2022-01-18 is now cited, so the original URL is no longer only a probable match.'
-checksum: 455717c48be4acd122d615f81534b4d3ea9e1c0e0529dc25ae699969c08674b2
+checksum: 312b90ce695c8663063f8f1d434d1b424287e90258fa8808f6cf9e3a361d6750

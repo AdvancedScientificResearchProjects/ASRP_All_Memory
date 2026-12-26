@@ -43,7 +43,7 @@ Not for outside use (status: stated): He describes the bracelet as a high-tech s
 
 The author says he could not tie the stories of the series into one picture until two screen works came out (the film District 9 and the miniseries Taken); he then cites a retired intelligence officer's interview remark that the US film industry adapts real stories or the probable real development of future events.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

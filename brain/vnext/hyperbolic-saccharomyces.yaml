@@ -197,34 +197,34 @@ statements:
     source:
       source_id: s-644303d09762dc66aa60d36c45a42ee1e8b50a4fecbe935664d2c939d82e5b94
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-23e43d780343a433c71286ac762af7621edfd830fdbe0b057f2d647b04cb59d8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d507905898f34faab6d2f07084b7eb4ad3c7ae8b22767e384012a8dfd7366537
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-06d76362b39feec1694f351771c4de69cf9ab6886c22e625875d10f0aa3a8151
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-625123aa3365c273269f81fe1b95648600f826ca44ec10c1017b6d1e59d0ced3
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -277,40 +277,40 @@ statements:
     source:
       source_id: s-3779b2363a5db8555694aa9887ec0b5fc548ef50e7483ad424f79419067723d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: pointer_off
+      inferred: null
       level: LEVEL_U
     - source_id: s-97acc16a2f3ddf4fd2eeb3881534bd0098d1efea3cee43132c53f86992ca2685
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-3c9df360dd92e971489d7bb6f46fad2f659c71d8e046c1c06d56af624b7033e5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -354,14 +354,14 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
       relation: cited
-      support: partial
+      support: not_supported
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -416,40 +416,40 @@ statements:
     source:
       source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-97acc16a2f3ddf4fd2eeb3881534bd0098d1efea3cee43132c53f86992ca2685
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-5b4a1b48f5b53568fc4d072baaca2c555e6ac0ce6c799c8e1689d99dea6b53ff
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-9a98a2fbae1642d9329cb469ab62efd7b3ceb79836abdc80ad9d374e1829063c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e5173425e8c84ba769bc2e48e0af881d8dbd5ee13c36f711d5815facb648ee8d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -504,9 +504,9 @@ statements:
     source:
       source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -558,34 +558,34 @@ statements:
     source:
       source_id: s-c4240bf942c01d20fca04ce8454159c55c4e9836ef3009a804f0f3530f425e6e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-49b628d70f0c606caa1c1cbdd1dfa8d7a8e101c3b3828f3094fe58060acb31bc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-443911132b8de106d95df658ceef3760a9e5ef6e393702d9b89efd553a3b8501
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e4c19634c09ce87c9bd3d637c03c62775a84dad86e7591e9a35c84236e033f19
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-be595302f02ad67c10188ff8a1ed5a5af4aa94f81817db03ce4cb374a3774826
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -636,28 +636,28 @@ statements:
     source:
       source_id: s-edd86a5987b263ec4a6f63ae1ad709d256bd04e82dd68410fd04f97710579a3c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f95909b0155caf876859d39c5941832a6e90d113c29a8a1afe2d1758cd27cc48
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -749,34 +749,34 @@ statements:
     source:
       source_id: s-e31b1ed22243082d414812c1dcd2556e20f77a56b46fca679fa38993e1de907e
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4afb250759f1696b91af72824c37368360c7ea01671aa444249df297c0e4bae5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-7a9bfe9c3a9bd6cfe77bb0e9c4253090e6ea3c32c4b8d3f15bceeddabebaeede
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ac6a7b464a87f8ac5f90868f84de2e8305f901267fd449f130f5dc2ce7385c3d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-0b4b755f4e2c5db9c8a1017c4bcb6c7717afb592aed4c3b97d92a31e54b7575f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -831,40 +831,40 @@ statements:
     source:
       source_id: s-bc750ea1d2d58c36b956af14c10b1620eb0f9f6e975cd13713e70482241f762a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-fb9d2b81e94d68d1fc967c70c140a351277dc97ec6418935c1d42ee7da909e1a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ad5dd27e7ca2b251e4f34346b3fc5454b30839989bee1c32f18adca6592ca4b1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-266cdde5bc7ca01418b52b558863d9a0c4a8efa4793eacbd0682e12213f44d4c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-168f428e6ba68cc5eb067392f03edd491e38e612c152ca588e88a322f65bb5e7
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-693b0b3b5d3203d29a9c00c432f8bb51a02f4948943d59588fec799c4094c31b
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -925,52 +925,52 @@ statements:
     source:
       source_id: s-c4240bf942c01d20fca04ce8454159c55c4e9836ef3009a804f0f3530f425e6e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-e4c19634c09ce87c9bd3d637c03c62775a84dad86e7591e9a35c84236e033f19
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-94b5295a41f52b818e2359e5c7636b0f0a480caf9cc416adf443f83c04313c97
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-49b628d70f0c606caa1c1cbdd1dfa8d7a8e101c3b3828f3094fe58060acb31bc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-77ea40221c747f85fbafb3ba5b446b7e338f540c1f3bbd3f65ab2aef731b8cda
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-be595302f02ad67c10188ff8a1ed5a5af4aa94f81817db03ce4cb374a3774826
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cc489438027d6ee4449456180ad4fd7de0015cf5ed6a13c58e635ea5e683cdd0
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-16dbc819343f9a20a48fdc5160d607762d568a1b956deb60437becfecf7b31d1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1022,22 +1022,22 @@ statements:
     source:
       source_id: s-4afb250759f1696b91af72824c37368360c7ea01671aa444249df297c0e4bae5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-a7073e41ead94c44c0bf0c4768304b29e6b86b44da0a66e611009f1fd771f86d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d4b0120fd364b3e2c08a7f003a6da674c70143e6fefa5d1cf3a50a3db05d01df
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1085,40 +1085,40 @@ statements:
     source:
       source_id: s-94b5295a41f52b818e2359e5c7636b0f0a480caf9cc416adf443f83c04313c97
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-6cfcc8e999ad289608155559cc122f1d4cb9e6638df74d7c8b3389543e9c6329
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-69ac72950d1a789c8cbff46fb4bda567e40fed6319c7985417a918ac9c08bd93
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-3779b2363a5db8555694aa9887ec0b5fc548ef50e7483ad424f79419067723d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-203f89805043aadd4a4a2f653dcaaee7e271cf63250e69ac7149b4accea5bf8d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bd8aafeb28454479543aff04ab5e98e5ce84e110703f57e8e6be6f755c973602
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1169,22 +1169,22 @@ statements:
     source:
       source_id: s-eef0227671cbf139eeea0de98bb64187d05ada54f7bf1370f1a0600707204ac1
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-be595302f02ad67c10188ff8a1ed5a5af4aa94f81817db03ce4cb374a3774826
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-eb1f71cd89545e87b8e23a24f540b9e66177cf69b96f5a5e16d66fb61bf2b86e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1195,7 +1195,7 @@ statements:
     note: 'New version 2026-12-25: ''occlusion'' → ''occupancy'' (the primary outcome named in the file); pointer moved from
       the whole OSF_PREREGISTRATION.md to guide/OPEN.md:17 with the file''s own lines added.'
 - id: hyperbolic-saccharomyces.oq-sac-2
-  revision: c9abe546a8ddff8ffc35e6697d854b394aad1daac7d14e9e603c22b3e7e211e1
+  revision: e4d7bca157dcfac8911302cf098d6d5402afad15e94faf7641ba84412a7ef887
   order:
   - id
   - claim
@@ -1220,12 +1220,13 @@ statements:
     external: 'no'
     say_en: The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet
       a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved;
-      do not cite these data outside.
+      cite these data only with this caveat.
     say_ru: Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible
-      effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; вовне эти данные не приводить.
+      effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только
+      с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     supersedes: hyperbolic-saccharomyces.oq-sac-2@2026-11-19
   measurement: {}
@@ -1233,46 +1234,46 @@ statements:
     source:
       source_id: s-7829eda56b86d8775e324e5abe9c801a20b8c718310416984a5e51ae158c1cdc
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-bc750ea1d2d58c36b956af14c10b1620eb0f9f6e975cd13713e70482241f762a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-13ead45e39787a34fe3cb12a24719acb00ed702f10089b72f0420bd2a7a11563
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-478cc7dc2aa0daf3f2d5130d1b79c91e0cc2243a7d8ec6016dbb54657504cc74
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-266cdde5bc7ca01418b52b558863d9a0c4a8efa4793eacbd0682e12213f44d4c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4c8c8b3f6d3ae8eb36ddc5a7fc2b6092de513b9bfe3aaa0887e721116f8c179b
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b76b7234e7f0c2b36c128f5dedce46e9e6967b704bbdc4a71a38ce85e787a067
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1283,7 +1284,8 @@ statements:
     note: 'New version 2026-12-25: Source report_en.md (no line) → guide/OPEN.md:18-20, where the three disagreements are
       listed, with the primary lines in the references; the words in quotation marks about channel numbers and stain strength
       are brought to the exact text of the documents; in say_en/say_ru the permission to cite with a caveat is removed, because
-      the fact is marked external: no.'
+      the fact is marked external: no. New version 2026-12-26: Say_en and say_ru again allow citing these data with the caveat,
+      as before 2026-12-25; the stricter wording had no ground in guide/OPEN.md:18-20.'
 - id: hyperbolic-saccharomyces.oq-sac-3
   revision: 7c8e794c2c0f4bfb6869fa0f5c873081932d733f24e36ae40734afda1497099f
   order:
@@ -1324,64 +1326,64 @@ statements:
     source:
       source_id: s-3abf97907c17b77e27b789b0fbf065906839ed52ca154d18a4a8313c0a01d761
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4db0a0cf6763ce2e7164a3e0471704bd0bc07121e808e87ff3e38fb57453d4e6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-87f66add931014878a6c24ecb7633c3674ea58f8510864e10e7b294f6d254c3e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cbf979aa04c2fb26676f3fa4799b0629b03767568c93c6cf7f2959971c2935a5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-489e581a22d77af0b1095f588caeb1efc84ec52a69da0cd3f3c7b2274d5419c5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6d59172489200434cc6bc1e29a3438c2f15e3996d3a5585b3b02bdc2f72a3e11
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c9857badaba2ca4767ba237799305116990f73d1e1800b3d839524ee4adbd1fb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-23195f7ba8ea5d08d180583f3be5ef7f1b4f461573f18d89f1b9e1a786f2cfd2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-5d2a27649b84dfc032a67d3b3a603ab57175b6070376d831d9528749cb7ceb40
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8737eeab4ea5c4b755c6ce531c39f7db1f9dd59af8ed908869cce0548b4225c5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1428,46 +1430,46 @@ statements:
     source:
       source_id: s-91ba5c81d12ecd33018563043ed7ce11d2559f1f63992e28d93547eb9a8b8a70
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c4f5206e2bb075ab2225d921b8a99ba6ecefe427b3f350a4667f210e9f09c657
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-93bcc75d6a731488b9cd95b42c46c1dcc5111a27e2c41dace94b611a1d123655
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d305af1e449f39f944eb54cd0f39700a33522aad4838659fc3f9880b7822176a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4db0a0cf6763ce2e7164a3e0471704bd0bc07121e808e87ff3e38fb57453d4e6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-91c5bbe00e3a522ffb20b3ebd77ce89d2bbefe03e5d4a7c43da6cc78b955bfc5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-23e43d780343a433c71286ac762af7621edfd830fdbe0b057f2d647b04cb59d8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1618,40 +1620,40 @@ statements:
     source:
       source_id: s-ef586d45cdd63d0c085c19b1d3faf93e546a3fa36226166277cb39087ffaded2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-a2e682b247f4b7dca03e7cdd3814d4d2165c26e8487f316a18d572cc2b8b2210
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-7ecc4a9e40230e367adbf1b502e0a00c25e7950bbcd075051d0397b17ac17293
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f95909b0155caf876859d39c5941832a6e90d113c29a8a1afe2d1758cd27cc48
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1747,28 +1749,28 @@ statements:
     source:
       source_id: s-fb20d7b36406df103274de1dfb096443737544c18a08f825d5c58dc2a3e91e0c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-40847b1ffee4d1e028745c06b94e9410a27a58510a6fed6cfa864149f804c4bc
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-9bff70939fe1e92a5a0893d7e6fa054ff388bbc5f8cc6b5f634adff45159192d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1815,22 +1817,22 @@ statements:
     source:
       source_id: s-1dd8de3c036c697e4557a9e4721651d1c58252fdcc3c369729001e84574cff8e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-73cc56f0c23a07e5505a47cc6ba7225e18df3de791cbc91f9e9cf80546754fea
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-dd325a099447dfb96100e06494b9e00d1a639c8ea891d7bd84124289b4308dcf
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1920,22 +1922,22 @@ statements:
     source:
       source_id: s-79c1e9dc3adfd47917de1407e3af04538167ff4e373312230d307331ed16611c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d5017924bc193e2cbe79d704bbd6e0b05508a2e16b8781a23206522fb7275616
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f42932df4450ca79d7b35c21380cb4998afcc1925f7b062a3902a9b169980e3b
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1984,34 +1986,34 @@ statements:
     source:
       source_id: s-7fc3b33d272337f86ce8db12027c9c82ba368c3ee0a9763456f2451648a769f8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9e674427a8a6539389f441ce34949e37ae522651dd966ca148ef92775e26299e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4afb250759f1696b91af72824c37368360c7ea01671aa444249df297c0e4bae5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-0f446759d66b62a148d7c8e23bf7896499fce75aefb22d855a2de19bcc1b0892
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-81042dafe6bbdaf0175052a02355e54c078f9fa63fe33b986aaea785fcfdb1ff
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2069,34 +2071,34 @@ statements:
     source:
       source_id: s-3ad32fb8e1a68858c9d7cc0b62d45275ae7d17543bf9cac9e24f46778c465454
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-20e4e16c1dbaf938d146882217470fcfc51a7faeb0120208f2509dad1017f575
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-739fbc4f115be7b75c0e26bd88d9481940c85e5833656a551775cae1e7a98189
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4dc23187f871793b81cc79448ad2dfa612c0f8be506d84351eb499ff03ba5cdd
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2146,22 +2148,22 @@ statements:
     source:
       source_id: s-47eb9fdccfd163adf893253d16b054f64e089a438f578129c31b83cef6470f3e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-a7125b5584b1ededec062fe7d9da94c73399f558a58d8052a70e86cc9483e989
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d5a60d598e41b0216ee3e62456902d0d07b6e6ae937a4d8d8d82bf6a981cd726
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2217,22 +2219,22 @@ statements:
     source:
       source_id: s-04e673a6c26805ca5e8c4d866ef3c83431e25cf48fdc3e7cdec76669c740ed69
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-e4e6a934b1534866fd4f4c132991772a66fb900b9aec139f4742aab7924d59d1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bc750ea1d2d58c36b956af14c10b1620eb0f9f6e975cd13713e70482241f762a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2289,22 +2291,22 @@ statements:
     source:
       source_id: s-fb9d2b81e94d68d1fc967c70c140a351277dc97ec6418935c1d42ee7da909e1a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-5cde05ccf2b40d3a4283dbea6662dff34b7d3ffa9c5a7b7258711e6a3432ac06
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2351,22 +2353,22 @@ statements:
     source:
       source_id: s-d3a4a2bc21688e9663a840bd65dc6bab780a32537878ad6f47930604fe54ff29
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-3779b2363a5db8555694aa9887ec0b5fc548ef50e7483ad424f79419067723d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c5481da2783eb7809ab406383bc8231a810e9ef34e71d5a037471991edef97e2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2423,28 +2425,28 @@ statements:
     source:
       source_id: s-739fbc4f115be7b75c0e26bd88d9481940c85e5833656a551775cae1e7a98189
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4dc23187f871793b81cc79448ad2dfa612c0f8be506d84351eb499ff03ba5cdd
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-20141db848db057f6d5a4277930f6e70aa5ed84f8d73893c627fb9e8e233ac87
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-42a76daadadd2b058c5b670addba87428f95b126df080f58b82effa0ec5fb6b0
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2503,22 +2505,22 @@ statements:
     source:
       source_id: s-739fbc4f115be7b75c0e26bd88d9481940c85e5833656a551775cae1e7a98189
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4dc23187f871793b81cc79448ad2dfa612c0f8be506d84351eb499ff03ba5cdd
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-5e39972dffc6883ee210eea59a2583835b6a68fd46b27e07bddbf73e07c7c41f
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2532,7 +2534,7 @@ statements:
     note: 'New version 2026-12-25: White_counts.csv:1 (header only) → white_counts.csv:2-399; the journal mapping (channel
       of each photo) and the pilot key added; the numbers were computed again and agree.'
 - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
-  revision: 3db47bdf3a59a815e7eb10ac9b60bdea60d0d879635e278a936c58aa25e9d673
+  revision: 0bc899c521d7787d84c7a061549f6ae270e9197a20f87529295a27ae1b5ced3f
   order:
   - id
   - claim
@@ -2560,16 +2562,18 @@ statements:
     status: stated
     external: caveat
     say_en: In cycle 1 of the yeast study CH21 had the highest mean texture occupancy (0.246 over 48 photos, against 0.141
-      over 24 control photos), although in neutral medium CH17 was slightly above it (0.196 against 0.187). This contradicts
-      the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol, so
-      the comparison is limited.
+      over 24 control photos); the report gives only these two means, and the other figures were recomputed by an ASRP agent
+      from the study's data table. By that recount CH17 was slightly above CH21 in neutral medium (0.196 against 0.187). This
+      contradicts the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol,
+      so the comparison is limited.
     say_ru: В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против
-      0,141 по 24 контрольным), хотя в нейтральной среде CH17 немного его опережал (0,196 против 0,187). Это противоречит
+      0,141 по 24 контрольным); в отчёте есть только эти два средних, остальные числа пересчитал агент ASRP по таблице данных
+      исследования. По этому пересчёту в нейтральной среде CH17 немного опережал CH21 (0,196 против 0,187). Это противоречит
       двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу,
       поэтому сравнение ограничено.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20
@@ -2581,22 +2585,22 @@ statements:
     source:
       source_id: s-ae76f95639643c507998e391c07131ccca52667a02fa93282e7a5e96fbc151ae
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d5a60d598e41b0216ee3e62456902d0d07b6e6ae937a4d8d8d82bf6a981cd726
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2611,7 +2615,8 @@ statements:
       moves from lowest to highest while CH17 stays above control; the different imaging protocol and the two CH17 frames
       missing from the journal log were added. The means per channel and per medium are a recount from the CSV file and the
       journal mapping; the report itself gives only the CH0 and CH21 means for cycle 1, and the CH17 nutrient mean (0.184)
-      includes those two frames.'
+      includes those two frames. New version 2026-12-26: Say_en and say_ru now say which figures are in the report and which
+      were recomputed by the agent, as the claim does.'
 - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20
   revision: 442636f41585ee4698463590d601733d1ee672768a7e2e2873d6fb0f2cad83d6
   order:
@@ -2657,34 +2662,34 @@ statements:
     source:
       source_id: s-73704293de36f7dfb99fcafc3c01f2384456f976ad6c5ec0da23936a82e3136a
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-14ec7d015136abfb917f87e7ee660fc8fe929384c5933b0f99e41d50995009b2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6cfcc8e999ad289608155559cc122f1d4cb9e6638df74d7c8b3389543e9c6329
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4b08c7161eeb608df6b7f265464e319ed6a637f81c8906924919f21305fe09f8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4afb250759f1696b91af72824c37368360c7ea01671aa444249df297c0e4bae5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2735,22 +2740,22 @@ statements:
     source:
       source_id: s-b56f25b6994a13d004bc6cfbca93b2d9cba9100a6ce5a88d5215d563f69748bd
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ecb3644415e7c64f1161f56b36912ef6c6345a2cc771a51baf8e1dc1cf19ef8c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-fb20d7b36406df103274de1dfb096443737544c18a08f825d5c58dc2a3e91e0c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2878,58 +2883,58 @@ statements:
     source:
       source_id: s-0ef0229b163e940fe22d0169bcef6041833fed11081c84814caaab42247fc850
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-59f02c62ae6891d37ddf904e90c3a2398849e91f7ae26ff3ee2a648284630a90
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-489e5302be2b9dd54d6e6ca86f6275334d9e05fcca32aef7bb1954a98c3844c9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-d992a1103de7b77bff8bd6a52df586c2ed7b52917ff2ebed814bc9bebf01245e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-11c9ca12040a7671e7299c794a11d8ed93abcb888e4e1242f74df18cf08a8939
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ebfc90fd7f837c6466d0184ec556297d1c97f7d6f1ba91624491518809b02fae
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-9fc8ec20416c7c1cdcdb90c8532bfefedfe8f0cb112f297c60b843d9c3309917
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bb580ce50b686a81f6ae81e0717b6322e2cd5167f33e26d19e67f5a42c7367a2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-abe6e882e3ebfb49ffc6c17fb03234ff5ea5bbcd40f1de9eb837d11d792a52d8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3037,16 +3042,16 @@ statements:
     source:
       source_id: s-58915baae2ae746f6933280b8fd5477fe7bfcd5a53991b42718885a622417ec9
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-89f796248ce2c17b128d391ef716aa24ef8faac8af3c786090088b8c7c47ceb4
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3156,28 +3161,28 @@ statements:
     source:
       source_id: s-0f780d09973d4c515f92dc2f2c3a8f353c6625aec5e3e215cc142b0d5595344f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f9f62e793bb83edb1bceb22e98a58f16306568174a31f3688706b1abf8feb070
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c28c38f0c91150255cb88ac82c11eef34101ec0110e258c8063d5533dfaf9c21
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3283,28 +3288,28 @@ statements:
     source:
       source_id: s-62dcf606c88b3469ddd47331e18a741fd5137abdc66ea74ea6c1d48d4e6601b4
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-bcd0ac069787fa3fa14f7c7eceda9e9ef968817ff967d223829f3deee9e88c77
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bc750ea1d2d58c36b956af14c10b1620eb0f9f6e975cd13713e70482241f762a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3365,16 +3370,16 @@ statements:
     source:
       source_id: s-4e697c5b7a95e1bc60a972011da095ce31184586ba0c94873776a028e5a666e1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5484b6e805b99c89005e4e9fc0dbbf8b676c81c88ee09d2e36b50020889d475b
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3438,16 +3443,16 @@ statements:
     source:
       source_id: s-64922064f031d1195eeb3bf43654833528aee4035d7226a4024a600302316cac
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d22ce90557ab67b6ff6374977f72173768d2be0be364b3b61498e78676a19fab
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3509,22 +3514,22 @@ statements:
     source:
       source_id: s-0b9f6feb2c0ba93eb1e03ba932a2450639bcf6da93d6a1050ff09949028cc2ec
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-098513b2a041ed41c51c79e5ea8b3a06bd8ad9fe6bbd89dd40299d7f3880bcfd
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-4210f33ff035be8e5f41362743eb022c588a073f20fc96d3ed000d6fcd8f6ece
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3586,34 +3591,34 @@ statements:
     source:
       source_id: s-7dcc869285b702f03f764ef6c7b50539ffe470a7ad1e5d67545e4bed513865a6
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-36fe966a8f9a421128bed1eea8bffb6998e1f074944677b99a8c6cea3210db9e
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-24cea23f34ca32fd1728a7fc21a54b14fcc88a79994392d15174852807528c09
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-dfae8426df3281ea1eb4def595e386a46f6214505d5333f5d8138e07e82c20d6
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-118c963addbe17493256b7822ca0dbd75acfd2aa34bd34d86cd008c7bb5af88b
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3678,34 +3683,34 @@ statements:
     source:
       source_id: s-7c221e86d82f2d4dd6a203dc72acb5b52ae9d76cba0eb342ec5ab058a083a30a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-7d5238a0678b902477b2f541b51343c9e17260e60ab762c2abfe5c271cdfc26c
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6560ae9ab5290066e06d864f9e134f02edf32e7be6033c87d94b337779b5c8da
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-24897758a911638f5013b2de08634c9c00cd94ea85f841eb4aa96fa41c1893e8
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-61c962aea9ee0b9af1ed2b583022dea6cb14ea8e3181445aaafb7b06cfbba2fb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3764,34 +3769,34 @@ statements:
     source:
       source_id: s-43ffe6b9252984d04f05fbdc17fe916a5ea81f0a560cd2725f28f23d79a396df
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-1ec6845f09fc316b127416a70817a45c99aa6bde3981459f09c44b24f1c6ab63
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-a2e682b247f4b7dca03e7cdd3814d4d2165c26e8487f316a18d572cc2b8b2210
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bc750ea1d2d58c36b956af14c10b1620eb0f9f6e975cd13713e70482241f762a
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cda002ddf5487f2e9bb844a5684818bbe71f1486afe84cec5491738df9f33b5c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -3801,4 +3806,4 @@ statements:
     note: 'New version 2026-12-25: The claim adds that the irradiation and fermentation track is stated as ongoing (README.md:497,
       dated June 2026), and the say lines name the study and give "not yet reproducible" as its own wording. Pointers now
       lead to the status badge (README.md:19) and to the report''s date (report_en.md:5) and its wording on the effect (report_en.md:205).'
-checksum: 4c8be99ff67137915f3cef47aba1583137a4762546a2081423d99ad1ae4fd1e7
+checksum: 5d0e398b1a57921e800660d2acf5d51a8c20ad777d53b06c0932770d5a953b7b

@@ -190,22 +190,22 @@ statements:
     source:
       source_id: s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -254,16 +254,16 @@ statements:
     source:
       source_id: s-24750f4cf1082c281d975083e98199787f77af0b3510fdc17c849627df36c2b9
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-577863776cf351c0f97c45d59c2faf18babd9c9111a3a52c6c9dffb68c180b21
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -277,4 +277,4 @@ statements:
     note: 'New version 2026-12-25: Pointer article.en.md:65-79 → :69-79 (four lines were inserted at the top of the file;
       lines 65-68 are about another topic); the OSF record added for the word "preprint", which the article itself does not
       use.'
-checksum: 086c94ec9acd4b266a25fa23ff36d04276279a12d7c04ad5a0c7181892f8c67b
+checksum: da96bfbc338babd39efdfa4a26704e74911a5211746709dc225aef62c1041a2e

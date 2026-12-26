@@ -48,16 +48,16 @@ statements:
     source:
       source_id: s-5338ebdfb128e64901b1b709aa79d23262accb1dc23ecb7ea66199b962911684
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -70,4 +70,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: ''the shop'' → ''the ASRPshop store'', ''the ecosystem map'' → ''the ASRP ecosystem map'',
       and the date of the state added, so that the line can be quoted without its card; the content is unchanged.'
-checksum: c18f34b80f16724e85e08a8614a16b13d200d6ebe3da2488f559267d7b1e6709
+checksum: 77a827cc192ad1d4706e5823af86050ce06064df0b7d798b1993dc373c1ca497

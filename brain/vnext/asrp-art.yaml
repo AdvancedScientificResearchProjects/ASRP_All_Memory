@@ -109,21 +109,21 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-75def4469d5249d02eed069afff54c423b2c17d291bb12a76b2a3804016f400c
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-bbe5aad8f2525c086fca95999b631e9b309da795c868b5880320245d961c3eca
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -192,4 +192,4 @@ statements:
       author: unknown
       publisher: asrp.art
       archive: unknown
-checksum: 8afe17af83a3b380450b452012d7107db9b8d253c06f9332385be3638c7184e4
+checksum: 843fc90a14596c018bb5f676f5f0a38789ab8537ea00daec2ee67ee1599d15ee

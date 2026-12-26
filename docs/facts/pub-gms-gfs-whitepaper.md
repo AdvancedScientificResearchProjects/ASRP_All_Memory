@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#gmsgfs-whitepaper--p
 
 GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of. A version link to the journal article remains unverified.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
@@ -27,7 +27,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 3
 
 Not for outside use (status: stated): The GMS/GFS whitepaper was published as a journal article on 23 January 2025 (submitted 11 December 2024). October 2024 is the date of its preprint: the OSF record gives 7 October 2024. Do not give October 2024 as the date of the journal article.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -44,7 +44,7 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published as a 
 
 Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
 
-- **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://api.osf.io/v2/guids/p9khu/
 - **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
@@ -75,7 +75,7 @@ The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, D
 
 The GMS/GFS whitepaper was submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown

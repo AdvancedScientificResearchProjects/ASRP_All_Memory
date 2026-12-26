@@ -27,7 +27,7 @@ The article describes the dream-analysis stack: Elasticsearch for storage and in
 
 Not for outside use (status: stated): The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2023-06-16 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -44,7 +44,7 @@ Not for outside use (status: stated): The lucid-dream market on blockchain is a 
 
 Not for outside use (status: stated): The 2023 tproger article says the model can be useful in therapy; no therapeutic test is in memory; do not repeat. The database is called "extensive"; its size is not stated.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-06-16 · checked 2026-12-21 · external: no
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

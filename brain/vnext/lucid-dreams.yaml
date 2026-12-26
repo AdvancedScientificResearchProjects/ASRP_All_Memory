@@ -58,58 +58,58 @@ statements:
     source:
       source_id: s-66995579ae177d58c8c1268492f16ab7ae0d2d49be66d893a25366187f9b05fd
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b6e5d0e0c417984d8b6a4a1a082cd7b6df0d9b519880e26bad9d790c0eb59422
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e5893e1362e3e821f75799a7e365484928817801fcedf61066fe8f3438fa66d7
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f557ba83effef0711f019b29707fcce45c16b2e4c7eace732539e79a3caf262e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b7165455e10c55fd2c0d40099ebf32975278d96d0a5a91050295b5f6a965f808
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-fbdffe1fcb9deb4eaf5388a37c23ec5c5566df2ee4f95158eda1680e78a98e39
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6cfc60ba0eb4ef333aba39654651fa9f3135f9119ae674f3f2c953d76f30bbab
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b9443d9a37d992ecd21e927bf6d2f1f7983b35dc2156b2f08083768346393558
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -125,4 +125,4 @@ statements:
       lucid-dreams.yaml:31 (audience) removed; metadata.yaml:77 -> 77-80 and :82 -> 82-85, so that the Russian wording is
       covered. The change log reference is line 31.'
     verified_by: agent:relready-2026-12-25
-checksum: 1b6764f4003db37e91f3a28788abd4fd621c7cd0cdcd2787f06fd15ef26e9589
+checksum: cfd23192abe104283f9a5122aee9f0f18955cea71e7400505061085afa0a1e37

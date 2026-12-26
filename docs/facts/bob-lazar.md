@@ -28,7 +28,7 @@ The series dates Lazar's public appearance to an interview with journalist Georg
 
 Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -78,7 +78,7 @@ Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 
 Original claim refuted. Correction — Bob Lazar's claim that a stable element 115 was used as fuel rests on testimony and is contradicted by every measurement so far: each isotope of element 115 measured to date decays in under about one second, and no stable one has been observed.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144
 - **Say (EN):** Original claim refuted. Correction — Bob Lazar's claim that a stable element 115 was used as fuel rests on testimony and is contradicted by every measurement so far: each isotope of element 115 measured to date decays in under about one second, and no stable one has been observed.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Утверждение Боба Лазара, что топливом служил стабильный 115-й элемент, опирается на устные свидетельства, и ему противоречат все измерения на сегодня: каждый измеренный изотоп 115-го элемента распадается менее чем примерно за секунду, стабильного не наблюдали.

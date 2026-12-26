@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the September 2025 hackathon where ASRP showed its Global Forecasting System (GFS). The other, on AI and lucid dreams, shows 16 June 2023 on its own page, the date of the earlier tproger.ru article.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-10-29 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-10-29 · checked 2026-12-24 · external: caveat
 - **Author:** ASRP
 - **Publisher:** astanahub.com
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -27,7 +27,7 @@ The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the 
 
 Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-10-05 tproger guest article). Both pages answered HTTP 403 to automated fetch. An archived copy of the second post (17 November 2025) shows the date 27 October 2025, the author Mykhailo Kapustin and the text; for the BCI post, date, author and full text NOT FOUND by automated fetch as of 2026-12-25.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-11-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir
 - **State of the source** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir: not checked automatically (last visit 2026-12-24)
 - **State of the source** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: not checked automatically (last visit 2026-12-24)

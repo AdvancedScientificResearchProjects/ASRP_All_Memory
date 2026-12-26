@@ -52,34 +52,34 @@ statements:
     source:
       source_id: s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ee0a71cc7581b8cf775fbfdfa3097ddc3f5a5e2f138d0a265c03030e149b1e16
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-7057ad9a1d66731f0cc62dde5f2217e1912e8103056057085913f14842c5809d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cd619585e38382bc55e2ca51c3b2b5e189219b781624aefafdc89e1e40cf0c62
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-70462ca3b33955602188960dd9c95fb4c18dcd0edbaa197ded9bd877f43522cb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -133,28 +133,28 @@ statements:
     source:
       source_id: s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-758a84a16dbbcaf6dc064dc976ddf2e3996b9e3e4d6545102c34e6c442df07a9
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-217c95eec3b23b53586f1c7f30422d85d43f46dc86f17b1cf6e3e93c07ee64b2
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -164,4 +164,4 @@ statements:
     note: 'New version 2026-12-25: Say_* and claim now name the page and the dates of the refusals; "content was not checked"
       replaced, because an archived copy (Wayback Machine, 2026-05-04) opens and shows the content; pointer :181 -> :218 (line
       181 only lists the link); as_of 2026-12-24 -> 2026-12-25, the date of the repeated check.'
-checksum: f5599bfa2d64a5618502898f8087d51647bf1a85027eb935e23df434a1196be3
+checksum: 36a725d67c652ba4291b8ece63d3a4108a41d52c55852bba249217205910ee21

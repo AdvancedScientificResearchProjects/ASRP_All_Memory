@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 KartaSlov.ru, an online map of words and expressions of the Russian language, uses sentences from Denis Banchenko's book "Краткий курс по гаданию на картах Таро для начинающих" (Brief course on Tarot card reading for beginners), which it dates 2018, as usage examples: three on the page for the word "сефира" (sefirah) and one on the page for the phrase "соединять миры" (to connect worlds) (pages read 2026-12-26). The site shows how words are used in texts; it does not assess the book.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/you-have-the-right/index.md#L155
 - **Say (EN):** Two pages of the Russian-language site KartaSlov.ru, read on 26 December 2026, use four sentences from Denis Banchenko's 2018 book, a brief course on Tarot card reading for beginners, as usage examples: three for the word "сефира" (sefirah) and one for the phrase "соединять миры" (to connect worlds). These are examples of word use, not an assessment of the book.
 - **Говорить (RU):** На двух страницах сайта КартаСлов.ру, прочитанных 26 декабря 2026 года, четыре предложения из книги Дениса Банченко «Краткий курс по гаданию на картах Таро для начинающих» (2018) приведены как примеры употребления: три к слову «сефира» и одно к словосочетанию «соединять миры». Это примеры употребления слов, а не оценка книги.

@@ -63,58 +63,58 @@ statements:
     source:
       source_id: s-ecfa7bbb155e9eb5c84b69d89820cbf4d572dc744625e9605e69ace0436089e0
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-99fca69e8b4064d13d236260164c5ab448f0c397498d242e8c9bddff94f3b44f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-f7998338cb9a172623ba56311ad400896c13c65419c29330c7cff31b06f6fdf4
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-8a80703e58185031f6abf9b7297ecbece43d9f420f00e6e072580e5abfb53b84
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-523f0435dfb16074b07395907805f629053ebafa4c1d4d64ce56597551456ed1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-9f553826296827ac5443b3fc51b852cd534bfac5f6a2997f31a375f98ae6ba38
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-b7bd61164d1a68c3f6998d73b5b41d09a5a07bcb0e2a1c5bba269ebb80ea565c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -127,4 +127,4 @@ statements:
       Also: The say lines now name the links that the texts show and the two claims that the ecosystem page marks NOT VERIFIED;
       before, they only told the reader to separate shown links from plans without saying which is which. A reference was
       added for the date of the page check.'
-checksum: 9cbd190e6fc5b92ecff077f346eee863f8d43574e041320e4bf593619202c4e7
+checksum: e2ca320a22e11730792003f03b2b09408716b05657d545337e19455b85f5bbca

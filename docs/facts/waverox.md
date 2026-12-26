@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The ASRP collaborations page has one joint entry "Neiry / Waverox", described as a group of companies specializing in neurointerfaces (cognitive analytics and neurophysiological research), with which ASRP says it develops projects. An ASRP media article says that the Neiry brand is called "WaveRox" in the American market.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

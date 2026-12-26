@@ -27,7 +27,7 @@ Not for outside use (status: stated): The cited paper's abstract does not suppor
 
 Not for outside use (status: stated): The 2014 study the text relies on was done in the Netherlands, in one small trial.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -44,7 +44,7 @@ Not for outside use (status: stated): The 2014 study the text relies on was done
 
 Not for outside use (status: stated): The school calls the Gaia hypothesis proven. The cited page does not.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -77,7 +77,7 @@ Not for outside use (status: stated): Document records of arcanum12th-documents 
 
 Not for outside use (status: stated): As of 2026-12-24 the knowledge corner of arcanum12th-documents holds 276 claim-check findings that compare what the articles attribute to outside sources with the text reached: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Only passed checks with a verdict other than not-checkable are counted. Funding, valuation and legal-entity content was removed from the corner.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -94,7 +94,7 @@ Not for outside use (status: stated): As of 2026-12-24 the knowledge corner of a
 
 Not for outside use (status: stated): At commit 98a3b14 of 2026-12-13 the knowledge corner of arcanum12th-documents holds 276 findings that check what the articles attribute to outside sources: unconfirmed 176, consistent 88, contradicted 12. Later the same day (commit c06febd) 143 of the 176 were re-labelled partly and 33 stayed unconfirmed. Funding, valuation and legal-entity content was removed from the corner.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -111,7 +111,7 @@ Not for outside use (status: stated): At commit 98a3b14 of 2026-12-13 the knowle
 
 Not for outside use (status: stated): The Arcanum12th documents corpus carries a register of 48 claims; 20 pass a semantic check and 28 stay open.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -128,7 +128,7 @@ Not for outside use (status: stated): The Arcanum12th documents corpus carries a
 
 Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 67 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -144,7 +144,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 
 Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub) as of 2026-12-12: 68 document records, 2504 findings (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -161,7 +161,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 
 Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub) at commit 98a3b14 of 2026-12-13: 68 document records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -178,7 +178,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 
 Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 67 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -195,7 +195,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 
 Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-09: E0 1331, E1 904 (2235 findings); core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -212,7 +212,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 
 Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-12: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -229,7 +229,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 
 Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-13: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -246,7 +246,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 
 Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -279,7 +279,7 @@ Not for outside use (status: stated): When ASRP is named, it is described differ
 
 Not for outside use (status: stated): The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are not in the quoted Castaneda passages; the author's texts give them without naming a text of a tradition or a teacher (one text links the Wikipedia article on chakras).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -378,7 +378,7 @@ Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stat
 
 Not for outside use (status: stated): Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and one of them (The Path to the Spirit) pre-classifies future critics as agents of the other side; this shields the claims from ordinary objection.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -395,7 +395,7 @@ Not for outside use (status: stated): Eight documents explain the lack of public
 
 Not for outside use (status: stated): Two articles describe splitting one overloaded agent into several narrow agents. The voice-agent article says that quality fell as one agent's scope grew and that only the first narrow agent has shipped; the Google ADK article says that the split helped reduce the load on each agent and made the processes more reliable, and that a team of specialized agents gives better accuracy and scalability. Neither gives a metric for the decline or the improvement.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -444,7 +444,7 @@ Not for outside use (status: stated): Eight documents present Earth as a conscio
 
 Not for outside use (status: stated): Seven documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -477,7 +477,7 @@ Not for outside use (status: stated): Bob Lazar's account is the reference point
 
 Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -494,7 +494,7 @@ Not for outside use (status: stated): The LM Studio guide exists as two document
 
 Not for outside use (status: stated): The corpus gives two different figures for how far Magic is ahead of academic science: about 2000 years of continuous development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -511,7 +511,7 @@ Not for outside use (status: stated): The corpus gives two different figures for
 
 Not for outside use (status: stated): Six documents refer readers for details of their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which they link to; some of the linked articles, for example on castes, are in the same corpus. The corpus holds 102 own-publication sources in 36 documents.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -544,7 +544,7 @@ Not for outside use (status: stated): Four documents state that human brains are
 
 Not for outside use (status: stated): Three documents teach that a person is a complex of seven bodies of which the physical is one; two of them add that each body has its own sense organs, and one of these two also gives the bodies mass and structure. The sources they name are the author's own courses and book. A fourth document, on totems, speaks of an "Animal Mental Body" but does not name seven bodies.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -561,7 +561,7 @@ Not for outside use (status: stated): Three documents teach that a person is a c
 
 Not for outside use (status: stated): The Covid memoir (2020-10) and the Totem lecture (2021-03) share the core of one teaching: before an earthquake a species Totem withdraws its consciousness from animals, leaving them in a state like suspended animation. Details differ: in the lecture the Totem also leads the animals to a safe place; in the memoir birds do not enter that state but fly to a safe place.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

@@ -24,7 +24,7 @@ The Research Hub lists GFS as proposed and conceptual, not deployed; the site la
 
 GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Rating substrate Kapusta.money is [design]. ASRP's public ecosystem map (as of 2026-Q2) gives the GFS model as in development and its forecasts as not deployed.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -55,7 +55,7 @@ The earliest GFS-precursor text in ASRP media is the interview "You have - match
 
 Not for outside use (status: stated): A June 2024 interview already tied dreams to global markets.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -72,7 +72,7 @@ Not for outside use (status: stated): A June 2024 interview already tied dreams 
 
 Original claim refuted. Correction — US copyright registration TXu002114560 is titled “Global Foresight System”. MONEY_FLOW uses the name “Global Forecasting System” for the product and the patent application, not for the copyright registration.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-25 · external: no
+- **Status:** refuted · **source support:** not checked · **as of** 2026-07-14 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/graph/MONEY_FLOW.md#L67
 - **Say (EN):** Original claim refuted. Correction — US copyright registration TXu002114560 is titled “Global Foresight System”. MONEY_FLOW uses the name “Global Forecasting System” for the product and the patent application, not for the copyright registration.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Регистрация авторского права США TXu002114560 называется «Global Foresight System». В MONEY_FLOW название «Global Forecasting System» относится к продукту и патентной заявке, а не к регистрации авторского права.
@@ -86,7 +86,7 @@ Original claim refuted. Correction — US copyright registration TXu002114560 is
 
 The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the recent past and 16 to the supposed near future. These three groups sum to 136; the text does not mention the other 22, but Figure 4 on the same page (observation period January–October 2019) plots them in four more periods: about 7 historical past, 4 beginning of the 20th century, 9 Second World War and 2 historical future (values read from the graph). The figure labels the near past as 30–40 years ago and the near future as 30–40 years ahead. The dream-activity observations the paper describes run over three years from late 2017.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper assigns 16 of 158 dreams to the supposed near future, which its Figure 4 labels as 30–40 years ahead. The text names three groups (136 dreams); the other 22 appear only in Figure 4, in four other periods.
 - **Говорить (RU):** По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему; на рисунке 4 оно обозначено как 30–40 лет вперёд. В тексте названы три группы (136 снов), остальные 22 показаны только на рисунке 4, в четырёх других периодах.
@@ -100,7 +100,7 @@ The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 rel
 
 The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-event coincidences 'are most likely the result of extremely unlikely coincidences' that 'attract attention mainly because many other predictions do not come true and are simply forgotten'; its Discussion (p. 10) nevertheless says that the presence of correlations 'has been demonstrated'. The stock-market data it prints are ten rows dated 21.12.2022 to 14.08.2023 (Table 1, p. 6); the regression plotted in Figure 7 (p. 9) has R² = 0.111; neither printed coefficient table (Table 2, p. 6; Table 3, p. 10) has a coefficient significant at the 5% level.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 forecasting paper itself says that coincidences between dreams and events attract attention mainly because failed predictions are forgotten, although its Discussion claims correlations. Neither of its two printed regression tables shows a coefficient significant at the 5% level.
 - **Говорить (RU):** Статья 2024 года о прогнозировании сама говорит, что совпадения снов с событиями привлекают внимание главным образом потому, что несбывшиеся предсказания забывают, хотя в обсуждении заявляет о корреляциях. Ни в одной из двух напечатанных в ней таблиц регрессии нет коэффициента, значимого на уровне 5%.

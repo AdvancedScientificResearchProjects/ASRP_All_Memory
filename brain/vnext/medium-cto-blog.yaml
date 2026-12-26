@@ -47,7 +47,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -56,4 +56,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The say lines now name the blog and the date of the check (before: "this blog", no date);
       the claim is unchanged.'
-checksum: 0c65e1143bb7ff2b8053a229b555cce3aedc7e5f17b986c91884e89f293ef0e5
+checksum: 2284055a707cb474eb66e920729700819d52b63559abde29b3ff9c9b06b1f645

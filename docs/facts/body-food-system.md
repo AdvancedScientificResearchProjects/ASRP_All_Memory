@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (2 dated events) · 
 
 Body Food System is a nutrition concept: the ASRP ecosystem map (component statuses as of 2026-Q2) lists it under active development, and its roadmap puts a first version (MVP) in Phase 3, 6–18 months; as read on 24 December 2026, the map documents no product, service or data set for it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -28,7 +28,7 @@ Body Food System is a nutrition concept: the ASRP ecosystem map (component statu
 
 The earliest dated record of Body Food System in the sources checked is the US copyright registration TXu002116250 of a text work with this title (2018-09-08; a copyright record, not a patent). The earliest text about it in the ASRP press archive is "Nutrition Based on Genetic Code" by Denis Banchenko (dated 2021-10-07; no outlet or original page found), which says that ASRP developed the BFS concept in 2018 and links the copyright record. The term is also in a course title quoted in the ASRP.media interview of 2024-12-18.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-10-07 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2021-10-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L25
 - **Say (EN):** A text titled "Body Food System" was registered with the US Copyright Office on 8 September 2018 (TXu002116250; a copyright record, not a patent). The earliest article about it in ASRP's press archive is dated 7 October 2021; its original publication has not been found.
 - **Говорить (RU):** Текст под названием Body Food System зарегистрирован в Бюро авторского права США 8 сентября 2018 года (TXu002116250; это запись об авторском праве, а не патент). Самая ранняя статья о Body Food System в пресс-архиве ASRP датирована 7 октября 2021 года; её исходная публикация не найдена.

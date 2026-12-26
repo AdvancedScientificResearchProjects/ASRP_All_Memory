@@ -49,22 +49,22 @@ statements:
     source:
       source_id: s-a80b5490957ea2de51839257387eb47c3cc63d93cc13d42007e53e712cb18a4b
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -77,4 +77,4 @@ statements:
       ''undergoing corporate-status reinstatement''); the refutation date 2026-07-14 is removed because no source for it was
       found, and the dissolution now rests on Companies House (26 March 2019).'
     ledger: MF-stale
-checksum: 42ce32caf24b2b6c8b8190225deb55d2ada2afe80b8c1b182d4ed69e2b7a27b9
+checksum: 580261fa38d6dcd550064b2099b39a576b716d7bd5d4c3c6f67305959c4eb10d

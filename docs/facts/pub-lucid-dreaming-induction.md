@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#lucid-dreaming-induc
 
 On p. 5 the paper assigns its 'control group' by outcome: 'those who completed the experiment and had induced lucid dreams ... are included in the main group, while those who dropped out are in the control group'. Elsewhere it uses the same term for the people who were given the methods (p. 3) and in the heading over the whole sample of 18 (p. 4). It describes no randomised or pre-defined comparison group. For the dropouts it gives reasons for leaving and blood-test entries (Table 1, p. 4), but no separate outcome results.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper on lucid-dreaming induction describes no randomised or pre-defined control group: on page 5 it calls the participants who dropped out its control group, and it reports no separate outcome results for them.
 - **Говорить (RU):** В статье 2023 года об индукции осознанных снов не описана рандомизированная или заранее заданная контрольная группа: на с. 5 контрольной группой названы выбывшие участники, и отдельных данных об исходах опыта по ним не приведено.
@@ -25,7 +25,7 @@ On p. 5 the paper assigns its 'control group' by outcome: 'those who completed t
 
 For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** For the paper "Research on methods of inducing lucid dreaming in the framework of 'Banchenko Algorithm'" (Brain and Nerves, DOI 10.15761/JBN.1000134), the publisher gives 24 March 2023 as the publication date, while the Crossref record gives 2022. As of 25 December 2026 the two records still differ.
 - **Говорить (RU):** Для статьи «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» (журнал Brain and Nerves, DOI 10.15761/JBN.1000134) издатель указывает дату публикации 24 марта 2023 года, а запись Crossref — 2022 год. На 25 декабря 2026 года записи по-прежнему расходятся.
@@ -39,7 +39,7 @@ For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication 
 
 Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText; the publisher gives vol. 8, 2023-03-24, while the Crossref record gives vol. 6, issue 2, 2022).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** The DOI of the paper "Research on methods of inducing lucid dreaming in the framework of 'Banchenko Algorithm'" (Brain and Nerves) is 10.15761/JBN.1000134.
 - **Говорить (RU):** DOI статьи «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» (журнал Brain and Nerves): 10.15761/JBN.1000134.
@@ -79,7 +79,7 @@ The article is published open access under the Creative Commons Attribution Lice
 
 Table 2 lists the seven people who completed the 68-day course (18 started) with their lucid-dream counts: 1, 6, 3, 3, 3, 2, 1 (19 in total; the sum is not printed in the paper). The two counts of 1 are marked as recorded in the near future after the end of the course; according to the text they were recorded on video, not in the journals. The study used no EEG: the presence of lucid dreaming was judged by awareness criteria. Practice adherence is given per person, mostly as days out of 68 (for example breathing 32 to 43 days, and diet 39 to 68 days for the six people with a diet entry).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Of the 18 volunteers who started the 68-day course, seven finished; 19 lucid dreams are reported for them in all, from one to six each, two of which came shortly after the course ended. Lucid dreaming was judged by awareness criteria, without EEG.
 - **Говорить (RU):** Из 18 добровольцев, начавших 68-дневный курс, его закончили семеро; у них в сумме указано 19 осознанных сновидений, от одного до шести у каждого, причём два из них случились вскоре после окончания курса. Наличие осознанных сновидений определяли по критериям осознанности, без ЭЭГ.
@@ -106,7 +106,7 @@ Not for outside use (status: open): Do not quote the 90 %/10 % figures: the pape
 
 The study was conducted without EEG, and the paper describes no other sleep recording. Lucidity was judged from the participants' own reports against seven awareness criteria based on Tholey (Holzinger and Mayer 2020). The conclusions call the results positive but say 'they can also be considered subjective', and propose further work 'with application of the necessary equipment including EEG'.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** In the 2023 paper on the Banchenko Algorithm, lucid dreams were self-reported and judged against seven awareness criteria, without EEG; the authors call the results positive but write that 'they can also be considered subjective' and that further work with EEG is needed to confirm them.
 - **Говорить (RU):** В статье 2023 года об алгоритме Банченко осознанные сновидения определяли по самоотчётам и семи критериям осознанности, без ЭЭГ; авторы называют результаты положительными, но пишут, что их «также можно считать субъективными» и что для подтверждения нужна дальнейшая работа с ЭЭГ.
@@ -120,7 +120,7 @@ The study was conducted without EEG, and the paper describes no other sleep reco
 
 Not for outside use (status: documented): Tables 1, 2 and 3 of the lucid-dreaming induction paper print participant names alongside data, and names also appear in two figures and in the text. Do not reproduce the names or Tables 1-3.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): Tables 1, 2 and 3 of the lucid-dreaming induction paper print participant names alongside data, and names also appear in two figures and in the text. Do not reproduce the names or Tables 1-3.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В таблицах 1, 2 и 3 статьи об индукции осознанных снов напечатаны имена участников рядом с данными; имена есть также на двух рисунках и в тексте. Имена и таблицы 1–3 не воспроизводить.
@@ -134,7 +134,7 @@ Not for outside use (status: documented): Tables 1, 2 and 3 of the lucid-dreamin
 
 Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134: the publisher's page, the PDF and the report metadata give received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the hub registry gives 2023-03. The Crossref API (read 2026-12-25) gives issued/published-online 2022 and a record created 2023-05-19, so the Crossref year disagrees with the publisher's own date.
 
-- **Status:** open · **source support:** supports in part · **as of** 2023-03-24 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2023-03-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** The article on inducing lucid dreams with the Banchenko Algorithm is in Brain and Nerves (DOI 10.15761/JBN.1000134). The publisher's page gives 24 March 2023 as the publication date; the Crossref record gives the year 2022 (checked on 25 December 2026).
 - **Говорить (RU):** Статья об индукции осознанных снов по алгоритму Банченко вышла в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). На странице издателя дата публикации — 24 марта 2023 года; в записи Crossref указан 2022 год (проверено 25 декабря 2026 года).
@@ -161,7 +161,7 @@ Not for outside use (status: documented): The paper reports no statistical test;
 
 Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-03-24 · checked 2026-12-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2023-03-24 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
@@ -174,7 +174,7 @@ Not for outside use (status: documented): The induction paper has a counting sli
 
 The routine described in the paper includes: breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a dream journal with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion, visual exercises using 'negative images', and a ten-action reality check (hourly on the first two days, then every two and every three hours); plus daily self-measurements 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a dream journal and reality checks several times a day.
 - **Говорить (RU):** Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, дневник снов и проверки реальности несколько раз в день.
@@ -188,7 +188,7 @@ The routine described in the paper includes: breathing practices (hyperventilati
 
 The Russian Wikipedia article on lucid dreaming ("Осознанные сновидения") cites this paper (DOI 10.15761/JBN.1000134) in a footnote and has a passage that names the Banchenko Algorithm. The footnote was added in revision 132493027 of 2023-08-21, the passage in revision 133777271 of 2023-10-24; both are in revision 152690044 of 2026-04-12, which was the current one when read on 2026-12-26. Anyone can edit Wikipedia, so this is a mention, not an assessment of the paper. BestRef lists the same footnote (no. 9 in its list, no. 8 in that Wikipedia revision) in its analysis of the references of that Wikipedia article; it counts Wikipedia's own references and is not a separate confirmation.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-08-21 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2023-08-21 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **State of the source** https://ru.wikipedia.org/w/index.php?oldid=132493027: not checked automatically
 - **State of the source** https://ru.wikipedia.org/w/index.php?oldid=133777271: not checked automatically
@@ -204,7 +204,7 @@ The Russian Wikipedia article on lucid dreaming ("Осознанные снов�
 
 The paper (Brain and Nerves, 2023) reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a 68-day course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** A study published in 2023 reports that 18 volunteers started a 68-day course; 11 dropped out before the midpoint and 7 finished it.
 - **Говорить (RU):** В исследовании, опубликованном в 2023 году, 68-дневный курс начали 18 добровольцев; 11 выбыли до его середины, 7 дошли до конца.
@@ -218,7 +218,7 @@ The paper (Brain and Nerves, 2023) reports a group of 18 volunteers (6 men, 12 w
 
 Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** Banchenko D Y; Burilova T V; Saveliev L V; Shishkin L K
 - **Publisher:** Open Access Text Pvt, Ltd.
 - **Archive:** unknown
@@ -234,7 +234,7 @@ Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain an
 
 Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
@@ -248,7 +248,7 @@ Not for outside use (status: documented): The paper lists twelve hypotheses abou
 
 Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt Ltd (journal 'Brain and Nerves', ISSN 2515-012X), issued year 2022, 0 deposited references, cited-by 0. The publisher's page states a publication charge of USD 500 payable on acceptance. The journal is not in DOAJ (OpenAlex is_in_doaj false) and has no NLM Catalog record, so it is not indexed in PubMed/MEDLINE. Receipt to acceptance took 11 days (10 to 21 March 2023).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **State of the source** https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nlmcatalog&retmode=json&term=2515-012X%5BISSN%5D: not checked automatically
 - **Say (EN):** ASRP's article on inducing lucid dreaming is in 'Brain and Nerves' (OAText), an open-access journal that charges authors a publication fee; a check on 20 November 2026 found the journal in neither DOAJ nor the NLM Catalog, so it is not indexed in PubMed.

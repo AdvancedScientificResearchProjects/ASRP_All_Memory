@@ -59,7 +59,7 @@ Not for outside use (status: stated): Third-party business figure from a convers
 
 Asked by Denis Banchenko whether brain rhythms of job candidates recorded during a team game could be stored and matched automatically with teams of other employers, Alexandra Bernadotte answers that it is possible, with limits: labelled data are needed, and "the more precise and identical the conditions, the better the result"; the test becomes one "that can be learned", so "a moment of cheating arises"; "to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including external conditions"; "Automation is possible, but it still falls into the category of expert opinions."
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2024-10-06 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -76,7 +76,7 @@ Asked by Denis Banchenko whether brain rhythms of job candidates recorded during
 
 Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation; never repeat.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-10-06 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/people/valeria-ovseannicova.md) · 
 
 Valeria Ovseannicova is the Founder of ASRP and its CBE (Chief Biomedical Engineer), per the owner's ruling of 2026-12-21 (the research hub team table and the ecosystem team table both give the roles Founder and CBE); Denis Banchenko is Founder & CEO.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub

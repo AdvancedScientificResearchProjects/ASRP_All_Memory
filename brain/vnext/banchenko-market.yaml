@@ -67,7 +67,7 @@ statements:
       number (#7); the article proposes a concept of a market for lucid dreaming and other transcendental states of consciousness
       (astra: definition on p. 3 of the PDF, not re-read here).'
 - id: banchenko-market.first-appearance
-  revision: e7ffe7c0fa2450666ec7161bc8c932aac22341d1deb1bc043223615915731741
+  revision: 44aecd96d857acf073a611d39c114dfac380a845bd116121827ea4a68d0043b6
   order:
   - id
   - claim
@@ -86,9 +86,9 @@ statements:
   assertion:
     claim: The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is
       the item "Lucid Dreams Will Be Studied in Russia", dated 2022-01-18 in the archive (its original page is only a probable
-      match); the Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23
-      and the Moscow Economic Journal article on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself
-      a continuation of that article.
+      match); the same item announces the release of an NFT token (printed there as "NTF token"). The Digital Report article
+      by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article
+      on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.
     status: proven
     external: caveat
     say_en: In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are
@@ -98,55 +98,55 @@ statements:
       2023 года.
   qualifiers:
     as_of: '2022-01-18'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: sleep:B1
-    supersedes: banchenko-market.first-appearance@2022-01-25
+    supersedes: banchenko-market.first-appearance@2022-01-18
   measurement: {}
   evidence:
     source:
       source_id: s-351e9e4ded9f39fbdbd3d0dd652e25292903fe6a95361e2475894e3d546e1b14
       relation: cited
-      support: partial
-      availability: available
-      inferred: true
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-7974bd0ab5eca0672640c3305194b2b8c87379d27edcb8aa3f3f50bda0e0eba1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-c3067ae613310a5fff4fa0eed2e9cdada4de35adca3218d5df655937195adf27
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-ff99c889472abd20ac06028dc58147c00e2b52ee7fff8bc49f73d62eb33077a7
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-2c1c5ff29fbce70ece22bfa4538ada0d3717b40e3e163affcbcb5d2fd84c4cb5
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-67d8c26e72fea53718cfb1d795d1d4e2b98a6e86880156fd4bf967d72c2161d8
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -155,5 +155,6 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Earliest text corrected: 2022-01-25 (Digital Report) -> 2022-01-18 (press item on own funds
       and an NFT token); the January 2022 texts speak of funding and a token, not of a market, so say_en and say_ru are narrowed;
-      the closed reference is replaced by public ones for every part.'
-checksum: 16e3b4f6c35e8802ac8763a825c96fe81bf536b1931f19bb581717d6121fb309
+      the closed reference is replaced by public ones for every part. New version 2026-12-26: The claim now names the NFT
+      token announced in the item of 2022-01-18 (article.en.md:13), which say_en and say_ru already mentioned.'
+checksum: b856e53ce9449ae8e010a5a9c3a880ade50a44b223a35d38427437ad11c85bac

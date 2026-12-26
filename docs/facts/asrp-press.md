@@ -104,7 +104,7 @@ On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a
 
 Not for outside use (status: stated): Snapshot of the press corner at a170b65 (2026-12-14, branch feat/knowledge-corner): document records of press hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17. The earlier snapshot of 2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-14 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-14 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -138,7 +138,7 @@ Not for outside use (status: stated): Document records of press hold 45 links to
 
 Not for outside use (status: stated): At press corner snapshot 7bfc845 (2026-12-19), the links_research field is empty in all 55 document records of press; 24 of them hold 34 links to research in another field, links_other_hubs. Document records verified: pass 38, pending 17. Later the same day, at 1aa6154, the 34 links stand in links_research.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -155,7 +155,7 @@ Not for outside use (status: stated): At press corner snapshot 7bfc845 (2026-12-
 
 Not for outside use (status: stated): Snapshot of the press knowledge corner at commit a170b65 (2026-12-14): 16 claim-check findings compare statements made in the archived press pieces with sources; result: consistent 8, partly 8. Funding, valuation and legal-entity content was removed from the corner in a privacy sweep.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-14 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-14 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -172,7 +172,7 @@ Not for outside use (status: stated): Snapshot of the press knowledge corner at 
 
 Not for outside use (status: stated): Snapshot of the press knowledge corner at commit a767ced (2026-12-12): 16 claim-check findings compare statements made in the archived press pieces with sources; result: consistent 8, unconfirmed 8 (these 8 are "partly" verdicts, stored as unconfirmed because the closed list had no such value). Funding, valuation and legal-entity content was removed from the corner in a privacy sweep.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -189,7 +189,7 @@ Not for outside use (status: stated): Snapshot of the press knowledge corner at 
 
 Not for outside use (status: stated): The press knowledge corner holds 16 source checks with a result, in which statements retold in archived press pieces are compared with the sources behind them: consistent 8, partly 8 (standard 1.2). Eight of the 16, including 7 of the 8 consistent ones, concern ASRP's own synchronisation preprint, which is not an independent source. Funding, valuation and legal-entity content was removed from the corner.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -206,7 +206,7 @@ Not for outside use (status: stated): The press knowledge corner holds 16 source
 
 Not for outside use (status: stated): Hub claim registry of press, as of 2026-12-09: 48 claims; 29 passed the semantic check by a second agent, 19 failed and stay open; memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -223,7 +223,7 @@ Not for outside use (status: stated): Hub claim registry of press, as of 2026-12
 
 Not for outside use (status: stated): Snapshot of 14 December 2026 (commit a170b65). Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 22 run records.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-14 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-14 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -240,7 +240,7 @@ Not for outside use (status: stated): Snapshot of 14 December 2026 (commit a170b
 
 Not for outside use (status: stated): Knowledge corner press (standard 1.2, content hub), as of 2026-12-12: 28 document records, 822 findings (core 161, raw 661; record status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved 88; 190 before merging duplicates), 20 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -257,7 +257,7 @@ Not for outside use (status: stated): Knowledge corner press (standard 1.2, cont
 
 Not for outside use (status: stated): Snapshot of 19 December 2026 (commit 7bfc845). Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 23 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -274,7 +274,7 @@ Not for outside use (status: stated): Snapshot of 19 December 2026 (commit 7bfc8
 
 Not for outside use (status: stated): Findings of press by evidence level on 2026-12-14 (875 findings), before the spot check of 2026-12-19 lowered three core findings from E1 to E0: E0 681, E1 194; core 161 by level E0 120, E1 41, by basis own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-14 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-14 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -291,7 +291,7 @@ Not for outside use (status: stated): Findings of press by evidence level on 202
 
 Not for outside use (status: stated): Findings of press by evidence level, as of 2026-12-12: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -308,7 +308,7 @@ Not for outside use (status: stated): Findings of press by evidence level, as of
 
 Not for outside use (status: stated): Findings of press by evidence level: E0 684, E1 191; core 161 by level E0 123, E1 38, by basis own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -325,7 +325,7 @@ Not for outside use (status: stated): Findings of press by evidence level: E0 68
 
 Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm study, was the press corpus's most-used source as of 9 December 2026 (4 documents) and is cited for different results: programmers were among the leaders in entering lucid dreams and had longer, brighter dreams (2023-10), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in relatively healthy elderly people (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -342,7 +342,7 @@ Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm st
 
 Not for outside use (status: stated): Press texts by ASRP and an interview praise the AI dream-matching model without giving a figure: 'unique' and 'indispensable' (June 2023), 'a statistically significant increase in accuracy' and 'high accuracy' (October 2023), common elements found in the dreams of the whole group (June 2024). The research corners record its code, data and hold-out check as unpublished.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -359,7 +359,7 @@ Not for outside use (status: stated): Press texts by ASRP and an interview prais
 
 Not for outside use (status: stated): On lucid dreams the retellings diverge: the 2023 column says dreams synchronised 'including lucid dreams', while the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements can both hold, so this is a divergence of emphasis, not a contradiction.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -424,7 +424,7 @@ Not for outside use (status: stated): As of 9 December 2026 'Scientists say' is 
 
 Not for outside use (status: stated): In an interview of 2022-12 Banchenko says, naming no study, that of the available artificial light sources only tungsten incandescent lamps have a smooth spectrum relatively close to sunlight. An article of 2024-01 says that he and his colleagues did research in which they noted the advantages of that lamp, and calls its spectrum smooth and close to sunlight compared with other artificial sources; it does not say "only" and does not name the research.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -473,7 +473,7 @@ Not for outside use (status: stated): The corpus defines a lucid dream in differ
 
 Not for outside use (status: stated): On the safety of lucid-dream practice the corpus holds different stances, not a contradiction: one piece prints two experts who disagree (the practice does no harm, though one should not get carried away, vs it can provoke mental disorders in people with an unstable psyche), Banchenko calls the field serious and dangerous beyond a threshold, a laboratory employee limits the waking technique, and a market digest says drugs or plant substances may have side effects and should be agreed with a doctor, and does not encourage self-experiments.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -506,7 +506,7 @@ Not for outside use (status: stated): Lucid dreaming is taught as a learnable sk
 
 Not for outside use (status: stated): In three press pieces (2022-12, 2024-01, 2024-06) five of Banchenko's references to his team's work on sleep or dreams carry no title or link, so the work cannot be identified from the text: an unnamed recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint work with Grivtsova. Some other references in the same pieces are identifiable: the 2024-01 article links the team's paper in Brain and Nerves (10.15761/JBN.1000134), and the 2024-06 interview names and links the dream-synchronisation study.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -571,7 +571,7 @@ Not for outside use (status: stated): Sleep is presented as a lever of general h
 
 Not for outside use (status: stated): Banchenko's psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works: rabbit 'telepathy' experiments (1965-1967, published 1978 and 1984), results said to be registered as a discovery and published in a 1981 book on ultra-weak emissions, and Ministry of Defence journal articles of 2019; he also claims personal use of 'metacontact' with no details.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -588,7 +588,7 @@ Not for outside use (status: stated): Banchenko's psi and neurointerface stateme
 
 Not for outside use (status: stated): Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in a 2024 interview he says that French researchers held the lead for a long time, that it later passed to the USA, and that others are trying to catch up; but in wireless neurointerfaces and biological communication he says Russia holds primacy in fundamental research (2021).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

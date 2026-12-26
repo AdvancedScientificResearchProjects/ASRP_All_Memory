@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Woolf University is listed on the ASRP collaborations page, which describes it as a blockchain-accredited university platform and says that ASRP has collaborated with Woolf in educational and research initiatives.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

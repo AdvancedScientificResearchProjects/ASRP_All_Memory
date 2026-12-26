@@ -25,7 +25,7 @@ The first lecture defines an artifact as "a super-high-technology device made by
 
 The market lecture says "the necessary condition for the development of wizards are artifacts or items of power, as well as magical machines, allowing to fix the assembly point at a higher position".
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85
 - **Say (EN):** The 2020 lecture "Closed Market of Artifacts" says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.
 - **Говорить (RU):** В лекции 2020 года «Закрытый рынок артефактов» сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
@@ -111,7 +111,7 @@ The basic course "Artifacts | Amulets" is described as four weeks of weekend gro
 
 The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0"; a photo caption reads "Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level of the 'Magic Rank' institute" (the caption's "second level" belongs to the institute). Two auctions are referenced: "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0".
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L75
 - **Say (EN):** A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for creating and growing crystals in the "Magic Machine".
 - **Говорить (RU):** В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «легла в основу создания и роста» кристаллов в «магической машине».
@@ -138,7 +138,7 @@ Original claim refuted. Correction — The Gaia papers the lecture cites are rea
 
 6 lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "Totem or 'Magical Animal of Power'" (2021-03-13, EN+RU), "Magical technologies - part one" (2021-09-16, RU only), "The society of magi" (2024-03-03 hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras article. The 2020 fragments name the author as Lord Denis Banchenko.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml#L13
 - **Say (EN):** As of 24 December 2026, six lessons on the school's public document hub carry the id of its Artifacts course; they are dated from 2020 to 2025.
 - **Говорить (RU):** На 24 декабря 2026 года в публичном хабе документов школы шесть уроков отмечены идентификатором курса «Артефакты»; их даты — с 2020 по 2025 год.
@@ -152,7 +152,7 @@ Original claim refuted. Correction — The Gaia papers the lecture cites are rea
 
 The lecture explains how a "subtle component" is tied to a physical object by analogy with augmented reality (Google Glass, the game Ingress): a layer that is virtual with respect to the physical world yet "able to exert tangible influence" on it; "on these mechanisms and effects the technology of making, using and controlling artifacts is built".
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-09-30 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L213
 - **Say (EN):** In the 2020 lecture "Artifacts | Amulets" the author compares the tying of a "subtle component" to a physical object with augmented reality laid over the physical world.
 - **Говорить (RU):** В лекции 2020 года «Артефакты | Амулеты» автор сравнивает привязывание «тонкой составляющей» к физическому предмету с дополненной реальностью поверх физического мира.
@@ -179,7 +179,7 @@ Not for outside use (status: documented): The lecture presents magic as more adv
 
 Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line; its health, invulnerability and organisation claims are the lecture's own statements.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2020-10-21 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L245
 - **Say (EN):** Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line; its health, invulnerability and organisation claims are the lecture's own statements.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT; её утверждения о здоровье, неуязвимости и организациях - собственные утверждения лекции.
@@ -193,7 +193,7 @@ Not for outside use (status: documented): The 2020 market lecture is not quotabl
 
 Not for outside use (status: stated): The 2020 lecture describes a three-level "market of magic" with price bands; these are the lecture's own statements, not records of sales, and the doctrine is not part of any campaign.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2020-10-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -210,7 +210,7 @@ Not for outside use (status: stated): The 2020 lecture describes a three-level "
 
 ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L7
 - **Say (EN):** As of 21 Dec 2026 the course "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use" is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. ASRP's public course catalog describes it as practice, tradition and the school's author's approach, not a scientifically confirmed method.
 - **Говорить (RU):** На 21.12.2026 курс «Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Открытый каталог курсов ASRP описывает его как практику, традицию и авторский подход школы, а не научно подтверждённый метод.
@@ -224,7 +224,7 @@ ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices: Amulets, 
 
 Both the market lecture and "The society of magi" end with the same list of seven base courses of the school: Fundamentals of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation and use of potions; Magical technologies and machines.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L289
 - **Say (EN):** Two lessons of the Arcanum12th school, one on the "Market of Magic" (dated 21 October 2020 in the school's public document hub) and "The Society of Magi" (dated 3 March 2024), give the same list of seven basic courses, among them the art of dreaming, tarot and artifacts.
 - **Говорить (RU):** В двух уроках школы Arcanum12th — о «Рынке Магии» (в открытом хабе документов школы датирован 21 октября 2020 года) и «Социум “Магов”» (3 марта 2024 года) — приведён один и тот же список из семи базовых курсов, среди них искусство сновидения, таро и артефакты.

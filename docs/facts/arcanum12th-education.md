@@ -38,7 +38,7 @@ The live catalogue of arcanum12th.education returned exactly 14 courses at the 2
 
 The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: lucid-dreams 33, tarot 25, and 1 each for artifacts, breathing-practices, extrasensory and microelectronics; the other 8 showed 0. The UAP course has no card.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total; 58 of them were in the lucid dreaming and tarot courses.
 - **Говорить (RU):** 09.07.2026 на 14 карточках публичного каталога школы Arcanum12th было указано всего 62 урока, из них 58 — в курсах по осознанным снам и таро.
@@ -52,7 +52,7 @@ The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: luc
 
 ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school website and 1 in development, not on sale (UAP Reverse Engineering), with statuses re-checked on the school website on 2026-12-21.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Value:** 15 courses
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L20
 - **Say (EN):** As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.
@@ -67,7 +67,7 @@ ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school 
 
 The catalog's rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains or related, never as support, and a research link does not confirm a course's claims; lessons, exercises, homework and lecture text are never quoted or linked. Tests check that README.md, README.ru.md, llms.txt and the catalog's ecosystem entries do not contain the spelling "Arcanum 12th", and that no generated page or figure contains the honorific "Lord".
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L40
 - **Say (EN):** The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does not confirm a course's claims.
 - **Говорить (RU):** По собственным правилам каталога курсов ASRP в нём нет цен и числа студентов, а ссылка в нём на исследование ASRP не подтверждает утверждений курса.
@@ -122,7 +122,7 @@ The catalog groups the 15 courses into six groups: engineering stack 6 (microele
 
 ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/ under MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves are a commercial product of the Arcanum12th school and are not licensed by the repository.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L8
 - **Say (EN):** In the public ASRP_Courses_Catalog repository the text, data and figures are under CC BY 4.0 and the code in tools/ and tests/ is under MIT. These licences do not cover the courses themselves, which are a commercial product of the Arcanum12th school.
 - **Говорить (RU):** В открытом репозитории ASRP_Courses_Catalog тексты, данные и рисунки — под CC BY 4.0, код в tools/ и tests/ — под MIT. На сами курсы эти лицензии не распространяются: курсы — коммерческий продукт школы Arcanum12th.
@@ -136,7 +136,7 @@ ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and
 
 Not for outside use (status: documented): Internal: the catalog's checks are run by hand; no CI.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: no
 - **Value:** 4 gaps
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L24
 - **Say (EN):** Not for outside use (status: documented): Internal: the catalog's checks are run by hand; no CI.
@@ -151,7 +151,7 @@ Not for outside use (status: documented): Internal: the catalog's checks are run
 
 The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records visibility public, version 1.1.2 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L11
 - **Say (EN):** ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website.
 - **Говорить (RU):** ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы.
@@ -197,7 +197,7 @@ The school site is online; its course page counts 14 courses, and three of the f
 
 The school archive metadata dated 2026-12-19 lists 68 articles. The summary in documents/README.md says 67, but its table links to 68 distinct article folders, matching the 68 folders with metadata. By filename, 47 contain both English and Russian files, 20 only Russian and 1 only English. The same metadata counts 46 bilingual articles, 21 Russian only and 1 English only. One folder with both files is classified as Russian only in its metadata.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/metadata.yaml#L31-L34
 - **Say (EN):** As of 19 December 2026 the public document archive of the Arcanum12th school lists 68 articles in its metadata and article table. The summary above the table still says 67.
 - **Говорить (RU):** На 19.12.2026 в метаданных и таблице открытого архива документов школы Arcanum12th 68 статей. В сводке над таблицей по-прежнему указано 67.
@@ -211,7 +211,7 @@ The school archive metadata dated 2026-12-19 lists 68 articles. The summary in d
 
 By content the 68 hub articles fall into five layers: course lessons and fragments (13 by course id: dreaming 6, Artifacts 6 incl. Totem, "Magical technologies" and the 2025 crystals article, tarot 1; 11 of them dated 2020-2021, one 2024, one 2025), worldview, caste, service and memoir essays of 2020-2023 (about 20), the 11-part "way home" memoir series (June 2021), which also deals with UFOs (UAP), 2 parts of the 2026 crystal hypothesis (no data), and technical articles with one or two research-style essays (about 22 in all: 8 dated 2025, 14 undated). The split between lessons and essays is a reading judgement. The hub's own topic index groups 65 of them into 7 topics.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L37
 - **Say (EN):** The 68 texts of the school archive are, roughly: fragments of its esoteric courses (mostly 2020-2021), personal and worldview essays, an 11-part memoir series that also deals with UFOs, two texts of a hypothesis about crystals (no data), and technical articles with one or two research-style essays, most of this group undated.
 - **Говорить (RU):** 68 текстов архива школы — это примерно: фрагменты её эзотерических курсов (в основном 2020-2021 годов), личные и мировоззренческие эссе, мемуарная серия из 11 частей, где речь идёт и об НЛО, два текста гипотезы о кристаллах (без данных) и технические статьи с одним-двумя эссе в исследовательском стиле, большей частью без даты.
@@ -225,7 +225,7 @@ By content the 68 hub articles fall into five layers: course lessons and fragmen
 
 The school landing links to ASRP.media ('experts worldwide', 'read in 13 languages').
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The school landing promotes ASRP.media.
 - **Говорить (RU):** Лендинг школы продвигает ASRP.media.
@@ -238,7 +238,7 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 
 In the crawl of 9 July 2026, 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons (public catalogue of arcanum12th.education).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 9 July 2026, 8 of the 14 courses in the public catalogue of the Arcanum12th school showed zero lessons.
 - **Говорить (RU):** 09.07.2026 в публичном каталоге школы Arcanum12th у 8 из 14 курсов было указано 0 уроков.
@@ -252,7 +252,7 @@ In the crawl of 9 July 2026, 8 of the 14 catalogue courses show lessonsCount 0; 
 
 At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons (on 2026-12-25 this is the figure of the course programme line, while the header of the same page says 56 lessons), for the tarot course 25 lessons, and for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical sleep and neurotraining including virtual reality; the tarot card describes "semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines". Student counters shown beside them are site-reported and unverified.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons; on 25 December 2026 the lucid dreaming page gave 33 lessons in its programme but 56 in its header.
 - **Говорить (RU):** 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро; 25.12.2026 на странице курса о снах в программе стояло 33 урока, а в шапке — 56.

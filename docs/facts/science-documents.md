@@ -24,7 +24,7 @@ The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with
 
 What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-22 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/metadata.yaml#L44
 - **Say (EN):** As of 22 December 2026 the repository of the journal ASRP.science holds article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages. The PDF and Figure 2 of article 003 are not kept in this repository.
 - **Говорить (RU):** На 22 декабря 2026 года в репозитории журнала ASRP.science лежат: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002 (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое поле) — полный текст на двух языках. PDF и рисунок 2 статьи 003 в этом репозитории не хранятся.
@@ -38,7 +38,7 @@ What the journal repository holds: article 001 (Inspira-X) as full text and PDF 
 
 Not for outside use (status: stated): Document records of science-documents hold 44 links to research from 3 documents (relation disputed_by 13, qualifies 12, explains 11, same_topic 6, supports 2; strength direct 25, unknown 13, thematic 6; target corners closed 13, research-hub 12, hyperbolic-blood-plasma 9, hyperbolic-saccharomyces 5, hyperbolic-agricultural 4, uap-reverse-engineering 1); document records verified: pending 2, none 1.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
@@ -55,7 +55,7 @@ Not for outside use (status: stated): Document records of science-documents hold
 
 Not for outside use (status: stated): Hub claim registry of science-documents: 8 claims; 7 passed the hub's semantic check (all as a self-check by the writer of the claims, not by an independent verifier), 0 failed, 1 is pending.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-22 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
@@ -72,7 +72,7 @@ Not for outside use (status: stated): Hub claim registry of science-documents: 8
 
 Not for outside use (status: stated): Knowledge corner science-documents (standard 1.2, content hub): 3 document records, 730 findings (core 33, raw 697; record status proven 323, stated 386, open 21; basis study-text 392, own-text 304, own-data 34), 456 sources (resolved 265, probable 141, unresolved 50; 676 before merging duplicates), 22 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-22 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
@@ -88,7 +88,7 @@ Not for outside use (status: stated): Knowledge corner science-documents (standa
 
 Not for outside use (status: stated): Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text 17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-22 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
@@ -169,7 +169,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 
 Not for outside use (status: stated): Statement about the science-documents corpus (basis; checked by its writer, not independently): The articles' reference lists differ in how far the text uses them and in candour: Inspira-X lists 29 works and cites 5 in its introduction, none for its data; the reincarnation list (216 entries, most of them cited by number in the text) mixes DOI- or PMID-bearing papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP's own education platform, and itself labels some of the non-academic entries but not all: two of its four Wikipedia articles carry no label.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-22 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
@@ -186,7 +186,7 @@ Not for outside use (status: stated): Statement about the science-documents corp
 
 Not for outside use (status: stated): Statement about the science-documents corpus (chain; checked by its writer, not independently): The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this does not confirm the ontology; it also reports that the authors of the cited ASRP work [46], a paper on forecasting events that puts forward a possible role of hyperbolic fields as its Hypothesis 2, rate its empirical results inconclusive, and it treats that hypothesis only as a theoretical frame. The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical time, and calls its result a preliminary signal.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-22 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents

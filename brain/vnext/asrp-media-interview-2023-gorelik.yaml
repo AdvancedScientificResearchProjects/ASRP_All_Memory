@@ -167,16 +167,16 @@ statements:
     source:
       source_id: s-4f58c075f3627ff0eea882aede331248fe7a77976e6c1480e3182801d1bf935d
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-659b32dc667dd3581cfdddfda5bb56668649b380e927feaee4d2c0cc0d26de33
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -335,4 +335,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 26ab8e96d6e1bb1502ba77bf8c3e2a680d66f14c29d24f34e403320be0041103
+checksum: a76a692293547c2f0027dd73d5f1f19cd2a1b1cd34007c3a325b90c50ffb5e33
