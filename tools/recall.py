@@ -8,10 +8,10 @@
 1. Seeds: neurons whose id/name/aliases occur in the question (RU stems + EN), plus neurons whose facts
    share rare words with the question (tf-idf-lite).
 2. Spread: activation flows over synapses for `--hops` steps; strong links carry 1.0, weak links carry
-   their learned `weight` × 0.6 (weak links never become facts — they only point where to look).
+   their stored `weight` × 0.6 (weak links never become facts — they only point where to look).
 3. Output: top neurons with score, kind, home page, facts file and the path that activated them, plus the
    top matching facts. Read those files next — usually 1–3 reads answer the question.
-After the task, append a line to brain/usage/log.jsonl (see START.md) — that is how the brain learns.
+After the task, append a line to brain/usage/log.jsonl (see START.md).
 """
 import argparse, json, math, re, sys
 from collections import defaultdict

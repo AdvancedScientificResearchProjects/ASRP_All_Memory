@@ -8,7 +8,7 @@
 - `brain/facts/<id>.yaml` — факты: `claim · status (proven|stated|open|refuted) · source (path:line) · as_of · checked ·
   external (ok|caveat|no) · say_en · say_ru · supersedes · origin`. Ключ — внешний ID там, где он есть.
 - `brain/links/strong.yaml` — курированные связи, тип из закрытого словаря (schema §3); `brain/links/weak.yaml` — гипотезы
-  (вес меняет только `tools/learn.py`).
+  (веса больше не пересчитываются, ADR-0021).
 - Страницы (`pages/company.md`, `pages/directions/`, `pages/ideas/`, `pages/projects/`, `pages/flows/`, `pages/people/`) — EN, frontmatter schema §6;
   каждое число/дата/статус/ID — со ссылкой `[f:<fact-id>]`. Плейсхолдеров нет.
 - `rules/speech.yaml` — правила речи наружу; `rules/lexicon.yaml` — RU→EN мост для поиска.

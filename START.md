@@ -98,7 +98,7 @@ README, `llms.txt`, index pages, `docs/` (except `docs/agents/`, `docs/VERIFY*.m
   facts with `external: no`, in the restricted wording: you may link to such an entry, not quote it.
 - Never store or repeat personal data (students, participants, biodata, counterparties' details). See `rules/memory-policy.md`.
 
-## After your task (this is how the brain learns)
+## After your task
 Give the answer first. Then, **only if you are allowed to write files**, append one line to `brain/usage/log.jsonl`
 (read-only sessions skip this silently — never end with a note about it):
 `{"ts":"YYYY-MM-DD","task":"<short>","nodes":[<neuron ids you used>],"helpful":[<ids that actually answered it>]}`.

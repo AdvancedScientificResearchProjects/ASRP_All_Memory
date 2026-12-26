@@ -153,7 +153,7 @@ against a claim.
 - from: daat-2020
   to: hyperbolic-daat-crystal
   kind: lineage            # lineage | shared-person | shared-term | shared-date | co-mention | semantic | usage
-  weight: 0.42             # 0..1, changed only by tools/learn.py
+  weight: 0.42             # 0..1; no longer recalculated (ADR-0021)
   confidence: medium       # low | medium | high — how sure the finder is
   why: "Same name and crystal concept in 2020 school materials and the 2026 study protocol."
   evidence: ["sources/...:12", "ext/...:30"]
@@ -163,8 +163,8 @@ against a claim.
 
 ## 5. Usage — `brain/usage/log.jsonl`
 One JSON line per finished agent task: `{"ts", "task", "nodes": [...ids], "files": [...], "helpful": [...ids]}`.
-`tools/learn.py` turns co-usefulness into weights on weak synapses (decay half-life 60 days); proposes
-weak → strong when a weak link was helpful ≥ 3 times (acceptance by verifier, owner for sensitive kinds).
+A record of use. Nothing recalculates weights from it since the "sleep" process was closed (ADR-0021); a weak link becomes
+strong by an ordinary edit with a source (acceptance by verifier, owner for sensitive kinds).
 
 ## 6. Story pages — `pages/company.md`, `pages/directions/`, `pages/ideas/`, `pages/projects/`, `pages/flows/`, `pages/people/`
 One page = one neuron that has a story (why it exists, what it is built on, where it leads). EN. Frontmatter:
