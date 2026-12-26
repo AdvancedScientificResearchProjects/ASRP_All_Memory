@@ -13,6 +13,7 @@ The Banchenko Algorithm is first documented in the paper in Brain and Nerves, wh
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2023-03-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://api.crossref.org/works/10.15761/JBN.1000134>
 - **Say (EN):** The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under 2022.
 - **Говорить (RU):** Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён к 2022 году.
 - **Replaces:** `banchenko-algorithm.first-appearance@2023-03-24`

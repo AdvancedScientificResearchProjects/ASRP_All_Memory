@@ -16,6 +16,7 @@ The ASRP collaborations page has one joint entry "Neiry / Waverox", described as
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35>
 - **Say (EN):** The ASRP site lists "Neiry / Waverox", which it describes as a group of companies specializing in neurointerfaces, among its collaborations (page read on 25 December 2026). This is ASRP's own statement.
 - **Говорить (RU):** Сайт ASRP указывает среди своих коллабораций «Neiry / Waverox» и описывает их как группу компаний, специализирующихся на нейроинтерфейсах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
 - **Replaces:** `waverox.partner-collaborations-page@2026-11-19`

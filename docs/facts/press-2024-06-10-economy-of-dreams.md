@@ -16,6 +16,7 @@ Not for outside use (status: stated): Risky: the 2024 interview says a share-pri
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L69>
 - **Say (EN):** Not for outside use (status: stated): Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP's article, and that the group confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: в интервью 2024 года сказано, что за статьёй ASRP последовал рост акций и фьючерсов на какао и что группа подтвердила гипотезу о влиянии какао на индукцию осознанных снов; данных не приведено. Не повторять.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.cocoa-shares-claim@2026-11-21`
@@ -33,6 +34,7 @@ Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L115
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L19>
 - **Say (EN):** Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology" framing should stay out of campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рамка «двойного назначения» противоречит ответу самого Блохина 2023 года («скорее нет, чем да»); её и рамку «боевой парапсихологии» в кампаниях не используем.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.dual-use-and-personal@2024-06-10`
@@ -84,6 +86,7 @@ Not for outside use (status: stated): Prediction-accuracy and drug-free treatmen
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L91>
 - **Say (EN):** Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10`
@@ -135,6 +138,7 @@ The interview cites an essay by sleep scientists from MIT, Harvard and the Unive
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md#L41
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43> · <https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki>
 - **Say (EN):** The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for ways to invade dreams, and an American company's test in which, according to the brand's own representatives, 5 of 18 test subjects dreamed of the advertised product; the interview names neither the company nor a publication of the test.
 - **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться в сны, и тест американской компании, где, по словам представителей самого бренда, рекламируемый продукт приснился 5 из 18 испытуемых; ни компания, ни публикация о тесте в интервью не названы.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2026-12-24`
@@ -149,6 +153,7 @@ Interview with Denis Banchenko, "The Economy of Dreams. How do our dreams influe
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L3-L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L7-L9>
 - **Say (EN):** AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026.
 - **Говорить (RU):** В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была доступна в июле 2026 года.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.what@2026-07-10`

@@ -1,8 +1,8 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 245 neurons, 1259 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 245 neurons, 1274 facts
 > with status and source (a file and line, a web address, an owner decision, or the note `closed ASRP materials`),
-> 420 curated links and 220 suggested links. documented means a
+> 420 curated links and 219 suggested links. documented means a
 > document says so, not that the claim is true. Machine-readable data: docs/data/memory.json
 
 Paths are relative to this file; keep the branch, tag or commit you fetched it from. Canonical copy: https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/llms.txt
@@ -125,7 +125,7 @@ Paths are relative to this file; keep the branch, tag or commit you fetched it f
   | E4 | independent replication or documented external peer review |
 
   Standard: rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4
-- The 1259 facts counted here are the exported ones. `brain/facts/` also holds 7 repository inventory records (name, push date, contents); they are not exported or counted.
+- The 1274 facts counted here are the exported ones. `brain/facts/` also holds 7 repository inventory records (name, push date, contents); they are not exported or counted.
 - Suggested links are weak links: hints where to look, never evidence.
 - Patent entries are applications, not granted patents; the applicants are individuals; where no stage is given, this memory does not record one in that entry.
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal is self-published; no peer review is documented.

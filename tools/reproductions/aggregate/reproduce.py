@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Пересчёт только по соседней числовой таблице. Сеть и репозитории не нужны."""
 import argparse
 import csv

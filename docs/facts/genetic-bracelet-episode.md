@@ -48,6 +48,7 @@ The author says he could not tie the stories of the series into one picture unti
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L33
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L43>
 - **Say (EN):** In part nine of the memoir series "How I found my way home" the author writes that two screen works, the film District 9 and the miniseries Taken, helped him connect his stories.
 - **Говорить (RU):** В девятой части мемуаров «Как я нашёл дорогу домой» автор пишет, что связать свои истории ему помогли фильм «Район № 9» и мини-сериал Taken.
 - **Replaces:** `genetic-bracelet-episode.films-and-hollywood@2021-06-23`
@@ -82,6 +83,7 @@ Not for outside use (status: stated): The bracelet's stated purpose was activati
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L21
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29>
 - **Say (EN):** Not for outside use (status: stated): The bracelet's stated purpose was activating control of a vimana.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Заявленная цель браслета — активация управления виманой.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
@@ -114,6 +116,7 @@ Not for outside use (status: stated): He says one sequence was attributed to Zet
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L15
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L21>
 - **Say (EN):** Not for outside use (status: stated): He says one sequence was attributed to Zeta Reticuli.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что одна последовательность приписывалась Зета Ретикули.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

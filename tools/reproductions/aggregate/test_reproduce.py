@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Тесты на агрегатах, исчерпывающем переборе малых задач и моментных границах."""
 import csv
 import io

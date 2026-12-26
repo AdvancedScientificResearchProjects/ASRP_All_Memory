@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Offline ADR-0010 review dates, evaluated at an explicit snapshot date."""
 import re
 from datetime import date, timedelta

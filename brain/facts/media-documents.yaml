@@ -899,3 +899,39 @@ facts:
   - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
   - sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
   verified_by: agent:relready-2026-12-25
+- id: media-documents.public-archive-inventory
+  claim: The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine
+    articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate
+    knowledge manifest counts 31 document records.
+  status: proven
+  source: sources/knowledge/media-documents/README.md:36-39
+  also:
+  - sources/knowledge/media-documents/knowledge/manifest.yaml:4-5
+  as_of: '2026-12-25'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine
+    articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate
+    knowledge manifest counts 31 document records.
+  say_ru: В каталоге перенесённых материалов 29 двуязычных документов по девяти темам, в том числе 18 интервью,
+    девять статей и два исследовательских материала. Из исходной платформы перенесены статусы четырёх записей published
+    и 25 записей todo. Отдельный манифест раздела знаний насчитывает 31 запись о документах.
+  supersedes: null
+  origin: agent:2026-12-26
+- id: media-documents.public-verification-limits
+  claim: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left
+    the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier.
+    Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
+  status: proven
+  source: sources/knowledge/media-documents/knowledge/README.md:21-34
+  as_of: '2026-12-25'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left
+    the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier.
+    Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
+  say_ru: По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила,
+    у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые
+    записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.
+  supersedes: null
+  origin: agent:2026-12-26

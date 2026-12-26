@@ -16,6 +16,7 @@ Historical references in the essay: an 1867 French book on dreams and how to dir
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L13-L21
+- **Also / Также:** <https://api.crossref.org/works/10.1371/journal.pone.0201246> · <https://api.crossref.org/works/10.1016/j.cub.2021.01.026> · <https://fr.wikipedia.org/wiki/L%C3%A9on_d%27Hervey_de_Saint-Denys> · <https://api.crossref.org/works/10.4000/160xp> · <https://web.archive.org/web/2016id_/http://www.lucidity.com/vanEeden.html>
 - **Say (EN):** The essay names van Eeden (1913), Freud (1900) and an 1867 French book on directing dreams (without naming its author, Hervey de Saint-Denys), and cites two papers only as links, without giving their authors or years: LaBerge et al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers).
 - **Говорить (RU):** В эссе названы ван Эден (1913), Фрейд (1900) и французская книга 1867 года об управлении снами (без имени её автора, Эрве де Сен-Дени), а две статьи даны только ссылками, без указания авторов и годов: ЛаБерж и соавт. (2018, галантамин) и Конколи и соавт. (2021, диалог со спящими).
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.history-refs@2022-01-25`
@@ -33,6 +34,7 @@ Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L7
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21>
 - **Say (EN):** Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Эссе 2022 года объявляло о совместном исследовании осознанных снов с институтом РАН; его завершение в пресс-архиве не задокументировано.
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.ihna-joint-project@2022-01-25`
@@ -81,6 +83,7 @@ Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archi
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5-L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L3>
 - **Say (EN):** In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru.
 - **Говорить (RU):** В январе 2022 года Денис Банченко опубликовал на digital-report.ru эссе о финансировании исследований осознанных снов.
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.what@2026-07-10`

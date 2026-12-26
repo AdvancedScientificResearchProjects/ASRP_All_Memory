@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Render dated documentary milestones for the approved public research cards."""
 
 from datetime import date

@@ -13,6 +13,7 @@ The abstract concludes that the Orch OR theory, "when based on the simplest vers
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.plrev.2022.05.004
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/35617922/>
 - **Say (EN):** Derakhshani et al. (2022) set the Orch OR theory of consciousness against results of the search for spontaneous radiation and concluded that the theory, when based on the simplest version of gravity-related collapse, is "highly implausible in all the cases analyzed"; they name more realistic collapse models as future work.
 - **Говорить (RU):** Derakhshani и др. (2022) сопоставили теорию сознания Orch OR с результатами поиска спонтанного излучения и заключили, что теория, если она основана на простейшей версии динамического коллапса, связанного с гравитацией, «крайне неправдоподобна во всех рассмотренных случаях»; более реалистичные модели такого коллапса они относят к будущей работе.
 - **Replaces:** `ref-derakhshani-2022-orch-or-bounds.finding@2026-11-20`

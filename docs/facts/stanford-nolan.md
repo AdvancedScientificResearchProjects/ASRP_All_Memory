@@ -16,6 +16,7 @@ Not for outside use (status: stated): The study graph asserts an 'admin handoff'
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L107-L109
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L257> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L367> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/guide/EVIDENCE.md#L53>
 - **Say (EN):** Not for outside use (status: stated): The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover of materials is documented (as of 2026-11-19).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Граф исследования утверждает «admin-передачу» (admin handoff) в Stanford/Nolan (февраль 2026), но переписка и передача материалов не задокументированы (на 19.11.2026).
 - **Replaces:** `stanford-nolan.c22-admin-handoff@2026-11-19`

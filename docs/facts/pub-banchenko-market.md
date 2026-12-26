@@ -13,6 +13,7 @@ Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf>
 - **Say (EN):** Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000.
 - **Говорить (RU):** Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов.
 - **Replaces:** `pub-banchenko-market.device-comparison-table@2026-11-20`
@@ -27,6 +28,7 @@ Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economi
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/metadata.yaml#L11> · <https://kpfu.ru//staff_files/F_252725086/Nomer_10_2023_Arhiv.pdf>
 - **Say (EN):** DOI 10.55186/2413046X_2023_8_8_414.
 - **Говорить (RU):** DOI 10.55186/2413046X_2023_8_8_414.
 - **Replaces:** `pub-banchenko-market.doi@2026-11-19`
@@ -41,6 +43,7 @@ Not for outside use (status: documented): Never present prescription drugs as pa
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577>
 - **Say (EN):** Not for outside use (status: documented): Never present prescription drugs as part of a lucid-dream product or market.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
@@ -54,6 +57,7 @@ The full text of the article (English body, English and Russian abstracts, 48 re
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://doi.org/10.55186/2413046X_2023_8_8_414> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/README.md#L11-L15>
 - **Say (EN):** The 2023 Moscow Economic Journal article takes up pages 599-620 of issue 8 and lists 48 references.
 - **Говорить (RU):** Статья 2023 года в «Московском экономическом журнале» занимает страницы 599–620 восьмого номера и содержит 48 ссылок.
 - **Replaces:** `pub-banchenko-market.full-text-located@2026-11-20`
@@ -68,6 +72,7 @@ For the case that researchers need other funding routes the article cites Herber
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://bmjopen.bmj.com/content/3/5/e002800> · <https://pmc.ncbi.nlm.nih.gov/articles/PMC3664356/>
 - **State of the source** https://bmjopen.bmj.com/content/3/5/e002800: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** A 2013 BMJ Open study of Australian health and medical research grant proposals submitted in 2012 found that a new proposal took on average 38 working days of researchers' time in total, 27 of them by the lead researcher.
 - **Говорить (RU):** По данным исследования 2013 года в BMJ Open об австралийских заявках 2012 года на гранты в области здравоохранения и медицины, новая заявка занимала в среднем 38 рабочих дней суммарно у всех её авторов, из них 27 — у ведущего исследователя.
@@ -83,6 +88,7 @@ The article restates the 2023 induction pilot as: 'out of 18 participants, 7 wer
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf>
 - **Say (EN):** In the 2023 pilot 7 of 18 participants reported a lucid dream, two of them shortly after the course ended; five reported between two and six.
 - **Говорить (RU):** В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания курса; у пятерых таких снов было от двух до шести.
 - **Replaces:** `pub-banchenko-market.induction-result-as-restated@2026-11-20`
@@ -97,6 +103,7 @@ Not for outside use (status: documented): Never quote the article's investment-p
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md#L99>
 - **Say (EN):** Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
 - **Replaces:** `pub-banchenko-market.investment-and-military-wording@2026-11-20`
@@ -114,6 +121,7 @@ Not for outside use (status: stated): Not for outside use: an unverified stateme
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/README.md#L24-L27>
 - **Say (EN):** Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.
 - **Replaces:** `pub-banchenko-market.nft-partial-funding-claim@2026-11-20`
@@ -131,6 +139,7 @@ The article 'Banchenko Market' (on a proposed NFT-based way to fund research), M
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414>
 - **Say (EN):** The 'Banchenko Market' article, which proposes an NFT-based way to fund research, appeared in the Moscow Economic Journal, No. 8, August 2023.
 - **Говорить (RU):** Статья о «Рынке-Банченко», где предлагается финансировать исследования с помощью NFT, вышла в «Московском экономическом журнале», № 8, август 2023 года.
 - **Replaces:** `pub-banchenko-market.published-2023-08@2023-08`
@@ -145,6 +154,7 @@ Not for outside use (status: documented): The 2023 article names ASRP's own scho
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577>
 - **Say (EN):** Not for outside use (status: documented): The 2023 article names ASRP's own school among the providers of lucid-dream courses.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
@@ -158,6 +168,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by 'Electronic Science' 
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414> · <https://qje.su/> · <https://api.openalex.org/sources/issn:2413-046X>
 - **Say (EN):** Published in August 2023 in the Moscow Economic Journal, a Russian economics journal whose own site says that it is on the national VAK list (category K3) and in the Russian citation index RINC (site checked on 2026-11-20).
 - **Говорить (RU):** Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале, на сайте которого указано, что он входит в перечень ВАК (категория К3) и в РИНЦ (сайт проверен 20.11.2026).
 - **Replaces:** `pub-banchenko-market.venue-status-2026-11-20@2026-11-20`
@@ -172,6 +183,7 @@ Not for outside use (status: documented): Do not reuse the article's statements 
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf>
 - **Say (EN):** Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; for several of them the references do not support the statement.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: в ряде случаев ссылки их не подтверждают.
 - **Replaces:** `pub-banchenko-market.weak-citations-herbs-foods@2026-11-20`
@@ -186,6 +198,7 @@ The article is a market essay, not an empirical study: it names four NFT busines
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/README.md#L28-L30>
 - **Say (EN):** A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result.
 - **Говорить (RU):** Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат.
 - **Replaces:** `pub-banchenko-market.what-it-is@2026-11-20`

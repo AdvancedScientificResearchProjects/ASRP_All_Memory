@@ -13,6 +13,7 @@ When ASRP texts cite this review, two points are to be kept: the review is from 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/22841958/> · <https://doi.org/10.3389/fpsyg.2020.01746> · <https://doi.org/10.3389/fpsyg.2020.01383>
 - **Say (EN):** A 2012 systematic review of 35 studies found that none of the induction techniques had been verified to induce lucid dreams reliably and consistently, "although some of them look promising" (Stumbrys et al., 2012). Two later studies, both from 2020, reported that some techniques can induce lucid dreams.
 - **Говорить (RU):** Систематический обзор 2012 года (35 исследований) заключил: ни для одной техники не подтверждено, что она вызывает осознанные сны надёжно и стабильно, «хотя некоторые из них выглядят перспективно» (Stumbrys и др., 2012). Две более поздние работы, обе 2020 года, сообщили, что некоторые техники могут вызывать осознанные сны.
 - **Replaces:** `ref-stumbrys-2012-induction-review.asrp-use@2026-11-20`
@@ -27,6 +28,7 @@ The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/22841958/>
 - **Say (EN):** A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012).
 - **Говорить (RU):** Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно и стабильно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
 - **Replaces:** `ref-stumbrys-2012-induction-review.finding@2026-11-20`
@@ -41,6 +43,7 @@ Crossref and PubMed (PMID 22841958): Consciousness and Cognition 21(3):1456-1475
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/22841958/>
 - **Say (EN):** External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.
 - **Говорить (RU):** Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.
 - **Replaces:** `ref-stumbrys-2012-induction-review.record@2026-11-20`

@@ -70,7 +70,7 @@ def render(ents, facts, T, esc, name, card, words):
               T("| Name, state | What is known | As of, basis |", "| Имя, состояние | Что известно | На дату, основание |"), "|---|---|---|"]
         for e in rows:
             x = by_id.get(f"{e['id']}.{KEY}")
-            cell = f"{esc(name(e))}<br>**{w(e.get('status') or 'unknown')}**"
+            cell = f"{esc(name(e) if e.get('kind') == 'channel' else name(e).replace('_', ' '))}<br>**{w(e.get('status') or 'unknown')}**"
             if x is None:
                 L.append(f"| {cell} | {T('no state is recorded', 'состояние не записано')} | — |")
                 continue

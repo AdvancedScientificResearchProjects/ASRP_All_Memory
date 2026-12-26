@@ -13,6 +13,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · c
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-10-16 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L51> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L83> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/metadata.yaml#L9>
 - **Say (EN):** According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by then already supporting students on the Arcanum12th platform.
 - **Говорить (RU):** По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам на платформе Arcanum12th.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16`
@@ -27,6 +28,7 @@ The Docling article says the tool was explored while "automating academic submis
 
 - **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L5
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L1>
 - **Say (EN):** A school article says Docling was explored while automating manuscript submissions for ASRP.science.
 - **Говорить (RU):** По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09`
@@ -44,6 +46,7 @@ Not for outside use (status: stated): Docling is a general document-conversion t
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L55>
 - **Say (EN):** Not for outside use (status: stated): Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Docling — общий инструмент конвертации документов с древовидной моделью документа, а не инструмент для лингвистов.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -57,6 +60,18 @@ Five Russian beginner texts on electronics (RS latch, I2C bus, communication pro
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md#L1
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md#L1-L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md#L1-L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/electronics-and-microelectronics/content.ru.md#L1-L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/rs-latch-explained-how-the-simplest-memory-element-works/metadata.yaml#L4-L13>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/metadata.yaml#L4-L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/communication-protocols-the-language-of-electronic-devices/metadata.yaml#L4-L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml#L4-L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/electronics-and-microelectronics/metadata.yaml#L4-L13>
+
+  </details>
+
 - **Say (EN):** The school has beginner lessons on digital electronics in Russian.
 - **Говорить (RU):** У школы есть уроки для начинающих по цифровой электронике на русском языке.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.electronics-lessons@2025-08-10`
@@ -85,6 +100,15 @@ Articles on Google ADK integration, LM Studio, agent infrastructure and Jambonz 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md#L2
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/anatomy-of-a-phone-call/metadata.yaml#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/metadata.yaml#L27>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-voice-ai-agent-that-doesnt-own-the-call/metadata.yaml#L27>
+
+  </details>
+
 - **Say (EN):** ASRP's CTO publishes practical engineering articles on the school site.
 - **Говорить (RU):** Технический директор ASRP публикует на сайте школы практические инженерные статьи.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.kapustin-authored@2026-07-09`
@@ -118,6 +142,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L35
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L53>
 - **Say (EN):** A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment.
 - **Говорить (RU):** Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09`
@@ -135,6 +160,7 @@ Not for outside use (status: stated): The "time as medicine" article is a statem
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L12
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L55> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L74>
 - **Say (EN):** Not for outside use (status: stated): The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать ни в одной кампании.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -148,6 +174,19 @@ A collection neuron for 21 hub items outside the esoteric layer (18 with record 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml#L8
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/shelves/electronics-and-systems.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/shelves/ai-and-software.md#L9>
+
+  <details>
+  <summary>Show 5 more / Ещё 5</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/series/production-telephony-systems.md#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/metadata.yaml#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/anatomy-of-a-phone-call/metadata.yaml#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/commit/9706163>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/commit/34b7226>
+
+  </details>
+
 - **Say (EN):** The public document hub of the Arcanum12th school also holds engineering lessons and articles on electronics, AI agents and telephony, most of them with record dates of 2025-2026.
 - **Говорить (RU):** В открытом хабе документов школы Arcanum12th есть и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии; у большинства из них даты записей — 2025–2026 годы.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.what-it-is@2026-07-09`

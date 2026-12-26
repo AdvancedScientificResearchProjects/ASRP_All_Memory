@@ -438,11 +438,11 @@ L = {
     "en": {"map": "ASRP memory map", "switch": "**English | [Русский]({ru})**", "fig": "Figure description",
            "directions": "Directions", "projects": "Projects", "publications": "Publications", "people": "People",
            "linkmap": "Link map", "standard": "Standard", "ideas": "Ideas", "flows": "Flows",
-           "company": "Company", "views": "Views"},
+           "company": "Company", "views": "Briefs and lists"},
     "ru": {"map": "Карта памяти ASRP", "switch": "**[English]({en}) | Русский**", "fig": "Описание рисунка",
            "directions": "Направления", "projects": "Проекты", "publications": "Публикации", "people": "Люди",
            "linkmap": "Карта связей", "standard": "Стандарт", "ideas": "Идеи", "flows": "Потоки",
-           "company": "Компания (EN)", "views": "Представления"},
+           "company": "Компания (EN)", "views": "Справки и списки"},
 }
 SECTIONS = {  # nav key -> (EN path, RU path), from the repository root
     "directions": ("pages/directions/README.md", "pages/directions/README.ru.md"),
@@ -640,21 +640,31 @@ def readme(D: dict, lang: str) -> str:
     n, E = D["n"], D["E"]
     T = (lambda a, b: a if en else b)
     out = [switch("README.md", "README.ru.md", lang), "", f"# {L[lang]['map']}", "", GEN, ""]
+    out += [T("ASRP (Advanced Scientific Research Projects) is a research group. It works on three connected ideas: consciousness and dreams, "
+              f"a hyperbolic-field hypothesis, and dreams as a possible signal about the future. All three are research hypotheses.{fref(D['F'].get('asrp.three-cores'), frm)} "
+              "This repository is its public memory: what is recorded about its work, with a source for every statement."
+              "\n\n**Quick links:** [Newcomer brief](views/briefs/newcomer.md) · [What works today](views/current-state.md) · [Null and negative results](views/briefs/evidence.md#null-results) · "
+              "[Dream studies](pages/directions/consciousness-dreams.md) · [Inspira-X](pages/projects/inspira-x.md) · [Found an error?](views/briefs/factcheck.md#how-to-report-an-error) · [Contact](#contact)",
+              "ПНИР (Перспективные научно-исследовательские разработки, ASRP) — исследовательская группа. Она работает над тремя связанными идеями: сознание и сны, "
+              f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)} "
+              "Этот репозиторий — её публичная память: что записано о работе группы, с источником у каждого утверждения."
+              "\n\n**Быстрые ссылки:** [Справка для новичка](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
+              "[Исследования снов](pages/context/dream-synchronisation.ru.md) · [Inspira-X](pages/context/inspira-x-breathing-training.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
     out.append(T(
-        f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} neurons, "
+        f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} entries (\"neurons\": projects, works, people, ideas), "
         f"{n['facts']} facts ({n['proven']} documented, {n['stated']} stated, {n['open']} open, {n['refuted']} refuted), "
         f"{n['strong']} curated links and {n['weak']} suggested links.** Every fact names its source document (path:line) and "
         f"its status, and every story page links each number to the fact it comes from. Counts as of {D['as_of']}.",
         f"**Карта памяти ASRP — публичная запись о ПНИР (Перспективные научно-исследовательские разработки, ASRP): "
-        f"нейронов {n['neurons']}, фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
+        f"записей {n['neurons']} («нейроны»: проекты, работы, люди, идеи), фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
         f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и предполагаемых связей {n['weak']}.** У каждого факта есть "
         f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом. Числа на {D['as_of']}."))
     out += ["", T(
-        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true "
-        "(the data keeps `proven` as a compatibility synonym, ADR-0010). *stated* = someone says so.\n"
+        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. "
+        "*stated* = someone says so. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.\n"
         f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_HEAD_EN}.",
         "> **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
-        "утверждение верно (в данных остаётся совместимый синоним `proven`, ADR-0010). *заявлено* — так кто-то говорит.\n"
+        "утверждение верно. *заявлено* — так кто-то говорит. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
         f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
     out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out.append("<!-- asrp.memory:passport -->")
@@ -666,7 +676,7 @@ def readme(D: dict, lang: str) -> str:
     out += ["", nav(frm, lang, None)]
     out += ["", T("## Start here", "## С чего начать"), "", '<a id="navigation"></a>', "",
             T("| Who you are | Start with |", "| Кто вы | Начните с |"), "|---|---|"]
-    for who, first, what, then in AUDIENCES[lang]:  # 2 columns: readable on a phone (GitHub tables do not reflow)
+    for who, first, what, then in sorted(AUDIENCES[lang], key=lambda a: a[0].startswith(("AI agent", "ИИ-агент"))):  # people first; llms() keeps its own order. 2 columns: readable on a phone
         out.append(f"| **{who}** | {first}: {what}<br>→ {then} |")
     S = lambda k: SECTIONS[k][0 if en else 1]
     rows = [
@@ -828,10 +838,10 @@ def readme(D: dict, lang: str) -> str:
             T("├── START.md, AGENTS.md       entry for agents; the contract", "├── START.md, AGENTS.md       вход для агентов; контракт"),
             T("├── brain/                    neurons, facts, links, usage log (source of truth)", "├── brain/                    нейроны, факты, связи, журнал использования (источник истины)"),
             T("│   └── vnext/                generated v-next copy of the facts with link verdicts from the journal vnext-edge-events.jsonl (ADR-0014); do not edit", "│   └── vnext/                сгенерированная копия фактов v-next с вердиктами связей из vnext-edge-events.jsonl (ADR-0014); не править"),
-            T("├── pages/                    story pages (EN) + generated index pages", "├── pages/                    страницы-рассказы (EN) + генерируемые оглавления"),
+            T("├── pages/                    for people: stories on directions, projects, people (EN)", "├── pages/                    для людей: рассказы о направлениях, проектах, людях (EN)"),
             T("├── publications/             works with a DOI and patent applications (generated)", "├── publications/             работы с DOI и патентные заявки (генерируется)"),
-            T("├── views/                    generated views EN + views/ru/", "├── views/                    генерируемые представления EN + views/ru/"),
-            T("├── docs/                     figures, JSON / JSON-LD export, link-map viewer (generated)", "├── docs/                     рисунки, выгрузка JSON / JSON-LD, просмотрщик связей (генерируется)"),
+            T("├── views/                    for people: lists and briefs; Russian in views/ru/", "├── views/                    для людей: списки и справки; русские в views/ru/"),
+            T("├── docs/                     fact cards, link map, study plans; figures and data for machines (generated)", "├── docs/                     карточки фактов, карта связей, планы исследований; рисунки и данные для машин (генерируется)"),
             T("├── graph/                    viewer template + libs (Cytoscape, MIT)", "├── graph/                    шаблон просмотрщика + библиотеки (Cytoscape, MIT)"),
             T("├── rules/, decisions/        the standard and the ADRs", "├── rules/, decisions/        стандарт и ADR"),
             T("├── tools/                    generators and checks", "├── tools/                    генераторы и проверки"),
@@ -839,13 +849,15 @@ def readme(D: dict, lang: str) -> str:
             T("└── private/                  closed module (submodule, never published; ADR-0009)", "└── private/                  закрытый модуль (сабмодуль, не публикуется; ADR-0009)"),
             "```", "", "</details>", ""]
     # Build
-    out += [T("## How it is built", "## Как это собрано"), ""]
+    out += [T("## How it is built", "## Как это собрано"), "",
+            f"<details><summary>{T('Figures: how the memory is built; what may be shown and said', 'Рисунки: как устроена память; что можно показывать и говорить')}</summary>", ""]
     if "howbuilt" in PF.PLUGGED:
         out += [picture(frm, "howbuilt", lang, T(f"How the memory is built: {n['neurons']} neurons, {n['facts']} facts, {n['strong']} links, {n['weak']} suggested links, {n['pages']} pages",
                                                  f"Как устроена память: нейронов {n['neurons']}, фактов {n['facts']}, связей {n['strong']}, предполагаемых связей {n['weak']}, страниц {n['pages']}"), D), ""]
     if "howbuilt-rules" in PF.PLUGGED:
         out += [picture(frm, "howbuilt-rules", lang, T(f"What may be shown and said: of {n['facts']} public facts, external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}",
                                                        f"Что можно показывать и говорить: из {n['facts']} публичных фактов external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}"), D), ""]
+    out += ["</details>", ""]
     out += [f"<details><summary>{T('The generator and its checks', 'Генератор и его проверки')}</summary>", "", T(
         "[`tools/build_public.py`](tools/build_public.py) generates from the public tree only (it wraps `tools/gen_views.py`): README, CHANGELOG, `CITATION.cff`, `llms.txt`, `.asrp/project.yaml`, `publications/`, `views/`, "
         "`docs/` (except `docs/agents/`, `docs/VERIFY*.md` and `docs/preregistration/power.py`), the research agenda, the index pages and navigation regions of `pages/`, and the copy `brain/vnext/`, "
@@ -998,6 +1010,8 @@ def index_page(D: dict, key: str, lang: str) -> str:
                   f"Нейронов видов " + ", ".join(f"`{k}`" for k in kinds) + f": {len(mem)}. Числа — публичные факты по статусам."), ""]
         out += [STATE_NOTE[lang], ""]
         if key == "projects":
+            out += [T("**What works today**, with dates: [Current state](../../views/current-state.md).",
+                      "**Что работает сегодня**, с датами: [Текущее состояние](../../views/ru/current-state.md)."), ""]
             out += other_works(E, frm, lang)
         for k in kinds:
             sub = [e for e in mem if e["kind"] == k]
@@ -1200,8 +1214,15 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
     e = D["E"].get(i)
     lang = "ru" if path.endswith(".ru.md") else "en"
     trail = [(L[lang][crumb], SECTIONS[crumb][lang == "ru"])] if crumb else []
+    if path in ("pages/context/README.md", "pages/context/README.ru.md"):
+        trail = []
+    elif path.startswith("pages/context/"):
+        trail = [("Научный контекст", "pages/context/README.ru.md") if lang == "ru" else ("Research context", "pages/context/README.md")]
     trail.append((esc(fm.get("title") or (short_name(e) if e else path)), None))
-    lines = [NAV_A, nav(path, lang, here), "", crumbs(path, lang, trail), ""]
+    p_en = path.replace(".ru.md", ".md")
+    p_ru = p_en[:-3] + ".ru.md"
+    sw = [switch(p_en, p_ru, lang), ""] if (ROOT / p_en).exists() and (ROOT / p_ru).exists() else []
+    lines = [NAV_A, *sw, nav(path, lang, here), "", crumbs(path, lang, trail), ""]
     if e:
         c = D["cnt"][i]
         where = (f"in [`brain/facts/{i}.yaml`]({rel(path, f'brain/facts/{i}.yaml')})" if (ROOT / f"brain/facts/{i}.yaml").exists()
@@ -1352,6 +1373,24 @@ def fact_url(x) -> str:
     return f"{BLOB}docs/facts/{x['_e']}.md#{x['id']}"
 
 
+def also_source_rows(fact: dict) -> list[str]:
+    links = []
+    for source in fact.get("also") or []:
+        if LINKS.closed.refs(source):
+            continue
+        url = public_cite(source)
+        if url != CLOSED:
+            links.append(f"<{url}>")
+    if not links:
+        return []
+    rows = ["- **Also / Также:** " + " · ".join(links[:5])]
+    if len(links) > 5:
+        more = len(links) - 5
+        rows += ["", "  <details>", f"  <summary>Show {more} more / Ещё {more}</summary>", "",
+                 *(f"  - {link}" for link in links[5:]), "", "  </details>", ""]
+    return rows
+
+
 def fact_pages(D: dict) -> dict:
     """docs/facts/<neuron>.md: every public fact under a stable anchor `#<fact-id>` (marketing and other repos link here)."""
     by = {}
@@ -1392,6 +1431,7 @@ def fact_pages(D: dict) -> dict:
                 labels, code, result = reproduction_links.checked(x)
                 L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
+            L.extend(also_source_rows(x))
             for r in archive_sources.of_fact(x, source_records()):  # ADR-0020 D3: a lost page says nothing about the status
                 note = archive_sources.reader_note(r)
                 if note:
@@ -1426,8 +1466,8 @@ def memory_jsonld(D: dict) -> dict:
                "temporalCoverage": f"2017/{D['as_of']}",
                "url": GH, "inLanguage": ["en", "ru"], "creator": {"@id": ROR}, "publisher": {"@id": ROR},
                "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": D["as_of"], "version": version(D),
-               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BLOB}docs/data/memory.json"},
-                                {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{BLOB}docs/data/memory.jsonld"}]}]
+               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{RAW}docs/data/memory.json"},
+                                {"@type": "DataDownload", "encodingFormat": "application/ld+json", "contentUrl": f"{RAW}docs/data/memory.jsonld"}]}]
     for i in sorted(E):
         e = E[i]
         node = {"@type": "Thing", "alternateName": f"asrp:entity/{i}", "@id": nid(i), "identifier": i, "name": e["name"], "additionalType": e["kind"]}
@@ -1480,7 +1520,8 @@ def memory_jsonld(D: dict) -> dict:
                   "dateCreated": str(x.get("as_of")),
                   **({"dateModified": x["last_verified_at"]} if x["last_verified_at"] else {}),
                   "alternateName": f"asrp:fact/{x['id']}",
-                  "sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"].get(x["id"], [])],
+                  **({"sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"][x["id"]]]}
+                     if D["aliases_by_fact"].get(x["id"]) else {}),
                   "isPartOf": {"@id": f"{GH}#memory-map"},
                   "keywords": [f"status: {SW('en', x.get('status'))}", f"source support: {fact_support.words(support_of(x))}",
                                f"external use: {x.get('external')}"]})

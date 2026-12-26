@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Check dated, finite partitions offline. Do not combine observations across dates."""
 from collections import Counter
 from datetime import date

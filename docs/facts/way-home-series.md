@@ -16,6 +16,18 @@ In parts two, eight and nine a photo caption names the author of the articles as
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L72
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L74> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L78> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L64> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.ru.md#L72> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml#L12>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/metadata.yaml#L12>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml#L12>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L80>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L66>
+
+  </details>
+
 - **Say (EN):** In the series "How I found my way home", photo captions in parts two, eight and nine name Denis Yurievich Banchenko as the author of the articles.
 - **Говорить (RU):** В серии «Как я нашёл дорогу домой» подписи к фото во второй, восьмой и девятой частях называют автором статей Дениса Юрьевича Банченко.
 - **Replaces:** `way-home-series.author-byline@2021-06-08`
@@ -33,6 +45,17 @@ Not for outside use (status: stated): Some English Wikipedia links in the series
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L13
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L5> · <https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%B8%D1%81%D0%BA> · <https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5_%C2%AB%D0%9C%D0%B8%D1%80%C2%BB%2C_%C2%AB%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%C2%BB%2C_%C2%AB%D0%A1%D0%A1%D0%A1%D0%A0%C2%BB>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%B7%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5>
+  - <https://en.wikipedia.org/wiki/Kosmopoisk>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L43>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
 - **Replaces:** `way-home-series.cited-en-wikipedia-pages-missing@2026-12-12`
@@ -47,6 +70,7 @@ The metadata gives the licence CC BY 4.0 and marks the material as free public m
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L48
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml#L48> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/NOTICE#L13>
 - **Say (EN):** The series "How I found my way home" is published as free public material under CC BY 4.0; copyright belongs to the original authors or right holders. Third-party material in it is not covered by that licence.
 - **Говорить (RU):** Серия «Как я нашёл дорогу домой» опубликована как свободный публичный материал по лицензии CC BY 4.0; авторские права принадлежат первоначальным авторам или правообладателям. На сторонние материалы в ней эта лицензия не распространяется.
 - **Replaces:** `way-home-series.license@2025-05-12`
@@ -64,6 +88,7 @@ Not for outside use (status: stated): Moscovium got its name in November 2016; i
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
+- **Also / Также:** <https://web.archive.org/web/20210124130826/https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/> · <https://web.archive.org/web/20201130021927/https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/>
 - **Say (EN):** Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -80,6 +105,7 @@ Not for outside use (status: stated): Part ten gives the author's view on silico
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L5
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L29>
 - **Say (EN):** Not for outside use (status: stated): Part ten gives the author's view on silicon-based life and Mars.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В десятой части автор излагает свой взгляд на кремниевую жизнь и Марс.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -93,6 +119,7 @@ Part ten II is mostly encyclopedic background on the Cosmopoisk association (fou
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L1
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L6-L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L47> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L57>
 - **Say (EN):** The second text of part ten of the series "How I found my way home" collects background on UFO research groups and disclosure lawsuits.
 - **Говорить (RU):** Второй текст десятой части серии «Как я нашёл дорогу домой» собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
 - **Replaces:** `way-home-series.part10ii-background@2021-06-30`
@@ -110,6 +137,7 @@ Part two recounts two episodes earlier than the Arecibo message: the radio trans
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L37>
 - **Say (EN):** Part two of the series "How I found my way home" tells of the 1962 radio transmission from Evpatoria, which it calls a precursor to interstellar radio messages though not aimed at extraterrestrial civilizations, and of an 1876 book by Edvard Neovius that proposed contacting possible inhabitants of Mars with light signals.
 - **Говорить (RU):** Вторая часть серии «Как я нашёл дорогу домой» рассказывает о радиопередаче из Евпатории 1962 года, которую называет предшественником межзвёздных радиосообщений, хотя связь с внеземными цивилизациями не была её задачей, и о книге Эдварда Неовиуса 1876 года, где предлагалось связаться с возможными обитателями Марса с помощью световых сигналов.
 - **Replaces:** `way-home-series.part2-messaging-history@2021-06-08`
@@ -127,6 +155,7 @@ Part four presents UK Ministry of Defence UFO files released through 2010 and a 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L33
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L60> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L3>
 - **Say (EN):** Part four of the series "How I found my way home" cites UFO files of the UK Ministry of Defence and a 2020 US Department of Defense announcement of a task force on unidentified aerial phenomena (UAP).
 - **Говорить (RU):** Четвёртая часть серии «Как я нашёл дорогу домой» приводит документы Министерства обороны Великобритании об НЛО и заявление Министерства обороны США 2020 года о создании целевой группы по неопознанным воздушным явлениям (НВЯ).
 - **Replaces:** `way-home-series.part4-official-records@2021-06-10`
@@ -141,6 +170,7 @@ Parts six and seven describe the history of the Area 51 test site and the accoun
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L11>
 - **Say (EN):** Parts six and seven of the series "How I found my way home" cover Area 51 and the Bob Lazar story.
 - **Говорить (RU):** Шестая и седьмая части серии «Как я нашёл дорогу домой» посвящены Зоне 51 и истории Боба Лазара.
 - **Replaces:** `way-home-series.part6-7-area51@2021-06-21`
@@ -155,6 +185,28 @@ Overview of the arc: part 1 the Arecibo message and an alleged reply; part 2 the
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L13>
+
+  <details>
+  <summary>Show 14 more / Ещё 14</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L33>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L5>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L5>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L43>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L5>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L29>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L1>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L23>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L32>
+
+  </details>
+
 - **Say (EN):** The series "How I found my way home" moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.
 - **Говорить (RU):** Серия «Как я нашёл дорогу домой» идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям о других цивилизациях.
 - **Replaces:** `way-home-series.parts-overview@2021-06-30`
@@ -169,6 +221,19 @@ The series consists of 11 documents (parts one to ten plus a separate 'part ten,
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L8
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/metadata.yaml#L8>
+
+  <details>
+  <summary>Show 5 more / Ещё 5</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml#L8>
+
+  </details>
+
 - **Say (EN):** The article series 'How I found my way home' was published in June 2021 in 11 installments.
 - **Говорить (RU):** Серия статей «Как я нашёл дорогу домой» вышла в июне 2021 года в 11 частях.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -182,6 +247,20 @@ No passage explaining what 'my way home' means was found in the eleven texts of 
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L1-L97
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L1-L74> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L1-L48> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L1-L99> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L1-L58> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L1-L102>
+
+  <details>
+  <summary>Show 6 more / Ещё 6</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L1-L81>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L1-L80>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L1-L66>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L1-L65>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L1-L71>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/series/how-i-found-my-way-home.md#L7-L9>
+
+  </details>
+
 - **Say (EN):** In the eleven texts of the series "How I found my way home", searched on 20 November 2026, no passage was found that explains what "my way home" means.
 - **Говорить (RU):** В одиннадцати текстах серии «Как я нашёл дорогу домой» при поиске 20 ноября 2026 года не найдено места, где объясняется, что значит «дорога домой».
 - **Replaces:** `way-home-series.title-meaning-open@2021-06-09`
@@ -196,6 +275,7 @@ The first text of part ten ends with the words 'To be continued...'. The documen
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L65
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/series/how-i-found-my-way-home.md#L7>
 - **Say (EN):** In the series "How I found my way home", part ten ends with "To be continued..."; a second text, "Part ten Part II", has the same date, 30 June 2021. The ASRP document set holds no part after it (as of 25 December 2026).
 - **Говорить (RU):** В серии «Как я нашёл дорогу домой» десятая часть кончается словами «Продолжение следует…»; второй текст, «часть десятая часть II», имеет ту же дату, 30 июня 2021 года. Более поздних частей в наборе документов ASRP нет (на 25 декабря 2026 года).
 - **Replaces:** `way-home-series.unfinished@2021-06-30`

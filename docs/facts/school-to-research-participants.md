@@ -30,6 +30,7 @@ Not for outside use (status: stated): This is the page's own statement of the fu
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L112
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L104>
 - **Say (EN):** Not for outside use (status: stated): This is the page's own statement of the funnel; the same page marks the biosensor dataset as "stated, not verified".
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Это описание воронки со слов самой страницы; набор данных биосенсоров на той же странице помечен как заявленный, но не проверенный («stated, not verified»).
 - **Replaces:** `school-to-research-participants.user-funnel-claim@2026-11-20`
@@ -47,6 +48,7 @@ Article 003 describes the yeast work as a laboratory study at arcanum12th.educat
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L67> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.ru.md#L67>
 - **Say (EN):** Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort.
 - **Говорить (RU):** Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026 года.
 - **Replaces:** `school-to-research-participants.yeast-cohort-at-school@2026-11-20`

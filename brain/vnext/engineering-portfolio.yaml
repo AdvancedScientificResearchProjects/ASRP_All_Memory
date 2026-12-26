@@ -38,6 +38,10 @@ sources:
   s-754612d8b63e7149939a9d42048f93cea5a1e05075064c249c921e8c4d2bca9a: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:24
   s-f1021e256e54fea23769a5dff280dafb0655025f757f987e6237629a89779562: sources/engineering-portfolio/README.md:41
   s-225ffc53b351eef896e8fcf6a0643c6e6647880c48d0fc088b06ce348cddc9c0: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:247
+  s-8e7b10c70050fede4f5b973da88bb1f8e9d8a35cb4ffa365be595ea1173b6ad0: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:214-216
+  s-b6cfcd361b85b988f40bc09b0877b45142a901cddd68f87dc0bd3d5674fd3b36: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:193
+  s-1709b8295bdf74a6b1bb085b2d4ae4d586deb9238d4a0b68e5c3363e8d4f244b: sources/engineering-portfolio/projects/ai-agent-platform/README.md:89-90
+  s-9ea2edb7267c26c7e3a0668fdbb7d03ffaec24939085f146dd0b872d428cc8fe: sources/engineering-portfolio/projects/ai-agent-platform/README.md:22-27
 statements:
 - id: engineering-portfolio.ai-agent-platform-in-production
   revision: 0f08541e34cd0f0c69ab9c7f1401334023947ec200695949deef098d88289eef
@@ -646,4 +650,113 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
-checksum: c834accc740c1cd080d3a0464536a3fc3e82e932d79a1165a788e687b884a6bf
+- id: engineering-portfolio.voice-agent-testing
+  revision: bddc5ad188862643a0bbd1c5971cc81c6c90051d82a1aaef461e368401a58f15
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors.
+      The described test framework logged the transcript, events and exact instructions in force for runs directly against
+      the model or through the full telephony pipeline. The team says it addressed relative-date errors by including the current
+      date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock
+      when two answer together and that fallback routing starts when dialling fails.
+    status: proven
+    external: caveat
+    say_en: ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors.
+      The described test framework logged the transcript, events and exact instructions in force for runs directly against
+      the model or through the full telephony pipeline. The team says it addressed relative-date errors by including the current
+      date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock
+      when two answer together and that fallback routing starts when dialling fails.
+    say_ru: По словам ASRP, разбор тестовых прогонов голосового агента выявил ошибки распознавания цифр и разбора дат. Описанный
+      тестовый фреймворк сохранял расшифровку, события и точные инструкции, действовавшие в каждом прогоне напрямую через
+      модель или через полный тракт телефонии. Для обработки относительных дат команда добавила текущую дату и разобранные
+      примеры, такие как «в следующую пятницу». Тесты маршрутизации проверяют, что при одновременном ответе двух операторов
+      блокировку получает один, а при сбое дозвона запускается запасной маршрут.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-8e7b10c70050fede4f5b973da88bb1f8e9d8a35cb4ffa365be595ea1173b6ad0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b6cfcd361b85b988f40bc09b0877b45142a901cddd68f87dc0bd3d5674fd3b36
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: engineering-portfolio.ai-agent-platform-observability
+  revision: 90295e1f581726700c219abc477e5a452b8f78d696b306cc4205dddc7aa75e40
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - also
+  assertion:
+    claim: ASRP’s anonymised AI-agent platform case describes activity and audit logs, step-by-step execution traces and a
+      documented API.
+    status: proven
+    external: caveat
+    say_en: ASRP’s anonymised AI-agent platform case describes activity and audit logs, step-by-step execution traces and
+      a documented API.
+    say_ru: В обезличенном описании платформы ИИ-агентов ASRP указывает журналы действий и аудита, пошаговую запись выполнения
+      и документированный API.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-1709b8295bdf74a6b1bb085b2d4ae4d586deb9238d4a0b68e5c3363e8d4f244b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-9ea2edb7267c26c7e3a0668fdbb7d03ffaec24939085f146dd0b872d428cc8fe
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 18c09f6f67af9128c8e2c3181a6d3aa2c195cf87c25d65d8f3d7f5341ae6e2d4

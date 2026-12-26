@@ -30,6 +30,7 @@ Activity not established: the channel inventory lists the page as active, and it
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L183
+- **Also / Также:** <https://www.facebook.com/asrp.tech/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/qa/link_check.json#L16223-L16231>
 - **State of the source** https://www.facebook.com/asrp.tech/: not checked automatically
 - **Say (EN):** Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.
 - **Говорить (RU):** Активность не установлена: в перечне каналов страница отмечена как Active, и 2026-12-25 она открылась при автоматической проверке, но публикаций с датами в полученном ответе не нашлось, поэтому обновляется ли страница, эта проверка не показывает.

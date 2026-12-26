@@ -13,6 +13,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://arcanum12th.education/en/courses/7fdc5f29-8bb2-4e61-8314-74bdf2df1bcf>
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -26,6 +27,15 @@ ASRP_Courses_Catalog lists the course "Security, SSH and Debugging" as on sale o
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L6
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L6-L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L53> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L34>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31>
+
+  </details>
+
 - **Say (EN):** As of 21 Dec 2026 the course "Security, SSH and Debugging" is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс «Безопасность, SSH и отладка» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
 - **Replaces:** `security-ssh-debugging.public-catalog-entry-2026-12-21@2026-12-21`

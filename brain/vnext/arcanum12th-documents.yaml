@@ -104,6 +104,10 @@ sources:
   s-868662d3be044dff7010ff125ff16302483f1354d0e0573b8396c9ed9cbe0b69: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2598
   s-4ec1917267a3ae20bcf0c4275ccdda9cbe3c7473fb59efc98189d50d09be60e6: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:91
   s-0da890495b7cc8973da97ee38605462c6b0b275f0e86c886f9e5acdc5cf65ea4: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:121
+  s-b94f3ee34df5ec31870ca16b9b9514509316e38225edc7179c6218d6f75af735: sources/knowledge/arcanum12th-documents/README.md:29-32
+  s-938f477aef531aa938c7a82e0035309a579c7e9b92a778a5ff2291f7ba4a2d26: sources/knowledge/arcanum12th-documents/guide/NOTICES.md:26-27
+  s-6ad3a321f69cb35e6575f8f4c0c0c83203f1cbf45a70692f4e4dddeab253d543: sources/knowledge/arcanum12th-documents/guide/NOTICES.md:37-38
+  s-4adec2aa287c0e6fce3597f685e8e181c1b92cba32b4cbedd61ddd214d8a81d6: sources/knowledge/arcanum12th-documents/guide/NOTICES.md:22
 statements:
 - id: arcanum12th-documents.public-release-1-0-0-and-licence
   revision: b8f6e8cbd76e5480d0f76bb4afee506f70afdf1168e9a430cc09418d5b9ce1fd
@@ -2620,4 +2624,113 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:relready-2026-12-25
-checksum: 60d649ff9ebc3c8f6ba875aa6417435acedd2f498ec4eba443fd9da7455a2a8b
+- id: arcanum12th-documents.public-reading-notices
+  revision: 1112e541224bb9d33112ce0ddcecced77c8a332fadee1acb24da770740aafd99
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian,
+      preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four cards with
+      the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty
+      about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism
+      remains unestablished.
+    status: proven
+    external: caveat
+    say_en: The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian,
+      preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four cards with
+      the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty
+      about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism
+      remains unestablished.
+    say_ru: В архиве указан жанр каждого из 68 текстов. На карточках 32 из них в обеих языковых версиях есть отдельное предупреждение
+      или примечание. Авторский текст сохранён. В указателе архива 11 карточек с редакционным примечанием об ошибках и четыре
+      с пометкой «Гипотеза ASRP, данных нет». В примечании к фрагменту курса об адренохроме редакция оспаривает категоричность
+      автора. Саморегуляцию планеты она называет гипотезой, а представление о Земле как суперорганизме считает неустановленным.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-b94f3ee34df5ec31870ca16b9b9514509316e38225edc7179c6218d6f75af735
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-938f477aef531aa938c7a82e0035309a579c7e9b92a778a5ff2291f7ba4a2d26
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6ad3a321f69cb35e6575f8f4c0c0c83203f1cbf45a70692f4e4dddeab253d543
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: arcanum12th-documents.public-health-notice
+  revision: 220a64b39c20728375e89086b645325081a5ab8a6c4d939f52eba6fbb287131d
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping
+      prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis,
+      bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.
+    status: proven
+    external: caveat
+    say_en: Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping
+      prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis,
+      bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.
+    say_ru: У девяти текстов есть предупреждение о здоровье. Оно предостерегает от замены или отсрочки лечения и отмены назначенных
+      лекарств. Указаны риски обморока, утопления, судорог и переохлаждения. Людей с психозом, биполярным расстройством, травмой
+      или расстройством сна предостерегают от практик изменения сознания. ASRP не рекомендует эти практики.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-4adec2aa287c0e6fce3597f685e8e181c1b92cba32b4cbedd61ddd214d8a81d6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: e91434b79bd890c56a4cff7cf5786363136160c7773f2adf62557cba6350832c

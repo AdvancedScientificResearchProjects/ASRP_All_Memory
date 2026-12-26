@@ -66,11 +66,11 @@
     "documented": {
       "en": [
         "What is documented.",
-        "Two small papers in outside journals: on inducing lucid dreams, in which the sleeper knows it is a dream (2023, 7 people finished), and on shared themes in dreams after joint viewing (2024, 8 people). Neither journal was found in DOAJ, the index of open-access journals, on 20 November 2026. Pilot tests of the hyperbolic field on yeast, plants and blood plasma have data that the studies themselves call preliminary. The Patents Hub, a public repository, lists seven patent applications, states that researchers filed them as individuals, and records one as deemed withdrawn. They are applications, not patents."
+        "Ten works with a DOI: six with outside publishers, three in ASRP's own journal and one preprint. They include two small dream studies in outside journals: on inducing lucid dreams, in which the sleeper knows it is a dream (2023, 7 people finished), and on shared themes in dreams after joint viewing (2024, 8 people). Neither journal was found in DOAJ, the index of open-access journals, on 20 November 2026. The shared-viewing pilot had no comparison group. The authors counted 62 lucid dreams among 164 recorded dreams before viewing began and 48 among 202 after it began. As of 19 December 2026, five of 14 studies had public repositories. Pilot tests of the hyperbolic field on yeast, plants and blood plasma have data that the studies themselves call preliminary. The Patents Hub, a public repository, lists seven patent applications, states that researchers filed them as individuals, and records one as deemed withdrawn. They are applications, not patents."
       ],
       "ru": [
         "Что подтверждено документами.",
-        "Две небольшие статьи во внешних журналах: об индукции осознанных снов, в которых человек понимает, что спит (2023, до конца дошли 7 человек), и об общих темах в снах после совместного просмотра (2024, 8 человек). На 20 ноября 2026 года ни один из двух журналов не найден в DOAJ, указателе журналов открытого доступа. Есть данные пилотных опытов с гиперболическим полем на дрожжах, растениях и плазме крови; сами исследования называют их предварительными. Публичный репозиторий Patents Hub перечисляет семь патентных заявок, указывает, что их подали исследователи как физические лица, и отмечает одну как считающуюся отозванной. Это заявки, а не патенты."
+        "Десять работ с DOI: шесть у внешних издателей, три в собственном журнале ASRP и один препринт. Среди них два небольших исследования снов во внешних журналах: об индукции осознанных снов, в которых человек понимает, что спит (2023, до конца дошли 7 человек), и об общих темах в снах после совместного просмотра (2024, 8 человек). На 20 ноября 2026 года ни один из двух журналов не найден в DOAJ, указателе журналов открытого доступа. В пилоте с совместным просмотром не было группы сравнения. Авторы насчитали 62 осознанных сна из 164 записанных до начала просмотра и 48 из 202 после его начала. По состоянию на 19 декабря 2026 года у пяти из 14 исследований были публичные репозитории. Есть данные пилотных опытов с гиперболическим полем на дрожжах, растениях и плазме крови; сами исследования называют их предварительными. Публичный репозиторий Patents Hub перечисляет семь патентных заявок, указывает, что их подали исследователи как физические лица, и отмечает одну как считающуюся отозванной. Это заявки, а не патенты."
       ],
       "facts": [
         "banchenko-dream-research.current-status",
@@ -82,6 +82,10 @@
         "hyperbolic-saccharomyces.current-status",
         "hyperbolic-agricultural.current-status",
         "hyperbolic-blood-plasma.current-status",
+        "research-hub.registry-10-dois",
+        "research-hub.registry-5-public-studies",
+        "pub-dream-synchronisation.lucid-dreams-did-not-rise",
+        "pub-dream-synchronisation.own-alternative-explanation",
         "kazpatent.hub-7-applications-6-families",
         "kazpatent.filed-by-individuals-no-assignment"
       ]
@@ -89,11 +93,11 @@
     "not-shown": {
       "en": [
         "What is not shown.",
-        "No effect of the \"hyperbolic field\" has been independently demonstrated. GFS (Global Forecasting System), ASRP's idea of forecasting from dream and biosensor data, is a concept and is not deployed. No patent grant is documented for any of the applications."
+        "In June 2026 the authors reported that the plasma experiment had yet to be independently reproduced across laboratories. GFS (Global Forecasting System), ASRP's idea of forecasting from dream and biosensor data, is a concept and is not deployed. No patent grant is documented for any of the applications."
       ],
       "ru": [
         "Чего нет.",
-        "Эффект «гиперболического поля» независимо не подтверждён. GFS (Global Forecasting System), идея ASRP прогнозировать по данным снов и биосенсоров, остаётся концепцией и не развёрнута. Ни по одной заявке выдача патента не задокументирована."
+        "В июне 2026 года авторы сообщили, что независимого воспроизведения опыта с плазмой в нескольких лабораториях пока нет. GFS (Global Forecasting System), идея ASRP прогнозировать по данным снов и биосенсоров, остаётся концепцией и не развёрнута. Ни по одной заявке выдача патента не задокументирована."
       ],
       "facts": [
         "hyperbolic-field-theory.definition",
@@ -131,14 +135,15 @@
     "press": {
       "en": [
         "Press so far.",
-        "A search on 21 November 2026 found no independent article about ASRP dated 2024 to 2026. Some outlets quote or mention ASRP, so write \"quoted by\" or \"mentioned in\", not \"covered by\"."
+        "A search on 21 November 2026 found no independent article about ASRP dated 2024 to 2026. The search was not complete: the press archive lists a June 2024 interview with the founder in AiF Samara. Some outlets quote or mention ASRP, so write \"quoted by\" or \"mentioned in\", not \"covered by\"."
       ],
       "ru": [
         "Что было в прессе.",
-        "Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP за 2024–2026 годы. Отдельные издания цитируют или упоминают ASRP, поэтому пишите «цитирует» или «упоминает», а не «о них писали»."
+        "Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP за 2024–2026 годы. Поиск был неполным: в архиве прессы есть интервью с основателем в «АиФ — Самара» за июнь 2024 года. Отдельные издания цитируют или упоминают ASRP, поэтому пишите «цитирует» или «упоминает», а не «о них писали»."
       ],
       "facts": [
-        "asrp-media.no-independent-coverage-2026-11-21"
+        "asrp-media.no-independent-coverage-2026-11-21",
+        "press-2024-06-10-economy-of-dreams.what"
       ]
     },
     "quote": {

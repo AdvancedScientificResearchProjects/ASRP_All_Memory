@@ -13,6 +13,7 @@ The first lecture defines an artifact as "a super-high-technology device made by
 
 - **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L15>
 - **Say (EN):** The first lecture (2020) defines an artifact as a made device that, the lecturer says, can have a registrable effect on a person.
 - **Говорить (RU):** В первой лекции (2020) артефакт определён как изготовленное устройство, способное, по словам лектора, оказывать регистрируемое влияние на человека.
 - **Replaces:** `artifacts.artifact-definition-2020@2020-09-30`
@@ -27,6 +28,7 @@ The market lecture says "the necessary condition for the development of wizards 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L1>
 - **Say (EN):** The 2020 lecture "Closed Market of Artifacts" says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.
 - **Говорить (RU):** В лекции 2020 года «Закрытый рынок артефактов» сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
 - **Replaces:** `artifacts.assembly-point-fixed-by-artifacts@2020-10-21`
@@ -54,6 +56,7 @@ The lecture describes the Tree of Sephiroth as the structure of the planet's con
 
 - **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L163
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L157> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L169> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L141>
 - **Say (EN):** The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels.
 - **Говорить (RU):** Школа сравнивала свои нумерованные каналы с линиями передачи данных и, в первом приближении, с радиоканалом. Дата-центр и резервный сервер в лекции — сравнения для сефир, а не для каналов.
 - **Replaces:** `artifacts.channels-as-data-lines@2020-09-30`
@@ -71,6 +74,7 @@ Not for outside use (status: stated): The lecture's example artifact is a funera
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L183
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L179> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L195>
 - **Say (EN):** Not for outside use (status: stated): The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пример артефакта в лекции - погребальная монета; утверждение о боли наружу не выносится.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -87,6 +91,7 @@ Not for outside use (status: stated): Material claims of the 2020 lecture (coppe
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L221
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L227> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L141> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L225>
 - **Say (EN):** Not for outside use (status: stated): Material claims of the 2020 lecture (copper, silver, ether) are school doctrine, not science.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения лекции 2020 года о материалах (медь, серебро, эфир) - доктрина школы, не наука.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -100,6 +105,7 @@ The basic course "Artifacts | Amulets" is described as four weeks of weekend gro
 
 - **Status:** documented · **source support:** supports · **as of** 2020-09-30 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L235
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L109>
 - **Say (EN):** The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition.
 - **Говорить (RU):** Курс «Артефакты» 2020 года - четырёхнедельный курс выходного дня в западной эзотерической традиции.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -113,6 +119,7 @@ The market lecture says the author bought crystals in a shop in Mount Shasta, Ca
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L75
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L141> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L143> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L145> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.ru.md#L77> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml#L8>
 - **Say (EN):** A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for creating and growing crystals in the "Magic Machine".
 - **Говорить (RU):** В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «легла в основу создания и роста» кристаллов в «магической машине».
 - **Replaces:** `artifacts.daat-ver-2-origin-story@2020-10-21`
@@ -127,6 +134,7 @@ Original claim refuted. Correction — The Gaia papers the lecture cites are rea
 
 - **Status:** refuted · **source support:** supports in part · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L91
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L71>
 - **Say (EN):** Original claim refuted. Correction — The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Работы о Гее, на которые ссылается лекция, реальны, но они о саморегуляции планеты, а не о разумной Земле.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -140,6 +148,18 @@ Original claim refuted. Correction — The Gaia papers the lecture cites are rea
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml#L13
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml#L8-L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml#L8-L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml#L8-L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L8-L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L229-L231>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/metadata.yaml#L8-L18>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/metadata.yaml#L8-L18>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md#L49>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L1>
+
+  </details>
+
 - **Say (EN):** As of 24 December 2026, six lessons on the school's public document hub carry the id of its Artifacts course; they are dated from 2020 to 2025.
 - **Говорить (RU):** На 24 декабря 2026 года в публичном хабе документов школы шесть уроков отмечены идентификатором курса «Артефакты»; их даты — с 2020 по 2025 год.
 - **Replaces:** `artifacts.hub-lessons@2025-09-29`
@@ -154,6 +174,7 @@ The lecture explains how a "subtle component" is tied to a physical object by an
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-09-30 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L213
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L195> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L203> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L3>
 - **Say (EN):** In the 2020 lecture "Artifacts | Amulets" the author compares the tying of a "subtle component" to a physical object with augmented reality laid over the physical world.
 - **Говорить (RU):** В лекции 2020 года «Артефакты | Амулеты» автор сравнивает привязывание «тонкой составляющей» к физическому предмету с дополненной реальностью поверх физического мира.
 - **Replaces:** `artifacts.link-object-to-person-ar-analogy@2020-09-30`
@@ -181,6 +202,19 @@ Not for outside use (status: documented): The 2020 market lecture is not quotabl
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L245
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L209> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L171> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L187> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L191> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L199>
+
+  <details>
+  <summary>Show 5 more / Ещё 5</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L195>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L179>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L151>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L159>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L265>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line; its health, invulnerability and organisation claims are the lecture's own statements.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT; её утверждения о здоровье, неуязвимости и организациях - собственные утверждения лекции.
 - **Replaces:** `artifacts.market-dangerous-claims@2020-10-21`
@@ -198,6 +232,15 @@ Not for outside use (status: stated): The 2020 lecture describes a three-level "
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L89
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L30> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L147> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L171>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L183>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): The 2020 lecture describes a three-level "market of magic" with price bands; these are the lecture's own statements, not records of sales, and the doctrine is not part of any campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция 2020 года описывает трёхуровневый «рынок магии» с ценовыми диапазонами; это собственные утверждения лекции, а не записи о продажах; в кампаниях это учение не используется.
 - **Replaces:** `artifacts.market-three-levels@2020-10-21`
@@ -212,6 +255,21 @@ ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices: Amulets, 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L7
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L38> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31>
+
+  <details>
+  <summary>Show 7 more / Ещё 7</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L168>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L4>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L24>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L9>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/artifacts.yaml#L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L77>
+
+  </details>
+
 - **Say (EN):** As of 21 Dec 2026 the course "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use" is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. ASRP's public course catalog describes it as practice, tradition and the school's author's approach, not a scientifically confirmed method.
 - **Говорить (RU):** На 21.12.2026 курс «Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Открытый каталог курсов ASRP описывает его как практику, традицию и авторский подход школы, а не научно подтверждённый метод.
 - **Replaces:** `artifacts.public-catalog-entry-2026-12-21@2026-12-21`
@@ -226,6 +284,7 @@ Both the market lecture and "The society of magi" end with the same list of seve
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L289
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L116> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml#L8>
 - **Say (EN):** Two lessons of the Arcanum12th school, one on the "Market of Magic" (dated 21 October 2020 in the school's public document hub) and "The Society of Magi" (dated 3 March 2024), give the same list of seven basic courses, among them the art of dreaming, tarot and artifacts.
 - **Говорить (RU):** В двух уроках школы Arcanum12th — о «Рынке Магии» (в открытом хабе документов школы датирован 21 октября 2020 года) и «Социум “Магов”» (3 марта 2024 года) — приведён один и тот же список из семи базовых курсов, среди них искусство сновидения, таро и артефакты.
 - **Replaces:** `artifacts.seven-base-courses@2020-10-21`
@@ -243,6 +302,7 @@ Not for outside use (status: stated): The society-of-magi fragment is internal d
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L15
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L59> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L106>
 - **Say (EN):** Not for outside use (status: stated): The society-of-magi fragment is internal doctrine; only its link between tarot arcana, channels and dreaming is useful as background.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Фрагмент о социуме магов - внутренняя доктрина; полезна только его связка арканов таро, каналов и сновидений как фон.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -256,6 +316,7 @@ Captions in the market lecture define tarot as "a system of cryptographic visual
 
 - **Status:** documented · **source support:** supports · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L219> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L225> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L243>
 - **Say (EN):** Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck.
 - **Говорить (RU):** Подписи в лекции о рынке 2020 года называют таро системой визуальных глифов для настройки сознания и мозга на «системные каналы» Гайи; показаны четыре карты (13, 15, 17 и 20), а не вся колода.
 - **Replaces:** `artifacts.tarot-as-tuning-glyphs@2026-11-21`

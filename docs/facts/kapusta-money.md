@@ -16,6 +16,7 @@ Kapusta.money is described on its site page as a means of settlement and a crypt
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L326
+- **Also / Также:** <https://asrp.tech/en/projects/kapusta.money> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L363>
 - **Say (EN):** The Kapusta.money site page describes a means of settlement and a cryptocurrency, and the ASRP ecosystem map also describes a rating system; according to that map, as read on 25 December 2026, no token is issued and no exchange is live. What internal ASRP materials record as existing is an internal activity counter.
 - **Говорить (RU):** Страница Kapusta.money на сайте описывает средство расчётов и криптовалюту, а карта экосистемы ASRP — ещё и систему рейтинга; по данным этой карты на 25 декабря 2026 года, токен не выпущен и биржа не запущена. Во внутренних материалах ASRP как существующий записан внутренний счётчик активности.
 - **Replaces:** `kapusta-money.current-status@2026-12-24`

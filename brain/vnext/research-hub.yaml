@@ -62,6 +62,9 @@ sources:
   s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf: sources/research-hub/metadata.yaml:96-191
   s-89e4e1ab6926752d2b25f28614b2696f744ca6d0ed9b619cf1f158a3e0326e0a: sources/research-hub/metadata.yaml:192
   s-93735623aceed0d4a11452fea78368853b7e04ca434a6cb8355d005532df5600: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
+  s-f445d00c9a3c084a85d043e11c27f760f0cd43d275fb30ef3e6ca80aadaea087: sources/research-hub/CHANGELOG.md:18-19
+  s-221cd1398c94bea87a3857599f5f255e2538ec1fc20947270afb9bffe38da4c1: sources/research-hub/CHANGELOG.md:9
+  s-1e25516d5806549e5eee47444cb262f6c29b6683d33c9072b5a663a8d017b9ea: sources/research-hub/knowledge/claims.yaml:37-79
 statements:
 - id: research-hub.registry-status-split-2026-12-19
   revision: 8e3853f06096a1a692e71d52878a164fa426faecc8ae651f79d91056f2ab6c26
@@ -1562,4 +1565,64 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The repository name and the date of the check (2026-12-24, as in as_of) are now in the
       text, so the line can be quoted without the card.'
-checksum: b590cc079ac61745e3ba66325620613d0ee5c224d32c11b36bb5f20d902fb2cc
+- id: research-hub.review-of-blinded-image-comparisons
+  revision: 5275d934da4b3e1834f7d1c3e32c02f075559baa34992c6dd9767c49e7dc6d5b
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'The ASRP Research Hub’s Unreleased changelog reports four corrected relationships and two removed links in knowledge/claims.yaml.
+      The hub now describes the near-chance result as supported in its own assessment of the listed blinded comparisons of
+      treated and control images. The claim record qualifies the radish result of 10 out of 10: the runs used one frame.'
+    status: proven
+    external: caveat
+    say_en: 'The ASRP Research Hub’s Unreleased changelog reports four corrected relationships and two removed links in knowledge/claims.yaml.
+      The hub now describes the near-chance result as supported in its own assessment of the listed blinded comparisons of
+      treated and control images. The claim record qualifies the radish result of 10 out of 10: the runs used one frame.'
+    say_ru: В разделе Unreleased журнала изменений ASRP Research Hub указано, что в knowledge/claims.yaml исправили четыре
+      отношения и удалили две связи. По внутренней оценке хаба, перечисленные слепые сравнения изображений обработанных и
+      контрольных образцов поддерживают вывод о результате на уровне случайного выбора или близко к нему. Для результата 10
+      из 10 по редису в записи отдельно сказано, что прогоны использовали один кадр.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f445d00c9a3c084a85d043e11c27f760f0cd43d275fb30ef3e6ca80aadaea087
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-221cd1398c94bea87a3857599f5f255e2538ec1fc20947270afb9bffe38da4c1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1e25516d5806549e5eee47444cb262f6c29b6683d33c9072b5a663a8d017b9ea
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 26bab2a7fecdddcfc1a7b6aa4d83d80100886eb6807ee30598ac4bcd25ba73dd

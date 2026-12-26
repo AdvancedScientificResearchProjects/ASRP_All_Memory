@@ -13,6 +13,7 @@ Not for outside use (status: documented): The article separates documented mater
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
 - **Say (EN):** Not for outside use (status: documented): The article separates documented material from speculation and says which claims have no academic support.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья отделяет задокументированное от спекулятивного и указывает, какие утверждения не имеют академической поддержки.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
@@ -26,6 +27,7 @@ The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dr
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/STUDIES.md#L18-L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
 - **Say (EN):** The 2026 theory article builds on ASRP's three earlier dream papers.
 - **Говорить (RU):** Теоретическая статья 2026 года опирается на три более ранние статьи ASRP о сновидениях.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
@@ -42,6 +44,7 @@ The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dr
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L600>
 - **Say (EN):** Theoretical article, self-published by ASRP (DOI 10.66082/asrp-2026-002).
 - **Говорить (RU):** Теоретическая статья, опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-002).
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20
@@ -55,6 +58,7 @@ Not for outside use (status: documented): The article proposes experiments that 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/EVIDENCE.md#L48>
 - **Say (EN):** Not for outside use (status: documented): The article proposes experiments that could test parts of its argument; it reports none as carried out, and the public journal repository shows none.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает эксперименты, которые могли бы проверить части её доводов; о проведении какого-либо из них в ней не сообщается, и в публичном репозитории журнала таких экспериментов нет.
 - **Replaces:** `pub-reincarnation.predictions-p1-p4@2026-11-20`
@@ -72,6 +76,7 @@ The theoretical article 'Reincarnation as an Object of Interdisciplinary Researc
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/metadata.yaml#L3-L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
 - **Say (EN):** A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published; the journal's public record, checked on 25 December 2026, documents no peer review).
 - **Говорить (RU):** Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание; в открытой записи журнала на 25 декабря 2026 г. рецензирование не задокументировано).
 - **Replaces:** `pub-reincarnation.published-2026-05-17@2026-05-17`
@@ -86,6 +91,7 @@ Aspect five opens with a disclaimer set as an indented italic block: the model '
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
 - **Say (EN):** The article marks its metaphysical model as speculative and says it has no direct experimental verification.
 - **Говорить (RU):** Статья помечает свою метафизическую модель как спекулятивную и не имеющую прямой экспериментальной проверки.
 - **Replaces:** `pub-reincarnation.speculative-disclaimer@2026-11-20`
@@ -100,6 +106,15 @@ The full text exists only as a 34-page Russian PDF (about 200,000 characters, re
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/content.en.md#L7-L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
+
+  </details>
+
 - **Say (EN):** A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it presents no new experiment.
 - **Говорить (RU):** Теоретический обзор на русском языке, 34 страницы, о том, как разные дисциплины обсуждают реинкарнацию; новых экспериментов в нём нет.
 - **Replaces:** `pub-reincarnation.structure-five-aspects@2026-11-20`
@@ -114,6 +129,7 @@ Section 7.5 'Tarot as a cryptographic system' (speculative) says the Arcana may 
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf>
 - **Say (EN):** In a section marked speculative, ASRP's 2026 theory article says the Tarot Arcana may be read as archetypal operators, as schemes of predictive information processing 'in a conditional functional sense', as models for retrospective analysis of event structures, and as tools for the nonlocal correlational interpretation of processes; it states that it makes no claim about the predictive power or empirical verifiability of such a reading.
 - **Говорить (RU):** В разделе с пометкой «спекулятивный» теоретическая статья ASRP 2026 года пишет, что Арканы Таро можно рассматривать как архетипические операторы, как схемы предиктивной обработки информации «в условном функциональном смысле», как модели ретроспективного анализа событийных структур и как инструменты нелокальной корреляционной интерпретации процессов; о предсказательной силе или эмпирической верифицируемости такой трактовки статья, по её собственным словам, ничего не утверждает.
 - **Replaces:** `pub-reincarnation.tarot-section-no-predictive-claim@2026-11-20`

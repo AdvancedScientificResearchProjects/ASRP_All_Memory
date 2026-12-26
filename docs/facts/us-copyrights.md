@@ -16,6 +16,7 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 - **Publisher:** publicrecords.copyright.gov
 - **Archive:** unknown
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30414706
+- **Also / Также:** <https://publicrecords.copyright.gov/detailed-record/30445851> · <https://publicrecords.copyright.gov/detailed-record/30533452> · <https://publicrecords.copyright.gov/detailed-record/VAu001586295>
 - **Say (EN):** Four ASRP-related works have US copyright registrations; they are copyrights, not patents.
 - **Говорить (RU):** Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

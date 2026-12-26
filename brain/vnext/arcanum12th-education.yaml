@@ -83,6 +83,11 @@ sources:
   s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868: ext/ASRP_Courses_Catalog/metadata.yaml:26
   s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6: ext/ASRP_Courses_Catalog/metadata.yaml:27
   s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482: https://arcanum12th.education/en/courses
+  s-2c90f57de0119e0a44156edbe2f7dad429651ed6b31cffb0b8f25f5bb5d1c406: ext/ASRP_Courses_Catalog/README.md:94-102
+  s-4de6c2cb80c882351860cda198a58dd9e63b3a91b1868dfd4465731a628c37cc: ext/ASRP_Courses_Catalog/docs/courses/robotics.md:40-61
+  s-70fd8d6bb5c799ef71626de4c2d4adb9c8c16eeaa07a8ead506ae12d04d32b80: ext/ASRP_Courses_Catalog/CHANGELOG.md:21-24
+  s-666c39ef61923bdfec912a2c9b73381341134deb425096bbc5d2c20639ab8e2e: ext/ASRP_Courses_Catalog/CHANGELOG.md:31-34
+  s-a608fe5cb26e5e73f53649adf058a8ce6605b981719c8b19ff805b58284e4581: ext/ASRP_Courses_Catalog/docs/courses/breathing-practices.md:11-12
 statements:
 - id: arcanum12th-education.cto-says-llm-agents-in-platform
   revision: 0a423cfc4958b7f7c7c66d7c12f7aae6a3bc7e4c7d92a42b0bc04efe899e71de
@@ -1368,4 +1373,163 @@ statements:
       author: unknown
       publisher: arcanum12th.education
       archive: unknown
-checksum: 5668c38a5d5d4e91c2cb00011d7296280283c3d8e80408f0c10dd078e7d527f6
+- id: arcanum12th-education.catalogue-technical-course-details
+  revision: 50d950273a5f08afe23efd9edd3370c39a54fb805e1b4d9b75601f2c10b2f61a
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded
+      Systems and 26 for AI Agents. The Robotics page''s lesson counter showed zero, while its published syllabus named four
+      modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue
+      did not list individual lessons for Robotics.'
+    status: proven
+    external: caveat
+    say_en: 'In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded
+      Systems and 26 for AI Agents. The Robotics page''s lesson counter showed zero, while its published syllabus named four
+      modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue
+      did not list individual lessons for Robotics.'
+    say_ru: 'При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем»
+      и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа
+      называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком.
+      Отдельные уроки по робототехнике в каталоге не перечислены.'
+  qualifiers:
+    as_of: '2026-12-21'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-2c90f57de0119e0a44156edbe2f7dad429651ed6b31cffb0b8f25f5bb5d1c406
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4de6c2cb80c882351860cda198a58dd9e63b3a91b1868dfd4465731a628c37cc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: arcanum12th-education.catalogue-programme-revisions
+  revision: 545e6dda1c2a90f7a7f53d3fba870e03e0419deb0304e1dd7b6ca50284ac239d
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing
+      Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes
+      as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published
+      module lists for seven courses.
+    status: proven
+    external: caveat
+    say_en: Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing
+      Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes
+      as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published
+      module lists for seven courses.
+    say_ru: В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными
+      школой списками. В опубликованной программе каждой карточки указан один вводный модуль. Обе карточки помечены «в разработке».
+      В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей.
+  qualifiers:
+    as_of: '2026-12-21'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-70fd8d6bb5c799ef71626de4c2d4adb9c8c16eeaa07a8ead506ae12d04d32b80
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-666c39ef61923bdfec912a2c9b73381341134deb425096bbc5d2c20639ab8e2e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: arcanum12th-education.breathing-catalogue-safety
+  revision: 9a266c80e97f1fb9f68c29606482929fde762c22ff1b7b453695f799ae514d43
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation
+      and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s
+      approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical
+      care and advises checking contraindications with a qualified professional before starting.
+    status: proven
+    external: caveat
+    say_en: According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation
+      and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s
+      approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical
+      care and advises checking contraindications with a qualified professional before starting.
+    say_ru: По данным каталога, у курса дыхательных практик есть собственная памятка. Она предостерегает от задержек дыхания,
+      гипервентиляции и интенсивных практик при беременности, сердечно-сосудистых или неврологических рисках, панических состояниях
+      либо без разрешения врача. Каталог не приводит клинической оценки рисков. В нём сказано, что учебный материал не заменяет
+      врача и перед началом занятий следует обсудить противопоказания с квалифицированным специалистом.
+  qualifiers:
+    as_of: '2026-12-21'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-a608fe5cb26e5e73f53649adf058a8ce6605b981719c8b19ff805b58284e4581
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 28ce603cdc5621eb3606efa2b48abba15b564018dd6740c69c82a8864b59839d

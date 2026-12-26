@@ -13,6 +13,7 @@ RePEc lists the OSF preprint 'The "Banchenko Business Model"' (RePEc:osf:osfxxx:
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-07-29 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
+- **Also / Также:** <https://ideas.repec.org/p/osf/osfxxx/3k7tn.html> · <https://nep.repec.org/nep-mac/2024-07-29> · <https://nep.repec.org/nep-pay/2024-07-29>
 - **Say (EN):** The editors of two NEP subject reports on new working papers (NEP-MAC and NEP-PAY, issues of 29 July 2024, with 20 and 29 papers) included the "Banchenko Business Model" preprint. This is a selection by subject for an announcement list, not peer review, and the text remains a preprint.
 - **Говорить (RU):** Редакторы двух тематических рассылок NEP о новых работах (NEP-MAC и NEP-PAY, выпуски от 29 июля 2024 года, 20 и 29 работ) включили в них препринт «The Banchenko Business Model». Это отбор по теме для рассылки, а не рецензирование, и текст остаётся препринтом.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-26
@@ -29,6 +30,7 @@ Banchenko Business Model, OSF 3k7tn, is a preprint record (Crossref type posted-
 - **Publisher:** osf.io
 - **Archive:** unknown
 - **Source:** https://osf.io/3k7tn
+- **Also / Также:** <https://api.crossref.org/works/10.31219/osf.io/3k7tn>
 - **Say (EN):** The Banchenko Business Model text is an OSF preprint, not a journal article.
 - **Говорить (RU):** Banchenko Business Model — препринт на OSF, не журнальная статья.
 - **Replaces:** `pub-banchenko-business-model.osf-2024@2024`
@@ -46,6 +48,7 @@ Banchenko Business Model (NFT-funding variant) has the OSF preprint DOI 10.31219
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
+- **Also / Также:** <https://doi.org/10.17605/OSF.IO/ZC23W> · <https://doi.org/10.17605/OSF.IO/A26JP>
 - **Say (EN):** The "Banchenko Business Model" is an OSF preprint posted on 27 June 2024 (DOI 10.31219/osf.io/3k7tn); a related OSF registration and an OSF project with the same title, both from May 2023, have their own DOIs.
 - **Говорить (RU):** «Бизнес-модель Банченко» — препринт на OSF от 27 июня 2024 года (DOI 10.31219/osf.io/3k7tn); у связанных с ним регистрации и проекта на OSF с тем же названием, оба от мая 2023 года, есть свои DOI.
 - **Replaces:** `pub-banchenko-business-model.osf-doi@2026-11-19`
@@ -60,6 +63,7 @@ Web check 2026-11-20: DOI 10.31219/osf.io/3k7tn is registered in Crossref by the
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
+- **Also / Также:** <https://api.crossref.org/works/10.31219/osf.io/3k7tn>
 - **Say (EN):** Crossref lists "The Banchenko Business Model" as an OSF preprint dated 27 June 2024. The server itself does not conduct peer review.
 - **Говорить (RU):** В Crossref работа «The Banchenko Business Model» зарегистрирована как препринт OSF от 27.06.2024. Сам сервер рецензирования не проводит.
 - **Replaces:** `pub-banchenko-business-model.osf-preprint-registered-2024-06-27@2026-11-20`

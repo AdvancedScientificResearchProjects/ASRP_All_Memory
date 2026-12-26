@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Пересчёт без сети, Git и сторонних библиотек. Python 3.10+."""
 import argparse
 import csv

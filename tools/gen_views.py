@@ -25,11 +25,12 @@ from pathlib import Path
 import yaml
 
 if __package__:
-    from . import check_quotations as quotations, evidence_map, fact_support
+    from . import check_quotations as quotations, evidence_map, fact_support, source_links
 else:
     import check_quotations as quotations
     import evidence_map
     import fact_support
+    import source_links
 
 ROOT = Path(__file__).resolve().parent.parent
 V = ROOT / "views"
@@ -109,7 +110,17 @@ def nm(e, ru=False):
 
 def link(e, ru=False):
     base = "../../" if ru else "../"
-    return f"[{nm(e, ru)}]({base}{e['home']})" if e.get("home") else nm(e, ru)
+    title = nm(e, ru)
+    home = e.get("home")
+    if not home:
+        return title
+    if ru and home.endswith(".md") and not home.endswith(".ru.md"):
+        translated = home.removesuffix(".md") + ".ru.md"
+        if (ROOT / translated).is_file():
+            home = translated
+        else:
+            title += " (EN)"
+    return f"[{title}]({base}{home})"
 
 
 def card(x, out, text=None):
@@ -233,11 +244,11 @@ def write(path, text):
     up = "../" * (len(rel.parts) - 1)
     ru = rel.parts[:2] == ("views", "ru")
     cat = f"{up}views/ru/catalog.md" if ru else f"{up}views/catalog.md"
-    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › [Представления]({cat})" if ru else
-             f"[ASRP memory map]({up}README.md) › [Views]({cat})")
+    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › [Справки и списки]({cat})" if ru else
+             f"[ASRP memory map]({up}README.md) › [Briefs and lists]({cat})")
     h1 = next((ln[2:].strip() for ln in text.splitlines() if ln.startswith("# ")), "")
     if rel.name == "catalog.md" or not h1:  # the section index stops at the section
-        crumb = crumb.rsplit(" › ", 1)[0] + (" › **Представления**" if ru else " › **Views**")
+        crumb = crumb.rsplit(" › ", 1)[0] + (" › **Справки и списки**" if ru else " › **Briefs and lists**")
     else:
         crumb += f" › **{h1}**"
     head = HEADER(str(rel), ru) + "\n\n" if HEADER else ""
@@ -436,7 +447,12 @@ def render(*, check_export=False):
                 if not say:
                     continue
                 groups[e.get("direction") or ("literature" if _outside(e, x) else "company")].append((e, x, say))
-            lines = [f"# {T(en, r)}\n", *in_short(role, facts, ru, out / "briefs"), _intro(T)]
+            lines = [f"# {T(en, r)}\n"]
+            if role == "partner":
+                lines.append(T("**Products and services:** which are active, planned or dormant, with dates: [Current state](../current-state.md).",
+                               "**Продукты и сервисы:** что действует, запланировано или затихло, с датами: [Текущее состояние](../current-state.md).") + "\n")
+            lines.extend(in_short(role, facts, ru, out / "briefs"))
+            lines.append(_intro(T))
             if role == "investor":
                 lines.append("\n" + T("**Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.",
                                      "**Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов."))
@@ -598,14 +614,78 @@ def in_short(role, facts, ru, out):
 
 
 def _intro(T):
-    return T("These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. "
-             "Keep the caveats when quoting them.",
-             "Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). "
-             "При цитировании сохраняйте оговорки.")
+    return T("Every line links to its fact card: source, date and status. A line marked (caveat) may be quoted only together with its caveat; "
+             "the others may be quoted as written.",
+             "Каждая строка ведёт на карточку факта: источник, дата, статус. Строку с пометкой «с оговоркой» цитируйте только вместе с оговоркой; "
+             "остальные можно цитировать как есть.")
 
 
 # facts that together say "raw files lie in a public repository": (what is in the repository, the repository is public)
 RAW_IN_REPO = (("hyperbolic-saccharomyces.asset-inventory-2026-11-20", "hyperbolic-saccharomyces.live-repo-2026-11-20"),)
+
+
+# Facts that report a null, negative or contrary result of an ASRP study.
+NULL_RESULTS = ("pub-dream-synchronisation.lucid-dreams-did-not-rise",
+                "hyperbolic-saccharomyces.s-sac-2", "hyperbolic-saccharomyces.morphometry-area", "pub-chrono-regulatory.yeast-numbers-and-negative",
+                "hyperbolic-saccharomyces.s-sac-4", "hyperbolic-blood-plasma.s-blp-3",
+                "pub-chrono-regulatory.caveat-p-0.027-multiplicity", "hyperbolic-agricultural.s-agr-3",
+                "hyperbolic-agricultural.s-agr-2", "hyperbolic-agricultural.microscopy-07-02-limits",
+                "uap-reverse-engineering.ai-control-2026-04-09")
+
+NULL_REPORT_TEXT = {
+    "hyperbolic-saccharomyces.s-sac-4": (
+        "The yeast report found no support for faster division under CH19 in the analysed image batch. "
+        "Static images could not measure the division rate.",
+        "В отчёте о дрожжах предсказанное ускорение деления при CH19 на изученном наборе снимков не подтвердилось. "
+        "Скорость деления по статическим снимкам измерить было нельзя.",
+    ),
+    "hyperbolic-agricultural.microscopy-07-02-limits": (
+        "The plant microscopy pilot found no difference in cell circularity between treated and control samples. "
+        "The frames lacked scale calibration and reliable segmentation, so cell size could not be measured.",
+        "В пилоте по микросъёмке растений различий в округлости клеток между опытными и контрольными образцами не обнаружили. "
+        "Без калибровки масштаба и надёжной сегментации размер клеток по этим кадрам измерить было нельзя.",
+    ),
+    "uap-reverse-engineering.ai-control-2026-04-09": (
+        "In the UAP control test, the image classifier could not statistically distinguish the fragment from sea-urchin fossils "
+        "by visual classification of photographs alone.",
+        "В контрольном тесте UAP классификатор не смог статистически отличить фрагмент от окаменелостей морских ежей "
+        "по одним только фотографиям.",
+    ),
+}
+
+
+NULL_REPORT_SOURCES = {
+    "hyperbolic-saccharomyces.s-sac-4": (
+        "sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201"
+    ),
+}
+
+
+def null_results(facts, ents, ru, out):
+    """The short list of null results in the evidence brief; a fact that is no longer cleared drops out."""
+    by_id = {x["id"]: x for _, x in _cleared(facts, ents, ("proven", "stated"))}
+    rows = [by_id[i] for i in NULL_RESULTS if i in by_id]
+    IDS["evidence"][ru].update(x["id"] for x in rows)
+    cav = " (с оговоркой)" if ru else " (caveat)"
+    links = source_links.Links(ROOT)
+    lines = []
+    for fact in rows:
+        fid = fact["id"]
+        if fid in NULL_REPORT_TEXT:
+            say = NULL_REPORT_TEXT[fid][ru]
+            source = NULL_REPORT_SOURCES.get(fid, fact["source"])
+            if source != fact["source"] and source not in fact.get("also", ()):
+                raise ValueError(f"{fid}: the evidence brief report must be cited by the fact")
+            url = links.url(source)
+            if not url:
+                raise ValueError(f"{fid}: the evidence brief requires a verified public report link")
+            reference = f"[{'Отчёт' if ru else 'Report'}]({url})"
+        else:
+            say = _say(fact, ru)
+            reference = card(fact, out / "briefs", fid)
+        caveat = cav if fact["external"] == "caveat" else ""
+        lines.append(f"- {esc(say)}{caveat} <sub>{reference}</sub>")
+    return lines
 
 
 def extra_views(ents, facts):
@@ -643,10 +723,16 @@ def extra_views(ents, facts):
                 nodir += 1  # no direction: not rated here, no "company" bucket
             else:
                 groups[e["direction"]][_rung(x, replicated)].append((e, x, say))
-        lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n", _intro(T),
+        lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n",
+                 T("Entries link to their fact card or report. A line marked (caveat) may be quoted only together with its caveat.",
+                   "Записи ведут на карточку факта или отчёт. Строку с пометкой «с оговоркой» цитируйте только вместе с оговоркой."),
                  "\n" + T("Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).",
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
                  f"\n## [{title}](../evidence-map.md)\n", T(f"Counts as of {_as_of(facts)}.", f"Числа на {_as_of(facts)}."), "", *summary,
+                 f"\n<a id=\"null-results\"></a>\n\n## {T('Null and negative results', 'Нулевые и отрицательные результаты')}\n",
+                 T("Chosen by hand, not a full list. Every study with its limits: [Research agenda](../../pages/research-agenda.md); refuted statements: [Fact-checker brief](factcheck.md).",
+                   "Отобраны вручную, список неполный. Все исследования с ограничениями: [Исследовательская повестка](../../../pages/research-agenda.ru.md); опровергнутые утверждения: [Справка для фактчекера](factcheck.md).") + "\n",
+                 *null_results(facts, ents, ru, out),
                  "\n## " + T("All directions", "Все направления"),
                  "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> replicated (an independent study repeated it and is recorded as its repeat in the evidence map). A rung is never derived from the wording of a fact. What was measured, and in how many units, is on the study cards: [Projects and studies](../../pages/projects/README.md). Refuted and open claims are listed apart. Outside literature (not ASRP work) and neurons without a direction are not rated.",
                            "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> повторено (независимое исследование повторило результат и записано как его повтор в карте доказательств). Ступень не выводится из формулировки факта. Что измеряли и на скольких единицах, сказано в карточках исследований: [Проекты и исследования](../../../pages/projects/README.ru.md). Опровергнутое и открытое вынесены отдельно. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
@@ -659,7 +745,8 @@ def extra_views(ents, facts):
                 items = groups[g].get(k, [])
                 lines.append(f"\n### {T(*SEC_LAB[k])} ({len(items)})\n")
                 if k in ("documented", "claimed") and items:
-                    lines.append(T(f"{len(items)} fact{'' if len(items) == 1 else 's'}; the text of each is in the [newcomer brief](newcomer.md), under the same heading.", f"Фактов: {len(items)}; тексты — в [справке для новичка](newcomer.md), под тем же заголовком.") + "\n")
+                    at = "newcomer.md#" + re.sub(r"[^\w\- ]", "", group_name(g, ru).lower()).replace(" ", "-")  # GitHub's anchor of the same heading
+                    lines.append(T(f"{len(items)} fact{'' if len(items) == 1 else 's'}; the text of each is in the [newcomer brief]({at}), under the same heading.", f"Фактов: {len(items)}; тексты — в [справке для новичка]({at}), под тем же заголовком.") + "\n")
                 elif items:
                     _fact_block(lines, items, ru, T, out)
                 elif k == "replicated":
@@ -696,8 +783,9 @@ def extra_views(ents, facts):
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
                   if _say(x, ru) and CONTRA.search(f"{x.get('claim', '')} {x.get('say_en', '')}")]
         lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n",
-                 T("These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep corrections, open questions and caveats together. Lines starting with \"Claim:\" quote the record's claim field: do not reuse those lines in isolation.",
-                   "Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.")]
+                 T("**Found an error?** [How to report it](#how-to-report-an-error).", "**Нашли ошибку?** [Как сообщить](#как-сообщить-об-ошибке).") + "\n",
+                 T("Every line links to its fact card. A line marked (caveat) may be quoted only together with its caveat. Keep corrections, open questions and caveats together. Lines starting with \"Claim:\" show the statement being checked: do not quote them on their own.",
+                   "Каждая строка ведёт на карточку факта. Строку с пометкой «с оговоркой» цитируйте только вместе с оговоркой. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» показывают проверяемое утверждение: не приводите их отдельно.")]
         for k in ("refuted", "open"):
             lines.append(f"\n## {T(*SEC_LAB[k])} ({len(items[k])})\n")
             _fact_block(lines, items[k], ru, T, out, FMT.get(k))
@@ -744,12 +832,17 @@ def extra_views(ents, facts):
         # ---- patents: only facts sourced to the Patents Hub
         its = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents) if str(x.get("source", "")).startswith("sources/legal/patents-hub") and _say(x, ru)]
         fixed = {x["id"]: x for _, x, _ in its}
-        lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n", _intro(T),
+        lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n",
+                 T("Every line links to its fact card: source, date and status. Quote lines marked (caveat) only with the source date "
+                   "and the stated limitations. Other lines may be quoted as written.",
+                   "Каждая строка ведёт на карточку факта: источник, дата, статус. Строки с пометкой «с оговоркой» цитируйте "
+                   "только с датой источника и указанными ограничениями. Остальные можно цитировать как есть."),
                  "\n" + T("Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`). Not every application has its own line here; the full list, with a card for each application, is in the [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
                            "Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`). Не у каждой заявки здесь есть своя строка; полный список с карточкой каждой заявки — в [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).") + "\n"]
         def pfmt(e, x, say):
             st = "" if x.get("status") == "proven" else T("; stated", "; заявлено")
-            return f"{esc(say)} ({T('as of', 'на')} {x.get('as_of')}, Patents Hub{st})"
+            caveat = T(" (caveat)", " (с оговоркой)") if x.get("external") == "caveat" else ""
+            return f"{esc(say)} ({T('as of', 'на')} {x.get('as_of')}, Patents Hub{st}){caveat}"
         lines.append(f"## {T('Headlines (from the backing facts, with date and status)', 'Главное (из фактов, с датой и статусом)')}\n")
         for fid in ("kazpatent.filed-by-individuals-no-assignment", "kazpatent.no-grant-documented"):
             if fid in fixed:

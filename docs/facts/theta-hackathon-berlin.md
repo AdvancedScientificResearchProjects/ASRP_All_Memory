@@ -13,6 +13,7 @@ Not for outside use (status: open): It is not confirmed that the forecasting sys
 
 - **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-08-11 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://theta-euro.com/block-jam/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/README.md#L12>
 - **Say (EN):** Not for outside use (status: open): It is not confirmed that the forecasting system GFS won the Theta EuroCon 2025 hackathon: the organiser's page, read on 25 December 2026, names seven placed projects (first to fourth place), and GFS is not among them. Do not state a win.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Победа системы прогнозирования GFS на хакатоне Theta EuroCon 2025 не подтверждена: на странице организатора, прочитанной 25 декабря 2026 года, названы семь проектов, занявших места с первого по четвёртое, и GFS среди них нет. Не утверждать победу.
 - **Replaces:** `theta-hackathon-berlin.c12-win@2026-08-11`
@@ -30,6 +31,7 @@ ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin o
 - **Publisher:** habr.com
 - **Archive:** unknown
 - **Source:** https://habr.com/ru/articles/947040/
+- **Also / Также:** <https://asrp.tech/en/chronology>
 - **Say (EN):** ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
 - **Говорить (RU):** По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
 - **Replaces:** `theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11`
@@ -47,6 +49,7 @@ ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS
 - **Publisher:** linkedin.com
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L18
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L16> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml#L14>
 - **Say (EN):** ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place for GFS.
 - **Говорить (RU):** Пост ASRP в LinkedIn (около 14 сентября 2025) сообщает, что команда представила GFS в Берлине и что 12 сентября объявили обладателя третьего места. В сохранённых цитатах не сказано, кто его занял; независимых подтверждений места для GFS нет.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

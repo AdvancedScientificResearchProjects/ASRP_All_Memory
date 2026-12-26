@@ -16,6 +16,7 @@ The review reports that placebo effects, which are mediated by learning, expecta
 - **Publisher:** Springer Science and Business Media LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1038/nrn3976
+- **Also / Также:** <https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/>
 - **Say (EN):** Placebo effects, in which expectation is one of several processes, are associated with changes in autonomic and brain measures (Wager and Atlas, 2015). Our own reading is that studies using such measures should control for expectation.
 - **Говорить (RU):** Эффекты плацебо, в которых ожидания — один из нескольких механизмов, связаны с изменениями вегетативных и мозговых показателей (Wager, Atlas, 2015). Наш собственный вывод: исследования с такими показателями должны контролировать ожидания.
 - **Replaces:** `ref-wager-atlas-2015-placebo.reading@2026-12-20`

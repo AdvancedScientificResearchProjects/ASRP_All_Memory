@@ -11,6 +11,8 @@ sources:
   s-61cf782f773f9b5e208d68a1e8cf7238b14946a8e4bfedc60055ad76bdd9b1f6: sources/research-hub/docs/studies/asrp-drift.md:34
   s-f5b510c89c19b69105d2752e07ac7bcb23d85113857bd189cc8e8d5b64726a85: sources/research-hub/docs/studies/asrp-drift.md:26
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
+  s-d377bc902a8feccdb7450731638636301ef6a5d88fb89fc5ce650c39d103f2e2: sources/ecosystem-map/README.md:300
+  s-3698c677363a29e13ce2d3d8db75b6d068c4ad6b7490e5c05a99f7ad2e5b61f5: sources/ecosystem-map/README.md:278-281
 statements:
 - id: asrp-drift.current-status
   revision: ac8c6de7cf55de74f087c2857431fdb5e4f9b824878bcba2c2c8b11fa1d03c80
@@ -65,4 +67,51 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 7d78dfe820dbffacabed861ab60ff81a314074ff38e3fe89072071e0f05d9925
+- id: asrp-drift.ecosystem-map-intended-use
+  revision: 0a383f0bf0783d763c1fa0a7f3e0980e422d9c5aad263b7e1e20cb58ca887def
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.
+    status: proven
+    external: caveat
+    say_en: ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.
+    say_ru: В карте экосистемы за II квартал 2026 года ASRP называет целью PlayOne синхронизацию команды с помощью нейроинтеграции.
+  qualifiers:
+    as_of: '2026-06-30'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-d377bc902a8feccdb7450731638636301ef6a5d88fb89fc5ce650c39d103f2e2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-3698c677363a29e13ce2d3d8db75b6d068c4ad6b7490e5c05a99f7ad2e5b61f5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: a964ad948aaf08a8820cbcf1ea7000a516eb7b9655ee102890750f1f66b9a666

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Replay dated evidence events. Inputs are observations, never a stored rank."""
 from datetime import date
 import json

@@ -33,6 +33,7 @@ The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does no
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L63
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L62>
 - **Say (EN):** The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404 on 17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.
 - **Говорить (RU):** Адрес для связи asrp.tech/contacts из карты экосистемы ASRP не открывается: 17 ноября 2026 года он вернул ошибку 404, а по состоянию на 24 декабря 2026 года карта помечает ссылку как недоступную. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.
 - **Replaces:** `asrp-tech.contacts-address-404-2026-12-24@2026-12-24`
@@ -63,6 +64,7 @@ The asrp.tech events page lists 'Showcasing GFS at the Hackathon', Berlin, 11 Se
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://web.archive.org/web/20260712081219/https://asrp.tech/en/events> · <https://asrp.tech/en/events> · <https://www.youtube.com/watch?v=8ubUtSxpi-g>
 - **Say (EN):** The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025. As of 25 December 2026 the page mentions no award for it.
 - **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года. На 25 декабря 2026 года о награде за него на странице не сообщается.
 - **Replaces:** `asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09`
@@ -77,6 +79,7 @@ The asrp.tech collaborations page has nine entries (read 2026-12-25; the same ni
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://asrp.tech/en/collaborations> · <https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations>
 - **Say (EN):** The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
 - **Говорить (RU):** На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров. Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.
 - **Replaces:** `asrp-tech.public-partner-count@2026-07-14`
@@ -91,6 +94,7 @@ The asrp.tech about page says "We unite alternative media, research institutes a
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://web.archive.org/web/20260712081857/https://asrp.tech/en/about> · <https://asrp.tech/en/about>
 - **Say (EN):** On its about page (read on 25 December 2026) ASRP calls itself an international research group working at the intersection of disciplines, and says it also turns to esoteric and occult knowledge, "considering them through the prism of modern academic views".
 - **Говорить (RU):** На странице «О нас» сайта asrp.tech (прочитана 25 декабря 2026 года) ASRP называет себя международной исследовательской группой на стыке дисциплин и пишет, что обращается также к эзотерическому и оккультному знанию, рассматривая его через призму современных академических взглядов.
 - **Replaces:** `asrp-tech.site-about-scope@2026-07-09`
@@ -108,6 +112,15 @@ Not for outside use (status: stated): Partner list on asrp.tech is the site's ow
 - **Publisher:** asrp.tech
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L47> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии документа или его согласия.
 - **Replaces:** `asrp-tech.site-collaborations-listed@2026-07-09`
@@ -122,6 +135,7 @@ Events page (crawl 2026-07-09): GFS shown at a hackathon in Berlin, 2025-09-11 (
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://asrp.tech/en/events> · <https://web.archive.org/web/20260712081219/https://asrp.tech/en/events> · <https://www.youtube.com/watch?v=8ubUtSxpi-g> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md#L3>
 - **Say (EN):** The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025; the title of the recording it links to names Theta Network.
 - **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года; Theta Network названа в заголовке видеозаписи, на которую ведёт страница.
 - **Replaces:** `asrp-tech.site-events-2025-2026@2026-07-09`
@@ -136,6 +150,7 @@ Not for outside use (status: documented): Page correction: the site gives two un
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://asrp.tech/en/projects> · <https://asrp.tech/en/patents>
 - **Say (EN):** Not for outside use (status: documented): Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам).
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -149,6 +164,7 @@ Not for outside use (status: documented): Page correction: asrp.tech calls ASRP.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://asrp.tech/en/projects>
 - **Say (EN):** Not for outside use (status: documented): Page correction: asrp.tech calls ASRP.science "peer-reviewed"; say "self-published journal".
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: asrp.tech называет ASRP.science «рецензируемым»; говорить «самоиздаваемый журнал».
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

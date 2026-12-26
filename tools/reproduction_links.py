@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Validate links to public numeric checks when generating cards and briefs."""
 from pathlib import Path
 import re

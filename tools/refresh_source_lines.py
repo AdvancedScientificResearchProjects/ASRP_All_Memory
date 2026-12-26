@@ -21,12 +21,13 @@ import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import quote
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import source_links as SL  # noqa: E402
-from closed_sources import ORG  # noqa: E402
+from closed_sources import Closed, ORG  # noqa: E402
 
 ROOT = SL.ROOT
 
@@ -62,7 +63,14 @@ def count_lines(b: bytes):
 
 def sources(root):
     d = json.loads((root / "docs/data/memory.json").read_text(encoding="utf-8"))
-    return [f["source"] for f in d["facts"] if str(f.get("source", "")).startswith(("sources/", "ext/"))]
+    public_ids = {f["id"] for f in d["facts"] if "id" in f}
+    citations = [f.get("source") for f in d["facts"]]
+    closed = Closed(root)
+    for path in sorted((root / "brain/facts").glob("*.yaml")):
+        for fact in (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("facts") or []:
+            if fact["id"] in public_ids:
+                citations.extend(s for s in fact.get("also") or [] if not closed.refs(s))
+    return [s for s in citations if str(s or "").startswith(("sources/", "ext/"))]
 
 
 def dump(path, head, data):
@@ -136,6 +144,9 @@ def main():
         if rel.endswith("/"):   # a folder, not a file
             return k, None
         b = gh(f"repos/{ORG}/{repo}/contents/{rel}?ref={sha}", raw=True)   # None = 404; other errors raise, nothing is cached
+        if b and b.startswith(b"version https://git-lfs.github.com/spec/v1\n"):
+            url = f"https://media.githubusercontent.com/media/{ORG}/{repo}/{sha}/{quote(rel)}"
+            b = subprocess.run(["curl", "-fsSL", "--max-time", "30", url], check=True, stdout=subprocess.PIPE).stdout
         return k, (None if b is None else count_lines(b))
 
     with ThreadPoolExecutor(8) as ex:

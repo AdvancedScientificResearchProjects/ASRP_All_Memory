@@ -15,3 +15,16 @@ facts:
   say_ru: Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development.
   supersedes: null
   origin: agent:2026-12-24
+- id: asrp-drift.ecosystem-map-intended-use
+  claim: ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.
+  status: proven
+  source: sources/ecosystem-map/README.md:300
+  also:
+  - sources/ecosystem-map/README.md:278-281
+  as_of: '2026-06-30'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.
+  say_ru: В карте экосистемы за II квартал 2026 года ASRP называет целью PlayOne синхронизацию команды с помощью нейроинтеграции.
+  supersedes: null
+  origin: agent:2026-12-26

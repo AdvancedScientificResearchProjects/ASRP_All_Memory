@@ -169,3 +169,34 @@ facts:
   say_ru: "Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog."
   supersedes: pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20
   origin: agent:2026-11-20
+- id: pub-grivtsova-stress.article-sample-and-follow-up
+  claim: The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated
+    from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings
+    for selected participants, and say that some participants did not return and provide reports at the final stage.
+    The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests.
+    The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
+  status: proven
+  source: https://doi.org/10.58372/2835-6276.1206
+  also:
+  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:364-384
+  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:480-485
+  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:528-540
+  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:565-568
+  - sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:749-754
+  as_of: '2024-09-05'
+  checked: '2026-12-26'
+  external: caveat
+  say_en: The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated
+    from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings
+    for selected participants, and say that some participants did not return and provide reports at the final stage.
+    The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests.
+    The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
+    The ASRP Memory reviewer concludes that this study does not establish clinical efficacy.
+  say_ru: В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей,
+    созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики
+    альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась
+    и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические
+    тесты не описаны. Авторы считают гипотезы подтверждёнными и призывают увеличить выборку и провести более строгие
+    лабораторные исследования. По оценке проверяющего ASRP Memory, исследование не устанавливает клиническую эффективность.
+  supersedes: null
+  origin: agent:2026-12-26

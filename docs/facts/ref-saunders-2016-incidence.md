@@ -13,6 +13,7 @@ The abstract reports a quality-effects meta-analysis of studies from 1966 to 201
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/27337287/>
 - **Say (EN):** A meta-analysis (Saunders et al., 2016) estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous.
 - **Говорить (RU):** По метаанализу Saunders и др. (2016), хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны.
 - **Replaces:** `ref-saunders-2016-incidence.finding@2026-11-20`

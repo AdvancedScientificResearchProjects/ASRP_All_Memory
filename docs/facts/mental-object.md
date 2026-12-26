@@ -16,6 +16,7 @@ Mental Object: a stable neural pattern extracted from a state of consciousness, 
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L160> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L166>
 - **Say (EN):** Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
 - **Говорить (RU):** Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
 - **Replaces:** `mental-object.definition@2026-11-19`
@@ -30,6 +31,7 @@ Earliest use of the term located in ASRP's public sources as of 2026-12-25: the 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-10-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://osf.io/yq5wt
+- **Also / Также:** <https://osf.io/download/f7xyc/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L11>
 - **State of the source** https://osf.io/download/f7xyc/: not checked automatically
 - **Say (EN):** The earliest use of "mental object" located in ASRP's public sources as of 25 December 2026 is in the GMS/GFS preprint published on OSF on 7 October 2024. The ASRP.art interview of 18 December 2024 uses the term later and names a preprint of the same title. Earlier texts that were not located may exist.
 - **Говорить (RU):** Самое раннее употребление термина «ментальный объект» (mental object), найденное в открытых источниках ASRP на 25 декабря 2026 года, — в препринте GMS/GFS, опубликованном на OSF 7 октября 2024 года. Интервью об ASRP.art от 18 декабря 2024 года использует термин позже и называет препринт с тем же названием. Возможны и более ранние тексты, которые не найдены.
@@ -45,6 +47,16 @@ Among the ASRP papers checked, the term Mental Objects first appears in the GMS/
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
+- **Also / Также:** <https://api.osf.io/v2/preprints/yq5wt/> · <https://osf.io/download/f7xyc/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
+
+  </details>
+
 - **State of the source** https://osf.io/download/f7xyc/: not checked automatically
 - **Say (EN):** Among the ASRP papers checked on 25 December 2026, the term "Mental Objects" first appears in the GMS/GFS whitepaper (preprint October 2024, journal version January 2025).
 - **Говорить (RU):** Среди статей ASRP, проверенных 25 декабря 2026 года, термин «ментальные объекты» (Mental Objects) впервые появляется в whitepaper GMS/GFS (препринт — октябрь 2024 года, журнальная версия — январь 2025 года).

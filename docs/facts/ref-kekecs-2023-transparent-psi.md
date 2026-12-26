@@ -16,6 +16,7 @@ Not for outside use (status: stated): A large registered 2023 replication found 
 - **Publisher:** The Royal Society
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1098/rsos.191375
+- **Also / Также:** <https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/>
 - **Say (EN):** Not for outside use (status: stated): A large registered 2023 replication found guessing at chance level (49.89% against 50%).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Крупная зарегистрированная репликация 2023 года показала угадывание на уровне случайности (49,89% против 50%).
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-21
