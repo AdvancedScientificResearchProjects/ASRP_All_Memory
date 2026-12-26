@@ -44,7 +44,7 @@ Blokhin says cell-to-cell electromagnetic signalling could exist only in the far
 
 Asked whether lucid dreams can be a dual-use technology, Blokhin answers "More likely no than yes".
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -77,7 +77,7 @@ Blokhin says the annual growth in scientific publications on lucid dreaming exce
 
 Blokhin cites Raduga, Shashkov, Zhunusova, "Emulating alien and UFO encounters in REM sleep" (International Journal of Dream Research, 2021, DOI 10.11588/ijodr.2021.2.78599) for the view that UFO-contact experiences occur in lucid dreams, out-of-body experiences, sleep paralysis and false awakenings; he calls himself "a supporter of many conspiracy theories" and says these topics are "vectors for scientific exploration, not a statement of the fact of their existence".
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -94,7 +94,7 @@ Blokhin cites Raduga, Shashkov, Zhunusova, "Emulating alien and UFO encounters i
 
 Blokhin says dream reports "cannot be considered scientific data" because they do not meet Popper's falsifiability criterion, and that his own model (several sleepers pooling perception, "cells" with "sprite" and "adept" roles) is a hypothetical model that cannot yet be tested: "we lack knowledge of how and by what mechanisms people could 'unite'". He adds that in practice, in his view, its principles work and help the dreamer.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -127,7 +127,7 @@ Not for outside use (status: stated): The Sleep Cube is an outside device descri
 
 Long interview (8 questions) with Ilya Blokhin on lucid-dream research, his hypothetical model of the structure of dreams (after a question on the "concept of cells"), weak electromagnetic fields and the "Dream Cube" / "Sleep Cube" device, publication_date 2023-04-26; byline: authors Denis Banchenko and an ASRP.media author, translation and editing Mykhailo Kapustin.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L1-L91
 - **Say (EN):** In April 2023 ASRP.media published an interview with Ilya Blokhin about dream research and his sleep device.
 - **Говорить (RU):** В апреле 2023 года ASRP.media опубликовало интервью с Ильёй Блохиным об исследовании снов и его устройстве для сна.

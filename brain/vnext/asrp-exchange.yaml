@@ -56,46 +56,46 @@ statements:
     source:
       source_id: s-15df446b22702f527b0c86352ece84c869cc2ad0667c9c25cbbda86872a508c8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-79510c3c7acdda05424f5df3f0ca085e18a46a0996c143a57b13237bc861bc12
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f2fddc280b8f6943efb84131f6d9f7e9ff38bd4b1e1dbba0e595077b3a055b64
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-17edfe4de05185861b76bc2202f83977120fdb51e785d38edfafbef3da38f513
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -109,4 +109,4 @@ statements:
     note: 'New version 2026-12-25: The list is dated 2026-Q2 by its own page and the quotes gave it as undated and did not
       name ASRP.exchange; "no working exchange is documented" → the source''s own words "no exchange is live"; the line with
       the date of the list is added.'
-checksum: b93b4e3d075aafd3b5489f38782adaffb6450d2112eb1bcb889f4edbae53f14f
+checksum: 08a0ad79934edd6f155689434466237dd75398464d86401aa6f64c9cf8f47428

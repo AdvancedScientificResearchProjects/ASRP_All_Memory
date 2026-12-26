@@ -15122,7 +15122,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -15176,7 +15176,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -15257,7 +15257,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15284,7 +15284,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15338,7 +15338,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15365,7 +15365,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15392,7 +15392,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -15419,7 +15419,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15446,7 +15446,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15473,7 +15473,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15500,7 +15500,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15527,7 +15527,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15554,7 +15554,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15581,7 +15581,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15608,7 +15608,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15662,7 +15662,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -15824,7 +15824,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15851,7 +15851,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15932,7 +15932,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -15986,7 +15986,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16013,7 +16013,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -16040,7 +16040,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16094,7 +16094,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16121,7 +16121,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16283,7 +16283,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16310,7 +16310,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16337,7 +16337,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16445,7 +16445,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16472,7 +16472,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16499,7 +16499,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16580,7 +16580,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16607,7 +16607,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16634,7 +16634,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -16661,7 +16661,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -16688,7 +16688,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -16823,7 +16823,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16904,7 +16904,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -16931,7 +16931,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16958,7 +16958,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -16985,7 +16985,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17039,7 +17039,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17093,7 +17093,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17120,7 +17120,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17174,7 +17174,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17201,7 +17201,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17228,7 +17228,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -17255,7 +17255,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -17336,7 +17336,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17363,7 +17363,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17390,7 +17390,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17444,7 +17444,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17606,7 +17606,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17660,7 +17660,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17687,7 +17687,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17741,7 +17741,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -17768,7 +17768,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -17795,7 +17795,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17822,7 +17822,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -17930,7 +17930,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -18065,7 +18065,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18092,7 +18092,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -18119,7 +18119,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -18200,7 +18200,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -18254,7 +18254,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18281,7 +18281,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18308,7 +18308,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18335,7 +18335,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18362,7 +18362,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18389,7 +18389,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18416,7 +18416,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18443,7 +18443,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18470,7 +18470,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18497,7 +18497,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18524,7 +18524,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18551,7 +18551,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18605,7 +18605,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18659,7 +18659,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18713,7 +18713,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18767,7 +18767,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18794,7 +18794,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18821,7 +18821,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18848,7 +18848,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -18956,7 +18956,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -18983,7 +18983,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -19010,7 +19010,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19037,7 +19037,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19064,7 +19064,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19091,7 +19091,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19226,7 +19226,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -19253,7 +19253,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19307,7 +19307,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -19388,7 +19388,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19415,7 +19415,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19469,7 +19469,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19496,7 +19496,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19577,7 +19577,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -19604,7 +19604,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19658,7 +19658,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19685,7 +19685,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -19712,7 +19712,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19739,7 +19739,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -19820,7 +19820,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -19847,7 +19847,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -19901,7 +19901,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -19928,7 +19928,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -19982,7 +19982,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -20009,7 +20009,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20036,7 +20036,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -20063,7 +20063,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -20090,7 +20090,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20171,7 +20171,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20225,7 +20225,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20252,7 +20252,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20279,7 +20279,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -20306,7 +20306,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -20333,7 +20333,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20360,7 +20360,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20387,7 +20387,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20414,7 +20414,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20441,7 +20441,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20468,7 +20468,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -20495,7 +20495,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -20522,7 +20522,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20603,7 +20603,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20657,7 +20657,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20684,7 +20684,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20738,7 +20738,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20765,7 +20765,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -20846,7 +20846,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -20900,7 +20900,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21035,7 +21035,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21224,7 +21224,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21467,7 +21467,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -21494,7 +21494,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -21575,7 +21575,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21656,7 +21656,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -21683,7 +21683,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21710,7 +21710,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21818,7 +21818,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21845,7 +21845,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -21953,7 +21953,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -21980,7 +21980,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22034,7 +22034,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22061,7 +22061,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -22088,7 +22088,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22115,7 +22115,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22142,7 +22142,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -22169,7 +22169,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -22223,7 +22223,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22250,7 +22250,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22277,7 +22277,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -22304,7 +22304,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22385,7 +22385,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22439,7 +22439,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -22466,7 +22466,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22547,7 +22547,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -22574,7 +22574,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22601,7 +22601,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22628,7 +22628,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22655,7 +22655,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22682,7 +22682,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22709,7 +22709,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22736,7 +22736,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22763,7 +22763,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -22790,7 +22790,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22844,7 +22844,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22871,7 +22871,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22898,7 +22898,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22952,7 +22952,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -22979,7 +22979,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -23006,7 +23006,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -23033,7 +23033,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -23087,7 +23087,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -23141,7 +23141,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -23168,7 +23168,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -23195,7 +23195,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -23384,7 +23384,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23438,7 +23438,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23465,7 +23465,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23492,7 +23492,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23519,7 +23519,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23546,7 +23546,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -23573,7 +23573,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -23600,7 +23600,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23627,7 +23627,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23654,7 +23654,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23681,7 +23681,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23708,7 +23708,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23735,7 +23735,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23762,7 +23762,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23789,7 +23789,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23897,7 +23897,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -23978,7 +23978,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24032,7 +24032,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24140,7 +24140,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24167,7 +24167,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24464,7 +24464,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -24491,7 +24491,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24518,7 +24518,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -24545,7 +24545,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -24572,7 +24572,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -24626,7 +24626,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: ok"
    ]
   },
@@ -24653,7 +24653,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24734,7 +24734,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -24761,7 +24761,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -24788,7 +24788,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -24842,7 +24842,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -24869,7 +24869,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -24896,7 +24896,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -24923,7 +24923,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -24950,7 +24950,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25058,7 +25058,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -25166,7 +25166,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -25193,7 +25193,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -25220,7 +25220,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -25247,7 +25247,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25274,7 +25274,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -25328,7 +25328,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25355,7 +25355,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -25436,7 +25436,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -25463,7 +25463,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -25517,7 +25517,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -25544,7 +25544,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -25571,7 +25571,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -25598,7 +25598,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -25652,7 +25652,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25679,7 +25679,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25733,7 +25733,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25787,7 +25787,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -25868,7 +25868,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25895,7 +25895,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -25922,7 +25922,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25949,7 +25949,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -25976,7 +25976,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26030,7 +26030,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -26057,7 +26057,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26084,7 +26084,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -26111,7 +26111,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26165,7 +26165,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26246,7 +26246,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26354,7 +26354,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26381,7 +26381,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -26408,7 +26408,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26462,7 +26462,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26489,7 +26489,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26516,7 +26516,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -26651,7 +26651,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26705,7 +26705,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26732,7 +26732,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26759,7 +26759,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26786,7 +26786,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26813,7 +26813,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26840,7 +26840,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26867,7 +26867,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -26921,7 +26921,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27002,7 +27002,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27029,7 +27029,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27056,7 +27056,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -27083,7 +27083,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27110,7 +27110,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -27164,7 +27164,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -27191,7 +27191,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -27218,7 +27218,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -27272,7 +27272,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27299,7 +27299,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27515,7 +27515,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27542,7 +27542,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -27623,7 +27623,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27650,7 +27650,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -27731,7 +27731,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27758,7 +27758,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27812,7 +27812,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27839,7 +27839,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -27893,7 +27893,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27947,7 +27947,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -27974,7 +27974,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -28001,7 +28001,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -28082,7 +28082,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -28244,7 +28244,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -28298,7 +28298,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -28325,7 +28325,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -28352,7 +28352,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -28379,7 +28379,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -28460,7 +28460,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -28541,7 +28541,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -28595,7 +28595,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -28622,7 +28622,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -28649,7 +28649,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -28676,7 +28676,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -28703,7 +28703,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -28730,7 +28730,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -28811,7 +28811,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -28919,7 +28919,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -28973,7 +28973,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29027,7 +29027,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29054,7 +29054,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -29081,7 +29081,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -29108,7 +29108,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -29135,7 +29135,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -29216,7 +29216,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29270,7 +29270,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29297,7 +29297,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29405,7 +29405,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29432,7 +29432,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -29459,7 +29459,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29513,7 +29513,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -29540,7 +29540,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -29567,7 +29567,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29621,7 +29621,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -29648,7 +29648,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29729,7 +29729,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29756,7 +29756,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -29783,7 +29783,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -29810,7 +29810,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -29837,7 +29837,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29864,7 +29864,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29891,7 +29891,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29918,7 +29918,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29945,7 +29945,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -29999,7 +29999,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30026,7 +30026,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30053,7 +30053,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -30080,7 +30080,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -30188,7 +30188,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30242,7 +30242,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30269,7 +30269,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30323,7 +30323,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -30350,7 +30350,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30377,7 +30377,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30404,7 +30404,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30431,7 +30431,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30458,7 +30458,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30512,7 +30512,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30539,7 +30539,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -30593,7 +30593,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -30674,7 +30674,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -30701,7 +30701,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -30728,7 +30728,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -30755,7 +30755,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -30782,7 +30782,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -30809,7 +30809,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -30890,7 +30890,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -30917,7 +30917,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -30944,7 +30944,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -30971,7 +30971,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -30998,7 +30998,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31052,7 +31052,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -31106,7 +31106,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -31133,7 +31133,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -31160,7 +31160,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part, not checked in full",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -31187,7 +31187,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31214,7 +31214,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -31241,7 +31241,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31295,7 +31295,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -31322,7 +31322,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -31349,7 +31349,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -31376,7 +31376,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31403,7 +31403,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31430,7 +31430,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31457,7 +31457,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31484,7 +31484,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31511,7 +31511,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31538,7 +31538,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31646,7 +31646,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31700,7 +31700,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31727,7 +31727,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31754,7 +31754,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31781,7 +31781,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31835,7 +31835,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31862,7 +31862,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31889,7 +31889,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31916,7 +31916,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -31943,7 +31943,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -31970,7 +31970,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -31997,7 +31997,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -32024,7 +32024,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -32051,7 +32051,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -32132,7 +32132,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32186,7 +32186,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32240,7 +32240,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32267,7 +32267,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32294,7 +32294,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32321,7 +32321,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32348,7 +32348,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32375,7 +32375,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -32429,7 +32429,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -32456,7 +32456,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32483,7 +32483,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32510,7 +32510,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32537,7 +32537,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -32564,7 +32564,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32618,7 +32618,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -32699,7 +32699,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -32726,7 +32726,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -32753,7 +32753,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -32915,7 +32915,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -32969,7 +32969,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -32996,7 +32996,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -33077,7 +33077,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -33131,7 +33131,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -33158,7 +33158,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -33212,7 +33212,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -33239,7 +33239,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33266,7 +33266,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33293,7 +33293,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33320,7 +33320,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -33347,7 +33347,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -33374,7 +33374,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33401,7 +33401,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -33428,7 +33428,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33455,7 +33455,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33482,7 +33482,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33698,7 +33698,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33779,7 +33779,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33806,7 +33806,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33887,7 +33887,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -33914,7 +33914,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -34184,7 +34184,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -34238,7 +34238,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -34265,7 +34265,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34292,7 +34292,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -34319,7 +34319,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -34346,7 +34346,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34427,7 +34427,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -34454,7 +34454,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34481,7 +34481,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -34508,7 +34508,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -34616,7 +34616,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -34670,7 +34670,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: ok"
    ]
   },
@@ -34697,7 +34697,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34724,7 +34724,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34751,7 +34751,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34778,7 +34778,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34805,7 +34805,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -34832,7 +34832,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: ok"
    ]
   },
@@ -34859,7 +34859,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -34886,7 +34886,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: ok"
    ]
   },
@@ -34913,7 +34913,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -34940,7 +34940,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -34967,7 +34967,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -34994,7 +34994,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35021,7 +35021,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35048,7 +35048,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35075,7 +35075,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -35129,7 +35129,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -35156,7 +35156,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35183,7 +35183,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35210,7 +35210,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -35264,7 +35264,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -35291,7 +35291,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35318,7 +35318,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -35399,7 +35399,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -35426,7 +35426,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -35453,7 +35453,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -35480,7 +35480,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35534,7 +35534,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -35561,7 +35561,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -35669,7 +35669,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -35696,7 +35696,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -35804,7 +35804,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -35831,7 +35831,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35858,7 +35858,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -35885,7 +35885,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35912,7 +35912,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35939,7 +35939,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -35966,7 +35966,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -35993,7 +35993,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36074,7 +36074,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -36101,7 +36101,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -36128,7 +36128,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -36155,7 +36155,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36209,7 +36209,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36236,7 +36236,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -36263,7 +36263,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36290,7 +36290,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36317,7 +36317,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -36344,7 +36344,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -36371,7 +36371,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -36398,7 +36398,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -36425,7 +36425,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -36452,7 +36452,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -36479,7 +36479,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -36506,7 +36506,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36533,7 +36533,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36587,7 +36587,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36614,7 +36614,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -36668,7 +36668,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36695,7 +36695,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -36722,7 +36722,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -36776,7 +36776,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -36803,7 +36803,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -36857,7 +36857,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -36884,7 +36884,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -36938,7 +36938,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -36965,7 +36965,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -36992,7 +36992,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37046,7 +37046,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -37073,7 +37073,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -37127,7 +37127,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -37181,7 +37181,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -37208,7 +37208,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37262,7 +37262,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37289,7 +37289,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37316,7 +37316,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -37343,7 +37343,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37370,7 +37370,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37397,7 +37397,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -37424,7 +37424,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -37478,7 +37478,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -37505,7 +37505,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37532,7 +37532,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37559,7 +37559,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -37586,7 +37586,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -37613,7 +37613,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37640,7 +37640,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37667,7 +37667,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37721,7 +37721,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37748,7 +37748,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37775,7 +37775,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37802,7 +37802,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37829,7 +37829,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -37910,7 +37910,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37964,7 +37964,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -37991,7 +37991,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38018,7 +38018,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38045,7 +38045,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -38072,7 +38072,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -38099,7 +38099,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38153,7 +38153,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38180,7 +38180,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38234,7 +38234,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -38261,7 +38261,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -38342,7 +38342,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38369,7 +38369,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38396,7 +38396,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38423,7 +38423,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38477,7 +38477,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38504,7 +38504,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -38531,7 +38531,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -38585,7 +38585,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -38612,7 +38612,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38639,7 +38639,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38666,7 +38666,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -38693,7 +38693,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -38720,7 +38720,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38747,7 +38747,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -38828,7 +38828,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -38855,7 +38855,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38882,7 +38882,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -38909,7 +38909,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -38936,7 +38936,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -38963,7 +38963,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -38990,7 +38990,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -39017,7 +39017,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39098,7 +39098,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39125,7 +39125,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39152,7 +39152,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -39233,7 +39233,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39287,7 +39287,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39314,7 +39314,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39341,7 +39341,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39395,7 +39395,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39422,7 +39422,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39449,7 +39449,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39476,7 +39476,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39503,7 +39503,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -39530,7 +39530,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -39557,7 +39557,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39611,7 +39611,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -39638,7 +39638,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -39692,7 +39692,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39719,7 +39719,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39746,7 +39746,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39773,7 +39773,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -39800,7 +39800,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -39854,7 +39854,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39881,7 +39881,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39908,7 +39908,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39935,7 +39935,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -39962,7 +39962,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -39989,7 +39989,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40043,7 +40043,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -40070,7 +40070,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -40097,7 +40097,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -40151,7 +40151,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40178,7 +40178,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40232,7 +40232,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40259,7 +40259,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -40286,7 +40286,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40313,7 +40313,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40394,7 +40394,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40421,7 +40421,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40475,7 +40475,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -40502,7 +40502,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -40529,7 +40529,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -40556,7 +40556,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40583,7 +40583,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40610,7 +40610,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40637,7 +40637,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40664,7 +40664,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40691,7 +40691,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40718,7 +40718,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40772,7 +40772,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40799,7 +40799,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40826,7 +40826,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40853,7 +40853,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40880,7 +40880,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -40934,7 +40934,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -40961,7 +40961,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41042,7 +41042,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41069,7 +41069,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41096,7 +41096,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41123,7 +41123,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41177,7 +41177,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -41204,7 +41204,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -41231,7 +41231,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -41366,7 +41366,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41393,7 +41393,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41447,7 +41447,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41582,7 +41582,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41609,7 +41609,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41636,7 +41636,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -41663,7 +41663,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41690,7 +41690,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41717,7 +41717,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41852,7 +41852,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41879,7 +41879,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -41960,7 +41960,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -41987,7 +41987,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -42041,7 +42041,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -42095,7 +42095,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -42176,7 +42176,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -42203,7 +42203,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -42392,7 +42392,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -42500,7 +42500,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -42581,7 +42581,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -42662,7 +42662,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -42689,7 +42689,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -42743,7 +42743,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -42824,7 +42824,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -42851,7 +42851,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -42878,7 +42878,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -42905,7 +42905,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -42932,7 +42932,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -42986,7 +42986,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -43040,7 +43040,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43067,7 +43067,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -43094,7 +43094,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43121,7 +43121,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43148,7 +43148,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43175,7 +43175,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43229,7 +43229,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43256,7 +43256,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43310,7 +43310,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43337,7 +43337,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43364,7 +43364,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43445,7 +43445,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43472,7 +43472,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -43499,7 +43499,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43553,7 +43553,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43580,7 +43580,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43607,7 +43607,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -43634,7 +43634,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43715,7 +43715,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -43796,7 +43796,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -43823,7 +43823,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -43850,7 +43850,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -43904,7 +43904,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44066,7 +44066,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44093,7 +44093,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44147,7 +44147,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -44201,7 +44201,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44282,7 +44282,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44336,7 +44336,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -44444,7 +44444,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44498,7 +44498,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -44525,7 +44525,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44579,7 +44579,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44633,7 +44633,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44660,7 +44660,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44714,7 +44714,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44741,7 +44741,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44768,7 +44768,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44795,7 +44795,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44822,7 +44822,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44849,7 +44849,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44876,7 +44876,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -44903,7 +44903,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44957,7 +44957,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -44984,7 +44984,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45065,7 +45065,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45092,7 +45092,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -45119,7 +45119,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45227,7 +45227,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45254,7 +45254,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45308,7 +45308,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45335,7 +45335,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -45389,7 +45389,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45416,7 +45416,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45443,7 +45443,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45470,7 +45470,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45497,7 +45497,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45632,7 +45632,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45659,7 +45659,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45713,7 +45713,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45767,7 +45767,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45794,7 +45794,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -45875,7 +45875,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45902,7 +45902,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45929,7 +45929,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -45983,7 +45983,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46010,7 +46010,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46064,7 +46064,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -46091,7 +46091,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46145,7 +46145,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -46172,7 +46172,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46226,7 +46226,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -46361,7 +46361,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46388,7 +46388,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46415,7 +46415,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46442,7 +46442,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46496,7 +46496,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46523,7 +46523,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -46550,7 +46550,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -46631,7 +46631,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -46739,7 +46739,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -46793,7 +46793,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -46928,7 +46928,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -46955,7 +46955,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -46982,7 +46982,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47009,7 +47009,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47036,7 +47036,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47063,7 +47063,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47117,7 +47117,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47171,7 +47171,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47198,7 +47198,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47225,7 +47225,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47279,7 +47279,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -47306,7 +47306,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47360,7 +47360,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47387,7 +47387,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47414,7 +47414,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47441,7 +47441,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47468,7 +47468,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47576,7 +47576,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47630,7 +47630,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47657,7 +47657,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47684,7 +47684,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47711,7 +47711,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -47738,7 +47738,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47765,7 +47765,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47792,7 +47792,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47819,7 +47819,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47927,7 +47927,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -47954,7 +47954,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -48008,7 +48008,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -48035,7 +48035,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48062,7 +48062,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48089,7 +48089,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48116,7 +48116,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48170,7 +48170,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -48197,7 +48197,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48251,7 +48251,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -48359,7 +48359,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48386,7 +48386,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48413,7 +48413,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -48467,7 +48467,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48494,7 +48494,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48521,7 +48521,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -48548,7 +48548,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48575,7 +48575,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },
@@ -48629,7 +48629,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -48656,7 +48656,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48683,7 +48683,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48710,7 +48710,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -48737,7 +48737,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -48791,7 +48791,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: caveat"
    ]
   },
@@ -48818,7 +48818,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not checked",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -48845,7 +48845,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -49034,7 +49034,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not checked",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -49061,7 +49061,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: supports in part",
     "external use: caveat"
    ]
   }

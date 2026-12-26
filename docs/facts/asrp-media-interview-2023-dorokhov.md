@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Dorokhov says that about seven years before the interview his institute's academic council "did not want to support" a dissertation topic on lucid dreams, "considering it to be some sort of pseudoscience", that the council chairman, who had witnessed the same shared-dream episode as Dorokhov, supported him and the council then voted in favour, and that he believes this was the first official academic approval of a lucid-dream dissertation topic in the country.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-04-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -60,7 +60,7 @@ Dorokhov says his laboratory ran many dialogue-in-sleep experiments with one hig
 
 In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he experienced lucid dreams in his youth; "70% of young people have lucid dreams, but they disappear with age"; travel to other places in such dreams "is not scientifically proven"; "The practice of lucid dreaming does no harm. But one shouldn't get carried away ... One cannot practice lucid dreams at the expense of regular sleep."
 
-- **Status:** stated · **source support:** supports · **as of** 2021-11-17 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-11-17 · checked 2026-12-25 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -93,7 +93,7 @@ Dorokhov recounts that as a junior researcher on a building job he heard two co-
 
 Interview (3 questions) with sleep neurophysiologist Vladimir Dorokhov, publication_date 2023-04-18; byline: an ASRP author, translation and editing Mykhailo Kapustin. The English title calls him "a member of the Russian Academy of Sciences", the Russian title "профессор РАН" (Professor of the RAS); the 2021 AiF Samara article gives his position as Doctor of Biological Sciences, head of the Laboratory of Sleep and Wakefulness Neurobiology, Institute of Higher Nervous Activity and Neurophysiology RAS.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-04-18 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-04-18 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L1-L39
 - **Say (EN):** In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous Activity and Neurophysiology, RAS).
 - **Говорить (RU):** В апреле 2023 года ASRP.media опубликовало интервью с исследователем сна В. Б. Дороховым (ИВНД и НФ РАН).

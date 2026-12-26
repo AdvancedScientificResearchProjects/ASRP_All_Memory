@@ -98,22 +98,22 @@ statements:
     source:
       source_id: s-0dc39367231f14741ab3f8dab7c8aa43f21b8a30454ec440242c441f21fa8633
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-69de9e9c6edda895b1c7a911368a1611353fe856844872b36930f650a8292484
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fce3e91198cd6c7c06d24ce039ebfa113d5b195c733eea4faab5071c44ca7da5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,4 +123,4 @@ statements:
     note: 'New version 2026-12-25: The statement that the page returned an error is replaced: it answered HTTP 200 in the
       map''s link check of 2026-12-08 and again on 2026-12-25. Some automated requests still get an error (HTTP 400), depending
       on the browser name they send, so an error says nothing about the page itself.'
-checksum: bb1d0b42bf20198b5a30f5823fdd0e016010a431e35f05de646722d7d4601b16
+checksum: 85a3005f74f585a21f216fbb3824869165c8db90eb2d7d13fd15e4c8966a32e3

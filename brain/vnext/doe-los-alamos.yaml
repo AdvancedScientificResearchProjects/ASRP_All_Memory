@@ -53,40 +53,40 @@ statements:
     source:
       source_id: s-1bcca06bf9e6b6647522fe8dff9ec11eceef0aa42e75a44c1dd550f90c0bd54d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-09582ba7782275339ae79d87a6b805ae61c96d5eb4b13ceb61ed71717780face
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-67978b0cb3e9e2378b35a06b8716daab0685037f8e727a4f9510d76446506969
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f9a3808ce56b12e6303eb274f315a6fc0109713559d36a0cf8106ee1e7a98cad
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7dcfebb7138a0f822e330650397a5baa8c6869f86a4ad001a77df8134707f9f1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -101,4 +101,4 @@ statements:
       are in PURSUE Release 02; it says nothing about a first reader. The first-reader event is asserted by two nodes of the
       graph and is rated not verified in the ecosystem map.'
     ledger: C22
-checksum: bc3b1fca6e34dc7092646c6b413f1f8218a86895cb41595403359257aefe6c3f
+checksum: 551db77eaaa6542238891993e0ca5ea0b075ccff9d8f923954a4355439f7dcb3

@@ -25,7 +25,7 @@ Not for outside use (status: open): NOT FOUND: the 2023 article says the model c
 
 Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP's own paper infers health benefit from one participant's two blood tests, with dropouts as the 'control group'. Retitle.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-09-15 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-09-15 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -42,7 +42,7 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 
 Not for outside use (status: open): In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that claim. The regression in ASRP's own 2024 paper (ten rows, dreams about company shares) does not test it, and no coefficient with a reported p-value there is significant at the 5% level.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L41
 - **Say (EN):** Not for outside use (status: open): In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that claim. The regression in ASRP's own 2024 paper (ten rows, dreams about company shares) does not test it, and no coefficient with a reported p-value there is significant at the 5% level.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено. Регрессия в собственной статье ASRP 2024 года (десять строк, сны об акциях компаний) этого не проверяет, и ни один коэффициент с указанным p-значением в ней не значим на уровне 5%.
@@ -56,7 +56,7 @@ Not for outside use (status: open): In the 17 November 2021 interview the founde
 
 Not for outside use (status: open): The 2024 ASRPART interview proposes a pricing principle for dream paintings. No valuation basis was found.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2024-12-18 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L85
 - **Say (EN):** Not for outside use (status: open): The 2024 ASRPART interview proposes a pricing principle for dream paintings. No valuation basis was found.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью ASRPART 2024 года предложен принцип оценки картин по снам. Основания оценки не найдены.
@@ -70,7 +70,7 @@ Not for outside use (status: open): The 2024 ASRPART interview proposes a pricin
 
 Not for outside use (status: open): NOT CONFIRMED: in an August 2021 interview with AiF Samara ASRP's founder called the "Crown of Upper Egypt" an artifact from the time of Atlantis and a wireless neurointerface, and spoke of "meta-contact" as a working technology. For the crown the interview mentions "records" but does not name them; for "meta-contact" it refers to a 2019 article in a Russian Ministry of Defense publication and to the founder's own experience, and names no study of it.
 
-- **Status:** open · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L57-L63
 - **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: in an August 2021 interview with AiF Samara ASRP's founder called the "Crown of Upper Egypt" an artifact from the time of Atlantis and a wireless neurointerface, and spoke of "meta-contact" as a working technology. For the crown the interview mentions "records" but does not name them; for "meta-contact" it refers to a 2019 article in a Russian Ministry of Defense publication and to the founder's own experience, and names no study of it.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: в интервью «АиФ — Самара» в августе 2021 года основатель ASRP назвал «Корону Верхнего Египта» артефактом времён Атлантиды и беспроводным нейроинтерфейсом, а о «метаконтакте» говорил как о действующей технологии. О короне в интервью сказано, что «сохранились сведения», но какие — не названо; о «метаконтакте» есть ссылка на статью 2019 года в издании Минобороны РФ и на собственный опыт основателя, исследование о нём не названо.
@@ -84,7 +84,7 @@ Not for outside use (status: open): NOT CONFIRMED: in an August 2021 interview w
 
 Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible but preliminary cross-system signal, not proof".
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-07-19 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -101,7 +101,7 @@ Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-
 
 Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP's article and "confirmation" of a cacao hypothesis; it gives no data for either, and no data confirming the 90% figure and no separate cocoa study is in memory. ASRP's 2023 lucid-dreaming paper, where raw chocolate was one of several practices, says only that its theobromine hypothesis "was partially proven indirectly, but requires further research in laboratory conditions". Never repeat.
 
-- **Status:** open · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP's article and "confirmation" of a cacao hypothesis; it gives no data for either, and no data confirming the 90% figure and no separate cocoa study is in memory. ASRP's 2023 lucid-dreaming paper, where raw chocolate was one of several practices, says only that its theobromine hypothesis "was partially proven indirectly, but requires further research in laboratory conditions". Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в интервью 2024 года заявлен рост акций почти на 90% после статьи ASRP и «подтверждение» гипотезы о какао; данных ни к тому, ни к другому в интервью нет, а в памяти нет ни данных, подтверждающих цифру 90%, ни отдельного исследования какао. В статье ASRP 2023 года об осознанных снах, где сырой шоколад был одной из нескольких практик, о гипотезе про теобромин сказано лишь, что она частично доказана косвенно и требует дальнейших лабораторных исследований. Не повторять.
@@ -132,7 +132,7 @@ Not for outside use (status: stated): Stated only: DARPA is proposal-portal regi
 
 Public claim (tproger.ru, article by ASRP's CTO, 2023-06-16): the dream model is "trained on an extensive database of dreams". The article does not state the size of the database.
 
-- **Status:** open · **source support:** not checked · **as of** 2023-06-16 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L17
 - **Say (EN):** A June 2023 article on tproger.ru by ASRP's CTO calls the project's dream database "extensive" but does not state its size.
 - **Говорить (RU):** В статье технического директора ASRP на tproger.ru (июнь 2023 года) база снов проекта названа «обширной», но её размер не указан.
@@ -146,7 +146,7 @@ Public claim (tproger.ru, article by ASRP's CTO, 2023-06-16): the dream model is
 
 Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.
 
-- **Status:** stated · **source support:** supports · **as of** 2023-06-16 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-12-25 · external: caveat
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -163,7 +163,7 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 Not for outside use (status: open): NOT CONFIRMED: an October 2023 article on tproger.ru by ASRP's CTO says that dreams were synchronized between participants and that the AI model showed a statistically significant increase in accuracy. ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
 
-- **Status:** open · **source support:** not checked · **as of** 2023-10-05 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2023-10-05 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
 - **State of the source** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: an October 2023 article on tproger.ru by ASRP's CTO says that dreams were synchronized between participants and that the AI model showed a statistically significant increase in accuracy. ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
@@ -191,7 +191,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 Original claim refuted. Correction — Contradicted by the public record: first synthesis reported 2003-2004.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2025-12-09 · checked 2026-12-25 · external: no
+- **Status:** refuted · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L9
 - **Say (EN):** Original claim refuted. Correction — Contradicted by the public record: first synthesis reported 2003-2004.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто открытыми источниками: о первом синтезе сообщено в 2003–2004 годах.
@@ -205,7 +205,7 @@ Original claim refuted. Correction — Contradicted by the public record: first 
 
 Not for outside use (status: open): The editorial note to the December 2025 ASRP.media Dubna article interprets a change in the interviewee's speech as confirmation of involvement in the topic of reverse engineering and suggests that current research or classified work may exist. No examination report was found. Editorial review is recommended.
 
-- **Status:** open · **source support:** not checked · **as of** 2025-12-09 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L99-L109
 - **Say (EN):** Not for outside use (status: open): The editorial note to the December 2025 ASRP.media Dubna article interprets a change in the interviewee's speech as confirmation of involvement in the topic of reverse engineering and suggests that current research or classified work may exist. No examination report was found. Editorial review is recommended.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В примечании к статье ASRP.media о Дубне (декабрь 2025) редакция истолковала изменение речи собеседника как подтверждение причастности к теме реверс-инженерии и предположила, что могут существовать актуальные исследования или закрытые работы. Экспертное заключение не найдено. Рекомендуется редакционная проверка.
@@ -232,7 +232,7 @@ Not for outside use (status: open): A researcher quoted by ASRP.media suggests t
 
 Not for outside use (status: open): The register found no support for the founder's 10 August 2025 claims about extraterrestrial civilisations.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190-L331
 - **Say (EN):** Not for outside use (status: open): The register found no support for the founder's 10 August 2025 claims about extraterrestrial civilisations.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Реестр не нашёл подтверждений заявлениям основателя от 10.08.2025 о внеземных цивилизациях.
@@ -246,7 +246,7 @@ Not for outside use (status: open): The register found no support for the founde
 
 Public claim (ASRP.media, 2023): between March and November 2023 ASRP.media published interviews with researchers of dreams, sleep and lucid dreaming, among them Schredl, Raduga, Dorokhov, Blokhin, Gorelik, Erlacher and the anthropologist Karkotis.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-11-06 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L1
 - **Say (EN):** Between March and November 2023 ASRP.media published interviews with researchers, among them Michael Schredl, Mikhail Raduga, Alexis Karkotis, Vladimir Dorokhov, Ilya Blokhin, Samuel Gorelik and Daniel Erlacher. An interview is not an endorsement of ASRP's methods.
 - **Говорить (RU):** С марта по ноябрь 2023 года ASRP.media опубликовало интервью с исследователями, среди которых Михаэль Шредль, Михаил Радуга, Алексис Каркотис, Владимир Дорохов, Илья Блохин, Самуил Горелик и Даниэль Эрлахер. Интервью не означает одобрения методов ASRP.
@@ -260,7 +260,7 @@ Public claim (ASRP.media, 2023): between March and November 2023 ASRP.media publ
 
 Not for outside use (status: open): Not confirmed: a Habr article by ASRP's CTO (17 September 2025) says that a system like GFS, ASRP's forecasting system, can surpass BlackRock's Aladdin in forecasting power. ASRP's own 2024 paper, whose printed data table has ten rows, shows no significant coefficient in its regressions, so the comparison has no evidence. Never compare GFS with Aladdin.
 
-- **Status:** open · **source support:** not checked · **as of** 2025-09-17 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2025-09-17 · checked 2026-12-25 · external: no
 - **Source:** https://habr.com/ru/articles/947040/
 - **Say (EN):** Not for outside use (status: open): Not confirmed: a Habr article by ASRP's CTO (17 September 2025) says that a system like GFS, ASRP's forecasting system, can surpass BlackRock's Aladdin in forecasting power. ASRP's own 2024 paper, whose printed data table has ten rows, shows no significant coefficient in its regressions, so the comparison has no evidence. Never compare GFS with Aladdin.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в статье технического директора ASRP на Habr (17 сентября 2025 года) сказано, что система, подобная GFS (системе прогнозирования ASRP), способна превзойти Aladdin компании BlackRock по силе прогнозирования. В собственной статье ASRP 2024 года, где в таблице данных десять строк, регрессии не показывают ни одного значимого коэффициента, поэтому сравнение не имеет доказательств. Никогда не сравнивать GFS с Aladdin.
@@ -274,7 +274,7 @@ Not for outside use (status: open): Not confirmed: a Habr article by ASRP's CTO 
 
 Not for outside use (status: open): NOT CONFIRMED: the organiser's page, read on 2026-12-25, names seven placed projects of the Theta EuroCon 2025 hackathon (first to fourth place), and GFS is not among them. ASRP's events page and the team's own report describe a presentation. Do not state a win.
 
-- **Status:** open · **source support:** not checked · **as of** 2025-09 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-09 · checked 2026-12-25 · external: no
 - **Source:** https://asrp.tech/en/events
 - **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: the organiser's page, read on 2026-12-25, names seven placed projects of the Theta EuroCon 2025 hackathon (first to fourth place), and GFS is not among them. ASRP's events page and the team's own report describe a presentation. Do not state a win.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: на странице организатора, прочитанной 2026-12-25, названы семь проектов, занявших на хакатоне Theta EuroCon 2025 места с первого по четвёртое, и GFS среди них нет. Страница событий ASRP и отчёт самой команды описывают выступление. Не утверждать победу.
@@ -319,7 +319,7 @@ Not for outside use (status: open): A 2025 Habr article claims an ASRP footprint
 
 Not for outside use (status: open): Not confirmed: a tproger.ru article of 5 December 2024 says that forecasting systems developed by ASRP's founder find application in HR and the military sphere. NOT FOUND: no deployment record in HR or military use is in memory.
 
-- **Status:** open · **source support:** not checked · **as of** 2024-12-05 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2024-12-05 · checked 2026-12-25 · external: no
 - **Source:** https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
 - **Say (EN):** Not for outside use (status: open): Not confirmed: a tproger.ru article of 5 December 2024 says that forecasting systems developed by ASRP's founder find application in HR and the military sphere. NOT FOUND: no deployment record in HR or military use is in memory.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в статье на tproger.ru от 5 декабря 2024 года сказано, что системы прогнозирования, которые разрабатывает основатель ASRP, находят применение в HR и военной сфере. НЕ НАЙДЕНО: записей о применении в HR или армии в памяти нет.
@@ -333,7 +333,7 @@ Not for outside use (status: open): Not confirmed: a tproger.ru article of 5 Dec
 
 Not for outside use (status: open): Not confirmed: in an ASRP.media interview of 12 March 2025 the hyperbolic-field theorist said that there is no dark matter and that there is a new fundamental interaction, named hyperbolic. NOT FOUND: no measurement data in the interview; the interviewee reports about 800 impact observations with quartz clocks but gives no figures for them there, and says the theory is not yet fully created ("we have only built separate bricks").
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2025-03-12 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-03-12 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L127
 - **Say (EN):** Not for outside use (status: open): Not confirmed: in an ASRP.media interview of 12 March 2025 the hyperbolic-field theorist said that there is no dark matter and that there is a new fundamental interaction, named hyperbolic. NOT FOUND: no measurement data in the interview; the interviewee reports about 800 impact observations with quartz clocks but gives no figures for them there, and says the theory is not yet fully created ("we have only built separate bricks").
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в интервью ASRP.media от 12 марта 2025 года теоретик гиперболического поля сказал, что тёмной материи нет, а есть новое фундаментальное взаимодействие, названное гиперболическим. НЕ НАЙДЕНО: данных измерений в интервью нет; собеседник сообщает примерно о 800 наблюдениях ударов с кварцевыми часами, но их результатов в цифрах там не приводит, и говорит, что теория ещё до конца не создана («мы только отдельные кирпичики выстроили»).
@@ -364,7 +364,7 @@ Not for outside use (status: stated): The ASRP.media interview describes the Ban
 
 Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm study is published (Brain and Nerves, DOI 10.15761/JBN.1000134).
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2023-06-16 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-06-16 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** The study of the Banchenko Algorithm, a method of inducing lucid dreams, is published in the journal Brain and Nerves (DOI 10.15761/JBN.1000134). Sources differ on the year: the Crossref record gives 2022, and the PDF of the article gives 24 March 2023.
 - **Говорить (RU):** Исследование алгоритма Банченко — метода вызова осознанных снов — опубликовано в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). Год в источниках расходится: в записи Crossref указан 2022 год, а в PDF статьи — 24 марта 2023 года.
@@ -378,7 +378,7 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 
 Original claim refuted. Correction — The title of the ASRP article "Clinical Validation of the Inspira-X System" does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** supports in part · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L27
 - **Say (EN):** Original claim refuted. Correction — The title of the ASRP article "Clinical Validation of the Inspira-X System" does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заголовок статьи ASRP «Clinical Validation of the Inspira-X System» (в русской версии «Клиническая апробация системы Inspira-X») сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана.
@@ -392,7 +392,7 @@ Original claim refuted. Correction — The title of the ASRP article "Clinical V
 
 Original claim refuted. Correction — Table 1 of the ASRP Science article on Inspira-X reports a 24.70% reduction in respiratory rate, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** supports · **as of** 2026-04-11 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Original claim refuted. Correction — Table 1 of the ASRP Science article on Inspira-X reports a 24.70% reduction in respiratory rate, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В таблице 1 статьи ASRP Science об Inspira-X указано снижение частоты дыхания на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности.
@@ -406,7 +406,7 @@ Original claim refuted. Correction — Table 1 of the ASRP Science article on In
 
 Not for outside use (status: open): Not confirmed: the Inspira-X article on ASRP.science says that a statistically significant positive impact on breathing parameters was demonstrated. NOT FOUND: the article prints no test, p-value or confidence interval.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-04-11 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-04-11 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: open): Not confirmed: the Inspira-X article on ASRP.science says that a statistically significant positive impact on breathing parameters was demonstrated. NOT FOUND: the article prints no test, p-value or confidence interval.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в статье об Inspira-X на ASRP.science сказано, что показано статистически достоверное положительное воздействие на параметры дыхания. НЕ НАЙДЕНО: в статье нет ни статистического теста, ни p-значения, ни доверительного интервала.
@@ -420,7 +420,7 @@ Not for outside use (status: open): Not confirmed: the Inspira-X article on ASRP
 
 Not for outside use (status: open): The ASRP.media conversation of 6 October 2024 mentions a conference with the Institute of Noetic Sciences. No conference date or supporting document was found.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2024-10-06 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L91-L97
 - **Say (EN):** Not for outside use (status: open): The ASRP.media conversation of 6 October 2024 mentions a conference with the Institute of Noetic Sciences. No conference date or supporting document was found.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В беседе ASRP.media от 06.10.2024 упомянута конференция с Institute of Noetic Sciences. Дата конференции и подтверждающий документ не найдены.
@@ -434,7 +434,7 @@ Not for outside use (status: open): The ASRP.media conversation of 6 October 202
 
 Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-12-25 · external: no
+- **Status:** refuted · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-25 · external: no
 - **Source:** https://asrp.tech/en/projects
 - **Say (EN):** Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP издаёт журнал самостоятельно. Записей о рецензировании нет. На 2026-11-21 сам сайт asrp.science не заявлял о рецензировании.
@@ -447,7 +447,7 @@ Original claim refuted. Correction — the journal is self-published with no rev
 
 Not for outside use (status: open): Not confirmed: in a 2022 interview the founder said that LED and mercury lamps cause serious damage in terms of melatonin synthesis. NOT FOUND: no clinical evidence and no ASRP study of LED or mercury lamps is in memory, and it is not medical advice. Do not repeat.
 
-- **Status:** open · **source support:** not checked · **as of** 2022-12-21 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2022-12-21 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L25
 - **Say (EN):** Not for outside use (status: open): Not confirmed: in a 2022 interview the founder said that LED and mercury lamps cause serious damage in terms of melatonin synthesis. NOT FOUND: no clinical evidence and no ASRP study of LED or mercury lamps is in memory, and it is not medical advice. Do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в интервью 2022 года основатель сказал, что светодиодные и ртутные лампы наносят сильный вред в плане синтеза мелатонина. НЕ НАЙДЕНО: ни клинических доказательств, ни исследования ASRP о светодиодных или ртутных лампах в памяти нет; это не медицинская рекомендация. Не повторять.
@@ -461,7 +461,7 @@ Not for outside use (status: open): Not confirmed: in a 2022 interview the found
 
 Not for outside use (status: open): Not confirmed: in an ASRP.media conversation of 6 October 2024 Denis Banchenko proposed "porting the state of love" to help mothers with postpartum depression. This is not supported by clinical evidence and is not medical advice. NOT FOUND: no study testing the transfer of states between people in ASRP's public archives as of 25 December 2026; in the same conversation Denis Banchenko says the question of such transfer "remains open".
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2024-10-06 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L121-L127
 - **Say (EN):** Not for outside use (status: open): Not confirmed: in an ASRP.media conversation of 6 October 2024 Denis Banchenko proposed "porting the state of love" to help mothers with postpartum depression. This is not supported by clinical evidence and is not medical advice. NOT FOUND: no study testing the transfer of states between people in ASRP's public archives as of 25 December 2026; in the same conversation Denis Banchenko says the question of such transfer "remains open".
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в беседе ASRP.media от 6 октября 2024 года Денис Банченко предложил «портирование состояния любви» для помощи матерям с послеродовой депрессией. Клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследования, проверяющего перенос состояний между людьми, в публичных архивах ASRP на 25 декабря 2026 года нет; в той же беседе Денис Банченко говорит, что вопрос о таком переносе остаётся открытым.
@@ -475,7 +475,7 @@ Not for outside use (status: open): Not confirmed: in an ASRP.media conversation
 
 Not for outside use (status: open): In a 2021 interview with AiF Samara the ASRP founder said a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Two sleep specialists quoted in the same article are cautious. Never repeat.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L17
 - **Say (EN):** Not for outside use (status: open): In a 2021 interview with AiF Samara the ASRP founder said a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Two sleep specialists quoted in the same article are cautious. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью «АиФ — Самара» 2021 года основатель ASRP сказал, что осознанный сон может омолодить тело или вернуть утраченную память; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Два специалиста по сну, чьи слова приведены в той же статье, высказываются осторожно. Не повторять.
@@ -489,7 +489,7 @@ Not for outside use (status: open): In a 2021 interview with AiF Samara the ASRP
 
 Original claim refuted. Correction — The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many articles are translated into each language was not counted.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** refuted · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://arcanum12th.education/en
 - **Say (EN):** Original claim refuted. Correction — The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many articles are translated into each language was not counted.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Неверны числа статей и авторов: 2026-12-24 счётчик самого сайта показывал 31 статью и 12 авторов, как и 2026-11-21. Число языков не опровергнуто: 2026-12-24 сайт открывался в 14 языковых версиях. Сколько статей переведено на каждый язык, не подсчитано.
@@ -516,7 +516,7 @@ Original claim refuted. Correction — The catalogue reviewed contains interview
 
 Not for outside use (status: open): In a 2023 SeverPost news item the ASRP founder is quoted as saying that pharmaceutical melatonin is dangerous because it "can lead to cancer"; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2023-04-27 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2023-04-27 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L15
 - **Say (EN):** Not for outside use (status: open): In a 2023 SeverPost news item the ASRP founder is quoted as saying that pharmaceutical melatonin is dangerous because it "can lead to cancer"; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В новости «СеверПоста» 2023 года приведены слова основателя ASRP, что аптечный мелатонин опасен, потому что «может привести к онкологии»; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: источника нет, исследования ASRP нет; утверждение о риске рака от лекарства. Не повторять.
@@ -530,7 +530,7 @@ Not for outside use (status: open): In a 2023 SeverPost news item the ASRP found
 
 Not for outside use (status: open): A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate lineage is public record; no support for that activity was found. Editorial review is recommended.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports · **as of** 2025-08-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
 - **Say (EN):** Not for outside use (status: open): A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate lineage is public record; no support for that activity was found. Editorial review is recommended.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью ASRP.media 2025 года сказано, что названные компании продолжают обратную разработку технологий UAP. Публична только корпоративная история; подтверждения этой деятельности не найдено. Рекомендуется редакционная проверка.
@@ -544,7 +544,7 @@ Not for outside use (status: open): A 2025 ASRP.media interview says named compa
 
 Not for outside use (status: open): Not confirmed: a caption in a 2024 ASRP.media piece names ASRP among the partners of a neurointerface maker. The captioned picture, a screenshot of the maker's website, does not contain the word "partners". No partnership document is in memory.
 
-- **Status:** open · **source support:** not checked · **as of** 2024-12-18 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35-L41
 - **Say (EN):** Not for outside use (status: open): Not confirmed: a caption in a 2024 ASRP.media piece names ASRP among the partners of a neurointerface maker. The captioned picture, a screenshot of the maker's website, does not contain the word "partners". No partnership document is in memory.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: подпись в материале ASRP.media 2024 года называет ASRP среди партнёров производителя нейроинтерфейсов. На самой картинке, снимке сайта производителя, слова «партнёры» нет. Документа о партнёрстве в памяти нет.
@@ -558,7 +558,7 @@ Not for outside use (status: open): Not confirmed: a caption in a 2024 ASRP.medi
 
 Not for outside use (status: stated): A 2022 essay said NFT buyers could expect the token's price to increase significantly after a series of experiments and the publication of the findings. No token price history was found in memory. Do not repeat.
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2022-01-25 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -575,7 +575,7 @@ Not for outside use (status: stated): A 2022 essay said NFT buyers could expect 
 
 Not for outside use (status: open): Not confirmed: a 2022 digital-report.ru essay says that a number of scientific articles describe subjects who, after a lucid dream, recounted with remarkable accuracy how, for example, having left their body, they found themselves in an adjacent room where they had never been before the experiment. The essay gives no reference for this statement.
 
-- **Status:** open · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2022-01-25 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L33
 - **Say (EN):** Not for outside use (status: open): Not confirmed: a 2022 digital-report.ru essay says that a number of scientific articles describe subjects who, after a lucid dream, recounted with remarkable accuracy how, for example, having left their body, they found themselves in an adjacent room where they had never been before the experiment. The essay gives no reference for this statement.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в эссе на digital-report.ru 2022 года сказано, что в ряде научных статей описаны испытуемые, которые после осознанного сна с удивительной точностью рассказывали, как, например, выйдя из своего тела, оказывались в соседнем помещении, где до эксперимента никогда не были. Ссылки к этому утверждению эссе не даёт.
@@ -603,7 +603,7 @@ Not for outside use (status: open): Only ASRP reports a conference with Universi
 
 Not for outside use (status: open): A text by ASRP's founder in the ASRP press archive states that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly people; this is not supported by clinical evidence and is not medical advice. The ASRP paper it links is a study of lucid dreaming that treats pineal calcification within its hypotheses; it does not state that calcification is the main cause of sleep disturbance in elderly people. NOT FOUND: no ASRP sleep-deprivation study in the public archives as of 25 December 2026.
 
-- **Status:** open · **source support:** not checked · **as of** 2024-01-10 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2024-01-10 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L31
 - **Say (EN):** Not for outside use (status: open): A text by ASRP's founder in the ASRP press archive states that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly people; this is not supported by clinical evidence and is not medical advice. The ASRP paper it links is a study of lucid dreaming that treats pineal calcification within its hypotheses; it does not state that calcification is the main cause of sleep disturbance in elderly people. NOT FOUND: no ASRP sleep-deprivation study in the public archives as of 25 December 2026.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Текст основателя ASRP в архиве прессы ASRP утверждает, что кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых людей; клинических доказательств нет, это не медицинская рекомендация. Статья ASRP, на которую он ссылается, посвящена осознанным снам и рассматривает кальцификацию в рамках своих гипотез; что кальцификация — главная причина нарушений сна у пожилых людей, в ней не сказано. НЕ НАЙДЕНО: исследования ASRP о недосыпе в публичных архивах на 25 декабря 2026 года нет.
@@ -617,7 +617,7 @@ Not for outside use (status: open): A text by ASRP's founder in the ASRP press a
 
 The archived README of the press repository describes the whole archive, which includes the original set of 29 mentions from 2021–2024, as third-party press coverage; some of those 29 are texts written by ASRP people.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -664,7 +664,7 @@ Not for outside use (status: open): Not confirmed: a 2023 article by an ASRP aut
 
 Not for outside use (status: open): Not confirmed: in a 2025 ASRP.media interview the founder said that recognition of "cognitive-psionic abilities" and a "bioinformational model of health" radically revises the criteria for professional competence in clinical, integrative and "evidence-based" medicine. This is not supported by clinical evidence and is not medical advice. Keep out of every outside text.
 
-- **Status:** open · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L129-L136
 - **Say (EN):** Not for outside use (status: open): Not confirmed: in a 2025 ASRP.media interview the founder said that recognition of "cognitive-psionic abilities" and a "bioinformational model of health" radically revises the criteria for professional competence in clinical, integrative and "evidence-based" medicine. This is not supported by clinical evidence and is not medical advice. Keep out of every outside text.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в интервью ASRP.media 2025 года основатель сказал, что признание «когнитивно-псионических способностей» и «биоинформационной модели здоровья» радикально пересматривает критерии профессиональной состоятельности в клинической, интегративной и «доказательной» медицине. Клинических доказательств этому нет; это не медицинская рекомендация. Не использовать вовне.
@@ -678,7 +678,7 @@ Not for outside use (status: open): Not confirmed: in a 2025 ASRP.media intervie
 
 Not for outside use (status: open): Not confirmed: in a 2022 essay the founder wrote that a joint lucid-dream project with the RAS Institute of Higher Nervous Activity "is developing successfully". No later document in memory shows the joint experiment completed or published.
 
-- **Status:** open · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2022-01-25 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L7
 - **Say (EN):** Not for outside use (status: open): Not confirmed: in a 2022 essay the founder wrote that a joint lucid-dream project with the RAS Institute of Higher Nervous Activity "is developing successfully". No later document in memory shows the joint experiment completed or published.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в эссе 2022 года основатель писал, что совместный с Институтом высшей нервной деятельности РАН проект об осознанных снах «успешно развивается». Ни один более поздний документ в памяти не показывает, что совместный эксперимент завершён или опубликован.
@@ -692,7 +692,7 @@ Not for outside use (status: open): Not confirmed: in a 2022 essay the founder w
 
 Not for outside use (status: open): Not confirmed: in a 2022 interview the founder said his team had presented a report at the SPCN 2022 conference stating that monitoring and correcting the rhythms of the human body makes it possible to predict many diseases and even prevent them. Neither the report nor any disease-prediction data is in memory, so this is unverified and not medical advice.
 
-- **Status:** open · **source support:** not checked · **as of** 2022-12-21 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2022-12-21 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L35
 - **Say (EN):** Not for outside use (status: open): Not confirmed: in a 2022 interview the founder said his team had presented a report at the SPCN 2022 conference stating that monitoring and correcting the rhythms of the human body makes it possible to predict many diseases and even prevent them. Neither the report nor any disease-prediction data is in memory, so this is unverified and not medical advice.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: в интервью 2022 года основатель сказал, что его команда представила на конференции SPCN 2022 доклад, где говорится, что отслеживание и коррекция ритмов человеческого организма позволяют предсказать появление многих заболеваний и даже избежать их. Ни доклада, ни данных о прогнозе болезней в памяти нет, поэтому это не проверено и не является медицинской рекомендацией.
@@ -706,7 +706,7 @@ Not for outside use (status: open): Not confirmed: in a 2022 interview the found
 
 Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to partially synchronize dreams ... We managed to combine dream elements in a group of seven people." The team's 2024 paper on dream synchronisation reports 8 participants, compares two periods and describes no control group.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

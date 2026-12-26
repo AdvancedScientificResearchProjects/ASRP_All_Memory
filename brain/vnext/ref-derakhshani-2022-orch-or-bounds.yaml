@@ -47,15 +47,15 @@ statements:
     source:
       source_id: s-c8e8e70e746e54f191276ce766a3d3499df06d8463aed47e6f14294bb4a19373
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -105,16 +105,16 @@ statements:
     source:
       source_id: s-c8e8e70e746e54f191276ce766a3d3499df06d8463aed47e6f14294bb4a19373
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-9d347b9089701d7cc96eae8e83453660604196693368aa54d7a92038f6759f5f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -124,4 +124,4 @@ statements:
     note: 'New version 2026-12-25: Say_en and say_ru: "an experimental search found" → a critical analysis that uses experimental
       results; "other versions remain untested" removed (not in the abstract); the condition "in all the cases analyzed" restored;
       the end of the claim brought to the words of the abstract.'
-checksum: 81dfc8ec35c545102ce1ba482be38d88523c83b63379dc8fa32a994fb8476442
+checksum: cf41a5f63ae02b680992efe854e55e7ccf853bdc990b6f34128ce1748a117eba

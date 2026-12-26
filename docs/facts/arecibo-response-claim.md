@@ -75,7 +75,7 @@ Not for outside use (status: stated): He reads the pictogram as describing a sil
 
 Not for outside use (status: stated): He sets the reply next to theories of silicon-based life and to 1969 research on silicon in carbon-based life.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-30 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

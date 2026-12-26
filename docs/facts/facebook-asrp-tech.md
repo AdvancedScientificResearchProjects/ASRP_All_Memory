@@ -28,7 +28,7 @@ Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is listed as active, w
 
 Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L183
 - **State of the source** https://www.facebook.com/asrp.tech/: not checked automatically
 - **Say (EN):** Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.

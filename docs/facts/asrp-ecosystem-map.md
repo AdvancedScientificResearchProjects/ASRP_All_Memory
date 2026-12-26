@@ -40,7 +40,7 @@ Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perpl
 
 Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 entries in its evidence-status sections are marked not verified.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -57,7 +57,7 @@ Not for outside use (status: stated): The ecosystem map is a self-portrait; more
 
 The ecosystem README lists 12 components as 'active development' (list dated 2026-Q2) - its own label for a working prototype, a patent application (not granted) or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -75,7 +75,7 @@ The ecosystem README lists 12 components as 'active development' (list dated 202
 
 The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -127,7 +127,7 @@ The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed a
 
 The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -160,7 +160,7 @@ The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal
 
 Not for outside use (status: stated): Document records of ecosystem-map hold 59 links to research from 9 documents (relation qualifies 30, disputed_by 15, same_topic 9, explains 4, supports 1; strength unknown 51, direct 7, thematic 1; target corners closed 51, hyperbolic-blood-plasma 2, research-hub 2, uap-reverse-engineering 2, hyperbolic-agricultural 1, hyperbolic-saccharomyces 1); document records verified: pending 9.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -177,7 +177,7 @@ Not for outside use (status: stated): Document records of ecosystem-map hold 59 
 
 Not for outside use (status: stated): As of 2026-12-24 (commit 60125a8) the knowledge files of ecosystem-map hold 48 claim-check findings: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3. Of them 39 check statements of the repository and 9 check what the knowledge files attribute to a source. The README says that statements of the repository about money (patron totals, sales, valuation) and legal-entity numbers are not recorded.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -194,7 +194,7 @@ Not for outside use (status: stated): As of 2026-12-24 (commit 60125a8) the know
 
 Not for outside use (status: stated): On 13 December 2026, at commit 7107d1e, the knowledge corner of ecosystem-map held 48 check findings: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3. Later that day ten of the 25 were re-labelled 'partly'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -211,7 +211,7 @@ Not for outside use (status: stated): On 13 December 2026, at commit 7107d1e, th
 
 Not for outside use (status: stated): Hub claim registry of ecosystem-map, as checked on 2026-12-11: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -228,7 +228,7 @@ Not for outside use (status: stated): Hub claim registry of ecosystem-map, as ch
 
 Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 51 sources (resolved 16, probable 35, unresolved 0; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -245,7 +245,7 @@ Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1
 
 Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub), as of 2026-12-12 (commit a50652d): 9 document records, 235 findings (core 66, raw 169; record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -262,7 +262,7 @@ Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1
 
 Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub), as of 2026-12-13: 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -279,7 +279,7 @@ Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1
 
 Not for outside use (status: stated): Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39, study-text 27. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -296,7 +296,7 @@ Not for outside use (status: stated): Findings of ecosystem-map by evidence leve
 
 Not for outside use (status: stated): Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39, study-text 27. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -313,7 +313,7 @@ Not for outside use (status: stated): Findings of ecosystem-map by evidence leve
 
 Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend has the check result 'unconfirmed' in the figure description and in the claims register (MARKET_REPO_CLAIMS.csv), but one gap entry marks it CONTRADICTED, citing a secondary report (Space.com) that AARO found no evidence that such programmes exist.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -330,7 +330,7 @@ Not for outside use (status: stated): The repository's '~$40M a year per technol
 
 Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access being 'already active'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -347,7 +347,7 @@ Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated
 
 Not for outside use (status: stated): At least seven pages of the ecosystem map record that their English and Russian texts differ. Among them, the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page words the title of press item 7 differently: how the exchange works and how you earn on it in English, types of venues and how to earn on them in Russian.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -381,7 +381,7 @@ Not for outside use (status: stated): The track record says a GFS early flag mat
 
 Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, patent applications (not granted, so no patent protection yet) or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines Banchenko-Market and the Mental Object; the related research and code records are closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -415,7 +415,7 @@ Not for outside use (status: stated): The research-and-IP page and the whitepape
 
 Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them a family of publications on ResearchGate, one of them self-published; of the two related research hub records, one is public and says that the hub's reports are mostly self-published and self-cited, the other is closed ASRP materials.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -448,7 +448,7 @@ Not for outside use (status: stated): The market pages grade their own outside f
 
 Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims listed, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -481,7 +481,7 @@ Not for outside use (status: stated): Across the README, the ecosystem page and 
 
 Not for outside use (status: stated): Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -498,7 +498,7 @@ Not for outside use (status: stated): Several pages limit their own statements: 
 
 Not for outside use (status: stated): Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the statement that cocoa stock rose by about 90% after the Banchenko-Market article are unconfirmed (cocoa prices did rise after August 2023, but no source connects the rise to the article), and the NFT 'now' figure is contradicted.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -515,7 +515,7 @@ Not for outside use (status: stated): Of the five figures the repository present
 
 Not for outside use (status: stated): As of 2026-12-24 three pages repeat one publication picture: eight canonical works on ResearchGate, by the README's count six journal articles, one article self-published by ASRP Science and one technical report (BCI; a journal article is in preparation). The README and the research-and-IP page grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused the automated check, and the PDFs are not kept in the repository.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -532,7 +532,7 @@ Not for outside use (status: stated): As of 2026-12-24 three pages repeat one pu
 
 Not for outside use (status: stated): The media page's frequency ladder sets about 1M viewers as the target for a YouTube explainer and marks it as in development; it is not measured reach. The channel figures the media page and the README print, graded STATED and dated the second quarter of 2026, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok @asrp.tech 6 014 followers, and every other TikTok or YouTube channel for which the page prints a number is under 400 followers or subscribers.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -599,7 +599,7 @@ Not for outside use (status: stated): The README, the ecosystem page and the res
 
 Not for outside use (status: stated): As of 11 December 2026, the README named UAP reverse engineering as a research line, the ecosystem page listed the UAP study with NDA-tier materials for defense clients, and the track record named a federal first reader and a lineage to government craft programmes (graded NOT VERIFIED); the repository's own claim check found the premise that such programmes exist to be funded contradicted, on secondary evidence only.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -616,7 +616,7 @@ Not for outside use (status: stated): As of 11 December 2026, the README named U
 
 Not for outside use (status: stated): The repository's README and its detail pages define VERIFIED differently: the README legend says checked by an automated request, while the evidence-status sections of the detail pages say confirmed by an automated request or by a file in the repository; the README's own graph row is graded VERIFIED by counting a file.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -633,7 +633,7 @@ Not for outside use (status: stated): The repository's README and its detail pag
 
 Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories' valuation models of 2026-12-01. The totals are sums of component values, which the page calls indicative rather than simulated, and the page says its cost bases are not a market price.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -651,7 +651,7 @@ Model estimate in the ecosystem valuation page: the computed asset core (Agents 
 
 Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement ranges. The page, as read on 2026-12-24, is internally inconsistent: the scenario figure it embeds shows the base scenario as 3-5 million USD, and the conservative range appears as 0.8-1.5 (figure), 1.2-2 (evidence table) and 1.5-2.2 million USD (scenario table).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -668,7 +668,7 @@ Model scenario in the ecosystem valuation page: the ecosystem aggregate, base sc
 
 Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17 sibling repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50 values of the sibling repositories' own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives 1.03 million as newly measured in that run). This is a cost basis, not a market value.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -686,7 +686,7 @@ Model estimate in the ecosystem valuation page: the measured repository portfoli
 
 Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -770,7 +770,7 @@ Not for outside use (status: stated): About 165 thousand USD from patrons is the
 
 Not for outside use (status: stated): The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -787,7 +787,7 @@ Not for outside use (status: stated): The roadmap's 'published' tick for the pla
 
 A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interview pages on asrp.media (the site's sitemap, read on 25 December 2026, has 20 interviews and the section page), and 20 sections of the learning platform (its sitemap, read on the same day, counts service and legal pages among them), 8 open research articles and 4 open course pages on arcanum12th.education.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -820,7 +820,7 @@ Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites
 
 The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families, none granted, and 3 US copyright registrations); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -871,7 +871,7 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 
 The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so the README puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -889,7 +889,7 @@ The ecosystem valuation page gives stated product orders and sales of 38,240 USD
 
 The ecosystem README no longer counts 7 research studies: it lists 5 public studies of the 14 in the ASRP Research Hub, with the status the Hub gave on 2026-12-21 - UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available) - and says the other 9 are private and not named, although its list of research repositories does name one of them as a private repository; the Plants and Fish Caviar studies are still listed there but marked 'not counted as a study by the Research Hub'. On 2026-12-24 the Hub changed the status of UAP reverse engineering to 'Descriptive results'; the README still gave the earlier status when checked on 2026-12-25. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration) including Plants and Fish Caviar and excluding QTDSA.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

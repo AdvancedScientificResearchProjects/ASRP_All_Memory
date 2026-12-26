@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The review reports that placebo effects, which are mediated by learning, expectations and social cognition among other processes, are associated with changes in autonomic and brain measures. Our reading, not a statement of the review: studies that use such outcomes should measure and control expectation.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Tor D. Wager; Lauren Y. Atlas
 - **Publisher:** Springer Science and Business Media LLC
 - **Archive:** unknown
@@ -28,7 +28,7 @@ The review reports that placebo effects, which are mediated by learning, expecta
 
 Crossref: Nature Reviews Neuroscience 16(7):403-418, published online 19 June 2015; 821 citing works in Crossref on 2026-11-20. A review article (the abstract calls it "an empirical review"), outside ASRP.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1038/nrn3976
 - **Say (EN):** External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.
 - **Говорить (RU):** Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci. 16:403.

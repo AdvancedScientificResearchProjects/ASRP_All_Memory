@@ -205,22 +205,22 @@ statements:
     source:
       source_id: s-df71fb569ccfbc1cc0ecd525e5a23cb180d66a702302f751c48bc4421f565ee1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-d2ab421e13d3430421305dba41d4c565f56e62768cac8998179c187072b2fa79
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-c7d8919377dabb10d424d25b765972e2a4518af3b4cd211ec7f78312d875a76e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -230,4 +230,4 @@ statements:
     note: 'New version 2026-12-25: The short lines now name the hub, the number of applications and the date limit in the
       words of the hub README, because the earlier lines did not say which filings they meant or as of when. One of the 7
       applications, the PCT one, is listed there as deemed withdrawn since 2026-05-12.'
-checksum: 8305593633830e06488c00781d0925cea038ef4f96fe5b4aefc2b4150ac85307
+checksum: 7fed8247fe8dbbf318ba3be7091f1fb6c6df04e494f074393741a5b648734be2

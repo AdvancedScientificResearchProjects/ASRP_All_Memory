@@ -47,22 +47,22 @@ statements:
     source:
       source_id: s-b581c1236063ed77288f7d724fb36cc1555e491a6516c93ac6008818d2c7dd67
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-82598b76eecb0d92a33001d3d6846faf782e35ad09a0bfcbe811328736754217
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-64ecab35059430154c2968914629946c318d773647acb35858893fee93e7c58a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -72,4 +72,4 @@ statements:
     note: 'New version 2026-12-25: The application is no longer called Chernobrov''s own: the archive names two inventors,
       Frolov and Chernobrov (articles_and_patent.md:345, added); the line on the legal status (:350) is added. The status
       of the application is not changed.'
-checksum: 2a3a3cf9c91f01c634162837c67913b1926ea2fc80757a7af8fe48be3ca994fa
+checksum: 6ab062f2c0a63398b7d744cc3927e711febf5d36bb6b695da1a6302c898b92ad

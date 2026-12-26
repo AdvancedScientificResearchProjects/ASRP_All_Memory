@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#article-series-how-i
 
 In parts two, eight and nine a photo caption names the author of the articles as 'Lord Banchenko Denis Yurievich', and the hashtags include #LordDenisBanchenko; the metadata field author_id is empty.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -28,7 +28,7 @@ In parts two, eight and nine a photo caption names the author of the articles as
 
 Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -45,7 +45,7 @@ Not for outside use (status: stated): Some English Wikipedia links in the series
 
 The metadata gives the licence CC BY 4.0 and marks the material as free public material from the source export, with copyright belonging to the original authors or right holders; the repository NOTICE says that third-party material is not covered by the licence.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L48
 - **Say (EN):** The series "How I found my way home" is published as free public material under CC BY 4.0; copyright belongs to the original authors or right holders. Third-party material in it is not covered by that licence.
 - **Говорить (RU):** Серия «Как я нашёл дорогу домой» опубликована как свободный публичный материал по лицензии CC BY 4.0; авторские права принадлежат первоначальным авторам или правообладателям. На сторонние материалы в ней эта лицензия не распространяется.
@@ -59,7 +59,7 @@ The metadata gives the licence CC BY 4.0 and marks the material as free public m
 
 Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -91,7 +91,7 @@ Not for outside use (status: stated): Part ten gives the author's view on silico
 
 Part ten II is mostly encyclopedic background on the Cosmopoisk association (founded 1980), the CAUS disclosure group (1977) and a 1979 newspaper report on CIA UFO files, with a personal note about the author's childhood reading.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L1
 - **Say (EN):** The second text of part ten of the series "How I found my way home" collects background on UFO research groups and disclosure lawsuits.
 - **Говорить (RU):** Второй текст десятой части серии «Как я нашёл дорогу домой» собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
@@ -105,7 +105,7 @@ Part ten II is mostly encyclopedic background on the Cosmopoisk association (fou
 
 Part two recounts two episodes earlier than the Arecibo message: the radio transmission of the words 'Peace', 'Lenin' and 'USSR' from Evpatoria in November 1962, which the text calls a precursor to interstellar radio messages while noting that the experiment did not aim to communicate with extraterrestrial civilizations; and an 1876 book by Edvard Neovius, a military engineer born in Helsingfors (now Helsinki), which proposed light signals for contact with possible inhabitants of Mars.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -122,7 +122,7 @@ Part two recounts two episodes earlier than the Arecibo message: the radio trans
 
 Part four presents UK Ministry of Defence UFO files released through 2010 and a 2020 US Department of Defense announcement of a UAP task force as evidence that governments take the topic seriously.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2021-06-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -139,7 +139,7 @@ Part four presents UK Ministry of Defence UFO files released through 2010 and a 
 
 Parts six and seven describe the history of the Area 51 test site and the account of Bob Lazar.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2021-06-21 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3
 - **Say (EN):** Parts six and seven of the series "How I found my way home" cover Area 51 and the Bob Lazar story.
 - **Говорить (RU):** Шестая и седьмая части серии «Как я нашёл дорогу домой» посвящены Зоне 51 и истории Боба Лазара.
@@ -153,7 +153,7 @@ Parts six and seven describe the history of the Area 51 test site and the accoun
 
 Overview of the arc: part 1 the Arecibo message and an alleged reply; part 2 the 1962 radio message from Evpatoria and an 1876 book on contact with extraterrestrial civilizations; part 3 the alleged reply and a second pictogram; part 4 official UK/US government UFO/UAP records; part 5 the author's childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc claims; part 9 the 'genetic bracelet' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk, CAUS and a Soviet popular-science publisher.
 
-- **Status:** documented · **source support:** not checked · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L3
 - **Say (EN):** The series "How I found my way home" moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.
 - **Говорить (RU):** Серия «Как я нашёл дорогу домой» идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям о других цивилизациях.
@@ -180,7 +180,7 @@ The series consists of 11 documents (parts one to ten plus a separate 'part ten,
 
 No passage explaining what 'my way home' means was found in the eleven texts of the series (parts one to ten, part ten in two texts; searched 2026-11-20); the title is not elaborated.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L1-L97
 - **Say (EN):** In the eleven texts of the series "How I found my way home", searched on 20 November 2026, no passage was found that explains what "my way home" means.
 - **Говорить (RU):** В одиннадцати текстах серии «Как я нашёл дорогу домой» при поиске 20 ноября 2026 года не найдено места, где объясняется, что значит «дорога домой».
@@ -194,7 +194,7 @@ No passage explaining what 'my way home' means was found in the eleven texts of 
 
 The first text of part ten ends with the words 'To be continued...'. The document set also holds 'Part ten Part II', with the same publication date (2021-06-30), and no part after it (as of 2026-12-25).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L65
 - **Say (EN):** In the series "How I found my way home", part ten ends with "To be continued..."; a second text, "Part ten Part II", has the same date, 30 June 2021. The ASRP document set holds no part after it (as of 25 December 2026).
 - **Говорить (RU):** В серии «Как я нашёл дорогу домой» десятая часть кончается словами «Продолжение следует…»; второй текст, «часть десятая часть II», имеет ту же дату, 30 июня 2021 года. Более поздних частей в наборе документов ASRP нет (на 25 декабря 2026 года).

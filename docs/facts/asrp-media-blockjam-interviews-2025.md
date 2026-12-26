@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Two organisers of the BlockJam hackathon in Berlin say it ran five days: Siamon Piazolo contrasts this with a 24- or 48-hour hackathon and says that winners get six months in an incubator "with funding and our support"; Chang Cao contrasts it with two or three days and says they "saw the last year in Prague" the first Theta Hackathon and this year wanted to make everything bigger and organise a hackathon themselves. The questions and answers of neither interview mention ASRP's project or result, although the published descriptions of both name "the role of ASRP's dream data".
 
-- **Status:** stated · **source support:** not checked · **as of** 2025-10-07 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2025-10-07 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -28,7 +28,7 @@ Two organisers of the BlockJam hackathon in Berlin say it ran five days: Siamon 
 
 Two short interviews recorded for ASRP.media at the THETA EuroCon conference and BlockJam hackathon in Berlin and available in English and Russian, published 2025-09-10 (Chang Cao; the interviewer introduces himself as Mykhailo Kapustin, CTO and co-founder of ASRP) and 2025-10-07 (Siamon Piazolo; the interviewer is not named in the text). Both organisers are asked three similar questions: what makes the hackathon stand out, what participants gain from it, and what is planned for the conference and the Theta cloud platform.
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-10-07 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2025-10-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L3-L19
 - **Say (EN):** ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
 - **Говорить (RU):** Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.

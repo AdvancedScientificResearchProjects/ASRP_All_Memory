@@ -49,20 +49,20 @@ statements:
       relation: cited
       support: unknown
       availability: unavailable
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-417dae5c64b463b88703ef9c2da2bb3d26b2cbe2515246670317d915004e6d1c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-444e0f2440cbf7813e417df88e93365dff238a97146b1d45d6e15d3eea99f5dc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -113,8 +113,8 @@ statements:
       source_id: s-0070579d83d60d20b5e8a20e239ac65681b521634f2a3d2306926f76828f0fcd
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,4 +123,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Wording now names the profile and dates the refused request (2026-12-24); the refusal was
       reproduced on 2026-12-25, the 2026-11-19 course count could not be re-checked.'
-checksum: 40516b51d072f3552b35adf32dee461bf5119fc5600a1e3560789d79973d4290
+checksum: 4dce140dac07bfbe1f9532a252c6d9454e41d74935e7e8e4d4cd3676c9fe7bab

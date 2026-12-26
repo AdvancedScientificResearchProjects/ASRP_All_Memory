@@ -46,15 +46,15 @@ statements:
     source:
       source_id: s-38ff3adda35f58e54d03624a462091e57bf321e23d5358acb0ca595a2cebb0bc
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -110,4 +110,4 @@ statements:
       publisher: Elsevier BV
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 8e714cea5ba0b52415b7b4c0e708608bb4b89286989f21d6e5a70b9451891949
+checksum: 4c206caea17d23c4715a36fbdcb0211cf8ad5557e1d55fb7ed2140f555a02b2f

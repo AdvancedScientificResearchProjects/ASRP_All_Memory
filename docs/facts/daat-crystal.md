@@ -24,7 +24,7 @@ No verified state: the project reports crystals booked with shipment pending (ow
 
 DAAT Crystal: a product name in the public ASRP ecosystem map, which describes it as a stack of crystal + Inspira-X + neurointerface [stated], links it to the patent applications KZ 2025/1095.1 (FBHFS) and KZ 2026/0347.1 (ASRP.drift), neither granted, and says that no results are published. The asrp.tech project pages read on 2026-12-25 present a DAAT Crystal study, not a product, and do not mention the stack. No spelled-out form of DAAT as an abbreviation was found in the public ASRP repositories searched on 2026-12-25; a school text dated 2020-10-21 uses the name "DAAT or Artificial Sephira" for an auction and shows a "Crystal DAAT Ver. 2.0", without saying whether it is the same product.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

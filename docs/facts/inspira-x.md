@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/inspira-x.md) · [definiti
 
 The Research Hub lists the Inspira-X study as planned, while the ecosystem map lists the Inspira-X product under active development; the one article linked to the study in the Research Hub is self-published under ASRP's own imprint, and no independent peer review of it is documented.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/inspira-x.md#L34
 - **Say (EN):** As of 24 December 2026 the ASRP Research Hub lists the Inspira-X study as planned, while the ASRP ecosystem map lists the Inspira-X product under active development; the one article linked to the study in the Research Hub is self-published under ASRP's own imprint, and no independent peer review of it is documented there.
 - **Говорить (RU):** На 24 декабря 2026 года Research Hub ASRP числит исследование Inspira-X запланированным, а карта экосистемы ASRP относит продукт Inspira-X к активной разработке; единственная статья, связанная с исследованием в Research Hub, издана в собственном импринте ASRP, и независимое рецензирование этой статьи там не задокументировано.
@@ -42,7 +42,7 @@ Not for outside use (status: stated): ASRP's own imprint ASRP Science published 
 
 Not for outside use (status: stated): The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown

@@ -47,9 +47,9 @@ statements:
     source:
       source_id: s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -64,4 +64,4 @@ statements:
       the channel''s address; the date was read on the public web page of the channel, whose address is not written here because
       the visibility rule of the memory keeps messenger addresses out of public files.'
     verified_by: agent:relready-2026-12-25
-checksum: b1afc6824cb567edff32393825f42611c6b74305058c39b35adcbc0a952d9d2a
+checksum: bb2523dac69eda1664a4b3e9b2893dcf035d44bd9a50212a5d682ccd20ffb9f0

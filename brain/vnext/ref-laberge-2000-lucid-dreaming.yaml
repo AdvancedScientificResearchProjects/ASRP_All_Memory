@@ -107,27 +107,27 @@ statements:
       source_id: s-caf6e7a06ed0a442edd14989c9dad396ecf90e4fef8c907f9451a6e221b8da89
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2aa5f31b5eb3b6222e7930402de8db894e50546f3c2d9b346bbfdfde12674784
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     - source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     - source_id: s-e7e26f8adf8d690c1e8e2366afec141adfeaf67a03a88bdf676812e1a7cd9ad5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -144,4 +144,4 @@ statements:
       Rem Sleep''). New version 2026-12-25: The words "not an experiment" are removed from the sentence about the publisher:
       the publisher page gives only the label "Brief Report". An archived copy of the page (23 June 2025), which carries the
       label, is added because the live page answers 403.'
-checksum: 4e8c638ae8ed3662220607a81a6baeb7c8ea1cd775c18c1006723ebd5a1a4100
+checksum: 0d7b47e6a91187a8167d3c255ed767e9aaf80d77c891cb58a3303566350e3470

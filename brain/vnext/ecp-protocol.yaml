@@ -49,28 +49,28 @@ statements:
     source:
       source_id: s-8b33644b681d6d9357145dbcd6a0390b161468e52e7755e4154ddc344d8b9391
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-122bbb31264a0ddbd477584bca805465903728f890e689dac163ae8e9c2e27b2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5e8769ed41c7d26424b41635a14b711aea5fe9749baceddf4f609e77af3c910e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     - source_id: s-243bac6905f5a72e7db774c876e732aca4221ad47725aee8058dbeec4d3cf6e3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -83,4 +83,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: ECP-2026-04-04 is the label of one session, not of the protocol; the summary 7 / 2 / 1
       is attributed to the report, whose own table gives 6 / 2 / 2; public sources replace the closed reference.'
-checksum: 4c322e6bf209d89b9923801afe18e3d951ac96a6d83589613ce738fe78f007fa
+checksum: 0bdcc044d9b1b1edfc0cd987d01be54719b563418f91f112e1d6a924aeb7d6d1

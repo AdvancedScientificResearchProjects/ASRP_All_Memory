@@ -59,7 +59,7 @@ Not for outside use (status: stated): Disease-risk prediction wording in this in
 
 Gorelik contrasts shared dreaming, where he says it is still very premature to talk about conclusions, with what he treats as established: external rhythmic influences (light, sound, temperature; he names electromagnetic waves as one example) affect sleep phases; light is the most effective signal supporting circadian rhythms; people isolated from natural light and clocks showed a roughly 24-hour cycle (25 hours in one dark-room experiment). He adds ideas of his own: that the body's microflora is also synchronised with the daily rhythms ("I think"), and a "Bermuda Triangle" sound-vibration hypothesis he himself calls unconfirmed.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-05-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-05-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

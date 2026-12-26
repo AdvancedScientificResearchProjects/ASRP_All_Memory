@@ -48,16 +48,16 @@ statements:
     source:
       source_id: s-ec6276be01cc1fe01d9e9f3386ee7df933fa4ea28c23f16705011b02af5ea413
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f774e9ed173ee48a03d62310b8ffd750e66db43351021854af3b62ac9f22dd60
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -161,28 +161,28 @@ statements:
     source:
       source_id: s-ec6276be01cc1fe01d9e9f3386ee7df933fa4ea28c23f16705011b02af5ea413
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f774e9ed173ee48a03d62310b8ffd750e66db43351021854af3b62ac9f22dd60
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a0f68d15f66f6fff66a9fb0f18967d671eeab6dcdcda6aa66a0532fbe8e67de8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-de4662255b75ea8ebb91d28275671508b0c0b491982863dad485e4e5a8dacb11
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -192,4 +192,4 @@ statements:
     note: 'New version 2026-12-25: Removed the statements that the campaign story, its FAQ and the course reading list quote
       or hold the review: the references do not carry them and the files could not be opened; the quotation is brought to
       the words of the abstract and the two 2020 studies now have references.'
-checksum: 823dde90aa516e2b5058c0f372bfdb1453e6ad404c6912133e825c8920136f36
+checksum: 358c32206aeea5ce8b25700c82bb1aff6486a410f65da2203b464f6adb3c4bee

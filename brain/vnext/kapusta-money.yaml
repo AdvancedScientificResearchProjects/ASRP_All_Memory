@@ -97,28 +97,28 @@ statements:
     source:
       source_id: s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: true
       level: LEVEL_U
     - source_id: s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -133,4 +133,4 @@ statements:
       EN and RU, has no word about a rating); the project is named, the negative is attributed and dated, and the activity
       counter is marked as resting on internal materials. Also: "only" removed from say_en and say_ru: the claim does not
       have it and the internal materials do not establish that nothing else exists.'
-checksum: b90d6a5512d185d8983439ca75366970cc0fb890477f7f160b68bd3f1e854f34
+checksum: 5ace3f6e8ffe8c82154d93742f5099bd654271d0ae69d3bf6965ad6cbe9340b3

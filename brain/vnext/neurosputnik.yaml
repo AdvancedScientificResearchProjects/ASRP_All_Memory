@@ -44,9 +44,9 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -60,4 +60,4 @@ statements:
     note: 'New version 2026-12-25: "No repo docs" removed: the public media-documents repository has an ASRP.media interview
       that describes NeuroSputnik; "neurotechnology lab" replaced by the wording of the page; the Russian line now says "partner
       for joint work", as the English one does.'
-checksum: e0aef86dba833ac76342f34134a4372b2603a495cad3307b2eda0652c2486cd2
+checksum: 1f5eb7f652660042f03f97ca0e1df20062933c925b2a5225bb25d88c84101a87

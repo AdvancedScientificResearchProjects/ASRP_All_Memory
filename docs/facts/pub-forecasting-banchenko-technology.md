@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#forecasting-paper-ba
 
 Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -28,7 +28,7 @@ Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/
 
 References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik, Fan and Tan, Erlacher) and an article on Stephen LaBerge's techniques and research (reference 28); reference 56 is a 2020 fragment of the school course 'The Art of Lucid Dreaming - The First Gate' on arcanum12th.education; references 37-42 are pieces on the media sites samara.aif.ru, mospravda.ru, kp.ru and digital-report.ru. The introduction says: 'the mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 'Banchenko-Technology' forecasting paper cites ten 2023 pieces of ASRP's own media outlet: nine interviews on sleep and dreams and one article on Stephen LaBerge's techniques and research.
 - **Говорить (RU):** Статья 2024 года о прогнозировании по «Banchenko-Technology» ссылается на десять материалов собственного медиа ASRP за 2023 год: девять интервью о сне и сновидениях и одну статью о техниках и исследованиях Стивена Лабержа.
@@ -55,7 +55,7 @@ Not for outside use (status: documented): The paper's sentence about inflation a
 
 Methods, as stated: a multilingual 'Dream Diary' web application; a contract with a news portal for direct news transfer; daily stock-price requests; an 'Event Diary' kept by participants; then marker extraction and a similarity index by the matching model, with a notification to confirm a match. For a match with a personal event the user is asked to confirm it; matches with news were processed internally. Users can attach a news link to 'prove the prophetic nature' of a dream and receive bonuses. No counts of users, dreams matched or confirmations are given for this pipeline.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -72,7 +72,7 @@ Methods, as stated: a multilingual 'Dream Diary' web application; a contract wit
 
 Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -102,7 +102,7 @@ Not for outside use (status: documented): An earlier three-year diary series fro
 
 Not for outside use (status: stated): The paper's R2 of 0.111 cannot be rebuilt from its printed table (0.187 from the ten rows); with ten rows neither value would be significant, and the figure caption gives no p-value.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -119,7 +119,7 @@ Not for outside use (status: stated): The paper's R2 of 0.111 cannot be rebuilt 
 
 Not for outside use (status: documented): The paper proposes four untested ideas about how dreams could carry information about the future.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper proposes four untested ideas about how dreams could carry information about the future.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает четыре непроверенные идеи о том, как сны могли бы нести информацию о будущем.
@@ -159,7 +159,7 @@ Not for outside use (status: documented): Never quote the paper's passages on to
 
 For 'event predictability' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers [34], [35] and [36] match the reference list.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The section on event predictability in the 2024 'Banchenko-Technology' paper rests on three published reviews by other authors; one of them, a 2015 meta-analysis of 90 experiments, reports a very small pooled effect (Hedges g = 0.09).
 - **Говорить (RU):** Раздел о предсказуемости событий в статье 2024 года о «Banchenko-Technology» опирается на три опубликованных обзора других авторов; один из них, метаанализ 90 экспериментов 2015 года, сообщает очень малый суммарный эффект (g Хеджеса = 0,09).
@@ -173,7 +173,7 @@ For 'event predictability' the paper leans on three outside reviews, paraphrasin
 
 Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2024 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -189,7 +189,7 @@ Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119
 
 The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept p = 0.097, 'price at the moment' p = 0.323, exporter/domestic market p = 0.527; three further price rows are printed without test values. Table 3 (outcome: the direction of the market change seen in the dream): intercept p = 0.486, stock index p = 0.788, inflation rate p = 0.230, key rate p = 0.339, political events p = 0.906, 'Black Swans' p = 0.928. The caption of Figure 7 (actual price change against the direction seen in the dream) gives R2 = 0.111 and no p-value. No coefficient with a printed p-value is significant at 0.05, and every printed 95 % interval includes zero.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** In the paper's two regression tables no coefficient with a printed p-value is significant at the 5 % level. For the actual change in share price against the direction seen in the dream, a figure caption gives R² = 0.111 and no p-value; the paper's data table has ten rows (December 2022 to August 2023).
 - **Говорить (RU):** В двух регрессионных таблицах статьи ни один коэффициент с приведённым p-значением не значим на уровне 5 %. Для фактического изменения цены акций в зависимости от направления, увиденного во сне, в подписи к рисунку дано R² = 0,111 без p-значения; в таблице данных статьи десять строк (декабрь 2022 — август 2023 года).
@@ -203,7 +203,7 @@ The regression tables are extractable text. Table 1 has ten rows dated 21.12.202
 
 The first page of the forecasting paper (publisher PDF) prints: received 21 June 2024, accepted 30 June 2024, publication date 4 July 2024. Crossref gives 2024-06-30 as the date of online publication, the same day as the printed acceptance; its record was created on 2024-07-05.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown

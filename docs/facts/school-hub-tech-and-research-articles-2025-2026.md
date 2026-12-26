@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · c
 
 "My personal exam: how I built an MVP LLM agent on Google ADK" (hub record dated 2025-10-16) describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents.
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-10-16 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2025-10-16 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
 - **Say (EN):** According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by then already supporting students on the Arcanum12th platform.
 - **Говорить (RU):** По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам на платформе Arcanum12th.
@@ -55,7 +55,7 @@ Not for outside use (status: stated): Docling is a general document-conversion t
 
 Five Russian beginner texts on electronics (RS latch, I2C bus, communication protocols, bits and bytes, "Electronics and Microelectronics") are each attached to a different course id, and their metadata names no author. The first four are typed as lessons and dated 2025-08-10; the fifth has no type and no publication date. Three of them (I2C bus, communication protocols, bits and bytes) carry numbered reference marks; the other two have none.
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md#L1
 - **Say (EN):** The school has beginner lessons on digital electronics in Russian.
 - **Говорить (RU):** У школы есть уроки для начинающих по цифровой электронике на русском языке.
@@ -69,7 +69,7 @@ Five Russian beginner texts on electronics (RS latch, I2C bus, communication pro
 
 The Jambonz article, by ASRP's CTO, says that ASRP conducts applied research in artificial intelligence, neurointerfaces and cognitive technologies, "including dream analysis and modeling human perception".
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-10-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2025-10-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md#L9
 - **Say (EN):** A 2025 ASRP engineering article on voice AI names dream analysis among ASRP's research fields.
 - **Говорить (RU):** Инженерная статья ASRP о голосовом ИИ (2025 год) называет анализ снов среди направлений исследований ASRP.
@@ -83,7 +83,7 @@ The Jambonz article, by ASRP's CTO, says that ASRP conducts applied research in 
 
 Articles on Google ADK integration, LM Studio, agent infrastructure and Jambonz are written in the first person by Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three further telephony articles, credited to him in their metadata, were added to the hub directly rather than migrated from the school CMS.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md#L2
 - **Say (EN):** ASRP's CTO publishes practical engineering articles on the school site.
 - **Говорить (RU):** Технический директор ASRP публикует на сайте школы практические инженерные статьи.
@@ -146,7 +146,7 @@ Not for outside use (status: stated): The "time as medicine" article is a statem
 
 A collection neuron for 21 hub items outside the esoteric layer (18 with record dates of 2025-2026; three telephony articles have no date in their records and were added to the hub on 2026-07-24): five beginner electronics lessons in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling, LM Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles (Jambonz voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml#L8
 - **Say (EN):** The public document hub of the Arcanum12th school also holds engineering lessons and articles on electronics, AI agents and telephony, most of them with record dates of 2025-2026.
 - **Говорить (RU):** В открытом хабе документов школы Arcanum12th есть и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии; у большинства из них даты записей — 2025–2026 годы.

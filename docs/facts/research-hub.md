@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#asrp-research-hub--r
 
 The GitHub repository ASRP_Research_Hub is public and was updated on the day of the check, 2026-12-24.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** github.com
 - **Archive:** unknown
@@ -44,7 +44,7 @@ Not for outside use (status: stated): Independent literature supports the first 
 
 Not for outside use (status: stated): Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 57 (57 on the source's own text); 4 failed the strict check.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -144,7 +144,7 @@ Not for outside use (status: stated): Core of research-hub rests on 10 sources, 
 
 Not for outside use (status: stated): The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they share authors with the programme and are not independent validation, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift any claim above E1. Of the 11 works in the hub registry as of 24 December 2026, 3 are self-published by ASRP and 6 appeared with outside publishers.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -161,7 +161,7 @@ Not for outside use (status: stated): The hub's reports are ASRP's own publicati
 
 Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the hub describes the few above-chance results as single runs or single frames. The blood-plasma report also has above-chance batch results over 3 runs per provider: channel 19 was picked in 7 of 15 verdicts by GPT-5 and in 8 of 15 by Perplexity, against a 33% baseline; the report calls its sample too small for significance testing, and channel 19 was always sample B. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -194,7 +194,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 
 Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -227,7 +227,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 2 studies): the percipient (ECP) sessions of the UAP study (2026-04-04, blinding compromised for two of three percipients, scoring after disclosure, no chance baseline) and of the plant study (2026-06-30, blind, but codes assigned afterwards and no objective metric) can only generate hypotheses. — agree: hyperbolic-agricultural, uap-reverse-engineering. Not covered: the blind survey in ASRP article 003, compared with chance and at chance level (6 of 10 correct, one percipient, p ≈ 0.38).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -276,7 +276,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 3 studies): 
 
 Not for outside use (status: stated): One ASRP study (blood plasma) found that LLM image verdicts differed when the channel labels were visible, in a direction that varied by model; its report concludes that unblinded LLM results should not be used as evidence. The agricultural study computes no accuracy from its channel 17 review because it was not blind; it did not measure a bias. Blinding alone does not remove other cues.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -306,7 +306,7 @@ The Research Hub repository has been public since 19 December 2026; this does no
 
 The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI - 3 under ASRP's own prefix 10.66082 (ASRP Science, Crossref type dataset), 1 OSF preprint and 6 with outside publishers (4 typed journal-article, 2 typed proposal); the BCI technical review has no DOI.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 10 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L484
 - **Say (EN):** The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint.
@@ -363,7 +363,7 @@ The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP 
 
 The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/README.md#L52-L56
 - **Say (EN):** The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
 - **Говорить (RU):** Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 1 — «Descriptive results» (UAP), 1 — «Planned, no results» (сельское хозяйство), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT, ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не означает, что эффект доказан.

@@ -107,46 +107,46 @@ statements:
     source:
       source_id: s-351e9e4ded9f39fbdbd3d0dd652e25292903fe6a95361e2475894e3d546e1b14
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-7974bd0ab5eca0672640c3305194b2b8c87379d27edcb8aa3f3f50bda0e0eba1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-c3067ae613310a5fff4fa0eed2e9cdada4de35adca3218d5df655937195adf27
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ff99c889472abd20ac06028dc58147c00e2b52ee7fff8bc49f73d62eb33077a7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2c1c5ff29fbce70ece22bfa4538ada0d3717b40e3e163affcbcb5d2fd84c4cb5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-67d8c26e72fea53718cfb1d795d1d4e2b98a6e86880156fd4bf967d72c2161d8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -157,4 +157,4 @@ statements:
       and an NFT token); the January 2022 texts speak of funding and a token, not of a market, so say_en and say_ru are narrowed;
       the closed reference is replaced by public ones for every part. New version 2026-12-26: The claim now names the NFT
       token announced in the item of 2022-01-18 (article.en.md:13), which say_en and say_ru already mentioned.'
-checksum: b856e53ce9449ae8e010a5a9c3a880ade50a44b223a35d38427437ad11c85bac
+checksum: bafb3c4382fda8676ce7c820a2ce2999c28ecb88adf26d88568055249cda1e7f

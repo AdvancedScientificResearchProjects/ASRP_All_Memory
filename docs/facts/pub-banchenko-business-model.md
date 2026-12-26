@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (2 dated events) · 
 
 RePEc lists the OSF preprint 'The "Banchenko Business Model"' (RePEc:osf:osfxxx:3k7tn, DOI 10.31219/osf.io/3k7tn) as announced in two NEP reports of 2024-07-29: NEP-MAC (Macroeconomics), an issue of twenty papers chosen by its editor, and NEP-PAY (Payment Systems and Financial Technology), an issue of 29 papers chosen by its editor; both issue pages list the paper (pages read 2026-12-26). A NEP report announces new working papers that its editor selected by subject: inclusion is not peer review, and the text remains a preprint.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-07-29 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2024-07-29 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
 - **Say (EN):** The editors of two NEP subject reports on new working papers (NEP-MAC and NEP-PAY, issues of 29 July 2024, with 20 and 29 papers) included the "Banchenko Business Model" preprint. This is a selection by subject for an announcement list, not peer review, and the text remains a preprint.
 - **Говорить (RU):** Редакторы двух тематических рассылок NEP о новых работах (NEP-MAC и NEP-PAY, выпуски от 29 июля 2024 года, 20 и 29 работ) включили в них препринт «The Banchenko Business Model». Это отбор по теме для рассылки, а не рецензирование, и текст остаётся препринтом.
@@ -24,7 +24,7 @@ RePEc lists the OSF preprint 'The "Banchenko Business Model"' (RePEc:osf:osfxxx:
 
 Banchenko Business Model, OSF 3k7tn, is a preprint record (Crossref type posted-content, subtype preprint), posted 2024-06-27.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** osf.io
 - **Archive:** unknown
@@ -41,7 +41,7 @@ Banchenko Business Model, OSF 3k7tn, is a preprint record (Crossref type posted-
 
 Banchenko Business Model (NFT-funding variant) has the OSF preprint DOI 10.31219/osf.io/3k7tn (posted 2024-06-27). Two related OSF records with the same title have their own DOIs, both registered in May 2023: the registration 10.17605/OSF.IO/ZC23W and the project 10.17605/OSF.IO/A26JP.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

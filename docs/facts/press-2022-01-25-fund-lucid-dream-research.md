@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Historical references in the essay: an 1867 French book on dreams and how to direct them (title given in translation, author not named; it matches Hervey de Saint-Denys's "Les Rêves et les moyens de les diriger"), Freud's "Die Traumdeutung" (1900), Frederik van Eeden's 1913 "A Study of Dreams" (term "lucid dream", 352 dreams in the original; the essay says 52), a monograph by the historian Jacqueline Carroy (title given in translation; it matches "Nuits savantes"), and links to PLOS ONE 10.1371/journal.pone.0201246 (galantamine; Crossref: LaBerge, LaMarca, Baird, 2018) and Current Biology 10.1016/j.cub.2021.01.026 (real-time dialogue; Konkoly et al., 2021). The essay gives the two papers as links only; authors and years are from Crossref.
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2022-01-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -28,7 +28,7 @@ Historical references in the essay: an 1867 French book on dreams and how to dir
 
 Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2022-01-25 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -62,7 +62,7 @@ Not for outside use (status: stated): Risky wording: the 2022 essay told NFT buy
 
 Not for outside use (status: stated): Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-01-25 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2022-01-25 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -79,7 +79,7 @@ Not for outside use (status: stated): Unreferenced out-of-body verification clai
 
 Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archive marks the original live on 2026-07-10); it is an authored piece in an outside outlet, not independent reporting about ASRP.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5-L11
 - **Say (EN):** In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru.
 - **Говорить (RU):** В январе 2022 года Денис Банченко опубликовал на digital-report.ru эссе о финансировании исследований осознанных снов.

@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 He says that he ran into the house shouting while the object was drifting away towards the poplars, that on running back out he found only broken branches between the poplars in the direction it had flown, and, looking back, that his reaction was foolish: it would have been better to keep observing the object and then sketch it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -28,7 +28,7 @@ He says that he ran into the house shouting while the object was drifting away t
 
 Not for outside use (status: stated): He says the object was closest in shape to type P1 in a chart of UFO types reported by witnesses.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-18 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

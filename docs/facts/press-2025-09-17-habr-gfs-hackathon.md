@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency / The Future Is Here), 2025-09-17, Russian: the ASRP team presented the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025; claims no win or prize; the first subheading, not the headline, calls GFS "the first competitor of BlackRock's Aladdin"; says "more than twenty teams" took part and the team was the only one recording TikTok videos daily; describes inputs as dreams plus news, stock quotes, animal behaviour and DEFCON level; cites the 2024 Banchenko-Technology paper. No advertising label. Live 2026-12-25. The only ASRP-topic article among the ten publications on the author's Habr profile as of 2026-12-25 (the rest are engineering articles).
 
-- **Status:** stated · **source support:** not checked · **as of** 2025-09-17 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2025-09-17 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** habr.com
 - **Archive:** unknown

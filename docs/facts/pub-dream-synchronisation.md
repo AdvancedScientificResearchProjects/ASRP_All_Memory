@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#dream-synchronisatio
 
 The Consciousness Library (consciousnesslibrary.org) has records of four journal papers of the ASRP team and of two of the team's OSF preprints; its search for "Banchenko" gives 4 results, and 6 with the option "Include preprints" (pages read 2026-12-26). The journal papers are this dream-synchronisation paper (DOI 10.33140/iimj.02.01.06), the Moscow Economic Journal paper of 2023 (DOI 10.55186/2413046x_2023_8_8_414), the Japan Journal of Research paper of 2024 (DOI 10.33425/2690-8077.1119) and the Journal of Investment, Banking and Finance paper of 2025 (DOI 10.33140/jibf.03.01.03); the preprints are DOI 10.31219/osf.io/mgpxn and DOI 10.31219/osf.io/yq5wt. The record of the dream-synchronisation paper gives the topics Dreaming and Lucid dreaming, a sample size of 8 and the key finding that synchronisation during wakefulness influences dream content "but does not increase lucid dream frequency". The library states that it holds 72,130 articles aggregated from PubMed, OpenAlex, Europe PMC, bioRxiv and other databases, and marks its study descriptions "AI-extracted from the abstract": a record is a catalogue entry, not an expert assessment.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **State of the source** https://consciousnesslibrary.org/research?q=Banchenko: not checked automatically
 - **State of the source** https://consciousnesslibrary.org/research?q=Banchenko&preprints=1: not checked automatically
@@ -39,7 +39,7 @@ Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10
 
 In the paper's table of dream elements (eight participants) the number of dreams with joy, fear and surprise fell from the 30 days before the start of synchronisation (joint viewing of a TV series) to the 30 days after it (joy 10 to 1, fear 10 to 4, surprise 10 to 6), while dreams with anger and irritation rose from 0 to 5; the counts are not adjusted for the number of recorded dreams (164, then 202). The paper reads this as participants on average 'paying less attention to describing emotions' and notes that negative dreams increased in frequency for two participants, 'which might be related to personal experiences'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** Not everything moved one way: in the 30 days after the joint viewing began, the paper counted fewer dreams with joy, fear or surprise than in the 30 days before, but more with anger or irritation. Two of the eight participants had negative dreams more often, which the authors say might be related to personal experiences.
 - **Говорить (RU):** Не всё изменилось в одну сторону: за 30 дней после начала совместного просмотра в статье насчитано меньше снов с радостью, страхом или удивлением, чем за 30 дней до него, но больше снов с гневом или раздражением. У двоих из восьми участников негативные сны стали чаще; по словам авторов, это может быть связано с личными переживаниями.
@@ -53,7 +53,7 @@ In the paper's table of dream elements (eight participants) the number of dreams
 
 End matter of the paper: 'Limitations: There is a limitation of the study due to the number of subjects. Funding: No funding was received for this research.' The conflict-of-interest section names seven of the eight authors as declaring no conflict of interest and adds that 'All authors certify that they have no affiliations with or involvement in any organization or entity with any financial interest' in the subject matter. No ethics or consent statement is printed.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The 2024 dream-synchronisation paper states that it received no funding; its 'Limitations' section names one limitation, the number of subjects (eight participants).
 - **Говорить (RU):** В статье 2024 года о синхронизации снов указано, что финансирования не было; в её разделе «Ограничения» (Limitations) названо одно ограничение — число участников (их было восемь).
@@ -67,7 +67,7 @@ End matter of the paper: 'Limitations: There is a limitation of the study due to
 
 The article is open access under the Creative Commons Attribution License, copyright 2024 the authors (p. 18), so its text, table and five charts (pp. 9-15) may be reused with credit. The stimulus was the Netflix series 'The OA' (reference 2, p. 17), a third-party work; the licence notice covers the article and does not mention the series.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The 2024 dream-synchronisation paper is open access under a Creative Commons Attribution licence.
 - **Говорить (RU):** Статья 2024 года о синхронизации снов опубликована в открытом доступе по лицензии Creative Commons Attribution.
@@ -81,7 +81,7 @@ The article is open access under the Creative Commons Attribution License, copyr
 
 The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams 0.378 to 0.238, and the sentence 'Synchronization does not increase the number of lucid dreams' is printed three times; the abstract says the frequency 'remained stable'. Lucid dreams among the dreams featuring the group fell from 20 of 21 to 10 of 55.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The paper counts 62 lucid dreams among 164 recorded dreams in the 30 days before the shared viewing began and 48 among 202 in the first 30 days after it began, and itself concludes that synchronization does not increase their number. Its abstract describes the frequency as stable.
 - **Говорить (RU):** В статье 62 осознанных сна из 164 записанных за 30 дней до начала совместного просмотра и 48 из 202 за первые 30 дней после его начала; сами авторы делают вывод, что синхронизация не увеличивает их число. В аннотации частота названа стабильной.
@@ -95,7 +95,7 @@ The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 
 
 Not for outside use (status: documented): The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** Not for outside use (status: documented): The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
@@ -135,7 +135,7 @@ The Results section names the alternative itself: 'the potential impact of dream
 
 Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2024 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** osf.io
 - **Archive:** unknown
@@ -167,7 +167,7 @@ Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; Interna
 
 Table 1 of the paper counts dream elements in two periods, the 30 days before the start of synchronisation and the 30 days from its start (which include the shared viewing), as dreams (dreamers): energy flows 9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2), train 1(1) to 7(4), book 2(1) to 6(4). Of the other elements, some fell (car 8 to 4, kitchen 6 to 3, bed 12 to 6) and others rose (city 5 to 10, building 14 to 27, table 2 to 7). The authors' own summary says that images unrelated to synchronization 'remained largely unchanged or decreased' (p. 16). These are raw counts; the number of recorded dreams rose from 164 to 202 (p. 9).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** In Table 1 of the 2024 dream-synchronisation paper (eight participants), doors appear in 5 of 164 dreams recorded in the 30 days before synchronisation started and in 10 of 202 recorded in the 30 days from its start; trees in 4 and 8.
 - **Говорить (RU):** В таблице 1 статьи 2024 года о синхронизации снов (восемь участников) двери встречаются в 5 из 164 снов, записанных за 30 дней до начала синхронизации, и в 10 из 202 снов, записанных за 30 дней с её начала; деревья — в 4 и 8.
@@ -181,7 +181,7 @@ Table 1 of the paper counts dream elements in two periods, the 30 days before th
 
 The paper notes that trains were neither in the series nor in the participants' lives during synchronization, yet train dreams rose from 1 dream (1 dreamer) in the 30 days before the start to 7 dreams (4 dreamers) in the 30 days after it; all recorded dreams rose from 164 to 202. Shortly before the start one group member "had a vivid experience related to a train", which, the paper says, "suggests that trains, in a way, also became a form of tag-meme".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** In this study of eight people, trains appeared in 1 of the 164 dreams recorded in the 30 days before the synchronisation started and in 7 of the 202 dreams, from four people, recorded in the 30 days after the start. The paper notes that shortly before the start one member had a vivid experience related to a train.
 - **Говорить (RU):** В этом исследовании с восемью участниками поезд встретился в 1 из 164 снов, записанных за 30 дней до начала синхронизации, и в 7 из 202 снов, у четырёх человек, записанных за 30 дней после её начала. В статье отмечено, что незадолго до начала у одного участника было яркое переживание, связанное с поездом.
@@ -195,7 +195,7 @@ The paper notes that trains were neither in the series nor in the participants' 
 
 Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('International Internal Medicine Journal', ISSN 2837-4835), issued 2024-01-29, cited-by 0 in Crossref. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18. Added 2026-12-25: the journal's aims and scope page lists sleep medicine among its subjects; its author guidelines page states an article publication charge, and what was charged for this article was not found.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.33140/IIMJ.02.01.06
 - **State of the source** https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nlmcatalog&term=2837-4835%5BISSN%5D: not checked automatically
 - **Say (EN):** Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
@@ -210,7 +210,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('Int
 
 Not for outside use (status: documented): The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** Not for outside use (status: documented): The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.

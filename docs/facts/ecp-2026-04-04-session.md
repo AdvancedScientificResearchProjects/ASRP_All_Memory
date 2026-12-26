@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: stated): The label is used inconsistently.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -27,7 +27,7 @@ Not for outside use (status: stated): The label is used inconsistently.
 
 Not for outside use (status: open): The ECP-2026-04-04 label is used inconsistently across sources.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-04-04 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-04-04 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): The ECP-2026-04-04 label is used inconsistently across sources.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Метка ECP-2026-04-04 используется в источниках непоследовательно.

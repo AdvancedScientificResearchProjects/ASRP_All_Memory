@@ -53,9 +53,9 @@ statements:
     source:
       source_id: s-9aa17da1f56170e68899bb12bdbab51a556b116bfc7bd76e17e991b31928edec
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -113,16 +113,16 @@ statements:
     source:
       source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -137,4 +137,4 @@ statements:
       since 3 of 10 were below full price"), and that wording is now in the claim; the row had moved README.md:129 (957c07f)
       → docs/VALUATION.md:46 with values unchanged; owner statement dated 2026-12-01.'
     verified_by: agent:relready-2026-12-25
-checksum: 7a76f0220ac90863b63b6ae972985b50fe8aec3772536efe25d08208726dc2d9
+checksum: c8c78fabc02313197ca026360badeb0679c2ddf0ee06b649eeb293f183b3d7b5

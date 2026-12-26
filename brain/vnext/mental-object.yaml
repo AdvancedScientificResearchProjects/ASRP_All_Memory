@@ -61,21 +61,21 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-459883a12dbe3f1d140ff316c2eb04437e7fb35603ad1cb0d7288b327157ba97
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -131,40 +131,40 @@ statements:
     source:
       source_id: s-bbe13f78279faea3475f1f0662a467160758104dd086d4b202af31a1cb7ed97c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-1537edb1c35437cba513ef29afa5106dec0fed0bdf34f15d2bfa7275baefd77d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-13027ef687a5b3da3f5bc3aa4efcdbf23317517046e76b8508e9bfbdb8a4bc6e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -213,58 +213,58 @@ statements:
     source:
       source_id: s-0ce189b389854ef9e43f4f2ab230257e6bf949a974ff3c3718a08f53ab2b1b6e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     - source_id: s-81449946fc11d9afa21f05b42da573d7b47ec15f292730d64fa6276a54356bce
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1537edb1c35437cba513ef29afa5106dec0fed0bdf34f15d2bfa7275baefd77d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -274,4 +274,4 @@ statements:
     note: 'New version 2026-12-25: First appearance corrected from the journal date 2025-01-23 to the OSF preprint of the
       same whitepaper published 2024-10-07; "three earlier papers" replaced by a named list that includes the 2023 lucid dreaming
       induction paper; the full text of the 2023 market paper was opened at the publisher on 2026-12-25 and has no occurrence.'
-checksum: 7fd74a8f3c10859b8faf988462cc15f87e22f2a3e3129a8ae3b5b85eeab7a263
+checksum: b230560e6a450a381faf7316333ad02d20d2d710b61a3a1262f298f002ce054d

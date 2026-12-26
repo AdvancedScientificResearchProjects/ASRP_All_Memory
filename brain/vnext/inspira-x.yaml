@@ -126,28 +126,28 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-adcb963e61312f2fce939ac070bfca282348c588c40939868ab4556622b2160a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-3e0d3736187be86dc3f21aa0c598af3532749c86f73e6fd31fe2d17bfbee98a2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4e8af82b02f07d56f7b552a32cced154050a0c47e6b85d0af9660368cb891e12
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -275,34 +275,34 @@ statements:
     source:
       source_id: s-46d8a3a684a5b9195d93e8040192b93ea969a687e5873587d098c20efba5b8f0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e2b1b4d8f448970613a5d4e90a80120ecd0d300010d4c654b4a8599850291825
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ec263923315faa0d4acf1e5fe44195d3c1735f15051f216a64f555dc9aaf0fe6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9a81dacdd2b736836b06777f329bb3a975235e656c3f900519a7d3157c2b2e2d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -313,4 +313,4 @@ statements:
       and ''one article'' is tied to the Research Hub list; the content is unchanged. Also: ''is not independently reviewed''
       → ''no independent peer review of it is documented'': the journal''s own page says only that peer review is not documented;
       reference sources/science-documents/README.md:9 added.'
-checksum: 38ce071c5d7859e4826aaadb9277a64c390d1ad7c178a1375cfd4a416f568139
+checksum: 37bb93d2556f9c8b08e03eb53a3c0c8a811ff46eaf9bf47f020126b7ecdd1097

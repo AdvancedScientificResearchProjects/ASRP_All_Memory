@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/pub-banchenko-market.md) �
 
 Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon 450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162; two devices have no price). The table is marked as compiled by the author; the text credits a 2022 review by Kukharenko with ten of the devices. Prices are 'last reported' and undated in the table.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000.
 - **Говорить (RU):** Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов.
@@ -25,7 +25,7 @@ Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM
 
 Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal; the journal's issue 10/2023 states that it is on the VAK list); ResearchGate 378492156.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** DOI 10.55186/2413046X_2023_8_8_414.
 - **Говорить (RU):** DOI 10.55186/2413046X_2023_8_8_414.
@@ -52,7 +52,7 @@ Not for outside use (status: documented): Never present prescription drugs as pa
 
 The full text of the article (English body, English and Russian abstracts, 48 references, six authors) is open on the publisher's site as a 26-page PDF (checked 2026-12-25); the journal pages are 599-620. A copy is kept in closed ASRP materials. The article's folder under reports in the Research Hub holds no PDF: only a README, metadata files and two figures.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The 2023 Moscow Economic Journal article takes up pages 599-620 of issue 8 and lists 48 references.
 - **Говорить (RU):** Статья 2023 года в «Московском экономическом журнале» занимает страницы 599–620 восьмого номера и содержит 48 ссылок.
@@ -66,7 +66,7 @@ The full text of the article (English body, English and Russian abstracts, 48 re
 
 For the case that researchers need other funding routes the article cites Herbert, Barnett, Clarke and Graves 2013 (BMJ Open 3:e002800): preparing a new grant proposal takes on average 38 working days, and about 550 working years went into one Australian funding round. The article writes 'among 285 biomedical researchers', which is the number of participants who gave their proposal numbers and whose 632 proposals the study used (446 researchers started the survey), and omits that the 550 years refer to 3,727 proposals. In the study the 38 days are the time of all researchers on one proposal together; the lead researcher spent 27 of them on average.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **State of the source** https://bmjopen.bmj.com/content/3/5/e002800: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** A 2013 BMJ Open study of Australian health and medical research grant proposals submitted in 2012 found that a new proposal took on average 38 working days of researchers' time in total, 27 of them by the lead researcher.
@@ -95,7 +95,7 @@ The article restates the 2023 induction pilot as: 'out of 18 participants, 7 wer
 
 Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
@@ -109,7 +109,7 @@ Not for outside use (status: documented): Never quote the article's investment-p
 
 Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -126,7 +126,7 @@ Not for outside use (status: stated): Not for outside use: an unverified stateme
 
 The article 'Banchenko Market' (on a proposed NFT-based way to fund research), Moscow Economic Journal, No. 8, 2023, pp. 599-620, DOI 10.55186/2413046X_2023_8_8_414. Crossref gives the print date 2023-08-21; the publisher's page, seen 2026-12-25, shows 'Published: 20.09.2024'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-08 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-08 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -156,7 +156,7 @@ Not for outside use (status: documented): The 2023 article names ASRP's own scho
 
 Web check 2026-11-20: the DOI is registered in Crossref by 'Electronic Science' (Moscow Economic Journal, ISSN 2413-046X), issued 2023-08-21, with 48 deposited references, cited-by 0. The journal's site (qje.su) lists it in the Russian VAK list, category K3, and in RINC (eLibrary id 55003). It is not in DOAJ. The publication fee was not found on the page fetched.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Published in August 2023 in the Moscow Economic Journal, a Russian economics journal whose own site says that it is on the national VAK list (category K3) and in the Russian citation index RINC (site checked on 2026-11-20).
 - **Говорить (RU):** Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале, на сайте которого указано, что он входит в перечень ВАК (категория К3) и в РИНЦ (сайт проверен 20.11.2026).
@@ -170,7 +170,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by 'Electronic Science' 
 
 Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; for several of them the references do not support the statement.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; for several of them the references do not support the statement.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: в ряде случаев ссылки их не подтверждают.

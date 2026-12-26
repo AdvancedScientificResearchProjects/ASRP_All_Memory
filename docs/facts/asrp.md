@@ -58,7 +58,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 
 Not for outside use (status: stated): As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with the public team page it names as its source.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -75,7 +75,7 @@ Not for outside use (status: stated): As of 17 November 2026 the leadership tabl
 
 Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP work rests on three idea cores - (1) consciousness and dreams (lucid-dream induction, dream synchronisation, dream matching), (2) the hyperbolic field with three-dimensional time, (3) dreams as a signal of the future (GFS/GMS); the GFS publication guide lists "the brain as an antenna of the H-field" as a mechanism hypothesis that joins cores 1 and 2.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -92,7 +92,7 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 
 Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
