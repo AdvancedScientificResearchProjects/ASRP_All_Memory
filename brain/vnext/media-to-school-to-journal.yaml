@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-c80803c3a06a987bda74a8c3b97efe60107ea47e4ff8d23049066ee42105ba19: sources/ecosystem-map/docs/ECOSYSTEM.md:21
+  s-caee1f4957c0cc02c8c00d46560cb502f8e2fa6839e5caf819ff5e9ba6bee081: sources/ecosystem-map/docs/ECOSYSTEM.md:11
 statements:
 - id: media-to-school-to-journal.reinforce-claim
-  revision: e836d2e9bea923deffa40f1981ff024f06bff230c1d422dc6bea0cf9a0b637b7
+  revision: 20b89d5f34026acc28dafc2e1dceebb6ce9ece80ba15e6c3408a260926c7bbb7
   order:
   - id
   - claim
@@ -26,23 +27,36 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
     claim: 'Ecosystem map claims all sub-products reinforce each other: the bot feeds the forecasting system, the journal
       links to project repos, the media turns research into mass content.'
     status: stated
     external: caveat
-    say_en: Describe these as ASRP's own picture of how the parts should connect.
-    say_ru: Описывать как собственную схему связей ASRP.
+    say_en: 'In its ecosystem map ASRP says its sub-products reinforce each other: the bot feeds the forecasting system, the
+      journal links to project repositories, and the media turns research into mass content. This is the project''s own description;
+      the page says its statements have not been independently re-verified.'
+    say_ru: 'В карте экосистемы ASRP говорится, что её продукты усиливают друг друга: бот передаёт данные системе прогнозирования,
+      журнал ссылается на репозитории проектов, медиа превращает исследования в массовый контент. Это собственное описание
+      проекта; на странице указано, что независимой перепроверки не было.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: media-to-school-to-journal.reinforce-claim@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c80803c3a06a987bda74a8c3b97efe60107ea47e4ff8d23049066ee42105ba19
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-caee1f4957c0cc02c8c00d46560cb502f8e2fa6839e5caf819ff5e9ba6bee081
       relation: cited
       support: unknown
       availability: unknown
@@ -56,5 +70,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
-checksum: da27ae3c0054326250fbab610da8b902b2ee78fd227f235235d1fc85464a46f9
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say lines were an instruction to the writer with no content of their own; now they state
+      what the map says and whose statement it is; ECOSYSTEM.md:11 added for the "not independently re-verified" part.'
+checksum: ab24f3837c7fb0634463cf63ea95094c60b65be02b869bb4220f2b3da1a696c8

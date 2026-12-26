@@ -19,18 +19,19 @@ Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is listed as active, w
 - **Say (EN):** ASRP has a Facebook page, described as a cross-industry AI solutions page.
 - **Говорить (RU):** У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.
 - **Replaces:** `facebook-asrp-tech.crosspost@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-facebook-asrp-tech.current-status"></a>
 <a id="facebook-asrp-tech.current-status"></a>
 
 ### `facebook-asrp-tech.current-status`
 
-Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check.
+Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L183
 - **State of the source** https://www.facebook.com/asrp.tech/: not checked automatically
-- **Say (EN):** Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check.
-- **Говорить (RU):** Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.
+- **Говорить (RU):** Активность не установлена: в перечне каналов страница отмечена как Active, и 2026-12-25 она открылась при автоматической проверке, но публикаций с датами в полученном ответе не нашлось, поэтому обновляется ли страница, эта проверка не показывает.
+- **Replaces:** `facebook-asrp-tech.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

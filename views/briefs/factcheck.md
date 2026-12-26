@@ -13,7 +13,13 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Original claim refuted. Correction — Bob Lazar's claim that a stable element 115 was used as fuel rests on testimony and is contradicted by every measurement so far: each isotope of element 115 measured to date decays in under about one second, and no stable one has been observed. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback (article)</b> (1)</summary>
+
+- Original claim refuted. Correction — The ASRP Science article on Inspira-X describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device. (caveat) <sub>[pub-inspira-x-validation.c18-validated](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
 
 </details>
 
@@ -25,32 +31,26 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (2)</summary>
 
-- Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
-- Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
+- Original claim refuted. Correction — The title of the ASRP article "Clinical Validation of the Inspira-X System" does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Original claim refuted. Correction — Table 1 of the ASRP Science article on Inspira-X reports a 24.70% reduction in respiratory rate, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
 
-- Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+- Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is not a pre-registration of ASRP's fish-caviar study: as of 25 December 2026 it is an OSF project, not a registration, and its title and description concern yeast fermentation only. No registration identifier for the fish-caviar study is documented: the ASRP Research Hub says only that filing one was planned for 22 April 2026 and does not record whether it was done. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
 
-- Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+- Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP's ecosystem map mentions one for plants only as planned for 22 April 2026. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
 - Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
-
-</details>
-
-<details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (1)</summary>
-
-- Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device. (caveat) <sub>[pub-inspira-x-validation.c18-validated](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
 
 </details>
 
@@ -68,9 +68,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (3)</summary>
 
-- Original claim refuted. Correction — The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Original claim refuted. Correction — The study's sentence that no isotope of elements 113–118 lives longer than about one second is wrong: the NUBASE2020 table gives a half-life of about 12 s for ²⁸⁶Nh (element 113) and about 2.1 s for ²⁸⁹Fl (element 114). For element 115 itself, every measured isotope in that table has a half-life below about one second. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
 - Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>[uap-literature-base.iupac-credit-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
-- Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Original claim refuted. Correction — The ASRP study text calls Bob Lazar's 1989 claim that element 115 is real "a non-trivial 1989 prediction". The novelty does not hold: long-lived superheavy nuclei around element 114 had been predicted in print since 1966. The new part of the claim, a stable isotope in weighable amounts, is not borne out by measurement: no stable isotope has been observed, the known isotopes have half-lives from milliseconds to about a second, and only single atoms have been obtained. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 
@@ -79,85 +79,85 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (1)</summary>
 
-- Claim: ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Open: ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update. (caveat) <sub>[asrp.ror-location-review](../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+- Claim: ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Open: The Research Organization Registry (ROR) gives Baikonur, Kazakhstan as the location of Advanced Scientific Research Projects. The CITATION.cff file of the ASRP memory repository names Advanced Scientific Research Projects LLC, and its LICENSE file gives that company as the rights holder, in Florida, USA. Whether to request a change to the ROR record is for the owner to decide. (caveat) <sub>[asrp.ror-location-review](../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
 
 </details>
 
-<details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
+<details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research"; AI and lucid dreams; Berlin hackathon)</b> (1)</summary>
 
-- Claim: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Open: On 21 November 2026 search returned two ASRP-related Astana Hub posts. Both pages returned 403, leaving authors, dates and texts unchecked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
+- Claim: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-10-05 tproger guest article). Both pages answered HTTP 403 to automated fetch. An archived copy of the second post (17 November 2025) shows the date 27 October 2025, the author Mykhailo Kapustin and the text; for the BCI post, date, author and full text NOT FOUND by automated fetch as of 2026-12-25. - Open: On 21 November 2026 search returned two ASRP posts on the Astana Hub blog: an overview of brain-computer interfaces (BCI) and "From pet project to scientific research". Both pages returned 403 to automated fetch. An archived copy of the second is dated 27 October 2025 and names Mykhailo Kapustin as author; the author, date and text of the BCI post were not checked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
 
 </details>
 
 <details><summary><b>DAAT Crystal</b> (1)</summary>
 
-- Claim: No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented. - Open: No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented. (caveat) <sub>[daat-crystal.current-status](../../docs/facts/daat-crystal.md#daat-crystal.current-status)</sub>
+- Claim: No verified state: the ecosystem map reports 10 DAAT crystals booked with shipment pending, and separately says that crystals were acquired by the executive cohort of an unnamed financial institution for a pilot in the testing phase (both owner-stated, not verified); as read on 2026-12-24, the map contains no delivery record. - Open: The state of DAAT Crystal orders is not verified. The ASRP ecosystem map reports crystals booked with shipment pending and separately says that crystals were acquired by executives of an unnamed financial institution; both are the owner’s statements, not verified. As read on 24 December 2026, the map contains no delivery record. (caveat) <sub>[daat-crystal.current-status](../../docs/facts/daat-crystal.md#daat-crystal.current-status)</sub>
 
 </details>
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
-- Claim: Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Open: This trial tested rose quartz and anxiety, not our crystal and not our measures. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
+- Claim: Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Open: The 2025 randomised trial by Escolà-Gascón and co-authors tested rose quartz and anxiety scales, not the copper-sulfate DAAT crystal and not physiological measures, so it does not test DAAT directly. As of 20 November 2026 no independent replication had been found; Crossref listed one citing work. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
 
 </details>
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- Claim: Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. - Open: Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+- Claim: Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated. - Open: Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (1)</summary>
 
-- Claim: Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Open: NOT FOUND: the 2023 tproger article calls the dream database "extensive" but never states its size. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- Claim: Public claim (tproger.ru, article by ASRP's CTO, 2023-06-16): the dream model is "trained on an extensive database of dreams". The article does not state the size of the database. - Open: A June 2023 article on tproger.ru by ASRP's CTO calls the project's dream database "extensive" but does not state its size. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
 <details><summary><b>How I found my way home (article series)</b> (1)</summary>
 
-- Claim: No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated. - Open: The text does not say what 'home' refers to in the title. (caveat) <sub>[way-home-series.title-meaning-open](../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
+- Claim: No passage explaining what 'my way home' means was found in the eleven texts of the series (parts one to ten, part ten in two texts; searched 2026-11-20); the title is not elaborated. - Open: In the eleven texts of the series "How I found my way home", searched on 20 November 2026, no passage was found that explains what "my way home" means. (caveat) <sub>[way-home-series.title-meaning-open](../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- Claim: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Claim: Wording differs: the yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21 (channels of the hyperbolic-field emitter); the plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The README of ASRP's yeast study says it depends on the blood plasma study for the meaning of channels 19 and 21 of the hyperbolic-field emitter. The README of the plasma study says the studies are siblings and no code or data from one is imported into another. Both can hold: the first is about what the channels mean, the second about code and data. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Agricultural Study</b> (1)</summary>
 
-- Claim: Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Open: Exp29 has no result yet; issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- Claim: Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Open: As of 19 November 2026 the repository of ASRP's Hyperbolic Field Agricultural Study held no growth-stage result of experiment 29 (a seed germination test set up on 29 June 2026), and its issues #4-#8 were open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Claim: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only. - Open: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them, and the A/B/C order is fixed. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Claim: Not yet done according to the study repository (copy of 2026-12-19): clotting-time measurement (the predeclared primary outcomes), biochemical panel, randomized blinding labels, manuscript, 30 donors; the repository holds no data for these items, the A/B/C order is fixed, the manuscript and the 30 donors are plans only. - Open: As of 19 December 2026 the repository of the blood-plasma study holds no clotting-time measurements and no biochemical panel data, and the labels for blinded analysis are not randomized: A, B and C always stand for control, channel 19 and channel 21. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
-- Claim: No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. - Open: No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. (caveat) <sub>[hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
+- Claim: Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Study: the ASRP site's research list labels it Active, while its Research Hub page gives the status "Not yet published", says the hub records only its title and place in the family because the repository is not published, and claims no results. - Open: As of 24 December 2026 the ASRP site labels the Hyperbolic Field DAAT Crystal Study Active, while the ASRP Research Hub lists it as not yet published, records only its title and family and claims no results. These two pages do not show what stage the study has reached. (caveat) <sub>[hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
 
 </details>
 
 <details><summary><b>Instagram @asrp.media</b> (1)</summary>
 
-- Claim: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Open: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+- Claim: Current activity not established: the channel inventory lists the account as active; the public page metadata showed a counter of 22 posts on 2026-12-25, but no post dates. - Open: Whether the Instagram account @asrp.media is currently active is not established: the ASRP channel inventory lists it as active, and the public page showed a counter of 22 posts on 25 December 2026, but no post dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
 
 </details>
 
 <details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
 
-- Claim: Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. - Open: Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. (caveat) <sub>[linkedin-asrp-llc.current-status](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+- Claim: Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked. - Open: Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked. (caveat) <sub>[linkedin-asrp-llc.current-status](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
 
 </details>
 
 <details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
 
-- Claim: Activity not established: the public memory records no address for this blog. - Open: Activity not established: the public memory records no address for this blog. (caveat) <sub>[medium-cto-blog.current-status](../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+- Claim: Activity not established: the public memory records no address for this blog. - Open: Activity of the ASRP CTO's engineering blog on Medium is not established: as of 24 December 2026, the public ASRP memory records no address for it. (caveat) <sub>[medium-cto-blog.current-status](../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
 
 </details>
 
@@ -169,24 +169,24 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
-- Claim: For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year. - Open: The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. - Open: The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Claim: For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year. - Open: For the paper "Research on methods of inducing lucid dreaming in the framework of 'Banchenko Algorithm'" (Brain and Nerves, DOI 10.15761/JBN.1000134), the publisher gives 24 March 2023 as the publication date, while the Crossref record gives 2022. As of 25 December 2026 the two records still differ. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134: the publisher's page, the PDF and the report metadata give received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the hub registry gives 2023-03. - Open: The article on inducing lucid dreams with the Banchenko Algorithm is in Brain and Nerves (DOI 10.15761/JBN.1000134). The publisher's page gives 24 March 2023 as the publication date; the Crossref record gives the year 2022 (checked on 25 December 2026). (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
 <details><summary><b>ResearchGate Lab</b> (1)</summary>
 
-- Claim: Activity not established: the lab page refuses automated requests (403), so its content was not checked. - Open: Activity not established: the lab page refuses automated requests (403), so its content was not checked. (caveat) <sub>[researchgate-lab.current-status](../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+- Claim: Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. - Open: Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy. (caveat) <sub>[researchgate-lab.current-status](../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
 
 </details>
 
-<details><summary><b>TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)</b> (1)</summary>
+<details><summary><b>TARO, tarot card reference app for Android</b> (1)</summary>
 
 - Claim: Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. - Open: Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. (caveat) <sub>[taro-app.current-status](../../docs/facts/taro-app.md#taro-app.current-status)</sub>
 
 </details>
 
-<details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
+<details><summary><b>Three-Dimensional Time framework by Kletetschka</b> (1)</summary>
 
 - Claim: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Open: A search on 20 November 2026 found no published replication or independent confirmation of the particle-mass claims of the single-author "three-dimensional time" proposal. (caveat) <sub>[three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
@@ -194,13 +194,13 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>UAP Reverse Engineering Study</b> (1)</summary>
 
-- Claim: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Open: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done; there was one ECP session, with 3 percipients and 1 object. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Claim: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Open: As of 19 November 2026 the UAP study's repository records no repeat session with individual blinding, no laboratory analysis, no chance baseline, no OSF registration (status "To be determined") and no patent filing; it records one ECP (Extended Cognitive Perception) session, with 3 percipients and 1 object. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
 <details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
 
-- Claim: Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. - Open: Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+- Claim: The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an automated request (403). When last read, on 2026-11-19, it listed two courses. - Open: The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 
 </details>
 
@@ -211,32 +211,44 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## Facts that mention a difference (16)
+## Facts that mention a difference (20)
 
 Picked by wording, so some lines are not contradictions between sources. The checked list, with both sides and the resolution, is the [conflict registry](../conflicts.md); public claims and what documents show are in [Claims vs documents](../claims.md).
 
-<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (1)</summary>
-
-- The site's one-line description of GFS differs from what the repositories document. (caveat) <sub>[portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows)</sub>
-
-</details>
-
 <details><summary><b>Banchenko Dream Research Study</b> (1)</summary>
 
-- Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator. <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- The 2023 paper on inducing lucid dreams with the "Banchenko Algorithm" describes a small self-report group: 18 people started, 11 dropped out and 7 completed, although one sentence of the paper speaks of "the remaining 11 participants". The paper does not say how many people its shares for changes in sleep (90 %) and anxiety (10 %) are counted from. <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 
 </details>
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Original claim refuted. Correction — Bob Lazar's claim that a stable element 115 was used as fuel rests on testimony and is contradicted by every measurement so far: each isotope of element 115 measured to date decays in under about one second, and no stable one has been observed. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
-<details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (2)</summary>
+<details><summary><b>Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback (article)</b> (1)</summary>
 
-- In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- In the Inspira-X article, 5 of 12 percentages checked in its tables do not recompute from the value before: four of them match another base (the midpoint of before and after), one fits neither, and the article does not name the base it uses. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
+
+</details>
+
+<details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments on the school hub</b> (2)</summary>
+
+- The lecture "What is Cocoon" (text of 2021-03-15, from the school's dreaming course) teaches that the world consists of unevenly distributed information and that a living being differs from an inanimate object by a mobile "cocoon" with an "assembly point". (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
+- Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the school's article of 9 October 2020 counts six cycles, one per weekend. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+
+</details>
+
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
+
+- An outside 2020 study (Rowold and Hewson) measured high-frequency skin-surface signals at seven body sites in 20 biofield practitioners and a group of students; its authors say neither sample was representative of the general population and leave the relation to health as a question for future research. (caveat) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
+
+</details>
+
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (1)</summary>
+
+- The study of the Banchenko Algorithm, a method of inducing lucid dreams, is published in the journal Brain and Nerves (DOI 10.15761/JBN.1000134). Sources differ on the year: the Crossref record gives 2022, and the PDF of the article gives 24 March 2023. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
 
 </details>
 
@@ -248,7 +260,7 @@ Picked by wording, so some lines are not contradictions between sources. The che
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- The README of ASRP's yeast study says it depends on the blood plasma study for the meaning of channels 19 and 21 of the hyperbolic-field emitter. The README of the plasma study says the studies are siblings and no code or data from one is imported into another. Both can hold: the first is about what the channels mean, the second about code and data. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
@@ -258,23 +270,25 @@ Picked by wording, so some lines are not contradictions between sources. The che
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (4)</summary>
 
-- One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- One of three yeast cycles contradicts the reported density order (channel 17 highest, channel 21 lowest): in cycle 1, channel 21 was the densest by share of the image covered by cells. That cycle was imaged under a different protocol, so the comparison is limited. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- In the yeast study at 100×, mean cell counts per field for channel 17 and control were 226 and 95 in cycle 2, and 191 and 128 in cycle 3. These counts cover two cycles only. Cycle 1 has no 100× counts, and by another measure (share of the image covered by cells) channel 21, not channel 17, came out highest there, which contradicts the ordering of cycles 2 and 3. The report calls the signal preliminary. (caveat) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
+- In cycle 1 of the yeast study CH21 had the highest mean texture occupancy (0.246 over 48 photos, against 0.141 over 24 control photos), although in neutral medium CH17 was slightly above it (0.196 against 0.187). This contradicts the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol, so the comparison is limited. (caveat) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are needed. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 
 </details>
 
-<details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (1)</summary>
+<details><summary><b>Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006</b> (1)</summary>
 
-- Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
+- The authors of the Radin et al. 2006 water-crystal pilot report support for their hypothesis; in ASRP's reading, one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims. (caveat) <sub>[ref-radin-2006-water-crystals.reading](../../docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.reading)</sub>
 
 </details>
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
-- The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- For the paper "Research on methods of inducing lucid dreaming in the framework of 'Banchenko Algorithm'" (Brain and Nerves, DOI 10.15761/JBN.1000134), the publisher gives 24 March 2023 as the publication date, while the Crossref record gives 2022. As of 25 December 2026 the two records still differ. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- The article on inducing lucid dreams with the Banchenko Algorithm is in Brain and Nerves (DOI 10.15761/JBN.1000134). The publisher's page gives 24 March 2023 as the publication date; the Crossref record gives the year 2022 (checked on 25 December 2026). (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -286,13 +300,13 @@ Picked by wording, so some lines are not contradictions between sources. The che
 
 <details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (1)</summary>
 
-- Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed these estimates in a 2002 reply. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed the estimate for microtubules in a 2002 paper and calculated 10⁻⁵–10⁻⁴ s for the Penrose–Hameroff model. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
 
 </details>
 
 <details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (1)</summary>
 
-- Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Original claim refuted. Correction — The ASRP study text calls Bob Lazar's 1989 claim that element 115 is real "a non-trivial 1989 prediction". The novelty does not hold: long-lived superheavy nuclei around element 114 had been predicted in print since 1966. The new part of the claim, a stable isotope in weighable amounts, is not borne out by measurement: no stable isotope has been observed, the known isotopes have half-lives from milliseconds to about a second, and only single atoms have been obtained. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 

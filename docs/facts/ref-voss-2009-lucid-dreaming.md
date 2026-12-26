@@ -15,4 +15,4 @@ Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 ha
 - **Source:** https://doi.org/10.1093/sleep/32.9.1191
 - **Say (EN):** External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191.
 - **Говорить (RU):** Внешняя работа: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20

@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The account shows 10 videos; the newest is from 2025-08-13 (date derived from the video ID), more than a year before the check.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** tiktok.com
 - **Archive:** unknown
 - **Source:** https://www.tiktok.com/@asrp.media
-- **Say (EN):** The account shows 10 videos; the newest is from 2025-08-13 (date derived from the video ID), more than a year before the check.
-- **Говорить (RU):** В аккаунте 10 видео; самое новое — от 2025-08-13 (дата получена из ID видео), больше чем за год до проверки.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** The TikTok account @asrp.media shows 10 videos (as of 2026-12-24); the newest is from 2025-08-13 (date derived from the video ID), more than a year before the check.
+- **Говорить (RU):** В TikTok-аккаунте @asrp.media 10 видео (на 24.12.2026); самое новое — от 13.08.2025 (дата получена из ID видео), больше чем за год до проверки.
+- **Replaces:** `tiktok-asrp-media.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

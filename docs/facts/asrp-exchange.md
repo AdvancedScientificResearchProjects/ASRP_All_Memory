@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `asrp-exchange.current-status`
 
-The project's own list has the exchange under active development and its /stock database as planned, technical launch pending; no working exchange is documented.
+ASRP.exchange: the project's own component list, dated 2026-Q2, has the exchange under active development and its /stock database as planned, technical launch pending; the project's valuation page says that no exchange is live.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L315
-- **Say (EN):** The project's own list has the exchange under active development and its /stock database as planned, technical launch pending; no working exchange is documented.
-- **Говорить (RU):** В собственном списке проекта биржа стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; действующая биржа не задокументирована.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** In the project's own component list (dated Q2 2026) ASRP.exchange is under active development and its /stock database is planned, technical launch pending; the project's valuation page (as of 24 December 2026) says that no exchange is live.
+- **Говорить (RU):** В собственном списке компонентов проекта (II квартал 2026 года) ASRP.exchange стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; на странице оценки проекта (на 24 декабря 2026 года) сказано, что действующей биржи нет.
+- **Replaces:** `asrp-exchange.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

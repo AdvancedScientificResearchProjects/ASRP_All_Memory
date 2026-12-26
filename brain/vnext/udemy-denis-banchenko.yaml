@@ -9,9 +9,11 @@ metadata:
   visibility: public
 sources:
   s-0070579d83d60d20b5e8a20e239ac65681b521634f2a3d2306926f76828f0fcd: https://www.udemy.com/user/denis-banchenko/
+  s-417dae5c64b463b88703ef9c2da2bb3d26b2cbe2515246670317d915004e6d1c: http://web.archive.org/web/20251218104525/https://www.udemy.com/user/denis-banchenko/
+  s-444e0f2440cbf7813e417df88e93365dff238a97146b1d45d6e15d3eea99f5dc: http://web.archive.org/web/20250813192626/https://www.udemy.com/user/denis-banchenko/
 statements:
 - id: udemy-denis-banchenko.profile
-  revision: df1311174064da893212065e55bcc651f32b1e899abb0af320881ae0425e648b
+  revision: f4c883e560e85d04af01212df5629afe44511385878fc0e601be949ee4eef2b6
   order:
   - id
   - claim
@@ -24,17 +26,22 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 reviews); an external course platform.'
     status: stated
     external: caveat
-    say_en: Banchenko has two courses on Udemy (self-reported figures).
-    say_ru: У Банченко два курса на Udemy (самоотчёт).
+    say_en: Banchenko's Udemy profile was recorded as listing two courses on 19 November 2026; archived copies of August and
+      December 2025 list one.
+    say_ru: По записи от 19 ноября 2026 г., в профиле Банченко на Udemy было два курса; в архивных копиях за август и декабрь
+      2025 г. указан один.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: udemy-denis-banchenko.profile@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -42,6 +49,19 @@ statements:
       relation: cited
       support: unknown
       availability: unavailable
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-417dae5c64b463b88703ef9c2da2bb3d26b2cbe2515246670317d915004e6d1c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-444e0f2440cbf7813e417df88e93365dff238a97146b1d45d6e15d3eea99f5dc
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -52,8 +72,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The profile page answers 403, so the 2026-11-19 figures could not be checked and the claim
+      is unchanged; say_en/say_ru stated an undated present "has two courses" and now carry the date and what archived copies
+      of 2025 show.'
 - id: udemy-denis-banchenko.current-status
-  revision: 5f03c1569cb76c717690e38d934bccd218dc562467158b5860a5974fe2ffe807
+  revision: 4eb95353575a94df4b156faef00ebe8c2c7aa5e592e26ecdac61cab6e477005b
   order:
   - id
   - claim
@@ -66,21 +90,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
-      two courses.'
+    claim: 'The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an
+      automated request (403). When last read, on 2026-11-19, it listed two courses.'
     status: open
     external: caveat
-    say_en: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
-      two courses.'
-    say_ru: 'Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19,
-      в ней было два курса.'
+    say_en: 'The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused
+      an automated request (403). When last read, on 2026-11-19, it listed two courses.'
+    say_ru: 'Текущее состояние профиля Дениса Банченко на Udemy не установлено: 2026-12-24 страница отклонила автоматический
+      запрос (403). При последнем прочтении, 2026-11-19, в нём было два курса.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: udemy-denis-banchenko.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -93,5 +119,8 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 0f93e7117543996bc7b18041179556dc76d045a2ae91bad377d2286b16fe649d
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Wording now names the profile and dates the refused request (2026-12-24); the refusal was
+      reproduced on 2026-12-25, the 2026-11-19 course count could not be re-checked.'
+checksum: 40516b51d072f3552b35adf32dee461bf5119fc5600a1e3560789d79973d4290

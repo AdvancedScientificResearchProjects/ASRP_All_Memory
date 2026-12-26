@@ -11,6 +11,9 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-90d833fa23e03f0abaf29ea20701b11b77b475c5838d9e8268d841436f18726d: https://arcanum12th.education/en/courses/c16f6ce7-17d8-4c93-a5df-3ea2f2d0d6b6
   s-b366e716b996cd1984efea31c7bc955563fec74dc2e39a695b3726be3ad25277: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:6
+  s-0993fec27b47c79fb5e8de4279020214544c2cb5377c02ae93997a28f9145b37: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:7
+  s-404206172522a03f838d7b3b62fcd54796563b377335f91969342ff08e3df6b7: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:8
+  s-5c5e5aadcc92f8d78f71b097c2a84785da6d5c7c91e9db4517297dd2a5680374: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:12
   s-e05147a7420cf0a2628777c835c9e805f94e5b73ba8859fe92343f7210392d9a: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:10
   s-915997b18f0a986c53a482fb3bc12a4108d11872fada6b66798c401f9e85908e: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:45
   s-4e5102e9504ef6e848e841c4480aa93acadf59fd02f6d196129a038cafc2cb87: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:48
@@ -70,7 +73,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: communication-protocols.public-catalog-entry-2026-12-21
-  revision: 673f79a1cc19cb405d1e56b1ab5c9da5adac84fae49616230c1b7541d16f1e56
+  revision: 20b0e8323fdf00cbdee2a015ee26cfdef72f7ee6ebfe83c055e9949259f0d85a
   order:
   - id
   - claim
@@ -85,19 +88,20 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Communication Protocols and Telemetry" as on sale on the Arcanum12th school
       website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme
       (4 modules, no lessons listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the
-      page); details and purchase on the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности
-      и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course “Communication Protocols and Telemetry” is on sale on the Arcanum12th school website
+      (4 modules, no lessons listed on the page); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс «Протоколы связи и телеметрия» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице
+      не перечислены); подробности и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: communication-protocols.public-catalog-entry-2026-12-21@2026-12-21
@@ -111,6 +115,24 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-0993fec27b47c79fb5e8de4279020214544c2cb5377c02ae93997a28f9145b37
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-404206172522a03f838d7b3b62fcd54796563b377335f91969342ff08e3df6b7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5c5e5aadcc92f8d78f71b097c2a84785da6d5c7c91e9db4517297dd2a5680374
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-e05147a7420cf0a2628777c835c9e805f94e5b73ba8859fe92343f7210392d9a
       relation: cited
       support: unknown
@@ -145,5 +167,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 68eab630b1177e66b1a7cb101dbbfc7f58411aa94bf134406a307f4cfccb7f74
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
+      short lines now name the course; references for group, frame and title added. CHANGELOG.md:31 stays: it is right at
+      the pinned commit d08cf18; the readers had opened the newer working copy.'
+    verified_by: agent:relready-2026-12-25
+checksum: 68fb7b7189d6e6e8caf95740fb5c3eaa7fa6bc711a77653a44644111abec6b2c

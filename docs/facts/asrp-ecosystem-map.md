@@ -15,7 +15,7 @@ Not for outside use (status: documented): DARPA portal access is registration fo
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/RESEARCH_AND_IP.md#L60
 - **Say (EN):** Not for outside use (status: documented): DARPA portal access is registration for submitting proposals, not a credential of partnership.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Доступ к порталу DARPA — регистрация для подачи заявок, а не партнёрство.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified"></a>
 <a id="asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified"></a>
@@ -31,41 +31,42 @@ Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perpl
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L221
 - **Say (EN):** Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November 2026 marks this as not verified, with no saved answers.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта экосистемы утверждает, что ChatGPT, Perplexity, Gemini и Claude цитируют исследования ASRP; её собственная проверка от 17 ноября 2026 года помечает это как непроверенное: сохранённых ответов нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.claims-vs-evidence-count"></a>
 <a id="asrp-ecosystem-map.claims-vs-evidence-count"></a>
 
 ### `asrp-ecosystem-map.claims-vs-evidence-count`
 
-Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
+Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 entries in its evidence-status sections are marked not verified.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L11
-- **Say (EN):** Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 rows of its evidence tables are not verified.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта экосистемы — автопортрет; более 100 строк её таблиц доказательств не подтверждены.
-- **Replaces:** `asrp-ecosystem-map.claims-vs-evidence-count@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L93-L101
+- **Say (EN):** Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 entries in its evidence-status sections are marked not verified.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта экосистемы — автопортрет; более 100 записей в её разделах о статусе доказательств помечены как неподтверждённые.
+- **Replaces:** `asrp-ecosystem-map.claims-vs-evidence-count@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.components-active-development-12"></a>
 <a id="asrp-ecosystem-map.components-active-development-12"></a>
 
 ### `asrp-ecosystem-map.components-active-development-12`
 
-The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
+The ecosystem README lists 12 components as 'active development' (list dated 2026-Q2) - its own label for a working prototype, a patent application (not granted) or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 12 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L93
-- **Say (EN):** 12 components are in development by the project's own label (not shipped products).
-- **Говорить (RU):** 12 компонентов в разработке по метке самого проекта (это не готовые продукты).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP lists 12 components as in active development (list dated the second quarter of 2026). This is the project's own label and is not the same as a shipped product.
+- **Говорить (RU):** ASRP относит 12 компонентов к активной разработке (список датирован вторым кварталом 2026 года). Это собственная метка проекта, она не означает готовый продукт.
+- **Replaces:** `asrp-ecosystem-map.components-active-development-12@2026-06-30`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.components-live-4"></a>
 <a id="asrp-ecosystem-map.components-live-4"></a>
@@ -74,16 +75,16 @@ The ecosystem README lists 12 components as 'active development' - its own label
 
 The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 4 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L93
-- **Say (EN):** In Q2 2026 the project listed four public services as live.
-- **Говорить (RU):** Во II квартале 2026 года проект перечислял четыре работающих публичных сервиса.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L269
+- **Say (EN):** The ASRP ecosystem README lists four public services as live: Arcanum12th_BOT, ASRP.media, ASRP.science and asrp.tech (the project's own list, dated Q2 2026).
+- **Говорить (RU):** README экосистемы ASRP называет работающими четыре публичных сервиса: Arcanum12th_BOT, ASRP.media, ASRP.science и asrp.tech (собственный список проекта, датирован II кварталом 2026 года).
 - **Replaces:** `asrp-ecosystem-map.components-live-4@2026-06-30`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.components-planned-3"></a>
 <a id="asrp-ecosystem-map.components-planned-3"></a>
@@ -92,16 +93,16 @@ The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.medi
 
 The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 3 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L269
-- **Say (EN):** 3 components are planned.
-- **Говорить (RU):** 3 компонента запланированы.
-- **Replaces:** `asrp-ecosystem-map.components-planned-3@2026-06-30`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The ASRP ecosystem README lists three components as planned: ASRPshop, the ASRP Market /stock subdomain and Inspira-X crowdfunding (the project's own list, dated Q2 2026).
+- **Говорить (RU):** README экосистемы ASRP называет запланированными три компонента: ASRPshop, поддомен /stock для ASRP Market и краудфандинг Inspira-X (собственный список проекта, датирован II кварталом 2026 года).
+- **Replaces:** `asrp-ecosystem-map.components-planned-3@2026-12-21`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.designed-data-flow"></a>
 <a id="asrp-ecosystem-map.designed-data-flow"></a>
@@ -117,7 +118,7 @@ The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed a
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L64
 - **Say (EN):** The data flow from school and bot into forecasts is a design, not a documented working pipeline.
 - **Говорить (RU):** Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.gms-meta-cluster"></a>
 <a id="asrp-ecosystem-map.gms-meta-cluster"></a>
@@ -126,14 +127,15 @@ The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed a
 
 The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L128
-- **Say (EN):** GMS is the umbrella concept that ties five projects together on paper.
-- **Говорить (RU):** GMS — зонтичная концепция, связывающая пять проектов на бумаге.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP's ecosystem map describes the Global Mental System (GMS) as an umbrella ecosystem that binds five of its projects: GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money. This is the project's own description, not independently verified.
+- **Говорить (RU):** Карта экосистемы ASRP описывает Global Mental System (GMS) как зонтичную экосистему, связывающую пять её проектов: GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money. Это описание самого проекта, независимо не проверенное.
+- **Replaces:** `asrp-ecosystem-map.gms-meta-cluster@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.inspira-in-daat-stack"></a>
 <a id="asrp-ecosystem-map.inspira-in-daat-stack"></a>
@@ -149,7 +151,7 @@ The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L112
 - **Say (EN):** Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built.
 - **Говорить (RU):** Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-bridges"></a>
 <a id="asrp-ecosystem-map.k-bridges"></a>
@@ -158,65 +160,66 @@ The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal
 
 Not for outside use (status: stated): Document records of ecosystem-map hold 59 links to research from 9 documents (relation qualifies 30, disputed_by 15, same_topic 9, explains 4, supports 1; strength unknown 51, direct 7, thematic 1; target corners closed 51, hyperbolic-blood-plasma 2, research-hub 2, uap-reverse-engineering 2, hyperbolic-agricultural 1, hyperbolic-saccharomyces 1); document records verified: pending 9.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/documents/claim-checks-and-scenarios.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/documents/claim-checks-and-scenarios.yaml#L64-L84
 - **Say (EN):** Not for outside use (status: stated): Document records of ecosystem-map hold 59 links to research from 9 documents (relation qualifies 30, disputed_by 15, same_topic 9, explains 4, supports 1; strength unknown 51, direct 7, thematic 1; target corners closed 51, hyperbolic-blood-plasma 2, research-hub 2, uap-reverse-engineering 2, hyperbolic-agricultural 1, hyperbolic-saccharomyces 1); document records verified: pending 9.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов ecosystem-map содержат связей с исследованиями 59 из 9 документов (отношение qualifies 30, disputed_by 15, same_topic 9, explains 4, supports 1; сила unknown 51, direct 7, thematic 1; уголки-цели closed 51, hyperbolic-blood-plasma 2, research-hub 2, uap-reverse-engineering 2, hyperbolic-agricultural 1, hyperbolic-saccharomyces 1); проверка записей документов: pending 9.
-- **Replaces:** `asrp-ecosystem-map.k-bridges@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-ecosystem-map.k-bridges@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-checks"></a>
 <a id="asrp-ecosystem-map.k-checks"></a>
 
 ### `asrp-ecosystem-map.k-checks`
 
-Not for outside use (status: stated): ecosystem-map checks the repository's own statements against outside sources in 48 findings: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
+Not for outside use (status: stated): As of 2026-12-24 (commit 60125a8) the knowledge files of ecosystem-map hold 48 claim-check findings: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3. Of them 39 check statements of the repository and 9 check what the knowledge files attribute to a source. The README says that statements of the repository about money (patron totals, sales, valuation) and legal-entity numbers are not recorded.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): ecosystem-map checks the repository's own statements against outside sources in 48 findings: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): ecosystem-map сверяет собственные утверждения репозитория с внешними источниками в 48 выводах: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/findings/claim-checks-and-scenarios.yaml#L349
+- **Say (EN):** Not for outside use (status: stated): As of 2026-12-24 (commit 60125a8) the knowledge files of ecosystem-map hold 48 claim-check findings: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3. Of them 39 check statements of the repository and 9 check what the knowledge files attribute to a source. The README says that statements of the repository about money (patron totals, sales, valuation) and legal-entity numbers are not recorded.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 2026-12-24 (коммит 60125a8) в файлах знаний ecosystem-map 48 выводов-проверок: unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3. Из них 39 проверяют утверждения репозитория, а 9 — то, что файлы знаний приписывают источнику. README говорит, что утверждения репозитория о деньгах (суммы от патронов, продажи, оценка) и номера юрлиц не записаны.
+- **Replaces:** `asrp-ecosystem-map.k-checks@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-checks-2026-12-13"></a>
 <a id="asrp-ecosystem-map.k-checks-2026-12-13"></a>
 
 ### `asrp-ecosystem-map.k-checks-2026-12-13`
 
-Not for outside use (status: stated): ecosystem-map checks the repository's own statements against outside sources in 48 findings: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
+Not for outside use (status: stated): On 13 December 2026, at commit 7107d1e, the knowledge corner of ecosystem-map held 48 check findings: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3. Later that day ten of the 25 were re-labelled 'partly'.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): ecosystem-map checks the repository's own statements against outside sources in 48 findings: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): ecosystem-map сверяет собственные утверждения репозитория с внешними источниками в 48 выводах: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
-- **Replaces:** `asrp-ecosystem-map.k-checks@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/hub.md#L29
+- **Say (EN):** Not for outside use (status: stated): On 13 December 2026, at commit 7107d1e, the knowledge corner of ecosystem-map held 48 check findings: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3. Later that day ten of the 25 were re-labelled 'partly'.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): 13 декабря 2026 года, в коммите 7107d1e, в уголке знаний ecosystem-map было 48 выводов-проверок: unconfirmed 25, contradicted 13, not_comparable 4, consistent 3, not_checked 3. Позже в тот же день десять из 25 получили отметку partly.
+- **Replaces:** `asrp-ecosystem-map.k-checks-2026-12-13@2026-12-13`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-claims"></a>
 <a id="asrp-ecosystem-map.k-claims"></a>
 
 ### `asrp-ecosystem-map.k-claims`
 
-Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
+Not for outside use (status: stated): Hub claim registry of ecosystem-map, as checked on 2026-12-11: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1
-- **Say (EN):** Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 19 of the 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба ecosystem-map: утверждений 28; смысловую проверку вторым агентом прошли 20, не прошли 8 (остаются open); в памяти фактами — 19 из 20, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/hub.md#L8
+- **Say (EN):** Not for outside use (status: stated): Hub claim registry of ecosystem-map, as checked on 2026-12-11: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба ecosystem-map, проверка 2026-12-11: утверждений 28; смысловую проверку вторым агентом прошли 20, не прошли 8 (остаются open).
 - **Replaces:** `asrp-ecosystem-map.k-claims@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-corpus"></a>
 <a id="asrp-ecosystem-map.k-corpus"></a>
@@ -225,49 +228,49 @@ Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 cl
 
 Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 51 sources (resolved 16, probable 35, unresolved 0; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/manifest.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/manifest.yaml#L4-L16
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 51 sources (resolved 16, probable 35, unresolved 0; 52 before merging duplicates), 5 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 244 (ядро 66, сырьё 178; статус записи proven 120, stated 109, open 15; основа own-text 135, study-text 109), источников 51 (опознано 16, вероятно 35, не опознано 0; до слияния дублей 52), записей прогонов 5.
-- **Replaces:** `asrp-ecosystem-map.k-corpus@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-ecosystem-map.k-corpus@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-corpus-2026-12-12"></a>
 <a id="asrp-ecosystem-map.k-corpus-2026-12-12"></a>
 
 ### `asrp-ecosystem-map.k-corpus-2026-12-12`
 
-Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169; record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
+Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub), as of 2026-12-12 (commit a50652d): 9 document records, 235 findings (core 66, raw 169; record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/manifest.yaml#L4
-- **Say (EN):** Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 235 findings (core 66, raw 169; record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 235 (ядро 66, сырьё 169; статус записи proven 120, stated 100, open 15; основа own-text 135, study-text 100), источников 50 (опознано 15, вероятно 34, не опознано 1; до слияния дублей 52), записей прогонов 5.
-- **Replaces:** `asrp-ecosystem-map.k-corpus@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/README.md#L10
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub), as of 2026-12-12 (commit a50652d): 9 document records, 235 findings (core 66, raw 169; record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб), на 2026-12-12 (коммит a50652d): записей документов 9, выводов 235 (ядро 66, сырьё 169; статус записи proven 120, stated 100, open 15; основа own-text 135, study-text 100), источников 50 (опознано 15, вероятно 34, не опознано 1; до слияния дублей 52), записей прогонов 5.
+- **Replaces:** `asrp-ecosystem-map.k-corpus-2026-12-12@2026-12-12`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-corpus-2026-12-13"></a>
 <a id="asrp-ecosystem-map.k-corpus-2026-12-13"></a>
 
 ### `asrp-ecosystem-map.k-corpus-2026-12-13`
 
-Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
+Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub), as of 2026-12-13: 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/manifest.yaml#L4
-- **Say (EN):** Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб): записей документов 9, выводов 244 (ядро 66, сырьё 178; статус записи proven 120, stated 109, open 15; основа own-text 135, study-text 109), источников 50 (опознано 15, вероятно 34, не опознано 1; до слияния дублей 52), записей прогонов 5.
-- **Replaces:** `asrp-ecosystem-map.k-corpus-2026-12-12@2026-12-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/hub.md#L24-L30
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub), as of 2026-12-13: 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable 34, unresolved 1; 52 before merging duplicates), 5 run records.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний ecosystem-map (стандарт 1.2, контент-хаб), на 13 декабря 2026 года: записей документов 9, выводов 244 (ядро 66, сырьё 178; статус записи proven 120, stated 109, open 15; основа own-text 135, study-text 109), источников 50 (опознано 15, вероятно 34, не опознано 1; до слияния дублей 52), записей прогонов 5.
+- **Replaces:** `asrp-ecosystem-map.k-corpus-2026-12-13@2026-12-13`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-evidence"></a>
 <a id="asrp-ecosystem-map.k-evidence"></a>
@@ -276,14 +279,15 @@ Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1
 
 Not for outside use (status: stated): Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39, study-text 27. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/hub.md#L25-L27
 - **Say (EN):** Not for outside use (status: stated): Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39, study-text 27. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы ecosystem-map по уровню опоры: E0 107, E1 137; ядро 66 по уровню E0 30, E1 36, по основе own-text 39, study-text 27. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-ecosystem-map.k-evidence@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.k-evidence-2026-12-13"></a>
 <a id="asrp-ecosystem-map.k-evidence-2026-12-13"></a>
@@ -292,97 +296,100 @@ Not for outside use (status: stated): Findings of ecosystem-map by evidence leve
 
 Not for outside use (status: stated): Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39, study-text 27. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/hub.md#L25
 - **Say (EN):** Not for outside use (status: stated): Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39, study-text 27. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы ecosystem-map по уровню опоры: E0 107, E1 137; ядро 66 по уровню E0 30, E1 36, по основе own-text 39, study-text 27. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Replaces:** `asrp-ecosystem-map.k-evidence@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-ecosystem-map.k-evidence-2026-12-13@2026-12-13`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-40m-claim-graded-two-ways"></a>
 <a id="asrp-ecosystem-map.kc-40m-claim-graded-two-ways"></a>
 
 ### `asrp-ecosystem-map.kc-40m-claim-graded-two-ways`
 
-Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend is graded unconfirmed in the claim table, the figure description and the claims file, but contradicted in one gap entry that cites an AARO secondary statement that no such programme exists.
+Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend has the check result 'unconfirmed' in the figure description and in the claims register (MARKET_REPO_CLAIMS.csv), but one gap entry marks it CONTRADICTED, citing a secondary report (Space.com) that AARO found no evidence that such programmes exist.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1619
-- **Say (EN):** Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend is graded unconfirmed in the claim table, the figure description and the claims file, but contradicted in one gap entry that cites an AARO secondary statement that no such programme exists.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение репозитория «~$40 млн в год на технологическую линию» о расходах Минобороны США на обратную разработку оценено как неподтверждённое в таблице утверждений, в описании цифры и в файле утверждений, но как опровергнутое в одной записи о пробелах, ссылающейся на вторичное заявление AARO, что таких программ нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend has the check result 'unconfirmed' in the figure description and in the claims register (MARKET_REPO_CLAIMS.csv), but one gap entry marks it CONTRADICTED, citing a secondary report (Space.com) that AARO found no evidence that such programmes exist.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение репозитория «~$40 млн в год на технологическую линию» о расходах Минобороны США на обратную разработку имеет результат проверки «не подтверждено» в описании рисунка и в реестре утверждений (MARKET_REPO_CLAIMS.csv), но одна запись о пробелах помечает его как опровергнутое со ссылкой на вторичное сообщение (Space.com) о том, что AARO не нашло свидетельств существования таких программ.
+- **Replaces:** `asrp-ecosystem-map.kc-40m-claim-graded-two-ways@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded"></a>
 <a id="asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded"></a>
 
 ### `asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded`
 
-Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for 'already active'.
+Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access being 'already active'.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L772
-- **Say (EN):** Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for 'already active'.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы утверждает, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business Program, тогда как README и страница исследований и IP оценивают оба пункта как NOT VERIFIED и говорят, что пункт DARPA — доступ к порталу, а не награда; рыночные страницы не находят публичного источника для «уже активен».
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L25
+- **Say (EN):** Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access being 'already active'.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 2026-12-11 страница экосистемы утверждала, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business Program; README и страница исследований и IP уже тогда говорили, что пункт DARPA — доступ к порталу, а не награда. С 2026-12-21 страница экосистемы называет пункт Tesla регистрацией в клиентской программе, а не знаком одобрения, а страница исследований и IP говорит, что это не аккредитация. И на 2026-12-11, и на 2026-12-24 все три страницы помечали оба пункта как NOT VERIFIED, а рыночные страницы на 2026-12-24 не находят публичного источника для того, что доступ DARPA «уже активен».
+- **Replaces:** `asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-en-ru-versions-differ"></a>
 <a id="asrp-ecosystem-map.kc-en-ru-versions-differ"></a>
 
 ### `asrp-ecosystem-map.kc-en-ru-versions-differ`
 
-Not for outside use (status: stated): Three pages record that their English and Russian texts differ: the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page gives press item 7 two different topics.
+Not for outside use (status: stated): At least seven pages of the ecosystem map record that their English and Russian texts differ. Among them, the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page words the title of press item 7 differently: how the exchange works and how you earn on it in English, types of venues and how to earn on them in Russian.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1066
-- **Say (EN):** Not for outside use (status: stated): Three pages record that their English and Russian texts differ: the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page gives press item 7 two different topics.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Три страницы фиксируют расхождение английского и русского текстов: страница экосистемы отмечает три места, не говоря как они различаются, страница исследований и IP даёт разные стадии экспертизы для двух заявок и предупреждает об этом, а страница медиа даёт пункту прессы 7 две разные темы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): At least seven pages of the ecosystem map record that their English and Russian texts differ. Among them, the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page words the title of press item 7 differently: how the exchange works and how you earn on it in English, types of venues and how to earn on them in Russian.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не менее семи страниц карты экосистемы фиксируют расхождение английского и русского текстов. Среди них страница экосистемы отмечает три места, не говоря, как они различаются, страница исследований и IP даёт разные стадии экспертизы для двух заявок и предупреждает об этом, а страница медиа по-разному формулирует заголовок пункта прессы 7: по-английски — как устроена биржа и как на ней заработать, по-русски — виды площадок и как на них зарабатывать.
+- **Replaces:** `asrp-ecosystem-map.kc-en-ru-versions-differ@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy"></a>
 <a id="asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy"></a>
 
 ### `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy`
 
-Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed ASRP materials.
+Not for outside use (status: stated): The track record says a GFS early flag matched later public events, with no dated forecast published, and itself grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code records are closed ASRP materials.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L637
-- **Say (EN):** Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed ASRP materials.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; связанные записи исследований и кода — закрытые материалы ASRP.
-- **Replaces:** `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L109
+- **Say (EN):** Not for outside use (status: stated): The track record says a GFS early flag matched later public events, with no dated forecast published, and itself grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code records are closed ASRP materials.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, но датированный прогноз не опубликован, и сама помечает это утверждение как NOT VERIFIED; страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы, называет прогнозы для B2G и B2B целью монетизации и говорит, что контрактов B2B/B2G пока не подписано; связанные записи исследований и кода — закрытые материалы ASRP.
+- **Replaces:** `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only"></a>
 <a id="asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only"></a>
 
 ### `asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only`
 
-Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the related research and code records are closed ASRP materials.
+Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, patent applications (not granted, so no patent protection yet) or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines Banchenko-Market and the Mental Object; the related research and code records are closed ASRP materials.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L425
-- **Say (EN):** Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the related research and code records are closed ASRP materials.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы, защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object; связанные записи исследований и кода — закрытые материалы ASRP.
-- **Replaces:** `asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, patent applications (not granted, so no patent protection yet) or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines Banchenko-Market and the Mental Object; the related research and code records are closed ASRP materials.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы, патентные заявки (патенты не выданы, поэтому патентной охраны пока нет) или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет Banchenko-Market и Mental Object; связанные записи исследований и кода — закрытые материалы ASRP.
+- **Replaces:** `asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf"></a>
 <a id="asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf"></a>
@@ -399,24 +406,24 @@ Not for outside use (status: stated): The research-and-IP page and the whitepape
 - **Say (EN):** Not for outside use (status: stated): The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024, extended preprint, article in the Journal of Investment Banking and Finance, January 2025). At the map's commit d22a2c86 the whitepaper page gave it the DOI 10.17605/OSF.IO/P9KHU; as of 2026-12-24 the page gives the article DOI 10.33140/JIBF.03.01.03 and names P9KHU as an OSF registration.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница исследований и IP и страница белой книги дают статье о GMS/GFS одну историю (препринт октября 2024 г., расширенный препринт, статья в Journal of Investment Banking and Finance, январь 2025 г.). В версии карты d22a2c86 страница белой книги давала ей DOI 10.17605/OSF.IO/P9KHU; на 2026-12-24 страница даёт DOI статьи 10.33140/JIBF.03.01.03, а P9KHU называет регистрацией OSF.
 - **Replaces:** `asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-grounded-in-own-publications"></a>
 <a id="asrp-ecosystem-map.kc-grounded-in-own-publications"></a>
 
 ### `asrp-ecosystem-map.kc-grounded-in-own-publications`
 
-Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them a family of publications on ResearchGate, one of them self-published; the related research hub record is closed ASRP materials.
+Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them a family of publications on ResearchGate, one of them self-published; of the two related research hub records, one is public and says that the hub's reports are mostly self-published and self-cited, the other is closed ASRP materials.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1198
-- **Say (EN):** Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them a family of publications on ResearchGate, one of them self-published; the related research hub record is closed ASRP materials.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Репозиторий основывает свою экосистему, модель монетизации и науку на публикациях собственной группы: страница белой книги называет семейство работ основной команды и две связанные статьи основой экономической модели, а страница исследований и IP называет их семейством публикаций на ResearchGate, одну из них самоизданной; связанная запись исследовательского хаба — закрытые материалы ASRP.
-- **Replaces:** `asrp-ecosystem-map.kc-grounded-in-own-publications@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them a family of publications on ResearchGate, one of them self-published; of the two related research hub records, one is public and says that the hub's reports are mostly self-published and self-cited, the other is closed ASRP materials.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Репозиторий основывает свою экосистему, модель монетизации и науку на публикациях собственной группы: страница белой книги называет семейство работ основной команды и две связанные статьи основой экономической модели, а страница исследований и IP называет их семейством публикаций на ResearchGate, одну из них самоизданной; из двух связанных записей исследовательского хаба одна открыта и говорит, что отчёты хаба в основном изданы и цитируются самими авторами, другая — закрытые материалы ASRP.
+- **Replaces:** `asrp-ecosystem-map.kc-grounded-in-own-publications@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-market-pages-grade-outside-figures"></a>
 <a id="asrp-ecosystem-map.kc-market-pages-grade-outside-figures"></a>
@@ -432,23 +439,24 @@ Not for outside use (status: stated): The market pages grade their own outside f
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1758
 - **Say (EN):** Not for outside use (status: stated): The market pages grade their own outside figures rather than take them whole: company states are VERIFIED 109, SECONDARY 17 and UNKNOWN 6; agency market sizes that differ up to 8.54 times are not used as a TAM; a GFI cost figure is counted as one claim, not two; and the players register records an outcome for fewer than half its rows, which are not a sample of the field.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рыночные страницы оценивают собственные внешние цифры, а не принимают их целиком: состояния компаний — VERIFIED 109, SECONDARY 17 и UNKNOWN 6; размеры рынков от агентств, расходящиеся до 8,54 раза, не используются как TAM; цифра стоимости GFI считается одним утверждением, а не двумя; а реестр игроков фиксирует исход менее чем для половины строк, которые не являются выборкой отрасли.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-market-work-contradicts-own-figures"></a>
 <a id="asrp-ecosystem-map.kc-market-work-contradicts-own-figures"></a>
 
 ### `asrp-ecosystem-map.kc-market-work-contradicts-own-figures`
 
-Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims checked, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
+Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims listed, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1476
-- **Say (EN):** Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims checked, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Собственная рыночная работа репозитория сопоставляет его цифры с источниками и на трёх страницах находит две опровергнутыми: цифра арт-рынка около $600 млрд примерно в десять раз выше $59,6 млрд, которые Art Basel & UBS дают за 2025 г., а NFT «сейчас ~$10 млрд» соответствует 2024, а не 2025 г.; из 19 проверенных утверждений репозитория 2 опровергнуты, 6 не подтверждены, 2 согласуются и 9 не проверялись.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims listed, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Собственная рыночная работа репозитория сопоставляет его цифры с источниками и на трёх страницах находит две опровергнутыми: цифра арт-рынка около $600 млрд примерно в десять раз выше $59,6 млрд, которые Art Basel & UBS дают за 2025 г., а NFT «сейчас ~$10 млрд» соответствует 2024, а не 2025 г.; из 19 перечисленных утверждений репозитория 2 опровергнуты, 6 не подтверждены, 2 согласуются и 9 не проверялись.
+- **Replaces:** `asrp-ecosystem-map.kc-market-work-contradicts-own-figures@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-one-cross-linked-system"></a>
 <a id="asrp-ecosystem-map.kc-one-cross-linked-system"></a>
@@ -457,78 +465,82 @@ Not for outside use (status: stated): The repository's own market work sets its 
 
 Not for outside use (status: stated): Across the README, the ecosystem page and the media page the repository presents ASRP as one cross-linked system: education, science, media, R&D and commerce that reinforce each other, joined by a data-and-revenue pipeline and served to the public through one content funnel.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L221
 - **Say (EN):** Not for outside use (status: stated): Across the README, the ecosystem page and the media page the repository presents ASRP as one cross-linked system: education, science, media, R&D and commerce that reinforce each other, joined by a data-and-revenue pipeline and served to the public through one content funnel.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В README, на странице экосистемы и на странице медиа репозиторий представляет ASRP одной связанной системой: образование, наука, медиа, R&D и коммерция, усиливающие друг друга, соединены конвейером данных и выручки и выводятся к публике через одну воронку контента.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-pages-limit-their-own-claims"></a>
 <a id="asrp-ecosystem-map.kc-pages-limit-their-own-claims"></a>
 
 ### `asrp-ecosystem-map.kc-pages-limit-their-own-claims`
 
-Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
+Not for outside use (status: stated): Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1884
-- **Say (EN):** Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Несколько страниц сами ограничивают свои утверждения: README не заявляет аудированной выручки, подписанных клиентов, клинических или регуляторных утверждений и предупреждает, что подробные страницы местами сильнее показанных данных; страница исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами пилотного уровня, а не стадией выручки.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Несколько страниц сами ограничивают свои утверждения: README в состоянии на 2026-12-24 говорит, что признанная выручка не опубликована, договоров B2B/B2G не подписано, а клинических и регуляторных утверждений он не делает, и предупреждает, что подробные страницы местами сильнее показанных данных; страница исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами пилотного уровня, а не стадией выручки.
+- **Replaces:** `asrp-ecosystem-map.kc-pages-limit-their-own-claims@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold"></a>
 <a id="asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold"></a>
 
 ### `asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold`
 
-Not for outside use (status: stated): Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the cocoa rise after the Banchenko-Market article are unconfirmed and the NFT 'now' figure is contradicted.
+Not for outside use (status: stated): Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the statement that cocoa stock rose by about 90% after the Banchenko-Market article are unconfirmed (cocoa prices did rise after August 2023, but no source connects the rise to the article), and the NFT 'now' figure is contradicted.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1550
-- **Say (EN):** Not for outside use (status: stated): Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the cocoa rise after the Banchenko-Market article are unconfirmed and the NFT 'now' figure is contradicted.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Из пяти цифр, которые репозиторий подаёт как подкреплённые источниками, его собственные проверки находят согласующимися только две (пик NFT 2021 г. в одном определении; рост 5,6% в год как рост публикаций, а не спроса); диапазон экономики сна и рост какао после статьи о Banchenko-Market не подтверждены, а цифра NFT «сейчас» опровергнута.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1550-L1617
+- **Say (EN):** Not for outside use (status: stated): Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the statement that cocoa stock rose by about 90% after the Banchenko-Market article are unconfirmed (cocoa prices did rise after August 2023, but no source connects the rise to the article), and the NFT 'now' figure is contradicted.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Из пяти цифр, которые репозиторий подаёт как подкреплённые источниками, его собственные проверки находят согласующимися только две (пик NFT 2021 г. в одном определении; рост 5,6% в год как рост публикаций, а не спроса); диапазон экономики сна и утверждение, что «cocoa stock» вырос примерно на 90% после статьи о Banchenko-Market, не подтверждены (цены на какао после августа 2023 г. действительно выросли, но ни один источник не связывает этот рост со статьёй), а цифра NFT «сейчас» опровергнута.
+- **Replaces:** `asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-publication-list-stated-not-opened"></a>
 <a id="asrp-ecosystem-map.kc-publication-list-stated-not-opened"></a>
 
 ### `asrp-ecosystem-map.kc-publication-list-stated-not-opened`
 
-Not for outside use (status: stated): Three pages repeat one publication picture (eight canonical works, seven called journal articles, all published except the BCI technical report, which will become a journal article 'shortly'); the README and the research-and-IP page grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused the automated check, and the PDFs are not kept in the repository.
+Not for outside use (status: stated): As of 2026-12-24 three pages repeat one publication picture: eight canonical works on ResearchGate, by the README's count six journal articles, one article self-published by ASRP Science and one technical report (BCI; a journal article is in preparation). The README and the research-and-IP page grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused the automated check, and the PDFs are not kept in the repository.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1262
-- **Say (EN):** Not for outside use (status: stated): Three pages repeat one publication picture (eight canonical works, seven called journal articles, all published except the BCI technical report, which will become a journal article 'shortly'); the README and the research-and-IP page grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused the automated check, and the PDFs are not kept in the repository.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Три страницы повторяют одну картину публикаций (восемь канонических работ, семь названы журнальными статьями, всё опубликовано, кроме технического отчёта о BCI, который «вскоре» станет журнальной статьёй); README и страница исследований и IP оценивают эти утверждения как STATED (VERIFIED только число строк в собственном списке репозитория), ResearchGate отказал автоматической проверке, а PDF в репозитории не хранятся.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L201
+- **Say (EN):** Not for outside use (status: stated): As of 2026-12-24 three pages repeat one publication picture: eight canonical works on ResearchGate, by the README's count six journal articles, one article self-published by ASRP Science and one technical report (BCI; a journal article is in preparation). The README and the research-and-IP page grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused the automated check, and the PDFs are not kept in the repository.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 2026-12-24 три страницы повторяют одну картину публикаций: восемь канонических работ на ResearchGate, по счёту README — шесть журнальных статей, одна статья, изданная самой ASRP Science, и один технический отчёт (BCI; журнальная статья готовится). README и страница исследований и IP оценивают эти утверждения как STATED (VERIFIED только число строк в собственном списке репозитория), ResearchGate отказал автоматической проверке, а PDF в репозитории не хранятся.
+- **Replaces:** `asrp-ecosystem-map.kc-publication-list-stated-not-opened@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-reach-figures-small-against-ladder"></a>
 <a id="asrp-ecosystem-map.kc-reach-figures-small-against-ladder"></a>
 
 ### `asrp-ecosystem-map.kc-reach-figures-small-against-ladder`
 
-Not for outside use (status: stated): The media page's ladder speaks of about 1M viewers for a YouTube explainer, while the channel figures the media page and the README print, graded STATED, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok @asrp.tech 6 014 followers, and the other TikTok and YouTube channels printed under 400.
+Not for outside use (status: stated): The media page's frequency ladder sets about 1M viewers as the target for a YouTube explainer and marks it as in development; it is not measured reach. The channel figures the media page and the README print, graded STATED and dated the second quarter of 2026, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok @asrp.tech 6 014 followers, and every other TikTok or YouTube channel for which the page prints a number is under 400 followers or subscribers.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1824
-- **Say (EN):** Not for outside use (status: stated): The media page's ladder speaks of about 1M viewers for a YouTube explainer, while the channel figures the media page and the README print, graded STATED, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok @asrp.tech 6 014 followers, and the other TikTok and YouTube channels printed under 400.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лестница на странице медиа говорит о примерно 1 млн зрителей YouTube-ролика, тогда как цифры каналов, которые печатают страница медиа и README с оценкой STATED, малы: YouTube @ASRPtech — 447 подписчиков и 27 тыс. просмотров всего, TikTok @asrp.tech — 6 014 подписчиков, остальные напечатанные каналы TikTok и YouTube — меньше 400.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The media page's frequency ladder sets about 1M viewers as the target for a YouTube explainer and marks it as in development; it is not measured reach. The channel figures the media page and the README print, graded STATED and dated the second quarter of 2026, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok @asrp.tech 6 014 followers, and every other TikTok or YouTube channel for which the page prints a number is under 400 followers or subscribers.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Частотная лестница на странице медиа ставит около 1 млн зрителей как цель для YouTube-ролика с разбором и помечает его «в разработке»; это не измеренный охват. Цифры каналов, которые печатают страница медиа и README с оценкой STATED за второй квартал 2026 года, малы: YouTube @ASRPtech — 447 подписчиков и 27 тыс. просмотров всего, TikTok @asrp.tech — 6 014 подписчиков, у каждого из остальных каналов TikTok и YouTube, для которых страница печатает число, меньше 400 подписчиков.
+- **Replaces:** `asrp-ecosystem-map.kc-reach-figures-small-against-ladder@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-science-journal-framing-beyond-record"></a>
 <a id="asrp-ecosystem-map.kc-science-journal-framing-beyond-record"></a>
@@ -545,7 +557,7 @@ Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem p
 - **Say (EN):** Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem page called ASRP.science a peer-review journal, the research-and-IP page said the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page graded the Inspira-X article 'journal-published'; as of 2026-12-24 the ecosystem page says 'self-published journal (peer review not documented)', the research-and-IP page says 'a family of publications', and the whitepaper page grades the article 'self-published'. The related research and code records are closed ASRP materials.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По записи от 2026-12-11 страница экосистемы называла ASRP.science рецензируемым журналом, страница исследований и IP говорила, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивала статью Inspira-X как «journal-published»; на 2026-12-24 страница экосистемы говорит «самоиздаваемый журнал (рецензирование не задокументировано)», страница исследований и IP — «семейство публикаций», а страница белой книги помечает статью как самоизданную. Связанные записи исследований и кода — закрытые материалы ASRP.
 - **Replaces:** `asrp-ecosystem-map.kc-science-journal-framing-beyond-record@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-study-stages-stronger-than-studies"></a>
 <a id="asrp-ecosystem-map.kc-study-stages-stronger-than-studies"></a>
@@ -562,7 +574,7 @@ Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem p
 - **Say (EN):** Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem page and the track record presented the hyperbolic-field studies as advanced: blood plasma with 'lab results published' and the protocol reproduced, the agricultural study in 'field trials (Day 4+)'. As of 2026-12-24 the ecosystem page lists plasma as an exploratory pilot, suggestive but inconclusive, and the agricultural study as planned with no results; the track record still says the plasma protocol was reproduced. The study corners record no direct coagulation measurement for plasma and no randomised-trial data for the agricultural study, and the related research hub record is closed ASRP materials.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По записи от 2026-12-11 страница экосистемы и страница достижений представляли исследования гиперболического поля продвинутыми: плазма крови с «опубликованными лабораторными результатами» и воспроизведённым протоколом, сельскохозяйственное исследование на этапе «полевых испытаний (день 4+)». На 2026-12-24 страница экосистемы указывает плазму как поисковый пилот с наводящим, но неубедительным результатом, а агро-исследование как запланированное, без результатов; страница достижений по-прежнему говорит, что протокол по плазме воспроизведён. Уголки исследований не фиксируют прямого измерения свёртывания для плазмы и данных рандомизированного испытания для сельскохозяйственного исследования, а связанная запись исследовательского хаба — закрытые материалы ASRP.
 - **Replaces:** `asrp-ecosystem-map.kc-study-stages-stronger-than-studies@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-three-grade-evidence-scale"></a>
 <a id="asrp-ecosystem-map.kc-three-grade-evidence-scale"></a>
@@ -571,96 +583,101 @@ Not for outside use (status: stated): As recorded on 2026-12-11, the ecosystem p
 
 Not for outside use (status: stated): The README, the ecosystem page and the research-and-IP page grade the repository's statements on one three-word scale (VERIFIED, STATED, NOT VERIFIED; check date 17 November 2026), and four pages (ecosystem, media, research-and-IP, track record) open by saying that their statuses and figures are stated by the project and not independently re-verified.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L9
 - **Say (EN):** Not for outside use (status: stated): The README, the ecosystem page and the research-and-IP page grade the repository's statements on one three-word scale (VERIFIED, STATED, NOT VERIFIED; check date 17 November 2026), and four pages (ecosystem, media, research-and-IP, track record) open by saying that their statuses and figures are stated by the project and not independently re-verified.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): README, страница экосистемы и страница исследований и IP оценивают утверждения репозитория по одной шкале из трёх слов (VERIFIED, STATED, NOT VERIFIED; дата проверки 17 ноября 2026 г.), а четыре страницы (экосистема, медиа, исследования и IP, достижения) начинаются словами о том, что их статусы и цифры заявлены проектом и независимо не перепроверены.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-uap-line-beyond-checks"></a>
 <a id="asrp-ecosystem-map.kc-uap-line-beyond-checks"></a>
 
 ### `asrp-ecosystem-map.kc-uap-line-beyond-checks`
 
-Not for outside use (status: stated): The README names UAP reverse engineering as a research line, the ecosystem page lists the UAP study with NDA-tier materials for defense clients, and the track record names a federal first reader and a lineage to government craft programmes (graded NOT VERIFIED); the repository's own claim check finds the premise that such programmes exist to be funded contradicted, on secondary evidence only.
+Not for outside use (status: stated): As of 11 December 2026, the README named UAP reverse engineering as a research line, the ecosystem page listed the UAP study with NDA-tier materials for defense clients, and the track record named a federal first reader and a lineage to government craft programmes (graded NOT VERIFIED); the repository's own claim check found the premise that such programmes exist to be funded contradicted, on secondary evidence only.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L699
-- **Say (EN):** Not for outside use (status: stated): The README names UAP reverse engineering as a research line, the ecosystem page lists the UAP study with NDA-tier materials for defense clients, and the track record names a federal first reader and a lineage to government craft programmes (graded NOT VERIFIED); the repository's own claim check finds the premise that such programmes exist to be funded contradicted, on secondary evidence only.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): README называет обратную разработку НЛО направлением исследований, страница экосистемы указывает исследование НЛО с материалами уровня NDA для оборонных клиентов, а страница достижений называет первого федерального читателя и преемственность от государственных программ по аппаратам (оценено NOT VERIFIED); собственная проверка утверждений репозитория находит предпосылку, что такие программы существуют и могут финансироваться, опровергнутой — только по вторичным данным.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): As of 11 December 2026, the README named UAP reverse engineering as a research line, the ecosystem page listed the UAP study with NDA-tier materials for defense clients, and the track record named a federal first reader and a lineage to government craft programmes (graded NOT VERIFIED); the repository's own claim check found the premise that such programmes exist to be funded contradicted, on secondary evidence only.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 11 декабря 2026 года README называл обратную разработку НЛО направлением исследований, страница экосистемы указывала исследование НЛО с материалами уровня NDA для оборонных клиентов, а страница достижений называла первого федерального читателя и преемственность от государственных программ по аппаратам (оценено NOT VERIFIED); собственная проверка утверждений репозитория нашла предпосылку, что такие программы существуют и могут финансироваться, опровергнутой — только по вторичным данным.
+- **Replaces:** `asrp-ecosystem-map.kc-uap-line-beyond-checks@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-verified-defined-two-ways"></a>
 <a id="asrp-ecosystem-map.kc-verified-defined-two-ways"></a>
 
 ### `asrp-ecosystem-map.kc-verified-defined-two-ways`
 
-Not for outside use (status: stated): The repository defines VERIFIED in two ways: the README legend says checked by an automated request, while the detail pages say confirmed by an automated request or a file in the repository; the README's own graph row is graded VERIFIED by counting a file.
+Not for outside use (status: stated): The repository's README and its detail pages define VERIFIED differently: the README legend says checked by an automated request, while the evidence-status sections of the detail pages say confirmed by an automated request or by a file in the repository; the README's own graph row is graded VERIFIED by counting a file.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-11 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L155
-- **Say (EN):** Not for outside use (status: stated): The repository defines VERIFIED in two ways: the README legend says checked by an automated request, while the detail pages say confirmed by an automated request or a file in the repository; the README's own graph row is graded VERIFIED by counting a file.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Репозиторий определяет VERIFIED двумя способами: легенда README говорит «проверено автоматическим запросом», а подробные страницы — «подтверждено автоматическим запросом или файлом в репозитории»; строка README о графе оценена как VERIFIED по подсчёту файла.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The repository's README and its detail pages define VERIFIED differently: the README legend says checked by an automated request, while the evidence-status sections of the detail pages say confirmed by an automated request or by a file in the repository; the README's own graph row is graded VERIFIED by counting a file.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): README репозитория и его подробные страницы определяют VERIFIED по-разному: легенда README говорит «проверено автоматическим запросом», а разделы о статусе доказательств на подробных страницах — «подтверждено автоматическим запросом или файлом в репозитории»; строка README о графе оценена как VERIFIED по подсчёту файла.
+- **Replaces:** `asrp-ecosystem-map.kc-verified-defined-two-ways@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-asset-core-1-28m"></a>
 <a id="asrp-ecosystem-map.model-asset-core-1-28m"></a>
 
 ### `asrp-ecosystem-map.model-asset-core-1-28m`
 
-Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories' valuation models of 2026-12-01.
+Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories' valuation models of 2026-12-01. The totals are sums of component values, which the page calls indicative rather than simulated, and the page says its cost bases are not a market price.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 1280000 USD
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L29
-- **Say (EN):** A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M).
-- **Говорить (RU):** Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP's own valuation page puts its computed asset core (Agents Hierarchy, AION and 4 smaller assets) at $1.28M at P50 and $0.49M–$2.22M at P10–P90, from models of 1 December 2026. These are indicative sums of component values, not a market price.
+- **Говорить (RU):** Собственная страница оценки ASRP даёт расчётному ядру активов (Agents Hierarchy, AION и ещё 4 небольших актива) $1,28 млн на уровне P50 и $0,49–2,22 млн на уровнях P10–P90 по моделям от 1 декабря 2026 года. Это ориентировочные суммы оценок отдельных активов, а не рыночная цена.
+- **Replaces:** `asrp-ecosystem-map.model-asset-core-1-28m@2026-12-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-base-scenario-4-6m"></a>
 <a id="asrp-ecosystem-map.model-base-scenario-4-6m"></a>
 
 ### `asrp-ecosystem-map.model-base-scenario-4-6m`
 
-Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement ranges. The same README is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.
+Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement ranges. The page, as read on 2026-12-24, is internally inconsistent: the scenario figure it embeds shows the base scenario as 3-5 million USD, and the conservative range appears as 0.8-1.5 (figure), 1.2-2 (evidence table) and 1.5-2.2 million USD (scenario table).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L34
 - **Say (EN):** The project's own valuation model gives a base scenario of $4-6M - a judgement range, not a transaction price and not an independent valuation.
 - **Говорить (RU):** Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не цена сделки и не независимая оценка.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-ecosystem-map.model-base-scenario-4-6m@2026-12-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-repo-portfolio-1-81m"></a>
 <a id="asrp-ecosystem-map.model-repo-portfolio-1-81m"></a>
 
 ### `asrp-ecosystem-map.model-repo-portfolio-1-81m`
 
-Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.
+Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17 sibling repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50 values of the sibling repositories' own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives 1.03 million as newly measured in that run). This is a cost basis, not a market value.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 1810000 USD
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L30
-- **Say (EN):** A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value).
-- **Говорить (RU):** Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The project's own valuation page puts the cost basis of its repositories at about $1.81M as of 1 December 2026 (a cost approach plus published median values from the project's own models); this is a model estimate, not a market value.
+- **Говорить (RU):** Страница оценки самого проекта даёт для его репозиториев затратную базу около $1,81 млн на 1 декабря 2026 года (затратный подход плюс опубликованные медианные значения собственных моделей проекта); это модельная оценка, а не рыночная цена.
+- **Replaces:** `asrp-ecosystem-map.model-repo-portfolio-1-81m@2026-12-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-upside-scenario-10-22m"></a>
 <a id="asrp-ecosystem-map.model-upside-scenario-10-22m"></a>
@@ -669,14 +686,15 @@ Model estimate in the ecosystem valuation page: the measured repository portfoli
 
 Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L35
-- **Say (EN):** An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast, not a transaction price and not an independent valuation.
-- **Говорить (RU):** Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз, не цена сделки и не независимая оценка.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP's own valuation page gives a conditional upside scenario of $10-22M for the aggregate value of the whole ecosystem, only if patents are granted and B2G/B2B contracts land. It is the project's own model range: not a forecast, not a transaction price and not an independent valuation.
+- **Говорить (RU):** На собственной странице оценки ASRP верхний сценарий сводной оценки всей экосистемы — $10-22 млн, только если патенты будут выданы и контракты B2G/B2B заключены. Это диапазон собственной модели проекта: не прогноз, не цена сделки и не независимая оценка.
+- **Replaces:** `asrp-ecosystem-map.model-upside-scenario-10-22m@2026-12-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.model-web-properties-140-7k"></a>
 <a id="asrp-ecosystem-map.model-web-properties-140-7k"></a>
@@ -685,15 +703,16 @@ Conditional model scenario in the ecosystem valuation page: an upside aggregate 
 
 Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education) are valued at 140.7 thousand USD from measured content plus platform analogies.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 140700 USD
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L31
-- **Say (EN):** An estimate puts the four websites at about $141k (content measurement and analogies).
-- **Говорить (RU):** Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP's own valuation page (1 December 2026) estimates its four websites, asrp.tech, asrp.science, asrp.media and arcanum12th.education, at about $141k in total: measured content plus analogies for the platforms. The page calls these values potential, with nothing realized.
+- **Говорить (RU):** На собственной странице оценки (1 декабря 2026 года) ASRP оценивает четыре своих сайта — asrp.tech, asrp.science, asrp.media и arcanum12th.education — примерно в $141 тыс. в сумме: замер контента плюс аналогии для платформ. На странице эти суммы названы потенциальными, ничего из них не реализовано.
+- **Replaces:** `asrp-ecosystem-map.model-web-properties-140-7k@2026-12-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.not-verified-prototypes-recruitment-domain"></a>
 <a id="asrp-ecosystem-map.not-verified-prototypes-recruitment-domain"></a>
@@ -709,7 +728,7 @@ The ecosystem map's own check of 17 November 2026 marks these statements, among 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L186
 - **Say (EN):** The ecosystem map's own check of 17 November 2026 marks these statements, among others, as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.
 - **Говорить (RU):** Собственная проверка карты экосистемы от 17 ноября 2026 года помечает как непроверенные, среди прочих, такие утверждения: что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен для ASRPshop приобретён.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.one-account-claim"></a>
 <a id="asrp-ecosystem-map.one-account-claim"></a>
@@ -726,7 +745,7 @@ Not for outside use (status: stated): The map marks single sign-on across all se
 - **Say (EN):** Not for outside use (status: stated): The map marks single sign-on across all services as unverified.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): На карте единый вход во все сервисы помечен как непроверенное утверждение.
 - **Replaces:** `asrp-ecosystem-map.one-account-claim@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.patron-figure"></a>
 <a id="asrp-ecosystem-map.patron-figure"></a>
@@ -742,7 +761,7 @@ Not for outside use (status: stated): About 165 thousand USD from patrons is the
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L21
 - **Say (EN):** Not for outside use (status: stated): About 165 thousand USD from patrons is the project's own figure, not independently confirmed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Около 165 тыс. USD от патронов — собственная цифра проекта, независимо не подтверждена.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status"></a>
 <a id="asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status"></a>
@@ -751,7 +770,7 @@ Not for outside use (status: stated): About 165 thousand USD from patrons is the
 
 Not for outside use (status: stated): The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -759,23 +778,24 @@ Not for outside use (status: stated): The roadmap's 'published' tick for the pla
 - **Say (EN):** Not for outside use (status: stated): The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Отметка «опубликовано» у исследования плазмы в дорожной карте не подкреплена указанной статьёй или препринтом.
 - **Replaces:** `asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status@2026-12-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-asrp-ecosystem-map.site-crawl-composition-2026-12-01"></a>
 <a id="asrp-ecosystem-map.site-crawl-composition-2026-12-01"></a>
 
 ### `asrp-ecosystem-map.site-crawl-composition-2026-12-01`
 
-A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
+A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interview pages on asrp.media (the site's sitemap, read on 25 December 2026, has 20 interviews and the section page), and 20 sections of the learning platform (its sitemap, read on the same day, counts service and legal pages among them), 8 open research articles and 4 open course pages on arcanum12th.education.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-01 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L226
-- **Say (EN):** A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
-- **Говорить (RU):** Обход сайтов 1 декабря 2026 года насчитал 11 страниц проектов и 5 исследовательских на asrp.tech, 9 статей и 21 интервью на asrp.media, 20 учебных разделов, 8 открытых статей и 4 открытые страницы курсов на arcanum12th.education.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L225-L226
+- **Say (EN):** A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interview pages on asrp.media (the site's sitemap, read on 25 December 2026, has 20 interviews and the section page), and 20 sections of the learning platform (its sitemap, read on the same day, counts service and legal pages among them), 8 open research articles and 4 open course pages on arcanum12th.education.
+- **Говорить (RU):** Обход сайтов 1 декабря 2026 года насчитал 11 страниц проектов и 5 исследовательских на asrp.tech, 9 статей и 21 страницу интервью на asrp.media (в карте сайта, прочитанной 25 декабря 2026 года, это 20 интервью и страница раздела), 20 разделов учебной платформы (по её карте сайта, прочитанной в тот же день, среди них есть служебные и юридические страницы), 8 открытых исследовательских статей и 4 открытые страницы курсов на arcanum12th.education.
+- **Replaces:** `asrp-ecosystem-map.site-crawl-composition-2026-12-01@2026-12-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.site-crawl-url-totals-disagree"></a>
 <a id="asrp-ecosystem-map.site-crawl-url-totals-disagree"></a>
@@ -791,23 +811,24 @@ Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L240
 - **Say (EN):** Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and 1,537 addresses, its total line says 1,448, and the summary says 122 pages and 1,360 addresses. Do not quote one figure until it is recounted.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): У обхода четырёх сайтов ASRP от 1 декабря 2026 года нет единого итога: строки таблицы дают 134 страницы и 1537 адресов, итоговая строка — 1448, а сводка — 122 страницы и 1360 адресов. До пересчёта одну цифру не приводить.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.six-clusters"></a>
 <a id="asrp-ecosystem-map.six-clusters"></a>
 
 ### `asrp-ecosystem-map.six-clusters`
 
-The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal, research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).
+The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families, none granted, and 3 US copyright registrations); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L39
-- **Say (EN):** ASRP describes itself as six clusters.
-- **Говорить (RU):** ASRP описывает себя как шесть кластеров.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L37-L44
+- **Say (EN):** The ASRP ecosystem map lists six core clusters: Education; Science; Media; R&D / Deep Tech; Consciousness Technology; Commerce & Lifestyle.
+- **Говорить (RU):** Карта экосистемы ASRP называет шесть ключевых кластеров: образование; наука; медиа; R&D / Deep Tech; технологии сознания; коммерция и lifestyle.
+- **Replaces:** `asrp-ecosystem-map.six-clusters@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17"></a>
 <a id="asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17"></a>
@@ -823,7 +844,7 @@ On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 T
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L213
 - **Say (EN):** On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that they are active.
 - **Говорить (RU):** 17 ноября 2026 года открылись все 16 ссылок карты экосистемы на социальные каналы (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram); страница ResearchGate отклонила автоматический запрос. Это показывает, что страницы есть, а не что в них публикуют.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.stated-chocolate-60-bars"></a>
 <a id="asrp-ecosystem-map.stated-chocolate-60-bars"></a>
@@ -841,43 +862,43 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 - **Say (EN):** The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified).
 - **Говорить (RU):** По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено).
 - **Replaces:** `asrp-ecosystem-map.stated-chocolate-60-bars@2026-12-01`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.stated-product-revenue-38240"></a>
 <a id="asrp-ecosystem-map.stated-product-revenue-38240"></a>
 
 ### `asrp-ecosystem-map.stated-product-revenue-38240`
 
-The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so the README puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 38240 USD
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L32
-- **Say (EN):** The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised revenue is not confirmed here.
-- **Говорить (RU):** По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
-- **Replaces:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The owner states $38,240 of product orders and sales, with all 10 DAAT crystals counted at the $3,500 list price: the crystals are under contracts or prepayments and not yet shipped (at most $35,000, since 3 of the 10 were below full price), plus about $3,240 of chocolate sales; not independently verified. The amount of funds received and of recognised revenue is not confirmed here.
+- **Говорить (RU):** По словам владельца, заказы и продажи продуктов - $38 240, если считать все 10 кристаллов DAAT по прейскурантной цене $3500: кристаллы — по договорам и предоплатам, ещё не отгружены (не более $35 000, так как 3 из 10 — ниже полной цены), плюс около $3240 от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
+- **Replaces:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.studies-seven-stated"></a>
 <a id="asrp-ecosystem-map.studies-seven-stated"></a>
 
 ### `asrp-ecosystem-map.studies-seven-stated`
 
-The ecosystem README no longer counts 7 research studies: it lists 5 public studies of the 14 in the ASRP Research Hub, with the status the Hub gives (checked 2026-12-21) - UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available) - and says the other 9 are private and not named; the Plants and Fish Caviar studies are still listed but marked 'not counted as a study by the Research Hub'. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration) including Plants and Fish Caviar and excluding QTDSA.
+The ecosystem README no longer counts 7 research studies: it lists 5 public studies of the 14 in the ASRP Research Hub, with the status the Hub gave on 2026-12-21 - UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available) - and says the other 9 are private and not named, although its list of research repositories does name one of them as a private repository; the Plants and Fish Caviar studies are still listed there but marked 'not counted as a study by the Research Hub'. On 2026-12-24 the Hub changed the status of UAP reverse engineering to 'Descriptive results'; the README still gave the earlier status when checked on 2026-12-25. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration) including Plants and Fish Caviar and excluding QTDSA.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 5 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L269
-- **Say (EN):** The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private.
-- **Говорить (RU):** На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты.
-- **Replaces:** `asrp-ecosystem-map.studies-seven-stated@2026-06-30`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The ecosystem page lists 5 public studies out of the 14 in the ASRP Research Hub, with statuses checked on 2026-12-21; the other 9 are private. On 2026-12-24 the Hub changed the status of the UAP reverse engineering study from "Planned, no results" to "Descriptive results".
+- **Говорить (RU):** На странице экосистемы перечислено 5 публичных исследований из 14 в ASRP Research Hub, их статусы сверены 2026-12-21; остальные 9 закрыты. 2026-12-24 Research Hub изменил статус исследования UAP reverse engineering с «Запланировано, результатов нет» на «Описательные результаты».
+- **Replaces:** `asrp-ecosystem-map.studies-seven-stated@2026-12-21`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.uk-reinstatement-claim"></a>
 <a id="asrp-ecosystem-map.uk-reinstatement-claim"></a>
@@ -891,4 +912,4 @@ Original claim refuted. Correction — The UK entity is dissolved; no reinstatem
 - **Say (EN):** Original claim refuted. Correction — The UK entity is dissolved; no reinstatement is documented.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британское юрлицо ликвидировано; восстановление не документировано.
 - **Replaces:** `asrp-ecosystem-map.uk-reinstatement-claim@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

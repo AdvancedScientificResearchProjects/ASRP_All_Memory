@@ -12,7 +12,7 @@ sources:
   s-980727c858f2d78d412d8104a08a0cd667f9593d527a57f784e0749d2ecf34ca: sources/research-hub/docs/studies/hyperbolic-platform.md:26
 statements:
 - id: hyperbolic-platform.current-status
-  revision: cfce69ca9034cb48db65bd4f064fc5d438846da2ef2242534759b20c360e6353
+  revision: 24c36fdb9675b630fb8624660091859e5bc30e7ff87c16c1362af2124742aca3
   order:
   - id
   - claim
@@ -26,18 +26,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
+    claim: The ASRP Research Hub lists "Hyperbolic Field — Platform" as a planned theoretical umbrella over the Hyperbolic
+      Field studies, with no results claimed.
     status: proven
     external: caveat
-    say_en: The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
-    say_ru: Research Hub числит его запланированной теоретической рамкой над исследованиями поля, результаты не заявлены.
+    say_en: As of 24 December 2026 the ASRP Research Hub lists "Hyperbolic Field — Platform" as a planned theoretical umbrella
+      over the Hyperbolic Field studies, with no results claimed.
+    say_ru: На 24 декабря 2026 г. Research Hub ASRP числит «Hyperbolic Field — платформа» запланированной теоретической рамкой
+      над исследованиями Hyperbolic Field; результаты не заявлены.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: hyperbolic-platform.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -57,5 +62,8 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: a1ee91ecdc680015189d0e973834f6645d2d3826c5e85639721944554b3669ea
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "It" replaced by the name of the study, and the date added to the quotes; the content is
+      unchanged.'
+checksum: 753f773a9f8795f3d6f1d72a7a3bc118b5bf8cd6ea8f30699a3049fb0f6f116e

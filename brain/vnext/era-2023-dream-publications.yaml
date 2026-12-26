@@ -9,8 +9,8 @@ metadata:
   visibility: public
 sources:
   s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
-  s-90b37a168a49b939eaa3956b56ebd4c42f25be5124d5e35c071314311c87c573: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11:11
-  s-1c12d2f3f44a9336b19232d975afc446db467136c7fc168c3c605c95edcbe706: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml
+  s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
 statements:
 - id: era-2023-dream-publications.media-wave-2023
   revision: f63f8ecc91dd7ccf4e5acefc65aa488f8c0d574a941b8b9b47585277abdd15a5
@@ -58,7 +58,7 @@ statements:
     note: Source line pointed at a 2024 article; replaced by a 2023 one. Count 20 of 29 re-counted from all metadata.yaml
       files.
 - id: era-2023-dream-publications.media-chronology
-  revision: 2039741022c5a0be2b8564f76032285f9d7a90cd16cd53aa3affefa3b657781a
+  revision: 1208be49095b5f4d7a66ff94fd48c7fa1dfa5bc352a0293819584a5086c4cc67
   order:
   - id
   - claim
@@ -73,31 +73,36 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
     claim: Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming topics), 3 are 2024 and 6 are 2025;
       the deep-tech items (you-have-match, asrpart, hyperbolic fields, UAP interview, Blockjam, Dubna) fall in 2024-10 to
       2025-12.
     status: proven
     external: ok
-    say_en: ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024.
-    say_ru: Медиа ASRP начинались с тем осознанных снов в 2023 году и перешли к deep-tech темам с конца 2024 года.
+    say_en: Of the 29 ASRP.media articles with a publication date in its public archive as of 20 November 2026, 20 are from
+      2023 and deal with lucid dreaming and sleep; the nine from October 2024 to December 2025 also cover HR technology, art,
+      hyperbolic fields, UAP and the BlockJam 2025 event.
+    say_ru: Из 29 статей ASRP.media с датой публикации в открытом архиве (на 20 ноября 2026 года) 20 вышли в 2023 году и посвящены
+      осознанным снам и сну; девять статей с октября 2024 по декабрь 2025 года касаются также HR-технологий, искусства, гиперболических
+      полей, UAP и события BlockJam 2025.
   qualifiers:
     as_of: 2026-11-20
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G3
-    supersedes: null
+    supersedes: era-2023-dream-publications.media-chronology@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-90b37a168a49b939eaa3956b56ebd4c42f25be5124d5e35c071314311c87c573
+      source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-1c12d2f3f44a9336b19232d975afc446db467136c7fc168c3c605c95edcbe706
+    - source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
       relation: cited
       support: unknown
       availability: unknown
@@ -107,5 +112,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-checksum: 18ad3d08ec16784f2c3eb92f08b0d5ce5040cc008e2be63cef8450656d56943e
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The doubled line number :11:11 and a reference without a line were fixed; the short lines
+      no longer state a change of direction. The counts 20/3/6 were recounted from all metadata.yaml files; two pieces of
+      March 2025 whose date is kept in another field are not among the 29.'
+checksum: 9cbcf381d7ed1075a49f49fa5a5376535d51644680f1d5a932ad9b83cb1ec44d

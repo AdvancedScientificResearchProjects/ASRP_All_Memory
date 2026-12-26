@@ -11,7 +11,7 @@ sources:
   s-db555df8fba642c14515437deb54886e25661860b7e8106a36db006c136dbc8c: https://doi.org/10.11588/ijodr.2017.2.34888
 statements:
 - id: ref-storm-2017-dream-esp-meta.pooled-effect
-  revision: 10a23e21302336a298a13ba1f6ba48311cf14cf8b78028018eca01b6d7d51610
+  revision: 13a972ef5c94c609b2f3a5f3f27e37bfadc28a08357a78fe217aaeb4ec05f964
   order:
   - id
   - claim
@@ -26,22 +26,24 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: 'Storm et al. 2017 meta-analysis of laboratory dream-ESP studies 1966-2016 (International Journal of Dream Research
       10(2), DOI 10.11588/ijodr.2017.2.34888): a homogeneous set of 50 studies (14 from the Maimonides laboratory, 36 others)
       gives mean z 0.75 (effect size .20, SD 0.31).'
     status: stated
     external: 'no'
-    say_en: A 2017 meta-analysis of laboratory dream-telepathy studies reports a small pooled effect; it is a review of laboratory
-      target-matching studies, not of forecasting from dreams.
-    say_ru: Метаанализ 2017 года лабораторных исследований «телепатии во сне» сообщает о небольшом суммарном эффекте; это
-      обзор лабораторных опытов с мишенями, а не прогнозов по снам.
+    say_en: A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small
+      pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
+    say_ru: Метаанализ 2017 года лабораторных исследований экстрасенсорного восприятия во сне (телепатия, ясновидение, предвидение)
+      сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов реальных событий по
+      снам.
   qualifiers:
     as_of: '2017'
-    checked: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: null
+    supersedes: ref-storm-2017-dream-esp-meta.pooled-effect@2017
   measurement: {}
   evidence:
     source:
@@ -59,7 +61,9 @@ statements:
       author: unknown
       publisher: International Journal of Dream Research
       archive: unknown
-    note: Read from the copy stored in the GFS study corner at research-hub 6a51575. A reanalysis exists but was not opened;
+    note: 'Read from the copy stored in the GFS study corner at research-hub 6a51575. A reanalysis exists but was not opened;
       do not cite its figure. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held
-      the copy is private (ADR-0009 D4, A14).
-checksum: 2472dbc3fab81b836a8cf57145968c41d5c2ec03ddeed9892745529d891d4959
+      the copy is private (ADR-0009 D4, A14). New version 2026-12-25: "Dream-telepathy studies" → dream-ESP studies in three
+      modes, precognition included; "not of forecasting from dreams" narrowed to real events.'
+    verified_by: agent:relready-2026-12-25
+checksum: c53b616423bb926e1586006984c06419d28842f377afe483fc70166cb8144495

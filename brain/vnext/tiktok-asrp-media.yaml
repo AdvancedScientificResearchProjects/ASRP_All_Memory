@@ -11,7 +11,7 @@ sources:
   s-dc602edaca1e3a22b3213440f2587ad4ea0b49c4a506459838afd158c98d9d56: https://www.tiktok.com/@asrp.media
 statements:
 - id: tiktok-asrp-media.current-status
-  revision: f37fb2d842abf98cfc0538fb5f3ea82324c9974ce527eb0cbe26489570b2c97a
+  revision: 2663e403b2f6bd81f0ef0280c49ec231482f657bf15fc7e0b72cdd0a2b5c9e1b
   order:
   - id
   - claim
@@ -25,20 +25,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The account shows 10 videos; the newest is from 2025-08-13 (date derived from the video ID), more than a year before
       the check.
     status: stated
     external: caveat
-    say_en: The account shows 10 videos; the newest is from 2025-08-13 (date derived from the video ID), more than a year
-      before the check.
-    say_ru: В аккаунте 10 видео; самое новое — от 2025-08-13 (дата получена из ID видео), больше чем за год до проверки.
+    say_en: The TikTok account @asrp.media shows 10 videos (as of 2026-12-24); the newest is from 2025-08-13 (date derived
+      from the video ID), more than a year before the check.
+    say_ru: В TikTok-аккаунте @asrp.media 10 видео (на 24.12.2026); самое новое — от 13.08.2025 (дата получена из ID видео),
+      больше чем за год до проверки.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: tiktok-asrp-media.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -56,4 +59,6 @@ statements:
       author: unknown
       publisher: tiktok.com
       archive: unknown
-checksum: bb8586b95f353182c4c1685138b1b83d8996ae8b8fa61c4103f60d545adc44c7
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines now name the account and the date of the check; the numbers did not change.'
+checksum: 1aacad15e9db338d471f11591005cfcff600bf7501e676df8b95f73bade3fb57

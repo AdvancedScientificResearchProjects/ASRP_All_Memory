@@ -9,27 +9,28 @@ Around these facts: [story page](../../pages/projects/pub-banchenko-market.md) �
 
 ### `pub-banchenko-market.device-comparison-table`
 
-Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon 450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162), credited to a 2022 review by Kukharenko; prices are 'last reported' and undated.
+Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon 450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162; two devices have no price). The table is marked as compiled by the author; the text credits a 2022 review by Kukharenko with ten of the devices. Prices are 'last reported' and undated in the table.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000.
 - **Говорить (RU):** Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов.
 - **Replaces:** `pub-banchenko-market.device-comparison-table@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.doi"></a>
 <a id="pub-banchenko-market.doi"></a>
 
 ### `pub-banchenko-market.doi`
 
-Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal, VAK); ResearchGate 378492156.
+Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal; the journal's issue 10/2023 states that it is on the VAK list); ResearchGate 378492156.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** DOI 10.55186/2413046X_2023_8_8_414.
 - **Говорить (RU):** DOI 10.55186/2413046X_2023_8_8_414.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Replaces:** `pub-banchenko-market.doi@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.drug-market-section"></a>
 <a id="pub-banchenko-market.drug-market-section"></a>
@@ -42,34 +43,36 @@ Not for outside use (status: documented): Never present prescription drugs as pa
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Not for outside use (status: documented): Never present prescription drugs as part of a lucid-dream product or market.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-banchenko-market.full-text-located"></a>
 <a id="pub-banchenko-market.full-text-located"></a>
 
 ### `pub-banchenko-market.full-text-located`
 
-The full text of the article (27 pages, English body with Russian abstract, 48 references, six authors) is in the memory sources as a PDF in the axionetic-art study's docs folder; the reports folder holds only a README and two figures for it.
+The full text of the article (English body, English and Russian abstracts, 48 references, six authors) is open on the publisher's site as a 26-page PDF (checked 2026-12-25); the journal pages are 599-620. A copy is kept in closed ASRP materials. The article's folder under reports in the Research Hub holds no PDF: only a README, metadata files and two figures.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The 2023 Moscow Economic Journal article is a 27-page text with 48 references.
-- **Говорить (RU):** Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The 2023 Moscow Economic Journal article takes up pages 599-620 of issue 8 and lists 48 references.
+- **Говорить (RU):** Статья 2023 года в «Московском экономическом журнале» занимает страницы 599–620 восьмого номера и содержит 48 ссылок.
+- **Replaces:** `pub-banchenko-market.full-text-located@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.grant-time-statistic"></a>
 <a id="pub-banchenko-market.grant-time-statistic"></a>
 
 ### `pub-banchenko-market.grant-time-statistic`
 
-For the case that researchers need other funding routes the article cites Herbert, Barnett, Clarke and Graves 2013 (BMJ Open 3:e002800): preparing a new grant proposal takes on average 38 working days, and about 550 working years went into one Australian funding round. The article writes 'among 285 biomedical researchers', which is the survey's respondent count, and omits that the 550 years refer to 3,727 proposals.
+For the case that researchers need other funding routes the article cites Herbert, Barnett, Clarke and Graves 2013 (BMJ Open 3:e002800): preparing a new grant proposal takes on average 38 working days, and about 550 working years went into one Australian funding round. The article writes 'among 285 biomedical researchers', which is the number of participants who gave their proposal numbers and whose 632 proposals the study used (446 researchers started the survey), and omits that the 550 years refer to 3,727 proposals. In the study the 38 days are the time of all researchers on one proposal together; the lead researcher spent 27 of them on average.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **State of the source** https://bmjopen.bmj.com/content/3/5/e002800: not checked automatically (last visit 2026-12-24)
-- **Say (EN):** A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average.
-- **Говорить (RU):** По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем 38 рабочих дней.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** A 2013 BMJ Open study of Australian health and medical research grant proposals submitted in 2012 found that a new proposal took on average 38 working days of researchers' time in total, 27 of them by the lead researcher.
+- **Говорить (RU):** По данным исследования 2013 года в BMJ Open об австралийских заявках 2012 года на гранты в области здравоохранения и медицины, новая заявка занимала в среднем 38 рабочих дней суммарно у всех её авторов, из них 27 — у ведущего исследователя.
+- **Replaces:** `pub-banchenko-market.grant-time-statistic@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.induction-result-as-restated"></a>
 <a id="pub-banchenko-market.induction-result-as-restated"></a>
@@ -83,7 +86,7 @@ The article restates the 2023 induction pilot as: 'out of 18 participants, 7 wer
 - **Say (EN):** In the 2023 pilot 7 of 18 participants reported a lucid dream, two of them shortly after the course ended; five reported between two and six.
 - **Говорить (RU):** В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания курса; у пятерых таких снов было от двух до шести.
 - **Replaces:** `pub-banchenko-market.induction-result-as-restated@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-banchenko-market.investment-and-military-wording"></a>
 <a id="pub-banchenko-market.investment-and-military-wording"></a>
@@ -92,11 +95,12 @@ The article restates the 2023 induction pilot as: 'out of 18 participants, 7 wer
 
 Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Replaces:** `pub-banchenko-market.investment-and-military-wording@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.nft-partial-funding-claim"></a>
 <a id="pub-banchenko-market.nft-partial-funding-claim"></a>
@@ -105,30 +109,32 @@ Not for outside use (status: documented): Never quote the article's investment-p
 
 Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Replaces:** `pub-banchenko-market.nft-partial-funding-claim@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.published-2023-08"></a>
 <a id="pub-banchenko-market.published-2023-08"></a>
 
 ### `pub-banchenko-market.published-2023-08`
 
-Publication #7 'Banchenko-Market', Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414, 2023-08.
+The article 'Banchenko Market' (on a proposed NFT-based way to fund research), Moscow Economic Journal, No. 8, 2023, pp. 599-620, DOI 10.55186/2413046X_2023_8_8_414. Crossref gives the print date 2023-08-21; the publisher's page, seen 2026-12-25, shows 'Published: 20.09.2024'.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-08 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2023-08 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Banchenko-Market was published in the Moscow Economic Journal in August 2023.
-- **Говорить (RU):** Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** The 'Banchenko Market' article, which proposes an NFT-based way to fund research, appeared in the Moscow Economic Journal, No. 8, August 2023.
+- **Говорить (RU):** Статья о «Рынке-Банченко», где предлагается финансировать исследования с помощью NFT, вышла в «Московском экономическом журнале», № 8, август 2023 года.
+- **Replaces:** `pub-banchenko-market.published-2023-08@2023-08`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.school-named-as-market-player"></a>
 <a id="pub-banchenko-market.school-named-as-market-player"></a>
@@ -141,7 +147,7 @@ Not for outside use (status: documented): The 2023 article names ASRP's own scho
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** Not for outside use (status: documented): The 2023 article names ASRP's own school among the providers of lucid-dream courses.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-banchenko-market.venue-status-2026-11-20"></a>
 <a id="pub-banchenko-market.venue-status-2026-11-20"></a>
@@ -150,35 +156,37 @@ Not for outside use (status: documented): The 2023 article names ASRP's own scho
 
 Web check 2026-11-20: the DOI is registered in Crossref by 'Electronic Science' (Moscow Economic Journal, ISSN 2413-046X), issued 2023-08-21, with 48 deposited references, cited-by 0. The journal's site (qje.su) lists it in the Russian VAK list, category K3, and in RINC (eLibrary id 55003). It is not in DOAJ. The publication fee was not found on the page fetched.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index.
-- **Говорить (RU):** Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня ВАК (категория К3), индексируемом в РИНЦ.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-20
+- **Say (EN):** Published in August 2023 in the Moscow Economic Journal, a Russian economics journal whose own site says that it is on the national VAK list (category K3) and in the Russian citation index RINC (site checked on 2026-11-20).
+- **Говорить (RU):** Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале, на сайте которого указано, что он входит в перечень ВАК (категория К3) и в РИНЦ (сайт проверен 20.11.2026).
+- **Replaces:** `pub-banchenko-market.venue-status-2026-11-20@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-pub-banchenko-market.weak-citations-herbs-foods"></a>
 <a id="pub-banchenko-market.weak-citations-herbs-foods"></a>
 
 ### `pub-banchenko-market.weak-citations-herbs-foods`
 
-Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not support them.
+Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; for several of them the references do not support the statement.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not support them.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не подтверждают.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; for several of them the references do not support the statement.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: в ряде случаев ссылки их не подтверждают.
+- **Replaces:** `pub-banchenko-market.weak-citations-herbs-foods@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-banchenko-market.what-it-is"></a>
 <a id="pub-banchenko-market.what-it-is"></a>
 
 ### `pub-banchenko-market.what-it-is`
 
-The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of authors' own NFT tokens, and describes a 'Banchenko Market' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.
+The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research on the sale of authors' own NFT tokens; its body proposes the 'NFT Creator' model. It describes a 'Banchenko Market' made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among 'notable examples utilizing NFTs for partial project financing', but the article gives no amount, token or sale record for it.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result.
-- **Говорить (RU):** Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат.
+- **Say (EN):** A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it gives no amounts or sale records for such funding.
+- **Говорить (RU):** Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; сумм и данных о продажах для такого финансирования в нём нет.
 - **Replaces:** `pub-banchenko-market.what-it-is@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

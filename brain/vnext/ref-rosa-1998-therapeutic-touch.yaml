@@ -13,7 +13,7 @@ sources:
   s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051: https://pubmed.ncbi.nlm.nih.gov/9533499/
 statements:
 - id: ref-rosa-1998-therapeutic-touch.record
-  revision: 8d56529abcdc3a94f0e27ed971e10b87d099bfe8635de5850fe1dbb7143aac78
+  revision: edc1c517d1f3ad8931b9fd096414b4fe8e0278567349413695796817d41d3119
   order:
   - id
   - claim
@@ -28,19 +28,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 9533499): JAMA 279(13):1005-1010, 1 April 1998. PubMed lists twelve published comments
       and an author reply (JAMA 280(22), December 1998).'
     status: proven
     external: caveat
     say_en: 'External reference: Rosa et al. 1998, JAMA 279:1005.'
-    say_ru: 'Внешняя работа: Rosa и др., 1998, JAMA.'
+    say_ru: 'Внешняя работа: Rosa и др., 1998, JAMA 279:1005.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-rosa-1998-therapeutic-touch.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -57,13 +58,22 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    - source_id: s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the volume and first page (279:1005), as the English line does.
+      The PubMed record named in the claim was added to the references, because it gives the end page and the list of comments,
+      while the Crossref record gives only the first page.'
 - id: ref-rosa-1998-therapeutic-touch.finding
-  revision: edf449f1aed108e27320c94958c1039124cbe5016c059dee478927aaaf85fc63
+  revision: c53b4e29029a1cf8d39459ca2732c0ed356b0d2f2a7a06853fabc71e35473427
   order:
   - id
   - claim
@@ -78,6 +88,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The abstract reports that 21 Therapeutic Touch practitioners, tested blind on which of their hands was nearer the
       investigator's unseen hand, were right in 123 of 280 trials (44 %), close to the 50 % expected by chance.
@@ -85,14 +96,14 @@ statements:
     external: caveat
     say_en: In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44
       % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
-    say_ru: В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле», определил положение скрытой руки
-      в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
+    say_ru: В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле человека», определил положение скрытой
+      руки в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-rosa-1998-therapeutic-touch.finding@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -113,9 +124,11 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the quoted term in full: «энергетическое поле» -> «энергетическое
+      поле человека», as in the abstract and the English line.'
 - id: ref-rosa-1998-therapeutic-touch.reading
-  revision: b18af523e249c3cc7d75316a79fa3c646af75e2666f8578705ac7b296d800790
+  revision: f0ba7479f6f50eff025ad7b90c594fd208608466030260a2a686e113192ec4ec
   order:
   - id
   - claim
@@ -130,26 +143,41 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: 'The study is a template for a blinded detection check: can a person tell a target from a sham without seeing it?
-      PubMed lists twelve published comments and an author reply; no retraction is attached.'
+    claim: 'The study is a template for a blinded detection check: can a person locate a target without seeing it? In it,
+      21 practitioners of Therapeutic Touch had to say which of their hands was closest to the investigator''s unseen hand,
+      and were right in 123 of 280 trials (44%; 50% would be expected by chance). PubMed lists twelve published comments and
+      an author reply; no retraction is attached.'
     status: stated
     external: caveat
-    say_en: Rosa et al. (1998) is the classic blinded detection test; practitioners did not beat chance.
-    say_ru: Rosa и др. (1998) — классический слепой тест обнаружения; практики не превзошли случайность.
+    say_en: 'Rosa et al. (1998) tested 21 practitioners of Therapeutic Touch under blinded conditions: they correctly said
+      which of their hands was closest to the investigator''s unseen hand in 123 of 280 trials (44%), where 50% would be expected
+      by chance.'
+    say_ru: 'Rosa и др. (1998) проверили вслепую 21 практикующего «терапевтическое прикосновение»: они верно назвали, к какой
+      из их рук ближе невидимая им рука экспериментатора, в 123 из 280 проб (44 %); при случайном угадывании ожидалось бы
+      50 %.'
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-rosa-1998-therapeutic-touch.reading@2026-12-20
   measurement: {}
   evidence:
     source:
       source_id: s-bbed602437fa382b7d2edba01a1dafe615bc4a821a06b0ea483473f00d7198e6
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -160,5 +188,8 @@ statements:
       author: Linda Rosa
       publisher: American Medical Association (AMA)
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: a03f33277f8458e2e495e6eff927fffb910b5b3621817f8cd0796d1e370d4c82
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      "The classic test" removed (no source for the rank); the result added to the claim with its numbers and chance level;
+      "target from a sham" → locating a target, since the test had no sham; PubMed record added as a reference.'
+    verified_by: agent:relready-2026-12-25
+checksum: 62806160cac958c06643717bb47e528d30e07799d3aa4edeec72a9e712d8ed62

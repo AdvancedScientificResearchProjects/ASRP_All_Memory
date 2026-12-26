@@ -9,14 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-tegmark-2000-decoherence.finding`
 
-The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain, against dynamical time scales of about 10^-3 to 10^-1 s, for neuron firing and for microtubule excitations, and concludes that this "disagrees with suggestions by Penrose and others that the brain acts as a quantum computer".
+The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain, against dynamical time scales of about 10^-3 to 10^-1 s, for neuron firing and for microtubule excitations, and concludes that this "disagrees with suggestions by Penrose and others that the brain acts as a quantum computer". Hagan, Hameroff and Tuszynski (2002) disputed the microtubule estimate and, for the Penrose-Hameroff (orch. OR) model, calculated 10^-5 to 10^-4 s.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
-- **Say (EN):** Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed these estimates in a 2002 reply.
-- **Говорить (RU):** По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года.
-- **Replaces:** `ref-tegmark-2000-decoherence.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Say (EN):** Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed the estimate for microtubules in a 2002 paper and calculated 10⁻⁵–10⁻⁴ s for the Penrose–Hameroff model.
+- **Говорить (RU):** По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский в статье 2002 года оспорили оценку для микротрубочек и получили 10⁻⁵–10⁻⁴ с для модели Пенроуза — Хамероффа.
+- **Replaces:** `ref-tegmark-2000-decoherence.finding@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-tegmark-2000-decoherence.reading"></a>
 <a id="ref-tegmark-2000-decoherence.reading"></a>
@@ -25,14 +25,15 @@ The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in
 
 A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901); the dispute should be shown from both sides.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Max Tegmark
 - **Publisher:** American Physical Society (APS)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied.
-- **Говорить (RU):** Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Говорить (RU):** Tegmark (2000) утверждает, что декогеренция в мозге слишком быстра для квантовых вычислений; Hagan, Hameroff и Tuszynski (2002) ответили на это.
+- **Replaces:** `ref-tegmark-2000-decoherence.reading@2026-12-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-tegmark-2000-decoherence.record"></a>
 <a id="ref-tegmark-2000-decoherence.record"></a>
@@ -41,8 +42,9 @@ A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 
 
 Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 2000; 502 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** External reference: Tegmark 2000, Phys. Rev. E 61:4194.
-- **Говорить (RU):** Внешняя работа: Tegmark, 2000, Phys. Rev. E.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Tegmark, 2000, Phys. Rev. E 61:4194.
+- **Replaces:** `ref-tegmark-2000-decoherence.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

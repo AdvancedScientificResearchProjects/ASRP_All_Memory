@@ -9,29 +9,31 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `tesla-business-program.accreditation`
 
-ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations page; it is an accreditation, not a contract.
+ASRP's website says ASRP is accredited in the 'Tesla for Business corporate program' (collaborations page) and dates the Tesla Business Program accreditation to 2025-08-22 (chronology page). ASRP's ecosystem README, with the same date, calls the item a registration in a business-customer programme, not an accreditation, partnership or contract, and grades it NOT VERIFIED (both read on 2026-12-25).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-08-22 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
-- **Say (EN):** ASRP reports accreditation in Tesla’s business partner programme as of 22 August 2025. This does not establish a commercial contract.
-- **Говорить (RU):** ASRP сообщает об аккредитации в бизнес-программе Tesla на 22 августа 2025 года. Это не подтверждает наличие коммерческого договора.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP's website says the organisation is accredited in the Tesla for Business programme and dates this to 22 August 2025. ASRP's own ecosystem README calls the same item a registration in a business-customer programme, not an accreditation, partnership or contract, and marks it not verified (both read on 25 December 2026).
+- **Говорить (RU):** На сайте ASRP сказано, что организация аккредитована в программе Tesla for Business, с датой 22 августа 2025 года. README экосистемы самой ASRP называет этот же пункт регистрацией в программе для корпоративных клиентов, а не аккредитацией, партнёрством или контрактом, и помечает его как непроверенный (оба источника прочитаны 25 декабря 2026 года).
+- **Replaces:** `tesla-business-program.accreditation@2025-08-22`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-tesla-business-program.accredited-2025-08-22"></a>
 <a id="tesla-business-program.accredited-2025-08-22"></a>
 
 ### `tesla-business-program.accredited-2025-08-22`
 
-Tesla Business Program accreditation dated 2025-08-22.
+ASRP's ecosystem README lists a Tesla Business Program registration dated 2025-08-22, calls it a business-customer programme, not an accreditation or partnership, and grades it NOT VERIFIED (read on 2026-12-25).
 
-- **Status:** stated · **source support:** not checked · **as of** 2025-08-22 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-08-22 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP reports accreditation in the Tesla Business Program in August 2025.
-- **Говорить (RU):** ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L460
+- **Say (EN):** ASRP reports a registration in the Tesla Business Program, a programme for business customers, dated 22 August 2025. ASRP's own ecosystem README says it is not an accreditation or partnership and marks it not verified (read on 25 December 2026).
+- **Говорить (RU):** ASRP сообщает о регистрации в Tesla Business Program, программе для корпоративных клиентов, от 22 августа 2025 года. README экосистемы самой ASRP говорит, что это не аккредитация и не партнёрство, и помечает пункт как непроверенный (прочитано 25 декабря 2026 года).
+- **Replaces:** `tesla-business-program.accredited-2025-08-22@2025-08-22`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
+  s-c4b652716f20d0ada532b784ae4fe621876589cdbac77018427ab31e04e43801: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/metadata.yaml:11
 statements:
 - id: press-2024-12-09-tproger-vr-lucid-athletes.what
-  revision: 9c1578c38eb18fd449eb99b9f78d25e027d8c3c7e257923e0c3ead0b035b0de5
+  revision: 4938f64f51c60818f7746866c9aaa57c9c1ae41352d9406b746ee0ab542bc8ce
   order:
   - id
   - claim
@@ -29,6 +30,9 @@ statements:
   - format
   - language
   - paid
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'tproger.ru article "Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне", 2024-12-09, Russian,
       bylined by ASRP''s CTO; a retelling of the 2023 ASRP.media interview with sport scientist Daniel Erlacher (motor learning
@@ -38,13 +42,14 @@ statements:
     external: caveat
     say_en: A December 2024 tproger.ru article by ASRP's CTO retells ASRP.media's interview with a sport scientist on lucid-dream
       training.
-    say_ru: Статья на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным учёным.
+    say_ru: Статья технического директора (CTO) ASRP на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным
+      учёным о тренировках в осознанных снах.
   qualifiers:
     as_of: '2024-12-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: press-2024-12-09-tproger-vr-lucid-athletes.what@2024-12-09
   measurement: {}
   evidence:
     source:
@@ -52,6 +57,13 @@ statements:
       relation: cited
       support: partial
       availability: available
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c4b652716f20d0ada532b784ae4fe621876589cdbac77018427ab31e04e43801
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -66,4 +78,7 @@ statements:
     format: article
     language: ru
     paid: no label
-checksum: 3e219b981400a05635a014e14b43d3c1d2c6d6db69a6aafabaf52bd51cabdc75
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru now says, as say_en does, that the author is ASRP''s CTO and that the topic is lucid-dream
+      training; a reference for the 2023 date of the interview added.'
+checksum: 52aaed9aa1cdc953bb3f31ab59601a4b0075d5284811712dee4052e1564fb4b4

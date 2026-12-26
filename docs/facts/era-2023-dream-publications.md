@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming topics), 3 are 2024 and 6 are 2025; the deep-tech items (you-have-match, asrpart, hyperbolic fields, UAP interview, Blockjam, Dubna) fall in 2024-10 to 2025-12.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/metadata.yaml#L11
-- **Say (EN):** ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024.
-- **Говорить (RU):** Медиа ASRP начинались с тем осознанных снов в 2023 году и перешли к deep-tech темам с конца 2024 года.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11
+- **Say (EN):** Of the 29 ASRP.media articles with a publication date in its public archive as of 20 November 2026, 20 are from 2023 and deal with lucid dreaming and sleep; the nine from October 2024 to December 2025 also cover HR technology, art, hyperbolic fields, UAP and the BlockJam 2025 event.
+- **Говорить (RU):** Из 29 статей ASRP.media с датой публикации в открытом архиве (на 20 ноября 2026 года) 20 вышли в 2023 году и посвящены осознанным снам и сну; девять статей с октября 2024 по декабрь 2025 года касаются также HR-технологий, искусства, гиперболических полей, UAP и события BlockJam 2025.
+- **Replaces:** `era-2023-dream-publications.media-chronology@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-era-2023-dream-publications.media-wave-2023"></a>
 <a id="era-2023-dream-publications.media-wave-2023"></a>
@@ -25,7 +26,7 @@ Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming 
 20 of 29 media-document folders carry a 2023 publication_date (metadata.yaml line 11); the 2023 media wave is dream and lucid-dreaming content.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
 - **Say (EN):** In 2023 ASRP media published a wave of lucid-dreaming articles.
 - **Говорить (RU):** В 2023 году медиа ASRP опубликовало волну статей об осознанных сновидениях.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

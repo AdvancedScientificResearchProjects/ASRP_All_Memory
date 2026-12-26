@@ -9,9 +9,9 @@
 
 [Evidence history](../evolution.md)
 
-Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
+Original claim refuted. Correction — Table 1 of the ASRP Science article on Inspira-X reports a 24.70% reduction in respiratory rate, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
-Fact as of (`as_of`) 2026-04-11 · Source checked 2026-11-21 · Journal cutoff 2026-12-26
+Fact as of (`as_of`) 2026-04-11 · Source checked 2026-12-25 · Journal cutoff 2026-12-26
 
 Evidence level: E0 (claimed only, no document shows data) · source: not checked · outside use: only with the caveat of the [fact record](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026) · record: in use
 

@@ -10,10 +10,11 @@ metadata:
 sources:
   s-9b5eeba100aed97924c2de05b90df89344141c0de39c03be926119542060128e: https://doi.org/10.1098/rspa.1934.0173
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-06016e8e610f9e02abafb73f2d476b919c5c98dde2007d00843121c9001a2b0c: https://api.crossref.org/works/10.1098/rspa.1934.0173
   s-bf2cfa8954d1eefc1d0d99913fceb3e2f97ade3e6b73dc91dd2eb1b13812a69b: https://www.handbookofmineralogy.org/pdfs/chalcanthite.pdf
 statements:
 - id: ref-beevers-lipson-1934-cuso4.record
-  revision: 51044a0a60e2467e2c0d468a84dd7256f93213b2893d8fa27c262281b18be673
+  revision: eac67947f44a3e4d8e3d68d9f699f3898d759a5426523859f8bde0626f80cff9
   order:
   - id
   - claim
@@ -35,10 +36,10 @@ statements:
     status: proven
     external: caveat
     say_en: 'External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570.'
-    say_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.'
+    say_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A 146:570.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: ref-beevers-lipson-1934-cuso4.record@2026-11-20
@@ -58,12 +59,20 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-06016e8e610f9e02abafb73f2d476b919c5c98dde2007d00843121c9001a2b0c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: "first" removed: neither the Crossref record nor the abstract states priority.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: "first" removed: neither the Crossref record nor the abstract states priority. New version
+      2026-12-25: Say_ru: volume and first page added (146:570), as in say_en; checked in Crossref on 2026-12-25. Also: Open
+      Crossref record added 2026-12-25; it shows the volume, issue, pages, date and 86 citing works.'
 - id: ref-beevers-lipson-1934-cuso4.reading
   revision: 2e3d0c86b478e23ce5aacd962ee839b7f953703fc8c34c8a79ebe040f47ff1ad
   order:
@@ -125,4 +134,4 @@ statements:
       (round 4 not_supported recheck): named the substance CuSO4·5H2O; removed the ''first structure'' priority claim and
       the general statement about piezo effects of such crystals; claim now limited to symmetry (class -1: no bulk linear
       piezoelectric or pyroelectric effect). Handbook of Mineralogy: chalcanthite triclinic, centrosymmetric.'
-checksum: cf2447df9d6376c5b8447013823623ea7add633ad3683808814e4f3d7b73729f
+checksum: de43c91e259bafdb9ada0ea9ce1496b51d57cfff52c2ee4a6916999859d5463f

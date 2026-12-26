@@ -8,10 +8,15 @@ metadata:
   entity: blokhin-dreaming-cell
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16
+  s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679: https://doi.org/10.33140/iimj.02.01.06
+  s-730113d16a13872cb66321827cc870e35d822c1dc4ccaf82ae3816852fb9d63f: sources/ecosystem-map/whitepaper/README.md:66
+  s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+  s-10f1d5bd9f127a925c5073500ec289f5ca749c2a47de2e24966c3359b02fac95: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:19
+  s-39cf57d0e0ef724e6cf560db812ce06a26e50279990c3ef14c76cda7c0772937: sources/ecosystem-map/archive/whitepaper_README_2026-11-17.md:33
 statements:
 - id: blokhin-dreaming-cell.definition
-  revision: bdeac2b2bfd8a3bcbc428d2ca223e96f20e9955a882a977c68c915f280d184b6
+  revision: 09ccd65da4164ca81c2bf21c99824698708012c0d4bf8d1954b758980f81e75c
   order:
   - id
   - claim
@@ -24,27 +29,68 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Blokhin Dream Network Concept: the ''Blokhin cell'' / network model of dreams (within publication #6); author
-      Ilya S. Blokhin (Sleep Cube / Dreaming-Cell / Dream-Network = one person, co-author Dorokhov); NOT Tatyana Blokhina
-      (IHNA RAS, a different person).'
+    claim: 'Blokhin''s Dreaming Cell Concept (also called the Blokhin Dream Network Concept) is the framework of the dream-synchronisation
+      paper DOI 10.33140/iimj.02.01.06 (publication #6). The paper takes the "dreaming cell" from the "Cubbit Theory" (Blokhin,
+      Tsesarsky): seven members, six in ordinary sleep and one in a lucid dream, with a physical connection between them assumed.
+      Ilya S. Blokhin is a co-author of the paper; the same person developed the Sleep Cube and is a co-author of V. B. Dorokhov
+      in separate studies of weak electromagnetic fields and sleep. NOT Tatyana Blokhina (Institute of Higher Nervous Activity
+      and Neurophysiology, RAS), a different person.'
     status: stated
     external: caveat
-    say_en: The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana
-      Blokhina.
-    say_ru: Концепция сети снов Блохина — модель Ильи С. Блохина; не путать с Татьяной Блохиной.
+    say_en: 'Blokhin''s Dreaming Cell (Dream Network) Concept, named after Ilya S. Blokhin, is a theoretical idea: a "cell"
+      of seven sleepers, six in ordinary sleep and one in a lucid dream. The 2024 paper that uses it credits the underlying
+      theory to Blokhin and Tsesarsky and assumes a physical connection between the sleepers. Not to be confused with Tatyana
+      Blokhina.'
+    say_ru: 'Концепция сновидческой ячейки (сети снов), названная по имени Ильи С. Блохина, — теоретическая идея: «ячейка»
+      из семи спящих, шестеро в обычном сне и один в осознанном сновидении. Статья 2024 года, где она использована, называет
+      авторами исходной теории Блохина и Цесарского, а физическую связь между спящими предполагает. Не путать с Татьяной Блохиной.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: blokhin-dreaming-cell.definition@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-730113d16a13872cb66321827cc870e35d822c1dc4ccaf82ae3816852fb9d63f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-10f1d5bd9f127a925c5073500ec289f5ca749c2a47de2e24966c3359b02fac95
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-39cf57d0e0ef724e6cf560db812ce06a26e50279990c3ef14c76cda7c0772937
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -55,4 +101,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: f481321540f2dc87dbab6c3d7d7851b6cc465f16300fac5b327ff45b7dff089d
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The co-authors are separated: Tsesarsky for the theory behind the concept, Dorokhov only
+      for Blokhin''s sleep studies; the concept is described in the paper''s words, and public sources replace the closed
+      reference.'
+checksum: a8d52817d02042ee1fc77cdb83f6a969a4527ea5fe8be198c43e8dec9f9ba566

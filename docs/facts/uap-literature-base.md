@@ -9,54 +9,57 @@ Around these facts: cited on: [UAP (unidentified aerial phenomena)](../../pages/
 
 ### `uap-literature-base.aaro-quote-unchecked`
 
-Not for outside use (status: open): The AARO quotation in the UAP study is unchecked; quote it only with a page after reading the report.
+Not for outside use (status: open): The UAP study prints a sentence in quotation marks from the March 2024 report of AARO (the All-domain Anomaly Resolution Office of the US Department of Defense), but the report does not contain that sentence (63-page copy checked on 25 December 2026). Do not repeat it as a quotation. The report's own words, p. 7: "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology."
 
-- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/uap-scientific-publications/analysis/government-reports-uap.md#L61
-- **Say (EN):** Not for outside use (status: open): The AARO quotation in the UAP study is unchecked; quote it only with a page after reading the report.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Цитата AARO в исследовании UAP не проверена; приводить её только со страницей после чтения отчёта.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **State of the source** https://upload.wikimedia.org/wikipedia/commons/1/11/AARO_Historical_Record_Report_Volume_1_2024.pdf: not checked automatically (last visit 2026-12-26)
+- **Say (EN):** Not for outside use (status: open): The UAP study prints a sentence in quotation marks from the March 2024 report of AARO (the All-domain Anomaly Resolution Office of the US Department of Defense), but the report does not contain that sentence (63-page copy checked on 25 December 2026). Do not repeat it as a quotation. The report's own words, p. 7: "AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology."
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Исследование UAP приводит в кавычках фразу из отчёта AARO (управление Министерства обороны США по аномальным явлениям) за март 2024 года, но такой фразы в отчёте нет (копия на 63 страницах проверена 25 декабря 2026 года). Не повторять её как цитату. Слова самого отчёта, с. 7: «AARO found no empirical evidence for claims that the USG and private companies have been reverse-engineering extraterrestrial technology.» (AARO не нашло эмпирических свидетельств в пользу утверждений о том, что правительство США и частные компании занимаются обратной разработкой внеземных технологий).
+- **Replaces:** `uap-literature-base.aaro-quote-unchecked@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.graph-layer"></a>
 <a id="uap-literature-base.graph-layer"></a>
 
 ### `uap-literature-base.graph-layer`
 
-Not for outside use (status: documented): The UAP study graph has a new, unpublished layer linking claims to outside sources and experiments.
+Not for outside use (status: documented): The UAP study graph has a separate layer linking claims to outside sources and experiments.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/graph/REFERENCES-LAYER.md#L31
-- **Say (EN):** Not for outside use (status: documented): The UAP study graph has a new, unpublished layer linking claims to outside sources and experiments.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У графа исследования UAP есть новый неопубликованный слой, связывающий утверждения с внешними источниками и экспериментами.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: documented): The UAP study graph has a separate layer linking claims to outside sources and experiments.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У графа исследования UAP есть отдельный слой, связывающий утверждения с внешними источниками и экспериментами.
+- **Replaces:** `uap-literature-base.graph-layer@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.gsi-cause-overstated"></a>
 <a id="uap-literature-base.gsi-cause-overstated"></a>
 
 ### `uap-literature-base.gsi-cause-overstated`
 
-Not for outside use (status: open): For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked.
+Not for outside use (status: open): The UAP study writes that the International Union of Pure and Applied Chemistry (IUPAC) accepted element 115 following its independent replication at GSI Darmstadt and Lund University. The abstract of the IUPAC report and the IUPAC statement do not mention this replication; the full report had not been read as of 20 November 2026.
 
-- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L25
-- **Say (EN):** Not for outside use (status: open): For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full report was not checked.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): В аннотации и заявлении IUPAC по элементу 115 нет указания, что признание вызвано повторением в GSI. Полный текст отчёта не проверен.
+- **Say (EN):** Not for outside use (status: open): The UAP study writes that the International Union of Pure and Applied Chemistry (IUPAC) accepted element 115 following its independent replication at GSI Darmstadt and Lund University. The abstract of the IUPAC report and the IUPAC statement do not mention this replication; the full report had not been read as of 20 November 2026.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Исследование UAP пишет, что Международный союз теоретической и прикладной химии (IUPAC) признал элемент 115 после его независимого повторного получения в GSI (Дармштадт) и Лундском университете. Аннотация отчёта IUPAC и заявление IUPAC об этом повторении не упоминают; полный текст отчёта на 20 ноября 2026 года не был прочитан.
 - **Replaces:** `uap-literature-base.gsi-cause-overstated@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.half-life-range-sentence"></a>
 <a id="uap-literature-base.half-life-range-sentence"></a>
 
 ### `uap-literature-base.half-life-range-sentence`
 
-Original claim refuted. Correction — The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s.
+Original claim refuted. Correction — The study's sentence that no isotope of elements 113–118 lives longer than about one second is wrong: the NUBASE2020 table gives a half-life of about 12 s for ²⁸⁶Nh (element 113) and about 2.1 s for ²⁸⁹Fl (element 114). For element 115 itself, every measured isotope in that table has a half-life below about one second.
 
-- **Status:** refuted · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L65
-- **Say (EN):** Original claim refuted. Correction — The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The listed half-life for ²⁸⁹Fl is about 2.1 s.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118: для ²⁸⁹Fl указано около 2,1 с.
+- **Say (EN):** Original claim refuted. Correction — The study's sentence that no isotope of elements 113–118 lives longer than about one second is wrong: the NUBASE2020 table gives a half-life of about 12 s for ²⁸⁶Nh (element 113) and about 2.1 s for ²⁸⁹Fl (element 114). For element 115 itself, every measured isotope in that table has a half-life below about one second.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Фраза исследования о том, что ни один изотоп элементов 113–118 не живёт дольше примерно одной секунды, неверна: в таблице NUBASE2020 период полураспада ²⁸⁶Nh (элемент 113) — около 12 с, ²⁸⁹Fl (элемент 114) — около 2,1 с. У самого элемента 115 период полураспада всех измеренных изотопов в этой таблице меньше примерно одной секунды.
 - **Replaces:** `uap-literature-base.half-life-range-sentence@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.iupac-credit-sentence"></a>
 <a id="uap-literature-base.iupac-credit-sentence"></a>
@@ -65,25 +68,26 @@ Original claim refuted. Correction — The roughly one-second half-life ceiling 
 
 Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
 
-- **Status:** refuted · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L44
 - **Say (EN):** Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `uap-literature-base.iupac-credit-sentence@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.moscovium-half-lives"></a>
 <a id="uap-literature-base.moscovium-half-lives"></a>
 
 ### `uap-literature-base.moscovium-half-lives`
 
-Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measured half-lives run from 20 ms (286Mc, 2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020). No stable isotope has been observed.
+Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measured half-lives run from 20 ms (286Mc, 2022) to about 0.65 s (+0.49, -0.20) (290Mc, ENSDF; 0.84 ± 0.36 s in NUBASE2020). No stable isotope has been observed.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L54
-- **Say (EN):** The five known moscovium isotopes have measured half-lives below one second. No stable isotope has been observed.
-- **Говорить (RU):** Измеренные периоды полураспада пяти известных изотопов московия меньше секунды. Стабильный изотоп не наблюдался.
+- **Say (EN):** The measured half-lives of the five known moscovium isotopes are below one second (central values; for the longest-lived, 290Mc, the uncertainty range extends above one second). No stable isotope has been observed.
+- **Говорить (RU):** Измеренные периоды полураспада пяти известных изотопов московия меньше секунды (центральные значения; у самого долгоживущего, 290Mc, интервал погрешности заходит за одну секунду). Стабильный изотоп не наблюдался.
 - **Replaces:** `uap-literature-base.moscovium-half-lives@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.nasa-2023-no-et-source"></a>
 <a id="uap-literature-base.nasa-2023-no-et-source"></a>
@@ -96,20 +100,21 @@ NASA's UAP Independent Study Team report (14 Sep 2023) states: "At this point th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L16
 - **Say (EN):** NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).
 - **Говорить (RU):** NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.non-trivial-prediction-sentence"></a>
 <a id="uap-literature-base.non-trivial-prediction-sentence"></a>
 
 ### `uap-literature-base.non-trivial-prediction-sentence`
 
-Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
+Original claim refuted. Correction — The ASRP study text calls Bob Lazar's 1989 claim that element 115 is real "a non-trivial 1989 prediction". The novelty does not hold: long-lived superheavy nuclei around element 114 had been predicted in print since 1966. The new part of the claim, a stable isotope in weighable amounts, is not borne out by measurement: no stable isotope has been observed, the known isotopes have half-lives from milliseconds to about a second, and only single atoms have been obtained.
 
-- **Status:** refuted · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L55
-- **Say (EN):** Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Original claim refuted. Correction — The ASRP study text calls Bob Lazar's 1989 claim that element 115 is real "a non-trivial 1989 prediction". The novelty does not hold: long-lived superheavy nuclei around element 114 had been predicted in print since 1966. The new part of the claim, a stable isotope in weighable amounts, is not borne out by measurement: no stable isotope has been observed, the known isotopes have half-lives from milliseconds to about a second, and only single atoms have been obtained.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Текст исследования ASRP называет заявление Боба Лазара 1989 года о том, что 115-й элемент реален, «нетривиальным предсказанием 1989 года». Новизны здесь нет: долгоживущие сверхтяжёлые ядра в районе 114-го элемента предсказывали в печати с 1966 года. Новая часть заявления, стабильный изотоп в весовых количествах, измерениями не подтверждается: стабильный изотоп не наблюдался, периоды полураспада известных изотопов — от миллисекунд до примерно секунды, а получены только единичные атомы.
+- **Replaces:** `uap-literature-base.non-trivial-prediction-sentence@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.odni-report-counts"></a>
 <a id="uap-literature-base.odni-report-counts"></a>
@@ -123,7 +128,7 @@ ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US governme
 - **Say (EN):** The 2021 ODNI assessment covered 144 UAP reports. By 30 August 2022 the total was 510, with 163 of 366 newly identified reports characterised as balloons or balloon-like.
 - **Говорить (RU):** Оценка разведки США (ODNI) 2021 года охватывала 144 сообщения об UAP. К 30 августа 2022 года их было 510; из 366 новых 163 отнесены к шарам или похожим объектам.
 - **Replaces:** `uap-literature-base.odni-report-counts@2023-01-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.track9-card-errors"></a>
 <a id="uap-literature-base.track9-card-errors"></a>
@@ -132,24 +137,26 @@ ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US governme
 
 Not for outside use (status: documented): Several catalogue cards of the UAP study have wrong authors or DOIs and must be corrected before citation.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/szydagis2025.md#L27
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/szydagis2025.md#L29
 - **Say (EN):** Not for outside use (status: documented): Several catalogue cards of the UAP study have wrong authors or DOIs and must be corrected before citation.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В нескольких карточках каталога исследования UAP неверны авторы или DOI; их надо исправить до цитирования.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `uap-literature-base.track9-card-errors@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.ubatuba-precedent"></a>
 <a id="uap-literature-base.ubatuba-precedent"></a>
 
 ### `uap-literature-base.ubatuba-precedent`
 
-The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full (Powell et al. 2022, Journal of Scientific Exploration 36(1):39-48): two commercial laboratories in 2017-2018 found magnesium isotope ratios "within terrestrial limits"; trace-element results were inconclusive; the authors say neither laboratory was expert in the isotopes measured and the sample is not conclusively tied to a UFO event.
+The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full (Powell et al. 2022, Journal of Scientific Exploration 36(1):39-48): one sample was tested by two commercial laboratories in 2017-2018. The abstract says the magnesium isotope ratios fall "within terrestrial limits"; in the body, the Cleveland laboratory's result is consistent with terrestrial abundances for 26Mg and 25Mg, "although not quite for 24Mg", while the Austin laboratory's result falls well off the terrestrial line, most likely, the authors say, through a measurement error. Trace-element isotope results were inconclusive; the authors say neither laboratory was expert in the isotopes measured and the sample is not conclusively tied to a UFO event.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2022-03-01 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2022-05-22 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L15
-- **Say (EN):** The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed.
-- **Говорить (RU):** Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две профильные лаборатории.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** A 2022 paper (Powell et al., Journal of Scientific Exploration) reports tests of one sample of the Ubatuba fragment by two commercial laboratories in 2017-2018. Its abstract says the magnesium isotope ratios were within terrestrial limits; in the body, one laboratory's result agrees with terrestrial values for two of the three isotopes and not quite for the third, and the other's falls off the terrestrial line, most likely, the authors say, because of a measurement error. Trace-element isotope results were inconclusive. The authors say neither laboratory was expert in the isotopes measured and the sample is not conclusively tied to a UFO event.
+- **Говорить (RU):** В статье 2022 года (Powell и соавторы, Journal of Scientific Exploration) описана проверка одного образца фрагмента из Убатубы в двух коммерческих лабораториях в 2017–2018 годах. В аннотации сказано, что изотопные соотношения магния оказались в земных пределах; по тексту статьи результат одной лаборатории согласуется с земными значениями для двух из трёх изотопов и не вполне — для третьего, а результат другой не ложится на земную линию — вероятнее всего, как пишут авторы, из-за ошибки измерения. Изотопные результаты по микроэлементам не дали определённого вывода. Авторы пишут, что ни одна из лабораторий не специализировалась на измеряемых изотопах, а связь образца с событием НЛО окончательно не установлена.
+- **Replaces:** `uap-literature-base.ubatuba-precedent@2022-03-01`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.verdict-totals"></a>
 <a id="uap-literature-base.verdict-totals"></a>
@@ -158,9 +165,9 @@ The one published precedent of a laboratory test of an alleged UAP fragment that
 
 Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L38
 - **Say (EN):** Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Из внешних источников, на которые ссылается исследование UAP, 15 процитированы верно, 2 преувеличены, 8 переданы неверно.
 - **Replaces:** `uap-literature-base.verdict-totals@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

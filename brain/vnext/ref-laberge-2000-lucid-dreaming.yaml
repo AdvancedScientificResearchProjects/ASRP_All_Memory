@@ -12,6 +12,7 @@ sources:
   s-7525e53cde0610dfe5aa0efb6e65b66f20027d448a5a5ce08dba9904d99b3616: https://api.crossref.org/works/10.1017/S0140525X00574020
   s-2aa5f31b5eb3b6222e7930402de8db894e50546f3c2d9b346bbfdfde12674784: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
   s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c: https://doi.org/10.2466/pms.1981.52.3.727
+  s-e7e26f8adf8d690c1e8e2366afec141adfeaf67a03a88bdf676812e1a7cd9ad5: https://web.archive.org/web/20250623012812/https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
 statements:
 - id: ref-laberge-2000-lucid-dreaming.doi
   revision: 0612edcb3e3db9162bf415f16e2a4ca90b89d35e6d10ca4274d197452f37b50c
@@ -68,7 +69,7 @@ statements:
       and the local-database mention; Crossref 2026-12-21: title, author LaBerge, 2000, 23(6), pages 962-964 match; pages
       added.'
 - id: ref-laberge-2000-lucid-dreaming.what-it-is
-  revision: 611d2e3307b4c3d1f1aa5a28299ce4821e8af5d1b552adbfe050df5b85ee5d38
+  revision: 48876ab2ccc670932bfb2bd5508d974c98115c9efb78dc4ad57cef9ce07110e7
   order:
   - id
   - claim
@@ -87,8 +88,8 @@ statements:
   - note
   assertion:
     claim: The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6)
-      as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981
-      (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
+      as a Brief Report. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication,
+      DOI 10.2466/pms.1981.52.3.727).
     status: stated
     external: caveat
     say_en: The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
@@ -96,10 +97,10 @@ statements:
       1981.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21
+    supersedes: ref-laberge-2000-lucid-dreaming.what-it-is@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -119,7 +120,13 @@ statements:
     - source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e7e26f8adf8d690c1e8e2366afec141adfeaf67a03a88bdf676812e1a7cd9ad5
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -130,9 +137,11 @@ statements:
       author: Stephen LaBerge
       publisher: Cambridge University Press (CUP)
       archive: unknown
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-21 (round 4 not_supported recheck): the publisher page (checked 2026-12-21) labels the 2000
       item a Brief Report; removed the unestablished ''Crossref rechecked on 2026-11-20''; experiment cited to LaBerge et
       al. 1981 (DOI 10.2466/pms.1981.52.3.727, Crossref title ''Lucid Dreaming Verified by Volitional Communication during
-      Rem Sleep'').'
-checksum: 6d1dad98caa4ce9e723135f16874e44c469aebc891346dcae7a2589a9e8e41a3
+      Rem Sleep''). New version 2026-12-25: The words "not an experiment" are removed from the sentence about the publisher:
+      the publisher page gives only the label "Brief Report". An archived copy of the page (23 June 2025), which carries the
+      label, is added because the live page answers 403.'
+checksum: 4e8c638ae8ed3662220607a81a6baeb7c8ea1cd775c18c1006723ebd5a1a4100

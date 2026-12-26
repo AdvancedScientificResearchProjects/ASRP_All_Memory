@@ -10,10 +10,15 @@ metadata:
 sources:
   s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:218
   s-ee0a71cc7581b8cf775fbfdfa3097ddc3f5a5e2f138d0a265c03030e149b1e16: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:181
+  s-7057ad9a1d66731f0cc62dde5f2217e1912e8103056057085913f14842c5809d: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:211-213
+  s-cd619585e38382bc55e2ca51c3b2b5e189219b781624aefafdc89e1e40cf0c62: sources/ecosystem-map/whitepaper/README.md:70
+  s-70462ca3b33955602188960dd9c95fb4c18dcd0edbaa197ded9bd877f43522cb: sources/research-hub/README.md:119
+  s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:211
   s-758a84a16dbbcaf6dc064dc976ddf2e3996b9e3e4d6545102c34e6c442df07a9: https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
+  s-217c95eec3b23b53586f1c7f30422d85d43f46dc86f17b1cf6e3e93c07ee64b2: https://web.archive.org/web/20260504152752/https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
 statements:
 - id: researchgate-lab.profiles
-  revision: 53748cc66feacd218cd2c382feef514e6a5d37fae89598b0f46f25013206cbbd
+  revision: 45572257165b46107c466c9c9aaa155d587151c526a2bfac6561d0030da3013d
   order:
   - id
   - claim
@@ -27,22 +32,50 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md);
-      the page returned 403 to automated checks (not verified).
+    claim: 'ASRP''s public pages link a ResearchGate lab page (reach: academic) and a founder profile of Denis Banchenko,
+      and the Research Hub says that author profiles exist there; the lab page returned 403 to the automated check of 2026-11-17,
+      so it was not verified.'
     status: stated
     external: caveat
-    say_en: ASRP has a ResearchGate lab profile.
-    say_ru: У ASRP есть профиль лаборатории на ResearchGate.
+    say_en: ASRP lists a ResearchGate lab profile; its page could not be checked automatically (as of 17 Nov 2026).
+    say_ru: ASRP указывает профиль лаборатории на ResearchGate; автоматически проверить страницу не удалось (на 17.11.2026).
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: researchgate-lab.profiles@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-ee0a71cc7581b8cf775fbfdfa3097ddc3f5a5e2f138d0a265c03030e149b1e16
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7057ad9a1d66731f0cc62dde5f2217e1912e8103056057085913f14842c5809d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cd619585e38382bc55e2ca51c3b2b5e189219b781624aefafdc89e1e40cf0c62
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-70462ca3b33955602188960dd9c95fb4c18dcd0edbaa197ded9bd877f43522cb
       relation: cited
       support: unknown
       availability: unknown
@@ -56,9 +89,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Narrowed to what the public pages carry: the lab page, the founder''s profile link and
+      the hub''s general line that author profiles exist; the named profiles of Kapustin and Grivtsova and the file identifiers.md
+      have no public source line and were removed; say_* now says that the page was not verified.'
 - id: researchgate-lab.current-status
-  revision: a197f1c7f174f0bf7f7a3a3f25ded552f9d28638ae63af05082ed9a24b384052
+  revision: 4ce61213a334a658bd948c4609539419863f41f72ee6615b552918e929ff585a
   order:
   - id
   - claim
@@ -72,29 +108,49 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Activity not established: the lab page refuses automated requests (403), so its content was not checked.'
+    claim: 'Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated
+      requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and
+      a "Featured research (15)" section, of which five items are listed in the copy.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the lab page refuses automated requests (403), so its content was not checked.'
-    say_ru: 'Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено.'
+    say_en: 'Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated
+      requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and
+      a "Featured research (15)" section, of which five items are listed in the copy.'
+    say_ru: 'Активна ли сейчас страница лаборатории ASRP на ResearchGate, не установлено: сама страница отклонила автоматические
+      запросы (HTTP 403) 17 ноября и 25 декабря 2026 года. В архивной копии от 4 мая 2026 года видны описание лаборатории
+      и раздел «Featured research (15)» («Избранные исследования»), из которого в копии перечислены пять работ.'
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: researchgate-lab.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-ee0a71cc7581b8cf775fbfdfa3097ddc3f5a5e2f138d0a265c03030e149b1e16
+      source_id: s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-758a84a16dbbcaf6dc064dc976ddf2e3996b9e3e4d6545102c34e6c442df07a9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-217c95eec3b23b53586f1c7f30422d85d43f46dc86f17b1cf6e3e93c07ee64b2
       relation: cited
       support: unknown
       availability: unknown
@@ -103,5 +159,9 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 3fd1b07a551fd6c9b10ef9ace9c3a9e02afe6c7ab3308981b88981007596c265
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* and claim now name the page and the dates of the refusals; "content was not checked"
+      replaced, because an archived copy (Wayback Machine, 2026-05-04) opens and shows the content; pointer :181 -> :218 (line
+      181 only lists the link); as_of 2026-12-24 -> 2026-12-25, the date of the repeated check.'
+checksum: 36a725d67c652ba4291b8ece63d3a4108a41d52c55852bba249217205910ee21

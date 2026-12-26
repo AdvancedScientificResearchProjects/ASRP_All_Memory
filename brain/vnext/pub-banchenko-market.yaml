@@ -10,17 +10,24 @@ metadata:
 sources:
   s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c: https://doi.org/10.55186/2413046X_2023_8_8_414
   s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9: sources/research-hub/metadata.yaml:577
+  s-9bd319b80498242f3d18d880a032546f4df3dbd7429c43ee476a8338e0e495df: sources/research-hub/reports/banchenko-market-nft-funding/metadata.yaml:11
+  s-ca2110cde9d974abd01b2c3a520345599f4fa844d06fdd64141d0d2b3b0ebcae: https://kpfu.ru//staff_files/F_252725086/Nomer_10_2023_Arhiv.pdf
   s-b5e00d550d07bedae332ade7280c4d6e6002037b415ad2f684baea43cff5fb59: https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414
   s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298: https://qje.su/
   s-68b251aebb75109882e3773bab8445d613e317bec107e078bb862f446b51e55a: https://api.openalex.org/sources/issn:2413-046X
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-00de4906af6528b9c1f4be22c340b612d8af9561d59f795537fd0dc2f0c7f22f: sources/research-hub/reports/banchenko-market-nft-funding/README.md:1
+  s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e: https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf
+  s-a4d2a35c9814064ada8423d780797772e1205b92539502adc1c2f78d14819dd9: sources/research-hub/reports/banchenko-market-nft-funding/README.md:11-15
   s-9f8ac7e9dbfae1d66d6ba0e912ac9c395bd2ef98808f482bbb746ad4a1ae49e7: sources/research-hub/reports/banchenko-market-nft-funding/README.md:28-30
   s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
+  s-99061c7b4764308d551e69e379723b47992f677515dada9e24a688e862aa0369: sources/research-hub/reports/banchenko-market-nft-funding/README.md:24-27
+  s-1a42db1e06693561eab0527928514fd39bc20e10a119500223336c09f642fd13: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:17
+  s-965515fb78cb115bf3e9abcf685f8588a82a782dadba638189d648b14a00dc1f: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md:99
   s-034f443e16aab640d49d8b1dfc985843fcf97583417c971b4ec6982250b22319: https://bmjopen.bmj.com/content/3/5/e002800
+  s-b7ff02194352131fe10a48bba25f06a9faa71d3969155a4b1fe9efe4bff2b800: https://pmc.ncbi.nlm.nih.gov/articles/PMC3664356/
 statements:
 - id: pub-banchenko-market.doi
-  revision: 18fc12ecf036dddde2fe79ec64f9708774fc2dea29e6f543e35349304e1d8d5f
+  revision: 67335d3f35badb0fce5a5a893825db59410835d9ea0c55cfccbc74a63e5d44bb
   order:
   - id
   - claim
@@ -36,41 +43,56 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal, VAK); ResearchGate 378492156.
+    claim: Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economic Journal; the journal's issue
+      10/2023 states that it is on the VAK list); ResearchGate 378492156.
     status: proven
     external: ok
     say_en: DOI 10.55186/2413046X_2023_8_8_414.
     say_ru: DOI 10.55186/2413046X_2023_8_8_414.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-banchenko-market.doi@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9bd319b80498242f3d18d880a032546f4df3dbd7429c43ee476a8338e0e495df
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ca2110cde9d974abd01b2c3a520345599f4fa844d06fdd64141d0d2b3b0ebcae
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-25:
+      "VAK" had no reference: it is now given as the journal''s own statement in its issue 10/2023 (link added), and the registry
+      record with the journal name, DOI and ResearchGate number is added (reports/banchenko-market-nft-funding/metadata.yaml:11).'
 - id: pub-banchenko-market.published-2023-08
-  revision: 7732f82b7cb71872b7145fca86d4d8607ef46ded60200a4559b51613d007a6c9
+  revision: 11e4e5ba12ba02a17f7d00faab194bd36fa68df08bd719b9dd087491999970be
   order:
   - id
   - claim
@@ -83,24 +105,38 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Publication #7 ''Banchenko-Market'', Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414, 2023-08.'
+    claim: 'The article ''Banchenko Market'' (on a proposed NFT-based way to fund research), Moscow Economic Journal, No.
+      8, 2023, pp. 599-620, DOI 10.55186/2413046X_2023_8_8_414. Crossref gives the print date 2023-08-21; the publisher''s
+      page, seen 2026-12-25, shows ''Published: 20.09.2024''.'
     status: stated
     external: caveat
-    say_en: Banchenko-Market was published in the Moscow Economic Journal in August 2023.
-    say_ru: Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г.
+    say_en: The 'Banchenko Market' article, which proposes an NFT-based way to fund research, appeared in the Moscow Economic
+      Journal, No. 8, August 2023.
+    say_ru: Статья о «Рынке-Банченко», где предлагается финансировать исследования с помощью NFT, вышла в «Московском экономическом
+      журнале», № 8, август 2023 года.
   qualifiers:
     as_of: 2023-08
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-banchenko-market.published-2023-08@2023-08
   measurement: {}
   evidence:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b5e00d550d07bedae332ade7280c4d6e6002037b415ad2f684baea43cff5fb59
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -111,8 +147,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "#7" (a row number of the hub registry, not in the DOI record) removed; the claim and say
+      lines now say that this is an article on a proposed model; the later date on the publisher''s page is noted.'
 - id: pub-banchenko-market.venue-status-2026-11-20
-  revision: e9f0355505ff4701b19b4f29a6c53df8c0f276c4402a44282168295badd53fc2
+  revision: 1f75552b9346a63f428a44f4f70f36e6401d029dc51ecb36248d7eb190db3493
   order:
   - id
   - claim
@@ -127,6 +166,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Web check 2026-11-20: the DOI is registered in Crossref by ''Electronic Science'' (Moscow Economic Journal, ISSN
       2413-046X), issued 2023-08-21, with 48 deposited references, cited-by 0. The journal''s site (qje.su) lists it in the
@@ -134,16 +174,16 @@ statements:
       on the page fetched.'
     status: proven
     external: caveat
-    say_en: Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list
-      (category K3) and in the Russian citation index.
-    say_ru: Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале из перечня
-      ВАК (категория К3), индексируемом в РИНЦ.
+    say_en: Published in August 2023 in the Moscow Economic Journal, a Russian economics journal whose own site says that
+      it is on the national VAK list (category K3) and in the Russian citation index RINC (site checked on 2026-11-20).
+    say_ru: Опубликовано в августе 2023 года в «Московском экономическом журнале» — российском экономическом журнале, на сайте
+      которого указано, что он входит в перечень ВАК (категория К3) и в РИНЦ (сайт проверен 20.11.2026).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.venue-status-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -176,9 +216,12 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Edited 2026-12-25: say_en and say_ru gave the VAK and RINC listing as established; the
+      claim gives it as the journal site''s own statement, checked 2026-11-20. qje.su did not open on 2026-12-25, so the listing
+      itself was not re-checked.'
 - id: pub-banchenko-market.full-text-located
-  revision: 3c08f6a9173374f561654dd995ce51bcd5ba621349f9c3af8cbd8327f6c053ac
+  revision: 4b8e319e28c30f2a4ed42826f12904f4396112b32de9dc6d501befd58330f777
   order:
   - id
   - claim
@@ -193,31 +236,46 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The full text of the article (27 pages, English body with Russian abstract, 48 references, six authors) is in the
-      memory sources as a PDF in the axionetic-art study's docs folder; the reports folder holds only a README and two figures
-      for it.
+    claim: 'The full text of the article (English body, English and Russian abstracts, 48 references, six authors) is open
+      on the publisher''s site as a 26-page PDF (checked 2026-12-25); the journal pages are 599-620. A copy is kept in closed
+      ASRP materials. The article''s folder under reports in the Research Hub holds no PDF: only a README, metadata files
+      and two figures.'
     status: proven
     external: caveat
-    say_en: The 2023 Moscow Economic Journal article is a 27-page text with 48 references.
-    say_ru: Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками.
+    say_en: The 2023 Moscow Economic Journal article takes up pages 599-620 of issue 8 and lists 48 references.
+    say_ru: Статья 2023 года в «Московском экономическом журнале» занимает страницы 599–620 восьмого номера и содержит 48
+      ссылок.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.full-text-located@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-00de4906af6528b9c1f4be22c340b612d8af9561d59f795537fd0dc2f0c7f22f
+    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a4d2a35c9814064ada8423d780797772e1205b92539502adc1c2f78d14819dd9
       relation: cited
       support: unknown
       availability: unknown
@@ -227,9 +285,11 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 27 pages was the count of a closed copy, the publisher''s open PDF has 26; the public PDF
+      is now the source; the reports folder also holds metadata files; the location of the closed copy is no longer named.'
 - id: pub-banchenko-market.what-it-is
-  revision: 60bd7d5375fb32085b4c09b888d663299f3f4019915426268ad459130f7896e3
+  revision: 0b873807c35471df95781ea5b294fb3da569c67d12f1c4906788c86151e880a0
   order:
   - id
   - claim
@@ -247,19 +307,20 @@ statements:
   - note
   assertion:
     claim: 'The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace;
-      company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of
-      authors'' own NFT tokens, and describes a ''Banchenko Market'' as the sum of adjacent markets (induction devices, breathing
-      trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no
-      money raised.'
+      company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research
+      on the sale of authors'' own NFT tokens; its body proposes the ''NFT Creator'' model. It describes a ''Banchenko Market''
+      made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential
+      oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among ''notable examples
+      utilizing NFTs for partial project financing'', but the article gives no amount, token or sale record for it.'
     status: proven
     external: caveat
     say_en: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers'
-      own digital tokens; it describes an idea, not a result.
+      own digital tokens; it gives no amounts or sale records for such funding.
     say_ru: Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей
-      авторских цифровых токенов; описана идея, а не результат.
+      авторских цифровых токенов; сумм и данных о продажах для такого финансирования в нём нет.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-banchenko-market.what-it-is@2026-11-20
@@ -273,10 +334,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-9f8ac7e9dbfae1d66d6ba0e912ac9c395bd2ef98808f482bbb746ad4a1ae49e7
@@ -289,12 +356,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
-      the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model.'
+      the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model. New version 2026-12-25: "reports
+      no sale, no token and no money raised" replaced, because the abstract names a study as an example of partial NFT financing
+      (without amount, token or sale record); medicines added to the markets; the "NFT Creator" model of the body added.'
 - id: pub-banchenko-market.device-comparison-table
-  revision: 2fd8d847e2aebf35db75fad80fb9388250f21b8d2ac3af2c5543e44b58f4223c
+  revision: 05c592b3b78ad231d55208832bf9b5f6288374a5f3bc515497a4bc51c1c437fb
   order:
   - id
   - claim
@@ -314,8 +383,9 @@ statements:
   assertion:
     claim: Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price
       in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon
-      450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162), credited to a 2022 review by Kukharenko; prices are 'last
-      reported' and undated.
+      450, LucidCatcher 350, mask 'LUNA 2' 200, 'Cube Deep M.' 162; two devices have no price). The table is marked as compiled
+      by the author; the text credits a 2022 review by Kukharenko with ten of the devices. Prices are 'last reported' and
+      undated in the table.
     status: proven
     external: caveat
     say_en: Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported
@@ -324,7 +394,7 @@ statements:
       известных цен (без дат) — 95 долларов и свыше 1000 долларов.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-banchenko-market.device-comparison-table@2026-11-20
@@ -333,25 +403,28 @@ statements:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
+    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     amount_public: true
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-25:
+      The table is marked as compiled by the author; the article credits Kukharenko''s review with ten of the thirteen devices,
+      not with the whole table; the hub registry line, which says nothing about the table, is replaced by the publisher''s
+      PDF.'
 - id: pub-banchenko-market.induction-result-as-restated
   revision: ab0113d87ba7ef31ac76bc10a70fd2da23d4621852dca37184d5d39d67b3a464
   order:
@@ -472,7 +545,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
 - id: pub-banchenko-market.weak-citations-herbs-foods
-  revision: 47b263c036faf045dfcf9f20661b3e9f36d76a94f805d184a1c51bc24d005786
+  revision: dc72f2e54a5919a05fdc50920214516af89dc4ffea895fe7089f629f1469458a
   order:
   - id
   - claim
@@ -489,24 +562,26 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'Several health statements rest on sources that do not carry them: a ''traditional Tibetan tea Pouchong'' is cited
-      to a review of oolong tea chemistry (ref 25); a ''2012 green tea study'' to a 2008 web article (ref 28); a ''2011 mugwort
-      study'' to an IUCN Red List entry for Achillea millefolium, a different plant (ref 29); galangal to a Wikipedia page
-      (ref 27). The foods paragraph (egg yolks, bananas, dairy, nuts, oatmeal ''can promote the induction of lucid dreams'')
-      and the claim that a genetic-code diet helps ''more effective generation of lucid dreams'' have no study behind them;
-      the article itself adds that ''these products do not guarantee the induction of lucid dreaming''.'
+    claim: 'Several health statements rest on sources that, judging by their titles and dates, do not carry them: Pouchong,
+      called ''a traditional Tibetan tea'', is cited to a review of oolong tea chemistry (ref 25); a green tea study ''conducted
+      in 2012'' to a 2008 web article (ref 28); a 2011 mugwort study to an IUCN Red List entry for Achillea millefolium, a
+      different plant (ref 29). Galangal is cited to a handbook of medicinal herbs given with a Wikipedia link (ref 27). The
+      foods paragraph (egg yolks, bananas, dairy, nuts, oatmeal; ''Some foods may promote the induction of lucid dreams'')
+      cites no study, and the statement that a genetic-code diet helps ''more effective generation of lucid dreams'' cites
+      only a press article by the lead author (ref 34); the article itself adds that ''these products do not guarantee the
+      induction of lucid dreaming''.'
     status: proven
     external: 'no'
-    say_en: Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do
-      not support them.
-    say_ru: 'Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не
-      подтверждают.'
+    say_en: Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; for several of them
+      the references do not support the statement.
+    say_ru: 'Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: в ряде случаев
+      ссылки их не подтверждают.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.weak-citations-herbs-foods@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -517,19 +592,23 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
+    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-25:
+      Ref 27 is a printed handbook given with a Wikipedia link, not "a Wikipedia page"; the quotation on foods is now verbatim;
+      the diet statement cites a press article by the lead author (ref 34); the cited works were judged by title and date;
+      say lines narrowed to "several"; the hub registry line, which says nothing on this, is replaced by the publisher''s
+      PDF.'
 - id: pub-banchenko-market.school-named-as-market-player
   revision: 2392de3c8cd7f91e15a1ea5cd73e5b917b3df2734a790226e1b7c9072df6d466
   order:
@@ -586,7 +665,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
 - id: pub-banchenko-market.nft-partial-funding-claim
-  revision: 100037849ea06c6a118eac1a23bd264aa9c003a5914f41b9f91279a264b2f603
+  revision: 0ef1d1bfa1d83f229760559c3688de24553cbd99c549e255284d0d330f8c7178
   order:
   - id
   - claim
@@ -604,33 +683,40 @@ statements:
   - origin
   - note
   assertion:
-    claim: The abstract states that a joint study of lucid-dream techniques with a Moscow research institute of higher nervous
-      activity is a 'notable example utilizing NFTs for partial project financing'. The article gives no amount, token, contract
-      or date for it.
+    claim: The abstract names a joint study of lucid-dream techniques by a Moscow institute and D.Y. Banchenko among 'notable
+      examples utilizing NFTs for partial project financing'. The English abstract calls the institute 'the Research Institute
+      of Sleep and Dreams in Moscow', the Russian one «НИИ ВНДиН г. Москва». The article gives no amount, token, contract
+      or date for this financing.
     status: stated
     external: 'no'
     say_en: 'Not for outside use: an unverified statement that a study was partly financed with NFTs.'
     say_ru: 'Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.nft-partial-funding-claim@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
+    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-99061c7b4764308d551e69e379723b47992f677515dada9e24a688e862aa0369
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -641,11 +727,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-25:
+      The quotation is now verbatim (plural "notable examples"); the institute is named as each abstract names it, instead
+      of "research institute of higher nervous activity"; the hub registry line is replaced by the publisher''s PDF and the
+      hub card, which says ASRP has not verified the statement.'
 - id: pub-banchenko-market.investment-and-military-wording
-  revision: 51d9663aac9c54e07697806704dcfeba16150a3432aebca84c7b43a753fa8459
+  revision: 08b5b8221e2c44154a2b7a23fc3b69a27d852af9d12fe97129b1ebca131b8b53
   order:
   - id
   - claim
@@ -663,43 +752,64 @@ statements:
   - note
   assertion:
     claim: The conclusion says the market 'has enormous potential for development and investment' and that 'investing in this
-      market can be highly promising'; a section on 'military and dual-use' cites a Russian defence-ministry magazine and
-      press pieces on DARPA and the Stargate project. Neither is supported by data in the article.
+      market can be highly promising'; the references attached to these two statements (45 and 47) are online pieces listed
+      in the bibliography under D. Banchenko, an author of the article; 47 is in fact a piece by the PRIME news agency that
+      quotes him. A passage on 'military and dual-use' (not a section of its own) cites a Russian defence-ministry magazine,
+      an RBC news item, a Vice article and a Wikipedia page on the Stargate Project, and says of this area that 'it is difficult
+      to assess the turnover'.
     status: proven
     external: 'no'
     say_en: Never quote the article's investment-promise or military passages.
     say_ru: Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.investment-and-military-wording@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
+    - source_id: s-22fa0b287bfa5f7b428c1bb153585d3e0a2648feeff5bdb5861731ab38e7ef3e
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1a42db1e06693561eab0527928514fd39bc20e10a119500223336c09f642fd13
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-965515fb78cb115bf3e9abcf685f8588a82a782dadba638189d648b14a00dc1f
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-25:
+      2026-12-25: ''section'' -> ''passage'', ''press pieces on DARPA and the Stargate project'' -> RBC, Vice and a Wikipedia
+      page; the blanket ''neither is supported by data in the article'' replaced by what the article cites and says (it does
+      print third-party market sizes for neighbouring goods); also: registry line metadata.yaml:577 (DOI only) -> public PDF
+      of the article, pp. 18, 20-21, 25-26. Also: Reference 47: "by D. Banchenko" -> listed under his name, in fact a PRIME
+      agency piece that quotes him; the stored copy of that piece added; the rest checked in the article PDF (pp. 18, 20-21,
+      25-26) on 2026-12-26.'
 - id: pub-banchenko-market.grant-time-statistic
-  revision: 874397cfa00603ecdbd11183f1590dcd4d18927e877377ef7e667c660dd35bd0
+  revision: e3278698225ab1146748b17615bb998a0e34d959b039e4c7b8fba6c4a394c71e
   order:
   - id
   - claim
@@ -714,41 +824,57 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'For the case that researchers need other funding routes the article cites Herbert, Barnett, Clarke and Graves
       2013 (BMJ Open 3:e002800): preparing a new grant proposal takes on average 38 working days, and about 550 working years
-      went into one Australian funding round. The article writes ''among 285 biomedical researchers'', which is the survey''s
-      respondent count, and omits that the 550 years refer to 3,727 proposals.'
+      went into one Australian funding round. The article writes ''among 285 biomedical researchers'', which is the number
+      of participants who gave their proposal numbers and whose 632 proposals the study used (446 researchers started the
+      survey), and omits that the 550 years refer to 3,727 proposals. In the study the 38 days are the time of all researchers
+      on one proposal together; the lead researcher spent 27 of them on average.'
     status: proven
     external: caveat
-    say_en: A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average.
-    say_ru: По данным исследования 2013 года в BMJ Open, подготовка новой грантовой заявки занимает у исследователя в среднем
-      38 рабочих дней.
+    say_en: A 2013 BMJ Open study of Australian health and medical research grant proposals submitted in 2012 found that a
+      new proposal took on average 38 working days of researchers' time in total, 27 of them by the lead researcher.
+    say_ru: По данным исследования 2013 года в BMJ Open об австралийских заявках 2012 года на гранты в области здравоохранения
+      и медицины, новая заявка занимала в среднем 38 рабочих дней суммарно у всех её авторов, из них 27 — у ведущего исследователя.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.grant-time-statistic@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-034f443e16aab640d49d8b1dfc985843fcf97583417c971b4ec6982250b22319
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b7ff02194352131fe10a48bba25f06a9faa71d3969155a4b1fe9efe4bff2b800
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: b830827872dc60896c4208ee732dff4e855c79dc7997041f509a49841563ce95
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 38 working days is the time of all researchers on one new proposal, not of one researcher
+      (the lead researcher spent 27 on average); the Australian setting of 2012 is added to say_*. New version 2026-12-25:
+      38 working days is the time of all researchers on one new proposal, not of one researcher (the lead researcher spent
+      27 on average); the Australian setting of 2012 is added to say_*. Also: 285 is no longer called the respondent count
+      of the survey: 446 researchers started it, and 285 gave the proposal numbers the study needed; the open full text is
+      added.'
+checksum: a917909f997de1b1ea52e631fca515969c16a557cd5252657bfcb7d237ca899c

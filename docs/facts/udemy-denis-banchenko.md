@@ -9,14 +9,15 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `udemy-denis-banchenko.current-status`
 
-Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses.
+The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an automated request (403). When last read, on 2026-11-19, it listed two courses.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://www.udemy.com/user/denis-banchenko/
 - **State of the source** https://www.udemy.com/user/denis-banchenko/: not checked automatically
-- **Say (EN):** Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses.
-- **Говорить (RU):** Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an automated request (403). When last read, on 2026-11-19, it listed two courses.
+- **Говорить (RU):** Текущее состояние профиля Дениса Банченко на Udemy не установлено: 2026-12-24 страница отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в нём было два курса.
+- **Replaces:** `udemy-denis-banchenko.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-udemy-denis-banchenko.profile"></a>
 <a id="udemy-denis-banchenko.profile"></a>
@@ -25,12 +26,13 @@ Not established: the profile page refused the automated request (403). When last
 
 Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 reviews); an external course platform.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://www.udemy.com/user/denis-banchenko/
 - **State of the source** https://www.udemy.com/user/denis-banchenko/: not checked automatically
-- **Say (EN):** Banchenko has two courses on Udemy (self-reported figures).
-- **Говорить (RU):** У Банченко два курса на Udemy (самоотчёт).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Banchenko's Udemy profile was recorded as listing two courses on 19 November 2026; archived copies of August and December 2025 list one.
+- **Говорить (RU):** По записи от 19 ноября 2026 г., в профиле Банченко на Udemy было два курса; в архивных копиях за август и декабрь 2025 г. указан один.
+- **Replaces:** `udemy-denis-banchenko.profile@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

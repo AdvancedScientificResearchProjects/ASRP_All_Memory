@@ -12,9 +12,10 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-9bb72e8c1d7bb185522ee3b4fef97e01ef60e2c02c1ae5b6b6dc24d819a87764: https://pubmed.ncbi.nlm.nih.gov/40855750/
   s-f2663cc77b0b3a815c4484ca56e06f3ddeac71da5c4b519fd9ccfce78d500cd1: https://api.crossref.org/works/10.1017/S1092852925100515
+  s-ccc24c820ca10003da754f186b30125eee9fb493c2d4307f1d4a96fa267c078f: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:130
 statements:
 - id: ref-escola-gascon-2025-crystal-placebo.record
-  revision: b05606d659918df4af00868535894bb945d8e97d9383a454ee231e98bc4f42e0
+  revision: 63b84f728875776706f0f3c71d2f98f7353f5c09e6ba6536dc3595152120684b
   order:
   - id
   - claim
@@ -29,6 +30,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 40855750) show the paper: Escolà-Gascón, Dagnall, Drinkwater, Denovan, Benito-León;
       CNS Spectrums 30(1):e70, published 26 Aug 2025. No retraction or correction notice in the Crossref record on 2026-11-20.
@@ -36,13 +38,13 @@ statements:
     status: proven
     external: caveat
     say_en: 'External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.'
-    say_ru: 'Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70.'
+    say_ru: 'Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-escola-gascon-2025-crystal-placebo.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -59,11 +61,20 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    - source_id: s-9bb72e8c1d7bb185522ee3b4fef97e01ef60e2c02c1ae5b6b6dc24d819a87764
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line had no DOI while the English one gives it; DOI 10.1017/S1092852925100515
+      added to say_ru, and the PubMed record named in the claim is added as a reference (it carries the PMID and the date
+      26 Aug 2025).'
 - id: ref-escola-gascon-2025-crystal-placebo.finding
   revision: 8e1e6f1cbb225c9373dd25d3cfa7b0c53685453a2daa1b71547f29d471ff2828
   order:
@@ -125,7 +136,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-escola-gascon-2025-crystal-placebo.status
-  revision: dcb3d5fab3ac9853e33b9546969ae79c0a514f59885482f7a4b6d36772ff607c
+  revision: 034e3d410a26e18f6b1e7880338e930289e93bf867559d563be16c3a8d7b9c4b
   order:
   - id
   - claim
@@ -139,20 +150,26 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20).
       The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT
       question directly.'
     status: open
     external: caveat
-    say_en: This trial tested rose quartz and anxiety, not our crystal and not our measures.
-    say_ru: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения.
+    say_en: The 2025 randomised trial by Escolà-Gascón and co-authors tested rose quartz and anxiety scales, not the copper-sulfate
+      DAAT crystal and not physiological measures, so it does not test DAAT directly. As of 20 November 2026 no independent
+      replication had been found; Crossref listed one citing work.
+    say_ru: Рандомизированное исследование Escolà-Gascón и соавторов (2025) проверяло розовый кварц и шкалы тревоги, а не
+      кристалл DAAT из медного купороса и не физиологические показатели, поэтому DAAT напрямую оно не проверяет. На 20 ноября
+      2026 года независимых повторов не найдено; в Crossref значилась одна цитирующая работа.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-escola-gascon-2025-crystal-placebo.status@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -162,11 +179,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-ccc24c820ca10003da754f186b30125eee9fb493c2d4307f1d4a96fa267c078f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotable lines now name the trial and the copper-sulfate DAAT crystal instead of "this
+      trial", "our crystal" and "our measures", and add from the claim that no independent replication had been found as of
+      20 November 2026, with the Crossref count. A reference for the crystal material was added; the claim itself is unchanged.'
 - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded
   revision: 56a0eeab9ddd0a68dca4b3b8275bf6fac7dc1aae76a474ed51b4957d3e6b0649
   order:
@@ -216,4 +243,4 @@ statements:
     basis: full text (Europe PMC open text, claim-bearing sections)
     note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14).
-checksum: cdc2018ed11cb06558b9b78d5ceb8c30c6db7ee237ea5174c80299b091ad59b2
+checksum: 5f3e5a8fff978a9abab57f82b95cf92ab0df4b312241c4130de3eb8eed6449ec

@@ -11,7 +11,8 @@ sources:
   s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:105-109
   s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:78
   s-356153f57849a4805c3f972bc8ad806f4d44f132514f8c88a790000ce1b6d33a: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-24
-  s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:25-52
+  s-4f58c075f3627ff0eea882aede331248fe7a77976e6c1480e3182801d1bf935d: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-30
+  s-659b32dc667dd3581cfdddfda5bb56668649b380e927feaee4d2c0cc0d26de33: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:42-52
   s-4f6953b78175a70b04f99e64a2c6f07a0be32758ae74b579723eac959d2a0ab3: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:40-55
   s-fd7ebf321dbf458bd95ea26787fccb3ca8c03143b6da08caee92c12a2b1adfd6: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:65-72
   s-22d925860120eb753b0b4c427d8f6f8ff67a18f814cebeb35dca4bb816bdad30: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:102-103
@@ -123,7 +124,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-gorelik.rhythms-accepted
-  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  revision: eb8b57634662f0c07e18a2f0bc518d6801068fe57e2d5d7cf2740749ae7941f0
   order:
   - id
   - claim
@@ -138,25 +139,40 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'Gorelik contrasts this with what he treats as established: external rhythmic influences (light, sound, temperature)
-      affect sleep phases; light is the strongest signal for circadian rhythms; isolation experiments show a roughly 24-hour
-      (in one experiment 25-hour) cycle; he adds his own untested ideas (gut microflora as a co-synchroniser; a "Bermuda Triangle"
-      infrasound hypothesis he himself calls unconfirmed).'
+    claim: 'Gorelik contrasts shared dreaming, where he says it is still very premature to talk about conclusions, with what
+      he treats as established: external rhythmic influences (light, sound, temperature; he names electromagnetic waves as
+      one example) affect sleep phases; light is the most effective signal supporting circadian rhythms; people isolated from
+      natural light and clocks showed a roughly 24-hour cycle (25 hours in one dark-room experiment). He adds ideas of his
+      own: that the body''s microflora is also synchronised with the daily rhythms ("I think"), and a "Bermuda Triangle" sound-vibration
+      hypothesis he himself calls unconfirmed.'
     status: stated
     external: caveat
-    say_en: Gorelik separates established circadian findings from his own unconfirmed hypotheses in the interview.
-    say_ru: В интервью Горелик отделяет установленные данные о циркадных ритмах от собственных неподтверждённых гипотез.
+    say_en: In a 2023 ASRP.media interview Gorelik sets what he regards as established about sleep rhythms (for example, that
+      light is the most effective signal for circadian rhythms) apart from ideas of his own, such as a "Bermuda Triangle"
+      sound-vibration hypothesis that he himself calls unconfirmed.
+    say_ru: В интервью ASRP.media 2023 года Горелик отделяет то, что сам считает установленным о ритмах сна (например, что
+      свет — самый эффективный сигнал для суточных ритмов), от собственных идей, таких как гипотеза о звуковых колебаниях
+      в «Бермудском треугольнике», которую он сам называет неподтверждённой.
   qualifiers:
     as_of: '2023-05-25'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-gorelik.rhythms-accepted@2023-05-25
   measurement: {}
   evidence:
     source:
-      source_id: s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5
+      source_id: s-4f58c075f3627ff0eea882aede331248fe7a77976e6c1480e3182801d1bf935d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-659b32dc667dd3581cfdddfda5bb56668649b380e927feaee4d2c0cc0d26de33
       relation: cited
       support: unknown
       availability: unknown
@@ -170,7 +186,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The claim now says what is contrasted (shared dreaming), "infrasound" → "sound-vibration",
+      "gut microflora" → "the body''s microflora" and "strongest" → "most effective", as in the source; say_en/say_ru present
+      the findings as what Gorelik regards as established, not as our assessment; the pointer :25-52 is now :23-30 and :42-52.'
 - id: asrp-media-interview-2023-gorelik.astrology-no
   revision: 19da0f6cbaff38bbc13771bea24c772bf7b1c728e18ad30b9dfc25b968f43fb0
   order:
@@ -316,4 +335,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 0425515f359737e1d58ffcb4be3379015097f6be58f965c82d512a63407d8f23
+checksum: a76a692293547c2f0027dd73d5f1f19cd2a1b1cd34007c3a325b90c50ffb5e33

@@ -10,9 +10,10 @@ metadata:
 sources:
   s-0885e575ea1482eea7e579d6f4b5d15283c18d807e3ea79998da321b88bb8c71: https://doi.org/10.1007/s12539-009-0036-7
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-141fc805037806e86b772481c0328f4fc72741208c916fc2943f39c10439f55d: https://pubmed.ncbi.nlm.nih.gov/20640822/
 statements:
 - id: ref-montagnier-2009-dna-em.record
-  revision: c65fbc8111ab1f1a4669734607ab384074343c8a988a0a9df7ed89b9e5c9477a
+  revision: 4587b0e2a499103756110843695cb3f42b08fae455198da144c4c4aeb94dae07
   order:
   - id
   - claim
@@ -27,39 +28,49 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 20640822): Interdisciplinary Sciences: Computational Life Sciences 1(2):81-90, online
-      4 March 2009. The abstract claims that some bacterial DNA sequences induce low-frequency electromagnetic waves at high
-      aqueous dilutions.'
+      4 March 2009. The abstract claims that some bacterial DNA sequences induce electromagnetic waves at high aqueous dilutions,
+      and says this "appears to be a resonance phenomenon triggered by the ambient electromagnetic background of very low
+      frequency waves".'
     status: proven
     external: caveat
     say_en: 'External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81.'
-    say_ru: 'Внешняя работа: Montagnier и др., 2009.'
+    say_ru: 'Внешняя работа: Montagnier и др., 2009, Interdiscip. Sci. 1:81.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-montagnier-2009-dna-em.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-0885e575ea1482eea7e579d6f4b5d15283c18d807e3ea79998da321b88bb8c71
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-141fc805037806e86b772481c0328f4fc72741208c916fc2943f39c10439f55d
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 04dc41b511737b248beaea210ecea98442ba47a974250a07204df0666c04d626
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Low-frequency" removed from the induced waves: in the abstract "very low frequency" describes
+      the ambient background; journal, volume and page added to say_ru; PubMed record added as a reference.'
+checksum: 63ed729dab81139c544ca30dbc969892027964f3cf5bcb9035349f86092d1f29

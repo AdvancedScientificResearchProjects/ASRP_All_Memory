@@ -11,7 +11,8 @@ sources:
   s-6909540820b7e03053891edd6bf0d2a9f80ad027701743e36a004baebb9a1c1b: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:183
   s-7af23f46ef54ebd47fc4165e21cec6e75722cc7b5813f5b0ed514907bb506752: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:179
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f: sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
+  s-75def4469d5249d02eed069afff54c423b2c17d291bb12a76b2a3804016f400c: sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:3-8
+  s-bbe5aad8f2525c086fca95999b631e9b309da795c868b5880320245d961c3eca: sources/press/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md:12
   s-2851386114fb5aaf47943481880de7975a5d48709681759041faed5cbdeba70c: https://asrp.art/en
   s-ad27434732dfe8de61d1cc28473f0654561095735f9f2efdc98706b6e3483b4e: sources/research-hub/docs/studies/axionetic-art.md:34
 statements:
@@ -71,7 +72,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-art.printed-mention-2024
-  revision: e451668bb9ce3aacba47c9876f62b948e44dd83ba95f2f2f8912521cc54e243a
+  revision: 8f44cf1a2e4a9ef991e3857e011c5dc06b880b6bc95c5c82a3abda1d35443dda
   order:
   - id
   - claim
@@ -99,7 +100,7 @@ statements:
       №6/2024, стр. 66–69.
   qualifiers:
     as_of: '2024'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: asrp-art.printed-mention-2024@2024
   measurement: {}
@@ -112,10 +113,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f
+    - source_id: s-75def4469d5249d02eed069afff54c423b2c17d291bb12a76b2a3804016f400c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bbe5aad8f2525c086fca95999b631e9b309da795c868b5880320245d961c3eca
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -127,8 +134,9 @@ statements:
       publisher: unknown
       archive: unknown
     note: 'New version 2026-12-24: pages 66-69 per the press archive; "first" and the mention of ASRP.art itself are not established
-      by the annotation.'
-    verified_by: agent:fullcheck-2026-12-24
+      by the annotation. New version 2026-12-25: Text unchanged; README.md:8 → README.md:3-8 (title and magazine stand on
+      lines 3-4), and the press record of the English catalogue page (README.md:12) added, which gives the printed pages 66-69.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-art.current-status
   revision: f6c2f81626c606ba21012db4520a431da4565c94ecd040aa4651162d3488463f
   order:
@@ -184,4 +192,4 @@ statements:
       author: unknown
       publisher: asrp.art
       archive: unknown
-checksum: 7285697a76719de8419140f1f8569218d3b68bc02baabd9e4989c0ecdf4c9913
+checksum: 843fc90a14596c018bb5f676f5f0a38789ab8537ea00daec2ee67ee1599d15ee

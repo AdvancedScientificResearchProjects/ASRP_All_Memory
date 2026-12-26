@@ -15,12 +15,33 @@ sources:
   s-d3e12ebe8aa54dd15d968f56c514eda62255e73bf0c3e792709db869bdb3c7d1: sources/science-documents/guide/JOURNAL.md:16
   s-7326175380a772c2e117784107541a13e558026aa888d230836e5acc1acf9d77: sources/science-documents/guide/JOURNAL.md:17
   s-8ed0e6bf1a6d56abe2dfad4b6580d087f3c69bec41ea9c5ecb44cb09a257e8aa: sources/science-documents/guide/JOURNAL.md:18
+  s-a3b3546f21f587f7eef68402398d74dc45d06247c0a57ad992e58b9c22540f47: sources/science-documents/documents/inspira-x/content.en.md:53-129
+  s-d71ff54abed8edba777a5ea649fdf6c0af49946b1a74413f8774c5714360ce87: sources/science-documents/guide/EVIDENCE.md:48-60
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
   s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513: sources/science-documents/guide/ETHICS.md:15
   s-89f41be38a6576bd5e81aa79d3baa107081f79ea15eff8caa681cb24acd8b2be: sources/science-documents/guide/ETHICS.md:16
+  s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+  s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+  s-4c0914b36f907659aaddcdf171ab023fbe3ee63de47617ebc700ca779529cd2c: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:121
+  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+  s-dd557038a48ce4ac1e77591ca44bddfae81cc4201b6e0199bde1d984c7afbf1a: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145
+  s-beec664fdd83253fbd4c3d32041b83c94d2355433a9b87cfb1d08a049940f09b: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+  s-8fa28bf4bc097cfad93c3fe2904bb30757b12ad7b8a78b96d980838fcdd81252: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:155
+  s-2ace83563d72780e755947bb9215254089fe4b03ae43ece6cce195817b22e3ae: sources/science-documents/guide/OPEN.md:39
   s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800: https://doi.org/10.66082/asrp-2026-002
+  s-80c8062ffd4df017cd02e3e99b404c47e63619faec62ba36230b3171a5394f61: sources/science-documents/documents/inspira-x/content.en.md:83
+  s-c315a36f6c91ba396134c91fe6cbf86e388aec887a1ed387f6712ffb6e816fed: sources/science-documents/documents/inspira-x/content.en.md:98-101
+  s-e72aff26028d252c5f09ef4881ddca03ad7c41b503429ee47c43b1aa97914456: sources/science-documents/guide/EVIDENCE.md:52-62
+  s-279eb1a12329e425b2b1c06f4c51e7c280c4cf8a67e57277df2b193e8f4ccc66: sources/science-documents/guide/OPEN.md:15-20
+  s-5b932feca3d40a7177828ffd8b13c9d9a322ea25bf4d63d7fe189066ece2fb1e: sources/science-documents/guide/OPEN.md:30-35
+  s-7f57cd052e8e3745d246192d5bd37260075aba0fe92de82d096f9eace556dba0: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:21
+  s-34a0d47a2e3b2d4da58dd43a998d8be417e656dc4e189d9e584537ad84320a8d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:153-155
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
+  s-3b2220242c84b6901e100d450c271d85cce56a1e9aead58ced6a0f31e340393f: sources/legal/patents-hub/docs/applications/kz-2025-1095-1.md:21
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
+  s-54a1d21034cdf5060ebfdf78be05b5beb3564b9435921cf6fa6c8b93ba79bab7: sources/science-documents/documents/inspira-x/content.en.md:5
+  s-c54b78be622f5dbe8f4a3d4a34bc268ca90aa0b532a37ce413354c611a1bac27: sources/science-documents/documents/inspira-x/metadata.yaml:7
   s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de: sources/research-hub/metadata.yaml:600
   s-cab28324b4f076443f0b4fa555d6690b6d4481f9a8d61bdbbdb6bfbfa13aab2b: sources/science-documents/documents/README.md:13-15
   s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2: https://api.crossref.org/works/10.66082/asrp-2026-003
@@ -35,7 +56,7 @@ sources:
   s-c94fbc05bdc03aed0ac819d27c0b209b393aaf4c522b1d089977e9a011ff05ed: https://asrp.science/en
 statements:
 - id: asrp-science.self-published-journal
-  revision: 184053542ced8a8ed34d807fa2c5db7eb14f6c3660819c0e53ab18dcd6a31792
+  revision: 2685fab8aaf3aab83277c3188f3d46baf1c3022b8278734c3e64ec03eb6c59e9
   order:
   - id
   - claim
@@ -50,34 +71,37 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082;
-      an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor,
-      review report, submission date or acceptance date, and no ISSN was found as of 2026-07 - peer review is not documented;
-      do NOT write 'peer-reviewed'.
+      an earlier README of the journal repository called it peer-reviewed, but the public repository of journal documents
+      holds no reviewer, editor, review report, submission date or acceptance date, and Crossref recorded no ISSN when checked
+      on 2026-12-22 - peer review is not documented; do NOT write 'peer-reviewed'.
     status: stated
     external: ok
-    say_en: ASRP's journal is self-published; do not call it peer-reviewed.
-    say_ru: Журнал ASRP — самиздат; не называть его рецензируемым.
+    say_en: ASRP.science is ASRP's own, self-published journal. As of 22 December 2026 its public document repository holds
+      no record of peer review, and Crossref records no ISSN for it.
+    say_ru: 'ASRP.science — собственный журнал ASRP: организация сама издаёт в нём свои исследования. На 22 декабря 2026 года
+      в его публичном репозитории документов нет записей о рецензировании, а в Crossref не указан ISSN.'
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-12-22'
+    as_of: '2026-12-22'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: asrp-science.self-published-journal@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-dd3bbd4df821c286cfb88f43c0d87d5a78988326fde21bf4a3b5537fac3f529c
@@ -118,9 +142,11 @@ statements:
       author: Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
       publisher: ASRP.science
       archive: unknown
-    note: self-description
+    note: 'self-description New version 2026-12-25: Say lines turned from an instruction into a statement that says where
+      and when it was checked; ''самиздат'' removed; ISSN check ''as of 2026-07'' → 2026-12-22, the date of the cited line.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-science.s-jrn-3
-  revision: e1a225e64eade8312c2d5ce91d1efd694a91ba1fc3ae48dd67a5451a9791a9da
+  revision: 73b4bdd3606a31ab877d09073c22be028a445cd2f5aee15618b564b4734bde8d
   order:
   - id
   - claim
@@ -135,19 +161,24 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
-    claim: 'Claim: article 001 (Inspira-X): statistically significant positive effect; ''practically unattainable by other
-      methods''; SpO2 94.2 to 98.0, N=77. The article does not describe a comparison arm or statistical method and provides
-      no ethics statement or raw data; 5 of 12 percentages do not recompute from their own before/after.'
+    claim: 'Claim: article 001 (Inspira-X): statistically significant positive effect; for the elderly group (n=28) an effect
+      ''practically unattainable with other correction methods''; SpO2 94.2 to 98.0, N=77. The article does not describe a
+      comparison arm or statistical method and provides no ethics statement or raw data; of the 12 percentages that were checked,
+      5 do not recompute from their own before/after.'
     status: stated
     external: caveat
-    say_en: Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method
-      and provides no ethics statement or raw data. Five of its 12 percentages do not recompute.
-    say_ru: В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены
-      заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей.
+    say_en: Article 001 claims a statistically significant effect. The article does not describe a comparison arm or statistical
+      method and provides no ethics statement or raw data. Of the 12 percentages in its tables that were checked, five do
+      not recompute from its own before and after values.
+    say_ru: В статье 001 заявлен статистически значимый эффект. В статье не описаны группа сравнения и статистический метод,
+      не представлены заявление об этике и сырые данные. Из 12 проверенных процентных показателей в её таблицах 5 не сходятся
+      при пересчёте по её же значениям до и после.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     supersedes: asrp-science.s-jrn-3@2026-11-19
   measurement: {}
@@ -156,7 +187,20 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a3b3546f21f587f7eef68402398d74dc45d06247c0a57ad992e58b9c22540f47
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d71ff54abed8edba777a5ea649fdf6c0af49946b1a74413f8774c5714360ce87
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -168,9 +212,13 @@ statements:
       publisher: ASRP.science
       archive: unknown
     ledger: S-JRN-3
-    note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
+    note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en. New version 2026-12-25:
+      Quote brought to the article''s words and to its scope: ''practically unattainable by other methods'' → ''practically
+      unattainable with other correction methods'', said of the elderly group (n=28) only; "12 percentages" → the 12 that
+      were checked (the mMRC row was skipped); references to the article text and the recomputation added.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-science.s-jrn-4
-  revision: 5b7f689fdfc2ce0d9858e149e5344e503a771d4b4c43864e59a66ec9ae32a808
+  revision: cf9ac12c9c0fdf98c9dcda9bedf4c6844a7e912c3fc2f43f9e99ab10caaac216
   order:
   - id
   - claim
@@ -186,25 +234,33 @@ statements:
   - ledger
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
-      says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni;
-      external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor
-      consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is
-      not public (HTTP 401).'
+      says not proof; the only significant blind detector (11 of 19 photo sets, chance level 33.3%; p = 0.027 as published;
+      recalculated by the hub 0.024) does not survive Bonferroni; the article says that independent reproduction from the
+      published data is precluded, because the key physical parameters of the emitter are not disclosed; the article says
+      in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the
+      patent is an application not granted; the yeast registration on OSF is not public (HTTP 401, last checked 2026-12-25).'
     status: stated
     external: caveat
-    say_en: 'Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024)
-      does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee
-      approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted.
-      The yeast registration on OSF is not public (HTTP 401).'
-    say_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024)
-      не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического
-      комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; регистрация
-      дрожжевого опыта на OSF не публична (HTTP 401)'
+    say_en: 'Article 003 says of its own results: "This is not proof". Its only significant blind detector picked channel
+      CH19 in 11 of 19 photo sets (chance level 33.3%; published p = 0.027) and does not survive Bonferroni correction; the
+      ASRP hub''s recalculation gives p = 0.024. The article says that independent reproduction from the published data is
+      precluded, because the key physical parameters of the emitter are not disclosed. Its section 10 says that, when the
+      report was prepared, the available project documentation held no records of ethics-committee approval or documented
+      donor consent for the plasma experiment. At that time the patent application was under examination and no patent had
+      been granted on it. The yeast registration on OSF was not public on 25 December 2026 (HTTP 401).'
+    say_ru: 'Статья 003 говорит о своих результатах: это не доказательство. Её единственный значимый слепой детектор выбрал
+      канал CH19 в 11 из 19 наборов снимков (уровень случайности 33,3 %; опубликовано p = 0,027) и не выдерживает поправки
+      Бонферрони; пересчёт хаба ASRP даёт p = 0,024. В статье сказано, что независимое воспроизведение по опубликованным данным
+      исключено, так как ключевые физические параметры излучателя не раскрыты. В разделе 10 сказано, что на момент подготовки
+      отчёта в доступной документации проекта не было записей об одобрении этического комитета и о документированном согласии
+      доноров для опыта с плазмой. На тот момент патентная заявка была на рассмотрении, патент по ней не выдан. Регистрация
+      дрожжевого опыта на OSF на 25 декабря 2026 года не публична (HTTP 401).'
   qualifiers:
-    as_of: 2026-11-19
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     supersedes: asrp-science.s-jrn-4@2026-11-19
   measurement: {}
@@ -235,6 +291,60 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4c0914b36f907659aaddcdf171ab023fbe3ee63de47617ebc700ca779529cd2c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dd557038a48ce4ac1e77591ca44bddfae81cc4201b6e0199bde1d984c7afbf1a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-beec664fdd83253fbd4c3d32041b83c94d2355433a9b87cfb1d08a049940f09b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8fa28bf4bc097cfad93c3fe2904bb30757b12ad7b8a78b96d980838fcdd81252
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2ace83563d72780e755947bb9215254089fe4b03ae43ece6cce195817b22e3ae
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -244,8 +354,11 @@ statements:
       publisher: ASRP.science
       archive: unknown
     ledger: S-JRN-4
-    note: 'New version 2026-12-24: 0.027 is marked as the published number; the recalculation is fact hyperbolic-blood-plasma.reanalysis-tail.
-      say_en now carries the content of say_ru.'
+    note: 'New version 2026-12-25: 0.027 is the article''s published number and 0.024 is the hub''s recalculation; ''external
+      replication excluded'' is replaced by the article''s own condition (not possible from the published data, because the
+      emitter parameters are not disclosed); unit, chance level and dates are added. The access status of the yeast registration
+      was checked on 2026-12-25.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-science.s-jrn-5
   revision: 0902bd7d1faf982f6686996eaa7cbdee32b14399cfb4fa045382f436d9701cd8
   order:
@@ -295,7 +408,7 @@ statements:
       archive: unknown
     ledger: S-JRN-5
 - id: asrp-science.oq-jrn-1
-  revision: 84bf3d19c73e47cdc086d623b4bee91da01d581a7a44ffac51f1f35080949ba5
+  revision: bc224e62a7f867879044e00291c575bc620d77de1c0ed77e1917191c5052525b
   order:
   - id
   - claim
@@ -308,31 +421,66 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Article 001: 5 of 12 percentages do not recompute from their own before/after (RR 32.00 % vs 27.6 %; QoL table
-      2 19.11 % vs 27.6 %; QoL table 3 28.48 % vs 33.2 % etc.); text ''>25 %'' vs -24.70 %; Inspira-X row of table 4 differs
-      from tables 1-2; comparison ''arms'' undescribed; the article describes no statistical method and includes no ethics
-      statement for a sample including children and older adults; date 13 September 2025 vs DOI year 2026 and DB date 2026-04-11.'
+    claim: 'Article 001: 5 of the 12 percentages checked (the mMRC row is left out) differ by more than 0.5 percentage points
+      from the change divided by the value before. Four of them, all in Table 3, equal the change divided by the midpoint
+      of before and after (RR 32.00 % vs 27.6 % from the value before; HR 10.89 % vs 10.3 %; FEV1 10.11 % vs 10.6 %; QoL 28.48
+      % vs 33.2 %); the fifth, QoL in Table 2 (19.11 %), fits neither rule (27.6 % or 24.3 %). The article names no rule.
+      The text says RR fell ''by more than 25%'' vs -24.70 % in Table 1; the Inspira-X row of Table 4 differs from Tables
+      1-2; the comparison ''arms'' are undescribed; the article describes no statistical method and includes no ethics statement
+      for a sample including children and older adults; date 13 September 2025 vs DOI year 2026 and database date 2026-04-11.'
     status: open
     external: 'no'
-    say_en: 'Article 001: 5 of 12 percentages do not recompute from their own before and after values, table 4 differs from
-      tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older
-      adults, and the dates disagree. Unresolved; cite these data only with this caveat.'
-    say_ru: 'Статья 001: 5 из 12 процентов не пересчитываются из своих «до» и «после», таблица 4 расходится с таблицами 1–2,
-      статистический метод не описан, заявления об этике нет, хотя в выборке есть дети и пожилые, даты расходятся. Не устранено;
-      эти данные приводить только с оговоркой.'
+    say_en: 'Article 001: 5 of the 12 percentages checked differ by more than 0.5 percentage points from the change divided
+      by the value before. Four of them, all in Table 3, are counted from the midpoint of before and after, which the article
+      does not say; the fifth, quality of life in Table 2, fits neither rule. Table 4 differs from Tables 1-2, no statistical
+      method is given, there is no ethics statement although the sample includes children and older adults, and the dates
+      disagree. Unresolved; cite these data only with this caveat.'
+    say_ru: 'Статья 001: 5 из 12 проверенных процентов отличаются более чем на 0,5 процентного пункта от изменения, делённого
+      на значение «до». Четыре из них, все в таблице 3, посчитаны от середины между «до» и «после», о чём в статье не сказано;
+      пятый, качество жизни в таблице 2, не подходит ни под одно из двух правил. Таблица 4 расходится с таблицами 1–2, статистический
+      метод не описан, заявления об этике нет, хотя в выборке есть дети и пожилые, даты расходятся. Не устранено; эти данные
+      приводить только с оговоркой.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
-    supersedes: asrp-science.oq-jrn-1@2026-11-19
+    supersedes: asrp-science.oq-jrn-1@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-80c8062ffd4df017cd02e3e99b404c47e63619faec62ba36230b3171a5394f61
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c315a36f6c91ba396134c91fe6cbf86e388aec887a1ed387f6712ffb6e816fed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e72aff26028d252c5f09ef4881ddca03ad7c41b503429ee47c43b1aa97914456
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-279eb1a12329e425b2b1c06f4c51e7c280c4cf8a67e57277df2b193e8f4ccc66
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -340,8 +488,12 @@ statements:
   disputes: []
   extensions:
     ledger: JRN-1
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''5 of 12 do not recompute from their own before/after'' → they do not follow from the
+      value before; four of them (Table 3) do recompute by the midpoint rule, only Table 2 QoL fits neither; references to
+      the article text and the hub''s open-questions list added.'
 - id: asrp-science.oq-jrn-3
-  revision: c1ca7f31513a695d650925a4d0aa79076af97928034c7d9696b30b9f24e7178b
+  revision: 0b046fd0d2a1ff9c68cfba7dd279a638f8ab90dd2d46aa0a218ca96ed1b752d6
   order:
   - id
   - claim
@@ -354,12 +506,16 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Article 003: ''confirmed'' (s.6) vs loss of significance after correction (s.3); ''preregistered prior to data
-      collection'' vs reference [1] a general framework registration and [2] (yeast) unavailable; Figure 1 shows a Groq detector
-      at 33.3 % not mentioned in text; dates (cover June, Crossref 2026-07-18, DB 2026-07-19); article 002 ''Issue No.2''
-      vs ''Issue 1 - Article 2''; 002 (May) cites empirical correlates in plants/plasma while 003 (June) says plant photos
-      carry no evidential force.'
+    claim: 'Article 003: ''confirmed'' (s.6) vs loss of significance after correction (s.3); ''preregistered on OSF prior
+      to data collection'' vs reference [1] a general framework registration and [2] (yeast) unavailable; Figure 1 shows a
+      Groq detector at 33.3 % not mentioned in text; dates (cover June 2026; publish date in the Crossref deposit 2026-07-18,
+      deposit submitted and database date 2026-07-19, all three as given by the journal''s own repository); article 002 ''Issue
+      No.2'' vs ''Issue 1 - Article 2''; 002 (May) cites empirical correlates in plants/plasma while 003 (June) says plant
+      photos carry no evidential force.'
     status: open
     external: 'no'
     say_en: Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead
@@ -373,16 +529,47 @@ statements:
       статья 003 говорит, что фото растений не несут доказательной силы. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
-    supersedes: asrp-science.oq-jrn-3@2026-11-19
+    supersedes: asrp-science.oq-jrn-3@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-5b932feca3d40a7177828ffd8b13c9d9a322ea25bf4d63d7fe189066ece2fb1e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7f57cd052e8e3745d246192d5bd37260075aba0fe92de82d096f9eace556dba0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4c0914b36f907659aaddcdf171ab023fbe3ee63de47617ebc700ca779529cd2c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-34a0d47a2e3b2d4da58dd43a998d8be417e656dc4e189d9e584537ad84320a8d
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -390,6 +577,10 @@ statements:
   disputes: []
   extensions:
     ledger: JRN-3
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''Crossref 2026-07-18'' → the three dates are now attributed to the journal''s own repository,
+      which gives them; the preregistration quote brought to the literal words (''on OSF''); references to the article text
+      and the hub''s list added.'
 - id: asrp-science.site-no-editorial-pages
   revision: 6604edb50fbe543589c326158d4bdfc0e969935c50dfbe686c6979b98e66f007
   order:
@@ -491,7 +682,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.003-patent-holder-wording
-  revision: 74d3b51dd1a3144d9d4a17fd18e1863fa7b658babd7007f85f1d72c6eec51ff3
+  revision: 9c31139ac072844e49cd93e9dba1cfc3f36d367f0f6d18ed043d5ab96f156028
   order:
   - id
   - claim
@@ -509,32 +700,46 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1 with
-      ''rights holder ASRP LLP''; applicants are individuals, so the wording contradicts the registry documents.'
+    claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1, "the
+      rights holder being ASRP LLP". The patents hub card says the application was filed by ASRP researchers as individuals
+      and that no assignment to the company is documented (as of 2026-06-06), so the card does not support the rights-holder
+      wording.'
     status: stated
     external: 'no'
     say_en: Say 'patent application filed by the inventors as individuals'.
     say_ru: «Заявка на патент подана изобретателями как физлицами».
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-science.003-patent-holder-wording@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+      source_id: s-beec664fdd83253fbd4c3d32041b83c94d2355433a9b87cfb1d08a049940f09b
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3b2220242c84b6901e100d450c271d85cce56a1e9aead58ced6a0f31e340393f
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -545,11 +750,16 @@ statements:
       author: unknown
       publisher: ASRP.science
       archive: unknown
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      The source is now the public text of article 003, section 11, and the card of the application in the patents hub is
+      added for the applicants; the DOI and the hub registry line stay as the identity of the article, because they do not
+      show the section 11 wording. Also: New version: ''the wording contradicts the registry documents'' → ''not supported
+      by the patents hub card'', because the card says only that the application was filed by individuals and that no assignment
+      to the company is documented; the quote is brought to the exact words of section 11.'
 - id: asrp-science.header-date-2025-09-13
-  revision: c4d0f7ba80b1d85cacd375683767b9f476733d73c8f62df019b014338c7deb29
+  revision: ed84ee0f074c9060179bf0a0888cc66308deafc834ff645b08032ae1c28963f4
   order:
   - id
   - claim
@@ -564,19 +774,22 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13),
       although the journal record is dated 2026-04-11.
     status: proven
     external: caveat
-    say_en: The article header carries the date 13 Sept 2025; the journal record was created in April 2026.
-    say_ru: В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.
+    say_en: The header of article 001 (Inspira-X) in ASRP's journal ASRP.science gives the date 13 September 2025; the journal's
+      record of the article is dated 11 April 2026.
+    say_ru: В шапке статьи 001 (Inspira-X) в журнале ASRP.science, который издаёт ASRP, стоит дата 13 сентября 2025 года;
+      запись об этой статье в журнале датирована 11 апреля 2026 года.
   qualifiers:
     as_of: '2025-09-13'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:pagefix
-    supersedes: null
+    supersedes: asrp-science.header-date-2025-09-13@2025-09-13
   measurement: {}
   evidence:
     source:
@@ -593,12 +806,27 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-54a1d21034cdf5060ebfdf78be05b5beb3564b9435921cf6fa6c8b93ba79bab7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c54b78be622f5dbe8f4a3d4a34bc268ca90aa0b532a37ce413354c611a1bac27
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25:
+      Say_en/say_ru: the article is now named and the record date is given in full; two references added, because the cited
+      ones did not show the header date or the date of the journal record.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-science.three-doi-articles
   revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
   order:
@@ -804,7 +1032,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-science.site-counters-2026-11-21
-  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  revision: cd1bd0ab1e3c9c1f8e881b1396b0346d0b0cb28a6012d00d5047b0d67f2e6e96
   order:
   - id
   - claim
@@ -819,20 +1047,21 @@ statements:
   - origin
   - basis
   - note
+  - verified_by
   assertion:
     claim: 'Live asrp.science (2026-11-21) lists the three DOI texts with three unlabeled counters each: 0, 0, 71221 (reincarnation,
       2026-05-17); 0, 0, 70321 (chrono-regulatory report, 2026-07-19); 0, 0, 71748 (Inspira-X, 2026-04-11). What the third
       counter measures is not stated; the site does not call itself peer-reviewed.'
     status: open
     external: 'no'
-    say_en: Do not quote the journal's view counters until their meaning and origin are known.
-    say_ru: Не цитировать счётчики журнала, пока не ясно, что они считают.
+    say_en: Do not quote the journal's counters until their meaning and origin are known.
+    say_ru: Не цитировать счётчики журнала, пока не известно, что они считают и откуда взяты их значения.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-science.site-counters-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -847,8 +1076,12 @@ statements:
   disputes: []
   extensions:
     basis: web page (fetched 2026-11-21)
-    note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
-      known
+    note: 'near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
+      known New version 2026-12-25: Say_en: ''view counters'' → ''counters'', because the page gives the number no label and
+      the claim itself says its meaning is not stated; the values stay as the snapshot of 2026-11-21. Also: say_ru: ''пока
+      не ясно, что они считают'' → ''пока не известно, что они считают и откуда взяты их значения'', to carry both conditions
+      of say_en (meaning and origin).'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-science.current-status
   revision: 4b783c0af3ad31975afdd8bf34e3ee6143d48fb92609d143b06a165c9f50cf47
   order:
@@ -893,4 +1126,4 @@ statements:
       author: unknown
       publisher: asrp.science
       archive: unknown
-checksum: 1f0249c18d6d7e9aa683204ed55a863993d9811dd20823946566616bdc8cd4a0
+checksum: 8ee78dc689a29f9d5dae777c32e653da530cd31584d22658e2db104393a2e4c6

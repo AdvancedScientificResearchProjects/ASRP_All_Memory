@@ -9,11 +9,13 @@
 
 [Evidence history](../evolution.md)
 
-One of three yeast cycles contradicts the result.
+One of three yeast cycles contradicts the reported density order (channel 17 highest, channel 21 lowest): in cycle 1, channel 21 was the densest by share of the image covered by cells. That cycle was imaged under a different protocol, so the comparison is limited.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-26
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-25 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports · outside use: allowed as worded · record: in use
+
+The source mark above comes from the review of 2026-11-20. The statement was checked again on 2026-12-25; that check is not in the journal yet.
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

@@ -13,6 +13,10 @@ sources:
   s-0a5440130fd325cfddb645eb2461fd3ac9477bc6f05e9a86289c020c95fdd537: https://publicrecords.copyright.gov/detailed-record/30533452
   s-c47a652bef3a35fa97b01a8f40a0a2474648b7054b43bc77f245667d6946c182: https://publicrecords.copyright.gov/detailed-record/VAu001586295
   s-d34d6e8632c8eda111b7f14baa91dc5cfadfde0c7480d831b91e2f7a5dcdd9bf: sources/legal/patents-hub/docs/copyrights/README.md:11
+  s-9b2091dd495cc0e1babeec8cc4eed707f33b117bf71150cea9cc8fe7e170bdb2: sources/legal/patents-hub/docs/copyrights/README.md:24
+  s-e39d8990e43dcf2002c8eebacfab349bed23a2c6c557bc9d7f58b23f18a7c6a6: sources/legal/patents-hub/docs/copyrights/README.md:38
+  s-90c125ff166867663dc8a1e191046c07233d71165909b2febccd2ea3c69c3a98: sources/legal/patents-hub/docs/copyrights/README.md:40
+  s-8edfe317429a5509dc42f654ff5a2fb09031a4323ef12bb3994875b2b4caeebd: sources/legal/patents-hub/docs/copyrights/README.md:54
 statements:
 - id: us-copyrights.four-registrations
   revision: fe0f594178540691ec5022d6f66849fcfa49c47f4bda0f2692c20df62e25e7b8
@@ -130,7 +134,7 @@ statements:
       archive: unknown
     note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
 - id: us-copyrights.hub-three-related
-  revision: 7a51e0714c51807da6f4018473c060942590f544425cdaf66ecca0485670a1b6
+  revision: 1658a84238e6cc67e672c35da6ff4de389e35634a145f78f9bc9ced1f3d8dfec
   order:
   - id
   - claim
@@ -145,20 +149,26 @@ statements:
   - say_ru
   - origin
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560
-      Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work,
-      not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot
-      course), which the hub does not link to a family.
+    claim: 'The ASRP Patents Hub lists 3 US Copyright Office registrations and says that a copyright registration registers
+      a work and is not a patent or a patent application. It relates two of them to application families: TXu002114560 (Global
+      Foresight System) to Global Forecasting System (GFS) and VAu001586295 (Bearer of Souls) to ASRP.art. For TXu002116250
+      (Body Food System) it gives no family: "no patent application is confirmed for this work". Memory''s wider list (us-copyrights.four-registrations)
+      adds TXu002122428 (tarot course), which the hub does not list.'
     status: proven
     external: caveat
-    say_en: The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for
-      the tarot course. These registrations cover works, not patents or patent applications.
-    say_ru: Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть
-      четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
+    say_en: The ASRP Patents Hub lists three US copyright registrations and relates two of them to families of patent applications;
+      for the third, Body Food System, it says that no patent application is confirmed (as of 2026-12-21). A wider list in
+      this memory adds a fourth, for a tarot course. These registrations cover works, not patents or patent applications.
+    say_ru: В патентном хабе ASRP перечислены три регистрации авторских прав США; две из них хаб связывает с семействами патентных
+      заявок, а о третьей, Body Food System, пишет, что патентная заявка не подтверждена (на 21.12.2026). В более широком
+      перечне этой памяти есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: us-copyrights.hub-three-related@2026-12-21
@@ -173,8 +183,43 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-9b2091dd495cc0e1babeec8cc4eed707f33b117bf71150cea9cc8fe7e170bdb2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e39d8990e43dcf2002c8eebacfab349bed23a2c6c557bc9d7f58b23f18a7c6a6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-90c125ff166867663dc8a1e191046c07233d71165909b2febccd2ea3c69c3a98
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8edfe317429a5509dc42f654ff5a2fb09031a4323ef12bb3994875b2b4caeebd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0a5440130fd325cfddb645eb2461fd3ac9477bc6f05e9a86289c020c95fdd537
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: eb8a4ba6d3ec56dc96d5cae5ace2ce1c3acaca72401172f1531010d69e13dd8e
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Edited 2026-12-25: the hub relates 2 of the 3 registrations to application families, not
+      all 3; the Body Food System card gives "none: no patent application is confirmed for this work" (README.md:38). Card
+      lines and the register record of TXu002122428 added to also.'
+checksum: 177c235c8df44d98ac9eb2bd3b175818a76b7345688663f7e8ac29df271ca2c9

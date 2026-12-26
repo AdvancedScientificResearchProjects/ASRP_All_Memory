@@ -9,11 +9,13 @@
 
 [Evidence history](../evolution.md)
 
-The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.
+The 2024 forecasting paper itself says that coincidences between dreams and events attract attention mainly because failed predictions are forgotten, although its Discussion claims correlations. Neither of its two printed regression tables shows a coefficient significant at the 5% level.
 
-Fact as of (`as_of`) 2024-07-04 · Source checked 2026-11-20 · Journal cutoff 2026-12-26
+Fact as of (`as_of`) 2024-07-04 · Source checked 2026-12-25 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports in part · outside use: only with the caveat of the [fact record](../../docs/facts/gfs.md#gfs.paper-2024-self-critique) · record: in use
+
+The source mark above comes from the review of 2026-11-20. The statement was checked again on 2026-12-25; that check is not in the journal yet.
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

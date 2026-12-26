@@ -59,7 +59,7 @@ statements:
     verified_by: provenance-auditor
     note: self-description
 - id: instagram-asrp-media.current-status
-  revision: a5e57a710b49ee08e3d2e0ab93dfdb91d491e331f7d5dd9eb56f089f1645a299
+  revision: c35111806a687fbcb3d4b84e9870a0505f8a40f37c44e5a40286f9ad149568b4
   order:
   - id
   - claim
@@ -73,21 +73,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
-      dates.'
+    claim: 'Current activity not established: the channel inventory lists the account as active; the public page metadata
+      showed a counter of 22 posts on 2026-12-25, but no post dates.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
-      dates.'
-    say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни
-      записей, ни дат.'
+    say_en: 'Whether the Instagram account @asrp.media is currently active is not established: the ASRP channel inventory
+      lists it as active, and the public page showed a counter of 22 posts on 25 December 2026, but no post dates.'
+    say_ru: 'Активен ли сейчас аккаунт @asrp.media в Instagram, не установлено: в перечне каналов ASRP стоит пометка Active,
+      а публичная страница на 25 декабря 2026 года показывала счётчик в 22 публикации, но не их даты.'
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: instagram-asrp-media.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -107,5 +109,8 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: a5a2bdb33787e07fb8aa25a5bf4fd447434a6f1b5b323925a0baa9725632d8ce
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Showed no posts" -> a counter of 22 posts without dates (page metadata, plain request
+      on 2026-12-25); the account is named and the check is dated.'
+checksum: b63e2176e4aef7ba3a3aa2e7468ae813aa6f5b22cae4302e398b49044e7a5791

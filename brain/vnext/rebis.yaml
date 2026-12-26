@@ -11,7 +11,7 @@ sources:
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
 statements:
 - id: rebis.partner-collaborations-page
-  revision: b77a6294e6b05bab1f03ef92f73c3ea1a6230f374a5752b9080cb76d7fdc5e40
+  revision: 5c1581e5dfdd37cb3c34aa402b031a1d7d072f92747632a615f5e7d87ad844d6
   order:
   - id
   - claim
@@ -25,18 +25,19 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - note
   assertion:
     claim: Rebis (rebis.site; neurointerface / consciousness research) is listed as a partner on the collaborations page;
-      non-invasive intelligent neurointerfaces; projects ASRP.art and GMS; no repo docs.
+      non-invasive intelligent neurointerfaces; projects ASRP.art and GMS.
     status: stated
     external: caveat
     say_en: Rebis is listed as a collaboration partner on the ASRP site.
     say_ru: Rebis указан как партнёр на сайте ASRP.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: rebis.partner-collaborations-page@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -54,5 +55,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: provenance-auditor
-checksum: 3fbbc4afe71acc8a2e54dfb6227a4a05d6702dac8b2cd226f8370dd45192a02d
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "No repo docs" removed: the cited page does not say it, and public ASRP repositories do
+      hold texts that name Rebis (2026-12-25).'
+checksum: e9b00d8deb5afce4773cd329514fa295b49370e00206b5d61fd853b8790746fe

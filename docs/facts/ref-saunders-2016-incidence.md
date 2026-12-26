@@ -16,7 +16,7 @@ The abstract reports a quality-effects meta-analysis of studies from 1966 to 201
 - **Say (EN):** A meta-analysis (Saunders et al., 2016) estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous.
 - **Говорить (RU):** По метаанализу Saunders и др. (2016), хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны.
 - **Replaces:** `ref-saunders-2016-incidence.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-saunders-2016-incidence.reading"></a>
 <a id="ref-saunders-2016-incidence.reading"></a>
@@ -32,7 +32,7 @@ Many surveyed samples in the meta-analysis were students, so the estimate should
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
 - **Say (EN):** About half of those surveyed report at least one lucid dream (Saunders et al., 2016).
 - **Говорить (RU):** Около половины опрошенных сообщают хотя бы об одном осознанном сне (Saunders и др., 2016).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-saunders-2016-incidence.record"></a>
 <a id="ref-saunders-2016-incidence.record"></a>
@@ -41,8 +41,9 @@ Many surveyed samples in the meta-analysis were students, so the estimate should
 
 Crossref and PubMed (PMID 27337287): Consciousness and Cognition 43:197-215, July 2016.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
 - **Say (EN):** External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.
-- **Говорить (RU):** Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.
+- **Replaces:** `ref-saunders-2016-incidence.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

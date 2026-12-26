@@ -8,22 +8,25 @@ metadata:
   entity: press-2024-06-10-economy-of-dreams
   visibility: public
 sources:
-  s-e9374fdaf223a70c5a53f60c6838a1aa2c2908e16f2b7e48ab8c5c55fd867beb: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:11
-  s-34c81d85df66565fdfac0015eeeaa334cc51cdaa8cacb72ff855607e07177d3a: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:3
-  s-56fc54b264593f2c25e4a514b5496d929231258ae025514dc23c33ef58a0727a: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:11-25
+  s-da0f8d7dbbc2c8d9bb23ef19e62f26793306957dbffb4f2f0d3b5fefb140c7d9: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:3-11
+  s-8c1241833215c06c11bbe4da6f1c7a04ff1d59ee0902e9d8bc8f0083e5d65cb8: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:7-9
+  s-52b6bd17eeaa0440e3bf935eab2443e8b4cda7d233fe396911ef6067c24ba852: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:15-29
   s-4144fe38b39144e053c17e1504febb96c137c117fdf98993d5ec5b23593dd392: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:39
   s-1cefe846d6434746706ceb73be03c0c4e38ec5e3207d18386a4b417d442d7c04: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:37
   s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:69
+  s-daf04c448f4a520044dfd6b62367f3182515b6b44d6714e658de7d01087e9e00: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
   s-66d4d90895a1c560dec42a93ec6a38fa69b7171bfeaf71366600595879beb19b: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
+  s-0499e51a3d3b716dcbc8f701d0117307d5616647918ace5231be3073e5ab228b: https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki
   s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
   s-1a1859107c0a8b1f6e53ecf53cb08517bd1ad680158970ee2203d0214ac66b5b: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
   s-b2e3a03b62433274518b041dfbe907b7e2ac0fd55c122a13db997934f40ae774: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
-  s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
+  s-5c0e6e8fef0f1c585ba74719a00c91786a095dd93d66bc2e0aa3e29222c0b612: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:85-87
   s-5824750fab8c83f97c2a19cc5daa1f153c3462d456e6074189fde2783332affe: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
+  s-02ed72b264e5daa7b9bd210c982aec5dec7f03588a223bac79588d9c8612aaa7: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:119
   s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
 statements:
 - id: press-2024-06-10-economy-of-dreams.what
-  revision: 43cdc25b4cb7e2667989afac1a0b3f00f9f45d3e83e30d7787b35b1b8b005111
+  revision: c2b2f9eddda439b89bed2a463e98537fba7599049db5a7758f8dbe5c581001e9
   order:
   - id
   - claim
@@ -38,10 +41,11 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: Interview with Denis Banchenko, "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,
-      2024-06-10; archive status live on 2026-07-10 ("Earlier memory incorrectly marked this dead - corrected"). The journalist's
-      lead calls him a "Kazakhstan-Russian scientist-enthusiast" studying lucid dreaming "for over 25 years".
+      2024-06-10; archive status live on 2026-07-10. The journalist's lead calls him a "Kazakhstan-Russian scientist-enthusiast"
+      studying lucid dreaming "for over 25 years".
     status: proven
     external: caveat
     say_en: AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live
@@ -50,33 +54,36 @@ statements:
       доступна в июле 2026 года.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2024-06-10-economy-of-dreams.what@2026-07-10
   measurement: {}
   evidence:
     source:
-      source_id: s-e9374fdaf223a70c5a53f60c6838a1aa2c2908e16f2b7e48ab8c5c55fd867beb
+      source_id: s-da0f8d7dbbc2c8d9bb23ef19e62f26793306957dbffb4f2f0d3b5fefb140c7d9
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-34c81d85df66565fdfac0015eeeaa334cc51cdaa8cacb72ff855607e07177d3a
+    - source_id: s-8c1241833215c06c11bbe4da6f1c7a04ff1d59ee0902e9d8bc8f0083e5d65cb8
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quoted remark "Earlier memory incorrectly marked this dead - corrected" removed, the
+      archive card no longer has it (removed in hub commit c1ae6cf, 2026-12-19); pointers meta.yaml:11 -> :3-11, article.en.md:3
+      -> :7-9.'
 - id: press-2024-06-10-economy-of-dreams.four-countries
-  revision: 660fcd82691de87228109fcf2fc46431d1ad780ded9ff8aafe44adbf80cb4721
+  revision: 8515db864e4c5f4eb2a247421180fc87f10e900e48fc2a9c65e4a9354d4b4208
   order:
   - id
   - claim
@@ -91,27 +98,30 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Banchenko says the group tried to publish the market concept "in four countries: first in Great Britain, then
       in Kazakhstan, and finally in Latin America", and only the Russian economic publication (Moscow Economic Journal, August
       2023) took it.'
     status: stated
     external: caveat
-    say_en: The author says they tried to publish their concept in four countries.
-    say_ru: По словам автора, они пытались опубликовать свою концепцию в четырёх странах.
+    say_en: In a June 2024 interview with AiF Samara, Denis Banchenko said that the group had tried to publish its dream-market
+      concept in four countries and that only a Russian economic publication accepted it.
+    say_ru: В интервью «АиФ-Самара» в июне 2024 года Денис Банченко сказал, что группа пыталась опубликовать свою концепцию
+      рынка сновидений в четырёх странах и что приняло её только российское экономическое издание.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2024-06-10-economy-of-dreams.four-countries@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-56fc54b264593f2c25e4a514b5496d929231258ae025514dc23c33ef58a0727a
+      source_id: s-52b6bd17eeaa0440e3bf935eab2443e8b4cda7d233fe396911ef6067c24ba852
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -122,7 +132,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:11-25 -> :15-29 (the journal and month are on line 29); say_* now
+      names the speaker, the concept and the outcome, because the short form did not say that only a Russian publication accepted
+      it.'
 - id: press-2024-06-10-economy-of-dreams.cocoa-shares-claim
   revision: 3e7cadc784e69b23b91a7fee844d0860c463903b5106e3552ea6131d0f9fcdc9
   order:
@@ -193,7 +206,7 @@ statements:
       4 narrowing): "says cocoa induces lucid dreams" narrowed to the interview''s "confirmation of our hypothesis about the
       influence of cacao on induction".'
 - id: press-2024-06-10-economy-of-dreams.tdi-advertising
-  revision: 676af14782bc6092228de58ee1ee1aacd664caf47450044b3971808ef50a9048
+  revision: 82a69ed3f7310b61e393cdddbb35a905781722cdcaa6465e58a95d9339c722ea
   order:
   - id
   - claim
@@ -209,30 +222,46 @@ statements:
   - supersedes
   - origin
   - note
+  - also
   assertion:
-    claim: The interview cites an essay by sleep scientists from MIT, Harvard and McGill on marketers trying to enter dreams,
-      and a company test of targeted dream incubation advertising in which "five of 18 test subjects dreamed of the advertised
-      product".
+    claim: The interview cites an essay by sleep scientists from MIT, Harvard and the University of Montreal on marketers
+      trying to enter dreams, and an American company's test of targeted dream incubation (TDI) advertising in which, as brand
+      representatives reported, "five of 18 test subjects dreamed of the advertised product".
     status: stated
     external: caveat
     say_en: The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking
-      for ways to invade dreams, and a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives
-      no source for the test.
+      for ways to invade dreams, and an American company's test in which, according to the brand's own representatives, 5
+      of 18 test subjects dreamed of the advertised product; the interview names neither the company nor a publication of
+      the test.
     say_ru: В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться
-      в сны, и тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
+      в сны, и тест американской компании, где, по словам представителей самого бренда, рекламируемый продукт приснился 5
+      из 18 испытуемых; ни компания, ни публикация о тесте в интервью не названы.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10
+    supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-66d4d90895a1c560dec42a93ec6a38fa69b7171bfeaf71366600595879beb19b
+      source_id: s-daf04c448f4a520044dfd6b62367f3182515b6b44d6714e658de7d01087e9e00
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-66d4d90895a1c560dec42a93ec6a38fa69b7171bfeaf71366600595879beb19b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0499e51a3d3b716dcbc8f701d0117307d5616647918ace5231be3073e5ab228b
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -243,10 +272,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:39 -> article.en.md:43 New version 2026-12-21 (round 4
       narrowing): "2021 open letter" removed (the interview says "essay" and gives no year); the brand test is the company''s
-      report.'
+      report. New version 2026-12-25: "McGill" -> "the University of Montreal" (McGill is an error of the English machine
+      translation; the Russian original says «Монреальского университета»); the 5-of-18 figure is now attributed to brand
+      representatives instead of "no source"; Russian original added. Also: Main reference article.en.md:43 -> article.ru.md:41
+      (the Russian original names the University of Montreal, the English translation says McGill); the English text stays
+      as a secondary reference; live page read 2026-12-26 agrees with the Russian text.'
 - id: press-2024-06-10-economy-of-dreams.seven-person-sync
   revision: 58832bdac2f44b446e2793826f57b2ce81e229eebe534b9288ae2ff0c55ab4e1
   order:
@@ -358,7 +391,7 @@ statements:
     note: 'New version 2026-12-24: pointer :111 -> :115; the interview calls the work with Blokhin joint, so he is not an
       outside researcher here.'
 - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks
-  revision: 703272ffb03a775d9a5234fd7b852b5ebaa8bf226b97b9c99da0b2ad3e669dc0
+  revision: ce8f816b6fd840408eb3f4a992afbaab9ee6dc9ac7d3fc47994b2fdeab32bde4
   order:
   - id
   - claim
@@ -377,22 +410,24 @@ statements:
   - note
   assertion:
     claim: Banchenko announces a study that "will overturn the understanding of the value of dreams" and says "an entire new
-      generation of dream books will appear with very high accuracy and value"; he also forecasts "new treatment methods ...
-      for diseases without medication through sleep correction".
+      generation of dream books will appear with very high accuracy and value"; asked for a forecast of the dreams market,
+      he also says that "new treatment methods are already appearing for diseases without medication through sleep correction".
     status: stated
     external: 'no'
-    say_en: Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
-    say_ru: Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
+    say_en: The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment
+      methods are already appearing are unproven; do not repeat.
+    say_ru: Прогноз из интервью 2024 года о сонниках «с очень высокой точностью» и утверждение, что методики лечения без лекарств
+      уже появляются, не доказаны; не повторять.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211
+      source_id: s-5c0e6e8fef0f1c585ba74719a00c91786a095dd93d66bc2e0aa3e29222c0b612
       relation: cited
       support: unknown
       availability: unknown
@@ -413,10 +448,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: pointer added for the dream-book quote.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The shortened treatment quote had left out "are already appearing"; the speaker states
+      this as a present fact, not a forecast (article.en.md:87), so the claim and both say lines were corrected. The source
+      range is narrowed from lines 83-87 to 85-87 (the question about the forecast and the answer); line 91 (the announced
+      study and the dream books) stays.'
 - id: press-2024-06-10-economy-of-dreams.padova-contact
-  revision: 3e95c5f358b89c4e426b60ec001a6c6f20135f5ac654a42ad581aad9eb71a19c
+  revision: 819f7b43f4f2b934a519359b457dbd3298527afff3a06fc5311e683ccbf4c8cc
   order:
   - id
   - claim
@@ -431,26 +469,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Banchenko says the group "recently had a large conference with our colleagues from University of Padova" led by
-      Patrizio Tressoldi and that both sides are "looking for ways to combine our research".
+    claim: 'Banchenko says: "Recently we had a large conference with our colleagues from University of Padova in Italy", a
+      team led by Patrizio Tressoldi, and that they "are now looking for ways to combine our research".'
     status: stated
     external: 'no'
     say_en: Contact with a University of Padova group is stated by one side only; not a partnership.
     say_ru: Контакт с группой Университета Падуи заявлен одной стороной; это не партнёрство.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2024-06-10-economy-of-dreams.padova-contact@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-1a1859107c0a8b1f6e53ecf53cb08517bd1ad680158970ee2203d0214ac66b5b
+      source_id: s-02ed72b264e5daa7b9bd210c982aec5dec7f03588a223bac79588d9c8612aaa7
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -461,7 +500,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer corrected: article.en.md:115 -> article.en.md:119; both quotations brought to the
+      literal words of the archived text.'
 - id: press-2024-06-10-economy-of-dreams.stress-collab
   revision: 3ca8c00797fdae0d3f9a193e57e3a61020037a787951f4926f9ff6575beb9c74
   order:
@@ -511,4 +552,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: pointer :43 -> :47.'
-checksum: 1418dfd5a35983c8f7097652c2a385496d26006b84cd9d19058e27083cb8e118
+checksum: c567cf971bb40b25f56fc3b4fc6659c4315665beb792767383240eb4bb48e770

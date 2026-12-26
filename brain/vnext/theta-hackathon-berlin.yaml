@@ -13,6 +13,8 @@ sources:
   s-017b8e86b1134062bf326ef70a70eda33eda224c706971eabd1c0a6ac43da67c: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:16
   s-0d6103ab6b5bbf84f301d352c661f4359b7f1ffcf7b62c122b69cc3fa634d8c2: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:14
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34: https://theta-euro.com/block-jam/
+  s-5c11bc9cf1a78c684fa085eceefce3edadbf6a2929c394228dca5733786d37e0: sources/press/press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/README.md:12
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
@@ -87,7 +89,7 @@ statements:
       publisher: linkedin.com
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: theta-hackathon-berlin.c12-win
-  revision: 28a34a06de2937b7a7e60b848ef79abfbd148f10b3baa9b33b0bab85f8dab5a8
+  revision: ddcd689187988022684f86f6d3289c1067764067caea725c510e2b1d584dff5d
   order:
   - id
   - claim
@@ -101,19 +103,23 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
     claim: 'Not confirmed. Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof).
       The Devpost page shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated
-      2025-10-19 (EuroCon was 7-11 September); the GFS study never claimed a win.'
+      2025-10-19 (the EuroCon hackathon was 7-11 September); the GFS study never claimed a win.'
     status: open
     external: 'no'
-    say_en: No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither
-      a win nor its absence.
-    say_ru: В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни
-      победу, ни её отсутствие.
+    say_en: 'It is not confirmed that the forecasting system GFS won the Theta EuroCon 2025 hackathon: the organiser''s page,
+      read on 25 December 2026, names seven placed projects (first to fourth place), and GFS is not among them. Do not state
+      a win.'
+    say_ru: 'Победа системы прогнозирования GFS на хакатоне Theta EuroCon 2025 не подтверждена: на странице организатора,
+      прочитанной 25 декабря 2026 года, названы семь проектов, занявших места с первого по четвёртое, и GFS среди них нет.
+      Не утверждать победу.'
   qualifiers:
     as_of: 2026-08-11
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: theta-hackathon-berlin.c12-win@2026-08-11
   measurement: {}
@@ -125,13 +131,30 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5c11bc9cf1a78c684fa085eceefce3edadbf6a2929c394228dca5733786d37e0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: C12
     note: 'Status changed from refuted to open 2026-12-24: a Devpost page without an award does not show that there was none.
-      The Devpost page refused automated access on 2026-12-24 and was not re-read; the details in the claim are from 2026-08-11.'
+      The Devpost page refused automated access on 2026-12-24 and was not re-read; the details in the claim are from 2026-08-11.
+      Changed 2026-12-25: "none lists the winners" was wrong, because the organiser''s page names seven placed projects, without
+      GFS; 7-11 September are the dates of the hackathon, not of the whole EuroCon. The press reference supports only these
+      dates.'
+    verified_by: agent:relready-2026-12-25
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   revision: f1c3f5d40445e269e56f2b68cdcd59311735afc905344ab8bb793611e7d1876a
   order:
@@ -188,4 +211,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: 8f129a87bd975ddb0b5d11377dcae9259ec3bcfffbcd426bc74dbc611d2224d4
+checksum: c6369da6e30b3af8cd5973e08c8d6385fc95f46e270e04dc8043f3816fce9713

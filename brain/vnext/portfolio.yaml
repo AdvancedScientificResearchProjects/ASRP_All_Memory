@@ -10,14 +10,24 @@ metadata:
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
+  s-e29e1a8375d07f856768cd87eeaff5a27f64d55ffa635b33334f4755a65fe69b: https://web.archive.org/web/20260807111243/https://asrp.tech/en/projects
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
+  s-d8a589af45fc075a35724ce2275c20c14340f666b88298a7b72a82f027cb441d: https://web.archive.org/web/20260712093747/https://asrp.tech/en/researches
+  s-39c2894023af6e86e2e5416c83ee5550f17f7997ceca8e973106e530e501c221: sources/legal/patents-hub/README.md:52
+  s-b403bccb749f5267d32f66d3f1b6bac587bc9e90728d0b8450bd607fe5e9135a: sources/legal/patents-hub/README.md:58
+  s-1c7c7ec0646b9a970e8f8dabe1810a36850da0f936843c9c82faeeac34b0517b: https://asrp.tech/en/projects/global_foresight_system
   s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59: sources/ecosystem-map/docs/ECOSYSTEM.md:115
   s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:108
   s-239f25fcb769f0c768a72e13fcd0622e29434a3b18ad99280d31a4b4f2f23d12: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:190
+  s-020becb166ca600e821181918c2e9251fdc0b93e200342b72f278ec0af4c1e7d: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:11
   s-3c8b723b521e17e6b2667b5c893c226abd566342ba6f3c1b783123d4ef87d58d: sources/ecosystem-map/docs/ECOSYSTEM.md:114
+  s-6ad7b831545368f8eccb7bce6871798c46388ecf9ef9312e9fd12c84eae7f5dd: sources/ecosystem-map/docs/ECOSYSTEM.md:101
+  s-bd488f12ae6e04e44255ec1875c2508da14ed4b25a78973def00edb22dee0d99: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:115
+  s-ddf36c912174fd0b8e57fd5ed619808157de8fcf889879fbd0c4c4bfe882ccbc: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:120
+  s-c1f0b30739ce3f5f5cbccab77abe4928fe2d792e3130672719bb277c07a39424: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:191
 statements:
 - id: portfolio.site-lists-18-projects
-  revision: 8cca69c5f4cd4cbffd57185668e5df9d42fb0af2b8313c9e010189b1d8ef3550
+  revision: 57ef9e9d01414ac91a2018488a7362f990c57852919347f6d71a2c1efc0552c7
   order:
   - id
   - claim
@@ -31,40 +41,53 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The asrp.tech /projects page lists 18 projects as one numbered list titled 'Projects List' (items 1-18).
+    claim: The asrp.tech /en/projects page showed 19 project cards under the heading "Our Projects" when read on 2026-12-25;
+      the Wayback Machine copy of 2026-08-07 shows the same 19 cards.
     status: proven
     external: ok
-    say_en: The asrp.tech projects page lists 18 projects.
-    say_ru: На странице проектов asrp.tech перечислено 18 проектов.
+    say_en: The asrp.tech projects page listed 19 projects on 25 December 2026.
+    say_ru: На 25 декабря 2026 года на странице проектов asrp.tech было перечислено 19 проектов.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.site-lists-18-projects@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e29e1a8375d07f856768cd87eeaff5a27f64d55ffa635b33334f4755a65fe69b
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 18 -> 19 (2026-12-25): the live page and the archived copy of 2026-08-07 both show 19 cards,
+      including the Fractal Biomedical Hyperbolic Field System, and no numbered list titled "Projects List"; closed references
+      replaced by the public page. The fact id still says 18.'
 - id: portfolio.site-order-products-then-studies
-  revision: d60112b7448fc02c570e5f6fd54a8fbad4bdf8840ff90e942afaf99c547b8dd7
+  revision: 85fe737368ca8171ea9b502a76712a92bbcf9c576dcb09156ba7ed441458deb4
   order:
   - id
   - claim
@@ -78,41 +101,57 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'The projects list has no group headings: items 1-13 are products, platforms and channels (GFS ... Inspira-X) and
-      items 14-18 are the five studies whose names end in ''Study''; the grouping is by order and name only.'
+    claim: 'The project cards on asrp.tech/en/projects have no group headings (19 cards, read 2026-12-25): cards 1-13 are
+      products, platforms and channels (GFS ... Inspira-X), cards 14-17 and 19 are the five studies whose names end in ''Study'',
+      and card 18 is the Fractal Biomedical Hyperbolic Field System; the grouping is by order and name only. The archived
+      copy of 2026-08-07 has the same order.'
     status: proven
     external: ok
-    say_en: The site lists 13 products or platforms first and then five research studies.
-    say_ru: Сайт сначала перечисляет 13 продуктов и платформ, затем пять исследований.
+    say_en: On 25 December 2026 the asrp.tech projects page listed 13 products or platforms first, then five research studies,
+      with the Fractal Biomedical Hyperbolic Field System between the fourth and the fifth.
+    say_ru: На 25 декабря 2026 года страница проектов asrp.tech сначала перечисляла 13 продуктов и платформ, затем пять исследований,
+      а между четвёртым и пятым из них — систему Fractal Biomedical Hyperbolic Field System.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.site-order-products-then-studies@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e29e1a8375d07f856768cd87eeaff5a27f64d55ffa635b33334f4755a65fe69b
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Items 14-18 as five studies -> cards 14-17 and 19, with the Fractal Biomedical Hyperbolic
+      Field System as card 18 (live 2026-12-25, same order in the archived copy of 2026-08-07); closed references replaced
+      by the public page.'
 - id: portfolio.site-status-labels-nine
-  revision: 6edff4b9b7d088cb5d6d72a1295d094f8b22f3d843920805f3390845568e7bd7
+  revision: 6751a9cf3032c7ded6f97fd5283e8846cbd9d3a736da5f08f9d8f850b754bf00
   order:
   - id
   - claim
@@ -126,42 +165,73 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'The asrp.tech research-portfolio page gives a status label to nine programmes only: Active for DAAT Crystal, Blood
+    claim: 'On 2026-12-25 the asrp.tech research page gave a status label to ten programmes: Active for DAAT Crystal, Blood
       Plasma, Saccharomyces, Agriculture, UAP, GFS and ASRP.art (seven); Development for ASRP.drift (PlayOne) and Global Mental
-      System (two).'
+      System (two); Patented for the Fractal Biomedical Hyperbolic Field System (one). ''Patented'' is the site''s own label:
+      the ASRP Patents Hub lists this system as application KZ 2025/1095.1, under substantive examination as of 2026-07-14,
+      and documents no decision to grant for any filing. The archived copy of 2026-07-12 shows only the first nine, with the
+      same labels.'
     status: proven
     external: caveat
-    say_en: The site marks seven programmes 'Active' and two 'Development'.
-    say_ru: Сайт помечает семь программ как Active и две как Development.
+    say_en: 'On 25 December 2026 the asrp.tech research page marked seven programmes ''Active'', two ''Development'' and one
+      ''Patented''. The last is the site''s own label: ASRP''s patents hub lists that system as an application (as of 14 July
+      2026), with no decision to grant documented.'
+    say_ru: 'На 25 декабря 2026 года страница исследований asrp.tech помечала семь программ как Active, две как Development
+      и одну как Patented. Последнее — ярлык самого сайта: в патентном хабе ASRP эта система значится заявкой (на 14 июля
+      2026 года), решение о выдаче патента не задокументировано.'
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.site-status-labels-nine@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d8a589af45fc075a35724ce2275c20c14340f666b88298a7b72a82f027cb441d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-39c2894023af6e86e2e5416c83ee5550f17f7997ceca8e973106e530e501c221
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b403bccb749f5267d32f66d3f1b6bac587bc9e90728d0b8450bd607fe5e9135a
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Nine labels -> ten (2026-12-25): a card for the Fractal Biomedical Hyperbolic Field System
+      with the site label "Patented" stands first; the archived copy of 2026-07-12 had nine; when the tenth appeared is not
+      known. The fact id still says nine.'
 - id: portfolio.site-no-label-nine
-  revision: 2043b84baee20a7aa539039f355339ee409b2242dcd9844d8d6e138b48452a9b
+  revision: 8b56bab82453d1669bb1279929d9cafd6ea5bfab562619d28a38daf0be862ebe
   order:
   - id
   - claim
@@ -176,43 +246,55 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: 'Nine of the 18 listed projects carry no status label on the research page: ASRP.media, ASRP.exchange, ASRP.fashion,
-      ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System and Inspira-X.'
+    claim: 'On 2026-12-25 the asrp.tech projects page listed 19 projects, and ten of them were on the research page, each
+      with a status label. The other nine were not on the research page and so had no label there: ASRP.media, ASRP.exchange,
+      ASRP.fashion, ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System and Inspira-X.'
     status: proven
     external: caveat
-    say_en: Nine of the 18 projects have no status label on the site.
-    say_ru: У девяти из 18 проектов на сайте нет ярлыка статуса.
+    say_en: On 25 December 2026, nine of the 19 projects listed on asrp.tech had no status label on its research page, because
+      that page did not include them.
+    say_ru: 'На 25 декабря 2026 года у девяти из 19 проектов, перечисленных на asrp.tech, не было ярлыка статуса на странице
+      исследований: на этой странице их нет.'
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.site-no-label-nine@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'derived: items of the projects list (lines 7-24) minus the nine entries of the research page (lines 7-15); GFS,
-      GMS, drift, ASRP.art and the five studies are labelled'
+    note: 'New version 2026-12-25: Derived 2026-12-25: the 19 cards of the projects page minus the ten entries of the research
+      page, each of which has a label (GFS, GMS, ASRP.drift, ASRP.art, the Fractal Biomedical Hyperbolic Field System and
+      the five studies). Individual project pages were not compared.'
+    verified_by: agent:relready-2026-12-25
 - id: portfolio.site-gfs-described-as-energy-flows
-  revision: 0ce122b74f38cf4538dac1171c106ca84d4934f8328d8b8449ec34f931c912a7
+  revision: d5d4490b9a95d55366d6f16c19127faec0402d42bf0c4b18e743b62118d1d40e
   order:
   - id
   - claim
@@ -226,47 +308,65 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The site describes the Global Foresight (Forecasting) System as 'monitoring and optimization of energy flows for
-      sustainable development', not as forecasting from dreams.
+    claim: The project list of the site describes the Global Foresight (Forecasting) System in one line as "Monitoring and
+      optimization of energy flows for sustainable development", without mentioning forecasting from dreams; the site's own
+      GFS page describes forecasting of social, geopolitical and economic events, including extraction of events from dream
+      narratives (pages read on 2026-12-25).
     status: proven
     external: caveat
-    say_en: The site's one-line description of GFS differs from what the repositories document.
-    say_ru: Описание GFS на сайте отличается от того, что документируют репозитории.
+    say_en: On 25 December 2026 the project list on asrp.tech described GFS in one line as monitoring and optimization of
+      energy flows, while the GFS page of the same site described event forecasting that includes extracting events from dream
+      narratives.
+    say_ru: На 25 декабря 2026 года в списке проектов на asrp.tech система GFS описана одной строкой как мониторинг и оптимизация
+      энергетических потоков, а страница GFS на том же сайте описывает прогнозирование событий, в том числе извлечение событий
+      из записей снов.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.site-gfs-described-as-energy-flows@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1c7c7ec0646b9a970e8f8dabe1810a36850da0f936843c9c82faeeac34b0517b
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Narrowed from "the site describes" to the one-line entry in the project list: the site''s
+      own GFS page (read 2026-12-25) describes event forecasting and extraction of events from dream narratives; the source
+      is now the public page instead of a closed one, and the comparison with the repositories was removed from the quotes.'
 - id: portfolio.daat-product-not-a-row
-  revision: 945918d6a51492aec88dafb128a4c8fe13cf14321617cdc2343e7d4b86aa6739
+  revision: f0c51be5a81c09e98f129ef23723cb00bc6fc149f790b68d2475e1ead5145c7f
   order:
   - id
   - claim
@@ -280,19 +380,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while
       the ecosystem map lists DAAT Crystal as its own product component.
     status: proven
     external: caveat
-    say_en: On the site DAAT Crystal appears only as a study.
-    say_ru: На сайте DAAT Crystal представлен только исследованием.
+    say_en: In the projects list on asrp.tech (as of 25 December 2026) DAAT Crystal appears only as a study, not as a separate
+      product.
+    say_ru: В списке проектов на asrp.tech (на 25 декабря 2026 года) DAAT Crystal представлен только исследованием, отдельной
+      строки для продукта нет.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-12-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.daat-product-not-a-row@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -312,9 +416,12 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* narrowed from the whole site to its projects list, with the date of the check; the
+      list was read again on 2026-12-25 and is unchanged (item 14 is the study), as_of 2026-11-20 -> 2026-12-25.'
 - id: portfolio.dance-no-study
-  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  revision: e1d82d4f36ce1c3ad9066c8fe78c90bc00d1b5994ea4d9b68f1a159d6e8c424d
   order:
   - id
   - claim
@@ -332,18 +439,21 @@ statements:
   - origin
   - note
   assertion:
-    claim: ASRP.dance is described by the ecosystem map as a research-project stage with no published study; its activation
-      target is a target, not a result; the map's own evidence table marks this as stated.
+    claim: ASRP.dance is described by the ecosystem map (statuses as of 2026-Q2) as being at the research-project stage with
+      no published study yet; its activation target is a target, not a result; the map's own evidence table marks this as
+      stated.
     status: stated
     external: caveat
-    say_en: ASRP.dance is a concept with no published study.
-    say_ru: ASRP.dance — концепция без опубликованного исследования.
+    say_en: The ASRP ecosystem map (statuses as of the second quarter of 2026) describes ASRP.dance as being at the research-project
+      stage, with no published study yet.
+    say_ru: В карте экосистемы ASRP (статусы на второй квартал 2026 года) сказано, что ASRP.dance находится на стадии научно-исследовательского
+      проекта и опубликованного исследования пока нет.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.dance-no-study@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -360,6 +470,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-020becb166ca600e821181918c2e9251fdc0b93e200342b72f278ec0af4c1e7d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -368,10 +484,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:memory-verify-2026-11-21
-    note: stated by the project (ecosystem map); no repository or data for dance found in the memory sources
+    verified_by: agent:relready-2026-12-25
+    note: 'stated by the project (ecosystem map); no repository or data for dance found in the memory sources New version
+      2026-12-25: Say_en and say_ru gave an undated negative without its speaker and said "concept"; they now name the ecosystem
+      map, its status date (2026-Q2) and its words "research-project stage"; the status date is added to the claim with a
+      reference to the page header (PATHS_TO_MONEY_PRODUCTS.md:11).'
 - id: portfolio.fashion-listing-only
-  revision: 44df3a053a110addb17f58531e7569d33c70512d0c8e9b54f2d55ad8b6949fb0
+  revision: 30d257c7c27b3679313486ce41ab66dc3bfffb92aed10f65e72f6b42ce1f16a6
   order:
   - id
   - claim
@@ -387,24 +506,54 @@ statements:
   - supersedes
   - origin
   - note
+  - also
   assertion:
     claim: ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grown ... under hyperbolic + quantum
-      field exposure' under Active Development; no experiment, prototype or product document for it is in the sources, and
-      its base is the hyperbolic platform family.
+      field exposure' under Active Development, and the map's product page says that it produces such textiles; no record
+      of an experiment or a prototype for it was found in the public ASRP repositories as of 2026-12-25, and the product page
+      names the Fractal Biomedical Hyperbolic Field System patent application (not granted) as its scientific base.
     status: stated
     external: caveat
-    say_en: ASRP.fashion is a product idea; no prototype is documented.
-    say_ru: ASRP.fashion — продуктовая идея; прототип не задокументирован.
+    say_en: ASRP lists ASRP.fashion under Active Development and describes it as living textiles grown under hyperbolic and
+      quantum fields. No record of an experiment or a prototype was found in the public ASRP repositories as of 25 December
+      2026.
+    say_ru: ASRP относит ASRP.fashion к активной разработке и описывает как живые ткани, выращенные под гиперболическими и
+      квантовыми полями. Записей об эксперименте или прототипе в открытых репозиториях ASRP на 25 декабря 2026 года не найдено.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: portfolio.fashion-listing-only@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-3c8b723b521e17e6b2667b5c893c226abd566342ba6f3c1b783123d4ef87d58d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-6ad7b831545368f8eccb7bce6871798c46388ecf9ef9312e9fd12c84eae7f5dd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bd488f12ae6e04e44255ec1875c2508da14ed4b25a78973def00edb22dee0d99
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ddf36c912174fd0b8e57fd5ed619808157de8fcf889879fbd0c4c4bfe882ccbc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c1f0b30739ce3f5f5cbccab77abe4928fe2d792e3130672719bb277c07a39424
       relation: cited
       support: unknown
       availability: unknown
@@ -418,11 +567,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:memory-verify-2026-11-21
-    note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
-      for asrp.fashion (platform family docs and the map only)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Stated by the project on its ecosystem map; the map itself says that the existence of the
+      textiles was not re-checked. The absence of a record of an experiment or a prototype comes from a text search of the
+      public ASRP repositories on 2026-12-25. Changed on 2026-12-25: "is a product idea" and "no product document" were removed,
+      because the map lists ASRP.fashion under Active Development and has a product section for it; the scientific base is
+      now worded as in that section.'
 - id: portfolio.current-status
-  revision: c036559d99b093613ca019fe44eca71952db202a5e3c96bc135a21e1a49d967c
+  revision: e0126cb180dccdc3d5e1632ca4a2fbbe689bd0ace078b91e34f007f194151643
   order:
   - id
   - claim
@@ -436,22 +588,37 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The project page of the site is online and opened at the check; each project in the list has its own state.
+    claim: The project page of the site is online and opened at the check on 2026-12-25; it lists the projects with a one-line
+      description each and has no separate state label for them (one description, of the Fractal Biomedical Hyperbolic Field
+      System, begins with the word "Patented"); state labels (Patented, Active, Development) are on the site's research page,
+      for the programmes listed there.
     status: stated
     external: caveat
-    say_en: The project page of the site is online and opened at the check; each project in the list has its own state.
-    say_ru: Страница проектов на сайте работает и при проверке открылась; у каждого проекта в списке своё состояние.
+    say_en: The project page of asrp.tech opened at the check on 25 December 2026; it lists the projects with short descriptions
+      and does not show the state of each one.
+    say_ru: Страница проектов asrp.tech открылась при проверке 25 декабря 2026 года; на ней перечислены проекты с краткими
+      описаниями, состояние каждого не указано.
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: portfolio.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
       support: unknown
       availability: unknown
@@ -465,4 +632,9 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-checksum: b056b840d766cc951ebacc50d26a5858832e654a6d02fd7f48b65cfac1481616
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Each project in the list has its own state" removed: the page shows a name, one line and
+      a link for each project and no state; state labels are on the research page (reference added); both pages re-read 2026-12-25.
+      Also: "Shows no state for them" → "has no separate state label for them", with the one description that begins with
+      "Patented" named; say lines unchanged.'
+checksum: c605318bfb8b073e391c2104f0d18fcf68154a38898142202e5c9547702b2eff

@@ -16,7 +16,7 @@ Not for outside use (status: documented): The 2025 crystals article exists only 
 - **Say (EN):** Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version would have to be translated.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
 - **Replaces:** `crystals-chakras-article-2025.en-file-is-russian@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.four-testable-pathways"></a>
 <a id="crystals-chakras-article-2025.four-testable-pathways"></a>
@@ -25,14 +25,15 @@ Not for outside use (status: documented): The 2025 crystals article exists only 
 
 The article lists four interaction pathways it calls experimentally testable: piezoelectric conversion of mechanical disturbance into local potentials; resonant energy transfer when frequency components coincide; modification of ultra-weak photon emission; secondary effects through afferent activation of the autonomic network and a neuro-endocrine response.
 
-- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L95
-- **Say (EN):** The article proposes four mechanisms and presents them as things to test, not as findings.
-- **Говорить (RU):** Статья предлагает четыре механизма и подаёт их как предмет проверки, а не как выводы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The Arcanum12th school’s 2025 article on crystals and chakras lists four possible mechanisms of interaction between crystals and the body and says they can be tested experimentally.
+- **Говорить (RU):** Статья школы Arcanum12th 2025 года о кристаллах и чакрах перечисляет четыре возможных механизма взаимодействия кристаллов с организмом и говорит, что они поддаются экспериментальной проверке.
+- **Replaces:** `crystals-chakras-article-2025.four-testable-pathways@2025-09-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.hammerschlag-2015-verified"></a>
 <a id="crystals-chakras-article-2025.hammerschlag-2015-verified"></a>
@@ -45,7 +46,7 @@ The article's main framework reference is correctly cited: Hammerschlag, Levin, 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L11
 - **Say (EN):** The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework.
 - **Говорить (RU):** Работа по физиологии биополей, на которую опирается статья, - реальный обзор 2015 года, предлагающий исследовательскую рамку.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical"></a>
 <a id="crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical"></a>
@@ -58,7 +59,7 @@ The article says claims about "gravitational" interactions or "hyperbolic fields
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L105
 - **Say (EN):** ASRP's own 2025 article says hyperbolic fields have no stable experimental support yet and must be called hypothetical.
 - **Говорить (RU):** Собственная статья ASRP 2025 года говорит, что у гиперболических полей пока нет устойчивой экспериментальной поддержки и их следует называть гипотетическими.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.lai-2012-checked-against-primary"></a>
 <a id="crystals-chakras-article-2025.lai-2012-checked-against-primary"></a>
@@ -72,50 +73,52 @@ Original claim refuted. Correction — The article turns 18 of 20 people affecte
 - **Say (EN):** Original claim refuted. Correction — The article turns 18 of 20 people affected into 18 of 20 with an increase. The paper (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording without touch and describes no control object, sham, blinding or statistical test. Its authors conclude that the crystal is effective; a study of this design does not show that.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом. В самой работе (Lai и др., 2012, с. 143-144) после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и статистический тест не описаны. Её авторы делают вывод, что кристалл действует; такая постановка опыта этого не показывает.
 - **Replaces:** `crystals-chakras-article-2025.lai-2012-checked-against-primary@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.lai-2012-eeg-as-reported"></a>
 <a id="crystals-chakras-article-2025.lai-2012-eeg-as-reported"></a>
 
 ### `crystals-chakras-article-2025.lai-2012-eeg-as-reported`
 
-The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 touched an "energy crystal" for 60 s with eyes closed while counting; in 18 of 20 (90%) delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels. This is the article's account of an outside study; the article does not mention a control object or blinding.
+The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 touched an "energy crystal" for 60 s with eyes closed while counting; in 18 of 20 (90%) delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels. This is the article's account of an outside study; its description of the study mentions no control object or blinding, and a comment left in the link markup of the Russian text says that critics note the small sample and the absence of a placebo control. The paper itself gives energy larger in 11 of 20, smaller in 7 and unchanged in 2.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L121
-- **Say (EN):** The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, against a recording without touch and with no control object, sham or blinding.
-- **Говорить (RU):** По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось ростом медленных и альфа-волн у 18 из 20; в самой работе энергия больше у 11, меньше у 7, без изменений у 2; сравнивали с записью без касания, без контрольного предмета, имитации и ослепления.
+- **Say (EN):** The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, compares with a recording without touch and describes no control object, sham or blinding.
+- **Говорить (RU):** По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось ростом медленных и альфа-волн у 18 из 20; в самой работе энергия больше у 11, меньше у 7, без изменений у 2; там сравнивают с записью без касания, а контрольный предмет, имитация и ослепление не описаны.
 - **Replaces:** `crystals-chakras-article-2025.lai-2012-eeg-as-reported@2025-09-29`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.no-conclusion-no-product"></a>
 <a id="crystals-chakras-article-2025.no-conclusion-no-product"></a>
 
 ### `crystals-chakras-article-2025.no-conclusion-no-product`
 
-The article ends with the comparison of the two cited studies and has no conclusions section; it never names DAAT, a product, a growth method or any ASRP experiment of its own.
+The article ends with the comparison of the two cited studies and has no conclusions section; it never names DAAT, an ASRP product, a growth method or any ASRP experiment of its own.
 
-- **Status:** documented · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139
-- **Say (EN):** The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product.
-- **Говорить (RU):** Статья 2025 года - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт не назван.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The 2025 article on crystals and chakras is a literature-based argument; it reports no ASRP experiment and names no ASRP product.
+- **Говорить (RU):** Статья 2025 года о кристаллах и чакрах - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт ASRP не назван.
+- **Replaces:** `crystals-chakras-article-2025.no-conclusion-no-product@2025-09-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.outside-sources"></a>
 <a id="crystals-chakras-article-2025.outside-sources"></a>
 
 ### `crystals-chakras-article-2025.outside-sources`
 
-The article leans on: Miraglia (ResearchGate, "Biofield and Electric Body"); Hammerschlag, Levin, McCraty et al., "Biofield Physiology: A Framework for an Emerging Discipline", Global Advances in Health and Medicine 2015; Popp (biophotons); Ahn et al. 2008 (skin conductance at acupuncture points); McEwen 2007; Fukada and Yasuda 1957 (bone piezoelectricity); Frohlich 1968/1988; Lai et al. 2012; Vukovic 2023; an indological reference chain (Monier-Williams 1899, Olivelle 1998, Samuel 2008, Avalon 1919, White 1996).
+The article cites, among other works: Miraglia (ResearchGate, "Biofield and Electric Body"); Hammerschlag, Levin, McCraty et al., "Biofield Physiology: A Framework for an Emerging Discipline", Global Advances in Health and Medicine 2015; Popp (biophotons); Ahn et al. 2008 (skin conductance at acupuncture points); McEwen 2007; Fukada and Yasuda 1957 (bone piezoelectricity); Frohlich 1968/1988; Lai et al. 2012; Vukovic 2023; an indological reference chain (Monier-Williams 1899, Olivelle 1998, Samuel 2008, Avalon 1919, White 1996).
 
-- **Status:** documented · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L11
-- **Say (EN):** The article cites Hammerschlag and colleagues’ paper “Biofield Physiology: A Framework for an Emerging Discipline”.
-- **Говорить (RU):** В статье приведена ссылка на работу Хаммершлага и соавторов «Biofield Physiology: A Framework for an Emerging Discipline».
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The Arcanum12th school’s 2025 article on crystals and chakras cites Hammerschlag and colleagues’ paper “Biofield Physiology: A Framework for an Emerging Discipline”.
+- **Говорить (RU):** В статье школы Arcanum12th 2025 года о кристаллах и чакрах приведена ссылка на работу Хаммершлага и соавторов «Biofield Physiology: A Framework for an Emerging Discipline».
+- **Replaces:** `crystals-chakras-article-2025.outside-sources@2025-09-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.own-limits-statement"></a>
 <a id="crystals-chakras-article-2025.own-limits-statement"></a>
@@ -124,27 +127,30 @@ The article leans on: Miraglia (ResearchGate, "Biofield and Electric Body"); Ham
 
 The article itself states limits: measurements at chakra sites suffer from differing methods, small samples and calibration questions that "prevent unambiguous conclusions"; claims of complex information fields with quantum coherence "remain disputed".
 
-- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L103
-- **Say (EN):** The article says in its own words that the evidence is small-sample and does not allow firm conclusions.
-- **Говорить (RU):** Статья сама говорит, что данные получены на малых выборках и не позволяют делать однозначные выводы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The Arcanum12th school’s 2025 article on crystals and chakras says of electrical and radio-frequency measurements at the chakra sites that differing methods, small samples and calibration questions so far prevent unambiguous conclusions, and that claims of complex information fields with quantum coherence remain disputed.
+- **Говорить (RU):** В статье школы Arcanum12th 2025 года о кристаллах и чакрах об электрических и радиочастотных измерениях в областях чакр сказано, что методологические различия, малая выборка и вопросы калибровки приборов пока мешают однозначным выводам, а утверждения о сложных информационных полях с квантовой когерентностью остаются спорными.
+- **Replaces:** `crystals-chakras-article-2025.own-limits-statement@2025-09-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.pmc8981232-identified"></a>
 <a id="crystals-chakras-article-2025.pmc8981232-identified"></a>
 
 ### `crystals-chakras-article-2025.pmc8981232-identified`
 
-The damaged line 105 embeds the abstract of Rowold and Hewson, "Biofield frequency bands: definitions and group differences", Global Advances in Health and Medicine, 2020 (PMC8981232, opened 2026-11-20): surface EMG above 200 Hz at seven body sites, 20 biofield practitioners and 24 students, 342 data sets, 10 frequency bands, higher spectral power in practitioners; the authors state the samples are not representative and the link to health is unknown.
+The damaged line 105 of the Russian text (content.ru.md) keeps a cut-off fragment of the abstract of Rowold and Hewson, "Biofield Frequency Bands—Definitions and Group Differences", Global Advances in Health and Medicine, 2020 (PMC8981232, full text read 2026-12-25); line 107 of content.en.md embeds a fuller Russian version of that abstract. The paper: surface EMG above 200 Hz at seven body sites, 20 biofield practitioners and a group of students whose number differs inside the paper (24 in the abstract, 45 volunteers in the Methods, 44 in the Discussion), 342 data sets, 10 frequency bands, higher spectral power in practitioners; the authors state that neither sample was representative of the general population and leave the relation of the bands to health as a question for future research.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L105
-- **Say (EN):** An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown.
-- **Говорить (RU):** Стороннее исследование 2020 года измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 44 человек; авторы пишут, что значение для здоровья неизвестно.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **State of the source** https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML: not yet checked
+- **Say (EN):** An outside 2020 study (Rowold and Hewson) measured high-frequency skin-surface signals at seven body sites in 20 biofield practitioners and a group of students; its authors say neither sample was representative of the general population and leave the relation to health as a question for future research.
+- **Говорить (RU):** Стороннее исследование 2020 года (Роволд и Хьюсон) измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 20 практиков биополя и группы студентов; авторы пишут, что ни одна из выборок не представляла население в целом, а связь со здоровьем оставляют вопросом для будущих исследований.
+- **Replaces:** `crystals-chakras-article-2025.pmc8981232-identified@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.seven-centres-table"></a>
 <a id="crystals-chakras-article-2025.seven-centres-table"></a>
@@ -153,14 +159,15 @@ The damaged line 105 embeds the abstract of Rowold and Hewson, "Biofield frequen
 
 The article lists seven centres with anatomical correlates: root - sacral plexus and adrenals; sacral - hypogastric plexus and gonads; solar plexus - coeliac plexus and pancreas; heart - cardiac plexus and thymus; throat - pharyngeal plexus and thyroid; third eye - cavernous plexus and pituitary; crown - pineal gland and cerebral cortex. It calls this mapping a hypothesis based on co-location that "must be treated carefully".
 
-- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L55
-- **Say (EN):** The article maps the seven traditional centres onto nerve plexuses and glands and calls that mapping a hypothesis.
-- **Говорить (RU):** Статья сопоставляет семь традиционных центров с нервными сплетениями и железами и называет это сопоставление гипотезой.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L55-L67
+- **Say (EN):** The 2025 article "Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras)" maps the seven traditional centres onto nerve plexuses and glands and calls that mapping a hypothesis.
+- **Говорить (RU):** Статья 2025 года «Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека» сопоставляет семь традиционных центров с нервными сплетениями и железами и называет это сопоставление гипотезой.
+- **Replaces:** `crystals-chakras-article-2025.seven-centres-table@2025-09-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.strong-wording-fluids"></a>
 <a id="crystals-chakras-article-2025.strong-wording-fluids"></a>
@@ -169,11 +176,12 @@ The article lists seven centres with anatomical correlates: root - sacral plexus
 
 Not for outside use (status: documented): Some sentences of the article are stronger than its evidence and should not be quoted on a campaign page.
 
-- **Status:** documented · **source support:** supports · **as of** 2025-09-29 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2025-09-29 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L73
 - **Say (EN):** Not for outside use (status: documented): Some sentences of the article are stronger than its evidence and should not be quoted on a campaign page.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Некоторые фразы статьи сильнее её доказательств, и цитировать их на странице кампании не следует.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `crystals-chakras-article-2025.strong-wording-fluids@2025-09-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.thesis"></a>
 <a id="crystals-chakras-article-2025.thesis"></a>
@@ -189,7 +197,7 @@ The article says chakras should be read not as mystical vortices but as neuro-en
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L83
 - **Say (EN):** The article proposes reading "energy centres" as nerve-and-gland nodes and asks whether a crystal's ordered lattice could couple to them through known physics; it is a hypothesis, not a result.
 - **Говорить (RU):** Статья предлагает понимать «энергетические центры» как нервно-эндокринные узлы и спрашивает, может ли упорядоченная решётка кристалла взаимодействовать с ними через известную физику; это гипотеза, не результат.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.tourmaline-claims"></a>
 <a id="crystals-chakras-article-2025.tourmaline-claims"></a>
@@ -205,7 +213,7 @@ Not for outside use (status: stated): Tourmaline claims in the article come from
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L111
 - **Say (EN):** Not for outside use (status: stated): Tourmaline claims in the article come from outside papers and are not ASRP results.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения о турмалине взяты из сторонних работ и не являются результатами ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.two-verifiable-crystal-properties"></a>
 <a id="crystals-chakras-article-2025.two-verifiable-crystal-properties"></a>
@@ -221,7 +229,7 @@ The article names two physically verifiable crystal properties it considers rele
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L87
 - **Say (EN):** Two crystal properties in the article are textbook physics: piezoelectricity in quartz and tourmaline, and the sharp resonance used in quartz microbalance sensors.
 - **Говорить (RU):** Два свойства кристаллов из статьи - учебная физика: пьезоэлектричество кварца и турмалина и острый резонанс, на котором работают кварцевые микровесы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.vukovic-2023-as-reported"></a>
 <a id="crystals-chakras-article-2025.vukovic-2023-as-reported"></a>
@@ -237,7 +245,7 @@ Not for outside use (status: stated): Do not use the Vukovic preprint as evidenc
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L135
 - **Say (EN):** Not for outside use (status: stated): Do not use the Vukovic preprint as evidence; the article itself calls it speculative.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Препринт Вуковича нельзя приводить как доказательство; сама статья называет его спекулятивным.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.what-it-is"></a>
 <a id="crystals-chakras-article-2025.what-it-is"></a>
@@ -246,8 +254,8 @@ Not for outside use (status: stated): Do not use the Vukovic preprint as evidenc
 
 A Russian-language lesson of the Artifacts course on the school hub, published 2025-09-29 (metadata), 139 lines, titled "Crystals and their possible interaction with the so-called human energy centers (chakras): an attempt at scientific justification and perspectives"; the metadata has no author (author_id null) and the text carries no byline.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L8
 - **Say (EN):** ASRP's school published an article on crystals and the body's "energy centres" in September 2025.
 - **Говорить (RU):** Школа ASRP опубликовала статью о кристаллах и «энергетических центрах» тела в сентябре 2025 года.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

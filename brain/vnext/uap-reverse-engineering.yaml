@@ -9,25 +9,67 @@ metadata:
   visibility: public
 sources:
   s-8b33644b681d6d9357145dbcd6a0390b161468e52e7755e4154ddc344d8b9391: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
+  s-558846b1caadcdb67bdbc8ffd55984f38700bc9cabff6a9a18b1fa603625f426: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:76
+  s-13b290f51ecc8058ba2b6e3758f4f8228ea5b26b682ef9fb1b84a38a7735047c: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:36
   s-1bc8c5fa65759bc993cc38a2cc58d9bbad4a3b95c5a9a0a33f152583f57ed959: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:43
   s-47aaf3a35cd3e910692ab275f9e217fcbf34e765dafe0121298668de25e7557e: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:93
+  s-fe95511c342e95c035411a0414b036eff6e60929f2b40b279492b058efd66e35: sources/research-hub/studies/uap-reverse-engineering/README.md:157
   s-3b2eababbbc29308e5f7617175c86d04b83f93d48204cbd5f7b5915009974eac: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234-241
   s-7f8c43d8ed25bdc8c7bd2b294b1b4e6ebad493327e63cd453a73926dc8255ae3: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:94-96
   s-b724cfae0351d0f6344072bf6cace4fb5b07c9546452986f2ca842f49c7d4790: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:141-157
   s-5e55459b39b875ee69e871942d4440ea7bc66380baaad0eb7fa3ab9374ae8317: sources/research-hub/studies/uap-reverse-engineering/README.md:168
-  s-2cae9bbb76130eb4699230a3089ba1e029b2596724c1480fdfeb39edfb5285d7: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:124
+  s-32837945f5b8cb927065e1e68ff7ba4bc42541aa5ee43c406c5da3ee447c09f0: sources/research-hub/studies/uap-reverse-engineering/osint-intelligence-analysis/analysis/uap-application.md:21
+  s-b2526bdc65d4ced62fdf5f5371eafe157408cb005e3f68ee61890c7220e96501: sources/research-hub/studies/uap-reverse-engineering/pipeline/README.md:32
+  s-e5b1d8f455362bf7081d630e6b17723d08f44748707045e8b49c91d86428e2d0: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:49-59
+  s-d4fe36d036063509481714c9458e69080e2769ec485cfb0d8a891f15d3ef7ed2: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:41-42
   s-817e72b9a3f90608ffd752f2cc584120c71506c682e30759d631280793dcce25: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
+  s-db04565ad942c1719cd29ddab748d32b758f71d13148cfa4f10d7ac9a49bb2ed: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71
+  s-a8ca5bf79ecb6eb80ef604f83705fd3376ada52351fb768d0381b25449b985e4: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:96
+  s-58402bc2a62af1b1e559c44964d75b94dfaff90343b1cc5397dd519f61c0d487: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:157
+  s-621022e36a1371ab158395d8ab30fac0ca615fab0a377ffcccf65c4cbd53bd4b: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:241
+  s-3cde33238338e033f2528d709dfe24be3c15edaa16b13b4c8b8f5a7ecfaac4ac: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:181
+  s-44f817e1000e80ca388d6c0f5217b40d2737ed3df34e78612db248b1a01c3f6f: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:221
+  s-4f051a51ed6fac10f318358f3923de0c15ff1d1dc1e93b88d730dd0ef4b3a5fa: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:45
   s-1f53bee2e6d19d55a6b085bb2c1bd5bc11584faf58f4141427cb8f08502469a5: sources/research-hub/studies/uap-reverse-engineering/README.md:48
   s-26eef29c66304417135f1e2be5546c0344ade4b8c9767860405200808dfb28d8: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109
   s-10ea94290004898a9ef6b1b6b105909b77b1a9f071e5aafb1bad957fdb38a430: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:373
   s-6d33763c2f58cfd866be38c508b493e900b52079f994c7c6fd8a4e2929e5e160: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:385
   s-554c5f053b0c5fa5463604696b515b828b8b19d5298459d5e8471617caabb7bd: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:397
+  s-55ed33f97eaa2e4b3a5fe3dd84b119b1ab4b4a1b81ef3c6a2e857933ff6290e8: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:72
+  s-45a6fc978110a87f1bd6d2a18f2f20fce59e99eb4792d1a8655bd5b98454c0ea: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:202
+  s-1692152e57527feb7cd6e5ac1228c98aa12b72bf39811e386a7c750c1581cd0c: sources/research-hub/studies/uap-reverse-engineering/README.md:218
+  s-2cddf3483b413879a98f8effd6c4b331b1e7c06c1e09b85df8e04ebcb9102d6a: sources/research-hub/studies/uap-reverse-engineering/README.md:39
   s-7416daf99c6b6166e0940bec859f4ea32e2f3ead631a02a024b7ef6e24bff9d4: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
+  s-c4942189a227a3edf146c5d777d81e0a1cf8505755b9bcdda6eb8afb8442cd95: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:61
+  s-629faff4e0b015096266b5d9b642fb129fc1450af952b174021fb2cdfcfd179c: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:62
+  s-a5a1d74c0a47456768a7be5a35af5029785a4e2c9c70b994fed4de579847755c: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:63
+  s-fbf9d3211c4f47c92ac0e8789aed977af89f8e7576dc71b07d5a922c68774f78: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:64
+  s-457a263b1c1c298e173cc9e2c042bd6ffbf9d308b80c9e296136276a22d660b0: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:65
+  s-cdada7c849244f487ff585b89761aed17b957534ad1fb9ab3b18163a51efd98c: sources/research-hub/studies/uap-reverse-engineering/README.md:44
+  s-6f08e499ecdd9f1a6e6f98fb476611b3f857f396a33b2307c553bde799727ea3: sources/research-hub/studies/uap-reverse-engineering/README.md:45
   s-572891fe8797873f514a2edb4059ad226e4d724dc199c0f6de7bd77a6d67d0c6: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:57
+  s-e0957f52e23160feab46a07ed0cbff5d0b2bee171d875615c80767653caf8382: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:17
+  s-0ca618889b747ca3acde8d6a2195c86b2e21c7e4ba569ef9de30a20e6a60b373: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:18
+  s-9e0db9beec14ef7ccf040a411769d516cdb0be343155396ad7e0531e96827507: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:19
+  s-f6d0798ab22e0de4b7a32dac7c207681445f58dd0e6524b9b001904ab432c6a3: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:25
+  s-b60b730a595d03ac13b59c17f50d3ee7adfc91e64000a70ccd989f76dc196ae8: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:36-43
+  s-5f14c119fb59491a2ef96db6abb74cf4942214e357e3b7b527e3733a9560bfa2: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:21-24
+  s-c78cd917227ec581bad5ff2107883325a407a4c8068bd359db21a544234c7ebe: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:58
+  s-7c970b2be4441f55320761ec632bb1fc14c0de507550ca1d6838180fe35cdafb: sources/research-hub/studies/uap-reverse-engineering/analysis/cross_comparison.md:21-36
+  s-99f6f85403aa3d119944db9779595f546b4f9b14ca5af5ca6eeaf278c7e05aa7: sources/research-hub/studies/uap-reverse-engineering/experiments/protocol_ecp.md:145-158
   s-d07f1fe21ca42e26d8863731ab6cdbbd35257181870520149ad3d2132c284249: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71-72
-  s-85b8e86afa0992e81e298154bd7d4bdd776c5f8163f88d521a94d29415c4c78d: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:56
-  s-ae1b1ddb781662797ce2e899b0c8ed819fd561b57a3583d85d95e3a3c8e31f26: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md
+  s-21613851e9a7f234ca97acc0ad61bdbf44a517b33690288b42307d66b6650b0f: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:108
+  s-b2c56b04148330d9ae25f9207c212b744b9d03db36d36d295180e5a5ff1840c0: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:13
+  s-b07feb8a09bf9de160c40bc60b5386cd35cadd057ad636e090b930f3892070f0: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:130
+  s-846c055dc2e821c3b94dda38f82f4214b9194669569ff3b4b43b4062edf45ff8: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:20
+  s-6765501959c54533965d4cdc7f35e61faee48eb64ac692ac64b4726a6b739f62: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:33
+  s-74739e1b600c5690d1c1d82c61b9fbb953f48e47d63067756b00683d016bacce: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:35
+  s-d660688b4add5c35dc5327fd84fcc84068343268eee597c74019e2d16b2dd361: sources/research-hub/studies/uap-reverse-engineering/dubna-element-115-analysis/README.md:242
+  s-7f48954266aa42c989a32769cb2067ea43234f902e1c9262ae99475005667edd: sources/research-hub/studies/uap-reverse-engineering/bob-lazar-archive/catalog/asrp_media_115_interview.md:30
+  s-7164b4c46600eedbcef3808b80ba8f0f5b5decc8b64191c47169cbd60ca8fd76: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234
+  s-c689fcba719e8187a47bf0f2d5b37e17c0f0ebaa70af58bc75bdb5945563c768: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:60-61
   s-174cce3c9711c5a6ed13333d6bddee88f947e189d5ba73f3793a6c3ba3f956eb: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
+  s-62a9290635025f0d689079cb1487d861e52c7ff44ce040ce80127cd0628ef91d: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/activity?per_page=100
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-eb4e3db776b4cc828f63123fa6cd7676929cf57fd827c52dcf6dd8e92c826e70: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:148
   s-65fcd94c6157a005be8ff114ce98409286e1e87254b5e0549fef8005646286c7: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:156
@@ -37,23 +79,57 @@ sources:
   s-d929d4e594f695e055fa5a0cc849b83503ccba000a1beba8ddf6731adf2efcd4: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:298
   s-c22ea76db0b54ccb943bbcba02f26b2663d1c6996758a3ec1333ad0db608b66e: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:104
   s-10d3e15baa11a07533c97fddc0f82941a6e18032cca73ad62801be8a67cba0a2: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:265
+  s-69087dd35140d33a3b0eddf1a877cda9fe6aa05a42190292aa5dd8f95955a50f: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:30
+  s-e52fe4c8d37837200e114749793a9a44f5ad07584307c8205a7f20b71b9af83d: sources/research-hub/studies/uap-reverse-engineering/corporate-economic-analysis/README.md:25
+  s-d1bfe956e3a3ae1e733610edd4382f4c8b0bb7f9b05d2b678ff8b885ae4a27a9: sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/raw/cardillo-2026-langley-investigation-linkedin-fetched.md:7
+  s-8649db0c888d0a928f61d985fcd0300cc9f47e0ac3b860307f529a146540e1ff: sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/raw/cardillo-2026-langley-investigation-linkedin-fetched.md:8
+  s-35156c75c12cce33d1fa88598deb34d694b1ee959985100f3acf50aeda3330d2: sources/research-hub/studies/uap-reverse-engineering/uap-scientific-publications/sources/cardillo-2026-langley-investigation.md:17
   s-c2b6b23ac67d580200c24b657d1a514b17dcc40af57e2a15f755faf5162768e3: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:17
   s-78318c122f4752d9b0afa7220586fbf3d24b88346d9f6546c7749ab8689e9fc0: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:40
   s-3f7acbb64e1e1d6be42232a1bee30068cd490357c58cb09a27e04d717d0a7152: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:19
+  s-4928ffb44a3eb7fe8ff88e2e457dcf85481465bf30580d20ef9ae4ab9678c237: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:42
   s-06314852cd99d1955dd278fec76b878157fa2d2bec2c951bcc640efc9e55d033: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:26
-  s-9fa419fc4f889e620b10d221880aeeec6da2e5ef8be94f1f3acef7010fc984df: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:71
+  s-91396a9df266c05fa2ebb5cb9e6725b4c376837c62395c1b7373505a07ef59e8: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:4-7
+  s-e4c76d1275a0d8973852740c371e1abbc6360919c1c3847b3619ee5f156d8434: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:24
+  s-31fa66feb2db28e860e8e91565099dac84b26d2d996942361d874b6c4fa4ec3a: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:36-47
+  s-5eb386362814496c608967195a479833b8ed1688e09f0402b14e3298c3d2802f: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:51-65
+  s-4d8b866381fbf3a114ba47d38c880f67f120e461a661152486cb34ab154deeb2: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:66-96
+  s-177b1522f0ad046bfeefe133ece78903e2a0026b5b15a50b68cd78cc54df58f8: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:71-76
+  s-3184bbf7b68111f0ed78738e50d20d91aaef2f95849ff578b4696088b7db55b0: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/catalog/irrelevant_sources.md:73
   s-3ad37c847c4407747389d8fc6f1535c651ca2dd2e4f43fa28cea3476bb46e1c0: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest_r02.json:19
   s-bf99c0cc2756ffec018767a8af1a734598901c8adcd6b3f0749bf126166bbb6e: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:6
   s-7566d82f60f8cae8d1ee2ccd4eb2af7be7c20b1bb1c4138c3b0260f5ca769f0d: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/CHANGELOG.md:27
   s-5c19d52f9ddb927f55cf921d800242fd8038d85d7d3f68107fe98ee8c7280894: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest_r02.json:25
-  s-b2526bdc65d4ced62fdf5f5371eafe157408cb005e3f68ee61890c7220e96501: sources/research-hub/studies/uap-reverse-engineering/pipeline/README.md:32
-  s-0b2102ddb802c53033908069d5465b7ad922f08e6a123f6cfe34a407e3ec926f: sources/research-hub/studies/uap-reverse-engineering/data/processed/preprocess_meta.json:10
+  s-1d51e6ea2f37c057b9d09ba9a5ab91f32689ac31cba3baf68dee06c7992c540e: sources/research-hub/studies/uap-reverse-engineering/data/processed/preprocess_meta.json:2-10
+  s-be5ee486b69002e0ad2cde0213cdcae01f6a8c1fd56c53fc29cfb17b0713290a: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:26
+  s-a01334eadce2672702d5b973cc55dde3c2b0fa3abbd9719ec2d23d94026f551b: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:265
+  s-6dedac9f9c67f5ed12504daff4332e254922bfe5115542469aa52d62cd9af2ad: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-07-001-llm-visual.md:216
+  s-89f94b2d9935323b5924676a6aba626279f5ced234d68d2d5574b56ef17e0a89: sources/research-hub/studies/uap-reverse-engineering/data/raw/control-images/artifact-uap-frag-001.jpg
   s-21174958fee7808e34d705a42ceff4b6e7811193cf5d52bab599df16be168cc2: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:19
   s-bd11ab8ae4eb287294ce09ac665dd1ab423335743e545f7f46b33316ce3cc454: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:13
   s-9a6455cddbc42cb683916e1fbaca5e3f11c9fcce214d58b4fba4561b69d5c67d: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:21
+  s-ae2c388c67edb521d94aa31930a4546e84095b944874f3252595c0e58a873332: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:282
+  s-59212ca0293735b61e09281e905f286b7db863a156a2b356a757c73097a993ab: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:283
+  s-763c8fe9a13ac6a43f8f4053dbd170b5660df80f97e7f117a3c6ba832069b295: sources/research-hub/studies/uap-reverse-engineering/pipeline/README.md:13
+  s-c88fd77c2b3a9950b172052a458e321f1f10cfb8a1e062376b158c0ac56c54e4: sources/research-hub/studies/uap-reverse-engineering/guide/NAVIGATION.md:30
+  s-e821d50afd42242559ad52d1dabaa2447b82facce6bf84d1bdbd8dda1a688001: sources/research-hub/studies/uap-reverse-engineering/guide/NAVIGATION.md:32
+  s-d1d59662d21050de1ff15a24da03088bacfea2a360f685773e24bb8d545a25c7: sources/research-hub/studies/uap-reverse-engineering/guide/NAVIGATION.md:33
   s-6d1727455d6f4b5646fdc6a7ce70701c636c54fa9c2dc7cc10a8e6571cb993a3: sources/research-hub/studies/uap-reverse-engineering/hardware/.gitkeep
-  s-db04565ad942c1719cd29ddab748d32b758f71d13148cfa4f10d7ac9a49bb2ed: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71
+  s-9a87be2afa9eb31b48840dcdbaa781944c9f96b2dde3e518eb3b0af9c15bce83: sources/research-hub/studies/uap-reverse-engineering/guide/OPEN.md:34
+  s-95f3414e7025b924ad76adfe413a01bd56c51b694268533246df6eda4222b1d4: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:44
+  s-f029244ac69241ce3966dc69e0ad487448347b21b156258c7c83a812fb813080: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:77
+  s-309cd51c2bb4d7790c83fb1566c92983c714fa1858d5a7dcbc278284ac850781: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:78
+  s-d6d94dbd9045f77bbecdfb60a6d75c2bd305a45b83c218f8ffad371446325136: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:83
+  s-3847aeded815e0871906ad87d3ae90602eb2b4032e5138e55759c76ee4cd3334: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:84
+  s-9465c8396d227d819654c3db8b41099b39ed318b319e5a2b0024e448bdb2a913: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:88
+  s-c813fa737fac007d633b55b540a4885c8517d0f9e6e57877d8670871f17638ad: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:93
+  s-229e956b2e16cbb05cbdd400aeb38be352b5bdc56b9eadf951dd305fd7ed6369: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:95
+  s-80d567428a776202356dfb971c4e19b320f6740c2bfe64d795fdb0231b10eaf6: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:98
+  s-ee9bbe72a778c630047e118103637b9cc06622b42582f458ca2ff047ff3a80ab: sources/research-hub/studies/uap-reverse-engineering/data/processed/control-test-results.json:4
+  s-37547f95e140f5880dab18dff9251228531f1315a21db804f03225b96ef14e37: sources/research-hub/studies/uap-reverse-engineering/data/processed/control-test-results.json:6
   s-ef98eba70cd5b61376bb19c13b7239048e6a5bf6722273f14afc8e6e692fa0da: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:48
+  s-b744226255d35c4dd7e7e82180543311fe99bfc8a1f148ef3bf04dd92fe02586: ext/ASRP_UAP_Reverse_Engineering_Study/tools/verify_no_loss.py:54
+  s-e09a91552911083b72ff439f54e440a46e9a3538e3e4517396966b5659526ac5: ext/ASRP_UAP_Reverse_Engineering_Study/tools/waivers.json:40
   s-c2e034a1ad3cffd4d3cd7c50afe0b47bdf9ad1614f91da96beac4a3be6601ca9: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commits/main
   s-30dfc9281b5e9d3993649154a6a2996906979c933108ac89476b51e5aa8fa644: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/12180a4
   s-7f9855cdbb3b989d50fd6c252f7433581a967f086eefc2b110a92af77477924d: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/a0ceeaf
@@ -76,38 +152,55 @@ sources:
   s-ce9a962fe592cc35aa274d3c8a36503f38a183d525d5c06cb8ae0613d2f8e8c5: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:114
   s-26d2b7bcb62f21c35c2441c14493a0bda1c6f791789220fe8b3b9fe78b54e2fc: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218
   s-1f71a3772a5eba5269e4862252aff777d0e0f876c12abf5c054361adbe94f78c: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:32
+  s-3fd5a2683d9864652481014ed775676f8e0567eef6a84222d1311cb6b59b887e: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:35
+  s-fc5d2d3308eda159639c8ed886c12fab520b91a389b482207e7b62474d42f57b: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:224
   s-123396b3ada28c676aa4978c9173f68c39749c43483f97ea87fde425c6192e4e: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:229
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
   s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
+  s-d8a589af45fc075a35724ce2275c20c14340f666b88298a7b72a82f027cb441d: https://web.archive.org/web/20260712093747/https://asrp.tech/en/researches
   s-33fabfa5073e79820dc1551c651316e8bd9ee9dfa8c499fd82d63708c3e1e6da: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:4
+  s-9cbf56ee1fd122e6ae53c23cc52cf685a29e171710836fbb6a3cd612311a7abf: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:69-80
+  s-8cb40c96eadcd46505f25ee4fde4866aacb24e514d52c02dfbc59b05a2689404: sources/research-hub/studies/uap-reverse-engineering/README.md:47-48
   s-a5ede04223e0c02e0d1b87bf80ac8d53e87ced0f4e8d53c87f423eb78e5d235e: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:3-27661
   s-f8752dc5c03b477a931741550b480287a6b1b647b91a10bfc9ad87e6e963a68e: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:85-210
   s-60d92430a53ab06e92b3d60004e36040a9715ae9c59cd0768987469adbf0f261: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:86
+  s-aeb91df277fda05889a9597b640d43cea7da329b0742261a9a4b407e8032f2b4: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:34-38
+  s-4ead411908d584ef7b115289d913e34004535ff8a7409843c411e84be56f48f9: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:51-61
+  s-7183c714ed8840649b972c551e7cf3c551592f353df9639527920e31850c02d4: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:88
   s-6a1182280507c0d7a643cd0850d24a2e5159b6b6c499958be68752ce21815d6c: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:120
   s-7dcbeef0c352444b4eedcea06bf5dc466f1d1e54f911d0ec64739eea91300043: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:150
   s-c802dcd2ae22849892645a2898d4e6821947b48bb488ccaf51b3258b4a4a7206: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:176
+  s-efcbe1ef6e25bd0aa2698cec728b19d681b7d802253ae56093faa0a3a4b0f128: sources/research-hub/studies/uap-reverse-engineering/README.md:47
+  s-2903c9ae2b799ed84cfc60dc8a565d6b6110f35cfdb9a7d15db1336947c5623a: sources/research-hub/studies/uap-reverse-engineering/bob-lazar-archive/analysis/MASTER_technical_claims.md:1454
+  s-2053c1430e1f426733913291d84185bf4f8292053610962438c92df0a328a198: sources/research-hub/studies/uap-reverse-engineering/bob-lazar-archive/analysis/MASTER_technical_claims.md:1462
+  s-93192241697611e383944263d8612459fb25c093481c9807ffcd9d0361f51bf3: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:8191
+  s-99af540189f1f44fc60fd5c29a9e1f9390065b3e0e3c29355b2cc84885252ea8: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/analysis/topical/propulsion-tech-claims.md:5
+  s-74273693dd4b9cce5a2f5c33cfd404a2c927876d514d627cd6cfa52234775b5f: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:3242
+  s-41ff3a794dcf2858274aa7caaadfeaa7d4ac142919cea8c936d8fe1c596e3948: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/analysis/MASTER_pursue_claims.md:9240
   s-6d51844c308a12370e92df376c14cd0be71a13f171d0485e888cbe41707a20cb: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:4711-24248
   s-9f35d5a17a69ca90bff6ef17ac471f5c0a893c127815afc92b34176919435f2e: sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:4-7951
   s-03100bd9553fcddda678ef9142f8212f0150349cd0d69773b49d4d4e30e17583: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:81
+  s-a585b6bb9dcae93db8247292f2b12a4320ac13c6d4d285de613bad9df908817a: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:51
+  s-0e71cdbbfc04aacb7234e7607022849f0162fb57b98e0fac2422e4730bf2f236: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:57
+  s-f109d6be1ead2526dbd3b9756f16c0f62d302ad580e0fd578fb3bd86c5b3f9b5: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:63
+  s-033c79618a87efcc30f3e9b2a03db2b5564d03a5a88863dfd5dc27d142c519df: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:69
+  s-1a01bf23aea4191e670403f70a849335dd567c96939e375b92082f70e4d2e77d: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:79
   s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6
   s-e0056dff1152d700d21716e2bc61017b260b5548671cf77ee95eb6072623c2c2: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:9
   s-52866fc37e7ec08bb4630d2daa5bf82a2fcc57e33a9f9d1a534de1dd6e3caf80: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:14
   s-b7ac2ca890253e63f025201aa8f5afb8bcaacc27c7e12126370a205fc5cea947: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:31
   s-f45db623a6720fa47ddd727faa093b33cf6be4e148f8b3cfa7f69a59dc001c69: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:8
   s-c94d7bc79e857e6e4c4f0f2da91048257fd9101172346ab6b0f7de875a8bd943: ext/ASRP_Courses_Catalog/metadata.yaml:22
-  s-80d567428a776202356dfb971c4e19b320f6740c2bfe64d795fdb0231b10eaf6: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:98
   s-51207e0270b15d1feb08e19efcc00156ebf1df156558bef760edbc0283e2e620: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:93-97
   s-7f01b2d27b2327a147b89524a6c12e5eb1c2e5ecd0e12b3b2fe39248331cba0e: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326
-  s-229e956b2e16cbb05cbdd400aeb38be352b5bdc56b9eadf951dd305fd7ed6369: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:95
-  s-9a10966ae4edd20ef272e5d53ddbe9788c9e31abdb6cf89fb835b2467dbd42d8: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:93-96
-  s-713948cdc04f299ac00f2c3d9c4b5df891ebf0e0f5f3770c939c9ddd11592b74: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+  s-898d7e0ee87682c8b7ec7254c51c5662fe05609e9150f35f005f219d7285b4cc: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:72-76
+  s-394ee2bbb1d770e676a47ba826deb6d97e29ff520f86cdd6ccc02de6b4502bd5: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:88-95
   s-1e88d708967e648dabe25cb3ee3671e728b178ab2197d67fc0e8cafbda75e743: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:13
   s-5b0321c2ef55a731aea65d3c67caed2e1f642704099b73be6a83dfe8f66890e3: sources/research-hub/docs/studies/uap-reverse-engineering.md:34
-  s-7164b4c46600eedbcef3808b80ba8f0f5b5decc8b64191c47169cbd60ca8fd76: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234
   s-4b4aba85aaeb2906d54b3c6b5e60809d17f7246cffdad89391feea23c9fa1ffe: sources/research-hub/docs/studies/uap-reverse-engineering.md:26
 statements:
 - id: uap-reverse-engineering.s-uap-1
-  revision: e9b378adebd7237d37095694221a3031b084e39d4746274d591aab09b160d137
+  revision: 94dae65789f9efe7f0b3fd055684aa78579aa42369475ebf96c0ed99eb6f900e
   order:
   - id
   - claim
@@ -124,20 +217,26 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
-    claim: 'The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 parameters; the report itself
-      rejects independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the
-      object earlier; no chance baseline.'
+    claim: 'The ECP session gave only descriptive matches. The report''s summary counts 7 exact (by at least one of three
+      percipients), 2 partial and 1 miss of 10 parameters; its own row table shows 6 parameters with an exact match, 2 with
+      a partial or indirect one and 2 with none (stationary: incorrect answer; radioactivity: not detected). The report says
+      the counts do not establish independent convergence. Blinding was compromised for 2 of 3 percipients (group call); the
+      first percipient saw the object earlier; no chance baseline is computed.'
     status: proven
     external: ok
-    say_en: 'The ECP session gave descriptive matches only: of 10 parameters, 7 exact, 2 partial, 1 miss. Blinding was broken
-      for two percipients, and the first had seen the object. No chance baseline was given; the report rejects independent
-      convergence.'
-    say_ru: 'Сессия ECP дала только описательные совпадения: из 10 параметров 7 точных, 2 частичных, 1 промах. У двух перципиентов
-      ослепление нарушено, первый ранее видел объект. Уровень случайных совпадений не задан; отчёт отвергает независимую сходимость.'
+    say_en: The ECP session gave descriptive matches only. The report's summary counts 7 of 10 parameters as exact (named
+      by at least one of three percipients), but its own table shows 6. Blinding was compromised for two percipients, and
+      the first had seen the object earlier. No chance baseline is computed, and the report says the counts do not establish
+      independent convergence.
+    say_ru: Сессия ECP дала только описательные совпадения. В сводке отчёта точными названы 7 из 10 параметров (если параметр
+      назвал хотя бы один из трёх перципиентов), но в его же таблице таких 6. У двух перципиентов ослепление нарушено, первый
+      видел объект ранее. Уровень случайных совпадений не рассчитан, и отчёт указывает, что эти показатели не доказывают независимую
+      сходимость.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.s-uap-1@2026-11-19
     derived_from:
@@ -153,6 +252,18 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-558846b1caadcdb67bdbc8ffd55984f38700bc9cabff6a9a18b1fa603625f426
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-13b290f51ecc8058ba2b6e3758f4f8228ea5b26b682ef9fb1b84a38a7735047c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-1bc8c5fa65759bc993cc38a2cc58d9bbad4a3b95c5a9a0a33f152583f57ed959
       relation: cited
       support: unknown
@@ -165,12 +276,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-fe95511c342e95c035411a0414b036eff6e60929f2b40b279492b058efd66e35
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: S-UAP-1
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The summary count 7/2/1 is now given as the report''s summary beside its own table (6 exact,
+      2 partial or indirect, 2 none); "rejects" → "do not establish" independent convergence; references added for the table,
+      the first percipient and the chance baseline.'
 - id: uap-reverse-engineering.s-uap-2
   revision: 0ee80f9e9c639b1d319b51f00e7e60d18b4bcf654d2d87ebe4a09512e95c4c8e
   order:
@@ -242,7 +362,7 @@ statements:
       the range of five echinoid fossils and above negative controls; the image cannot give composition or origin; laboratory
       analysis needed. Pointer: report lines 234-241 [also 94-96, 141-157].'
 - id: uap-reverse-engineering.s-uap-3
-  revision: 05822733b5f536e136314c3c0907e1abd5e70b09bd4ba584332606a28f863276
+  revision: 91ec3890b9c0be296efec7240ad78d14e277b6e0cd99d13aed5484889c2a98a9
   order:
   - id
   - claim
@@ -257,23 +377,42 @@ statements:
   - supersedes
   - verified_by
   - note
+  - also
   assertion:
-    claim: 'A 10-stage CV pipeline exists as code with stage outputs committed; the OSINT method on Lazar passes only Element
-      115 as standard physics. The source photo data/raw/UAP-FRAG-001.jpg is absent (Issue #4), so the pipeline cannot be
-      reproduced from a clone.'
+    claim: 'A 10-stage CV pipeline exists as code with JSON stage outputs committed; the OSINT method on Lazar passes only
+      Element 115, as standard physics. The input photo data/raw/UAP-FRAG-001.jpg is absent at the path the pipeline requires
+      (Issue #4), so the pipeline does not run from a clone as committed; the study README says a copy of the photo sits in
+      data/raw/control-images/.'
     status: proven
     external: ok
-    say_en: 'The UAP CV pipeline exists but cannot be reproduced: the source photo is missing.'
-    say_ru: 'Конвейер компьютерного зрения для UAP существует, но воспроизвести его нельзя: исходное фото отсутствует.'
+    say_en: 'The UAP computer-vision pipeline exists as code, but it does not run from a clone of the repository as committed:
+      the input photo is absent at the path the code requires (checked 25 December 2026). The repository says a copy of the
+      photo sits in another folder.'
+    say_ru: 'Конвейер компьютерного зрения для UAP существует в виде кода, но из копии репозитория в исходном виде не запускается:
+      входного фото нет по пути, который требует код (проверено 25 декабря 2026 года). По словам репозитория, копия фото лежит
+      в другой папке.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: uap-reverse-engineering.s-uap-3@2026-11-20
+    supersedes: uap-reverse-engineering.s-uap-3@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-5e55459b39b875ee69e871942d4440ea7bc66380baaad0eb7fa3ab9374ae8317
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-32837945f5b8cb927065e1e68ff7ba4bc42541aa5ee43c406c5da3ee447c09f0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b2526bdc65d4ced62fdf5f5371eafe157408cb005e3f68ee61890c7220e96501
       relation: cited
       support: unknown
       availability: unknown
@@ -284,10 +423,12 @@ statements:
   disputes: []
   extensions:
     ledger: S-UAP-3
-    verified_by: provenance-auditor
-    note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (the internal file path removed).'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (the internal file path removed).
+      New version 2026-12-25: "Cannot be reproduced: the source photo is missing" → does not run as committed: the cited line
+      itself names a copy of the photo in another folder; references added for the Lazar result and for the required input.'
 - id: uap-reverse-engineering.s-uap-4
-  revision: c4a1439a5c2bbaf32c9980c141fd938da3fb78d60eefcb8ea9b3abb8a91373b3
+  revision: 6c323bf68f9c149519239e9a66b62013dc315442104912e6bdc644a481c4ed8d
   order:
   - id
   - claim
@@ -303,32 +444,85 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
     claim: 'Claim: artifact function (navigation beacon/triangulation), ''biometal'', ''variable radioactivity''. Only a reference
       to the programme director; no SEM/XRF/gamma; 0.98 in README is a crop (0.89 on the full photo); ''Supported'' in the
       old README despite broken blinding.'
     status: stated
     external: caveat
-    say_en: The artifact's function, 'biometal' and variable radioactivity rest only on the programme director's word; the
-      repository has no SEM, XRF or gamma results. The AI's bio/organic score is 0.98 on a crop and 0.89 on the full photo.
-    say_ru: Функция артефакта, «биометалл» и переменная радиоактивность известны только со слов директора программы; результатов
-      SEM, XRF и гамма-измерений в репозитории нет. Оценка ИИ «био/органика» — 0,98 на фрагменте фото и 0,89 на полном снимке.
+    say_en: The navigation-beacon function, 'biometal' material and variable radioactivity ascribed to artifact UAP-FRAG-001
+      rest only on the programme director's word; as of December 2026 the study repository holds no SEM, XRF or gamma results.
+      An AI model that rates only visual appearance gave 'bio/organic' 0.98 on a cropped photo and 0.89 on the full photo,
+      which is within the range of real sea-urchin fossils; this establishes neither the material nor the origin.
+    say_ru: Функция навигационного маяка, материал «биометалл» и переменная радиоактивность артефакта UAP-FRAG-001 известны
+      только со слов директора программы; на декабрь 2026 года результатов SEM, XRF и гамма-измерений в репозитории исследования
+      нет. Модель ИИ, которая оценивает только внешний вид, дала «био/органика» 0,98 на обрезанном фото и 0,89 на полном снимке,
+      что лежит в диапазоне настоящих окаменелостей морских ежей; ни материал, ни происхождение это не устанавливает.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.s-uap-4@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-2cae9bbb76130eb4699230a3089ba1e029b2596724c1480fdfeb39edfb5285d7
+      source_id: s-e5b1d8f455362bf7081d630e6b17723d08f44748707045e8b49c91d86428e2d0
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-d4fe36d036063509481714c9458e69080e2769ec485cfb0d8a891f15d3ef7ed2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-817e72b9a3f90608ffd752f2cc584120c71506c682e30759d631280793dcce25
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-db04565ad942c1719cd29ddab748d32b758f71d13148cfa4f10d7ac9a49bb2ed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a8ca5bf79ecb6eb80ef604f83705fd3376ada52351fb768d0381b25449b985e4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-58402bc2a62af1b1e559c44964d75b94dfaff90343b1cc5397dd519f61c0d487
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-621022e36a1371ab158395d8ab30fac0ca615fab0a377ffcccf65c4cbd53bd4b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3cde33238338e033f2528d709dfe24be3c15edaa16b13b4c8b8f5a7ecfaac4ac
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-44f817e1000e80ca388d6c0f5217b40d2737ed3df34e78612db248b1a01c3f6f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4f051a51ed6fac10f318358f3923de0c15ff1d1dc1e93b88d730dd0ef4b3a5fa
       relation: cited
       support: unknown
       availability: unknown
@@ -343,9 +537,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     ledger: S-UAP-4
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now say that the AI scores rate only the look of a photo and settle neither
+      material nor origin; pointers moved from ecp_validation_report.md:124 (only ''biometal'') to :49-59 and added for the
+      full-photo score, the README label and the missing lab reports.'
 - id: uap-reverse-engineering.s-uap-5
-  revision: f2dafb1f24b09ab02e5b999e3204c74e510975258babf7553d74ce0baea2c550
+  revision: d5cac0de132a7b399063263519d83d426a4fbd5c88cb062930d63265064b207a
   order:
   - id
   - claim
@@ -361,19 +558,22 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
     claim: 'Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as
       graph nodes in graph/uap_kumu.json with no source field; no letters or replies are in the repository. Three of the four
       outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.'
     status: stated
     external: caveat
-    say_en: UAP outreach and funding-target claims are graph nodes without a source; no letters or replies are documented.
-      Three of the four outreach nodes name a time (February 2026, 2025-10-01, 2026-Q2), without a document for it.
-    say_ru: Только узлы `graph/uap_kumu.json` без поля source; писем и ответов нет. В описаниях трёх из четырёх узлов названо
-      время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.
+    say_en: In the public repository of the UAP study (checked 25 December 2026), outreach and funding targets appear only
+      as graph nodes without a source field; it holds no letters or replies. Three of the four outreach nodes name a time
+      (February 2026, 2025-10-01, 2026-Q2), without a document for it.
+    say_ru: В публичном репозитории исследования UAP (проверено 25 декабря 2026 года) внешние контакты и цели финансирования
+      указаны только как узлы графа без поля source; писем и ответов в нём нет. В описаниях трёх из четырёх узлов о контактах
+      названо время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.s-uap-5@2026-11-19
   measurement: {}
@@ -410,6 +610,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-55ed33f97eaa2e4b3a5fe3dd84b119b1ab4b4a1b81ef3c6a2e857933ff6290e8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -419,9 +625,11 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     ledger: S-UAP-5
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru now names its subject (outreach and funding targets), as say_en does; both lines
+      say where letters and replies were looked for; reference for their absence added (guide/EVIDENCE.md:72).'
 - id: uap-reverse-engineering.s-uap-6
-  revision: 8ad0e0ab5f5b40ca24b919944388ad83b51f31605d19464e7c8aab47f8850d92
+  revision: 632c01abcde185c488b10772fc6ba434972b1588a741fcee7a280c0651743bca
   order:
   - id
   - claim
@@ -436,23 +644,47 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: 'Claim: the graph anchors FBHFS patent to ''UAP-adjacent oncology'' and a research-course-licence-patrons loop.
-      The README says there is no patent under the study; the course is not launched.'
+    claim: 'Claim: the graph file describes FBHFS (KZ 2025/1095.1) as "cited as the anchor patent under which UAP-adjacent
+      oncology framing connects". The README of the study, not the graph, describes a research-course-licence-patrons loop,
+      as a stated model. The README says that no patent filing exists for this study and that the UAP course is in development,
+      pending course-page confirmation; it does not claim the course is live.'
     status: stated
     external: caveat
-    say_en: The README lists no patent for the UAP study. The course has not launched. Graph links do not establish patent
-      coverage.
-    say_ru: По README, патента по исследованию UAP нет. Курс не запущен. Связи в графе не означают патентного покрытия.
+    say_en: The README of the UAP study says there is no patent for the study and describes its course as in development,
+      without claiming it is live. Graph links do not establish patent coverage.
+    say_ru: По README исследования UAP, патента по этому исследованию нет, а курс находится в разработке; о том, что он уже
+      идёт, README не заявляет. Связи в графе не означают патентного покрытия.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.s-uap-6@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-1f53bee2e6d19d55a6b085bb2c1bd5bc11584faf58f4141427cb8f08502469a5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-45a6fc978110a87f1bd6d2a18f2f20fce59e99eb4792d1a8655bd5b98454c0ea
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1692152e57527feb7cd6e5ac1228c98aa12b72bf39811e386a7c750c1581cd0c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2cddf3483b413879a98f8effd6c4b331b1e7c06c1e09b85df8e04ebcb9102d6a
       relation: cited
       support: unknown
       availability: unknown
@@ -467,9 +699,11 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     ledger: S-UAP-6
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The loop is attributed to the README (line 218), not the graph; "the course is not launched"
+      → in development, not claimed live; FBHFS wording brought to the literal words of the graph (line 202).'
 - id: uap-reverse-engineering.s-uap-7
-  revision: 754e7c5cd11730cc34cf8d74f4ddc8eb90d96ed7411d8f6e0bae19c1e72ada8c
+  revision: 5f1436849469324d93bd277154821a3daeef9802d10f333ccbe0447a6c613ea8
   order:
   - id
   - claim
@@ -490,15 +724,17 @@ statements:
       ''To be determined''); patent application. One ECP session, 3 percipients, 1 object.'
     status: open
     external: caveat
-    say_en: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done;
-      there was one ECP session, with 3 percipients and 1 object.
-    say_ru: 'Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная
-      заявка; была одна сессия ECP, 3 перципиента и 1 объект.'
+    say_en: As of 19 November 2026 the UAP study's repository records no repeat session with individual blinding, no laboratory
+      analysis, no chance baseline, no OSF registration (status "To be determined") and no patent filing; it records one ECP
+      (Extended Cognitive Perception) session, with 3 percipients and 1 object.
+    say_ru: 'По состоянию на 19 ноября 2026 года в репозитории исследования UAP не записаны ни повторная сессия с индивидуальным
+      ослеплением, ни лабораторный анализ, ни оценка случайного уровня, ни регистрация в OSF (статус «уточняется»), ни патентная
+      заявка; записана одна сессия ECP (расширенного когнитивного восприятия): 3 перципиента и 1 объект.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: uap-reverse-engineering.s-uap-7@2026-11-20
+    supersedes: uap-reverse-engineering.s-uap-7@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -515,16 +751,60 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-c4942189a227a3edf146c5d777d81e0a1cf8505755b9bcdda6eb8afb8442cd95
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-629faff4e0b015096266b5d9b642fb129fc1450af952b174021fb2cdfcfd179c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a5a1d74c0a47456768a7be5a35af5029785a4e2c9c70b994fed4de579847755c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fbf9d3211c4f47c92ac0e8789aed977af89f8e7576dc71b07d5a922c68774f78
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-457a263b1c1c298e173cc9e2c042bd6ffbf9d308b80c9e296136276a22d660b0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cdada7c849244f487ff585b89761aed17b957534ad1fb9ab3b18163a51efd98c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6f08e499ecdd9f1a6e6f98fb476611b3f857f396a33b2307c553bde799727ea3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: S-UAP-7
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru was only the last sentence of the claim; both languages now
-      state the same two parts.'
+      state the same two parts. New version 2026-12-25: The lines to quote now say where the negatives were looked for and
+      as of what date, and the table "Not yet done" (guide/EVIDENCE.md:61-65) is added, because the two old references did
+      not carry the repeat session, the chance baseline or the OSF status.'
 - id: uap-reverse-engineering.oq-uap-1
-  revision: d9581812276116bbfd681708c598ee18a4206ffcd83f2f8e9d870d6679508268
+  revision: 143dc197f96a14d50514a9620cfcc56002d0b244d03baeea40effec58d04ebdd
   order:
   - id
   - claim
@@ -538,20 +818,24 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: 'Graph stats: graph/README says 275 entities/447 links/64 facts, JSON has 499/896/83; PURSUE: README 164 cards/8
-      syntheses/6362 MASTER lines, on disk 222/10/9306; Lazar ''24 talks'' vs ''25 + 1 external'' transcripts, 26 on disk;
-      ''14 reference images'' vs 13 controls + the artifact photo.'
+    claim: 'Graph stats: graph/README says 275 entities/447 links/64 facts, JSON has 499/896/83; PURSUE: the previous README
+      164 cards/8 syntheses/6362 MASTER lines, on disk 222/10/9306; Lazar ''24 talks'' vs ''25 + 1 external'' transcripts,
+      26 on disk; ''14 reference images'' vs 13 controls + the artifact photo.'
     status: open
     external: 'no'
-    say_en: 'The UAP study''s counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has
-      164 cards in the previous README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data
-      only with this caveat.'
-    say_ru: 'Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в прежнем
-      README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой.'
+    say_en: 'The counters of the UAP study disagree: its knowledge graph has 275 entities by the graph README and 499 in the
+      JSON data file; its archive of declassified PURSUE records has 164 per-document cards by the previous README and 222
+      on disk; the Bob Lazar archive counts 24 appearances and holds 26 transcript files. Unresolved; cite these data only
+      with this caveat.'
+    say_ru: 'Счётчики исследования UAP расходятся: в графе знаний 275 сущностей по README графа и 499 в файле данных JSON;
+      в архиве рассекреченных записей PURSUE 164 карточки документов по прежнему README и 222 на диске; в архиве Боба Лазара
+      указано 24 выступления, а файлов с расшифровками 26. Не устранено; эти данные приводить только с оговоркой.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.oq-uap-1@2026-11-19
   measurement: {}
@@ -563,14 +847,43 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-e0957f52e23160feab46a07ed0cbff5d0b2bee171d875615c80767653caf8382
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0ca618889b747ca3acde8d6a2195c86b2e21c7e4ba569ef9de30a20e6a60b373
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9e0db9beec14ef7ccf040a411769d516cdb0be343155396ad7e0531e96827507
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f6d0798ab22e0de4b7a32dac7c207681445f58dd0e6524b9b001904ab432c6a3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: UAP-1
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References guide/OPEN.md:17, :18, :19 and :25 are added, because graph/README.md:57 carries
+      only the old graph count; "README" for PURSUE is now "the previous README", as the source and the lines to quote say.
+      Also: The say lines now name what is counted in each case (knowledge graph, archive of declassified PURSUE records,
+      Bob Lazar archive); the numbers and the caveat are unchanged.'
 - id: uap-reverse-engineering.oq-uap-2
-  revision: ebb915cbd4ef33e207971207dbb9174e384944dd72ff902a22ecdcab2a397324
+  revision: 981c66790e2de7f4d5ad91230c5c1b1193ab013fb89644f9fdc4a364dc216cf8
   order:
   - id
   - claim
@@ -585,6 +898,7 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
     claim: 'Blinding is worse than ''2 of 3'': the first percipient was also partly not blind; the 10 parameters were scored
       after the reference was revealed; the cross-comparison is a different 14-topic table; the protocol has only a TP/FP
@@ -592,35 +906,61 @@ statements:
       A1, a dark textured urchin, scored 0.9870) is not reconciled with the ''biometal'' reference.'
     status: open
     external: 'no'
-    say_en: 'Blinding in the UAP session is worse than ''2 of 3'': the first percipient was also partly not blind, and the
-      10 parameters were scored after the reference was revealed. The AI gave the artifact photo 0.8912 on its bio/organic
-      score (a control urchin fossil got 0.9870); this is not reconciled with the ''biometal'' reference. Unresolved; cite
+    say_en: 'Blinding in the UAP session is worse than ''2 of 3'': the first participant was also only partly blind (had seen
+      the object earlier, without explanation), and the 10 parameters were scored after the reference data on the object were
+      revealed. The AI gave the photo of the object 0.8912 on its ''bio/organic'' scale and a control photo of a sea-urchin
+      fossil 0.9870; this is not reconciled with the reference data, which call the material ''biometal''. Unresolved; cite
       these data only with this caveat.'
-    say_ru: 'Ослепление сессии UAP хуже, чем «2 из 3»: первый перципиент тоже был частично не слеп, а 10 параметров оценили
-      после раскрытия референса. ИИ дал фото артефакта 0,8912 по шкале «био/органика» (контрольный ископаемый ёж получил 0,9870);
-      с референсом «biometal» это не согласовано. Не устранено; эти данные приводить только с оговоркой.'
+    say_ru: 'Ослепление в сессии UAP хуже, чем «2 из 3»: первый участник тоже был слеп лишь частично (видел объект раньше,
+      без пояснений), а 10 параметров оценили после раскрытия справочных данных об объекте. ИИ дал фотографии объекта 0,8912
+      по шкале «био/органика», а контрольной фотографии ископаемого морского ежа — 0,9870; со справочными данными, где материал
+      назван «биометаллом», это не согласовано. Не устранено; эти данные приводить только с оговоркой.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.oq-uap-2@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-1bc8c5fa65759bc993cc38a2cc58d9bbad4a3b95c5a9a0a33f152583f57ed959
+      source_id: s-b60b730a595d03ac13b59c17f50d3ee7adfc91e64000a70ccd989f76dc196ae8
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-d07f1fe21ca42e26d8863731ab6cdbbd35257181870520149ad3d2132c284249
+    - source_id: s-5f14c119fb59491a2ef96db6abb74cf4942214e357e3b7b527e3733a9560bfa2
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-7416daf99c6b6166e0940bec859f4ea32e2f3ead631a02a024b7ef6e24bff9d4
+    - source_id: s-c78cd917227ec581bad5ff2107883325a407a4c8068bd359db21a544234c7ebe
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7c970b2be4441f55320761ec632bb1fc14c0de507550ca1d6838180fe35cdafb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-99f6f85403aa3d119944db9779595f546b4f9b14ca5af5ca6eeaf278c7e05aa7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-817e72b9a3f90608ffd752f2cc584120c71506c682e30759d631280793dcce25
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d07f1fe21ca42e26d8863731ab6cdbbd35257181870520149ad3d2132c284249
       relation: cited
       support: unknown
       availability: unknown
@@ -631,9 +971,14 @@ statements:
   disputes: []
   extensions:
     ledger: UAP-2
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointers only, text unchanged: source ecp_validation_report.md:43 → :36-43 (the first percipient
+      is at line 36); :162 dropped from also, it repeats only that blinding was compromised; added the lines for the scoring
+      after disclosure, the 14-topic table, the TP/FP template, the crop score 0.98 and "biometal". Also: The say lines now
+      explain in plain words why the first participant was only partly blind and what the reference data are; the numbers
+      and the caveat are unchanged.'
 - id: uap-reverse-engineering.oq-uap-4
-  revision: 2f7f6c83c48fff2d71d5c0b9da1fa7263789286cf3fc9b030e4c8a762b29068a
+  revision: 86aa97325844387b52003b12161226f6d327f600a8efbdf462c7ffc6076ca11e
   order:
   - id
   - claim
@@ -647,27 +992,75 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: 'Russian text of the old README: ''all ten tracks available, Track 10 reserved'' vs a table of 11 and 62 transcripts
-      of Track 10; Track 7 ''placeholder'' in the graph README; the mermaid/ folder (60 PNG) is not in the README tree; the
-      Dubna interview is archived twice without cross-links; repo named UAP_Reverse_Engineering_Study but folder ASRP_UAP_Reverse_Engineering_Study.'
+    claim: 'Russian text of the old README: ''all ten active tracks are now available (Track 10 reserved)'' vs a table of
+      11 and 62 transcripts of Track 10; Track 7 ''placeholder'' in the graph README; the mermaid/ folder (60 PNG) is not
+      in the README tree; the Dubna interview is archived in two tracks, which link to each other; the README calls the repo
+      UAP_Reverse_Engineering_Study but the folder is ASRP_UAP_Reverse_Engineering_Study.'
     status: open
     external: 'no'
-    say_en: The old Russian UAP README calls Track 10 reserved although the track holds 62 transcripts; the Dubna interview
-      is archived twice without cross-links; the repository and folder names differ. Unresolved; cite these data only with
-      this caveat.
-    say_ru: Прежний русский README по UAP называет Трек 10 зарезервированным, хотя в этом треке 62 транскрипта; интервью Dubna
-      в архиве дважды без перекрёстных ссылок; имена репозитория и папки различаются. Не устранено; эти данные приводить только
-      с оговоркой.
+    say_en: The Russian text of the previous README of the UAP study calls Track 10 (the Gershtein archive) reserved, although
+      it holds 62 transcripts. The ASRP.media interview with a representative of the nuclear research institute in Dubna is
+      archived in two tracks, which link to each other. The repository name in the README and the folder name differ. Unresolved;
+      cite these data only with this caveat.
+    say_ru: Русский текст прежнего README исследования UAP называет трек 10 (архив Герштейна) зарезервированным, хотя в нём
+      62 расшифровки. Интервью ASRP.media с представителем института ядерных исследований в Дубне хранится в двух треках,
+      которые ссылаются друг на друга. Имя репозитория в README и имя папки различаются. Не устранено; эти данные приводить
+      только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: uap-reverse-engineering.oq-uap-4@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-85b8e86afa0992e81e298154bd7d4bdd776c5f8163f88d521a94d29415c4c78d
+      source_id: s-21613851e9a7f234ca97acc0ad61bdbf44a517b33690288b42307d66b6650b0f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b2c56b04148330d9ae25f9207c212b744b9d03db36d36d295180e5a5ff1840c0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b07feb8a09bf9de160c40bc60b5386cd35cadd057ad636e090b930f3892070f0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-846c055dc2e821c3b94dda38f82f4214b9194669569ff3b4b43b4062edf45ff8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6765501959c54533965d4cdc7f35e61faee48eb64ac692ac64b4726a6b739f62
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-74739e1b600c5690d1c1d82c61b9fbb953f48e47d63067756b00683d016bacce
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d660688b4add5c35dc5327fd84fcc84068343268eee597c74019e2d16b2dd361
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7f48954266aa42c989a32769cb2067ea43234f902e1c9262ae99475005667edd
       relation: cited
       support: unknown
       availability: unknown
@@ -678,9 +1071,13 @@ statements:
   disputes: []
   extensions:
     ledger: UAP-4
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Corrected "archived twice without cross-links": the two copies have linked to each other
+      since 2026-04-24; source line :56 (a contents entry) → :108 (the stale Russian sentence), and references for the other
+      parts are added. Also: The say lines now say what Track 10 and the Dubna interview are; the two tracks with the interview
+      do link to each other, so the wording ''without cross-links'' was not taken.'
 - id: uap-reverse-engineering.ai-control-2026-04-09
-  revision: 507670679b2917b3bca86d400f9e495be41bb19ab9fab0eb6e59b2258ee44974
+  revision: 94a4e59fd2948f09d6d1b87d455fdd84373b1c610e2f2b6e4b534ef24ae08d05
   order:
   - id
   - claim
@@ -695,25 +1092,49 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological
-      double.'
+    claim: '2026-04-09 AI control test of the UAP artefact: by visual classification alone the artefact is not statistically
+      distinguishable from real echinoid fossils (n=5). The report also says of the model itself (Finding 5) that it cannot
+      distinguish a genuine dark pyritized echinoid fossil from a non-biological object with echinoid-like surface geometry;
+      the only non-biological control images were a rusty metal part and a stone.'
     status: proven
     external: ok
-    say_en: An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike.
-    say_ru: 'Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника.'
+    say_en: An AI control test of 9 April 2026 found that, by a photograph alone, the image classifier does not statistically
+      distinguish the artefact from real sea-urchin fossils (five comparison images). As a limit of the method, the report
+      adds that the model cannot tell a genuine fossil from a non-biological object with a similar surface shape; only laboratory
+      analysis can. The only non-biological objects among the control images were a rusty metal part and a stone.
+    say_ru: 'Контрольный тест ИИ от 9 апреля 2026 года показал: только по фотографии классификатор изображений статистически
+      не отличает артефакт от настоящих окаменелостей морских ежей (пять изображений для сравнения). Как предел метода в отчёте
+      добавлено, что модель не может отличить настоящую окаменелость от небиологического объекта с похожей формой поверхности;
+      это может только лабораторный анализ. Из небиологических объектов среди контрольных изображений были только ржавая металлическая
+      деталь и камень.'
   qualifiers:
     as_of: '2026-04-09'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: uap-reverse-engineering.ai-control-2026-04-09@2026-04-09
     derived_from:
     - uap-reverse-engineering.s-uap-2
     independent_sources: 1
   measurement: {}
   evidence:
     source:
-      source_id: s-ae1b1ddb781662797ce2e899b0c8ed819fd561b57a3583d85d95e3a3c8e31f26
+      source_id: s-7164b4c46600eedbcef3808b80ba8f0f5b5decc8b64191c47169cbd60ca8fd76
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-58402bc2a62af1b1e559c44964d75b94dfaff90343b1cc5397dd519f61c0d487
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c689fcba719e8187a47bf0f2d5b37e17c0f0ebaa70af58bc75bdb5945563c768
       relation: cited
       support: unknown
       availability: unknown
@@ -723,9 +1144,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* put the artefact in place of the fossil and gave a limit of the model as a test result;
+      now the test result (line 234) and the limit (line 157) are stated separately, and line numbers are given. Also: The
+      say lines now mark the fossil versus look-alike sentence as a limit of the method and name the only two non-biological
+      objects tested, so that it is not read as a test result. The reference to the controls now covers both of them (line
+      60 → lines 60-61).'
 - id: uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
-  revision: 8f210f4d6b5c8539c1deb3a4e32fbd31b96def396acbe28d9565216ce1d49502
+  revision: 1e1c96c9bbcae1863b28d5122f0d1ee50d37de25f5692272fd7d04ec6f1c0f9e
   order:
   - id
   - claim
@@ -739,18 +1165,21 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
-    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study (public; role: исследование;
-      language HTML; last push 2026-10-09) belongs to this entity.'
+    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study (public; role: study;
+      language HTML; before the showcase update of 2026-11-19 the main branch last changed on 2026-07-18, and on 2026-10-09
+      two archive branches were renamed) belongs to this entity.'
     status: proven
     external: ok
-    say_en: The ASRP_UAP_Reverse_Engineering_Study repository belongs to this project's codebase.
-    say_ru: Репозиторий ASRP_UAP_Reverse_Engineering_Study относится к кодовой базе проекта.
+    say_en: The public GitHub repository ASRP_UAP_Reverse_Engineering_Study belongs to ASRP's UAP Reverse Engineering Study.
+    say_ru: Публичный репозиторий GitHub ASRP_UAP_Reverse_Engineering_Study относится к исследованию ASRP «UAP Reverse Engineering
+      Study».
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -761,19 +1190,29 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-62a9290635025f0d689079cb1487d861e52c7ff44ce040ce80127cd0628ef91d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Last push 2026-10-09" replaced: the GitHub activity log, now cited, shows only the renaming
+      of two archive branches on that date, the last change of the main branch before the showcase update of 2026-11-19 was
+      on 2026-07-18, and the repository was pushed again on 2026-11-19. The Russian word in the English claim is translated,
+      and the say lines name the study instead of "this project".'
 - id: uap-reverse-engineering.timeline-2026-04-to-05
-  revision: 23eab17152b8a7711b98fddd740a0fd0d4eb6190f79516a914e33e80e7ca9b2f
+  revision: 682d59ecb349dc1dc8bd0294ab13c49e7c34f62bff62a97d064aa888d3c35b05
   order:
   - id
   - claim
@@ -787,12 +1226,15 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - verified_by
+  - note
   assertion:
     claim: 'UAP study timeline: ECP-2026-04-04 session and ECP v2.0 protocol 2026-04-06; taxonomy session 2026-04-06; OSINT
-      working notes 2026-04-26; scans of two public Amentum leaders 2026-04-26; FBI consolidation of the 11-scientists case
-      2026-04-19 (public sources); PURSUE Release 01 2026-05-08 (161 records) and Release 02 2026-05-22 (64 records); JINR
-      interview recorded 2021-09-28, published by ASRP.media 2025-12-09; NSWC-IHD appears as author of an external 2026-05-02
-      post.'
+      working notes 2026-04-26; percipient scans of two public Amentum leaders 2026-04-26; FBI consolidation of the 11-scientists
+      case, dated 2026-04-19 in the archive (public sources; the repository marks this date as not verified); PURSUE Release
+      01 2026-05-08 (161 records) and Release 02 2026-05-22 (64 records); JINR interview recorded 2021-09-28, published by
+      ASRP.media 2025-12-09; an external post of 2026-05-02 by an individual author affiliated with NSWC-IHD, on a personal
+      LinkedIn feed.'
     status: stated
     external: 'no'
     say_en: The UAP study has a documented working timeline in April-May 2026 (ECP session, taxonomy, OSINT notes, public-release
@@ -801,9 +1243,9 @@ statements:
       учёт публичных релизов).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: uap-reverse-engineering.timeline-2026-04-to-05@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -856,6 +1298,36 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-69087dd35140d33a3b0eddf1a877cda9fe6aa05a42190292aa5dd8f95955a50f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e52fe4c8d37837200e114749793a9a44f5ad07584307c8205a7f20b71b9af83d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d1bfe956e3a3ae1e733610edd4382f4c8b0bb7f9b05d2b678ff8b885ae4a27a9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8649db0c888d0a928f61d985fcd0300cc9f47e0ac3b860307f529a146540e1ff
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-35156c75c12cce33d1fa88598deb34d694b1ee959985100f3acf50aeda3330d2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -864,8 +1336,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 2026-05-02 post is by an individual author affiliated with NSWC-IHD, not by the centre;
+      the FBI date is marked as not verified, as the repository does; references added for the post, the Amentum scans and
+      the FBI date.'
 - id: uap-reverse-engineering.pursue-disk-counts
-  revision: d3829ac2b3ebae4af462c9066da00bb476e8eb01df56fc05c11304e16941cc97
+  revision: a7ce2fd876ba9eb2f55cfbaa0edcd17133a04dd4276502399652a5c1a771dba1
   order:
   - id
   - claim
@@ -881,6 +1357,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'Counted on disk on 2026-11-20 in the PURSUE archive: 222 per-document files (by prefix: DOW 131, FBI 57, NASA
       21, DOS 7, DOE 3, CIA 1, ODNI 1, COMETA 1), 10 thematic summaries, 8 diagram sources with 8 rendered PNG files, 284
@@ -888,14 +1366,16 @@ statements:
       still gives the Release 01 figures (158 cards, 7 syntheses, 162 transcripts) and ''6 new cards'' for Release 02.'
     status: proven
     external: caveat
-    say_en: The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk.
-    say_ru: В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску.
+    say_en: The PURSUE archive of the UAP study holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted
+      on disk on 20 November 2026.
+    say_ru: В архиве PURSUE исследования UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем
+      — пересчитано по диску 20 ноября 2026 г.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: uap-reverse-engineering.pursue-disk-counts@2026-11-20
     derived_from:
     - doc:archive
     independent_sources: 0
@@ -921,12 +1401,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-4928ffb44a3eb7fe8ff88e2e457dcf85481465bf30580d20ef9ae4ab9678c237
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Added README.md:42 for the 162 transcripts; say_en/say_ru now name the PURSUE archive (the
+      study has several archives) and date the count (2026-11-20). All disk counts recounted on 2026-12-25 and equal.'
 - id: uap-reverse-engineering.pursue-r01-163-files-161-records
-  revision: 0a051f2db3d2a2cfc3b0365a5f021df968d717f2fa5a3ce329ff70305bb99770
+  revision: f9062e85d984e7b40087a89162c6e240159902f78a035be04954d41c595557ce
   order:
   - id
   - claim
@@ -940,19 +1429,24 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The Release 01 manifest lists 163 raw source files (121 PDF, 28 video, 14 image) against 161 records in the index;
-      it records 3 pairs of URL-encoding duplicates among the PDFs, 4 groups of identical checksums and one PDF corrupted
-      at source and irrecoverable (the earliest record, 1944-1945). Raw files are not in git (about 16 GB); the manifest keeps
-      their SHA-256 checksums.
+      it records 3 groups of URL-encoding duplicates among the PDFs (two pairs and one group of three names), 4 groups of
+      identical checksums and one PDF corrupted at source and irrecoverable (the earliest record, 1944-1945). The raw/ folder,
+      which also holds 67 OCR-processed PDFs, is not in git (16+ GB in all); the manifest keeps the SHA-256 checksums.
     status: proven
     external: caveat
-    say_en: The PURSUE Release 01 manifest lists 163 files for 161 records. The raw files are absent from git and one PDF
-      is corrupt at source.
-    say_ru: В манифесте PURSUE Release 01 числятся 163 файла на 161 запись. В git исходников нет, один PDF повреждён у источника.
+    say_en: ASRP's manifest of PURSUE Release 01 (US government UAP records released on 8 May 2026) lists 163 files for 161
+      index records; five of the 121 PDFs are exact copies of others. The raw files are not kept in git, and one PDF is corrupt
+      at source.
+    say_ru: В манифесте ПНИР по PURSUE Release 01 (материалы правительства США о НАЯ, опубликованные 8 мая 2026 года) числятся
+      163 файла на 161 запись указателя; пять из 121 PDF — точные копии других. Исходные файлы в git не хранятся, один PDF
+      повреждён у источника.
   qualifiers:
     as_of: '2026-05-08'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: uap-reverse-engineering.pursue-r01-163-files-161-records@2026-05-08
@@ -966,7 +1460,43 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-9fa419fc4f889e620b10d221880aeeec6da2e5ef8be94f1f3acef7010fc984df
+    - source_id: s-91396a9df266c05fa2ebb5cb9e6725b4c376837c62395c1b7373505a07ef59e8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e4c76d1275a0d8973852740c371e1abbc6360919c1c3847b3619ee5f156d8434
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-31fa66feb2db28e860e8e91565099dac84b26d2d996942361d874b6c4fa4ec3a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5eb386362814496c608967195a479833b8ed1688e09f0402b14e3298c3d2802f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4d8b866381fbf3a114ba47d38c880f67f120e461a661152486cb34ab154deeb2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-177b1522f0ad046bfeefe133ece78903e2a0026b5b15a50b68cd78cc54df58f8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3184bbf7b68111f0ed78738e50d20d91aaef2f95849ff578b4696088b7db55b0
       relation: cited
       support: unknown
       availability: unknown
@@ -975,7 +1505,11 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''3 pairs'' → 3 groups (2, 2 and 3 names); ''about 16 GB'' → 16+ GB for the whole raw/
+      folder with the 67 OCR files, since the 163 source files add up to about 3.9 GB in the manifest; the quotes now name
+      the exact copies.'
 - id: uap-reverse-engineering.pursue-r02-composition
   revision: d61c7b54fb81d4584befdde0c6b4068512458372d3720f0e715a17c6972b569b
   order:
@@ -1075,7 +1609,7 @@ statements:
   disputes: []
   extensions: {}
 - id: uap-reverse-engineering.frag-photo-provenance-open
-  revision: cec448ca931861eb56c49d3ce30c2b9cffa2c358e2a76b787b8e3c5143e49173
+  revision: 5989aadba0f16deb7a6953e3e8504464340a479cc9f06cca67ed956ee8df96ab
   order:
   - id
   - claim
@@ -1090,22 +1624,25 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The only picture of fragment UAP-FRAG-001 in the repository (data/raw/control-images/artifact-uap-frag-001.jpg,
       720x1280) is a studio-style image with a four-pointed star mark in its lower right corner; who took it, with what, and
       whether it was processed or generated is not documented. The source file the pipeline expects (data/raw/UAP-FRAG-001.jpg)
-      is absent from the repository. All AI scores in the study were computed on this picture, not on the object.
+      is absent from the repository. The study's guide calls the kept picture a copy of the artifact photo; the AI scores
+      given for the fragment were computed on that photo or its crop, not on the object.
     status: open
     external: 'no'
-    say_en: The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
-    say_ru: Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ описывают это изображение,
-      а не сам объект.
+    say_en: The origin of the only image of the fragment is not documented; all AI results for the fragment describe that
+      image, not the object.
+    say_ru: Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ по фрагменту описывают
+      это изображение, а не сам объект.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: uap-reverse-engineering.frag-photo-provenance-open@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1116,7 +1653,37 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-0b2102ddb802c53033908069d5465b7ad922f08e6a123f6cfe34a407e3ec926f
+    - source_id: s-1d51e6ea2f37c057b9d09ba9a5ab91f32689ac31cba3baf68dee06c7992c540e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f6d0798ab22e0de4b7a32dac7c207681445f58dd0e6524b9b001904ab432c6a3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-be5ee486b69002e0ad2cde0213cdcae01f6a8c1fd56c53fc29cfb17b0713290a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a01334eadce2672702d5b973cc55dde3c2b0fa3abbd9719ec2d23d94026f551b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6dedac9f9c67f5ed12504daff4332e254922bfe5115542469aa52d62cd9af2ad
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-89f94b2d9935323b5924676a6aba626279f5ced234d68d2d5574b56ef17e0a89
       relation: cited
       support: unknown
       availability: unknown
@@ -1126,9 +1693,11 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''All AI scores in the study'' narrowed to the scores given for the fragment (13 control
+      pictures were scored too); references added for the absent input file, the kept copy and the picture itself.'
 - id: uap-reverse-engineering.own-experiment-inventory
-  revision: 7f4d0c2ddc4e911465b8ae413ab4ce44eb52e3644e346d7b13ffce49a508ce09
+  revision: 0b7ef77f94c9b8dda8ff069e9811173282ae44d42ee7130cb63a882abf8444cb
   order:
   - id
   - claim
@@ -1143,20 +1712,25 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: 'Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan), 3 percipient reports from one
-      group session, 3 AI reports, 14 images (13 controls and the fragment picture), 11 processed JSON outputs of the 10-stage
-      pipeline, and 1 percipient sketch that its inventory forbids reproducing outside the study without consent. The hardware
-      folder is empty; there is no laboratory measurement of the object.'
+    claim: 'Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan); on the fragment, 3 percipient
+      reports from one group session, 3 AI reports, 14 images (13 controls and the fragment picture), and 11 processed JSON
+      files (9 outputs of the 10-stage pipeline and 2 result files of the control test of 2026-04-09); 1 percipient sketch
+      dated 2026-04-02, two days before that session, that its inventory forbids reproducing outside the study without explicit
+      consent of the percipient and the project lead; in the corporate track, 2 percipient scan dossiers of 2026-04-26. The
+      hardware folder is empty; there is no laboratory measurement of the object in the repository.'
     status: proven
     external: caveat
-    say_en: The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory
-      measurement of the object is in it (the hardware folder is empty).
-    say_ru: В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента;
-      лабораторных измерений объекта в нём нет (папка hardware пуста).
+    say_en: As of 20 November 2026 the repository held, on the fragment, one ECP group session and one image-classifier control
+      test; it also held one percipient sketch dated two days before the session. No laboratory measurement of the object
+      was in it (the hardware folder is empty).
+    say_ru: На 20 ноября 2026 г. в репозитории были по фрагменту одна групповая сессия ECP и один контрольный тест классификатора
+      изображений, а также один рисунок перципиента, датированный двумя днями раньше сессии. Лабораторных измерений объекта
+      в нём не было (папка hardware пуста).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: uap-reverse-engineering.own-experiment-inventory@2026-11-20
@@ -1188,7 +1762,61 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-ae2c388c67edb521d94aa31930a4546e84095b944874f3252595c0e58a873332
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-59212ca0293735b61e09281e905f286b7db863a156a2b356a757c73097a993ab
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-763c8fe9a13ac6a43f8f4053dbd170b5660df80f97e7f117a3c6ba832069b295
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c88fd77c2b3a9950b172052a458e321f1f10cfb8a1e062376b158c0ac56c54e4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e821d50afd42242559ad52d1dabaa2447b82facce6bf84d1bdbd8dda1a688001
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d1d59662d21050de1ff15a24da03088bacfea2a360f685773e24bb8d545a25c7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-629faff4e0b015096266b5d9b642fb129fc1450af952b174021fb2cdfcfd179c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e52fe4c8d37837200e114749793a9a44f5ad07584307c8205a7f20b71b9af83d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-6d1727455d6f4b5646fdc6a7ce70701c636c54fa9c2dc7cc10a8e6571cb993a3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9a87be2afa9eb31b48840dcdbaa781944c9f96b2dde3e518eb3b0af9c15bce83
       relation: cited
       support: unknown
       availability: unknown
@@ -1201,9 +1829,13 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): INVENTORY.md:20 -> INVENTORY.md:19 New version 2026-12-21 (round 4 narrowing):
       say states what the repository holds instead of "no laboratory measurement" as a fact about the world; counts in the
       claim checked against the directory listing at the pin (3 protocols, 3 percipient reports, 3 AI reports, 14 images,
-      11 processed JSON, empty hardware/).'
+      11 processed JSON, empty hardware/). New version 2026-12-25: Not all 11 JSON files are pipeline outputs: 9 are, 2 are
+      result files of the control test of 2026-04-09; the consent rule names two consents (percipient and project lead); the
+      2 corporate scan dossiers of 2026-04-26 are named; the negative on laboratory measurement is limited to the repository
+      and dated in say_*.'
+    verified_by: agent:relready-2026-12-25
 - id: uap-reverse-engineering.control-test-numbers
-  revision: 72b0fc1629e30fb0e0eefbe9bed13481094cfb86a0039b256d0773317fec2f83
+  revision: 628084719943efb1bbcdc74cf49bf6b25eed21e1f02d9248a7932f60445d2d5b
   order:
   - id
   - claim
@@ -1218,22 +1850,33 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the ''bio/organic'' prompt;
-      the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment
-      at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped
-      image.'
+    claim: 'Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 in the ''Biological / Organic''
+      family, where its best-scoring prompt was "a coral or sea urchin fossil"; the five similar echinoid fossils of the primary
+      analysis score 0.4441-0.9870 (mean 0.7320, population standard deviation 0.1738), which puts the fragment at z = 0.916;
+      a sixth similar fossil, a low-resolution thumbnail scoring 0.9962, was left out of that analysis. The highest score
+      among the dissimilar biological images is 0.2093 (a living sea urchin); the two non-biological negative controls score
+      0.0226 (a stone) and 0.0001 (rusty metal). The earlier 0.98 was obtained on a cropped image.'
     status: proven
     external: caveat
-    say_en: In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).
-    say_ru: В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей
-      (0,44–0,99).
+    say_en: In a control test of 9 April 2026 one image classifier gave the fragment's photograph 0.89 for looking biological
+      or organic (its best-scoring description was "a coral or sea urchin fossil"), inside the 0.44-0.99 range that five visually
+      similar sea-urchin fossils got for the same category (a sixth, low-resolution image was left out); five biological images
+      grouped as dissimilar scored 0.21 or less. The score describes appearance, not material or origin.
+    say_ru: В контрольном тесте 9 апреля 2026 г. один классификатор изображений дал фотографии фрагмента 0,89 за биологический
+      или органический вид (лучше всего подошло описание «окаменелость коралла или морского ежа») — внутри диапазона 0,44–0,99,
+      который в той же категории получили пять внешне похожих окаменелостей морских ежей (шестое изображение, низкого разрешения,
+      не учитывалось); пять биологических изображений из группы непохожих получили не более 0,21. Оценка описывает внешний
+      вид, а не материал или происхождение.
   qualifiers:
     as_of: '2026-04-09'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: uap-reverse-engineering.control-test-numbers@2026-04-09
     derived_from:
     - uap-reverse-engineering.s-uap-2
     independent_sources: 1
@@ -1246,12 +1889,106 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-817e72b9a3f90608ffd752f2cc584120c71506c682e30759d631280793dcce25
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-95f3414e7025b924ad76adfe413a01bd56c51b694268533246df6eda4222b1d4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f029244ac69241ce3966dc69e0ad487448347b21b156258c7c83a812fb813080
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-309cd51c2bb4d7790c83fb1566c92983c714fa1858d5a7dcbc278284ac850781
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d6d94dbd9045f77bbecdfb60a6d75c2bd305a45b83c218f8ffad371446325136
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3847aeded815e0871906ad87d3ae90602eb2b4032e5138e55759c76ee4cd3334
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9465c8396d227d819654c3db8b41099b39ed318b319e5a2b0024e448bdb2a913
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c813fa737fac007d633b55b540a4885c8517d0f9e6e57877d8670871f17638ad
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-229e956b2e16cbb05cbdd400aeb38be352b5bdc56b9eadf951dd305fd7ed6369
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a8ca5bf79ecb6eb80ef604f83705fd3376ada52351fb768d0381b25449b985e4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-80d567428a776202356dfb971c4e19b320f6740c2bfe64d795fdb0231b10eaf6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-58402bc2a62af1b1e559c44964d75b94dfaff90343b1cc5397dd519f61c0d487
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ee9bbe72a778c630047e118103637b9cc06622b42582f458ca2ff047ff3a80ab
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-37547f95e140f5880dab18dff9251228531f1315a21db804f03225b96ef14e37
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 0.2093 is the score of a living sea urchin from the dissimilar biological group; the non-biological
+      negative controls score 0.0226 and 0.0001 (the report itself calls B1 the "highest negative control" at :119 but gives
+      0.023 as the maximum of the negative controls at :141); the excluded sixth fossil is named; say_* now carry the conditions
+      of the score; references added. Also: The claim now says that 0.1738 is the population standard deviation, as the report
+      labels it, because z = 0.916 depends on it. A reference was added for the low resolution of the sixth image. Also: The
+      claim called ''bio/organic'' a prompt; it is a family of prompts, and the 0.8912 comes from the prompt "a coral or sea
+      urchin fossil", as the say lines already state; references to the result file (control-test-results.json:4 and :6) were
+      added.'
 - id: uap-reverse-engineering.live-repo-2026-11-20
-  revision: 37cb44dbfe533a262d7a1a13ff4a3100ad612668dac9181834a7614cf4352338
+  revision: 056e794353e7cf51e0964f5f92ce73284acf2a0f473ac3b0a5574c707350cc83
   order:
   - id
   - claim
@@ -1264,21 +2001,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'The live study repository head on 2026-11-20 is commit fa7c3f4 (merge of pull request 9, ''fix/accept-2026-11'');
-      against the memory snapshot dbb3d69 it changes wording only: ''the course is not live'' became ''the repository does
-      not claim the course is live (in development, pending course-page confirmation)''. No record, experiment or measurement
-      was added.'
+    claim: 'The live study repository head on 2026-11-20 is commit fa7c3f4 (merge of pull request 9, ''fix/accept-2026-11'').
+      Against the memory snapshot dbb3d69 its pages and diagrams change in wording only: ''the UAP course is not live'' became
+      ''the repository does not claim the UAP course is live (it states: in development, pending course-page confirmation)''.
+      The repository tooling changes too: the no-loss checker and its waiver list can now match entries by hash. No record,
+      experiment or measurement was added.'
     status: proven
     external: 'no'
-    say_en: The 20 Nov 2026 update of the UAP study repository is a wording correction only.
-    say_ru: Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
+    say_en: The 20 Nov 2026 update of the UAP study repository corrects wording about the course and changes a repository
+      check; it adds no record, experiment or measurement.
+    say_ru: Обновление репозитория исследования UAP от 20 ноября 2026 г. правит формулировку о курсе и меняет служебную проверку
+      репозитория; новых записей, экспериментов и измерений в нём нет.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: uap-reverse-engineering.live-repo-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1288,12 +2031,29 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-b744226255d35c4dd7e7e82180543311fe99bfc8a1f148ef3bf04dd92fe02586
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e09a91552911083b72ff439f54e440a46e9a3538e3e4517396966b5659526ac5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "wording only" was too strong, because the same update also changes the repository''s no-loss
+      checker and its waiver list; the old and new sentences about the course are now quoted literally. Checked by comparing
+      commits dbb3d69 and fa7c3f4.'
 - id: uap-reverse-engineering.repo-build-history
-  revision: 03b9fa1381997f67bc39786129b2db5baa439c5f204b0304df7ea023e42c05e9
+  revision: a6e28c7e460156321322bf76d216282d5eb6183e5d31a3abf25b1e901a9a4f16
   order:
   - id
   - claim
@@ -1308,24 +2068,26 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Build history of the public study repository (main, 100 commits on 29 distinct days): initial structure 2026-04-01;
-      10-stage image pipeline and first AI report 2026-04-07; control images and control-test report 2026-04-10; Lazar interview
-      archive 2026-04-14; Chernobrov archive 2026-04-19; Dubna / element 115 archive 2026-04-24; OSINT and people layers 2026-04-26;
-      facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29; publications catalogue and patrons banner
-      2026-04-30; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23; house-template
-      README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
+    claim: 'Build history of the public study repository (main, 100 commits on 29 distinct days as of 2026-11-20): initial
+      structure 2026-04-01; 10-stage image pipeline and first AI report 2026-04-07; control images and control-test report
+      2026-04-10; Lazar interview archive 2026-04-14; Chernobrov archive 2026-04-19; Dubna / element 115 archive 2026-04-24;
+      OSINT and people layers 2026-04-26; facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29; publications
+      catalogue and patrons banner 2026-04-30; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested
+      2026-05-23; house-template README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
     status: proven
     external: caveat
-    say_en: The UAP study repository was built between April and May 2026 and rewritten as a plain-language showcase in November
-      2026.
-    say_ru: Репозиторий исследования UAP построен в апреле–мае 2026 года и переписан простым языком в ноябре 2026 года.
+    say_en: The UAP study repository was built between April and May 2026, and its front page was rewritten in November 2026.
+    say_ru: Репозиторий исследования UAP построен в апреле–мае 2026 года, а его главная страница переписана в ноябре 2026
+      года.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-reverse-engineering.repo-build-history@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1437,6 +2199,10 @@ statements:
   disputes: []
   extensions:
     basis: ASRP document (git history)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines said the repository was "rewritten as a plain-language showcase"; the November
+      commits rewrote the front page and added guide pages, and no commit calls the text plain-language, so the lines now
+      speak of the front page only; the commit count is dated 2026-11-20.'
 - id: uap-reverse-engineering.tracks-eleven
   revision: 124cb7ed9ba3483c6cd27c57d309b9cdc94ac9d9cf1bcd34193e2921aa881304
   order:
@@ -1498,7 +2264,7 @@ statements:
   extensions:
     basis: ASRP document
 - id: uap-reverse-engineering.patrons-and-course-loop
-  revision: 57c4e70328e2284bc13f3f1f191b67f28a27dd7ca625f79e8d91195a0657ce20
+  revision: 3f2ab419268e197e382942445dab1742b36687da812cbf7cf68def076eb4452f
   order:
   - id
   - claim
@@ -1514,6 +2280,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers"; investment link "pending") and
       states a commercialisation loop: research, repository, a UAP reverse-engineering course on the Arcanum-12 platform (in
@@ -1521,14 +2289,18 @@ statements:
       The page itself calls the loop a stated model, not a result.'
     status: stated
     external: caveat
-    say_en: The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
-    say_ru: Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
+    say_en: The UAP study asks for patron support and plans a course. As of 20 November 2026 its front page calls the loop
+      from research and course to patron and investment income a stated model, not a result, and does not claim that the course
+      is live.
+    say_ru: Исследование UAP просит поддержки меценатов и планирует курс. На 20 ноября 2026 г. его главная страница называет
+      цепочку от исследования и курса до дохода от меценатов и инвестиций заявленной моделью, а не результатом, и не утверждает,
+      что курс запущен.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-reverse-engineering.patrons-and-course-loop@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1540,6 +2312,18 @@ statements:
       level: LEVEL_U
     also:
     - source_id: s-1f71a3772a5eba5269e4862252aff777d0e0f876c12abf5c054361adbe94f78c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3fd5a2683d9864652481014ed775676f8e0567eef6a84222d1311cb6b59b887e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fc5d2d3308eda159639c8ed886c12fab520b91a389b482207e7b62474d42f57b
       relation: cited
       support: unknown
       availability: unknown
@@ -1560,8 +2344,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     basis: ASRP document
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en/say_ru: the open negative "neither income nor a live course is documented" is replaced
+      by what the front page says, with its date; references added for the investment line (35) and for the course (224).
+      Lines 218, 32 and 229 are right at the pinned commit.'
 - id: uap-reverse-engineering.site-listing
-  revision: 72db77efd57fa47026a6bcb266c40b6b948215377977e3ec5b7d148e98194f41
+  revision: 4ab68cb41c7fdd09eb7cf3b68ec25fb1648dae3816bb71a3578145639edcb15a
   order:
   - id
   - claim
@@ -1576,6 +2364,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: asrp.tech (crawl 2026-07-09) lists the "UAP Reverse Engineering Study" as Active, a "multidisciplinary research
       framework for analysis and theoretical reconstruction of UAP technologies", with a GitHub link under the old repository
@@ -1586,7 +2376,7 @@ statements:
     say_ru: Сайт ASRP показывает исследование UAP как активную исследовательскую программу.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: null
@@ -1612,13 +2402,22 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-d8a589af45fc075a35724ce2275c20c14340f666b88298a7b72a82f027cb441d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: ASRP document (website)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Dated open copy of the page added 2026-12-25: the Internet Archive capture of 2026-07-12,
+      three days after the crawl, shows the same listing.'
 - id: uap-reverse-engineering.k-thesis
-  revision: 03649c7ca838e73afe369a328f698e0c1ca7f6cbd55221a57059d8e5a0c2dc57
+  revision: e2c32efc44712a6bf37864c69f7c8c26c39b82835e3517f78f365b3c9a7dbafa
   order:
   - id
   - claim
@@ -1633,34 +2432,88 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied
-      by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised
-      for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside
-      the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no
-      preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.'
+      by combining percipient reports (one ECP session, 3 percipients; the report''s summary counts 7 of 10 reference parameters
+      as exact matches, while its own parameter table marks an exact answer for 6; blinding compromised for 2 of 3), machine
+      vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid
+      fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent,
+      no lab analysis, and the archive tracks record claims without validating them.'
     status: stated
     external: 'no'
     say_en: 'The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied
-      by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised
-      for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside
-      the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no
-      preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.'
+      by combining percipient reports (one ECP session, 3 percipients; the report''s summary counts 7 of 10 reference parameters
+      as exact matches, while its own parameter table marks an exact answer for 6; blinding compromised for 2 of 3), machine
+      vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid
+      fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent,
+      no lab analysis, and the archive tracks record claims without validating them.'
     say_ru: 'Исследование — разведочный многотрековый хаб (11 треков), который спрашивает, можно ли изучать объект UAP-FRAG-001,
-      сочетая отчёты перципиентов (один сеанс КП, 3 перципиента, совпадает 7 из 10 эталонных параметров, ослепление нарушено
-      у 2 из 3), машинное зрение (заголовочная оценка SigLIP2 0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих
-      ископаемых морских ежей) и архивы; по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации,
-      патента, лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.'
+      сочетая отчёты перципиентов (один сеанс КП, 3 перципиента; сводка отчёта насчитывает 7 точных совпадений из 10 эталонных
+      параметров, а в его же таблице по параметрам точный ответ отмечен для 6; ослепление нарушено у 2 из 3), машинное зрение
+      (заголовочная оценка SigLIP2 0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих ископаемых морских ежей)
+      и архивы; по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента, лабораторного
+      анализа, а архивные треки фиксируют утверждения, но не валидируют их.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:uap-reverse-engineering:t-main
-    supersedes: null
+    supersedes: uap-reverse-engineering.k-thesis@2026-12-07
   measurement: {}
   evidence:
     source:
       source_id: s-33fabfa5073e79820dc1551c651316e8bd9ee9dfa8c499fd82d63708c3e1e6da
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-9cbf56ee1fd122e6ae53c23cc52cf685a29e171710836fbb6a3cd612311a7abf
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8b33644b681d6d9357145dbcd6a0390b161468e52e7755e4154ddc344d8b9391
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-47aaf3a35cd3e910692ab275f9e217fcbf34e765dafe0121298668de25e7557e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-817e72b9a3f90608ffd752f2cc584120c71506c682e30759d631280793dcce25
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-db04565ad942c1719cd29ddab748d32b758f71d13148cfa4f10d7ac9a49bb2ed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a8ca5bf79ecb6eb80ef604f83705fd3376ada52351fb768d0381b25449b985e4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2cddf3483b413879a98f8effd6c4b331b1e7c06c1e09b85df8e04ebcb9102d6a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8cb40c96eadcd46505f25ee4fde4866aacb24e514d52c02dfbc59b05a2689404
       relation: cited
       support: unknown
       availability: unknown
@@ -1674,7 +2527,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
-    note: Thesis of knowledge corner uap-reverse-engineering (asrp-knowledge/1.0), global id uap-reverse-engineering:t-main.
+    note: 'Thesis of knowledge corner uap-reverse-engineering (asrp-knowledge/1.0), global id uap-reverse-engineering:t-main.
+      New version 2026-12-25: ''7 of 10 match'' is now given as the count of the report''s summary, next to the 6 parameters
+      its own table marks as exact; references to the primary report, the control test and the README added.'
+    verified_by: agent:relready-2026-12-25
 - id: uap-reverse-engineering.k-evidence
   revision: 33190110afe9a06807eae92d864dbf80132b8feddae15c59bf49f4565536e2ea
   order:
@@ -1736,7 +2592,7 @@ statements:
       [also sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:85-210]. Recount 2026-12-07/2026-12-21
       matches.'
 - id: uap-reverse-engineering.k-ecp-matches-descriptive
-  revision: a611e901f6f1f591c301c6d9bced13efce572e3b42b235df2970518ff73e18eb
+  revision: f90ce9e0ca01426cbe05e9a142ab9dc11eafb2dafbfd9e9f9e5be83bfa1146f3
   order:
   - id
   - claim
@@ -1751,10 +2607,13 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'The single ECP session shows 7 of 10 reference parameters matching exactly, but this count is descriptive only:
-      the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised
-      for two of three percipients.'
+    claim: 'The validation report of the single ECP session counts 7 of 10 parameters as exact matches for at least one percipient,
+      but its own per-parameter table marks only 6 as exact. Either count is descriptive only: the parameters were scored
+      after the reference was disclosed, three of the exact matches have no matching reference value, and by the report''s
+      own count blinding was compromised for two of three percipients (the first is recorded as partly blind).'
     status: stated
     external: 'no'
     say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference
@@ -1764,7 +2623,7 @@ statements:
       было нарушено.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:uap-reverse-engineering:p-ecp-matches-descriptive
     supersedes: uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07
@@ -1772,6 +2631,43 @@ statements:
   evidence:
     source:
       source_id: s-60d92430a53ab06e92b3d60004e36040a9715ae9c59cd0768987469adbf0f261
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-8b33644b681d6d9357145dbcd6a0390b161468e52e7755e4154ddc344d8b9391
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9cbf56ee1fd122e6ae53c23cc52cf685a29e171710836fbb6a3cd612311a7abf
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-aeb91df277fda05889a9597b640d43cea7da329b0742261a9a4b407e8032f2b4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4ead411908d584ef7b115289d913e34004535ff8a7409843c411e84be56f48f9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-47aaf3a35cd3e910692ab275f9e217fcbf34e765dafe0121298668de25e7557e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7183c714ed8840649b972c551e7cf3c551592f353df9639527920e31850c02d4
       relation: cited
       support: unknown
       availability: unknown
@@ -1790,7 +2686,11 @@ statements:
       New version 2026-12-21 (round 4 narrowing): EN now says "the reference was scored after disclosure" as the source premise
       (claim_en/claim_ru in argument.yaml) does; RU follows the source wording (argument.yaml:91, «эталон оценивался после
       раскрытия»). Review fixes (PR #89): RU aligned with EN and source. Review fixes (PR #89): same-day re-edit: the existing
-      supersedes chain is kept.'
+      supersedes chain is kept. New version 2026-12-25: "Shows 7 of 10 matching exactly" → the report''s summary says 7/10
+      (line 87) but its per-parameter table marks 6 as exact (lines 71-75 and 80); the partial blinding of the first percipient
+      (line 36) is added so that the fact agrees with oq-uap-2; primary lines added to also; say_en and say_ru give no count
+      and stay unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: uap-reverse-engineering.k-vision-no-discrimination
   revision: 888653af8eaa9c13e49c16a4174b17946c812764e9a751a47dbbd4ba45a9a2cc
   order:
@@ -1896,7 +2796,7 @@ statements:
       uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only. New version 2026-12-21 (round 3 verify):
       say_en/say_ru state the verdict instead of the "Critical premise" template.'
 - id: uap-reverse-engineering.k-archives-record-not-validate
-  revision: b540d046ae6882b8a6a9a88f437557a7ec22c482af4aa3b9ab7af03527e5d977
+  revision: a43484cafb059b6192b76126a13ba972a80e7a8f5f6a624a4a82fe9d76c55452
   order:
   - id
   - claim
@@ -1911,21 +2811,27 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate) record claims
-      without validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms
-      is absent, and the released documents give no sensor data or hardware.'
+      without validating them: the study classes central claims of the Lazar account as unfalsifiable with current public
+      evidence and reports no independent replication of the mechanisms described there; in PURSUE Release 01 a substantial
+      fraction of the military mission reports (MISREPs) mark sensor data or imagery as not provided, and there is no recovered
+      propulsion hardware. The PURSUE releases do include infrared sensor videos.'
     status: stated
     external: 'no'
-    say_en: The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public
-      evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in
-      the released materials.
-    say_ru: Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить
-      по открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат
-      данных датчиков или оборудования.
+    say_en: The UAP archive records testimony and claims; it does not validate them. Its review says central claims of the
+      Lazar account cannot be tested against current public evidence and reports no independent replication of the described
+      mechanisms. In PURSUE Release 01 a substantial fraction of the military mission reports mark sensor data or imagery
+      as not provided, and there is no recovered propulsion hardware; the releases do include infrared sensor videos.
+    say_ru: Архив UAP фиксирует свидетельства и утверждения, но не подтверждает их. В обзоре указано, что центральные утверждения
+      Лазара нельзя проверить по нынешним открытым данным, а описанные механизмы не получили независимого воспроизведения.
+      В Релизе 01 PURSUE в существенной доле военных отчётов о вылетах данные датчиков или изображения помечены как непредоставленные,
+      а найденного двигательного оборудования нет; при этом в релизах есть видео с инфракрасных датчиков.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:uap-reverse-engineering:p-archives-record-not-validate
     supersedes: uap-reverse-engineering.k-archives-record-not-validate@2026-12-07
@@ -1933,6 +2839,49 @@ statements:
   evidence:
     source:
       source_id: s-c802dcd2ae22849892645a2898d4e6821947b48bb488ccaf51b3258b4a4a7206
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-efcbe1ef6e25bd0aa2698cec728b19d681b7d802253ae56093faa0a3a4b0f128
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2903c9ae2b799ed84cfc60dc8a565d6b6110f35cfdb9a7d15db1336947c5623a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2053c1430e1f426733913291d84185bf4f8292053610962438c92df0a328a198
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-93192241697611e383944263d8612459fb25c093481c9807ffcd9d0361f51bf3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-99af540189f1f44fc60fd5c29a9e1f9390065b3e0e3c29355b2cc84885252ea8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-74273693dd4b9cce5a2f5c33cfd404a2c927876d514d627cd6cfa52234775b5f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-41ff3a794dcf2858274aa7caaadfeaa7d4ac142919cea8c936d8fe1c596e3948
       relation: cited
       support: unknown
       availability: unknown
@@ -1949,7 +2898,11 @@ statements:
     note: 'Global id uap-reverse-engineering:p-archives-record-not-validate; supports: uap-reverse-engineering:f-lazar-chernobrov-core-lazar-honest-assessment-consistency,
       uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence, uap-reverse-engineering:f-lazar-chernobrov-core-lazar-no-public-replication-of-mechanisms,
       uap-reverse-engineering:f-pursue-archive-r01-no-sensor-data-no-hardware, uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed.
-      New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+      New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
+      New version 2026-12-25: "The released documents give no sensor data" was wrong: the PURSUE releases include infrared
+      sensor videos; the source limits "not provided" to a substantial fraction of Release 01 mission reports (MISREPs) and
+      the hardware statement to Release 01; the unfalsifiable and not-replicated statements concern the Lazar account.'
+    verified_by: agent:relready-2026-12-25
 - id: uap-reverse-engineering.k-sources
   revision: 1b50718b17023d20e57da60b83649fd9ae49452f2b9ac4f91dfcca6402ffda3d
   order:
@@ -2012,7 +2965,7 @@ statements:
       [also sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:4-7951]. Recount 2026-12-07/2026-12-21
       matches when sources are selected by the core findings'' references.'
 - id: uap-reverse-engineering.k-context
-  revision: 217fdf0fa89f8f979f3e1dabe19a38e69297ba9191b0ce4117674e0c2ce7120d
+  revision: f9218080c2f33efb085a3f484d0ec342bfcc41edca74e60450849b4b104163d2
   order:
   - id
   - claim
@@ -2027,34 +2980,70 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general
       methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP
-      science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by
-      researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001,
+      science), and none tests this object. The opposing works are two meta-analyses and one umbrella review of meta-analyses
+      on remote viewing and psi, one assessment of the evidence and one quasi-experiment with mixed results, mostly written
+      by researchers of the field; they would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001,
       ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.'
     status: stated
     external: 'no'
     say_en: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general
       methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP
-      science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by
-      researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001,
+      science), and none tests this object. The opposing works are two meta-analyses and one umbrella review of meta-analyses
+      on remote viewing and psi, one assessment of the evidence and one quasi-experiment with mixed results, mostly written
+      by researchers of the field; they would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001,
       ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.'
     say_ru: 'Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие
       работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука
-      о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном
-      авторов из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001,
+      о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — два метаанализа и один зонтичный обзор метаанализов
+      по дистанционному видению и пси, одна оценка доказательств и один квазиэксперимент со смешанными результатами, в основном
+      авторов из самой области; они придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001,
       об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:uap-reverse-engineering:t-main
-    supersedes: null
+    supersedes: uap-reverse-engineering.k-context@2026-12-07
   measurement: {}
   evidence:
     source:
       source_id: s-03100bd9553fcddda678ef9142f8212f0150349cd0d69773b49d4d4e30e17583
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a585b6bb9dcae93db8247292f2b12a4320ac13c6d4d285de613bad9df908817a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0e71cdbbfc04aacb7234e7607022849f0162fb57b98e0fac2422e4730bf2f236
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f109d6be1ead2526dbd3b9756f16c0f62d302ad580e0fd578fb3bd86c5b3f9b5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-033c79618a87efcc30f3e9b2a03db2b5564d03a5a88863dfd5dc27d142c519df
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1a01bf23aea4191e670403f70a849335dd567c96939e375b92082f70e4d2e77d
       relation: cited
       support: unknown
       availability: unknown
@@ -2068,7 +3057,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
-    note: 'Independent literature for the thesis: 5 for, 5 against (ADR-0007 D8; a sample, not a full review).'
+    note: 'Independent literature for the thesis: 5 for, 5 against (ADR-0007 D8; a sample, not a full review). New version
+      2026-12-25: The five opposing works were all called meta-analyses; the list in the same file holds two meta-analyses,
+      one umbrella review, one assessment and one quasi-experiment with mixed results.'
+    verified_by: agent:relready-2026-12-25
 - id: uap-reverse-engineering.course-in-development-2026-12-21
   revision: e69c1aa7483d7a93a1c3b3f4bbaf9b0adb593c8743ef3f067f0e2c914858962c
   order:
@@ -2150,7 +3142,7 @@ statements:
       New version 2026-12-21 (repin): catalog 1.1.2 (d08cf18) changed frame esoteric -> research (yaml:8) and reworded the
       caveat (yaml:14); claim and say now follow the pinned text'
 - id: uap-reverse-engineering.reanalysis-score
-  revision: 114976e78d2f5ae8e9272b4b7963164a5edc5e365e0ca924163f603dbeee9902
+  revision: 406d4d41564585d818cbb54d35f47f4f72d423c8af6703f12ae587f6881dfc70
   order:
   - id
   - claim
@@ -2166,6 +3158,8 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - verified_by
+  - note
   assertion:
     claim: The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995.
       The image score falls within the control range and cannot establish origin.
@@ -2177,7 +3171,7 @@ statements:
       Оценка изображения находится в пределах контрольного диапазона и не позволяет установить происхождение.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: null
@@ -2203,6 +3197,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-621022e36a1371ab158395d8ab30fac0ca615fab0a377ffcccf65c4cbd53bd4b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -2216,8 +3216,10 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:34
       metric: U05
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer added 2026-12-26: the report''s own conclusion on origin, :241.'
 - id: uap-reverse-engineering.reanalysis-sd
-  revision: 37e7d9b068495fdf09b0c72472be1066f90bbd683ec630a50b6d3c11e0dfad18
+  revision: 8e215baae28f53b92bb36cbd72c75dd521637271eb3007105b3ee7c2754dc2ec
   order:
   - id
   - claim
@@ -2233,24 +3235,26 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - verified_by
+  - note
   assertion:
-    claim: The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set
-      of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying
-      the reported SD requires the individual scores.
+    claim: The report labels the SD of 0.1738 for five controls as a population SD (divisor n). Recalculation from the five
+      individual scores printed in the same report (0.9870, 0.7801, 0.7420, 0.7068, 0.4441) gives the same 0.1738 with divisor
+      n and 0.1943 with divisor n−1. This checks the arithmetic, not the scores themselves.
     status: stated
     external: caveat
-    say_en: The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set
-      of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying
-      the reported SD requires the individual scores.
+    say_en: The report labels the SD of 0.1738 for five controls as a population SD (divisor n). Recalculation from the five
+      individual scores printed in the same report (0.9870, 0.7801, 0.7420, 0.7068, 0.4441) gives the same 0.1738 with divisor
+      n and 0.1943 with divisor n−1. This checks the arithmetic, not the scores themselves.
     say_ru: В отчёте SD = 0,1738 для пяти контролей обозначено как стандартное отклонение генеральной совокупности (делитель
-      n). Для одного невзвешенного набора контрольных оценок из опубликованных диапазона и среднего следует, что при делителе
-      n−1 SD превышает 0,1924 даже с учётом округления. Для проверки опубликованного SD нужны отдельные оценки.
+      n). Пересчёт по пяти отдельным оценкам, напечатанным в том же отчёте (0,9870; 0,7801; 0,7420; 0,7068; 0,4441), даёт
+      те же 0,1738 при делителе n и 0,1943 при делителе n−1. Это проверка арифметики, а не самих оценок.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: uap-reverse-engineering.reanalysis-sd@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -2261,13 +3265,13 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-9a10966ae4edd20ef272e5d53ddbe9788c9e31abdb6cf89fb835b2467dbd42d8
+    - source_id: s-898d7e0ee87682c8b7ec7254c51c5662fe05609e9150f35f005f219d7285b4cc
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-713948cdc04f299ac00f2c3d9c4b5df891ebf0e0f5f3770c939c9ddd11592b74
+    - source_id: s-394ee2bbb1d770e676a47ba826deb6d97e29ff520f86cdd6ccc02de6b4502bd5
       relation: cited
       support: unknown
       availability: unknown
@@ -2286,8 +3290,12 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:39
       metric: U10
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The text said that verifying the SD requires the individual scores, but the report prints
+      them (lines 72-76); the bound "above 0.1924" is replaced by the recalculated values 0.1738 (divisor n) and 0.1943 (divisor
+      n−1); the link to an earlier copy of this memory is removed because it is not a source for them.'
 - id: uap-reverse-engineering.current-status
-  revision: 7cc9ce4f8ab94f6ed5e386b000838e773daef7d27c2e5c6ab5774f6e9987b21e
+  revision: d0b39b368172c70200969be83c7017f2790190fea442dd049ad61f03ca08df9f
   order:
   - id
   - claim
@@ -2301,21 +3309,29 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The study repository labels itself active, and the Research Hub lists its status as descriptive results. One percipient
-      session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
+    claim: The study repository labels itself active, and the Research Hub lists its status as descriptive results. The study's
+      one experiment, a single session with 3 percipients, is descriptive; in the AI control test of 2026-04-09 one image
+      classifier could not statistically distinguish the object from five real sea-urchin fossils by appearance alone, which
+      does not settle what the object is.
     status: proven
     external: caveat
-    say_en: The study repository labels itself active, and the Research Hub lists its status as descriptive results. One percipient
-      session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
-    say_ru: Репозиторий исследования помечен как активный; Research Hub указывает статус «описательные результаты». Единственная
-      сессия с перципиентами описательная, а контрольный тест ИИ 2026-04-09 не отличил объект от окаменелостей.
+    say_en: The study repository labels itself active, and the Research Hub lists its status as descriptive results. The study's
+      one experiment, a single session with 3 percipients, is descriptive; in the AI control test of 2026-04-09 one image
+      classifier could not statistically distinguish the object from five real sea-urchin fossils by appearance alone, which
+      does not settle what the object is.
+    say_ru: Репозиторий исследования помечен как активный; Research Hub указывает статус «описательные результаты». Единственный
+      эксперимент исследования, одна сессия с 3 перципиентами, описательный; в контрольном тесте ИИ 2026-04-09 один классификатор
+      изображений не смог статистически отличить объект от пяти настоящих окаменелостей морских ежей только по внешнему виду,
+      и это не решает, что это за объект.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: uap-reverse-engineering.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -2344,8 +3360,18 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-621022e36a1371ab158395d8ab30fac0ca615fab0a377ffcccf65c4cbd53bd4b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 88dbafcbc30f85dd9ec45c9bfa4a31b9e9af68ad56958f360f99a96df5b17ab3
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The control-test sentence now carries the limits of the source (one image classifier, five
+      fossils, appearance alone, question not settled); the session is named as the study''s one experiment. README.md:13
+      is right at the pinned commit and is kept.'
+checksum: 8ab8169a85173d6ba86d9a3c332f7b7d73b84ccf2fa858ef6a931b6180c7222f

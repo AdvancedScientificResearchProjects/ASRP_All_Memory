@@ -9,17 +9,23 @@ metadata:
   visibility: public
 sources:
   s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  s-00538d94ad2d60f7dbb58623127f6cd33fa76d163de2345a1e6717caeee4be5f: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:9-10
+  s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
   s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:235
   s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:363
+  s-1ec6845f09fc316b127416a70817a45c99aa6bde3981459f09c44b24f1c6ab63: sources/research-hub/docs/studies/hyperbolic-saccharomyces.md:34
   s-04197a6ba31e0ed9bd2d30434781cac57bc16c1987a664c2cf9680280bb43349: https://doi.org/10.3390/bios13060595
   s-70a0aa28fc0e6cd49eea2a049879092e66156b92aadbd6c4f2f5fb8603e82965: https://api.crossref.org/works/10.3390/bios13060595
   s-93c51296e38d06d35e0fc39fee2d2a70ea8edb66336fc5e69a7d80944a8ec52a: https://pubmed.ncbi.nlm.nih.gov/37366960/
   s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660: https://api.osf.io/v2/nodes/jgt3h/
   s-23e0473fb19ab475f57b02b864e0ab931df13ea603d56c1fd5cf8b48db45fa66: https://api.osf.io/v2/guids/vxkum/
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
+  s-ddc88eaddcdb984d7a3526a555fb7135c6405d798fda92ec8ebc7797f41b00b9: https://api.osf.io/v2/nodes/jgt3h/registrations/
+  s-527bd18016443094b964a9176e965cdaf6ca8a7245242f8d26a60dbfff894894: https://api.osf.io/v2/nodes/jgt3h/contributors/
+  s-e45fc0a7ed51caa009b85222e81ae85643b0f8cfbfa4787fd7df7c8fb017914a: https://asrp.tech/en/researches/Hyperbolic_Field_Daat_Crystal_Study
 statements:
 - id: hyperbolic-field.no-independent-replication
-  revision: 12567243afc701887afb7f5c6b77f98ef77ff1107ecbfe055f0c89fa4436dd3a
+  revision: e247028428ad6a2682265d55d3faf40f74d38b7ad85cf5da7e4dd68bf0ab5eb6
   order:
   - id
   - claim
@@ -34,17 +40,24 @@ statements:
   - origin
   - verified_by
   - note
+  - also
   assertion:
-    claim: The field results are published in a self-published article, DOI 10.66082/asrp-2026-003; its authors call the conclusions
-      preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter is proprietary
-      so external replication is not possible.
+    claim: The field results are published in a self-published article, DOI 10.66082/asrp-2026-003 (June 2026); its authors
+      call the conclusions preliminary, name small samples and the sign-flipped yeast cycle among the fundamental limits,
+      and state that, because the field physics is proprietary and the key emitter parameters are not disclosed, independent
+      reproduction by an external group from the published data is precluded. For the blood-plasma part the article says that
+      no independent multi-laboratory reproduction exists yet.
     status: proven
     external: ok
-    say_en: Results so far are preliminary, self-published, and not independently replicated.
-    say_ru: Результаты предварительные, самоопубликованные и независимо не воспроизведены.
+    say_en: ASRP's hyperbolic-field results are published in a self-published article of June 2026 (DOI 10.66082/asrp-2026-003).
+      Its authors call the conclusions preliminary and say that an outside group cannot reproduce the work from the published
+      data. For the blood-plasma part the article says that no independent multi-laboratory reproduction exists yet.
+    say_ru: Результаты ASRP по гиперболическому полю изданы в самоопубликованной статье за июнь 2026 г. (DOI 10.66082/asrp-2026-003).
+      Авторы называют выводы предварительными и пишут, что по опубликованным данным внешняя группа не может воспроизвести
+      работу. О части с плазмой крови в статье сказано, что независимого воспроизведения в нескольких лабораториях пока нет.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G2
     supersedes: hyperbolic-field.no-independent-replication@2026-11-19
@@ -53,18 +66,34 @@ statements:
     source:
       source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-00538d94ad2d60f7dbb58623127f6cd33fa76d163de2345a1e6717caeee4be5f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: "the only publication" goes beyond what was checked.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: "the only publication" goes beyond what was checked. New version 2026-12-25: "External
+      replication is not possible" -> "precluded from the published data" (content.en.md:137); the absence of independent
+      reproduction is limited to the plasma part and to the article of June 2026, as in content.en.md:41; references added
+      for the DOI and self-publication (:9-10).'
 - id: hyperbolic-field.plasma-yeast-dependency
-  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  revision: 6ec7c32fdd4c96edc6bf2033e9465b9767024f64d985ead1f5a8a79b21b86db2
   order:
   - id
   - claim
@@ -81,22 +110,25 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma
-      README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import).'
+    claim: 'Wording differs: the yeast README says the yeast study depends on the plasma study for the meaning of channels
+      19 and 21 (channels of the hyperbolic-field emitter); the plasma README says the studies are siblings and no code or
+      data is imported. Both can hold (concept dependency, not code import).'
     status: open
     external: caveat
-    say_en: 'The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while
-      the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency,
-      not a code import.'
-    say_ru: 'README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а
-      README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость
-      по концепции, а не импорт кода.'
+    say_en: 'The README of ASRP''s yeast study says it depends on the blood plasma study for the meaning of channels 19 and
+      21 of the hyperbolic-field emitter. The README of the plasma study says the studies are siblings and no code or data
+      from one is imported into another. Both can hold: the first is about what the channels mean, the second about code and
+      data.'
+    say_ru: 'В README исследования дрожжей ASRP сказано, что оно зависит от исследования плазмы крови в том, что означают
+      каналы 19 и 21 излучателя гиперболического поля. В README исследования плазмы сказано, что эти исследования родственные
+      и ни код, ни данные одного не импортируются в другое. Оба утверждения могут быть верны: первое — о значении каналов,
+      второе — о коде и данных.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G2
-    supersedes: hyperbolic-field.plasma-yeast-dependency@2026-11-20
+    supersedes: hyperbolic-field.plasma-yeast-dependency@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -113,14 +145,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-1ec6845f09fc316b127416a70817a45c99aa6bde3981459f09c44b24f1c6ab63
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-21 (round 4 narrowing): say names the discrepancy between the two READMEs instead of presenting
       it as resolved. Review fixes (PR #89): EN/RU use the claim contrast (concept dependency, not code import); "independent"
-      dropped.'
+      dropped. New version 2026-12-25: Wording 2026-12-25: say lines name the studies and the emitter channels so that they
+      can be quoted alone; meaning unchanged; source for "emitter" added.'
 - id: hyperbolic-field.zafar-doi-not-asrp
   revision: fda03f1e6476d4771301ac3aec0af2a26fd6a8ece1de828080b7867fc841a5c5
   order:
@@ -186,7 +225,7 @@ statements:
       on 2026-12-21 Crossref title and authors match and both authors list Adam Mickiewicz University (Poznan); PubMed record
       added.'
 - id: hyperbolic-field.osf-jgt3h-live-2026-11-20
-  revision: d0a8e7380cf56a7231ce6baef82eb5d82987391284214a520fb5b5ee2ae18a86
+  revision: 1c4c3035ed94537d9eca1c0890b91daab25bae7786688358b4c3d09910225e3b
   order:
   - id
   - claim
@@ -201,49 +240,75 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (not a registration) titled as the
       yeast fermentation study, created 2026-03-28, with 0 registrations attached; vxkum is a registration identifier whose
-      record is not publicly readable (authentication required); m9h6g, cited as the DAAT protocol, is the user account that
-      owns jgt3h. So jgt3h belongs to the yeast study, not to plants or fish caviar, and none of the three identifiers shows
-      a publicly readable registration.'
+      record is not publicly readable (authentication required); m9h6g, cited as the OSF record of the DAAT study, is a user
+      account, one of the contributors with admin permission on jgt3h (contributor list read 2026-12-25). So jgt3h belongs
+      to the yeast study, not to plants or fish caviar, and none of the three identifiers shows a publicly readable registration.'
     status: open
     external: 'no'
-    say_en: JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly
-      readable OSF registration is not confirmed.
-    say_ru: JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического
-      поля имеют публично читаемую регистрацию OSF, не подтверждено.
+    say_en: 'Checked through the public OSF API on 20 November 2026: jgt3h is a public OSF project of the yeast study, not
+      a registration; the record of vxkum is not publicly readable; m9h6g is a user account. None of the three identifiers
+      shows a publicly readable registration.'
+    say_ru: 'Проверка через открытый API OSF 20 ноября 2026 года: jgt3h — публичный проект OSF исследования дрожжей, а не
+      регистрация; запись vxkum публично не читается; m9h6g — учётная запись пользователя. Ни один из трёх идентификаторов
+      не является регистрацией, которую можно открыть публично.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-field.osf-jgt3h-live-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-23e0473fb19ab475f57b02b864e0ab931df13ea603d56c1fd5cf8b48db45fa66
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ddc88eaddcdb984d7a3526a555fb7135c6405d798fda92ec8ebc7797f41b00b9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-527bd18016443094b964a9176e965cdaf6ca8a7245242f8d26a60dbfff894894
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e45fc0a7ed51caa009b85222e81ae85643b0f8cfbfa4787fd7df7c8fb017914a
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: f3ba7e39c07f9a66b76ebc2319a099cb01fdb01c8933a66c027a3be5df50e594
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: M9h6g: "the user account that owns jgt3h" -> "one of the contributors with admin permission";
+      the quotes no longer speak about all hyperbolic-field studies, because the check covered three identifiers and the plasma
+      study lists a publicly readable registration (gwa9e). Also: say_ru brought to say_en and the claim: the last sentence
+      spoke of all hyperbolic-field studies, now only of the three identifiers checked; vxkum is named as a registration identifier.
+      The API gives the same state on 2026-12-26.'
+checksum: 24b301c7bb92b822be5dc1acae1f7daedd77be67d10acc362e5a58f401316443

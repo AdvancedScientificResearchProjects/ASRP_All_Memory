@@ -13,7 +13,7 @@ sources:
   s-5fdc304947f9e3d04cdd648e00d72f1a69c869669c8a015280e13df6573dd40e: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full
 statements:
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.record
-  revision: 771708f34474efe8b4f0292b80ea65e949cb15825311073bd5daa38b87d604e1
+  revision: 727a9a0a02178c5004863a1cec9fd130a29f48a46f829b14ebd73f61e7897185
   order:
   - id
   - claim
@@ -27,18 +27,19 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 32670163, PMC7332853): Frontiers in Psychology 11:1383, 26 June 2020.'
     status: proven
     external: caveat
     say_en: 'External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383.'
-    say_ru: 'Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383.'
+    say_ru: 'Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-erlacher-stumbrys-2020-wbtb-mild.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -52,7 +53,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The DOI is added to say_ru, so that both languages give the same reference.'
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding
   revision: 42aa461ccb40ff6733d6189021478273819a1677f0e16fe904005cc10247a2d4
   order:
@@ -168,4 +170,4 @@ statements:
     note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-21
       (round 4 not_supported recheck): sample described as mainly students; group sizes and nights per Table 1 and Participants
       (MILD groups 11, 15 and 14, one night each; control 11, two non-consecutive nights).'
-checksum: 4acbf07f2f98b57ee5c0e62808b398dffb95d8d5c121a2003ef35a80972b940c
+checksum: db8fec9b1dc0a3e89e7d916632b840ab8b6aff676d42b9f9030203efce421043

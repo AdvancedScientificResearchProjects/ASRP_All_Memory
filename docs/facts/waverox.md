@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `waverox.partner-collaborations-page`
 
-Waverox (neurointerface / cognitive analytics) is co-mentioned with another neurointerface maker on the collaborations page (neurophysiological studies); no repo docs.
+The ASRP collaborations page has one joint entry "Neiry / Waverox", described as a group of companies specializing in neurointerfaces (cognitive analytics and neurophysiological research), with which ASRP says it develops projects. An ASRP media article says that the Neiry brand is called "WaveRox" in the American market.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
-- **Say (EN):** Waverox is listed as a collaboration partner on the ASRP site.
-- **Говорить (RU):** Waverox указан как партнёр на сайте ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The ASRP site lists "Neiry / Waverox", which it describes as a group of companies specializing in neurointerfaces, among its collaborations (page read on 25 December 2026). This is ASRP's own statement.
+- **Говорить (RU):** Сайт ASRP указывает среди своих коллабораций «Neiry / Waverox» и описывает их как группу компаний, специализирующихся на нейроинтерфейсах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
+- **Replaces:** `waverox.partner-collaborations-page@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

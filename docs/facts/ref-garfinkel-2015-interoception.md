@@ -18,7 +18,7 @@ The paper separates interoceptive accuracy (objective performance), sensibility 
 - **Source:** https://doi.org/10.1016/j.biopsycho.2014.11.004
 - **Say (EN):** A felt sensation is a self-report, which Garfinkel et al. (2015) distinguish from measured interoceptive accuracy.
 - **Говорить (RU):** Ощущение — это самоотчёт; Garfinkel и др. (2015) отличают его от измеренной интероцептивной точности.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-garfinkel-2015-interoception.record"></a>
 <a id="ref-garfinkel-2015-interoception.record"></a>
@@ -27,8 +27,9 @@ The paper separates interoceptive accuracy (objective performance), sensibility 
 
 Crossref: Biological Psychology 104:65-74, January 2015; authors Garfinkel, Seth, Barrett, Suzuki, Critchley; 1 554 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.biopsycho.2014.11.004
 - **Say (EN):** External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65.
-- **Говорить (RU):** Внешняя работа: Garfinkel и др., 2015, Biol. Psychol.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Garfinkel и др., 2015, Biol. Psychol. 104:65.
+- **Replaces:** `ref-garfinkel-2015-interoception.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

@@ -11,7 +11,7 @@ sources:
   s-13a7b79758293b3a063394ce94edf25bb715fa025fafcc9ab7e6ae43bf459f8e: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:43
 statements:
 - id: asrp-trademark-kz-94456.logo-mark
-  revision: 2d94316577a49f36e9ec13100947f3df48fb144adbd625786d180b2368f45ec7
+  revision: 8f67c806c097fc54fafa2f30e5997532db64a16c1ee334bb3d3e82ec970103a4
   order:
   - id
   - claim
@@ -26,31 +26,35 @@ statements:
   - say_ru
   - supersedes
   assertion:
-    claim: KZ trademark No. 94456 (RGP National Institute of Intellectual Property, Ministry of Justice of KZ, 2024-09-30)
-      covers the ASRP logo, not a product (verified media-documents/asrpart 2026-07-14).
+    claim: A caption in an ASRP.media article says the ASRP logo is an officially registered trademark, certificate No. 94456,
+      issued by the RGP National Institute of Intellectual Property of the Ministry of Justice of the Republic of Kazakhstan,
+      2024-09-30. It concerns the logo, not a product.
     status: proven
     external: ok
-    say_en: Kazakhstan trademark 94456 protects the ASRP logo, not a product.
-    say_ru: Товарный знак РК № 94456 защищает логотип ASRP, не продукт.
+    say_en: According to ASRP's own media site, the ASRP logo is a registered trademark in Kazakhstan, certificate No. 94456
+      of 30 September 2024; this concerns the logo, not a product.
+    say_ru: По сообщению собственного медиа ASRP, логотип ASRP зарегистрирован как товарный знак в Казахстане, свидетельство
+      № 94456 от 30 сентября 2024 года; речь о логотипе, а не о продукте.
   qualifiers:
     as_of: '2024-09-30'
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: asrp-trademark-kz-94456.logo-mark@2024-09-30
   measurement: {}
   evidence:
     source:
       source_id: s-13a7b79758293b3a063394ce94edf25bb715fa025fafcc9ab7e6ae43bf459f8e
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-    note: 'Primary: article reproduces certificate No. 94456 of 30.09.2024 (logo). The registry text index lists the holder
-      as the individual Banchenko, not ASRP LLC.'
-checksum: 92578e0e436da69f86a59a64721766ae4e6814446b72750da06003b692ff4d3e
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The source is a caption in an ASRP.media article: it prints the number, issuer and date
+      of certificate No. 94456 of 30.09.2024 (logo) and does not reproduce the certificate. The registry text index lists
+      the holder as the individual Banchenko, not ASRP LLC.'
+checksum: c65bc3494dd423cc59a720a039eecfad457aaa1e85f0c707bedd08753690faad

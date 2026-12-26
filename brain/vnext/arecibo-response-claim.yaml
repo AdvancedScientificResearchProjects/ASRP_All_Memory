@@ -254,7 +254,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arecibo-response-claim.silicon-life-link
-  revision: 9b153d81a9136102e0be7bf3e06ccdc3eef08d943a74cdb31893c0d9ee01a4b1
+  revision: 32074b19c5ca37814251e07d573375cc8f1df104a4c4d9ad26b8fb52a3b407a0
   order:
   - id
   - claim
@@ -269,39 +269,42 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: In part ten the author ties the reply (human-like molecular structure, different DNA spiral) to silicon-based life
-      research from 1969.
+    claim: In part ten the author sets the reply, which he presents as a message from another civilization (molecular structure
+      identical to the human one, a different DNA spiral), next to theories of silicon-hydrogen life and to research, dated
+      1969 in the text, on the role of silicon in carbon-based life.
     status: stated
     external: 'no'
-    say_en: He links the reply to silicon-biology research.
-    say_ru: Он связывает ответ с исследованиями кремниевой биологии.
+    say_en: He sets the reply next to theories of silicon-based life and to 1969 research on silicon in carbon-based life.
+    say_ru: Он ставит ответ рядом с теориями кремниевой жизни и с исследованием 1969 года о роли кремния в углеродной жизни.
   qualifiers:
     as_of: '2021-06-30'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: arecibo-response-claim.silicon-life-link@2021-06-30
   measurement: {}
   evidence:
     source:
       source_id: s-750a71b6c826599ad8ae2c249e09c91a1d5f86eacd6114648f534e6dfb17ecb1
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-fd53d141ffc5a233ed3ade5cbe71f8927bbf8ecbe89f217d8be523b1613a9886
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-ce6a93ad42aa3a409ccd4bf057c9e1a7405d07e22bd8365d2fbacaa57c618123
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -312,4 +315,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 35381273a006a588195c93867d4f9f955e659fdad74e740ee13287320862cd03
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Silicon-based life research from 1969" corrected: the 1969 work named in the text is about
+      silicon in carbon-based life, silicon-hydrogen life is mentioned apart as theories without a date; "human-like" → "identical
+      to the human one", as in the text.'
+checksum: 7ba3b8d59b52f9aab8f1ce991518a13c994e0286f2ada90671b1df8ba0be7d9b

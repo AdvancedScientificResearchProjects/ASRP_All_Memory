@@ -9,14 +9,14 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `theta-hackathon-berlin.c12-win`
 
-Not for outside use (status: open): No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither a win nor its absence.
+Not for outside use (status: open): It is not confirmed that the forecasting system GFS won the Theta EuroCon 2025 hackathon: the organiser's page, read on 25 December 2026, names seven placed projects (first to fourth place), and GFS is not among them. Do not state a win.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-08-11 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-08-11 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Not for outside use (status: open): No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither a win nor its absence.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни победу, ни её отсутствие.
+- **Say (EN):** Not for outside use (status: open): It is not confirmed that the forecasting system GFS won the Theta EuroCon 2025 hackathon: the organiser's page, read on 25 December 2026, names seven placed projects (first to fourth place), and GFS is not among them. Do not state a win.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Победа системы прогнозирования GFS на хакатоне Theta EuroCon 2025 не подтверждена: на странице организатора, прочитанной 25 декабря 2026 года, названы семь проектов, занявших места с первого по четвёртое, и GFS среди них нет. Не утверждать победу.
 - **Replaces:** `theta-hackathon-berlin.c12-win@2026-08-11`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-theta-hackathon-berlin.gfs-presented-2025-09-11"></a>
 <a id="theta-hackathon-berlin.gfs-presented-2025-09-11"></a>
@@ -33,7 +33,7 @@ ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin o
 - **Say (EN):** ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
 - **Говорить (RU):** По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
 - **Replaces:** `theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-theta-hackathon-berlin.linkedin-post-third-place-wording"></a>
 <a id="theta-hackathon-berlin.linkedin-post-third-place-wording"></a>
@@ -49,4 +49,4 @@ ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L18
 - **Say (EN):** ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place for GFS.
 - **Говорить (RU):** Пост ASRP в LinkedIn (около 14 сентября 2025) сообщает, что команда представила GFS в Берлине и что 12 сентября объявили обладателя третьего места. В сохранённых цитатах не сказано, кто его занял; независимых подтверждений места для GFS нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

@@ -11,11 +11,11 @@ Around these facts: [story page](../../pages/projects/pub-reincarnation.md) · [
 
 Not for outside use (status: documented): The article separates documented material from speculation and says which claims have no academic support.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-002
 - **Say (EN):** Not for outside use (status: documented): The article separates documented material from speculation and says which claims have no academic support.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья отделяет задокументированное от спекулятивного и указывает, какие утверждения не имеют академической поддержки.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-reincarnation.cites-own-papers"></a>
 <a id="pub-reincarnation.cites-own-papers"></a>
@@ -24,11 +24,11 @@ Not for outside use (status: documented): The article separates documented mater
 
 The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dream induction, dream synchronisation by its OSF DOI, the forecasting paper), the OSF framework preregistration osf.io/gwa9e and the Arcanum12th platform (references 44-47 and 99, as listed in the journal guide).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
 - **Say (EN):** The 2026 theory article builds on ASRP's three earlier dream papers.
 - **Говорить (RU):** Теоретическая статья 2026 года опирается на три более ранние статьи ASRP о сновидениях.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-reincarnation.doi"></a>
 <a id="pub-reincarnation.doi"></a>
@@ -44,73 +44,77 @@ The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dr
 - **Source:** https://doi.org/10.66082/asrp-2026-002
 - **Say (EN):** Theoretical article, self-published by ASRP (DOI 10.66082/asrp-2026-002).
 - **Говорить (RU):** Теоретическая статья, опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-002).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-reincarnation.predictions-p1-p4"></a>
 <a id="pub-reincarnation.predictions-p1-p4"></a>
 
 ### `pub-reincarnation.predictions-p1-p4`
 
-Not for outside use (status: documented): The article proposes experiments that could test parts of its argument; none has been carried out.
+Not for outside use (status: documented): The article proposes experiments that could test parts of its argument; it reports none as carried out, and the public journal repository shows none.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** Not for outside use (status: documented): The article proposes experiments that could test parts of its argument; none has been carried out.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает эксперименты, которые могли бы проверить части её доводов; ни один не проведён.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** Not for outside use (status: documented): The article proposes experiments that could test parts of its argument; it reports none as carried out, and the public journal repository shows none.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает эксперименты, которые могли бы проверить части её доводов; о проведении какого-либо из них в ней не сообщается, и в публичном репозитории журнала таких экспериментов нет.
+- **Replaces:** `pub-reincarnation.predictions-p1-p4@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-reincarnation.published-2026-05-17"></a>
 <a id="pub-reincarnation.published-2026-05-17"></a>
 
 ### `pub-reincarnation.published-2026-05-17`
 
-Publication #9 'Reincarnation...' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.
+The theoretical article 'Reincarnation as an Object of Interdisciplinary Research...', DOI 10.66082/asrp-2026-002, is dated 2026-05-17 in the journal's public record; it is self-published.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-05-17 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-05-17 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, no peer review documented).
-- **Говорить (RU):** Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание, рецензирование не задокументировано).
+- **Say (EN):** A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published; the journal's public record, checked on 25 December 2026, documents no peer review).
+- **Говорить (RU):** Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание; в открытой записи журнала на 25 декабря 2026 г. рецензирование не задокументировано).
 - **Replaces:** `pub-reincarnation.published-2026-05-17@2026-05-17`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-reincarnation.speculative-disclaimer"></a>
 <a id="pub-reincarnation.speculative-disclaimer"></a>
 
 ### `pub-reincarnation.speculative-disclaimer`
 
-Aspect five opens with a boxed disclaimer: the model 'is not an empirically confirmed scientific theory, has no direct experimental verification and is treated as a philosophical-metaphysical ontology'; it uses Kabbalistic Sefirot and channels and the authors' own terms (monad, observer, rays of attention, karmic core, assemblage point, allies), and 'the authors do not assert scientific correlates of these terms'. Every subsection of section 7 is headed '(speculative section; see disclaimer)'.
+Aspect five opens with a disclaimer set as an indented italic block: the model 'is not an empirically confirmed scientific theory, has no direct experimental verification and is treated as a philosophical-metaphysical ontology'; it uses Kabbalistic Sefirot and channels and the authors' own terms (monad, observer, rays of attention, karmic core, assemblage point, allies), and 'the authors do not assert scientific correlates of these terms'. Every subsection of section 7 is headed '(speculative section; see disclaimer)'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** The article marks its metaphysical model as speculative and says it has no experimental verification.
-- **Говорить (RU):** Статья помечает свою метафизическую модель как спекулятивную и не имеющую экспериментальной проверки.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The article marks its metaphysical model as speculative and says it has no direct experimental verification.
+- **Говорить (RU):** Статья помечает свою метафизическую модель как спекулятивную и не имеющую прямой экспериментальной проверки.
+- **Replaces:** `pub-reincarnation.speculative-disclaimer@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-reincarnation.structure-five-aspects"></a>
 <a id="pub-reincarnation.structure-five-aspects"></a>
 
 ### `pub-reincarnation.structure-five-aspects`
 
-The full text exists only as a 34-page Russian PDF (about 200,000 characters, reference numbers up to 216). It is a review essay in five 'aspects' (archetypal narratives; biophysical carriers with the tukdam literature; network model; UAP and near-death literature; a multidimensional ontology) plus a section on legal and social implications, a testable-predictions section, limitations and a conclusion. It reports no experiment or data of ASRP's own.
+The full text exists only as a 34-page Russian PDF (about 200,000 characters, reference numbers up to 216). It is a review essay in five 'aspects' (archetypal narratives; biophysical carriers with the tukdam literature; network model; UAP and near-death literature; a multidimensional ontology) plus a section on legal and social implications, a testable-predictions section, limitations and a conclusion. It presents no new experiment; it refers to results of other ASRP work: on p. 10 it says that the authors of one cited paper (reference 46) assess their own empirical results as inconclusive, and on p. 17 it mentions changes that it says are observed in ASRP's experimental programme with plants and blood plasma samples.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it contains no experiment.
-- **Говорить (RU):** Теоретический обзор на 34 страницах о том, как разные дисциплины обсуждают реинкарнацию; экспериментов в нём нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it presents no new experiment.
+- **Говорить (RU):** Теоретический обзор на русском языке, 34 страницы, о том, как разные дисциплины обсуждают реинкарнацию; новых экспериментов в нём нет.
+- **Replaces:** `pub-reincarnation.structure-five-aspects@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-reincarnation.tarot-section-no-predictive-claim"></a>
 <a id="pub-reincarnation.tarot-section-no-predictive-claim"></a>
 
 ### `pub-reincarnation.tarot-section-no-predictive-claim`
 
-Section 7.5 'Tarot as a cryptographic system' (speculative) says the Arcana may be read as archetypal operators in the Jungian sense, as schemes of predictive information processing 'in a conditional functional sense', and as models for retrospective analysis of event structures; it states that 'no independent claims about the predictive power or empirical verifiability of such an interpretation are made in this article'.
+Section 7.5 'Tarot as a cryptographic system' (speculative) says the Arcana may be read as archetypal operators in the Jungian sense, as schemes of predictive information processing 'in a conditional functional sense', as models for retrospective analysis of event structures, and as tools for the nonlocal correlational interpretation of processes; it states that 'no independent claims about the predictive power or empirical verifiability of such an interpretation are made in this article'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** In its 2026 theory article ASRP treats tarot as a symbolic system for thinking, and states that it makes no claim of predictive power.
-- **Говорить (RU):** В теоретической статье 2026 года ASRP рассматривает Таро как символическую систему для размышления и прямо пишет, что не утверждает его предсказательной силы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In a section marked speculative, ASRP's 2026 theory article says the Tarot Arcana may be read as archetypal operators, as schemes of predictive information processing 'in a conditional functional sense', as models for retrospective analysis of event structures, and as tools for the nonlocal correlational interpretation of processes; it states that it makes no claim about the predictive power or empirical verifiability of such a reading.
+- **Говорить (RU):** В разделе с пометкой «спекулятивный» теоретическая статья ASRP 2026 года пишет, что Арканы Таро можно рассматривать как архетипические операторы, как схемы предиктивной обработки информации «в условном функциональном смысле», как модели ретроспективного анализа событийных структур и как инструменты нелокальной корреляционной интерпретации процессов; о предсказательной силе или эмпирической верифицируемости такой трактовки статья, по её собственным словам, ничего не утверждает.
+- **Replaces:** `pub-reincarnation.tarot-section-no-predictive-claim@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

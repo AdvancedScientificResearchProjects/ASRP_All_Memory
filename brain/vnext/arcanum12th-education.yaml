@@ -19,9 +19,12 @@ sources:
   s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:52-56
   s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:152-154
   s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:72-73
-  s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7: sources/knowledge/arcanum12th-documents/topics/README.md:7
-  s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514: sources/knowledge/arcanum12th-documents/topics/README.md:11
-  s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98: sources/knowledge/arcanum12th-documents/topics/README.md:13
+  s-41fb878d66017bf155ba1cf3fdcfe66c44d17ab434f3c395d0f621560f32456f: sources/knowledge/arcanum12th-documents/README.md:37
+  s-0cb6d43d44f8917061ca5086363eef9b4c2144740a55cad2177850fde6af43a9: sources/knowledge/arcanum12th-documents/topics/README.md:7-13
+  s-56cc8107b5ca0e3dcd36724720701fa3be46e4160b0938c65a19640768b5ba3d: sources/knowledge/arcanum12th-documents/knowledge/hub.md:35-43
+  s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
+  s-96533cf578ae3662627502ce0bc59b4c4c58b86f00010027adb7c595c5cea61d: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:13
+  s-67223199e068cb180b865225413f5f592e7db60b5754c5ded567285f0c08ba84: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:21
   s-9ec716b029d5f1da46fb6d1c47bc25c843a88268de410bd7bcc54cd306ae1210: https://arcanum12th.education/en/courses/aac1c47f-fa92-4661-9a78-009bde2cb3ba
   s-8cb453a1654de18ec45c4fdece2b8c7ba757d0cd321267b04692b56bb8570818: https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba
   s-742e10b4804b801c71ce639fc96723a7b90b6b99f87afabc93da5d8ba57d4697: https://arcanum12th.education/en/courses/c5273db3-e078-4485-8e0d-6795bf8dab1f
@@ -34,8 +37,8 @@ sources:
   s-a95306295d9e217c6a12a07b92d015f2ef6e5d0528251b19981626f8a424583d: ext/ASRP_Courses_Catalog/CHANGELOG.md:30
   s-aa92f851ebefb27ed3ace185f3afb2799869af55824866709caa06c1e9252f91: ext/ASRP_Courses_Catalog/metadata.yaml:13
   s-08a95caade6b9c08805b1ac311a59a8667f300f024684d1c0dfd43e162ab5a63: ext/ASRP_Courses_Catalog/metadata.yaml:38
-  s-c9f8e6dc83bbb46efb373378c6153aeb602098f0258e82908fcf7d9ab6e3edd7: ext/ASRP_Courses_Catalog/CHANGELOG.md:21
   s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3: ext/ASRP_Courses_Catalog/CHANGELOG.md:13
+  s-66985872aab110a8de40070da8372c4d31dda6e9be553db5a7cd0f4c96b42a70: ext/ASRP_Courses_Catalog/NOTICE:13
   s-9aa6c252d8e23212ca8107267ed5e5ce48cabec7792d84ed40054db5546062c8: ext/ASRP_Courses_Catalog/CHANGELOG.md:44
   s-5cc8beb02c26d7af46e9aebc0054420d1a60f6b30f387a31008ba07cec820329: ext/ASRP_Courses_Catalog/CHANGELOG.md:41
   s-7335870c2a360f49a954b09cffb5477a604c11b36efe9a4cc14f4bc2fa2515a2: ext/ASRP_Courses_Catalog/CHANGELOG.md:45
@@ -45,14 +48,15 @@ sources:
   s-656e13ee0059c8842a5541bbae843bb10e1a51555e7d5651251ae69a4be44469: ext/ASRP_Courses_Catalog/NOTICE:8
   s-bf3422d856da89d8c4d2997680c07ce7deedcd494da1dcbd0a48c13947b43a7b: ext/ASRP_Courses_Catalog/NOTICE:3
   s-59d35ee832d26a1304c8e1ac0e69c8a1e6a0d7d85983f6d89ae99b65cae0e58b: ext/ASRP_Courses_Catalog/NOTICE:10
-  s-35c381a60fffbc01f267743c03be067bdb7d953a2f0d23c9022adc479efa81d7: ext/ASRP_Courses_Catalog/NOTICE:17
+  s-b41bde9f91468819827f3869e14f296538ee707a0058903e1767874c92520929: ext/ASRP_Courses_Catalog/NOTICE:17-19
   s-3d3ed3d0cf309345d168a8a227deaa3c59497c4a2c3d7b075bf747dca78a02da: ext/ASRP_Courses_Catalog/metadata.yaml:41
-  s-2fe7e1bdd4edeadefed97dd71086aa370d7e6064c8faff0c68508de0309865d3: ext/ASRP_Courses_Catalog/metadata.yaml:46
+  s-82615ab624e93c3a5101852de893c29752aca0defa0a676a3ee5f3f703cc5cf5: ext/ASRP_Courses_Catalog/metadata.yaml:46-47
   s-51c2b44b68ba0116810da1509d4627c7ca92775bc39969c5bac2e2d73156b5a8: ext/ASRP_Courses_Catalog/metadata.yaml:20
   s-d210f80e69af508dfe6f33d9f039d80c01c8aaa2dbfbe35790d08eddf83ac2bd: ext/ASRP_Courses_Catalog/metadata.yaml:21
   s-c94d7bc79e857e6e4c4f0f2da91048257fd9101172346ab6b0f7de875a8bd943: ext/ASRP_Courses_Catalog/metadata.yaml:22
-  s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
+  s-2a2e3cdf3e3eff8a35bbbb5c71696373d1365f453b79348cd060ed41caa22279: ext/ASRP_Courses_Catalog/CHANGELOG.md:31-36
   s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6
+  s-52866fc37e7ec08bb4630d2daa5bf82a2fcc57e33a9f9d1a534de1dd6e3caf80: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:14
   s-6fbbc60c767c600d7ced2b6d7cd131eab8726c72ee9910396ebe56a50ce37052: ext/ASRP_Courses_Catalog/metadata.yaml:96
   s-aadd31fa988f913e8f08fca6d164ed0f97566e4f7f6e6f8045210caab67c74a0: ext/ASRP_Courses_Catalog/metadata.yaml:100
   s-c91041958dc7371c37e49cfca751219dc2f07281525617920a8948789476decc: ext/ASRP_Courses_Catalog/metadata.yaml:109
@@ -66,12 +70,13 @@ sources:
   s-35b19ec4b2fc3f2844b679a808282dff4a936e00597c94d886216e812c926c0b: ext/ASRP_Courses_Catalog/metadata.yaml:92
   s-02a9be55fef5b48a69e949e1086d9191be0f0be47fd480a0f04f89fdb53608ba: ext/ASRP_Courses_Catalog/AGENTS.md:36
   s-9f22e21c44059ebf23f084430ee7d68a279e2e1dde8318ec3c2ed177ea1de465: ext/ASRP_Courses_Catalog/AGENTS.md:40
+  s-b06a97ffd64a6268c01edf0ebcda333ddb2136db0d8260f264b74dc0726cf8a8: ext/ASRP_Courses_Catalog/AGENTS.md:35
   s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153: ext/ASRP_Courses_Catalog/AGENTS.md:41
   s-498b1b59fbe49ed2d52ee5cf8e2ed2d49bb68a5b958338c04627bd8f29a7c5cc: ext/ASRP_Courses_Catalog/AGENTS.md:43
-  s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54: ext/ASRP_Courses_Catalog/AGENTS.md:44
   s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205: ext/ASRP_Courses_Catalog/README.md:114
-  s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054: ext/ASRP_Courses_Catalog/tests/test_typography.py:106
-  s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091: ext/ASRP_Courses_Catalog/tests/test_catalog.py:135
+  s-446f7ce68eac20e1a43ccb61db68383cdcd9e72dd45580528d4e87f3bc7ed214: ext/ASRP_Courses_Catalog/tests/test_typography.py:104-108
+  s-d4b3ccffe9da2bab4eb4c3ba8e974e93323ddab2bbd9374aae5dadca49d76066: ext/ASRP_Courses_Catalog/tests/test_catalog.py:134-135
+  s-2857eac5d642a4bd9988d557e105a52e7d60f2a8c1f2897b9366fb11339bbea0: ext/ASRP_Courses_Catalog/tests/test_catalog.py:26-30
   s-f7dfe4008514aa436566fe4a813d45c890f2579fdae7b57142a872b0ad58171b: ext/ASRP_Courses_Catalog/metadata.yaml:24
   s-2990de261f779f545da7bd79f8eb740afb456da6d4e0db0e4578336f33361e4d: ext/ASRP_Courses_Catalog/metadata.yaml:25
   s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49: ext/ASRP_Courses_Catalog/metadata.yaml:28
@@ -176,7 +181,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.lessons-zero-8-of-14
-  revision: 8a78550d1c07eb793b63425911692941cd9a3a1dde8f4018baf49a51827a3654
+  revision: 5fdb9d631bf72f8e04952f88d4854bf734ca0201c16dfdcf3a528a9b873d6600
   order:
   - id
   - claim
@@ -190,15 +195,17 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
-    claim: 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
+    claim: In the crawl of 9 July 2026, 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons (public
+      catalogue of arcanum12th.education).
     status: proven
     external: caveat
-    say_en: In the 9 July 2026 extract, 8 of 14 courses showed zero lessons.
-    say_ru: В выгрузке от 09.07.2026 у 8 из 14 курсов было видно 0 уроков.
+    say_en: On 9 July 2026, 8 of the 14 courses in the public catalogue of the Arcanum12th school showed zero lessons.
+    say_ru: 09.07.2026 в публичном каталоге школы Arcanum12th у 8 из 14 курсов было указано 0 уроков.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
     supersedes: arcanum12th-education.lessons-zero-8-of-14@2026-07-09
@@ -208,14 +215,17 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Removed "5 to 127 students each": the per-course records of the same snapshot do not bear
+      out "each" for the 6 courses with lessons; the claim is now dated 9 July 2026 and names the catalogue, because the live
+      counters have changed since.'
 - id: arcanum12th-education.landing-cross-promotes-media
   revision: 828f36b9f63aa9baae2a4013e65105a2e6c7fc3be81348a4465cbe7411eddd50
   order:
@@ -266,7 +276,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.hub-article-counts-disagree
-  revision: b299d53162aff7dc53b1863971e2094f5192e21007fb62b440ebd590a5e710b8
+  revision: d048d318a8045149263b1193a52e375b386fb2b9a0ccd2c9bbf2c68d02f61115
   order:
   - id
   - claim
@@ -281,22 +291,24 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: The school archive metadata dated 2026-12-19 lists 68 articles. The summary in documents/README.md says 67, but
       its table links to 68 distinct article folders, matching the 68 folders with metadata. By filename, 47 contain both
-      English and Russian files, 20 only Russian and 1 only English. The catalogue counts 46 bilingual articles, 21 Russian
+      English and Russian files, 20 only Russian and 1 only English. The same metadata counts 46 bilingual articles, 21 Russian
       only and 1 English only. One folder with both files is classified as Russian only in its metadata.
     status: proven
     external: caveat
-    say_en: The school archive lists 68 articles in its metadata and article table. The summary above the table still says
-      67.
-    say_ru: В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67.
+    say_en: As of 19 December 2026 the public document archive of the Arcanum12th school lists 68 articles in its metadata
+      and article table. The summary above the table still says 67.
+    say_ru: На 19.12.2026 в метаданных и таблице открытого архива документов школы Arcanum12th 68 статей. В сводке над таблицей
+      по-прежнему указано 67.
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: arcanum12th-education.hub-article-counts-disagree@2026-11-20
+    supersedes: arcanum12th-education.hub-article-counts-disagree@2026-12-19
   measurement: {}
   evidence:
     source:
@@ -347,10 +359,13 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: The older metadata listed 65 active articles at 57222e6 (metadata.yaml:30-33). The current count uses 8c9d2df and
-      the lang_actual override.
+    note: 'The older metadata listed 65 active articles at 57222e6 (metadata.yaml:30-33). The current count uses 8c9d2df and
+      the lang_actual override. New version 2026-12-25: "The catalogue counts 46 ... 21" -> "The same metadata counts": the
+      README section headed "Current Catalog" says 20 Russian only, so "catalogue" pointed to the wrong place; say_* now name
+      the school and the date.'
+    verified_by: agent:relready-2026-12-25
 - id: arcanum12th-education.hub-layers
-  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  revision: 3beeb27359b86406196f16b47ec59a8436273b6f438dd61d66b4f3d675de8ec5
   order:
   - id
   - claim
@@ -367,40 +382,61 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'By content the 68 hub articles fall into five layers: course lessons and fragments of the 2020-2021 school (about
-      14: dreaming 6, artifacts 4 incl. the 2025 crystals article, tarot 1, totem and others), worldview, caste, service and
-      memoir essays of 2020-2023 (about 20), the 11-part "way home" series (June 2021), 2 parts of the 2026 crystal hypothesis,
-      and technical and research articles of 2025-2026 (about 21). The split between lessons and essays is a reading judgement.
-      The hub''s own topic index groups 65 of them into 7 topics.'
+    claim: 'By content the 68 hub articles fall into five layers: course lessons and fragments (13 by course id: dreaming
+      6, Artifacts 6 incl. Totem, "Magical technologies" and the 2025 crystals article, tarot 1; 11 of them dated 2020-2021,
+      one 2024, one 2025), worldview, caste, service and memoir essays of 2020-2023 (about 20), the 11-part "way home" memoir
+      series (June 2021), which also deals with UFOs (UAP), 2 parts of the 2026 crystal hypothesis (no data), and technical
+      articles with one or two research-style essays (about 22 in all: 8 dated 2025, 14 undated). The split between lessons
+      and essays is a reading judgement. The hub''s own topic index groups 65 of them into 7 topics.'
     status: proven
     external: caveat
-    say_en: The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts
-      and recent engineering articles.
-    say_ru: Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах
-      и недавние инженерные статьи.
+    say_en: 'The 68 texts of the school archive are, roughly: fragments of its esoteric courses (mostly 2020-2021), personal
+      and worldview essays, an 11-part memoir series that also deals with UFOs, two texts of a hypothesis about crystals (no
+      data), and technical articles with one or two research-style essays, most of this group undated.'
+    say_ru: '68 текстов архива школы — это примерно: фрагменты её эзотерических курсов (в основном 2020-2021 годов), личные
+      и мировоззренческие эссе, мемуарная серия из 11 частей, где речь идёт и об НЛО, два текста гипотезы о кристаллах (без
+      данных) и технические статьи с одним-двумя эссе в исследовательском стиле, большей частью без даты.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: arcanum12th-education.hub-layers@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7
+      source_id: s-41fb878d66017bf155ba1cf3fdcfe66c44d17ab434f3c395d0f621560f32456f
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514
+    - source_id: s-0cb6d43d44f8917061ca5086363eef9b4c2144740a55cad2177850fde6af43a9
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98
+    - source_id: s-56cc8107b5ca0e3dcd36724720701fa3be46e4160b0938c65a19640768b5ba3d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-96533cf578ae3662627502ce0bc59b4c4c58b86f00010027adb7c595c5cea61d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-67223199e068cb180b865225413f5f592e7db60b5754c5ded567285f0c08ba84
       relation: cited
       support: unknown
       availability: unknown
@@ -410,11 +446,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: the writer''s layer counts (14+21+11+2+21) summed to 69, not 68; approximate counts marked
-      "about"; the topic index rows sum to 65.'
+      "about"; the topic index rows sum to 65. New version 2026-12-25: Recounted from the 68 metadata.yaml files (course ids
+      and dates are the same in the commit of 2026-11-19): artifacts 4 → 6 by course id, lessons about 14 → 13, technical
+      articles about 21 of 2025-2026 → about 22, of which 14 have no date; pointers topics/README.md:7, :11, :13 → README.md:37
+      (total 68) and topics/README.md:7-13 (all seven rows).'
 - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts
-  revision: 818e5bc37775bef9cc29939a529078171ee8f4fdf873c1ed00cccb22394b2a59
+  revision: 08078ba7acf7e0d9c502d58ede666452173fb5979f2caf1f3f9f8cc1d8ff8443
   order:
   - id
   - claim
@@ -429,19 +468,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons, for the tarot course 25 lessons,
-      and for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical
+    claim: At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons (on 2026-12-25 this is the figure
+      of the course programme line, while the header of the same page says 56 lessons), for the tarot course 25 lessons, and
+      for the artifacts course 1 lesson; the lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical
       sleep and neurotraining including virtual reality; the tarot card describes "semiotics, meta-analysis, and hermeneutics
       in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines".
       Student counters shown beside them are site-reported and unverified.
     status: proven
     external: caveat
-    say_en: On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons.
-    say_ru: 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро.
+    say_en: On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons; on 25 December 2026 the lucid dreaming
+      page gave 33 lessons in its programme but 56 in its header.
+    say_ru: 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро; 25.12.2026 на странице курса о снах в программе
+      стояло 33 урока, а в шапке — 56.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09
@@ -451,7 +494,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -477,7 +520,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Added with its date: on 2026-12-25 the lucid-dreams page itself gives two figures, 33 lessons
+      in the programme line and 56 in the header; the 2026-07-09 figures are unchanged.'
 - id: arcanum12th-education.about-page-self-description
   revision: fc1956512ff775fedf63eee0ac92e02537c8579edaf3793ec2ebdfad8dcf3554
   order:
@@ -536,13 +581,12 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: arcanum12th-education.catalogue-lessons-62-of-14
-  revision: 5255a0c0d1c5e1fac31bfc806c3ec141ba8f0b7c2a9f8cf961f23ac3bef1ba25
+  revision: d4aa609581442a8d23918eeda0f2ba8dc40496d9d8e7b08afd70de3aee4e0759
   order:
   - id
   - claim
   - status
   - source
-  - also
   - as_of
   - checked
   - external
@@ -551,17 +595,21 @@ statements:
   - supersedes
   - origin
   - basis
+  - verified_by
+  - note
   assertion:
     claim: 'The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: lucid-dreams 33, tarot 25, and 1
       each for artifacts, breathing-practices, extrasensory and microelectronics; the other 8 showed 0. The UAP course has
       no card.'
     status: proven
     external: caveat
-    say_en: On 9 July 2026 lucid dreaming and tarot accounted for 58 of 62 visible lessons.
-    say_ru: 09.07.2026 на курсы по осознанным снам и таро приходилось 58 из 62 видимых уроков.
+    say_en: On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total;
+      58 of them were in the lucid dreaming and tarot courses.
+    say_ru: 09.07.2026 на 14 карточках публичного каталога школы Arcanum12th было указано всего 62 урока, из них 58 — в курсах
+      по осознанным снам и таро.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09
@@ -574,20 +622,16 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
-    also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
-      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: site crawl
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Only the short lines changed: they now name the school, the public catalogue and the unit
+      (14 course cards); the claim and its numbers were confirmed.'
 - id: arcanum12th-education.courses-catalog-repo-public
-  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  revision: 5c8c1ef17340475cc87e5cf781f47fcbceddc0284a7f606ee57cdf98387e8133
   order:
   - id
   - claim
@@ -602,6 +646,7 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th
       school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records
@@ -614,7 +659,7 @@ statements:
       и ведёт на сайт школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: arcanum12th-education.courses-catalog-repo-public@2026-12-21
@@ -670,13 +715,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-c9f8e6dc83bbb46efb373378c6153aeb602098f0258e82908fcf7d9ab6e3edd7
+    - source_id: s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-8801ea02948a6499fbc5cc0ca158356ac48ea5239777f672e7dd5ef047bddcb3
+    - source_id: s-66985872aab110a8de40070da8372c4d31dda6e9be553db5a7cd0f4c96b42a70
       relation: cited
       support: unknown
       availability: unknown
@@ -688,7 +733,9 @@ statements:
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:22 -> 30; ext/ASRP_Courses_Catalog/CHANGELOG.md:13
       -> 21. New version 2026-12-21 (repin): the pinned catalog (d08cf18) records version 1.1.2 at metadata.yaml:12; claim
-      updated from 1.1.1'
+      updated from 1.1.1 New version 2026-12-25: Reference CHANGELOG.md:21 (heading of version 1.1.1, not part of the claim)
+      removed; NOTICE:13 added for the owner and repository name. Text unchanged. Lines are those of the pinned commit d08cf18.'
+    verified_by: agent:relready-2026-12-25
 - id: arcanum12th-education.courses-catalog-from-courses-hub
   revision: 5dcdd8ea5edfb7963310d2331814827bf75fb2edb7765f83ceebaf7ad3e3ca36
   order:
@@ -773,7 +820,7 @@ statements:
       -> 41; ext/ASRP_Courses_Catalog/CHANGELOG.md:37 -> 45; ext/ASRP_Courses_Catalog/CHANGELOG.md:19 -> 27; ext/ASRP_Courses_Catalog/CHANGELOG.md:22
       -> 30'
 - id: arcanum12th-education.courses-catalog-licence
-  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  revision: 1151963b225eded70f627989b8947e3b0c7e1728536c26901373f805d1cb888b
   order:
   - id
   - claim
@@ -787,21 +834,25 @@ statements:
   - say_ru
   - origin
   - supersedes
+  - verified_by
+  - note
   assertion:
     claim: ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/
       under MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves
       are a commercial product of the Arcanum12th school and are not licensed by the repository.
     status: proven
     external: caveat
-    say_en: The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school
-      and are not openly licensed.
-    say_ru: Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают.
+    say_en: In the public ASRP_Courses_Catalog repository the text, data and figures are under CC BY 4.0 and the code in tools/
+      and tests/ is under MIT. These licences do not cover the courses themselves, which are a commercial product of the Arcanum12th
+      school.
+    say_ru: 'В открытом репозитории ASRP_Courses_Catalog тексты, данные и рисунки — под CC BY 4.0, код в tools/ и tests/ —
+      под MIT. На сами курсы эти лицензии не распространяются: курсы — коммерческий продукт школы Arcanum12th.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: arcanum12th-education.courses-catalog-licence@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -824,7 +875,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-35c381a60fffbc01f267743c03be067bdb7d953a2f0d23c9022adc479efa81d7
+    - source_id: s-b41bde9f91468819827f3869e14f296538ee707a0058903e1767874c92520929
       relation: cited
       support: unknown
       availability: unknown
@@ -836,7 +887,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-2fe7e1bdd4edeadefed97dd71086aa370d7e6064c8faff0c68508de0309865d3
+    - source_id: s-82615ab624e93c3a5101852de893c29752aca0defa0a676a3ee5f3f703cc5cf5
       relation: cited
       support: unknown
       availability: unknown
@@ -845,9 +896,13 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* narrowed: "the courses are not openly licensed" -> "these licences do not cover the
+      courses"; the source speaks only of this repository''s licence. Pointers widened: NOTICE:17 -> 17-19, metadata.yaml:46
+      -> 46-47.'
 - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21
-  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  revision: 28144dd05fa0d3c1f9abde9f8cdeb27a67ac87b5eeb01cc71c40026a9813c2e0
   order:
   - id
   - claim
@@ -864,19 +919,21 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school website and 1 in development,
       not on sale (UAP Reverse Engineering), with statuses re-checked on the school website on 2026-12-21.'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.
-    say_ru: На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
+    say_en: As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development
+      and not on sale.
+    say_ru: На 21.12.2026 школа Arcanum12th продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: arcanum12th-education.courses-catalog-15-courses-2026-12-21@2026-12-21
   measurement:
     value: 15
     unit: courses
@@ -901,7 +958,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+    - source_id: s-2a2e3cdf3e3eff8a35bbbb5c71696373d1365f453b79348cd060ed41caa22279
       relation: cited
       support: unknown
       availability: unknown
@@ -913,11 +970,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-52866fc37e7ec08bb4630d2daa5bf82a2fcc57e33a9f9d1a534de1dd6e3caf80
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+    note: 'New version 2026-12-25: The re-check sentence is at CHANGELOG.md:31 in the version of 2026-12-21 and at line 36
+      in the version of 2026-12-24; the pointer 31-36 covers both.'
+    verified_by: agent:relready-2026-12-25
 - id: arcanum12th-education.courses-catalog-groups
   revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
   order:
@@ -1085,7 +1150,7 @@ statements:
       -> 36. New version 2026-12-21 (repin): catalog d08cf18 adds a fourth frame, research (metadata.yaml:86-89); claim and
       say list it.'
 - id: arcanum12th-education.courses-catalog-editorial-rules
-  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  revision: aa3d55800e2a022be8e6fac7057e92ba41900dfa3fd84330ec34561ec26b0344
   order:
   - id
   - claim
@@ -1100,24 +1165,25 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'The catalog''s rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles
       are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains
       or related, never as support, and a research link does not confirm a course''s claims; lessons, exercises, homework
-      and lecture text are never quoted or linked; generated pages are tested to contain neither the spelling "Arcanum 12th"
-      nor the honorific "Lord".'
+      and lecture text are never quoted or linked. Tests check that README.md, README.ru.md, llms.txt and the catalog''s ecosystem
+      entries do not contain the spelling "Arcanum 12th", and that no generated page or figure contains the honorific "Lord".'
     status: proven
     external: caveat
-    say_en: Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's
-      claims.
-    say_ru: В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений
-      курса.
+    say_en: The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does
+      not confirm a course's claims.
+    say_ru: По собственным правилам каталога курсов ASRP в нём нет цен и числа студентов, а ссылка в нём на исследование ASRP
+      не подтверждает утверждений курса.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: arcanum12th-education.courses-catalog-editorial-rules@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -1128,6 +1194,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-b06a97ffd64a6268c01edf0ebcda333ddb2136db0d8260f264b74dc0726cf8a8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
       relation: cited
       support: unknown
@@ -1140,31 +1212,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-3d66020d0cbff7d41928d230363982595b6d04f6b3cb96d1e82c87247ef06a54
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-5004907e73c229f7b2756b2bd08748ebc49d20a8a958daa3f4313bd8d195c153
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-c8a189dfb28051fabef58bdf6eb2ce21098213d702841e2a249e475437bd7205
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-a0020e17d11086a9dd6db269f1531c097eb7ba5eecda3274f93df2d1989c7054
+    - source_id: s-446f7ce68eac20e1a43ccb61db68383cdcd9e72dd45580528d4e87f3bc7ed214
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-6ff3bd071e93c729d895d94eb6c0eabb2852a38c3a5b2b69526c8c2331616091
+    - source_id: s-d4b3ccffe9da2bab4eb4c3ba8e974e93323ddab2bbd9374aae5dadca49d76066
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2857eac5d642a4bd9988d557e105a52e7d60f2a8c1f2897b9366fb11339bbea0
       relation: cited
       support: unknown
       availability: unknown
@@ -1176,9 +1242,13 @@ statements:
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/AGENTS.md:35 -> 40; ext/ASRP_Courses_Catalog/AGENTS.md:36
       -> 41; ext/ASRP_Courses_Catalog/AGENTS.md:38 -> 43; ext/ASRP_Courses_Catalog/AGENTS.md:39 -> 44; ext/ASRP_Courses_Catalog/tests/test_catalog.py:134
-      -> 135'
+      -> 135 New version 2026-12-25: Price rule now cited at AGENTS.md:35 (AGENTS.md:44, about names of people, and the repeated
+      AGENTS.md:41 removed); the spelling test is narrowed from "generated pages" to the files it reads: README.md, README.ru.md,
+      llms.txt and the ecosystem entries. Also: say_en and say_ru now name the ASRP course catalog: "public course descriptions"
+      read as if it covered the school''s own course pages, which show prices (checked 2026-12-26).'
+    verified_by: agent:relready-2026-12-25
 - id: arcanum12th-education.courses-catalog-open-gaps
-  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  revision: 34a94b6ed5609e4d725275fc8ab08e25d71049d41035755c2f9da4554481ce12
   order:
   - id
   - claim
@@ -1194,20 +1264,22 @@ statements:
   - say_ru
   - origin
   - supersedes
+  - verified_by
+  - note
   assertion:
     claim: 'ASRP_Courses_Catalog records four open gaps against the ASRP repository standard: no CI workflow runs its checks
-      (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and its knowledge locators cannot be checked
-      from a public clone.'
+      (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and the URL and private-repository locators
+      of its knowledge corner cannot be checked from a public clone.'
     status: proven
     external: 'no'
     say_en: 'Internal: the catalog''s checks are run by hand; no CI.'
     say_ru: 'Внутреннее: проверки каталога запускаются вручную; CI нет.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: arcanum12th-education.courses-catalog-open-gaps@2026-12-21
   measurement:
     value: 4
     unit: gaps
@@ -1247,7 +1319,10 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Fourth gap narrowed: "its knowledge locators" → "the URL and private-repository locators
+      of its knowledge corner", as metadata.yaml:28 says; local data/courses locators can be checked.'
 - id: arcanum12th-education.current-status
   revision: 05f49a9b1f88153398312d1b1032c1619364f53e4d95817cc7f135e7a00a45e6
   order:
@@ -1293,4 +1368,4 @@ statements:
       author: unknown
       publisher: arcanum12th.education
       archive: unknown
-checksum: 32f34b580d7289c9eb6aaf715e4782d2f3df8a2966a534918a917d93825b595e
+checksum: 1586b9f2f128b024a0aeb6c6131fd76412baf4161b7d43c9dd550983549140ec

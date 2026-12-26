@@ -8,22 +8,25 @@ metadata:
   entity: press-2022-12-21-mospravda-insomnia
   visibility: public
 sources:
-  s-0bfb9e02028dc70ae783dcebff09aee76e143ecd11e27506ac09c71460b4096a: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml:11
-  s-5f919699d99e02c2b7918a143e5909c0d935f8ff4cd26c9eda0a19d9c971d8fb: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:124
-  s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:11
-  s-0918fda91bad4679f0cd4e19d1aee5329c08afc6a33b0b3e387d02c916fc570f: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:3
+  s-ca41af3dcdde69c6dc6b1c27ae6a85481f3e65284493894e7c8c1574cd9bf9ee: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml:5-11
+  s-2b37cf6454ad2b911f6060a7a910aebb761d0df8d0644a1ccb098e31b442ab8c: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:61-128
+  s-3e8fb3d02b19590c26585d383d2a7161c8b8215dc39358f4d289b06393987bde: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:5-11
+  s-aa4408108a202ddf0b8510c354d1ac140cfdfcea0495776b9ace9a8877110005: https://mospravda.ru/2022/12/21/667657/
+  s-078811f5ef217a2aa33b448d2100d43b0829672b3187f2e93225b27fd1b8b1cf: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:7
   s-95d2b6dd8ab991ca33bf58ef5fb77905255a769d899f91ca77d5e94e591155c3: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:17
   s-39cbe0b8531aa315eb1d5c72678112d7d5f44430396f44831181acf519da7d6a: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:26
   s-6d61618dd50dcfebfc64e7a03b432ee382700dc9b3ea9b4734ca7e487e8b5d53: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:43
   s-ce01ae3b3c8555830f64cbadae0dc5026ffea6670beb81e0b93d7f22863c6249: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:59
   s-d5a81cbfd3bb701ca163c48682ec8ddbdbbd65c25607c987b418a7aa710c0772: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:57
-  s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:21
-  s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
-  s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:27
+  s-637627ce47da76ffce1dcad01554784d8de51db06a6d8e854f470c5e07c734c4: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25
+  s-a3edc0686cc0dc3a9a7b5f07ba0d1d5dc88ff568efe074f7b2d0c1ec8063c356: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:15
+  s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
+  s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd: sources/press/press-mentions/how-does-sleep-quality-affect-health/meta.yaml:11
+  s-08f572c76296f3834065cfff5078dfd45883f4497dcf18c5ef585c5dae639a63: https://postnews.ru/a/28162
   s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
 statements:
 - id: press-2022-12-21-mospravda-insomnia.what
-  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  revision: 389e4f965148547a8b42a75eeba48dfd5265230d1e7c2fc7f582a778aba57964
   order:
   - id
   - claim
@@ -38,37 +41,44 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Interview in Moskovskaya Pravda (mospravda.ru), 2022-12-21, conducted by Alena Bodrienko, followed by a long explainer
-      on insomnia; archive status live on 2026-07-10. A shorter self-hosted version of the explainer is dated 2023-02-28 with
-      no outside original found.
+    claim: Interview in Moskovskaya Pravda (mospravda.ru), 2022-12-21, conducted by Alena Bodrienko; archive status live on
+      2026-07-10. The archive copy also contains a long explainer on insomnia that is not on the newspaper page (checked 2026-12-25).
+      A self-hosted text with largely the same explainer is dated 2023-02-28, with no outside original found.
     status: proven
     external: caveat
     say_en: In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia.
     say_ru: В декабре 2022 года «Московская правда» опубликовала интервью с Денисом Банченко о сне и бессоннице.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-12-21-mospravda-insomnia.what@2026-07-10
   measurement: {}
   evidence:
     source:
-      source_id: s-0bfb9e02028dc70ae783dcebff09aee76e143ecd11e27506ac09c71460b4096a
+      source_id: s-ca41af3dcdde69c6dc6b1c27ae6a85481f3e65284493894e7c8c1574cd9bf9ee
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-5f919699d99e02c2b7918a143e5909c0d935f8ff4cd26c9eda0a19d9c971d8fb
+    - source_id: s-2b37cf6454ad2b911f6060a7a910aebb761d0df8d0644a1ccb098e31b442ab8c
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84
+    - source_id: s-3e8fb3d02b19590c26585d383d2a7161c8b8215dc39358f4d289b06393987bde
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-aa4408108a202ddf0b8510c354d1ac140cfdfcea0495776b9ace9a8877110005
       relation: cited
       support: unknown
       availability: unknown
@@ -78,9 +88,13 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The long explainer is not on the newspaper page (live page and Wayback copy of 2025-06-23
+      end with the interviewer''s credit), only in the archive copy; "shorter version" replaced, as the self-hosted text is
+      shorter than the whole archive copy but not than its explainer part; pointers meta.yaml:11 -> :5-11, article.en.md:124
+      -> :128; live page added.'
 - id: press-2022-12-21-mospravda-insomnia.sber-figures
-  revision: 4638398841538f9ce7a41c65cbb261608848cce7c47583d491421a02172126de
+  revision: 873b9f0d6e2d0b48e4545413dc43fa78dce3813ad648195fc8f0bcdc027de935
   order:
   - id
   - claim
@@ -95,28 +109,29 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The newspaper''s lead cites a Sber EAPTEKA / SberHealth study: in November sales of sleeping pills rose 43% and
       sedatives 50% against summer, and visits to sleep specialists rose 22%.'
     status: stated
     external: caveat
-    say_en: 'A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party
-      figure).'
-    say_ru: 'Исследование аптечной сети, приведённое газетой (2022): продажи снотворных в ноябре выросли на 43% к лету (сторонняя
-      цифра).'
+    say_en: 'A study by the Sber EAPTEKA service and SberHealth, quoted by Moskovskaya Pravda in December 2022: sleeping-pill
+      sales up 43% in November against the summer period (third-party figure).'
+    say_ru: 'Исследование сервиса «Сбер ЕАПТЕКА» и «СберЗдоровья», приведённое «Московской правдой» в декабре 2022 года: продажи
+      снотворных в ноябре выросли на 43% по сравнению с летним периодом (сторонняя цифра).'
   qualifiers:
     as_of: '2022-12-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-12-21-mospravda-insomnia.sber-figures@2022-12-21
   measurement: {}
   evidence:
     source:
-      source_id: s-0918fda91bad4679f0cd4e19d1aee5329c08afc6a33b0b3e387d02c916fc570f
+      source_id: s-078811f5ef217a2aa33b448d2100d43b0829672b3187f2e93225b27fd1b8b1cf
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -127,7 +142,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "pharmacy-chain study" replaced by the names in the source (Sber EAPTEKA service, jointly
+      with SberHealth); pointer article.en.md:3 -> :7.'
 - id: press-2022-12-21-mospravda-insomnia.daylight-advice
   revision: 5c7e8cf8d38b3af3a415b833208a27d1c31954e68ca5dd9cf789860e76c29f4d
   order:
@@ -211,7 +228,7 @@ statements:
       practitioner after article.ru.md:57 and :116. pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-55 -> article.en.md:17
       New version 2026-12-21 (round 4 narrowing): "safe to repeat" removed (the source cannot support a safety assessment).'
 - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
-  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  revision: 427bb1bc32e6d527a24b0bdedeaeebc3dd219e8dc9e02c314cd81fe50c99a074
   order:
   - id
   - claim
@@ -227,41 +244,59 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'The interview says LED and mercury lamps "cause serious damage in terms of melatonin synthesis" and recommends
-      red or incandescent lamps; a 2023 SeverPost item quotes: "The use of pharmaceutical melatonin will reduce the synthesis
-      of endogenous melatonin. And this is very dangerous because it can lead to cancer"; a 2024 postnews item names pineal
-      calcification as "the main cause of sleep disturbance in relatively healthy elderly people" and calls it a discovery
-      of the research team.'
+    claim: 'The interview says LED and mercury lamps "cause serious damage in terms of melatonin synthesis", that "in our
+      work and during research, we use red lamps", and that of artificial light sources "only incandescent lamps with a tungsten
+      filament have a smooth spectrum relatively close to solar radiation"; a 2023 SeverPost item quotes: "The use of pharmaceutical
+      melatonin will reduce the synthesis of endogenous melatonin. And this is very dangerous because it can lead to cancer";
+      a text in the ASRP press archive dated 2024-01-10, filed as a probable match to postnews.ru/a/28162, names pineal calcification
+      as "the main cause of sleep disturbance in relatively healthy elderly people" and calls it a discovery of the research
+      team. The postnews.ru page itself (read 2026-12-25) has a different text: it speaks of relatively healthy people, without
+      "elderly" and without a discovery by the team.'
     status: stated
     external: 'no'
-    say_en: Health claims in 2022-2024 press (LED damage to melatonin, melatonin pills leading to cancer, pineal calcification
-      as main cause of insomnia) are unsupported; never repeat.
-    say_ru: Утверждения о здоровье в прессе 2022–2024 годов (вред LED для мелатонина, мелатонин в таблетках ведёт к раку,
-      кальцификация эпифиза как главная причина бессонницы) не подтверждены; не повторять.
+    say_en: Health claims in 2022-2024 press materials (LED damage to melatonin synthesis, pharmacy melatonin that can lead
+      to cancer, pineal calcification as the main cause of sleep disturbance in relatively healthy elderly people) are unsupported;
+      never repeat.
+    say_ru: Утверждения о здоровье в материалах прессы 2022–2024 годов (вред LED для синтеза мелатонина, аптечный мелатонин
+      может привести к раку, кальцификация эпифиза как главная причина нарушений сна у относительно здоровых пожилых людей)
+      не подтверждены; не повторять.
   qualifiers:
     as_of: '2022-12-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin@2022-12-21
   measurement: {}
   evidence:
     source:
-      source_id: s-3c4ea2cb3374958e24001460e87b3325807d77672fd5d84579cca80fa4a1bd6f
+      source_id: s-637627ce47da76ffce1dcad01554784d8de51db06a6d8e854f470c5e07c734c4
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d
+    - source_id: s-a3edc0686cc0dc3a9a7b5f07ba0d1d5dc88ff568efe074f7b2d0c1ec8063c356
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+    - source_id: s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-08f572c76296f3834065cfff5078dfd45883f4497dcf18c5ef585c5dae639a63
       relation: cited
       support: unknown
       availability: unknown
@@ -275,9 +310,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Recommends red or incandescent lamps" replaced by the interview''s own words; the pineal
+      wording is attributed to the archive text, because the postnews.ru page differs; say_* brought to the quoted scope;
+      pointers :21 -> :25, :11 -> :15, :27 -> :31.'
 - id: press-2022-12-21-mospravda-insomnia.spcn-2022
-  revision: cbfcfed5535e79a819862966d9b8af2a48e376859996ec8767fc6d313c843f93
+  revision: 3ee4a40d040268322dd5b7c5fcaf3f8b4d5dc25e59506598c3110aeabf76c638
   order:
   - id
   - claim
@@ -295,8 +333,8 @@ statements:
   - note
   assertion:
     claim: Banchenko says his team presented a report on body rhythms and early disease diagnosis at the international SPCN
-      2022 conference in St. Petersburg and that monitoring rhythms "allows ... to predict the appearance of many diseases
-      and even prevent them".
+      2022 conference in St. Petersburg and that the report states that "monitoring and correcting the rhythms of the human
+      body allows not only to improve sleep, but also to predict the appearance of many diseases and even prevent them".
     status: stated
     external: 'no'
     say_en: A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside
@@ -304,17 +342,17 @@ statements:
     say_ru: Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
   qualifiers:
     as_of: '2022-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-12-21-mospravda-insomnia.spcn-2022@2022-12-21
   measurement: {}
   evidence:
     source:
       source_id: s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -325,6 +363,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35'
-checksum: f3211e92d33f802eb9fd357c00cfec539d8fea61588a899f7f47bd5f127bc76d
+    verified_by: agent:relready-2026-12-25
+    note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35 New version 2026-12-25: Shortened
+      quote "monitoring rhythms allows ... to predict" replaced by the full sentence of article.en.md:35, which says "monitoring
+      and correcting" and gives it as the content of the report; say_* unchanged.'
+checksum: e38e66fffe800e9ec88052e97428f1e8c6847191fcf31092a35f02a41a67213c

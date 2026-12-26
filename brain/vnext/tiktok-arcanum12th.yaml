@@ -11,7 +11,7 @@ sources:
   s-290a85bc8d6278d770fa8582e9e5c04758bf924f2fb361dd9c8242f6a5f45304: https://www.tiktok.com/@arcanum12th
 statements:
 - id: tiktok-arcanum12th.current-status
-  revision: 2d401b7bb1cfb791239f4eafa3a087cf7900dd6e3700c603a42463303b59d492
+  revision: 000b5400b27983987f188faee15f1f4ece91bb4d6f83756e3f4e6f841cb952d2
   order:
   - id
   - claim
@@ -25,18 +25,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The account exists; it showed no videos at the check.
     status: stated
     external: caveat
-    say_en: The account exists; it showed no videos at the check.
-    say_ru: Аккаунт существует; при проверке видео в нём не было.
+    say_en: The TikTok account @arcanum12th exists; it showed no videos when checked on 2026-12-24.
+    say_ru: Аккаунт @arcanum12th в TikTok существует; при проверке 24.12.2026 видео в нём не было.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: tiktok-arcanum12th.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -54,4 +56,7 @@ statements:
       author: unknown
       publisher: tiktok.com
       archive: unknown
-checksum: d24599693750bea908699fc708052aa5d63a29e9aa8d8456f0911355570494e5
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotable lines now name the account and the date of the check (2026-12-24); the content
+      is unchanged.'
+checksum: b3286e18b9aef2e0a8c32b859adaeb6bc6e05cd2ee94f4018d165fd049f04778

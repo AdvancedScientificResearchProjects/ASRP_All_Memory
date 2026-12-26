@@ -14,9 +14,10 @@ sources:
   s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f: sources/ecosystem-map/docs/VALUATION.md:363
   s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93: sources/ecosystem-map/README.md:312
   s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
+  s-17edfe4de05185861b76bc2202f83977120fdb51e785d38edfafbef3da38f513: sources/ecosystem-map/README.md:278-279
 statements:
 - id: asrp-exchange.current-status
-  revision: e660e4478312861d6e4c13a3c715f05d13f834d3f85a60178a9276fec9241676
+  revision: 3a944cc3502af192028a144057a2f000b6299b26a6f3547decf4f7869d341a18
   order:
   - id
   - claim
@@ -31,21 +32,25 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The project's own list has the exchange under active development and its /stock database as planned, technical
-      launch pending; no working exchange is documented.
+    claim: 'ASRP.exchange: the project''s own component list, dated 2026-Q2, has the exchange under active development and
+      its /stock database as planned, technical launch pending; the project''s valuation page says that no exchange is live.'
     status: stated
     external: caveat
-    say_en: The project's own list has the exchange under active development and its /stock database as planned, technical
-      launch pending; no working exchange is documented.
-    say_ru: В собственном списке проекта биржа стоит в активной разработке, а её база /stock — в планах, технический запуск
-      впереди; действующая биржа не задокументирована.
+    say_en: In the project's own component list (dated Q2 2026) ASRP.exchange is under active development and its /stock database
+      is planned, technical launch pending; the project's valuation page (as of 24 December 2026) says that no exchange is
+      live.
+    say_ru: В собственном списке компонентов проекта (II квартал 2026 года) ASRP.exchange стоит в активной разработке, а её
+      база /stock — в планах, технический запуск впереди; на странице оценки проекта (на 24 декабря 2026 года) сказано, что
+      действующей биржи нет.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: asrp-exchange.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -86,6 +91,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-17edfe4de05185861b76bc2202f83977120fdb51e785d38edfafbef3da38f513
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -94,4 +105,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: 5041a6af161c8161605cd3b64c1a7ecaf50f37b96216f55439ce8ee510dd61a1
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The list is dated 2026-Q2 by its own page and the quotes gave it as undated and did not
+      name ASRP.exchange; "no working exchange is documented" → the source''s own words "no exchange is live"; the line with
+      the date of the list is added.'
+checksum: b93b4e3d075aafd3b5489f38782adaffb6450d2112eb1bcb889f4edbae53f14f

@@ -9,9 +9,11 @@ metadata:
   visibility: public
 sources:
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
+  s-b3887e15c63632f730c6ad02889fdcd60fae266d952052202519bee667faaa75: https://habr.com/ru/users/kapustinomm/articles/
+  s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
 statements:
 - id: press-2025-09-17-habr-gfs-hackathon.what
-  revision: a9352d077a0c4e8cae521e64fbc34421e9de617cce760edcb9edca3b04b59ad1
+  revision: eba4b89c1491b3b2249f9bb11642a068a9b5d787e89f7eaced8b8f8cc61efa9f
   order:
   - id
   - claim
@@ -32,13 +34,16 @@ statements:
   - language
   - paid
   - note
+  - also
+  - verified_by
   assertion:
-    claim: 'Habr report (personal account of ASRP''s CTO, hubs AI / Cryptocurrency), 2025-09-17, Russian: the ASRP team presented
-      the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025; claims no win or prize;
-      headline calls GFS "the first competitor of BlackRock''s Aladdin"; says "more than twenty teams" took part and the team
-      was the only one recording TikTok videos daily; describes inputs as dreams plus news, stock quotes, animal behaviour
-      and DEFCON level; cites the 2024 Banchenko-Technology paper. No advertising label. Live 2026-11-21. The only ASRP-topic
-      article among the author''s ten Habr publications (the rest are engineering how-tos).'
+    claim: 'Habr report (personal account of ASRP''s CTO, hubs AI / Cryptocurrency / The Future Is Here), 2025-09-17, Russian:
+      the ASRP team presented the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025;
+      claims no win or prize; the first subheading, not the headline, calls GFS "the first competitor of BlackRock''s Aladdin";
+      says "more than twenty teams" took part and the team was the only one recording TikTok videos daily; describes inputs
+      as dreams plus news, stock quotes, animal behaviour and DEFCON level; cites the 2024 Banchenko-Technology paper. No
+      advertising label. Live 2026-12-25. The only ASRP-topic article among the ten publications on the author''s Habr profile
+      as of 2026-12-25 (the rest are engineering articles).'
     status: stated
     external: caveat
     say_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the
@@ -47,7 +52,7 @@ statements:
       не сказано.
   qualifiers:
     as_of: '2025-09-17'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: press-2025-09-17-habr-gfs-hackathon.what@2025-09-17
@@ -59,8 +64,21 @@ statements:
     source:
       source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b3887e15c63632f730c6ad02889fdcd60fae266d952052202519bee667faaa75
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -76,5 +94,7 @@ statements:
     language: ru
     paid: no label
     note: 'New version 2026-12-24: "not a win" replaced; an article that is silent about an award does not show that there
-      was none.'
-checksum: 4d35266759e3431e6eb4bd6ed5b5377acff2e14f036e500963a2a47496d5f6e1
+      was none. New version 2026-12-25: The Aladdin wording is the first subheading, not the headline; third hub added; "how-tos"
+      -> "articles" (some are overviews); references added for the list of publications and the CTO role.'
+    verified_by: agent:relready-2026-12-25
+checksum: 9b96c5b18c03acbd55323bcabd0af199e7262b740c3cf82c614b38a29da19d14

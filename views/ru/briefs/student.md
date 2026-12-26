@@ -11,25 +11,25 @@
 
 Эта справка не делает медицинских или оздоровительных утверждений и не является медицинской рекомендацией. Строки о том, что курс продаётся, взяты из публичного каталога курсов; остальные описывают другие записи школы, например прежние лекции, тексты, сайт и каналы. Перед покупкой проверьте страницу школы. Фактов с медицинской формулировкой исключено: 10.
 
-## Курсы и статус (фактов: 70)
+## Курсы и статус (фактов: 71)
 
 <details><summary><b>Arcanum12th.education — образовательная платформа</b> (15)</summary>
 
 - Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных. (с оговоркой) <sub>[arcanum12th-education.about-page-self-description](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - 09.07.2026 каталог показывал 14 курсов. <sub>[arcanum12th-education.catalogue-14-courses](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
-- 09.07.2026 на курсы по осознанным снам и таро приходилось 58 из 62 видимых уроков. (с оговоркой) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
-- На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
-- В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений курса. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
+- 09.07.2026 на 14 карточках публичного каталога школы Arcanum12th было указано всего 62 урока, из них 58 — в курсах по осознанным снам и таро. (с оговоркой) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- На 21.12.2026 школа Arcanum12th продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
+- По собственным правилам каталога курсов ASRP в нём нет цен и числа студентов, а ссылка в нём на исследование ASRP не подтверждает утверждений курса. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
 - Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-frames](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
 - Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
-- Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
+- В открытом репозитории ASRP_Courses_Catalog тексты, данные и рисунки — под CC BY 4.0, код в tools/ и tests/ — под MIT. На сами курсы эти лицензии не распространяются: курсы — коммерческий продукт школы Arcanum12th. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-repo-public](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
 - В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет. (с оговоркой) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
 - Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет. (с оговоркой) <sub>[arcanum12th-education.current-status](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
-- В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
-- Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
+- На 19.12.2026 в метаданных и таблице открытого архива документов школы Arcanum12th 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
+- 68 текстов архива школы — это примерно: фрагменты её эзотерических курсов (в основном 2020-2021 годов), личные и мировоззренческие эссе, мемуарная серия из 11 частей, где речь идёт и об НЛО, два текста гипотезы о кристаллах (без данных) и технические статьи с одним-двумя эссе в исследовательском стиле, большей частью без даты. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - Лендинг школы продвигает ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
-- В выгрузке от 09.07.2026 у 8 из 14 курсов было видно 0 уроков. (с оговоркой) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
+- 09.07.2026 в публичном каталоге школы Arcanum12th у 8 из 14 курсов было указано 0 уроков. (с оговоркой) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
 
 </details>
 
@@ -41,39 +41,34 @@
 
 </details>
 
-<details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (6)</summary>
+<details><summary><b>Banchenko D., Brief course on Tarot card reading for beginners (ISBN 9785532081147)</b> (1)</summary>
 
-- Лекция использует оптику и физику дополнительных измерений как аналогии восприятия. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.assembly-point-physics-analogy](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-physics-analogy)</sub>
-- Лекция школы объясняет «точку сборки» через камеру-обскуру: мы видим только ту часть мира, которую пропускает наша точка зрения. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.assembly-point-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-thesis)</sub>
-- Модель человека в курсе по сновидениям общая с курсом школы по таро. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies)</sub>
-- В картине школы 2020 года мир - неравномерно распределённая информация, а живое отличается от предмета подвижной точкой восприятия. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
-- На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.fragments-on-hub](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.fragments-on-hub)</sub>
+- На двух страницах сайта КартаСлов.ру, прочитанных 26 декабря 2026 года, четыре предложения из книги Дениса Банченко «Краткий курс по гаданию на картах Таро для начинающих» (2018) приведены как примеры употребления: три к слову «сефира» и одно к словосочетанию «соединять миры». Это примеры употребления слов, а не оценка книги. (с оговоркой) <sub>[banchenko-tarot-book-2018.kartaslov-usage-examples](../../../docs/facts/banchenko-tarot-book-2018.md#banchenko-tarot-book-2018.kartaslov-usage-examples)</sub>
 
 </details>
 
 <details><summary><b>RTOS и встраиваемые операционные системы</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[rtos-embedded-os.public-catalog-entry-2026-12-21](../../../docs/facts/rtos-embedded-os.md#rtos-embedded-os.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «RTOS и встраиваемые операционные системы» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[rtos-embedded-os.public-catalog-entry-2026-12-21](../../../docs/facts/rtos-embedded-os.md#rtos-embedded-os.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>TikTok @arcanum12th</b> (1)</summary>
 
-- Аккаунт существует; при проверке видео в нём не было. (с оговоркой) <sub>[tiktok-arcanum12th.current-status](../../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
+- Аккаунт @arcanum12th в TikTok существует; при проверке 24.12.2026 видео в нём не было. (с оговоркой) <sub>[tiktok-arcanum12th.current-status](../../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
 
 </details>
 
-<details><summary><b>Udemy instructor profile denis-banchenko</b> (2)</summary>
+<details><summary><b>Udemy — профиль преподавателя denis-banchenko</b> (2)</summary>
 
-- Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
-- У Банченко два курса на Udemy (самоотчёт). (с оговоркой) <sub>[udemy-denis-banchenko.profile](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.profile)</sub>
+- Текущее состояние профиля Дениса Банченко на Udemy не установлено: 2026-12-24 страница отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в нём было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+- По записи от 19 ноября 2026 г., в профиле Банченко на Udemy было два курса; в архивных копиях за август и декабрь 2025 г. указан один. (с оговоркой) <sub>[udemy-denis-banchenko.profile](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.profile)</sub>
 
 </details>
 
 <details><summary><b>Woolf University</b> (1)</summary>
 
-- Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>[woolf-university.partner-collaborations-page](../../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+- На странице коллабораций ASRP указан Woolf University и сказано, что ASRP взаимодействовала с ним в образовательных и исследовательских инициативах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP. (с оговоркой) <sub>[woolf-university.partner-collaborations-page](../../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
 
 </details>
 
@@ -83,17 +78,17 @@
 
 </details>
 
-<details><summary><b>Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование</b> (10)</summary>
+<details><summary><b>Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины (курс школы; лекции 2020 года и репозиторий artifacts-course 2026 года)</b> (10)</summary>
 
 - В первой лекции (2020) артефакт определён как изготовленное устройство, способное, по словам лектора, оказывать регистрируемое влияние на человека. (с оговоркой) <sub>[artifacts.artifact-definition-2020](../../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
-- В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация. (с оговоркой) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
+- В лекции 2020 года «Закрытый рынок артефактов» сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация. (с оговоркой) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
 - Школа сравнивала свои нумерованные каналы с линиями передачи данных и, в первом приближении, с радиоканалом. Дата-центр и резервный сервер в лекции — сравнения для сефир, а не для каналов. (с оговоркой) <sub>[artifacts.channels-as-data-lines](../../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - Курс «Артефакты» 2020 года - четырёхнедельный курс выходного дня в западной эзотерической традиции. (с оговоркой) <sub>[artifacts.course-shape](../../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
-- В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине». (с оговоркой) <sub>[artifacts.daat-ver-2-origin-story](../../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
-- У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год. (с оговоркой) <sub>[artifacts.hub-lessons](../../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
-- В 2020 году основатель объяснял артефакт как предмет с добавленным слоем, подобно дополненной реальности поверх физического мира. (с оговоркой) <sub>[artifacts.link-object-to-person-ar-analogy](../../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[artifacts.public-catalog-entry-2026-12-21](../../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
-- В программе школы 2020 года было семь базовых курсов, среди них сновидения, таро и артефакты. (с оговоркой) <sub>[artifacts.seven-base-courses](../../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
+- В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «легла в основу создания и роста» кристаллов в «магической машине». (с оговоркой) <sub>[artifacts.daat-ver-2-origin-story](../../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
+- На 24 декабря 2026 года в публичном хабе документов школы шесть уроков отмечены идентификатором курса «Артефакты»; их даты — с 2020 по 2025 год. (с оговоркой) <sub>[artifacts.hub-lessons](../../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
+- В лекции 2020 года «Артефакты \| Амулеты» автор сравнивает привязывание «тонкой составляющей» к физическому предмету с дополненной реальностью поверх физического мира. (с оговоркой) <sub>[artifacts.link-object-to-person-ar-analogy](../../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
+- На 21.12.2026 курс «Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство и использование» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Открытый каталог курсов ASRP описывает его как практику, традицию и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[artifacts.public-catalog-entry-2026-12-21](../../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
+- В двух уроках школы Arcanum12th — о «Рынке Магии» (в открытом хабе документов школы датирован 21 октября 2020 года) и «Социум “Магов”» (3 марта 2024 года) — приведён один и тот же список из семи базовых курсов, среди них искусство сновидения, таро и артефакты. (с оговоркой) <sub>[artifacts.seven-base-courses](../../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
 - Подписи в лекции о рынке 2020 года называют таро системой визуальных глифов для настройки сознания и мозга на «системные каналы» Гайи; показаны четыре карты (13, 15, 17 и 20), а не вся колода. (с оговоркой) <sub>[artifacts.tarot-as-tuning-glyphs](../../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
 
 </details>
@@ -101,32 +96,33 @@
 <details><summary><b>Банченко Д., «Сила притяжения или 6-й системный канал "Гения планеты Земля" и расклад в "Системе Таро", отражающий его работу» (урок школы, 2020-09-23)</b> (5)</summary>
 
 - Текст школы 2020 года сравнивает чакры с портами компьютера. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.chakras-as-ports](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.chakras-as-ports)</sub>
-- Школа учит, что притяжение (6-й аркан) и связь (15-й аркан) - две разные стадии. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel)</sub>
-- В методе школы расклад 6-го аркана - для начал: нового знакомства или ещё не подписанной сделки; 15-й - для уже сложившихся связей. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.spread-purpose](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-purpose)</sub>
-- Расклад выкладывается по рисунку карты «Влюблённые»: по одной стороне стола на каждого человека. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.spread-rule](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-rule)</sub>
-- Школа опубликовала свой метод одного расклада таро - расклада 6-го Старшего аркана - в 2020 году. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.what-it-is](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.what-it-is)</sub>
+- В статье школы 2020 года притяжение (6-й аркан) и полноценное взаимодействие (15-й аркан) описаны как две разные стадии. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel)</sub>
+- В методе школы расклад 6-го аркана - для начал: нового знакомства или ещё не подписанной сделки; 15-й - для уже совершённых сделок и их прочности. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.spread-purpose](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-purpose)</sub>
+- В статье школы Arcanum12th 2020 года расклад Таро по 6-му Великому Аркану строится по схеме карты VI колоды Райдера-Уэйта: карты слева описывают одну сторону отношений, карты справа — другую. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.spread-rule](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-rule)</sub>
+- В 2020 году школа опубликовала описание одного расклада таро - расклада 6-го Старшего аркана: его назначение и то, как читать карты слева и справа; рисунка самого расклада на хабе нет. (с оговоркой) <sub>[sixth-channel-tarot-spread-article-2020.what-it-is](../../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.what-it-is)</sub>
 
 </details>
 
-<details><summary><b>Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)</b> (5)</summary>
+<details><summary><b>Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)</b> (6)</summary>
 
 - Основатель писал в 2023 году, что эзотерической практике нужны приборы так же, как микробиологии был нужен микроскоп. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.does-magic-exist-2023](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.does-magic-exist-2023)</sub>
-- Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание и положила начало групповым опытам. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
-- В эссе школы говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи». (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
-- В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
-- Около двадцати эссе школьных лет 2020-2023 хранятся на сайте школы как архив. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
+- Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание; опыты в группе в Байконуре были позже. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
+- В эссе школы 2021 года говорится, что сны, записанные в дневник «особым образом», при перечитывании сдвигают «точку сборки» в то положение, которое она занимала в этом сне, или хотя бы приближают к нему. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.secret-spell-dream-diary](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary)</sub>
+- В эссе школы Arcanum12th «Знай свою Касту» говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи». (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
+- В уроке школы Arcanum12th 2021 года сказано, что «магические цивилизации» делали идолов или фигурки животных из определённого материала и те служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
+- Около двадцати эссе школьных лет 2020-2023 хранятся в публичном репозитории документов школы Arcanum12th. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Безопасность, SSH и отладка</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[security-ssh-debugging.public-catalog-entry-2026-12-21](../../../docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Безопасность, SSH и отладка» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[security-ssh-debugging.public-catalog-entry-2026-12-21](../../../docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Бодибилдинг: биомеханика, техника и тренировочный процесс</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей, уроки на странице не перечислены); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация. (с оговоркой) <sub>[body-building.public-catalog-entry-2026-12-21](../../../docs/facts/body-building.md#body-building.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Бодибилдинг для женщин: комплексный подход» продаётся на сайте школы Arcanum12th (6 модулей, уроки на странице не перечислены); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация. (с оговоркой) <sub>[body-building.public-catalog-entry-2026-12-21](../../../docs/facts/body-building.md#body-building.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -138,7 +134,7 @@
 
 <details><summary><b>Дыхательные практики</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация. (с оговоркой) <sub>[breathing-practices.public-catalog-entry-2026-12-21](../../../docs/facts/breathing-practices.md#breathing-practices.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Дыхательные практики» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация. (с оговоркой) <sub>[breathing-practices.public-catalog-entry-2026-12-21](../../../docs/facts/breathing-practices.md#breathing-practices.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -148,63 +144,68 @@
 
 </details>
 
-<details><summary><b>Курс по технологии взаимодействия и синергии в системе Таро как области исследования</b> (1)</summary>
+<details><summary><b>Курс «Искусство сновиденья — Первые врата» (2020-06-27 — 2020-08-08) и фрагменты его лекций</b> (6)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[tarot.public-catalog-entry-2026-12-21](../../../docs/facts/tarot.md#tarot.public-catalog-entry-2026-12-21)</sub>
+- Лекция «Точка сборки» из курса «Искусство сновидения» сравнивает «точку сборки» с отверстием камеры-обскуры и с гравитационной массой и попутно пересказывает физику дополнительных измерений; это аналогии, а не вывод. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.assembly-point-physics-analogy](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-physics-analogy)</sub>
+- Лекция школы «Точка сборки» сравнивает «точку сборки» с отверстием камеры-обскуры: согласно лекции, человек видит лишь ту часть реальности, которую пропускает положение этой точки. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.assembly-point-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-thesis)</sub>
+- Лекция «Что такое Кокон» из курса «Искусство сновидения» описывает человека как семь «тонких-многомерных тел», одно из которых физическое, и ссылается на ту же модель в курсе автора по таро на Udemy. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies)</sub>
+- Лекция «Что такое Кокон» (текст от 15.03.2021, из курса школы по сновидениям) учит, что мир состоит из неравномерно распределённой информации, а живое отличается от неживого подвижным «коконом» с «точкой сборки». (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
+- Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; статья школы от 9 октября 2020 года насчитывает шесть циклов, по одному на выходные. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.fragments-on-hub](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.fragments-on-hub)</sub>
+
+</details>
+
+<details><summary><b>Курс по Таро (школа Arcanum12th; курс на платформе и репозиторий tarot-course)</b> (1)</summary>
+
+- На 21.12.2026 курс «Таро: семиотика и герменевтика» продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[tarot.public-catalog-entry-2026-12-21](../../../docs/facts/tarot.md#tarot.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка - на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация. (с оговоркой) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс экстрасенсорного восприятия школы Arcanum12th продаётся на сайте школы (9 модулей); подробности и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация. (с оговоркой) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Основы микроэлектроники и цифровой логики</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены; в карточке 09.07.2026 был 1 урок); подробности и покупка — на сайте школы. (с оговоркой) <sub>[microelectronics.public-catalog-entry-2026-12-21](../../../docs/facts/microelectronics.md#microelectronics.public-catalog-entry-2026-12-21)</sub>
-
-</details>
-
-<details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
-
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация. (с оговоркой) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Основы микроэлектроники и цифровой логики» продаётся на сайте школы Arcanum12th (4 модуля; в программе на странице назван 1 урок, хотя счётчик вверху показывает 0, проверено 26.12.2026); подробности и покупка — на сайте школы. (с оговоркой) <sub>[microelectronics.public-catalog-entry-2026-12-21](../../../docs/facts/microelectronics.md#microelectronics.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Программирование встроенных систем</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (15 модулей); подробности и покупка — на сайте школы. (с оговоркой) <sub>[embedded-systems.public-catalog-entry-2026-12-21](../../../docs/facts/embedded-systems.md#embedded-systems.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Программирование встроенных систем» продаётся на сайте школы Arcanum12th (15 модулей); подробности и покупка — на сайте школы. (с оговоркой) <sub>[embedded-systems.public-catalog-entry-2026-12-21](../../../docs/facts/embedded-systems.md#embedded-systems.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Протоколы связи и телеметрия</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[communication-protocols.public-catalog-entry-2026-12-21](../../../docs/facts/communication-protocols.md#communication-protocols.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Протоколы связи и телеметрия» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[communication-protocols.public-catalog-entry-2026-12-21](../../../docs/facts/communication-protocols.md#communication-protocols.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
-<details><summary><b>Робототехника</b> (1)</summary>
+<details><summary><b>Робототехника: системное проектирование роботов (репозиторий курса robotics-course, черновик)</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[robotics.public-catalog-entry-2026-12-21](../../../docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Робототехника» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[robotics.public-catalog-entry-2026-12-21](../../../docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)</b> (7)</summary>
 
-- ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на платформе Arcanum12th агенты уже помогают ученикам. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
+- По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам на платформе Arcanum12th. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
 - По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
 - У школы есть уроки для начинающих по цифровой электронике на русском языке. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
-- Инженерные статьи ASRP называют анализ снов среди направлений исследований. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
+- Инженерная статья ASRP о голосовом ИИ (2025 год) называет анализ снов среди направлений исследований ASRP. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
 - Технический директор ASRP публикует на сайте школы практические инженерные статьи. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.kapustin-authored](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.kapustin-authored)</sub>
 - Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
-- С 2025 года сайт школы публикует и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.what-it-is](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.what-it-is)</sub>
+- В открытом хабе документов школы Arcanum12th есть и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии; у большинства из них даты записей — 2025–2026 годы. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.what-it-is](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Финслерова геометрия</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (3 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[finsler-geometry.public-catalog-entry-2026-12-21](../../../docs/facts/finsler-geometry.md#finsler-geometry.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс «Основы финслеровой геометрии и ее приложения в физике» продаётся на сайте школы Arcanum12th (3 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы. (с оговоркой) <sub>[finsler-geometry.public-catalog-entry-2026-12-21](../../../docs/facts/finsler-geometry.md#finsler-geometry.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 

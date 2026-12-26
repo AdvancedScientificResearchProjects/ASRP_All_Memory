@@ -8,19 +8,48 @@ metadata:
   entity: media-documents
   visibility: public
 sources:
-  s-66b86da660762095033d567c38604894435ef332fe7124b2a4ff5777e9682287: sources/knowledge/media-documents/knowledge/manifest.yaml:4
-  s-5249c6a94a5ab2d4be24c1cf5d50e87256436318f92d39f6a2c6cc1d42e9041a: sources/knowledge/media-documents/knowledge/README.md:1
-  s-04a890422cbfdb8bfbf43aaa7633ce340cffbb99b0ed192a0bd22fabe2a4c8f3: sources/knowledge/media-documents/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml:1
+  s-3740f1d44676f7726fd1014bea30e737efb5b4b973976582d1a6b11926f20c22: sources/knowledge/media-documents/knowledge/manifest.yaml:4-14
+  s-4f0c6566aa0935eb9c3ae2f3b3b81bdcb668b4a3b4ca24bb06eb59b4aa76b486: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/50b2a81/knowledge/manifest.yaml
+  s-5392612cbe238a68bd57f930b8d6c35f3f1ccb90813c5e39638d063aea850c7b: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/50b2a81/knowledge/sources.yaml
+  s-b52d0283373e5990a8e794f094c83f30c98ca3abe91b111d3b547666439d602c: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/50b2a81/knowledge/findings
+  s-7d00fca273859b569fa1ba284a2cb39d8bd12dfa49d28ef54b19cd88c3ab69b0: sources/knowledge/media-documents/knowledge/README.md:28
+  s-6d597e2dd5054e41c1d0267bfb21718787bba1568b17563e0f22ed9157c1019e: sources/knowledge/media-documents/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml:57
+  s-075231af3a6bb2f579cb0db81e551abb186335044d5a30ea459695c4ca87a96a: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/commit/50b2a8185dccad4a0f0fee0e4e604a8ba6342252
+  s-469e75a3e1206457f333858e175d9325dfe77dccbaca624c56a3f937db59a89a: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/commit/cd0bacdc65431daff8b4f0a88c8319ee3bdace84
+  s-750f6b6b183700ca4b77fe3bc619a7bb69629d938d5f37c9ae3526968dec9682: sources/knowledge/media-documents/knowledge/hub.md:256-262
+  s-6358720582e7cb02bccbb0ea64b20cbefe01eaadf145e820a465b522168b6ead: sources/knowledge/media-documents/knowledge/README.md:35
+  s-375e3c1ac563166fff0701fca4d77061ce70b649966ef1ee8708cec5ebb9ab2b: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge
+  s-7b1c98d5c630eb15ef15713231191a90833960cdd544d1f4a3a29b856909319c: sources/knowledge/media-documents/knowledge/manifest.yaml:1
+  s-f9a4d68d162b9d398f85d46baa0500e12747724859eb0d4c0099c3ed69366446: sources/knowledge/media-documents/knowledge/manifest.yaml:8
   s-32405a862b3e78552f26ebfd2a934c9f8c502ac1bfa1b24072719d119879eab4: sources/knowledge/media-documents/knowledge/README.md:36
-  s-b4dfd7468d68af1b37d6745baabb79f29a8e20680235393d451ae05d4b158841: sources/knowledge/media-documents/knowledge/claims.yaml:1
+  s-78fa46d14d385af44e473392b79ffd2aae965cd5a3e854fae5a1b8a0e25e757a: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b/knowledge/findings
+  s-835f4d15b49eeb216701a9e6fb08cb4697f4d0b07089da058b9b402bf113947a: sources/knowledge/media-documents/knowledge/hub.md:120
+  s-53bd1e88e5c473665b629dd76d8089582c51c53ec9d0abd666e76644c0e42dd0: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b/knowledge/documents
+  s-f3719ffb52e8515fb8bf608188e3cd3e1e3b773b365e5fcbdf83435268501b79: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/findings
+  s-a1f17f7cc8ab97916cbe46636097a72593b17d0c38d88c5f62458f709d2d8683: sources/knowledge/media-documents/knowledge/hub.md:4
+  s-a35d8bac1ef6ea7c6f8b6b4d767fc1ede0829dee3a41de042de2a3501371a207: sources/knowledge/media-documents/knowledge/claims.yaml:2
   s-c0516a1a38f7f3d748e2eec3b4a92a50c20d86f4756d15d4e13761aa53b7a87f: sources/knowledge/media-documents/knowledge/claims.yaml:66
   s-06a59ac30bd9338cf4b3d3b467f3adbc1dbcbe4f52b58c0f455fe51c4937541d: sources/knowledge/media-documents/knowledge/claims.yaml:98
+  s-af205d8f5e282ea27665d7abb31a49b19e0daeb143c8112daca37c7ab40bf480: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:13
+  s-c975b68be5ea48954047c5f0f853c2054e0a0bb92db4e7acbdd2d5b54905f28c: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+  s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+  s-8788ddadd585caf4e3c0073ab38739ead69c8fff3ffd1ecd1c9a77a63874aef4: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:88
+  s-04c87a6b0770330f30dd98018322580f4b4da981f4342944bd522458895b9951: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+  s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
   s-6437cdfdc4941630cdfa6bebbf339485eb662da85889e9d9fd97f9a0c4f86739: sources/knowledge/media-documents/knowledge/claims.yaml:157
   s-fdfaad6932410bd18f9a246d9cc4ee917ffc46c85ce77205490e3d5d0db00079: sources/knowledge/media-documents/knowledge/claims.yaml:381
   s-9210c34dbf3a2be4e7f850458402846d614ad7787980872f414540d9e66e254e: sources/knowledge/media-documents/knowledge/claims.yaml:414
   s-ad868e338d4413315b8dc023aafe0d4586b8c0478ac7d3a21c8cd55c8cbb327f: sources/knowledge/media-documents/knowledge/claims.yaml:446
+  s-41e9f10c12ecac8be344ca2f7b6dc0646ee31bd42bbfa3247fc5e6aecce0d939: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+  s-d9fb3b5f8c05f61fd9f331dcab4ffd53c8a7b30ef4d8b0c504502893e410152c: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:25
+  s-1a069d6c738430f8fa0450ca25522f20587008fc690ca5d1328a3ee2f3f77479: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:72
   s-f1bb0f8941bfe07810340e0b2cd48fb87c933a425b2a9910aebb7b9032a71f10: sources/knowledge/media-documents/knowledge/claims.yaml:508
   s-1d432ac48fbf5cf9dafb84e0abcd8567c6b2ea68a85fe97967c9e605f83a04ff: sources/knowledge/media-documents/knowledge/claims.yaml:562
+  s-c7614b913ae4d79c4294779e65a1ca38c758669a7a62bb762d4be674b014369c: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:17
+  s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1
+  s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
+  s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
+  s-0954faa3f0711aae3c99e7ae0c0e0f32ccd0bdd71dcee47dbafce10e17cb63eb: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:62
   s-5f9333801718468027775fd89055de24b66bc8d3e2fd9c53728c68d589e4cc3e: sources/knowledge/media-documents/knowledge/claims.yaml:599
   s-18297ce89403389056c702cd8521b254aad7325b9887b51ee2ca1b2860565e3d: sources/knowledge/media-documents/knowledge/claims.yaml:665
   s-e2a781b69e6445691295964d7301f3597754e76c15b0008584bbc81d6a7c298d: sources/knowledge/media-documents/knowledge/claims.yaml:704
@@ -29,17 +58,39 @@ sources:
   s-db098463958ca1aeb7f3733b2e4668cef6d7b05483ed78426db7b88793cbd6f3: sources/knowledge/media-documents/knowledge/claims.yaml:965
   s-0e77a293f61a29dd45f90a1382dc53836c10995c0fa5e8fb9b86198625be42a0: sources/knowledge/media-documents/knowledge/claims.yaml:994
   s-c8a17a6df8b4718889cfea12f48562d96e7b92f46950c0313ab9706e38fad981: sources/knowledge/media-documents/knowledge/claims.yaml:1279
+  s-d4caf56d1eed17f1f5c086499bde0bcda0f9360ce0d665698619e7219c2f424c: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+  s-5b2d755a72faef905db3ce8c1ff0b996329cebc32d44bf91b880b8ca32c5e5e9: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:109
+  s-56dc4f29fb1af1bdff57bdb9f45c4f1a0112fc88ef43c7cc21269e43d6d243e2: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:75
+  s-efd80325ad094f87eff6aa30cdc5d45c4633bbf7177140314b6b47cc49d27b0a: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
+  s-c802dcd2ae22849892645a2898d4e6821947b48bb488ccaf51b3258b4a4a7206: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:176
   s-220b4d4425a2e5fc4ead8a521a1a6fbf4e6a1a0efb678ce4e476f2ff6634bff0: sources/knowledge/media-documents/knowledge/claims.yaml:1365
   s-27b685f8a249de6c5c3f7db8cc88425696816e8c558585589b67ad16edb944d0: sources/knowledge/media-documents/knowledge/claims.yaml:1403
   s-ac78c11399b96a6125c3ae6d3dffb102b471584729951058f5782a6afc00fa76: sources/knowledge/media-documents/knowledge/claims.yaml:1446
   s-08c994161b5d9047101b8cc6eb417c2673fd80e56c99ea517b7f82066a6ffc2c: sources/knowledge/media-documents/knowledge/claims.yaml:1474
+  s-0944ef91fb51f6308df27b6d56801f9a9840b84139548272c6f263abebf58202: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:15
+  s-6063aa47d93b071b2acd373584fa30e5349445115ca6a926d7001b5cb71ae977: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23
+  s-f6c48e6a4db46c9163b92a33d1a3d11fc71ea12ab1c7b7795779caa99d05ec9a: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
+  s-14fafa36546db3bc689ae4449cef52dec07525a1c3d999092e29f1923f0c131f: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
+  s-a23d0187bf9b8acdc0a00ab645a37c6244469ce5d23001162ec97716f614c0d6: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
+  s-07c7c37354dbabf124a6197728e20ab899daa8769818ab2a74e3c08731ff0961: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:115
+  s-a2639260a47125cbc40a67824f688e3fe62400537a1bc74b057d6e234c5ae304: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:131
   s-fbaa73680846c2950b27a50f7030ead3613267351d6e50ab2543f51bc261ed52: sources/knowledge/media-documents/knowledge/claims.yaml:1654
+  s-f192639180952681057af298a0ab7c1b83bb78f75b52077843eb8adaa36bb459: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
+  s-1c0f1492882d19855ecf004545612e9bd6370860170e78b49965fdbdf969da36: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:9
+  s-964664df56dcc4924530cbb2af805a02c8148ff0f2a6a8fe2119a3f2cfd41c1a: sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
+  s-adac80360734918660dfd96bf69bf036272322470ddddc71fc04ea6d0cc4fbb1: sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:11
+  s-ed70a8d78fe617aee91f5649598d88dd6b871819fba6cf2969c74ea4e857ec7f: sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:26
+  s-8cc2a04bf69c67ba9320348620681c0390c78390aa4d1d5e763cc20a93d511ab: sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:23
+  s-6ad12a0641273336fd104235b1c531218d33f1eb67c0fbd38e9e82a56ae18983: sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:24
+  s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   s-da6df3a741a0addb38d2c1d212ab4c79e32972dd4478ffe3152504a8fa6aa310: sources/knowledge/media-documents/knowledge/claims.yaml:1689
   s-2390813499366acaf8ed216e2a6d01f2b196af269270d77c4e35fe18240b37af: sources/knowledge/media-documents/knowledge/claims.yaml:1720
   s-b67827ad0ac650b8d5c67f27bb5d2200b76e70a9fc01ef08c59abb2dfef20454: sources/knowledge/media-documents/knowledge/claims.yaml:1800
+  s-1615b10a0f16476963f8eda53c95fb9294af6b1c010db2f68f151a9e69e69e71: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:19
+  s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
 statements:
 - id: media-documents.k-corpus-2026-12-12
-  revision: 06869ef15680b827709becb066804e108fbb4244a9b3fe767595d4de873c0e09
+  revision: 81eee2bcd63094fbc2cf835727a41595b4813a9bbfe571fe0e79e550e8309e0a
   order:
   - id
   - claim
@@ -54,6 +105,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'As of 12 December 2026: Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280
       findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235
@@ -67,15 +120,34 @@ statements:
       1280 (ядро 239, сырьё 1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников
       235 (опознано 70, вероятно 32, не опознано 133; до слияния дублей 237), записей прогонов 30.'
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
+    as_of: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: media-documents.k-corpus-2026-12-12@2026-12-12
+    supersedes: media-documents.k-corpus-2026-12-12@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-66b86da660762095033d567c38604894435ef332fe7124b2a4ff5777e9682287
+      source_id: s-3740f1d44676f7726fd1014bea30e737efb5b4b973976582d1a6b11926f20c22
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4f0c6566aa0935eb9c3ae2f3b3b81bdcb668b4a3b4ca24bb06eb59b4aa76b486
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5392612cbe238a68bd57f930b8d6c35f3f1ccb90813c5e39638d063aea850c7b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b52d0283373e5990a8e794f094c83f30c98ca3abe91b111d3b547666439d602c
       relation: cited
       support: unknown
       availability: unknown
@@ -93,9 +165,15 @@ statements:
       content hub): 29 document records, 1109 fi...). Counted with tools/import_corners.py content_corner() over corner branch
       feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full re-import.
       Corner is agent-made and agent-verified (ADR-0006 D8). The corner hub text still shows 1109 findings, E0 834, E1 275
-      (knowledge/hub.md:13). Wording 2026-12-24: the date of the count is named in the text; newer counts are in media-documents.k-corpus.'
+      (knowledge/hub.md:13). Wording 2026-12-24: the date of the count is named in the text; newer counts are in media-documents.k-corpus.
+      New version 2026-12-25: As_of 2026-12-24 → 2026-12-12, the day of the counted commit 50b2a81; on 24 December the files
+      hold 1271 findings; pointer manifest.yaml:4 → :4-14; the resolution split now has its own reference. The basis split
+      753/527 comes only from a count of the finding files at that commit. Also: References added for the parts the manifest
+      does not hold: sources.yaml (resolution 70/32/133) and findings/ (raw 1041, basis 753/527), both at commit 50b2a81;
+      recounted there, numbers unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-evidence-2026-12-12
-  revision: 9d045d0c152a546ca52a3855a54f77e9bde5947545f3e91039b5385c9286fb82
+  revision: 3105fdcc2e7bac7b23d0f2c19c00f6504ef48d12761f9b3595967496e9072ef6
   order:
   - id
   - claim
@@ -110,6 +188,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'As of 12 December 2026: Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174,
       E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says
@@ -123,15 +203,22 @@ statements:
       E1 65, по основе own-text 154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это
       говорит.'
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
+    as_of: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: media-documents.k-evidence-2026-12-12@2026-12-12
+    supersedes: media-documents.k-evidence-2026-12-12@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-5249c6a94a5ab2d4be24c1cf5d50e87256436318f92d39f6a2c6cc1d42e9041a
+      source_id: s-7d00fca273859b569fa1ba284a2cb39d8bd12dfa49d28ef54b19cd88c3ab69b0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4f0c6566aa0935eb9c3ae2f3b3b81bdcb668b4a3b4ca24bb06eb59b4aa76b486
       relation: cited
       support: unknown
       availability: unknown
@@ -149,9 +236,12 @@ statements:
       834, E1 275; core 231 by level E0 166, E...). Counted with tools/import_corners.py content_corner() over corner branch
       feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full re-import.
       Corner is agent-made and agent-verified (ADR-0006 D8). Wording 2026-12-24: the date of the count is named in the text;
-      newer counts are in media-documents.k-evidence.'
+      newer counts are in media-documents.k-evidence. New version 2026-12-25: As_of 2026-12-24 → 2026-12-12, the day of the
+      counted commit 50b2a81 (the files of 24 December give E0 997, E1 274); pointer README.md:1 (title) → :28 (meaning of
+      `proven`). The numbers come from a count of the finding files at that commit; no line of the corner prints them.'
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-bridges-2026-12-13
-  revision: ca48f57eaa6edc2dcd76149db1200dbbd77e6cbd7f46afa94bae0ecaee4c01bd
+  revision: d932912c05a16c8a216aecb62bda302bf7fb927d3b41e8df4bcaa934745e2069
   order:
   - id
   - claim
@@ -166,31 +256,32 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
-    claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
-      12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54,
-      axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document
-      records verified: pending 20, pass 10, none 1.'
+    claim: 'As of 13 December 2026: Document records of media-documents held 63 links to research from 24 documents (relation
+      same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target
+      corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system
+      1, gms 1); document records verified: pending 20, pass 10, none 1.'
     status: stated
     external: 'no'
-    say_en: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
-      12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54,
-      axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document
-      records verified: pending 20, pass 10, none 1.'
-    say_ru: 'Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic
-      45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub
-      54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка
-      записей документов: pending 20, pass 10, none 1.'
+    say_en: 'As of 13 December 2026: Document records of media-documents held 63 links to research from 24 documents (relation
+      same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target
+      corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system
+      1, gms 1); document records verified: pending 20, pass 10, none 1.'
+    say_ru: 'На 13 декабря 2026 года: Записи документов media-documents содержали 63 связи с исследованиями из 24 документов
+      (отношение same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20;
+      уголки-цели research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system
+      1, gms 1); проверка записей документов: pending 20, pass 10, none 1.'
   qualifiers:
     as_of: '2026-12-13'
-    checked: '2026-12-13'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-13
-    supersedes: media-documents.k-bridges@2026-12-09
+    supersedes: media-documents.k-bridges-2026-12-13@2026-12-13
   measurement: {}
   evidence:
     source:
-      source_id: s-04a890422cbfdb8bfbf43aaa7633ce340cffbb99b0ed192a0bd22fabe2a4c8f3
+      source_id: s-6d597e2dd5054e41c1d0267bfb21718787bba1568b17563e0f22ed9157c1019e
       relation: cited
       support: unknown
       availability: unknown
@@ -207,9 +298,13 @@ statements:
     note: 'New version: document records gained research links after the 2026-12-09 import (old: Document records of media-documents
       hold 61 links to research from 22 documents (relation ...). Counted with tools/import_corners.py content_corner() over
       corner branch feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full
-      re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+      re-import. Corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: The date of the count is now
+      in the text: the present tense read as the state of today, while the current files give other relation, strength and
+      target counts (see media-documents.k-bridges); pointer line 1 (standard header) → :57 (links block of one of the 31
+      records). Counted at 50b2a81 (12 December); the commit of 13 December, cd0bacd, gives the same numbers.'
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-checks-2026-12-13
-  revision: b2cc889d845da154eb8dcc9cefa4cc3f1fbd9c9d117d58fe0015403f15714f2c
+  revision: 77412ba5beb68c24b4192630a83e0faa3e683d530a134ad5c7c4150a48c24bcc
   order:
   - id
   - claim
@@ -224,28 +319,55 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'media-documents checks the repository''s own statements against outside sources in 76 findings: unconfirmed 55,
-      consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+    claim: 'At commit 50b2a81 (2026-12-12) the knowledge corner of media-documents held 76 findings that compare what an article
+      or interview attributes to a source with the source itself: unconfirmed 55, consistent 18, contradicted 3. On 2026-12-13
+      (commit cd0bacd) 50 of the 55 were relabelled partly, which left unconfirmed 5. The corner README says that funding,
+      valuation and legal-entity content was removed in a privacy sweep.'
     status: stated
     external: 'no'
-    say_en: 'media-documents checks the repository''s own statements against outside sources in 76 findings: unconfirmed 55,
-      consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
-    say_ru: 'media-documents сверяет собственные утверждения репозитория с внешними источниками в 76 выводах: unconfirmed
-      55, consistent 18, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+    say_en: 'At commit 50b2a81 (2026-12-12) the knowledge corner of media-documents held 76 findings that compare what an
+      article or interview attributes to a source with the source itself: unconfirmed 55, consistent 18, contradicted 3. On
+      2026-12-13 (commit cd0bacd) 50 of the 55 were relabelled partly, which left unconfirmed 5. The corner README says that
+      funding, valuation and legal-entity content was removed in a privacy sweep.'
+    say_ru: 'В коммите 50b2a81 (12.12.2026) в уголке знаний media-documents было 76 выводов, которые сверяют то, что статья
+      или интервью приписывает источнику, с самим источником: unconfirmed 55, consistent 18, contradicted 3. 13.12.2026 (коммит
+      cd0bacd) 50 из этих 55 получили отметку partly, и unconfirmed осталось 5. В README уголка сказано, что сведения о финансировании,
+      оценке стоимости и юрлицах удалены при проверке приватности.'
   qualifiers:
     as_of: '2026-12-13'
-    checked: '2026-12-13'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-13
-    supersedes: null
+    supersedes: media-documents.k-checks-2026-12-13@2026-12-13
   measurement: {}
   evidence:
     source:
-      source_id: s-5249c6a94a5ab2d4be24c1cf5d50e87256436318f92d39f6a2c6cc1d42e9041a
+      source_id: s-075231af3a6bb2f579cb0db81e551abb186335044d5a30ea459695c4ca87a96a
       relation: cited
-      support: not_supported
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-469e75a3e1206457f333858e175d9325dfe77dccbaca624c56a3f937db59a89a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-750f6b6b183700ca4b77fe3bc619a7bb69629d938d5f37c9ae3526968dec9682
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6358720582e7cb02bccbb0ea64b20cbefe01eaadf145e820a465b522168b6ead
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -260,9 +382,13 @@ statements:
       after the 2026-12-09 import); ''partly'' readings are stored as unconfirmed with a partly note until the schema has
       a partly value (owner/proposals/deep-study-2026-12-12.md, 4.5). Counted with tools/import_corners.py content_corner()
       over corner branch feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next
-      full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+      full re-import. Corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: The counts are now tied
+      to commit 50b2a81 (2026-12-12), with the relabelling of 50 results to "partly" on 2026-12-13; "the repository''s own
+      statements" corrected to what the articles attribute to sources; the untrue "money and legal-entity statements are not
+      recorded" replaced by the README wording; pointer README.md:1 (a heading) → the two commits, hub.md:256-262 and README.md:35.'
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-corpus
-  revision: cb4639807ff2ba144ca2df970343e2520cf06ffbe667e9a25fa3216b16405e4d
+  revision: 1e79bd64879c234e725c6aba9769b3b1eba43418850b4dd7bdef41501bc074ac
   order:
   - id
   - claim
@@ -293,20 +419,32 @@ statements:
       94, вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: media-documents.k-corpus@2026-12-09
+    supersedes: media-documents.k-corpus@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-66b86da660762095033d567c38604894435ef332fe7124b2a4ff5777e9682287
+      source_id: s-375e3c1ac563166fff0701fca4d77061ce70b649966ef1ee8708cec5ebb9ab2b
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-7b1c98d5c630eb15ef15713231191a90833960cdd544d1f4a3a29b856909319c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f9a4d68d162b9d398f85d46baa0500e12747724859eb0d4c0099c3ed69366446
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-32405a862b3e78552f26ebfd2a934c9f8c502ac1bfa1b24072719d119879eab4
       relation: cited
       support: unknown
@@ -319,14 +457,20 @@ statements:
   extensions:
     note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agreed on 2026-12-09.
       The corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest
-      still says 1280 because a privacy sweep later removed findings. It also replaces media-documents.k-corpus-2026-12-12.'
+      still says 1280 because a privacy sweep later removed findings. It also replaces media-documents.k-corpus-2026-12-12.
+      New version 2026-12-25: Every number was recounted from the files on 2026-12-25 and stands; the source moved from manifest.yaml:4,
+      which gives other totals (1280 findings, core 239, proven 688), to the folder at commit 163947b from which the numbers
+      are counted. The nine findings of difference were removed on 2026-12-22 (commit b48bc3f); the README table is older
+      still (1153 findings). Also: Pointer manifest.yaml:4 (heading of the counts block, whose totals 1280, 239 and 688 are
+      older) -> manifest.yaml:1 (standard 1.2) and manifest.yaml:8 (237 sources before merging duplicates); the other counts
+      are taken from the records in the source folder.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:fullcheck-2026-12-24
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-evidence
-  revision: 50eb37375b78366e4cbfcfe6836731d503dcd9891eadc9b8a5d2ad8c8fd89fcf
+  revision: dea16c2496413a0598c0f4f9b8c8ff4fe380ae4d10ebad185c9392e07e8264f1
   order:
   - id
   - claim
@@ -342,6 +486,7 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
   assertion:
     claim: 'Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text
       152, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
@@ -353,14 +498,21 @@ statements:
       152, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: media-documents.k-evidence@2026-12-09
+    supersedes: media-documents.k-evidence@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-5249c6a94a5ab2d4be24c1cf5d50e87256436318f92d39f6a2c6cc1d42e9041a
+      source_id: s-7d00fca273859b569fa1ba284a2cb39d8bd12dfa49d28ef54b19cd88c3ab69b0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-78fa46d14d385af44e473392b79ffd2aae965cd5a3e854fae5a1b8a0e25e757a
       relation: cited
       support: unknown
       availability: unknown
@@ -371,14 +523,16 @@ statements:
   disputes: []
   extensions:
     note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: recounted from
-      the files after the privacy sweep. It also replaces media-documents.k-evidence-2026-12-12.'
+      the files after the privacy sweep. It also replaces media-documents.k-evidence-2026-12-12. New version 2026-12-25: Pointer
+      README.md:1 (title) → :28 (meaning of `proven`); the folder of findings, from which the numbers are counted, is added
+      at the pinned commit 163947b. The README itself still prints an older total (1153).'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:fullcheck-2026-12-24
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-bridges
-  revision: 752f0ef16a3180d0fffcb2725af24a781249a7a0a6d8e4bb20b940fadf79ab20
+  revision: b78408c968a955685227c44c2237bfaa72f6f80e9326996f12b7452ce602bb4f
   order:
   - id
   - claim
@@ -393,6 +547,8 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies
       13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering
@@ -407,14 +563,21 @@ statements:
       uap-reverse-engineering 3, research-hub 1); проверка записей документов: pending 20, pass 10, none 1.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: media-documents.k-bridges@2026-12-09
+    supersedes: media-documents.k-bridges@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-04a890422cbfdb8bfbf43aaa7633ce340cffbb99b0ed192a0bd22fabe2a4c8f3
+      source_id: s-835f4d15b49eeb216701a9e6fb08cb4697f4d0b07089da058b9b402bf113947a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-53bd1e88e5c473665b629dd76d8089582c51c53ec9d0abd666e76644c0e42dd0
       relation: cited
       support: unknown
       availability: unknown
@@ -426,13 +589,16 @@ statements:
   extensions:
     note: 'Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
       these record-level links stay in the corner. New version 2026-12-24: recounted at the new hub pin; the hub now marks
-      part of the records as closed.'
+      part of the records as closed. New version 2026-12-25: Pointer: line 1 of one document record (standard header) → hub.md:120,
+      which prints the totals; the folder of document records at the pinned commit 163947b is added for the target corners
+      and the verification counts.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-checks
-  revision: 9dae3da9fee0d8e61da57b9a032744800ee409a6f8190d254635e05791907bd5
+  revision: f8115a4e8dc6ab1840ed5cf6756257e1b0d8e1fc479d2bfa18dbabd90c340102
   order:
   - id
   - claim
@@ -447,41 +613,64 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'media-documents checks the repository''s own statements against outside sources in 76 findings: partly 50, consistent
-      18, unconfirmed 5, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+    claim: 'As of 2026-12-24 (commit 163947b) the knowledge corner of media-documents holds 76 findings that compare what
+      an article or interview attributes to a source with the source itself: partly 50, consistent 18, unconfirmed 5, contradicted
+      3. The corner README says that funding, valuation and legal-entity content was removed in a privacy sweep.'
     status: stated
     external: 'no'
-    say_en: 'media-documents checks the repository''s own statements against outside sources in 76 findings: partly 50, consistent
-      18, unconfirmed 5, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
-    say_ru: 'media-documents сверяет собственные утверждения репозитория с внешними источниками в 76 выводах: partly 50, consistent
-      18, unconfirmed 5, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+    say_en: 'As of 2026-12-24 (commit 163947b) the knowledge corner of media-documents holds 76 findings that compare what
+      an article or interview attributes to a source with the source itself: partly 50, consistent 18, unconfirmed 5, contradicted
+      3. The corner README says that funding, valuation and legal-entity content was removed in a privacy sweep.'
+    say_ru: 'На 24.12.2026 (коммит 163947b) в уголке знаний media-documents 76 выводов, которые сверяют то, что статья или
+      интервью приписывает источнику, с самим источником: partly 50, consistent 18, unconfirmed 5, contradicted 3. В README
+      уголка сказано, что сведения о финансировании, оценке стоимости и юрлицах удалены при проверке приватности.'
   qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
+    as_of: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.k-checks@2026-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-5249c6a94a5ab2d4be24c1cf5d50e87256436318f92d39f6a2c6cc1d42e9041a
+      source_id: s-750f6b6b183700ca4b77fe3bc619a7bb69629d938d5f37c9ae3526968dec9682
       relation: cited
-      support: not_supported
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f3719ffb52e8515fb8bf608188e3cd3e1e3b773b365e5fcbdf83435268501b79
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6358720582e7cb02bccbb0ea64b20cbefe01eaadf145e820a465b522168b6ead
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
+    note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13). New version
+      2026-12-25: As_of 2026-12-09 → 2026-12-24: on 2026-12-09 the corner held no check results, they came with commit 50b2a81
+      (2026-12-12) and "partly" with cd0bacd (2026-12-13); "the repository''s own statements" corrected to what the articles
+      attribute to sources; the untrue "money and legal-entity statements are not recorded" replaced by the README wording;
+      pointer README.md:1 (a heading) → hub.md:256-262.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.k-claims
-  revision: 14964ec987f6915116e826db434f7fa56f45362c2abb66a2703ad8f0b3ba79e0
+  revision: f18bae699d4bda4f8644bdb8586bc85f8344bd9897bd355d58f007d82c23df44
   order:
   - id
   - claim
@@ -496,39 +685,51 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Hub claim registry of media-documents: 46 claims; 29 passed the semantic check by a second agent, 17 failed and
-      stay open; memory holds 24 passing claims as facts and routes 5 to the owner (commerce, money, IP, legal, people).'
+      stay open.'
     status: stated
     external: 'no'
     say_en: 'Hub claim registry of media-documents: 46 claims; 29 passed the semantic check by a second agent, 17 failed and
-      stay open; memory holds 24 passing claims as facts and routes 5 to the owner (commerce, money, IP, legal, people).'
+      stay open.'
     say_ru: 'Реестр утверждений хаба media-documents: утверждений 46; смысловую проверку вторым агентом прошли 29, не прошли
-      17 (остаются open); в памяти фактами — 24, владельцу — 5 (коммерция, деньги, ИС, юридическое, люди).'
+      17 (остаются open).'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.k-claims@2026-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-b4dfd7468d68af1b37d6745baabb79f29a8e20680235393d451ae05d4b158841
+      source_id: s-a1f17f7cc8ab97916cbe46636097a72593b17d0c38d88c5f62458f709d2d8683
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a35d8bac1ef6ea7c6f8b6b4d767fc1ede0829dee3a41de042de2a3501371a207
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Open (failed) claims are leads, not findings; they are never imported.
+    note: 'Open (failed) claims are leads, not findings; they are never imported. New version 2026-12-25: Removed "memory
+      holds 24 passing claims as facts and routes 5 to the owner": the numbers 24 and 5 are in no source of the corner, they
+      describe the memory itself; pointer claims.yaml:1 → hub.md:4, which prints 46, 29 and 17.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.kc-mild-taught-the-same-way-without-source
   revision: f27520ea59c143a18b3f460ae8d033983d4c1c269fa550170c66d57f21c4812a
   order:
@@ -583,7 +784,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare
-  revision: a9002ef8fe7f02a85910976ccf217827171e5cdf6ec3728e20c5270c3ad8c21b
+  revision: 194ccd2185717983aa3d8ea2594f46dd53a726f25387feaaec46e9aa6a9805ef
   order:
   - id
   - claim
@@ -598,30 +799,38 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'The corpus holds two stances on who can reach lucid dreams: the ASRP practice texts say the Banchenko algorithm
-      needs no inclination or prior training and that induction has become accessible to the masses, while the researchers
-      interviewed (Dorokhov, Fan and Tan, Erlacher) say induction is hard, skilled dreamers are rare and no method guarantees
-      it; inside ASRP''s own voice Banshenko also says an ordinary person without training cannot hold the needed state. This
-      is a difference of stance, not a contradiction of quoted statements.'
+    claim: 'The corpus holds two stances on who can reach lucid dreams: an ASRP practice text says the Banchenko algorithm
+      needs no special inclination or prior training, and in an ASRP.art interview Banshenko says that the technology for
+      inducing lucid dreams has become accessible to the masses, while the researchers interviewed say that lucid dreams are
+      difficult to induce (Fan and Tan), that experienced dreamers are hard to find (Dorokhov) and that none of the cue stimuli
+      given during sleep provides a 100% guarantee (Erlacher); inside ASRP''s own voice Banshenko also says that an ordinary
+      person without proper training, except for some outstanding individuals, will not be able to hold the needed state.
+      This is a difference of stance, not a contradiction of quoted statements.'
     status: stated
     external: 'no'
-    say_en: 'The corpus holds two stances on who can reach lucid dreams: the ASRP practice texts say the Banchenko algorithm
-      needs no inclination or prior training and that induction has become accessible to the masses, while the researchers
-      interviewed (Dorokhov, Fan and Tan, Erlacher) say induction is hard, skilled dreamers are rare and no method guarantees
-      it; inside ASRP''s own voice Banshenko also says an ordinary person without training cannot hold the needed state. This
-      is a difference of stance, not a contradiction of quoted statements.'
-    say_ru: 'В корпусе две позиции о том, кому доступны осознанные сны: практические тексты ASRP говорят, что алгоритм Банченко
-      не требует склонности и подготовки, а индукция стала массово доступной; опрошенные исследователи (Дорохов, Фань и Тань,
-      Эрлахер) говорят, что индукция трудна, опытные сновидцы редки и ни один метод её не гарантирует; и в собственном голосе
-      ASRP Банщенко говорит, что обычный человек без подготовки нужного состояния не удержит. Это различие позиций, а не противоречие
-      цитат.'
+    say_en: 'The corpus holds two stances on who can reach lucid dreams: an ASRP practice text says the Banchenko algorithm
+      needs no special inclination or prior training, and in an ASRP.art interview Banshenko says that the technology for
+      inducing lucid dreams has become accessible to the masses, while the researchers interviewed say that lucid dreams are
+      difficult to induce (Fan and Tan), that experienced dreamers are hard to find (Dorokhov) and that none of the cue stimuli
+      given during sleep provides a 100% guarantee (Erlacher); inside ASRP''s own voice Banshenko also says that an ordinary
+      person without proper training, except for some outstanding individuals, will not be able to hold the needed state.
+      This is a difference of stance, not a contradiction of quoted statements.'
+    say_ru: 'В корпусе две позиции о том, кому доступны осознанные сны: практический текст ASRP говорит, что алгоритм Банченко
+      не требует особой склонности и предварительной подготовки, а в интервью об ASRP.art Банщенко говорит, что технология
+      индукции осознанных снов стала доступна широким массам; опрошенные исследователи говорят, что осознанные сны трудно
+      вызвать (Фань и Тань), что опытных сновидцев трудно найти (Дорохов) и что ни один из стимулов-подсказок, подаваемых
+      во сне, не даёт стопроцентной гарантии (Эрлахер); и в собственном голосе ASRP Банщенко говорит, что обычный человек
+      без должной тренировки, кроме отдельных выдающихся личностей, нужного состояния не удержит. Это различие позиций, а
+      не противоречие цитат.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-accessible-to-anyone-vs-hard-and-rare@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -631,16 +840,57 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-af205d8f5e282ea27665d7abb31a49b19e0daeb143c8112daca37c7ab40bf480
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c975b68be5ea48954047c5f0f853c2054e0a0bb92db4e7acbdd2d5b54905f28c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8788ddadd585caf4e3c0073ab38739ead69c8fff3ffd1ecd1c9a77a63874aef4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-04c87a6b0770330f30dd98018322580f4b4da981f4342944bd522458895b9951
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-accessible-to-anyone-vs-hard-and-rare (11 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim media-documents:c-accessible-to-anyone-vs-hard-and-rare (11 member findings; verified by agent:sonnet:run-media-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: "No method guarantees
+      it" → none of the cue stimuli given during sleep provides a 100% guarantee (Erlacher only); each statement is given
+      to its own speaker; the exception "some outstanding individuals" is restored; "accessible to the masses" is attributed
+      to the ASRP.art interview, not to the practice texts. The hub claim keeps the wider wording.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.kc-induction-devices-promised-vs-not-reliable
   revision: 0ea909599a46cc5bb3a27cb32fdda6ab466ad10f758dcb2ced547a18825ca515
   order:
@@ -800,7 +1050,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-lucid-rehearsal-improves-skills
-  revision: 5d1410f81f49bac6ba869beb32bf8713ee00ad731b7bc36c28032e543273e8cd
+  revision: 3663b09d0687d9e258ba11d287655a254c5292f6d3ca82c19da64376d50a48b3
   order:
   - id
   - claim
@@ -815,24 +1065,29 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that
       simple motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory;
-      Erlacher limits the claim to simple movements and to material first learned awake.'
+      Erlacher thinks the same mechanisms should work for semantic material such as languages, but says it must first be learned
+      awake.'
     status: stated
     external: 'no'
     say_en: 'Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that
       simple motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory;
-      Erlacher limits the claim to simple movements and to material first learned awake.'
+      Erlacher thinks the same mechanisms should work for semantic material such as languages, but says it must first be learned
+      awake.'
     say_ru: 'Два интервью говорят, что осознанные сны можно использовать для репетиции и обучения: Эрлахер по своим исследованиям
       сообщает об улучшении простых моторных навыков вроде постукивания пальцем, а Фань и Тань ожидают, что целевые осознанные
-      сны помогут памяти; Эрлахер ограничивает утверждение простыми движениями и материалом, сначала выученным наяву.'
+      сны помогут памяти; Эрлахер считает, что те же механизмы должны работать и для смыслового материала, например языков,
+      но говорит, что его сначала нужно выучить наяву.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-lucid-rehearsal-improves-skills@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -842,16 +1097,38 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-41e9f10c12ecac8be344ca2f7b6dc0646ee31bd42bbfa3247fc5e6aecce0d939
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d9fb3b5f8c05f61fd9f331dcab4ffd53c8a7b30ef4d8b0c504502893e410152c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1a069d6c738430f8fa0450ca25522f20587008fc690ca5d1328a3ee2f3f77479
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-lucid-rehearsal-improves-skills (3 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'New version 2026-12-25: The last clause was corrected from the interview text, because Erlacher does not limit
+      the idea to simple movements but expects the same mechanisms to work for semantic material first learned awake; the
+      hub''s own claim record still has the old wording. This is a statement about what the interviews say, not about whether
+      it is true.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.kc-banchenko-algorithm-presented-as-working-method
   revision: 2acd4bcd9f564c159779dfcff4c4f229cc74a6c6c11bd392f33197c42be51e07
   order:
@@ -912,7 +1189,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-algorithm-articles-stronger-than-study
-  revision: 8796a59183f9e3522d7059653e32b2184fcb3ffd51b6fe99e943ec5e0094ad90
+  revision: bee143d24f9a321c3d85b5027be6d5f365fe176f79850f53caa570e544b456f6
   order:
   - id
   - claim
@@ -927,26 +1204,32 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Where the articles go beyond the study: they say the algorithm works without any inclination or training, is ''the
-      leading method'' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers
-      and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid
-      dreams in the laboratory.'
+    claim: ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading
+      method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says
+      that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers
+      dropped out, and it says that its positive results 'can also be considered subjective'. In a separate ASRP.media interview
+      Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
     status: stated
     external: 'no'
-    say_en: 'Where the articles go beyond the study: they say the algorithm works without any inclination or training, is
-      ''the leading method'' and has a positive effect on health, while the report the research hub records lost 11 of 18
-      volunteers and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced
-      lucid dreams in the laboratory.'
-    say_ru: 'Где статьи сильнее исследования: они говорят, что алгоритм работает без склонности и подготовки, что он «ведущий
-      метод» и полезен для здоровья, тогда как отчёт, записанный хабом исследований, потерял 11 из 18 добровольцев и судил
-      об успехе по самоотчёту, а опрошенные учёные, связанные с ASRP, говорят, что в лаборатории осознанные сны пока не вызвали.'
+    say_en: ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading
+      method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says
+      that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers
+      dropped out, and it says that its positive results 'can also be considered subjective'. In a separate ASRP.media interview
+      Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
+    say_ru: Тексты ASRP.media говорят, что алгоритм Банченко не требует особой склонности и предварительной подготовки, что
+      он «ведущий метод» в своей области и полезен для здоровья. Исследование алгоритма (Brain and Nerves, 2023) тоже говорит,
+      что склонность к осознанным снам и особая подготовка не нужны; оно проведено без ЭЭГ, 11 из 18 добровольцев выбыли,
+      а о своих положительных результатах в нём сказано, что их «можно также считать субъективными». В отдельном интервью
+      ASRP.media профессора Фань и Тань говорят, что в лабораторных условиях вызвать осознанные сновидения им пока не удалось.
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-algorithm-articles-stronger-than-study@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -956,16 +1239,63 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-af205d8f5e282ea27665d7abb31a49b19e0daeb143c8112daca37c7ab40bf480
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c7614b913ae4d79c4294779e65a1ca38c758669a7a62bb762d4be674b014369c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c975b68be5ea48954047c5f0f853c2054e0a0bb92db4e7acbdd2d5b54905f28c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0954faa3f0711aae3c99e7ae0c0e0f32ccd0bdd71dcee47dbafce10e17cb63eb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-algorithm-articles-stronger-than-study (5 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'New version 2026-12-25: Two points of the hub claim corrected by the texts it describes: "no inclination or training"
+      does not go beyond the study (its abstract says the same), and "ASRP-connected" is left out for Professors Fan and Tan,
+      because the only answer that ties them to research guided by Denis Banchenko (line 23 of their interview) is also printed
+      under another speaker and its attribution is unsettled; "judged success by self-report" replaced by the paper''s own
+      words (no EEG, "can also be considered subjective"). The hub claim claims.yaml:562 still has the old wording.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.kc-algorithm-content-drifts-across-documents
   revision: 7276a3936ae422596e692f9fc5360ba5481bc2b1d25cdee35d0b5bba6b1743e2
   order:
@@ -1356,7 +1686,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-lazar-element-115-shared-frame
-  revision: 8d26166b67c41e34128cd78bd3fe550cf118400f0f0ccff453ed696c7ac67e90
+  revision: 2fbdc0105e1979ea1275156e1035eff2dc621825e1a5f34bca35983c1ae64db2
   order:
   - id
   - claim
@@ -1371,49 +1701,86 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Bob Lazar''s element-115 and S-4 story is a shared frame of two 2025 pieces: the Dubna article uses it to frame
-      a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, and the Banshenko
-      interview cites Lazar for EG&G''s secret programmes; the JINR speaker himself says superheavy elements exist as single
-      short-lived atoms with no practical use. The UAP research study records such archive tracks as claims recorded, not
-      validated.'
+    claim: 'Bob Lazar is cited in two 2025 pieces in different ways: the Dubna article uses his element-115 story to frame
+      a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, while the Banchenko
+      interview cites Lazar on EG&G''s secret programmes and does not mention element 115; the JINR speaker himself says superheavy
+      elements are obtained as single atoms that live for fractions of a second and have no practical application. The UAP
+      research study records such archive tracks as claims recorded, not validated.'
     status: stated
     external: 'no'
-    say_en: 'Bob Lazar''s element-115 and S-4 story is a shared frame of two 2025 pieces: the Dubna article uses it to frame
-      a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, and the Banshenko
-      interview cites Lazar for EG&G''s secret programmes; the JINR speaker himself says superheavy elements exist as single
-      short-lived atoms with no practical use. The UAP research study records such archive tracks as claims recorded, not
-      validated.'
-    say_ru: 'История Боба Лазара об элементе 115 и S-4 — общая рамка двух материалов 2025 года: статья о Дубне обрамляет ею
-      интервью с представителем ОИЯИ и читает его сдержанный ответ как косвенное свидетельство секретных работ, а интервью
-      Банщенко ссылается на Лазара о секретных программах EG&G; сам собеседник из ОИЯИ говорит, что сверхтяжёлые элементы
-      получают единичными короткоживущими атомами и практического применения нет. Исследование НЛО фиксирует такие архивные
-      линии как записанные, а не подтверждённые утверждения.'
+    say_en: 'Bob Lazar is cited in two 2025 pieces in different ways: the Dubna article uses his element-115 story to frame
+      a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, while the Banchenko
+      interview cites Lazar on EG&G''s secret programmes and does not mention element 115; the JINR speaker himself says superheavy
+      elements are obtained as single atoms that live for fractions of a second and have no practical application. The UAP
+      research study records such archive tracks as claims recorded, not validated.'
+    say_ru: 'На Боба Лазара ссылаются два материала 2025 года, но по-разному: статья о Дубне обрамляет его историей об элементе
+      115 интервью с представителем ОИЯИ и читает сдержанный ответ собеседника как косвенное свидетельство секретных работ,
+      а интервью Банченко ссылается на Лазара, говоря о секретных программах EG&G, и элемент 115 не упоминает; сам собеседник
+      из ОИЯИ говорит, что сверхтяжёлые элементы получают единичными атомами, которые живут доли секунды, и практического
+      применения у них нет. Исследование НЛО фиксирует такие архивные линии как записанные, а не подтверждённые утверждения.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-lazar-element-115-shared-frame@2026-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-c8a17a6df8b4718889cfea12f48562d96e7b92f46950c0313ab9706e38fad981
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-d4caf56d1eed17f1f5c086499bde0bcda0f9360ce0d665698619e7219c2f424c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5b2d755a72faef905db3ce8c1ff0b996329cebc32d44bf91b880b8ca32c5e5e9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-56dc4f29fb1af1bdff57bdb9f45c4f1a0112fc88ef43c7cc21269e43d6d243e2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-efd80325ad094f87eff6aa30cdc5d45c4633bbf7177140314b6b47cc49d27b0a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c802dcd2ae22849892645a2898d4e6821947b48bb488ccaf51b3258b4a4a7206
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-lazar-element-115-shared-frame (7 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim media-documents:c-lazar-element-115-shared-frame (7 member findings; verified by agent:sonnet:run-media-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: "A shared frame of two
+      pieces" corrected: the second interview names Lazar once, on EG&G, and has no element 115, and it mentions S-4 without
+      him; the surname Banshenko/Банщенко corrected to Banchenko/Банченко as in the title of that interview. The hub claim
+      claims.yaml:1279 still has the old wording.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.kc-shared-dreams-reported-but-not-accepted
   revision: afc51450806f28a780311d410aa9743962c70e54f3ff0865894866acac4382cb
   order:
@@ -1579,7 +1946,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-guests-decline-the-questions-premises
-  revision: 4f66256a5684fa43d021d8c4e126076f29a04c3803bae288e0562b9f9f85f360
+  revision: b0a1297189f408bcce7317669f88c0f714d93737d9ca04c9b04e0845a3491cf4
   order:
   - id
   - claim
@@ -1594,86 +1961,73 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'A pattern across eight interviews: the editor''s question carries a premise (participants lost their abilities,
-      shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or
-      substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar''s fuel theory, anyone can sell dream art)
-      and the guest does not endorse it.'
+    claim: 'A pattern across seven interviews: the editor''s question carries a premise (participants lost their abilities,
+      shared dreams are established, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams,
+      brain sand as hyperbolic lenses, Lazar''s fuel theory, anyone can sell dream art) and the guest does not endorse it.'
     status: stated
     external: 'no'
-    say_en: 'A pattern across eight interviews: the editor''s question carries a premise (participants lost their abilities,
-      shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or
-      substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar''s fuel theory, anyone can sell dream art)
-      and the guest does not endorse it.'
-    say_ru: 'Закономерность в восьми интервью: вопрос редактора несёт посылку (участники утратили способности, общие сны установлены,
-      архетипические локации снов существуют, осознанные сны — утраченная природная способность, рынок еды или веществ для
-      осознанных снов, мозговой песок как гиперболические линзы, топливная теория Лазара, любой может продавать искусство
-      из снов), а собеседник её не поддерживает.'
+    say_en: 'A pattern across seven interviews: the editor''s question carries a premise (participants lost their abilities,
+      shared dreams are established, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams,
+      brain sand as hyperbolic lenses, Lazar''s fuel theory, anyone can sell dream art) and the guest does not endorse it.'
+    say_ru: 'Закономерность в семи интервью: вопрос редактора несёт посылку (участники утратили способности, общие сны установлены,
+      осознанные сны — утраченная природная способность, рынок еды или веществ для осознанных снов, мозговой песок как гиперболические
+      линзы, топливная теория Лазара, любой может продавать искусство из снов), а собеседник её не поддерживает.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-guests-decline-the-questions-premises@2026-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-08c994161b5d9047101b8cc6eb417c2673fd80e56c99ea517b7f82066a6ffc2c
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    note: Hub claim media-documents:c-guests-decline-the-questions-premises (9 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- id: media-documents.kc-explainer-cluster-cites-itself
-  revision: eabab1a29dca2bb5af94fe5d7d1d4ce29e7e090cc282b41e876f6b3c86c82dc4
-  order:
-  - id
-  - claim
-  - source
-  - say_en
-  - say_ru
-  - note
-  - status
-  - provenance
-  - as_of
-  - checked
-  - external
-  - supersedes
-  - origin
-  assertion:
-    claim: 'The explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI dream
-      book, gadgets) point mainly to each other: the algorithm article sends the reader to the dream-book, LaBerge and history
-      pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book. These pointers are cross-references
-      inside ASRP.media, not support from outside it.'
-    status: stated
-    external: 'no'
-    say_en: 'The explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI
-      dream book, gadgets) point mainly to each other: the algorithm article sends the reader to the dream-book, LaBerge and
-      history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book. These pointers are
-      cross-references inside ASRP.media, not support from outside it.'
-    say_ru: 'Объясняющие материалы, опубликованные 11-27 сентября 2023 (алгоритм, история, методы, Аристотель, Альхазен, Лабердж,
-      ИИ-сонник, гаджеты), ссылаются в основном друг на друга: статья об алгоритме отправляет к сонику, Лаберджу и истории;
-      история — к Лаберджу и методам; Аристотель — к соннику. Это перекрёстные ссылки внутри ASRP.media, а не внешняя опора.'
-  qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
-  provenance:
-    origin: agent:2026-12-09
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-fbaa73680846c2950b27a50f7030ead3613267351d6e50ab2543f51bc261ed52
+    also:
+    - source_id: s-0944ef91fb51f6308df27b6d56801f9a9840b84139548272c6f263abebf58202
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6063aa47d93b071b2acd373584fa30e5349445115ca6a926d7001b5cb71ae977
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f6c48e6a4db46c9163b92a33d1a3d11fc71ea12ab1c7b7795779caa99d05ec9a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-14fafa36546db3bc689ae4449cef52dec07525a1c3d999092e29f1923f0c131f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a23d0187bf9b8acdc0a00ab645a37c6244469ce5d23001162ec97716f614c0d6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-07c7c37354dbabf124a6197728e20ab899daa8769818ab2a74e3c08731ff0961
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a2639260a47125cbc40a67824f688e3fe62400537a1bc74b057d6e234c5ae304
       relation: cited
       support: unknown
       availability: unknown
@@ -1683,14 +2037,18 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-explainer-cluster-cites-itself (6 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim media-documents:c-guests-decline-the-questions-premises (9 member findings; verified by agent:sonnet:run-media-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Eight interviews → seven:
+      the archetypal-locations case is removed, because the interviewee rejects only a complete map and says most of the locations
+      were visited, naming them. The other seven answers were read and do not confirm the premise. The hub claim still counts
+      eight.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- id: media-documents.kc-history-pieces-name-figures-not-passages
-  revision: cc052e0b031b9a8510215bf4414d50f6a6202d754a34401929c1a219d88f50cd
+    verified_by: agent:relready-2026-12-25
+- id: media-documents.kc-explainer-cluster-cites-itself
+  revision: ef92a019f05f80e6e5333eb58ad90af8a6e6ba51a57b31104d06e9ad12a45c0e
   order:
   - id
   - claim
@@ -1705,6 +2063,126 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
+  assertion:
+    claim: 'Of the eight explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge,
+      AI dream book, gadgets), five point the reader to other pieces of the same group: the algorithm article to the dream-book,
+      LaBerge and history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book; Al-Hazen
+      to the LaBerge and history pieces; gadgets to the algorithm article. These pointers are cross-references inside ASRP.media,
+      not support from outside it.'
+    status: stated
+    external: 'no'
+    say_en: 'Of the eight explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge,
+      AI dream book, gadgets), five point the reader to other pieces of the same group: the algorithm article to the dream-book,
+      LaBerge and history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book; Al-Hazen
+      to the LaBerge and history pieces; gadgets to the algorithm article. These pointers are cross-references inside ASRP.media,
+      not support from outside it.'
+    say_ru: 'Из восьми объясняющих материалов, опубликованных 11-27 сентября 2023 (алгоритм, история, методы, Аристотель,
+      Альхазен, Лаберж, ИИ-сонник, гаджеты), пять отсылают читателя к другим материалам этой же группы: статья об алгоритме
+      — к соннику, Лабержу и истории; история — к Лабержу и методам; Аристотель — к соннику; Альхазен — к Лабержу и истории;
+      гаджеты — к статье об алгоритме. Это перекрёстные ссылки внутри ASRP.media, а не внешняя опора.'
+  qualifiers:
+    as_of: '2026-12-09'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-12-09
+    supersedes: media-documents.kc-explainer-cluster-cites-itself@2026-12-09
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-fbaa73680846c2950b27a50f7030ead3613267351d6e50ab2543f51bc261ed52
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f192639180952681057af298a0ab7c1b83bb78f75b52077843eb8adaa36bb459
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1c0f1492882d19855ecf004545612e9bd6370860170e78b49965fdbdf969da36
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-af205d8f5e282ea27665d7abb31a49b19e0daeb143c8112daca37c7ab40bf480
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-964664df56dcc4924530cbb2af805a02c8148ff0f2a6a8fe2119a3f2cfd41c1a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-adac80360734918660dfd96bf69bf036272322470ddddc71fc04ea6d0cc4fbb1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ed70a8d78fe617aee91f5649598d88dd6b871819fba6cf2969c74ea4e857ec7f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8cc2a04bf69c67ba9320348620681c0390c78390aa4d1d5e763cc20a93d511ab
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6ad12a0641273336fd104235b1c531218d33f1eb67c0fbd38e9e82a56ae18983
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    note: 'Hub claim media-documents:c-explainer-cluster-cites-itself (6 member findings; verified by agent:sonnet:run-media-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: "The eight explainers
+      point mainly to each other" → five of the eight do: the LaBerge and AI dream-book pieces carry no such pointer, and
+      the methods piece points only to an interview outside the group; the pointers of Al-Hazen and gadgets are added; Russian
+      spelling corrected (сонику → соннику, Лабердж → Лаберж as in the articles).'
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
+- id: media-documents.kc-history-pieces-name-figures-not-passages
+  revision: 94e0d71c56762ff9a1ce0fd2a0dd54259e907195e3763e71ad1f64adf3d9c6b5
+  order:
+  - id
+  - claim
+  - source
+  - say_en
+  - say_ru
+  - note
+  - status
+  - provenance
+  - as_of
+  - checked
+  - external
+  - supersedes
+  - origin
+  - verified_by
   assertion:
     claim: The four history and profile explainers rest on named figures (Aristotle, Al-Hazen, Freud, LaBerge) but quote no
       passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming
@@ -1715,14 +2193,14 @@ statements:
       no passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming
       is retold, not shown.
     say_ru: Четыре исторических и биографических материала опираются на названных людей (Аристотель, Альхазен, Фрейд, Лабердж),
-      но не приводят ни одной цитаты и не ссылаются на издание, перевод, статью или историка; что Аристотель или Альхазен
-      писали об осознанном сне, пересказано, а не показано.
+      но не приводят ни одного отрывка из их текстов и не ссылаются на издание, перевод, статью или историка; что Аристотель
+      или Альхазен писали об осознанном сне, пересказано, а не показано.
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-history-pieces-name-figures-not-passages@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -1736,12 +2214,15 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-history-pieces-name-figures-not-passages (5 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim media-documents:c-history-pieces-name-figures-not-passages (5 member findings; verified by agent:sonnet:run-media-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Say_ru: "ни одной цитаты"
+      → "ни одного отрывка из их текстов": the history article does quote a short phrase of Freud (without a reference); now
+      the same as "quote no passage" in English.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
 - id: media-documents.kc-texts-contradict-themselves
   revision: 531c03e5748a6807cf06cb062afeabd69238f3ebd7546c064756c7b87657f568
   order:
@@ -1802,7 +2283,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-health-claims-without-evidence
-  revision: 25a30063bc46703227e5a82b8814b809508d3a914edbdba8e9fd32ef018d965f
+  revision: 96cfecd4e96242879d03320882558bf69b4e758b429ac2ec25a3085e81beefb0
   order:
   - id
   - claim
@@ -1817,27 +2298,35 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Health benefits are claimed in three documents with no measure: the algorithm ''benefits physical and psychological
-      well-being'', the bot rests on a method with ''a positive impact on health'', alpha neurotraining corrects any addiction
-      and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances
-      and food for lucid dreaming says the data are inconclusive.'
+    claim: 'Health benefits are claimed in at least three documents with no measure: the algorithm promises ''benefits for
+      your physical and psychological well-being'', the bot rests on a method ''that has a positive impact on health'', and
+      alpha neurotraining is called ''effective for overcoming any types of addiction'' and said to have ''no contraindications''
+      (as of 9 December 2026 the interview on alpha neurotraining also offered anonymous case examples as support); Michael
+      Schredl, asked about pharmacology and special menus for lucid dreaming, says the data on substances and types of food
+      are inconclusive.'
     status: stated
     external: 'no'
-    say_en: 'Health benefits are claimed in three documents with no measure: the algorithm ''benefits physical and psychological
-      well-being'', the bot rests on a method with ''a positive impact on health'', alpha neurotraining corrects any addiction
-      and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances
-      and food for lucid dreaming says the data are inconclusive.'
-    say_ru: 'Польза для здоровья заявлена в трёх документах без каких-либо измерений: алгоритм «полезен для физического и
-      психологического благополучия», бот основан на методе с «положительным влиянием на здоровье», альфа-нейротренинг исправляет
-      любую зависимость и не имеет противопоказаний, а в поддержку приведены анонимные примеры из практики; единственный собеседник,
-      которого спросили о веществах и еде для осознанных снов, говорит, что данные неубедительны.'
+    say_en: 'Health benefits are claimed in at least three documents with no measure: the algorithm promises ''benefits for
+      your physical and psychological well-being'', the bot rests on a method ''that has a positive impact on health'', and
+      alpha neurotraining is called ''effective for overcoming any types of addiction'' and said to have ''no contraindications''
+      (as of 9 December 2026 the interview on alpha neurotraining also offered anonymous case examples as support); Michael
+      Schredl, asked about pharmacology and special menus for lucid dreaming, says the data on substances and types of food
+      are inconclusive.'
+    say_ru: 'Польза для здоровья заявлена не менее чем в трёх документах без каких-либо измерений: алгоритм обещает «пользу
+      для вашего физического и психологического здоровья», бот основан на методе, «благотворно влияющем на здоровье», альфа-нейротренинг
+      назван эффективным «для преодоления любых типов зависимости», и сказано, что у него «нет противопоказаний» (на 9 декабря
+      2026 года в интервью об альфа-нейротренинге в поддержку приводились и анонимные примеры из практики); Михаэль Шредль,
+      которого спросили о фармакологии и специальных меню для осознанных снов, говорит, что данные о влиянии веществ и видов
+      пищи неоднозначны.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.kc-health-claims-without-evidence@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -1847,14 +2336,49 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-c7614b913ae4d79c4294779e65a1ca38c758669a7a62bb762d4be674b014369c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1615b10a0f16476963f8eda53c95fb9294af6b1c010db2f68f151a9e69e69e71
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-14fafa36546db3bc689ae4449cef52dec07525a1c3d999092e29f1923f0c131f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim media-documents:c-health-claims-without-evidence (5 member findings; verified by agent:sonnet:run-media-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim media-documents:c-health-claims-without-evidence (5 member findings; verified by agent:sonnet:run-media-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Quotes brought to the
+      literal words ("corrects any addiction" → "effective for overcoming any types of addiction"); "the one interviewee asked"
+      → Michael Schredl, since Fan and Tan were asked about food too; "three documents" → at least three; the case examples
+      are dated, because the public text no longer has them (removed 2026-12-22).'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-checksum: 62fe1e0098c9631b68c0878177d7c28c928b562c5bf9cf19a6497f6c45f03f94
+    verified_by: agent:relready-2026-12-25
+checksum: daa0b25fa857633ef57528d4782538d3e8da9e9d4884a58e76cb5493fc2b6775

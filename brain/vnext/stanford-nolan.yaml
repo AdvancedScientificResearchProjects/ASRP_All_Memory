@@ -10,9 +10,11 @@ metadata:
 sources:
   s-cd32b1d7354150d9f755e3829d838c3cd07ab6c30d2e13457d3d121ffdb9bca4: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:107-109
   s-00a77662149926628570193d90ebc33b41a48be7f93753c38505b71e22a28d66: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L257
+  s-2bea9ec075ff561d050f086773e8b35cf0b5fa9bbc1f95c2210d6f7e420436ee: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L367
+  s-1bcca06bf9e6b6647522fe8dff9ec11eceef0aa42e75a44c1dd550f90c0bd54d: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:53
 statements:
 - id: stanford-nolan.c22-admin-handoff
-  revision: f65cef1cdca7c9e31a13f56abe52edb1942f5244968e2bbccdb9cdba568afab3
+  revision: a9a765467d59f13fcc2fa37ae881e34dc55a5bab947d3e5ab4a8abc40be09e61
   order:
   - id
   - claim
@@ -37,13 +39,13 @@ statements:
     external: 'no'
     say_en: The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover
       of materials is documented (as of 2026-11-19).
-    say_ru: Граф исследования утверждает «передачу администрации» Stanford/Nolan (февраль 2026), но переписка и передача материалов
-      не задокументированы (на 19.11.2026).
+    say_ru: Граф исследования утверждает «admin-передачу» (admin handoff) в Stanford/Nolan (февраль 2026), но переписка и
+      передача материалов не задокументированы (на 19.11.2026).
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: stanford-nolan.c22-admin-handoff@2026-11-20
+    supersedes: stanford-nolan.c22-admin-handoff@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -60,6 +62,18 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-2bea9ec075ff561d050f086773e8b35cf0b5fa9bbc1f95c2210d6f7e420436ee
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1bcca06bf9e6b6647522fe8dff9ec11eceef0aa42e75a44c1dd550f90c0bd54d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -69,9 +83,10 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     ledger: C22
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-21 (round 4 not_supported recheck): removed ''only as an article author in the literature catalogue'':
       on 2026-11-19 the graph holds separate records (institution, external person p-nolan, outreach tracks); they do not
       confirm contact or a handover of materials. Evidence review 2026-12-21: say states that the graph itself asserts the
-      handoff.'
-checksum: ae76fce214b779066a016b8e0fb08bd019ff7503e3c6dc2284a11c411f27469a
+      handoff. New version 2026-12-25: 2026-12-25: say_ru «передачу администрации» -> «admin-передачу», the graph''s own Russian
+      label; references added for the handoff record (uap_kumu.json#L367) and for the absence of correspondence (guide/EVIDENCE.md:53).'
+checksum: 0abd5e0421e6b86879061a1f2fe70974bef11037e9654c80b481b2f853fa5942

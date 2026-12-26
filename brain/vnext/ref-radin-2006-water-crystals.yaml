@@ -13,7 +13,7 @@ sources:
   s-e6b2172795160e16762bb6081016a7661ee6dc3932e04b1e4c0b0fcbab944c4b: https://pubmed.ncbi.nlm.nih.gov/16979104/
 statements:
 - id: ref-radin-2006-water-crystals.record
-  revision: 56561abaf2f3997929b4a8d225369cb78a322c92085f3d51ca9600e74f22b6ab
+  revision: 3deb03469e7627f83f28a67f86e921f43cf9c08433be9027fbc0326668161015
   order:
   - id
   - claim
@@ -28,18 +28,19 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 16979104): Explore (NY) 2(5):408-411, Sept 2006; M. Emoto is a co-author.'
     status: proven
     external: caveat
     say_en: 'External reference: Radin et al. 2006, Explore 2:408.'
-    say_ru: 'Внешняя работа: Radin и др., 2006, Explore.'
+    say_ru: 'Внешняя работа: Radin и др., 2006, Explore 2:408.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-radin-2006-water-crystals.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -56,11 +57,19 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    - source_id: s-e6b2172795160e16762bb6081016a7661ee6dc3932e04b1e4c0b0fcbab944c4b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the volume and first page (2:408), as the English line does.
+      The PubMed record named in the claim was added to the references.'
 - id: ref-radin-2006-water-crystals.finding
   revision: 7724786f61cd0ad6be2644253f82207b5f108ea612fc9a5b5aa8f4a03b4897ae
   order:
@@ -108,7 +117,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-radin-2006-water-crystals.reading
-  revision: fe440da60eabc120989850c3b97132647318d7260e18ee1273cca41bee36d81f
+  revision: a10416a46e61a0b9a69763432f5a8e12a3b1ed8dd810d23b66ee7cb380f86ae2
   order:
   - id
   - claim
@@ -123,26 +132,39 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The study is a single pilot with subjective aesthetic ratings, run by a group that includes M. Emoto; it does not
-      support water or crystal claims.
+    claim: 'Radin et al. 2006 (M. Emoto is a co-author) is a pilot test under double-blind conditions: 100 independent judges
+      rated images of ice crystals for aesthetic appeal, and the abstract reports higher scores for the "treated" water (P
+      = .001, one-tailed), "lending support to the hypothesis". ASRP''s critical reading differs from the authors'' conclusion:
+      one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims.'
     status: stated
     external: caveat
-    say_en: The Radin 2006 water-crystal pilot is not evidence for water or crystal claims.
-    say_ru: Пилот Radin 2006 с кристаллами воды не является доказательством для утверждений о воде или кристаллах.
+    say_en: The authors of the Radin et al. 2006 water-crystal pilot report support for their hypothesis; in ASRP's reading,
+      one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims.
+    say_ru: Авторы пилотного исследования Radin и др. (2006) с кристаллами воды сообщают о поддержке своей гипотезы; по оценке
+      ASRP, одного пилота с субъективными эстетическими оценками недостаточно, чтобы доказать утверждения о воде или кристаллах.
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-radin-2006-water-crystals.reading@2026-12-20
   measurement: {}
   evidence:
     source:
       source_id: s-8ac7168475051058ad6667577604e4a8f799972236d779f813363cda2a323fad
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e6b2172795160e16762bb6081016a7661ee6dc3932e04b1e4c0b0fcbab944c4b
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -153,5 +175,8 @@ statements:
       author: Dean Radin; Gail Hayssen; Masaru Emoto; Takashige Kizu
       publisher: Elsevier BV
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 3b0ce4249bba2a2206a0422d37c3fd9e8c0e3af297b49f8cf9e8fcd321b5d313
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      The negative assessment is now marked as ASRP''s reading, and the positive result that the authors report is stated
+      next to it; the PubMed abstract was added to also.'
+    verified_by: agent:relready-2026-12-25
+checksum: 995ebc6ed3ae18ec3990ec98337360d23bd4f6ad0f56bb6ffc6eb3968425fe2c

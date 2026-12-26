@@ -9,40 +9,62 @@ metadata:
   visibility: public
 sources:
   s-e5a875ffcdc8d5d5c743779a18359f065361867ee92976e376ffe616fe7e7f50: sources/research-hub/docs/studies/README.md:52-56
-  s-63555dadde43320cadbfd8593053359d72e5ff1aa1d51df95df1e801bedd069e: sources/research-hub/metadata.yaml:706
-  s-cab1b39891a3b972d4874017f0a63b53e6caa7b8c4b8584630f633a3518ab730: sources/research-hub/metadata.yaml:266
-  s-470ca6627666127a61a117bc5df84679afb77b7850d76d5a67ee52e09ab1044a: sources/research-hub/metadata.yaml:328
+  s-57e6c8ec335fcac76dfb404ef66a54a3aa93f59b0d798963fdf77f4fab61f09c: sources/research-hub/docs/studies/README.md:11
+  s-320cb9dd0ff8169cd6a11f20c6e627bc8c1e4a4cf19b2bbd69b1a3a0fc444693: sources/research-hub/docs/studies/README.md:80
+  s-7e89fece5cb81e4ee489e26fbd8da28c4e0c5a1141d9e0d9c03f23ec748567e3: sources/research-hub/metadata.yaml:265-266
+  s-3f7571fe2b302da0cd8fca6f7e38a452475fbe21aa5be0ef59fbd7e8330dd972: sources/research-hub/metadata.yaml:327-328
   s-5d21ab4eb8f591a1a8eecd59c6c3eef92e55adb90cd9a4fc78e17cdaac7c8141: sources/research-hub/metadata.yaml:15
   s-9a0376436371cf48f5a9530a7845b38a75b918cff7fab1c74251144bd8a6a620: sources/research-hub/metadata.yaml:236
   s-5a143829b20d74c7e9d0912e0463a7e251b9e6ac4f0c1316e39f628a776c8a35: sources/research-hub/metadata.yaml:261
   s-f98d96fe445e223c3026375e3925884000c177688133418d193f7c45681fe110: sources/research-hub/metadata.yaml:72
   s-b17e6e823ac9fba0536ae032490248b71b636e3985e2b37987773dc98ef5fe64: sources/research-hub/metadata.yaml:215
   s-dd862bc5439500f8638578aa927112e1d2c37414921357bbd7208d64166fcb49: sources/research-hub/metadata.yaml:238
-  s-6cb7f0b92b0c34481d047e74db1887a5abfb46737bc8594ee93c194f19ce8693: sources/research-hub/knowledge/argument.yaml:4
+  s-7b8ac46a313e1e6b89553b54c8c49e58c95251dee94e7474a0e1093fe3037545: sources/research-hub/knowledge/argument.yaml:5-7
+  s-9a53dbf10692f3b7e487419731b3a725f0f49a3441b36339fae13402e415c841: sources/research-hub/knowledge/argument.yaml:128-129
+  s-b0aadb73201682107874ce5d97084e1f46c7e5deb48576ebf72a2e1865991595: sources/research-hub/knowledge/argument.yaml:283-284
+  s-92265d1859bcd87200fbcbd866822ef8722cb1d62e9c6eb5d5dde095456344c6: sources/research-hub/metadata.yaml:484
   s-b5a7f7ac6d1718cd4ac8689e282301c55b115325bdca5679e3addcf1529e4ca4: sources/research-hub/knowledge/findings.yaml:1
+  s-3a24a383349075561f6538138be7850ffe23842b239103245aed0904c5b3d244: sources/research-hub/knowledge/argument.yaml:95
+  s-d8af410489a699e15c9d3191a8282bfd483f3ac3cbb4d709286235f67607c599: sources/research-hub/knowledge/argument.yaml:133
+  s-79e801364293bc1a71e2e7159bb90e917c99c1fa42e1ef4885399c6bce07fc1d: sources/research-hub/knowledge/argument.yaml:163
+  s-38827f58acb8c44e06bd3f7665b8d9cbd8fa7036f2d43fb60b68c856f1a01664: sources/research-hub/knowledge/argument.yaml:219
+  s-2895233aafa320a46b3e8003b95e871c6170505e2b143537867e98bd2e85532b: sources/research-hub/knowledge/runs/run-research-hub-0801.yaml:32
+  s-0389177281e3b73d4ac3a2a0ea2ef44c38dc7c0ad33645f92c2df1c8bdddc09b: sources/research-hub/knowledge/runs/run-research-hub-0901.yaml:22
   s-0f969bb553a531b20ad72e1167d116edc4079024c9a191aa1c407ddd5ea31faf: sources/research-hub/knowledge/argument.yaml:87
   s-50ce529d27961ac14a6fae309d51f6e842f041bbc5191e53a9d87af005312a3a: sources/research-hub/knowledge/argument.yaml:127
   s-1b8a46afd9b437fa7d1a44a01ee198b99ec13eaf1cf28b95ed2a72220bdabc3a: sources/research-hub/knowledge/argument.yaml:155
+  s-4a2dbca25888e74898a4e2fcbf7738e379c51434eeae3bc2df986b348204380b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p5
   s-a2bb141ab482c5609d0573b43dce47b2388e145a3ca157e6613ea28bc83d5f64: sources/research-hub/knowledge/argument.yaml:211
   s-b430ff214264b6f67b10b8b1bcff566cea1cd506ba923c68c9131dd500ccff11: sources/research-hub/knowledge/sources.yaml:4-3553
   s-b0a6e005fae14c940f88e1d43a0f952803e5488ccd1977e0e00b64aaed73706e: sources/research-hub/knowledge/findings.yaml:953-14566
   s-ce016151a96bed70dde84560585afe0e91dcbe501c571ede5658cd09e52dfc27: sources/research-hub/knowledge/argument.yaml:71
   s-0c7036d6ea5c6297b9659be742405f1f3363e70a485f94876d00b141358d9745: sources/research-hub/knowledge/claims.yaml:6
   s-1941c675a09d5bef20a1274c5800814e1a8d25cd3767d27d1a74a89cfa266bc4: sources/research-hub/knowledge/claims.yaml:37
+  s-e0971f5e0505ec9f8b273f20430a61e66ba3acedb089440ed951c5b22bdc3ec5: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:207-211
+  s-09b67b665f670d17566446a0537359b4961c152d60c3af6ff97bcaf9322d02c1: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:57
+  s-c431f16da9ad9778487056fd7c5f2ab3cbf5a26351404739afa0ac39391c0ba3: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:364
   s-027a1f82a05295997d814668240898c099118d9e36c751669102bda64badb5b1: sources/research-hub/knowledge/claims.yaml:80
+  s-9a999212e6339af77d30ab9a90b26888dc9ae18b57605416a25c53fd55e88758: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296
+  s-a6ef1eef11164cf0ff2d8a8178ade3cc1702e06254af6b2a3bc599cf0ca15707: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:301
+  s-8162c81a0cd60031d1bed1b14f5a3b92ae37193aec41ec0350fcceda25bd18ac: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:343
+  s-348a81aa734c7b089bedbc3667697eb5fb56f70c49928e7a4da8b5d39c4dfbc9: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:41
+  s-6db1dcba6bd9ac30c730f0932bf6a8de7532e52f54dc766f056e0067891ad4c9: sources/research-hub/knowledge/claims.yaml:7
   s-5dc2a9b226f9db25d86b716c7f4b537f47a7ed0e57d9ef3ab1f270eaa64cf5f2: sources/research-hub/knowledge/claims.yaml:103
   s-45c50cb0d3a1cfa5dba1202d70e154591801dc0c801ed61a7877dab373fb31e8: sources/research-hub/knowledge/claims.yaml:132
   s-e4cc812fe090cb32013b2f35ea2cf843486b5998c598a9eb41645c834d1ccf0d: sources/research-hub/knowledge/claims.yaml:168
+  s-cb404c0b81f800a7aa95b62e88920adeb2a5b7c63baf7721cbb9916f761ac0d9: sources/research-hub/studies/uap-reverse-engineering/guide/EXPERIMENT.md:45-49
+  s-ea0feccf349630843feac75da0919c0d440476ed9092de008970f0e10a671d00: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:87-89
+  s-3c1abd8d8c84b07f7e4ed418db9e53b188461c1e432cee62e15f679a156351f8: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:15-27
+  s-95c3d073ea93b37af381b609be787921a29ec632222b5b7ce27b51f32dadc254: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:109-113
   s-770b644af86e3d5b8913f59fd2136223a226a95b9de9f89bdd09a4c225038911: sources/research-hub/knowledge/claims.yaml:193
   s-e60cb771250cac89cebf0ad1f7d11b2998014aa5fe1ea44d929829d2cf252cc6: sources/research-hub/knowledge/claims.yaml:224
   s-4937b00ac55cb1bb19b490c6f3300286e751493e694a8a83028611e57afe961a: sources/research-hub/metadata.yaml:192-483
   s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf: sources/research-hub/metadata.yaml:96-191
   s-89e4e1ab6926752d2b25f28614b2696f744ca6d0ed9b619cf1f158a3e0326e0a: sources/research-hub/metadata.yaml:192
-  s-92265d1859bcd87200fbcbd866822ef8722cb1d62e9c6eb5d5dde095456344c6: sources/research-hub/metadata.yaml:484
   s-93735623aceed0d4a11452fea78368853b7e04ca434a6cb8355d005532df5600: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
 statements:
 - id: research-hub.registry-status-split-2026-12-19
-  revision: 0eed2982c1d7f5fdabccc4e72d4c7fb7e18bec83720d992acd6e73f6526fa00a
+  revision: 8e3853f06096a1a692e71d52878a164fa426faecc8ae651f79d91056f2ab6c26
   order:
   - id
   - claim
@@ -57,6 +79,7 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: 'The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive
       results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal,
@@ -74,7 +97,7 @@ statements:
       закрыты. Available не означает, что эффект доказан.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
     supersedes: research-hub.registry-status-split-2026-12-19@2026-12-19
@@ -88,19 +111,25 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-63555dadde43320cadbfd8593053359d72e5ff1aa1d51df95df1e801bedd069e
+    - source_id: s-57e6c8ec335fcac76dfb404ef66a54a3aa93f59b0d798963fdf77f4fab61f09c
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-cab1b39891a3b972d4874017f0a63b53e6caa7b8c4b8584630f633a3518ab730
+    - source_id: s-320cb9dd0ff8169cd6a11f20c6e627bc8c1e4a4cf19b2bbd69b1a3a0fc444693
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-470ca6627666127a61a117bc5df84679afb77b7850d76d5a67ee52e09ab1044a
+    - source_id: s-7e89fece5cb81e4ee489e26fbd8da28c4e0c5a1141d9e0d9c03f23ec748567e3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3f7571fe2b302da0cd8fca6f7e38a452475fbe21aa5be0ef59fbd7e8330dd972
       relation: cited
       support: unknown
       availability: unknown
@@ -110,8 +139,11 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: The hub moved UAP from "Planned, no results" to "Descriptive results" after 2026-12-19; the split is as at hub commit
-      eabbbc23.
+    note: 'The hub moved UAP from "Planned, no results" to "Descriptive results" after 2026-12-19; the split is as at hub
+      commit eabbbc23. New version 2026-12-25: References corrected: metadata.yaml:706 (only the last-updated date) removed;
+      README.md:11 (total of 14), README.md:80 (caveat on results) and the visibility lines added (metadata.yaml:266 -> 265-266,
+      328 -> 327-328); text unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.public-since-2026-12-19
   revision: 7311bf8ec42e11d2637d7a55ebac4ffdd29dc24735b8f680e53bebe1dce30a77
   order:
@@ -222,7 +254,7 @@ statements:
   disputes: []
   extensions: {}
 - id: research-hub.k-thesis
-  revision: 7fdd2d32fcebe85a7034d98b6e93400e83a546ad4d0965ae4cc80633f953fe18
+  revision: 34c9e475a0d1583f623055d3f9e1e58d05fff664ad13171da722f7a25be25334
   order:
   - id
   - claim
@@ -237,28 +269,54 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
-      and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not
-      lift any claim above E1.
+    claim: By the thesis of the ASRP Research Hub's knowledge corner, the hub's reports are ASRP's own publications that state
+      the Banchenko programme's claims; the literature they cite is mostly adjacent rather than a direct test, and the data
+      they show do not lift any claim above E1 (the cap for a record made by an agent from a document without data access).
+      They share authors with the programme and cite prior ASRP work as their basis, so the corner does not count them as
+      independent validation. In the hub registry as it stood on 2026-12-24, 3 of the 11 works are self-published by ASRP
+      and 6 appeared with outside publishers.
     status: stated
     external: 'no'
-    say_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
-      and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not
-      lift any claim above E1.
-    say_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; они в основном изданы и
-      цитируются самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные
-      данные не поднимают ни одно утверждение выше E1.
+    say_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they share authors
+      with the programme and are not independent validation, the literature they cite is mostly adjacent rather than a direct
+      test, and the data they show do not lift any claim above E1. Of the 11 works in the hub registry as of 24 December 2026,
+      3 are self-published by ASRP and 6 appeared with outside publishers.
+    say_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; у них общие с программой
+      авторы, и независимой проверкой они не служат, литература, на которую они ссылаются, в основном смежная, а не прямая
+      проверка, а показанные данные не поднимают ни одно утверждение выше E1. Из 11 работ, указанных в реестре хаба на 24
+      декабря 2026 года, 3 изданы самой ASRP, 6 вышли у внешних издателей.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:research-hub:t-hub-reports
-    supersedes: null
+    supersedes: research-hub.k-thesis@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-6cb7f0b92b0c34481d047e74db1887a5abfb46737bc8594ee93c194f19ce8693
+      source_id: s-7b8ac46a313e1e6b89553b54c8c49e58c95251dee94e7474a0e1093fe3037545
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-9a53dbf10692f3b7e487419731b3a725f0f49a3441b36339fae13402e415c841
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b0aadb73201682107874ce5d97084e1f46c7e5deb48576ebf72a2e1865991595
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-92265d1859bcd87200fbcbd866822ef8722cb1d62e9c6eb5d5dde095456344c6
       relation: cited
       support: unknown
       availability: unknown
@@ -272,9 +330,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: Thesis of knowledge corner research-hub (asrp-knowledge/1.0), global id research-hub:t-hub-reports.
+    note: '"Mostly self-published and self-cited" removed: the hub registry marks 3 of 11 works self-published and 6 are with
+      outside publishers, and the only self-citation count found is 16 of 57 references in one paper; pointer argument.yaml:4
+      → :5-7. Thesis of knowledge corner research-hub (asrp-knowledge/1.0), global id research-hub:t-hub-reports.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.k-evidence
-  revision: 930939f75fe969319d8269a44d4df4eb56f5df2bee5b896c842e015c0f6d56f2
+  revision: 2fba39428f2993522df39c8bf49a807d027059eed77172429e7b2a1cc46bb79b
   order:
   - id
   - claim
@@ -289,6 +350,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them
       rest only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
@@ -300,7 +363,7 @@ statements:
       только на E0–E1; ядро 57 (на тексте источника 57); строгую проверку не прошли 4.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:research-hub
     supersedes: null
@@ -313,6 +376,43 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-3a24a383349075561f6538138be7850ffe23842b239103245aed0904c5b3d244
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d8af410489a699e15c9d3191a8282bfd483f3ac3cbb4d709286235f67607c599
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-79e801364293bc1a71e2e7159bb90e917c99c1fa42e1ef4885399c6bce07fc1d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-38827f58acb8c44e06bd3f7665b8d9cbd8fa7036f2d43fb60b68c856f1a01664
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2895233aafa320a46b3e8003b95e871c6170505e2b143537867e98bd2e85532b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0389177281e3b73d4ac3a2a0ea2ef44c38dc7c0ad33645f92c2df1c8bdddc09b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -321,7 +421,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+    note: 'New version 2026-12-25: Only references were added, for the critical premises, the core findings and the failed
+      checks, which the findings file alone does not show; a recount confirmed all numbers. All checks of meaning were made
+      by AI agents; a spot check by a human is still pending.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.k-pr-programme-claims
   revision: 73bed90884da990681d5949329722d69c40c95d9f49d4e1ff113466998082cce
   order:
@@ -432,7 +535,7 @@ statements:
       research-hub:f-p4-gms-gfs-existing-dream-exchanges, research-hub:f-p2-lucid-stress-griv-algorithm-validated-claim. New
       version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
 - id: research-hub.k-pr-literature-adjacent
-  revision: 4adae479fc812c1871b0ead43c1ce6bb302c1891a87de0e41ce4e43f24113ae4
+  revision: 53499b6398e20ca61b60939f7c8735d3d63d81fe47c706b5f9cd52cbce98090f
   order:
   - id
   - claim
@@ -447,6 +550,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories,
       psi reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier
@@ -454,14 +559,15 @@ statements:
     status: stated
     external: 'no'
     say_en: The Research Hub reports that most of the cited literature addresses adjacent topics and that the cited work does
-      not directly test the programme's claims. One paper reports finding no prior study of its specific question about co-presence
-      in dreams.
+      not directly test the programme's claims. One paper says that no study had been conducted on phase synchronisation of
+      brain activity between people interacting from separate rooms, so it remains unclear whether it depends on physical
+      co-presence.
     say_ru: По оценке научного хаба, большинство цитируемых работ посвящено смежным темам, а прямых проверок тезисов программы
-      в этой литературе нет. В одной статье сообщается, что авторы не нашли более раннего исследования поставленного ими вопроса
-      о совместном присутствии в сновидениях.
+      в этой литературе нет. В одной статье сказано, что фазовую синхронизацию мозговой активности у людей, взаимодействующих
+      из разных комнат, ранее не изучали, поэтому неясно, зависит ли она от физического соприсутствия.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:research-hub:pr-literature-adjacent
     supersedes: research-hub.k-pr-literature-adjacent@2026-12-07
@@ -469,6 +575,13 @@ statements:
   evidence:
     source:
       source_id: s-1b8a46afd9b437fa7d1a44a01ee198b99ec13eaf1cf28b95ed2a72220bdabc3a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4a2dbca25888e74898a4e2fcbf7738e379c51434eeae3bc2df986b348204380b
       relation: cited
       support: unknown
       availability: unknown
@@ -487,7 +600,10 @@ statements:
       research-hub:f-p1-dream-sync-nft-duane-first-eeg, research-hub:f-p1-dream-sync-nft-voss-gamma-stimulation, research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune,
       research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital, research-hub:f-p3-forecasting-cardena-report, research-hub:f-p3-forecasting-mossbridge-report,
       research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct. New version 2026-12-21 (round 3 verify): say_en/say_ru state
-      the verdict instead of the "Critical premise" template.'
+      the verdict instead of the "Critical premise" template. New version 2026-12-25: Say_en/say_ru corrected: the gap named
+      in the paper is phase synchronisation between people interacting from separate rooms, not co-presence in dreams; the
+      paper lines were added as a reference.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.k-pr-no-data-above-e1
   revision: b5e509733a8f3a622273ac6d7b37a3ebafd83ae34ecc772ebdfe98b47ec3df0e
   order:
@@ -724,7 +840,7 @@ statements:
     note: Hub claim registry c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues (ADR-0007 D3); members are
       findings in the study corners, by global id.
 - id: research-hub.kc-blind-llm-panels-near-chance-on-field-images
-  revision: 1d81fe4d9cc67b499c04bd2bf153f38b974eb9c7e0772eea20808d44c0e47c01
+  revision: 8e140cdab71e55f1b1f7d2e2450484bae2aee5ae958cb926b2f9ac887166efdb
   order:
   - id
   - claim
@@ -739,27 +855,56 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
-      above-chance results are single runs or single frames.
+    claim: 'Cross-study claim of the Research Hub: blinded LLM panels asked to tell hyperbolic-field-treated images from control
+      perform at or near chance; the hub describes the few above-chance results as single runs or single frames. The blood-plasma
+      report also has above-chance batch results over 3 runs per provider: channel 19 was picked in 7 of 15 verdicts by GPT-5
+      and in 8 of 15 by Perplexity, against a 33% baseline; the report calls its sample too small for significance testing,
+      and channel 19 was always sample B.'
     status: stated
     external: 'no'
     say_en: 'Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
-      control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural,
-      hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.'
+      control perform at or near chance; the hub describes the few above-chance results as single runs or single frames. The
+      blood-plasma report also has above-chance batch results over 3 runs per provider: channel 19 was picked in 7 of 15 verdicts
+      by GPT-5 and in 8 of 15 by Perplexity, against a 33% baseline; the report calls its sample too small for significance
+      testing, and channel 19 was always sample B. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.'
     say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Слепые панели LLM, различающие изображения
-      под гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны
-      или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.'
+      под гиперболическим полем и контроль, дают результат на уровне случая или близко к нему; редкие результаты выше случая
+      хаб описывает как единичные прогоны или один кадр. В отчёте по плазме крови есть и результаты выше случая в пакетном
+      режиме, по 3 прогона на модель: канал 19 выбран в 7 из 15 вердиктов у GPT-5 и в 8 из 15 у Perplexity при базовом уровне
+      33%; сам отчёт считает выборку слишком малой для проверки значимости, а канал 19 всегда был образцом B. — согласны:
+      hyperbolic-agricultural, hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: hub-claim:c-blind-llm-panels-near-chance-on-field-images
-    supersedes: research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-07
+    supersedes: research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-1941c675a09d5bef20a1274c5800814e1a8d25cd3767d27d1a74a89cfa266bc4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e0971f5e0505ec9f8b273f20430a61e66ba3acedb089440ed951c5b22bdc3ec5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-09b67b665f670d17566446a0537359b4961c152d60c3af6ff97bcaf9322d02c1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c431f16da9ad9778487056fd7c5f2ab3cbf5a26351404739afa0ac39391c0ba3
       relation: cited
       support: unknown
       availability: unknown
@@ -775,9 +920,12 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
     note: 'Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
       corners, by global id. New version 2026-12-24: the hub re-read the yeast finding as a narrower scope (density scoring,
-      a different task), not a contradiction.'
+      a different task), not a contradiction. New version 2026-12-25: "The few above-chance results are single runs or single
+      frames" is now given as the hub''s description, and the batch results of the blood-plasma report (3 runs per provider,
+      7/15 and 8/15 against 33%) that it leaves out were added; the Russian text now says "at or near chance".'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.kc-unblinded-llm-image-analysis-label-primed
-  revision: d9f2d8b63f18c4b196e40d13a491f978c0b325d18151470a2ecd4aa16aa1737b
+  revision: d5b212867fe5156e4908bf4e8e19f7a5e71565434b5cc20bba6e93eb0ad4e94d
   order:
   - id
   - claim
@@ -792,27 +940,65 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
-      direction, so only blinded runs carry any weight.
+    claim: 'In the blood-plasma study, LLM image verdicts differed between prompts with and without the channel labels, in
+      a direction that varied by model (on identical images in batch mode Perplexity chose channel 19 in 53% of blinded and
+      0% of unblinded verdicts); its report concludes that unblinded LLM results should not be used as evidence. The agricultural
+      study states that its channel 17 review was not blind and therefore computes no accuracy; it did not measure a bias.
+      Blinding alone is not enough: label position, image orientation or prompt content can still carry the answer.'
     status: stated
     external: 'no'
-    say_en: 'Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased
-      by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural,
-      hyperbolic-blood-plasma.'
-    say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Анализ изображений LLM при видимых метках
-      или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому вес имеют только слепые прогоны. — согласны:
-      hyperbolic-agricultural, hyperbolic-blood-plasma.'
+    say_en: One ASRP study (blood plasma) found that LLM image verdicts differed when the channel labels were visible, in
+      a direction that varied by model; its report concludes that unblinded LLM results should not be used as evidence. The
+      agricultural study computes no accuracy from its channel 17 review because it was not blind; it did not measure a bias.
+      Blinding alone does not remove other cues.
+    say_ru: В одном исследовании ASRP (плазма крови) ответы LLM по изображениям отличались, когда были видны метки каналов,
+      причём направление зависело от модели; отчёт заключает, что неслепые результаты LLM нельзя использовать как доказательство.
+      В агроисследовании точность по просмотру канала 17 не вычисляется, потому что он не был слепым; само смещение там не
+      измеряли. Одно лишь ослепление не устраняет других подсказок.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: hub-claim:c-unblinded-llm-image-analysis-label-primed
-    supersedes: null
+    supersedes: research-hub.kc-unblinded-llm-image-analysis-label-primed@2026-12-07
   measurement: {}
   evidence:
     source:
       source_id: s-027a1f82a05295997d814668240898c099118d9e36c751669102bda64badb5b1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-9a999212e6339af77d30ab9a90b26888dc9ae18b57605416a25c53fd55e88758
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a6ef1eef11164cf0ff2d8a8178ade3cc1702e06254af6b2a3bc599cf0ca15707
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8162c81a0cd60031d1bed1b14f5a3b92ae37193aec41ec0350fcceda25bd18ac
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-348a81aa734c7b089bedbc3667697eb5fb56f70c49928e7a4da8b5d39c4dfbc9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6db1dcba6bd9ac30c730f0932bf6a8de7532e52f54dc766f056e0067891ad4c9
       relation: cited
       support: unknown
       availability: unknown
@@ -826,8 +1012,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: Hub claim registry c-unblinded-llm-image-analysis-label-primed (ADR-0007 D3); members are findings in the study
-      corners, by global id.
+    note: 'Hub claim registry c-unblinded-llm-image-analysis-label-primed (ADR-0007 D3); members are findings in the study
+      corners, by global id. On 2026-12-26 the general rule was narrowed to what the two studies show: the effect of the labels
+      was measured only in the blood-plasma study. "Only blinded runs carry any weight" was removed, because a blinded run
+      can also be misled by other cues.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data
   revision: 961bc651be18b0f8c74b8256137e20fedea99360cf7af647811b0f4b92d4cf45
   order:
@@ -937,7 +1126,7 @@ statements:
     note: Hub claim registry c-smartphone-photo-capture-not-standardised (ADR-0007 D3); members are findings in the study
       corners, by global id.
 - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline
-  revision: 8ef3a2d146274338c3e26f6cda1dcdaefa03814ae26d85374f79592d501383c6
+  revision: 92d2c3535e054353a9c91a0cb47f9c1cbca2847a18a3575b87f4f45e64c0f459
   order:
   - id
   - claim
@@ -952,27 +1141,64 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
-      baseline, so they can only generate hypotheses.
+    claim: 'The ASRP Research Hub claim registry describes percipient (ECP) sessions in ASRP studies as single, partly unblinded
+      sessions with post-hoc scoring and no chance baseline that can only generate hypotheses. Its members are two sessions:
+      a UAP group session of 2026-04-04 (three percipients; blinding compromised for two, scoring after the reference was
+      disclosed, no chance baseline) and a plant session of 2026-06-30 (one percipient, three trays; blind, but the codes
+      were assigned afterwards by the researcher and there was no objective metric). The registry entry does not cover the
+      blind survey in ASRP article 003, which had an objective key and a comparison with chance: 6 of 10 correct by one percipient,
+      p ≈ 0.38, chance level.'
     status: stated
     external: 'no'
-    say_en: 'Cross-study claim (supported, 2 studies): Percipient (ECP) sessions in ASRP studies are single, partly unblinded
-      sessions with post-hoc scoring and no chance baseline, so they can only generate hypotheses. — agree: hyperbolic-agricultural,
-      uap-reverse-engineering.'
-    say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Сессии с перципиентами (ECP) в исследованиях
-      ASRP - единичные, частично не слепые, со скорингом после раскрытия и без базовой вероятности, поэтому годятся лишь для
-      генерации гипотез. — согласны: hyperbolic-agricultural, uap-reverse-engineering.'
+    say_en: 'Cross-study claim (supported, 2 studies): the percipient (ECP) sessions of the UAP study (2026-04-04, blinding
+      compromised for two of three percipients, scoring after disclosure, no chance baseline) and of the plant study (2026-06-30,
+      blind, but codes assigned afterwards and no objective metric) can only generate hypotheses. — agree: hyperbolic-agricultural,
+      uap-reverse-engineering. Not covered: the blind survey in ASRP article 003, compared with chance and at chance level
+      (6 of 10 correct, one percipient, p ≈ 0.38).'
+    say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): сеансы с перципиентами (ECP) в исследовании
+      UAP (2026-04-04, ослепление нарушено у двух из трёх перципиентов, скоринг после раскрытия, базовая вероятность не вычислена)
+      и в исследовании растений (2026-06-30, слепой, но коды присвоены постфактум и объективной метрики нет) годятся лишь
+      для генерации гипотез. — согласны: hyperbolic-agricultural, uap-reverse-engineering. Не охвачен слепой опрос из статьи
+      ASRP 003: его сравнили со случайным угадыванием, результат на уровне случайности (6 верных из 10, один перципиент, p
+      ≈ 0,38).'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: hub-claim:c-percipient-sessions-lack-blinding-and-baseline
-    supersedes: null
+    supersedes: research-hub.kc-percipient-sessions-lack-blinding-and-baseline@2026-12-07
   measurement: {}
   evidence:
     source:
       source_id: s-e4cc812fe090cb32013b2f35ea2cf843486b5998c598a9eb41645c834d1ccf0d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-cb404c0b81f800a7aa95b62e88920adeb2a5b7c63baf7721cbb9916f761ac0d9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ea0feccf349630843feac75da0919c0d440476ed9092de008970f0e10a671d00
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3c1abd8d8c84b07f7e4ed418db9e53b188461c1e432cee62e15f679a156351f8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-95c3d073ea93b37af381b609be787921a29ec632222b5b7ce27b51f32dadc254
       relation: cited
       support: unknown
       availability: unknown
@@ -986,8 +1212,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: Hub claim registry c-percipient-sessions-lack-blinding-and-baseline (ADR-0007 D3); members are findings in the study
-      corners, by global id.
+    note: 'Hub claim registry c-percipient-sessions-lack-blinding-and-baseline (ADR-0007 D3); members are findings in the
+      study corners, by global id. New version 2026-12-25: The registry sentence covered all ASRP percipient sessions; it
+      is now attributed to the hub registry and limited to its two member sessions (the plant session was blind), with the
+      blind survey of ASRP article 003, which had an objective key and a comparison with chance, named as not covered.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
   revision: 47b236d1bcdef19980d31d11bfa9a9925ee729270b834389fbebb6c552ef7889
   order:
@@ -1041,7 +1270,7 @@ statements:
     note: Hub claim registry c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive (ADR-0007 D3); members are findings
       in the study corners, by global id.
 - id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
-  revision: b0b99f606b0764d1d4f5b6953452939bd33c283b9abf09344dbd9045e88fd555
+  revision: e7cd77b99576adfde3bfecb38abd1fc5a4f78d210c092e01c762b74793b6562d
   order:
   - id
   - claim
@@ -1056,8 +1285,11 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
-    claim: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
+    claim: 'The ASRP Research Hub claim registry holds as a contested statement, not an established one, that above-chance
+      verdicts of a blinded vision-LLM on treated versus control images show a field effect: of the 8 linked findings from
+      three studies, 1 supports it, 5 undermine it and 2 qualify it.'
     status: stated
     external: 'no'
     say_en: 'Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control
@@ -1068,17 +1300,17 @@ statements:
       hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
-    supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-07
+    supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-e60cb771250cac89cebf0ad1f7d11b2998014aa5fe1ea44d929829d2cf252cc6
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1089,9 +1321,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-    note: 'Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings
-      in the study corners, by global id. New version 2026-12-24: the hub no longer lists a yeast finding in support of this
-      claim.'
+    note: 'Claim now says that the sentence is a contested registry entry and gives the relations of its 8 members, instead
+      of stating it as a fact. Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members
+      are findings in the study corners, by global id. New version 2026-12-24: the hub no longer lists a yeast finding in
+      support of this claim.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.registry-14-studies
   revision: 0463c90c0a8ed7b42f578bffb6f775f0ba6b0422778c711782c566d3e4abf3e0
   order:
@@ -1138,7 +1372,7 @@ statements:
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:180 -> 192'
 - id: research-hub.registry-8-families
-  revision: 058f3e7b094fc1df618b066accaed4f4609b6fefef41ce590ffaccc3a552d4c3
+  revision: 704ab4ed66335f14b70f90e52ec789d76d8ffaa9f072e1621d976f1a617a1a06
   order:
   - id
   - claim
@@ -1154,19 +1388,20 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors,
       art and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).
     status: proven
     external: caveat
-    say_en: The studies fall into 8 study families.
-    say_ru: Исследования сгруппированы в 8 семейств.
+    say_en: The ASRP Research Hub groups the studies in its registry into 8 families (as of 2026-12-19).
+    say_ru: Научный хаб ASRP делит исследования своего реестра на 8 семейств (на 2026-12-19).
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: research-hub.registry-8-families@2026-12-19
   measurement:
     value: 8
     unit: families
@@ -1182,7 +1417,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:84 -> 96'
+    note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:84 -> 96 New version 2026-12-25: Say_*
+      now name the ASRP Research Hub and the date of the count; the claim and the pointer are unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: research-hub.registry-5-public-studies
   revision: e541619ab7be0287e95f59b3b48166ba8a1c82eb02a28fcf883a5f427e1792e0
   order:
@@ -1277,7 +1514,7 @@ statements:
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
 - id: research-hub.current-status
-  revision: d14b6865ffefb7cdeefc0faf354e36f5e1aaf5b9de1f28f562ffd6ece262198f
+  revision: 193134a2f369ebe3adf741ceee803e2562b897bff09247befa630211affe4506
   order:
   - id
   - claim
@@ -1291,18 +1528,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The repository is public and was updated on the day of the check.
+    claim: The GitHub repository ASRP_Research_Hub is public and was updated on the day of the check, 2026-12-24.
     status: stated
     external: caveat
-    say_en: The repository is public and was updated on the day of the check.
-    say_ru: Репозиторий публичный, обновлён в день проверки.
+    say_en: The GitHub repository ASRP_Research_Hub is public and was updated on 24 December 2026, the day of the check.
+    say_ru: Репозиторий ASRP_Research_Hub на GitHub публичный и обновлён 24 декабря 2026 года, в день проверки.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: research-hub.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -1320,4 +1559,7 @@ statements:
       author: unknown
       publisher: github.com
       archive: unknown
-checksum: 3524869342942488eba18146dd9b3a8011badfb95daa9a2f073d1e964bb05590
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The repository name and the date of the check (2026-12-24, as in as_of) are now in the
+      text, so the line can be quoted without the card.'
+checksum: 164f9dbf293ed3d1ac1eb789a7ab907e7cc9fdcd6b018913c0b62836b91c8e55

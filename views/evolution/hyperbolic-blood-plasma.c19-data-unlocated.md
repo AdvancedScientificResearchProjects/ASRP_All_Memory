@@ -9,13 +9,13 @@
 
 [Evidence history](../evolution.md)
 
-The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
+In the repository of the plasma study the comparison uses 19 triplets (sets of three photographs) from 5 donors, while ASRP's combined report (DOI 10.66082/asrp-2026-003) speaks of seven donors with complete triplets; the text files of the repository do not record the number of operators (as of 2026-12-25).
 
-Fact as of (`as_of`) 2026-11-20 · Source checked 2026-12-24 · Journal cutoff 2026-12-26
+Fact as of (`as_of`) 2026-12-25 · Source checked 2026-12-25 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports in part · outside use: only with the caveat of the [fact record](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated) · record: in use
 
-The source mark above comes from the review of 2026-11-20. The statement was checked again on 2026-12-24; that check is not in the journal yet.
+The source mark above comes from the review of 2026-11-20. The statement was checked again on 2026-12-25; that check is not in the journal yet.
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

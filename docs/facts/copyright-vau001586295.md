@@ -18,4 +18,4 @@ US Copyright Office public record VAu001586295 registers the painting 'Bearer of
 - **Source:** https://publicrecords.copyright.gov/detailed-record/VAu001586295
 - **Say (EN):** The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04).
 - **Говорить (RU):** Картина «Bearer of Souls» зарегистрирована в US Copyright Office (VAu001586295, 2026-01-04).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -10,11 +10,15 @@ metadata:
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-9adf0e2b01fcfe5f02bdfe5408360647b357ba6edf9adbb42cddc0a3565558c5: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6
+  s-65774701c43ef27232dc6ca2b6a1920ab69c0e0f4e5754a390f61b138c95d00d: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:7
+  s-f47d7fc5188a468f50bb69b68f51af610784662de0b09bfddcb7c7e6c7cc755a: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:8
   s-b25ec2e1666d0e6eb2ed7c4a001948c40e5924e48f72b255538e36445c08956e: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:10
   s-53c01338b917787d2cdf3333c998bc04c2ee121de3b1a8baad33c6e4d660b0af: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:50
   s-24a7f0ddda929b2c0b406f5adcc95c40fa0a5bc37e9c3e8cea76f4d981f530c4: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:53
   s-d6d49efc5f1fc57bd35f94453f6eda446c4d0600ec51945e1e77eca8b35b7062: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:34
+  s-821cc3120450a2a7fbb0f2e6d86fd71bb93b002a0a077d1d758e75b222bdf5f9: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:156
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
+  s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78: ext/ASRP_Courses_Catalog/metadata.yaml:77
 statements:
 - id: tarot.catalogue-card-2026-07-09
   revision: 5be2cf5b727d6651be84f5940fbececcc5d69d1d44f964f682b11122ba1a8abe
@@ -70,7 +74,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: tarot.public-catalog-entry-2026-12-21
-  revision: 3a696ec9f32704ec8363fd56de628b2afbed7bab86816bed60343fc3aa961e62
+  revision: 060d09e40ed0bc68bef767eafb5f23c2a637a61d622b91b30731f0d17f0a16aa
   order:
   - id
   - claim
@@ -85,22 +89,25 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
-    claim: 'ASRP_Courses_Catalog lists the course "Tarot course (semiotics and hermeneutics; full title on the school site)"
-      as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric);
-      per the school page it is a multi-module programme (6 modules, 25 lessons).'
+    claim: 'ASRP_Courses_Catalog lists the course "Tarot: Semiotics and Hermeneutics" (the catalog''s short name; the full
+      title is on the school site) as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and
+      practice; frame: esoteric); per the school page it is a multi-module programme (6 modules, 25 lessons).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on
-      the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс
-      подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+    say_en: 'As of 21 Dec 2026 the course "Tarot: Semiotics and Hermeneutics" is on sale on the Arcanum12th school website
+      (6 modules); details and purchase on the school site. The ASRP course catalog describes it as practice and the school''s
+      author''s approach, not a scientifically confirmed method.'
+    say_ru: 'На 21.12.2026 курс «Таро: семиотика и герменевтика» продаётся на сайте школы Arcanum12th (6 модулей); подробности
+      и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый
+      метод.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: tarot.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -111,6 +118,18 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-65774701c43ef27232dc6ca2b6a1920ab69c0e0f4e5754a390f61b138c95d00d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f47d7fc5188a468f50bb69b68f51af610784662de0b09bfddcb7c7e6c7cc755a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-b25ec2e1666d0e6eb2ed7c4a001948c40e5924e48f72b255538e36445c08956e
       relation: cited
       support: unknown
@@ -135,7 +154,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-821cc3120450a2a7fbb0f2e6d86fd71bb93b002a0a077d1d758e75b222bdf5f9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
       relation: cited
       support: unknown
       availability: unknown
@@ -145,5 +176,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: dcf12cb5722c3fa8f4bdeec0d58cd4e6d3b424709e550c5174aa522b7f2b0f9a
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: 2026-12-25:
+      say names the course and says that the caveat is the catalog''s; the quoted course name -> the catalog''s short name
+      (tarot.yaml:156); references added for group, frame, short name and frame text; CHANGELOG.md:31 kept, it is right at
+      the pinned commit d08cf18.'
+    verified_by: agent:relready-2026-12-25
+checksum: f8c9d9321d67a090592606e705a61ae91d6f2184ceeeaab4051a2b59124a9d9f

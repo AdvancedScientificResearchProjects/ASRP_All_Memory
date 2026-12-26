@@ -16,21 +16,21 @@ LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 20
 - **Say (EN):** External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020.
 - **Говорить (RU):** Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020.
 - **Replaces:** `ref-laberge-2000-lucid-dreaming.doi@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-21
 
 <a id="f-ref-laberge-2000-lucid-dreaming.what-it-is"></a>
 <a id="ref-laberge-2000-lucid-dreaming.what-it-is"></a>
 
 ### `ref-laberge-2000-lucid-dreaming.what-it-is`
 
-The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6) as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
+The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6) as a Brief Report. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** Stephen LaBerge
 - **Publisher:** Cambridge University Press (CUP)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1017/S0140525X00574020
 - **Say (EN):** The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
 - **Говорить (RU):** Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981.
-- **Replaces:** `ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
+- **Replaces:** `ref-laberge-2000-lucid-dreaming.what-it-is@2026-12-21`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

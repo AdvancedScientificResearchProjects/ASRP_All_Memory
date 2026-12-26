@@ -16,17 +16,18 @@ Agricultural run_blind_panel.py defines a blind LLM photo protocol: neutral file
 - **Say (EN):** Of the agricultural and yeast blind photo tests, only the agricultural one flips images to control position bias.
 - **Говорить (RU):** Из слепых тестов по фото растений и дрожжей только в растительном есть зеркальное отражение кадра для контроля позиционного смещения.
 - **Replaces:** `study-toolchain.blind-photo-protocol@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-study-toolchain.provider-layer-lineage"></a>
 <a id="study-toolchain.provider-layer-lineage"></a>
 
 ### `study-toolchain.provider-layer-lineage`
 
-The multi-provider vision-LLM layer was adapted from an internal ASRP app into the blood-plasma study (8 providers), then copied to the yeast study, where only the Anthropic / Claude Opus 4.8 entry is active.
+The multi-provider vision-LLM layer of the blood-plasma study was adapted from the asrp.science-llm app; its header lists 8 providers, while its configuration has 9 entries (Perplexity is missing from the header). The provider layer of the yeast study is modelled on it and has 3 entries, of which only the Anthropic / Claude Opus 4.8 entry is active.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/providers.py#L3
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/providers.py#L3-L4
 - **Say (EN):** The image-scoring code of the yeast study was modelled on the plasma study's code.
 - **Говорить (RU):** Код оценки изображений в исследовании дрожжей построен по образцу кода исследования плазмы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `study-toolchain.provider-layer-lineage@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

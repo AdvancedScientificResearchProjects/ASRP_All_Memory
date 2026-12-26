@@ -9,16 +9,17 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `press-2021-08-10-aif-neurorevolution.laser-lightcraft`
 
-The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam and cites a 2008 article on the US DOE OSTI site by "William Larson"; the craft matches the published laser Lightcraft experiments (the interview's attribution was not checked).
+The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam and cites a 2008 article on the US DOE OSTI site by "William Larson", without its title; an OSTI record fits the reference: C. William Larson, "Perspective on One Decade of Laser Propulsion Research at Air Force Research Laboratory", 2008-04-28, which reports flight tests of a model Laser Lightcraft vehicle (record read on 2026-12-25). The interview itself does not use the word Lightcraft.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L31-L33
-- **Say (EN):** The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea.
-- **Говорить (RU):** Интервью 2021 года упоминает опыты с лазерным «лайткрафтом» как идею запуска без топлива.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L35-L37
+- **Say (EN):** In a 2021 AiF Samara interview Denis Banchenko describes a craft driven by a laser beam from the ground as a launch idea that needs no fuel, and refers to a 2008 article on the subject on the OSTI site of the US Department of Energy.
+- **Говорить (RU):** В интервью «АиФ-Самара» 2021 года Денис Банченко описывает аппарат, который движется в луче лазера с Земли, как идею запуска без топлива и ссылается на статью 2008 года на сайте OSTI Министерства энергетики США.
+- **Replaces:** `press-2021-08-10-aif-neurorevolution.laser-lightcraft@2021-08-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.risky-claims"></a>
 <a id="press-2021-08-10-aif-neurorevolution.risky-claims"></a>
@@ -27,30 +28,32 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 
 Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-08-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: no
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L85
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L89
 - **Say (EN):** Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованные формулировки прессы 2021 года (артефакт Атлантиды, мета-контакт, цивилизация на Марсе); в тексты кампаний не брать.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `press-2021-08-10-aif-neurorevolution.risky-claims@2021-08-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
 <a id="press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
 
 ### `press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs`
 
-The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellular Interactions" (1981) and N.V. Krasnogorskaya (ed.), "Electromagnetic Fields in the Biosphere" (1984) for rabbit experiments of 1965-1967 on "biological communication"; the same references are put as a question to Blokhin in 2023, who answers that such signals do not leave the body.
+The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellular Interactions" (1981) for work on biological communication systems first published in 1966, and N.V. Krasnogorskaya (ed.), "Electromagnetic Fields in the Biosphere" (1984) for rabbit experiments of 1965-1967. The same references are put as a question to Ilya Blokhin in an ASRP.media interview of 2023. He does not comment on the rabbit experiments; he says that electromagnetic communication between cells can exist only in the far visible and ultraviolet ranges, is very weak and does not go beyond the body, and that weak electromagnetic fields do have a biological effect.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L51
-- **Say (EN):** The Soviet "biological communication" references reused in ASRP texts were answered by an outside researcher in 2023: such signals are too weak to leave the body.
-- **Говорить (RU):** На советские ссылки о «биологической связи» сторонний исследователь ответил в 2023 году: такие сигналы слишком слабы, чтобы выйти за пределы тела.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L55
+- **Say (EN):** Asked by ASRP.media in 2023 about Soviet work on "biological communication", the researcher Ilya Blokhin answered that electromagnetic communication between cells is very weak and does not go beyond the body, so it gives no ground to speak of "telepathic" processes; he did not comment on the Soviet rabbit experiments themselves.
+- **Говорить (RU):** На вопрос ASRP.media в 2023 году о советских работах по «биологической связи» исследователь Илья Блохин ответил, что электромагнитное сообщение между клетками очень слабое и не выходит за пределы организма, поэтому говорить на его основе о «телепатических» процессах не приходится; сами советские опыты на кроликах он не комментировал.
+- **Replaces:** `press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs@2021-08-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.uap-pat-term"></a>
 <a id="press-2021-08-10-aif-neurorevolution.uap-pat-term"></a>
@@ -59,21 +62,23 @@ The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellu
 
 The interview uses the term "progressive aerospace transport (UAPTF)" in 2021, the earliest press use of the PAT wording in this archive.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-08-10 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L21
+- **Status:** documented · **source support:** not checked · **as of** 2021-08-10 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L25
 - **Say (EN):** The phrase "progressive aerospace transport" appears in press as early as August 2021.
 - **Говорить (RU):** Выражение «прогрессивный аэрокосмический транспорт» встречается в прессе уже в августе 2021 года.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `press-2021-08-10-aif-neurorevolution.uap-pat-term@2021-08-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.what"></a>
 <a id="press-2021-08-10-aif-neurorevolution.what"></a>
 
 ### `press-2021-08-10-aif-neurorevolution.what`
 
-AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 2026-07-10. It is the earliest item in the press archive and introduces the interviewee as head of the European office of a robotics company, before ASRP is named in the press.
+AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 2026-07-10. It is the earliest-dated item in the press archive and introduces the interviewee as head of the European office of a robotics company.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml#L11
-- **Say (EN):** The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
-- **Говорить (RU):** Самый ранний материал пресс-архива — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The earliest dated item in the ASRP press archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
+- **Говорить (RU):** Самый ранний из датированных материалов пресс-архива ASRP — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.
+- **Replaces:** `press-2021-08-10-aif-neurorevolution.what@2026-07-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

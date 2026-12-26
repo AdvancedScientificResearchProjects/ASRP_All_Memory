@@ -9,27 +9,29 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `researchgate-lab.current-status`
 
-Activity not established: the lab page refuses automated requests (403), so its content was not checked.
+Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L181
+- **Status:** open · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
 - **State of the source** https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko: not checked automatically
-- **Say (EN):** Activity not established: the lab page refuses automated requests (403), so its content was not checked.
-- **Говорить (RU):** Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy.
+- **Говорить (RU):** Активна ли сейчас страница лаборатории ASRP на ResearchGate, не установлено: сама страница отклонила автоматические запросы (HTTP 403) 17 ноября и 25 декабря 2026 года. В архивной копии от 4 мая 2026 года видны описание лаборатории и раздел «Featured research (15)» («Избранные исследования»), из которого в копии перечислены пять работ.
+- **Replaces:** `researchgate-lab.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-researchgate-lab.profiles"></a>
 <a id="researchgate-lab.profiles"></a>
 
 ### `researchgate-lab.profiles`
 
-ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md); the page returned 403 to automated checks (not verified).
+ASRP's public pages link a ResearchGate lab page (reach: academic) and a founder profile of Denis Banchenko, and the Research Hub says that author profiles exist there; the lab page returned 403 to the automated check of 2026-11-17, so it was not verified.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
-- **Say (EN):** ASRP has a ResearchGate lab profile.
-- **Говорить (RU):** У ASRP есть профиль лаборатории на ResearchGate.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP lists a ResearchGate lab profile; its page could not be checked automatically (as of 17 Nov 2026).
+- **Говорить (RU):** ASRP указывает профиль лаборатории на ResearchGate; автоматически проверить страницу не удалось (на 17.11.2026).
+- **Replaces:** `researchgate-lab.profiles@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -10,23 +10,33 @@ metadata:
 sources:
   s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73: https://doi.org/10.15761/JBN.1000134
   s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67: sources/research-hub/metadata.yaml:589
+  s-9aa5ac0ae92d74126bebf4b1d9f608984b77182e16577ecf44ccd001ce2b58a4: sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:1-13
+  s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55: https://api.crossref.org/works/10.15761/JBN.1000134
   s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a: sources/research-hub/metadata.yaml:589-591
   s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696: sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:12-13
-  s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55: https://api.crossref.org/works/10.15761/JBN.1000134
   s-d837bd27519282365ea7afd49c431d7035ece81b8454d4aa5cf009ac3829f958: https://oatext.com/pdf/JBN-8-134.pdf#page=1
+  s-1cb8b85072e834cf26d534e01e237dd3227a178dd21998a8a5e79b08f1daf873: sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:10-13
+  s-ec588fb1218827439abab4b0582cf071318812e264a7d2f63bc66b53b07dc26d: sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:27
+  s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1
+  s-f004e1d82bc9a97b0ed6a5249c723ae54e20fa472bb747950010960b68598ee6: sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:4-13
   s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
-  s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1
-  s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
   s-840d5a06b77d05df0732ab1f5b33775bfc69dc45232a8b459c413396c5206016: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3
+  s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
+  s-180d2a56a15b12a64ca218297c6535a356e0463c3baa3d239bb8a3c12119ec6d: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
   s-2b3360f44a1a31cdcd4bedbddabb7dc32473e1b0979d4d1118a0a0703360aa0a: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p6
   s-6d267ad9127f1e2602458c8180b807a1550f408f6b44dca9aa2e8431cbf99b7b: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p8
   s-eb256cdabdec6f4b807ad062bbb4cd8f248af5786ad4baed871947c12cc7b802: https://oatext.com/Brain-and-Nerves-JBN.php
   s-d6797e18e2496ec9b4cf204c2b98893880aa149f42a218523b5dd2febc1fb614: https://api.openalex.org/sources/issn:2515-012X
+  s-6b6673165ab5ea1646ff58434fe9e29349087e0b16b5495f9b3b10169a1159e8: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nlmcatalog&retmode=json&term=2515-012X%5BISSN%5D
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-0f2a3ff241fe23400dbf8f642653a106f00e028e64bc90ec00bcaba93b002a4c: https://ru.wikipedia.org/w/index.php?oldid=132493027
+  s-853feff04088bd342ad50fb3f491d6ebc090978624f0d8215d5bc34d44236090: https://ru.wikipedia.org/w/index.php?oldid=133777271
+  s-44ce7e7c5861dce98c2b721e07ca0dd36e2f5eee9f1153ce6837bd99c0020b6b: https://ru.wikipedia.org/w/index.php?oldid=152690044
+  s-fe184a934cbadf7675b6de18bb9a9ba7d6e236b1a9dd4728b5636ac26c5e39ed: https://bestref.net/wikipedia/ru/%D0%9E%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D0%BD%D0%BE%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F
 statements:
 - id: pub-lucid-dreaming-induction.doi
-  revision: 8da485f557464e73e851ae082b9549c35824b314442d7842bb26c1cc563a96bb
+  revision: 8df0730e7f7a880e2f8a7ba7769c508195a6ebb757cd0b54ec7f8667615b0998
   order:
   - id
   - claim
@@ -42,42 +52,58 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText,
-      vol. 8, 2023-03-24).
+    claim: Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (journal 'Brain and Nerves', OAText;
+      the publisher gives vol. 8, 2023-03-24, while the Crossref record gives vol. 6, issue 2, 2022).
     status: proven
     external: ok
-    say_en: DOI 10.15761/JBN.1000134.
-    say_ru: DOI 10.15761/JBN.1000134.
+    say_en: The DOI of the paper "Research on methods of inducing lucid dreaming in the framework of 'Banchenko Algorithm'"
+      (Brain and Nerves) is 10.15761/JBN.1000134.
+    say_ru: 'DOI статьи «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» (журнал
+      Brain and Nerves): 10.15761/JBN.1000134.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.doi@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9aa5ac0ae92d74126bebf4b1d9f608984b77182e16577ecf44ccd001ce2b58a4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589 New version 2026-12-25:
+      Volume and date attributed to the publisher, because the Crossref record of the same DOI gives vol. 6, issue 2, 2022
+      (checked 2026-12-25); say_* now names the paper; two references added.'
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
-  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  revision: 09cd8abd892c76d600184fc144c2275e6547a20ebd648e382425cd375a30c8c4
   order:
   - id
   - claim
@@ -92,16 +118,21 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both
       issued and published-online. The records disagree on the year.
     status: open
     external: caveat
-    say_en: The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved.
-    say_ru: Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено.
+    say_en: For the paper "Research on methods of inducing lucid dreaming in the framework of 'Banchenko Algorithm'" (Brain
+      and Nerves, DOI 10.15761/JBN.1000134), the publisher gives 24 March 2023 as the publication date, while the Crossref
+      record gives 2022. As of 25 December 2026 the two records still differ.
+    say_ru: Для статьи «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» (журнал
+      Brain and Nerves, DOI 10.15761/JBN.1000134) издатель указывает дату публикации 24 марта 2023 года, а запись Crossref
+      — 2022 год. На 25 декабря 2026 года записи по-прежнему расходятся.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19
@@ -144,9 +175,12 @@ statements:
   disputes: []
   extensions:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589 New version 2026-12-25:
+      Claim confirmed live 2026-12-25; say_* now names the paper and dates the disagreement, because quoted alone it did not
+      say which publication was meant.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-lucid-dreaming-induction.published-2023
-  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  revision: 97b455d2e2c2492d7e7ff97a6cedb9c9740efeba8e602ffb014904e0b8852173
   order:
   - id
   - claim
@@ -161,22 +195,26 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, date 2023-03 in the
-      hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online
-      2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.'
+    claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134: the publisher''s
+      page, the PDF and the report metadata give received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the hub registry
+      gives 2023-03. The Crossref API (read 2026-12-25) gives issued/published-online 2022 and a record created 2023-05-19,
+      so the Crossref year disagrees with the publisher''s own date.'
     status: open
     external: caveat
-    say_en: 'The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the
-      hub registry, 2022 in Crossref.'
-    say_ru: 'Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба,
-      2022 по Crossref.'
+    say_en: The article on inducing lucid dreams with the Banchenko Algorithm is in Brain and Nerves (DOI 10.15761/JBN.1000134).
+      The publisher's page gives 24 March 2023 as the publication date; the Crossref record gives the year 2022 (checked on
+      25 December 2026).
+    say_ru: Статья об индукции осознанных снов по алгоритму Банченко вышла в журнале Brain and Nerves (DOI 10.15761/JBN.1000134).
+      На странице издателя дата публикации — 24 марта 2023 года; в записи Crossref указан 2022 год (проверено 25 декабря 2026
+      года).
   qualifiers:
     as_of: '2023-03-24'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: pub-lucid-dreaming-induction.published-2023@2026-11-20
+    supersedes: pub-lucid-dreaming-induction.published-2023@2023-03-24
   measurement: {}
   evidence:
     source:
@@ -193,13 +231,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+    - source_id: s-1cb8b85072e834cf26d534e01e237dd3227a178dd21998a8a5e79b08f1daf873
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ec588fb1218827439abab4b0582cf071318812e264a7d2f63bc66b53b07dc26d
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
       relation: cited
       support: unknown
       availability: unknown
@@ -212,9 +262,14 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say no longer states 2023 as fact; Crossref read on
       2026-12-21. Review fixes (PR #89): registry date corrected (2023-03); the 2023-03-24 date is in the report metadata.
-      pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589. The date is on line 591 at pin 353b63e.'
+      pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589. The date is on line 591 at pin 353b63e.
+      New version 2026-12-25: 2026-12-25: "The year, 2022 or 2023, is not reconciled" removed: the publisher''s page and page
+      1 of the PDF print received 10 March, accepted 21 March, published 24 March 2023; only the Crossref record gives 2022,
+      and that mismatch is what stays open. Pointer metadata.yaml:12-13 -> :10-13; registry row (:27) and PDF p1 added. Also:
+      The quotable text now says which article it is (inducing lucid dreams, Banchenko Algorithm); dates and sources are unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-lucid-dreaming-induction.submit-accept-publish-2023
-  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  revision: 00215a721c474b86c9d1c1f1e7c894ede0852d5bd47a4656a939fd1e5dfd50ba
   order:
   - id
   - claim
@@ -229,6 +284,7 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
     status: stated
@@ -237,7 +293,7 @@ statements:
     say_ru: Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
   measurement: {}
@@ -250,7 +306,13 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
+    - source_id: s-f004e1d82bc9a97b0ed6a5249c723ae54e20fa472bb747950010960b68598ee6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
       relation: cited
       support: unknown
       availability: unknown
@@ -265,9 +327,12 @@ statements:
       publisher: Open Access Text Pvt, Ltd.
       archive: unknown
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589 New version 2026-12-25:
+      2026-12-25: text unchanged; pointer sources/research-hub/metadata.yaml:589 (DOI only) -> report metadata lines 4-13
+      (journal, volume, pages, three dates, DOI) and PDF p1.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-lucid-dreaming-induction.sample-and-dropout
-  revision: 4111b551fab2aca4bbe5fd79287ed39860ee170deeb1a7ce9509f5bb4b3c00ff
+  revision: 7f19491cae5cd5739b64d022f1e345dbfe57cfc9de386b59c366cd949745a5e8
   order:
   - id
   - claim
@@ -282,42 +347,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a
-      68-day course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.
+    claim: The paper (Brain and Nerves, 2023) reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in
+      different countries) on a 68-day course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.
     status: proven
     external: caveat
-    say_en: 'A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it.'
-    say_ru: 'Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца.'
+    say_en: A study published in 2023 reports that 18 volunteers started a 68-day course; 11 dropped out before the midpoint
+      and 7 finished it.
+    say_ru: В исследовании, опубликованном в 2023 году, 68-дневный курс начали 18 добровольцев; 11 выбыли до его середины,
+      7 дошли до конца.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.sample-and-dropout@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes called it ''a 2023 pilot'', but 2023 is the year of publication (measurements
+      are dated 1 November to 7 January, a lucid dream 9 December 2022, the paper was received 10 March 2023), and the paper
+      does not call the study a pilot; publication year added to the claim.'
 - id: pub-lucid-dreaming-induction.control-group-is-dropouts
-  revision: 5155bf465c133f9f3a21a9bac031966955537c1c328f46c7ac21b4f32748b7e4
+  revision: a8c6e2f0028638754d144b6b4841d22fab269275e2e7487571111da289c0c502
   order:
   - id
   - claim
@@ -331,36 +402,58 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'The paper''s ''control group'' is the participants who dropped out: ''those who completed the experiment and had
-      induced lucid dreams ... are included in the main group, while those who dropped out are in the control group'' (p.
-      5). There is no randomised or pre-defined comparison group and no data are reported for the dropouts.'
+    claim: 'On p. 5 the paper assigns its ''control group'' by outcome: ''those who completed the experiment and had induced
+      lucid dreams ... are included in the main group, while those who dropped out are in the control group''. Elsewhere it
+      uses the same term for the people who were given the methods (p. 3) and in the heading over the whole sample of 18 (p.
+      4). It describes no randomised or pre-defined comparison group. For the dropouts it gives reasons for leaving and blood-test
+      entries (Table 1, p. 4), but no separate outcome results.'
     status: proven
     external: caveat
-    say_en: The study had no real control group; the paper calls the people who dropped out its control group.
-    say_ru: 'Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники.'
+    say_en: 'The 2023 paper on lucid-dreaming induction describes no randomised or pre-defined control group: on page 5 it
+      calls the participants who dropped out its control group, and it reports no separate outcome results for them.'
+    say_ru: 'В статье 2023 года об индукции осознанных снов не описана рандомизированная или заранее заданная контрольная
+      группа: на с. 5 контрольной группой названы выбывшие участники, и отдельных данных об исходах опыта по ним не приведено.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.control-group-is-dropouts@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-840d5a06b77d05df0732ab1f5b33775bfc69dc45232a8b459c413396c5206016
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "No data are reported for the dropouts" → no separate outcome results: Table 1 (p. 4) lists
+      blood-test entries for several participants marked "out"; the paper''s other uses of "control group" (pp. 3, 4) are
+      added.'
 - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2
-  revision: 52533b50bd0a79c76a7dd777efb75d9c559a0bbaa10e2969705fdc27bc065a9b
+  revision: 08fdf0e304e3503e0553022f99efc8e2c26fd67c14d98b78182811850c367ce2
   order:
   - id
   - claim
@@ -374,38 +467,61 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'Table 2 lists the seven completers with their lucid-dream counts over the 68 days: 1, 6, 3, 3, 3, 2, 1 (19 in
-      total); the two counts of 1 are marked as recorded shortly after the end of the course (on video, not in the journal).
-      Practice adherence is given per person as days out of 68 (for example diet 39 to 68 days, breathing 32 to 43 days).'
+    claim: 'Table 2 lists the seven people who completed the 68-day course (18 started) with their lucid-dream counts: 1,
+      6, 3, 3, 3, 2, 1 (19 in total; the sum is not printed in the paper). The two counts of 1 are marked as recorded in the
+      near future after the end of the course; according to the text they were recorded on video, not in the journals. The
+      study used no EEG: the presence of lucid dreaming was judged by awareness criteria. Practice adherence is given per
+      person, mostly as days out of 68 (for example breathing 32 to 43 days, and diet 39 to 68 days for the six people with
+      a diet entry).'
     status: proven
     external: caveat
-    say_en: The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those
-      came just after the course ended.
-    say_ru: Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них
-      случились сразу после курса.
+    say_en: Of the 18 volunteers who started the 68-day course, seven finished; 19 lucid dreams are reported for them in all,
+      from one to six each, two of which came shortly after the course ended. Lucid dreaming was judged by awareness criteria,
+      without EEG.
+    say_ru: Из 18 добровольцев, начавших 68-дневный курс, его закончили семеро; у них в сумме указано 19 осознанных сновидений,
+      от одного до шести у каждого, причём два из них случились вскоре после окончания курса. Наличие осознанных сновидений
+      определяли по критериям осознанности, без ЭЭГ.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.lucid-dream-counts-table2@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 19 lucid dreams were given as ''in 68 days'', but two of them are marked as recorded
+      after the course; added that there was no EEG and that seven of 18 finished; adherence is given ''mostly'' out of 68
+      (one cell prints 15/69, one 58/58, some are blank or ''Daily''); pages 1 and 4 added.'
 - id: pub-lucid-dreaming-induction.no-eeg-self-report
-  revision: 1aacfbee7a8571582992b9ec31ad2526c5509798038df46cb3bb605e11d5e05c
+  revision: 4cf16a3d8c3737ff3895cba60f930026679cf63a00d65934afced06ec0112851
   order:
   - id
   - claim
@@ -420,43 +536,56 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: No EEG or other sleep recording was used. Lucidity was judged by self-report against Tholey's seven awareness criteria
-      (Holzinger and Mayer 2020). The conclusions say the results 'can also be considered subjective' and propose further
-      work 'with application of the necessary equipment including EEG'.
+    claim: The study was conducted without EEG, and the paper describes no other sleep recording. Lucidity was judged from
+      the participants' own reports against seven awareness criteria based on Tholey (Holzinger and Mayer 2020). The conclusions
+      call the results positive but say 'they can also be considered subjective', and propose further work 'with application
+      of the necessary equipment including EEG'.
     status: proven
     external: caveat
-    say_en: Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the
-      results subjective.
-    say_ru: Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы
-      называют результаты субъективными.
+    say_en: In the 2023 paper on the Banchenko Algorithm, lucid dreams were self-reported and judged against seven awareness
+      criteria, without EEG; the authors call the results positive but write that 'they can also be considered subjective'
+      and that further work with EEG is needed to confirm them.
+    say_ru: В статье 2023 года об алгоритме Банченко осознанные сновидения определяли по самоотчётам и семи критериям осознанности,
+      без ЭЭГ; авторы называют результаты положительными, но пишут, что их «также можно считать субъективными» и что для подтверждения
+      нужна дальнейшая работа с ЭЭГ.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.no-eeg-self-report@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The paper states only that EEG was not used and is silent on other sleep recording, so
+      the absolute "no other sleep recording was used" was narrowed; the authors call the results positive and add that they
+      "can also be considered subjective", so "the authors call the results subjective" was corrected.'
 - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated
   revision: 86f496812e425ee7c8727e5524be249c2c427500ddc2d5e0bc419f6dcf53219a
   order:
@@ -564,7 +693,7 @@ statements:
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: hypothesis V (vascular pattern, PDF p. 3) was missing from the list.'
 - id: pub-lucid-dreaming-induction.routine-components
-  revision: 0436b7d3fc530abb670bf303f5f4583309f01fecbd0c769cee89289db8149d55
+  revision: 0028f08afb9f593b9494e942cf50aed7eab3d9626f118dfe406c14eb69d52a84
   order:
   - id
   - claim
@@ -581,12 +710,12 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises,
-      a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a dream journal with markers, mandalas
-      and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion,
-      visual exercises with negative after-images, and a ten-action reality check (hourly on the first two days, then every
-      two and every three hours); plus daily self-measurements ''subjective minute'', ''subjective decimetre'' and heart-rate
-      to breathing-rate ratio.'
+    claim: 'The routine described in the paper includes: breathing practices (hyperventilation followed by deep breaths),
+      hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a dream journal
+      with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of
+      media with discussion, visual exercises using ''negative images'', and a ten-action reality check (hourly on the first
+      two days, then every two and every three hours); plus daily self-measurements ''subjective minute'', ''subjective decimetre''
+      and heart-rate to breathing-rate ratio.'
     status: proven
     external: caveat
     say_en: The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening,
@@ -595,7 +724,7 @@ statements:
       дневник снов и проверки реальности несколько раз в день.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-lucid-dreaming-induction.routine-components@2026-11-20
@@ -609,6 +738,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-180d2a56a15b12a64ca218297c6535a356e0463c3baa3d239bb8a3c12119ec6d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-2b3360f44a1a31cdcd4bedbddabb7dc32473e1b0979d4d1118a0a0703360aa0a
       relation: cited
       support: unknown
@@ -619,8 +754,10 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: "handwritten" is not in the paper; reality checks are hourly only on days 1-2 (PDF p. 6).'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: "handwritten" is not in the paper; reality checks are hourly only on days 1-2 (PDF p. 6).
+      New version 2026-12-25: "Negative after-images" → "negative images", the paper''s words (p. 3); the list is marked as
+      not exhaustive; p. 2 added for hyperventilation and raw chocolate.'
 - id: pub-lucid-dreaming-induction.health-claim-single-case
   revision: 9790a7dd7514bf8d474146f64fba391affaebb792676abeefa86924225df4221
   order:
@@ -664,7 +801,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-lucid-dreaming-induction.participant-table-names
-  revision: ef4e52508ac12a5416aba120673b435634a5214f5deb0c701dc4867af60ea0c6
+  revision: bcfd87956459ec9e0b8bf717e58615e4cd44225a70ce403fde3927f9e82ab3ae
   order:
   - id
   - claim
@@ -678,19 +815,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: Table 1 and Table 2 of the published paper print participants' full names next to blood-test dates and practice
-      data. This is personal data published by the journal; campaign and memory materials must not reproduce the tables or
-      the names.
+    claim: Tables 1, 2 and 3 of the published paper (pp. 4, 5 and 6) print participants' full names next to blood-test dates,
+      practice data and self-measurements; the legend of Figure 2 (p. 5), the axis labels of Figure 4 (p. 6) and the running
+      text on p. 4 also print names. This is personal data published by the journal; campaign and memory materials must not
+      reproduce the tables or the names.
     status: proven
     external: 'no'
-    say_en: Tables 1 and 2 of the lucid-dreaming induction paper print participant names alongside data. Do not reproduce
-      the names or Tables 1-3.
-    say_ru: В таблицах 1 и 2 статьи об индукции осознанных снов напечатаны имена участников рядом с данными. Имена и таблицы
-      1–3 не воспроизводить.
+    say_en: Tables 1, 2 and 3 of the lucid-dreaming induction paper print participant names alongside data, and names also
+      appear in two figures and in the text. Do not reproduce the names or Tables 1-3.
+    say_ru: В таблицах 1, 2 и 3 статьи об индукции осознанных снов напечатаны имена участников рядом с данными; имена есть
+      также на двух рисунках и в тексте. Имена и таблицы 1–3 не воспроизводить.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-lucid-dreaming-induction.participant-table-names@2026-11-20
@@ -700,14 +840,29 @@ statements:
       source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2b3360f44a1a31cdcd4bedbddabb7dc32473e1b0979d4d1118a0a0703360aa0a
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Table 3 (p. 6) and the legend of Figure 2 (p. 5) added, since they print names too and
+      the say lines already bar Tables 1-3; pages added for Tables 2 and 3.'
 - id: pub-lucid-dreaming-induction.licence-cc-by
   revision: ef8a2d45d1a4a5d22e5cce71842ed81d2d0e28100f99b64cdd8baa6f430681b0
   order:
@@ -794,7 +949,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-lucid-dreaming-induction.venue-status-2026-11-20
-  revision: 1a4f8afd5f80d5741869c96bdc1d1e51997a10f037fb6b44f82a2e38bc1ff5cc
+  revision: 7219330a4ccb79026478d7a03ac97c2c1d248e5683b804b5d1a83e0b7781cdd2
   order:
   - id
   - claim
@@ -809,6 +964,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt Ltd (journal ''Brain and Nerves'',
       ISSN 2515-012X), issued year 2022, 0 deposited references, cited-by 0. The publisher''s page states a publication charge
@@ -816,16 +972,18 @@ statements:
       so it is not indexed in PubMed/MEDLINE. Receipt to acceptance took 11 days (10 to 21 March 2023).'
     status: proven
     external: caveat
-    say_en: Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not
-      indexed in PubMed or DOAJ.
-    say_ru: Опубликовано в 2023 году в журнале «Brain and Nerves» (OAText) — журнале открытого доступа с платой за публикацию,
-      не индексируемом в PubMed и DOAJ.
+    say_en: ASRP's article on inducing lucid dreaming is in 'Brain and Nerves' (OAText), an open-access journal that charges
+      authors a publication fee; a check on 20 November 2026 found the journal in neither DOAJ nor the NLM Catalog, so it
+      is not indexed in PubMed.
+    say_ru: Статья ASRP об индукции осознанных снов вышла в журнале «Brain and Nerves» (OAText) — журнале открытого доступа
+      с платой за публикацию; при проверке 20 ноября 2026 г. журнала не было ни в DOAJ, ни в каталоге NLM, то есть в PubMed
+      он не индексируется.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.venue-status-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -854,11 +1012,19 @@ statements:
       availability: available
       inferred: null
       level: LEVEL_U
+    - source_id: s-6b6673165ab5ea1646ff58434fe9e29349087e0b16b5495f9b3b10169a1159e8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines now date the DOAJ/NLM check and no longer state the year 2023, which the
+      claim does not give (publisher 2023, Crossref 2022); the NLM Catalog search is added as a reference.'
 - id: pub-lucid-dreaming-induction.remaining-11-misprint
   revision: 645ceefd5c90d6bb60de7c7079bed11bce47b47302fe3775cb4ffcf4af677f2e
   order:
@@ -914,7 +1080,7 @@ statements:
       does not change it; pointer fixed 2026-12-21 (round 3 verify): paper.txt:449 -> banchenko-lucid-dreaming-induction.pdf:p5;
       also paper.txt:351, :370 -> pdf:p4 (paper.txt is an LFS pointer)'
 - id: pub-lucid-dreaming-induction.volume-and-year-records-differ
-  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  revision: c076adb18582b48552b49eec1a7d704f429db2ec05dd95419743a52a42c5e249
   order:
   - id
   - claim
@@ -929,6 +1095,7 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: 'The two records of DOI 10.15761/JBN.1000134 disagree on volume and year: the paper''s own header prints ''Volume
       8: 1-8'', ''Brain Nerves, 2023'', received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the Crossref record
@@ -941,17 +1108,17 @@ statements:
       расхождение.
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19
+    supersedes: pub-lucid-dreaming-induction.volume-and-year-records-differ@2026-12-12
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-c48b87f6632a4f45e0cda40ab829f1246cadad8dde8f450f4347ed3f2ed41b56
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -971,6 +1138,89 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Replaces date-2023-vs-2022 by naming both records exactly (volume as well as year). Paper lines read at research-hub
-      6a51575; Crossref re-run by the writer on 2026-12-12 (volume 6, issue 2, issued 2022).
-checksum: 2a26242e98723f1fb046e86637b6bbec59ae28932fc4ca4ca09078fc35ecb499
+    note: 'Replaces date-2023-vs-2022 by naming both records exactly (volume as well as year). Paper lines read at research-hub
+      6a51575; Crossref re-run by the writer on 2026-12-12 (volume 6, issue 2, issued 2022). New version 2026-12-25: Source
+      changed to the public PDF, p. 1, which prints the header quoted in the claim; the earlier closed reference pointed past
+      the end of its file.'
+    verified_by: agent:relready-2026-12-25
+- id: pub-lucid-dreaming-induction.russian-wikipedia-reference
+  revision: e7251d4354620ecf9154390a88eebb217d80a2e0e96de8c1636e19ec63bb4830
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - note
+  - origin
+  assertion:
+    claim: The Russian Wikipedia article on lucid dreaming ("Осознанные сновидения") cites this paper (DOI 10.15761/JBN.1000134)
+      in a footnote and has a passage that names the Banchenko Algorithm. The footnote was added in revision 132493027 of
+      2023-08-21, the passage in revision 133777271 of 2023-10-24; both are in revision 152690044 of 2026-04-12, which was
+      the current one when read on 2026-12-26. Anyone can edit Wikipedia, so this is a mention, not an assessment of the paper.
+      BestRef lists the same footnote (no. 9 in its list, no. 8 in that Wikipedia revision) in its analysis of the references
+      of that Wikipedia article; it counts Wikipedia's own references and is not a separate confirmation.
+    status: proven
+    external: caveat
+    say_en: The Russian Wikipedia article on lucid dreaming has cited the ASRP team's paper in Brain and Nerves (DOI 10.15761/JBN.1000134)
+      since 21 August 2023 and has named the Banchenko Algorithm since 24 October 2023; both were still there on 26 December
+      2026. Anyone can edit Wikipedia, so this is a mention, not an assessment of the paper.
+    say_ru: Статья «Осознанные сновидения» в русской Википедии с 21 августа 2023 года ссылается на работу команды ASRP в журнале
+      Brain and Nerves (DOI 10.15761/JBN.1000134), а с 24 октября 2023 года называет и «Алгоритм Банченко»; на 26 декабря
+      2026 года и то и другое на месте. Википедию может править любой, поэтому это упоминание, а не оценка работы.
+  qualifiers:
+    as_of: '2023-08-21'
+    checked: '2026-12-26'
+  provenance:
+    origin: owner:2026-12-26
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0f2a3ff241fe23400dbf8f642653a106f00e028e64bc90ec00bcaba93b002a4c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-853feff04088bd342ad50fb3f491d6ebc090978624f0d8215d5bc34d44236090
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-44ce7e7c5861dce98c2b721e07ca0dd36e2f5eee9f1153ce6837bd99c0020b6b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fe184a934cbadf7675b6de18bb9a9ba7d6e236b1a9dd4728b5636ac26c5e39ed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    verified_by: agent:relready-2026-12-26
+    note: 'Added 2026-12-26 at the owner''s request. The DOI identifies the work; the pages in `also` carry the statement,
+      all read on 2026-12-26. Revision 132493027 has the footnote and one sentence without the name of the algorithm; the
+      revision list of the article shows the name first in revision 133777271. What the passage says about the effects of
+      the method is Wikipedia''s wording; it is not carried here and must not be quoted as a result of the paper. Wikipedia
+      names the journal "Brain and Nerve". BestRef gives the site oatext.com, to which the footnote links, "Global: low place".'
+checksum: e11464174e624f01d94f62bf49c39377cf6d97f6ccc5286759e7832361a1703d

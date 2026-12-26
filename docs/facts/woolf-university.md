@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `woolf-university.partner-collaborations-page`
 
-Woolf University (education / accreditation) is listed as a partner on the collaborations page; the repo 'woolf' is a dump of vendored external projects (code) and is NOT part of memory; the partnership is recorded here.
+Woolf University is listed on the ASRP collaborations page, which describes it as a blockchain-accredited university platform and says that ASRP has collaborated with Woolf in educational and research initiatives.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
-- **Say (EN):** Woolf University is listed as a collaboration partner on the ASRP site.
-- **Говорить (RU):** Woolf University указан как партнёр на сайте ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The ASRP collaborations page lists Woolf University and says that ASRP has collaborated with it in educational and research initiatives (page read on 25 December 2026). This is ASRP's own statement.
+- **Говорить (RU):** На странице коллабораций ASRP указан Woolf University и сказано, что ASRP взаимодействовала с ним в образовательных и исследовательских инициативах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
+- **Replaces:** `woolf-university.partner-collaborations-page@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

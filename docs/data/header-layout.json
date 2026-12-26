@@ -327,11 +327,6 @@
    "x": -0.3375,
    "y": 0.2376
   },
-  "dohoo": {
-   "lobe": "media",
-   "x": 0.075,
-   "y": -0.648
-  },
   "drift-patent": {
    "lobe": "rnd",
    "x": -0.1875,
@@ -421,11 +416,6 @@
    "lobe": "rnd",
    "x": -0.125,
    "y": 0.3672
-  },
-  "gitex-ai-central-asia-2026": {
-   "lobe": "media",
-   "x": 0.1438,
-   "y": -0.6588
   },
   "global-forecasting-system": {
    "lobe": "none",
@@ -656,11 +646,6 @@
    "lobe": "media",
    "x": 0.2375,
    "y": -0.3888
-  },
-  "pinterest-hourly-automation": {
-   "lobe": "media",
-   "x": -0.1438,
-   "y": -0.6156
   },
   "portfolio": {
    "lobe": "none",
@@ -1146,11 +1131,6 @@
    "lobe": "hyperbolic",
    "x": 0.3937,
    "y": -0.3348
-  },
-  "traktor-camp-6": {
-   "lobe": "media",
-   "x": -0.075,
-   "y": -0.54
   },
   "uap": {
    "lobe": "none",

@@ -11,11 +11,14 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-6bffeb4591bd3ed3f4e99b0756ddcce12fe6a09d3c252fc96fc0c4621f88fa3f: https://arcanum12th.education/en/courses/c9af9eab-e4cb-44d8-bb5f-03cfdba94e28
   s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:6
+  s-932c1acf7874bc85eb30c2eab538a8f0e8301ae9c8dd23d50f20f02a0a5868c5: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:6-8
   s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:10
   s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:47
   s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:50
   s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76: ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:31
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
+  s-76f41b63a86946bebe4f909b1741fb56bbc687772eef3748a56e776645bd563c: https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic
+  s-4d26d5b078e8cf3c58117ff71292fa22a8fd80c30004b58732368d15b941a618: https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic
 statements:
 - id: microelectronics.catalogue-card-2026-07-09
   revision: ad7fdff3b367b8f479c85d94a3e3a664973d19a38bbda767bf1f159cc507a724
@@ -70,7 +73,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: microelectronics.public-catalog-entry-2026-12-21
-  revision: 87e455ff92525468e0e63d48e8b0c83a353ba7e37e6d4556f8e40bd88902201e
+  revision: 1d285d4b146f291afe5ecc02c1502c3321c6627072768b20143ac03a14262cc3
   order:
   - id
   - claim
@@ -85,20 +88,24 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Fundamentals of Microelectronics and Digital Logic" as on sale on the Arcanum12th
-      school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module
-      programme (4 modules, no lessons listed (0)). The 2026-07-09 card in memory (microelectronics.catalogue-card-2026-07-09)
-      showed 1 lesson; the site now lists none.'
+      school website as of 2026-12-21 (group: engineering stack; frame: technical); the catalog''s count is (4 modules, 0
+      lessons). The school page itself gives two lesson counts (checked 2026-12-26): the counter at the top shows 0 lessons,
+      while the course programme says 4 modules and 1 lesson and names that lesson under Module 1. The 2026-07-09 card in
+      memory (microelectronics.catalogue-card-2026-07-09) also showed 1 lesson.'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the
-      page; the 9 July 2026 card showed 1 lesson); details and purchase on the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены; в карточке
-      09.07.2026 был 1 урок); подробности и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course "Fundamentals of Microelectronics and Digital Logic" is on sale on the Arcanum12th
+      school website (4 modules; the programme on the page names 1 lesson, although the counter at the top shows 0, checked
+      26 Dec 2026); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс «Основы микроэлектроники и цифровой логики» продаётся на сайте школы Arcanum12th (4 модуля;
+      в программе на странице назван 1 урок, хотя счётчик вверху показывает 0, проверено 26.12.2026); подробности и покупка
+      — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: microelectronics.public-catalog-entry-2026-12-21@2026-12-21
@@ -112,6 +119,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-932c1acf7874bc85eb30c2eab538a8f0e8301ae9c8dd23d50f20f02a0a5868c5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
       relation: cited
       support: unknown
@@ -142,9 +155,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-76f41b63a86946bebe4f909b1741fb56bbc687772eef3748a56e776645bd563c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4d26d5b078e8cf3c58117ff71292fa22a8fd80c30004b58732368d15b941a618
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 65b42570a4cfba3b127d8cf8b54b8aa97d4b36fde8498ac6f3c89d3fe90de83b
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
+      statement that the site lists no lessons is removed: the counter at the top of the school page shows 0 lessons (the
+      catalog value), but the programme on the same page says 1 lesson and names it under Module 1 (checked 2026-12-26). The
+      course is named in say_en and say_ru; source line 6 -> 6-8 (status, group, frame); the school pages are added.'
+    verified_by: agent:relready-2026-12-25
+checksum: a2eb46553502ca97c0e0bfbd27d3529b19a26fc746627e8d0f71e436eac1a10e

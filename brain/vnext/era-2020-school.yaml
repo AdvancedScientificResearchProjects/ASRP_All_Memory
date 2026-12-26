@@ -16,9 +16,20 @@ sources:
   s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
   s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
   s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
+  s-797ace16a04b8d209ff07e6a7933d0ac214869dc74115432a4194dc60c45aa30: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml:8
   s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
-  s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:5
   s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1: sources/press/archive/README_pre-showcase_52b5a7a.md:52
+  s-65bf109ac4cd5458b303783b5e56aa155575c9c2d7e6a81cbef2faf577912453: sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml:17
+  s-bfa359dcc2dd3eb12d1ea239081d51175babd2b6633a7a6f4dc4be17863e315c: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:17
+  s-86d9ebe42af220238e95d56d6577e62b27040750297d3ece84a5f0a7035bc144: sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml:11
+  s-98b98bea7c273a31881ec1dbf46c40bd9db81607ccc20045588c697b9658506b: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:17
+  s-3c86907d1c3f747a3e5606b1f349265ae78b9c594b8fbd786880aad77a8687b7: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:17
+  s-5f86812b8d95cdd08155b8632063698db61214c5d33226431e85f0c09f7cb22c: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:17
+  s-5bd7aed3795c30f09c420a8db57b2e257d86a653356928c8b116424bf1a74782: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/meta.yaml:17
+  s-e62faea71fd68845c1cab2a1287ba3d680dd3df512fb4acda879edb7d44b5930: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:17
+  s-276f024df0eba3b0a102a21ec4d01a5109991c4a70e8f12cc7c7a75bfb2bb688: sources/press/press-mentions/alimentation-based-on-genetic-code/article.ru.md:41
+  s-4e5a850ca16fbe5ae81657d14e1a37ed7b2ec9f964c0456ce0b2e92462f221d8: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:76
+  s-7fcbc9d29c1c4c8129456d60d06b082aed4f2a220e2845a36f82cc3ce55bb7ae: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.ru.md:41
   s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:135
   s-e674de348c47a10f2342d52cf4abaaf588ee85f991ae4122e95c8c234e798287: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
   s-02e791ec8546a96b7d92f6e8ea7f64e31c2bf765d13087625b957d2fd2e7e215: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
@@ -29,11 +40,19 @@ sources:
   s-e1b65c0ab9318f94a15fe046712006080583f6804c8b61f364ad9c13b37ec4fe: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:130
   s-955d9ace048a3a0644b8a190aa7435de4f57b6d2790faad9ba3d88e39b5309f7: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:8
   s-4618d4067da643016aaf86efadb02ab319c29960d398e46629f25b89a84ddc33: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:8
+  s-4eeae3320550e7750c3aafc64df6ddc51f82288f14a7d2bf4941eee46b3c8d75: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:233
+  s-e09dcef6c1cde010d98761c23d75422a20ad89936389114fb1ec97d4e5e8fbeb: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.ru.md:285
+  s-67665c5ff24df2cefa49b2ed4b836d82347c87e672aa575600e9d48abe7c9b7b: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.ru.md:564
   s-56f4a98490edf45fb5622711170e9574c65fb0b45a383020b93b841c23974063: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
   s-dbebdd46598961e6a273f5bd3e5239a78afb71a2265038efe6c82a48bd6d8634: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:75
-  s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:141
   s-8dd17c4fe3a29af0d9bc95f99b43d13d9f2cd9e0f5d64f00f49cfeb0c4ebe9ac: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:117
+  s-a30c2310f8ad08bb3d69c4a0cb42d5eb7d77fd0c655499d255218496d5e698f0: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:229
   s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
+  s-703cd671074e2912a4a4588d54dd8ceab63c7ff90ae258fa8217c8f0eda18464: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:11
+  s-5997f71485798cc8c16264b87c237331bd85f020420a2628ef6b01c57fdd0a4b: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:19
+  s-fe20b301c1559f07f15a99fc658316b960530345f1623ea41da40610d77a4d52: sources/research-hub/studies/hyperbolic-agricultural/README.md:97
+  s-ccc24c820ca10003da754f186b30125eee9fb493c2d4307f1d4a96fa267c078f: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:130
+  s-5d90d3585479521b53cac7fa6e31eca825c4038f45875a3551b36be4a7f85432: sources/knowledge/arcanum12th-documents/knowledge/hub.md:99
 statements:
 - id: era-2020-school.extrasensory-course-february-2020
   revision: 2d5dad63ce697f29737a908abfecec801dd47a52a9aada5a0deb7917b4c853f5
@@ -193,7 +212,7 @@ statements:
       does not say how payment was made).'
     verified_by: provenance-auditor
 - id: era-2020-school.daat-artifact-auction-2020
-  revision: 9071e959edaf68ce984a0dc00f251bfd6870b201da975dc1db73e84759065105
+  revision: 62268a341cc8cc414e6965873f14b3c1979f3f2c0ffc4b9262e63e087616607c
   order:
   - id
   - claim
@@ -209,25 +228,34 @@ statements:
   - origin
   - note
   - verified_by
+  - also
   assertion:
-    claim: In 2020 an artifact called "Daat or Artificial Sephira" was auctioned on Banchenko personal Facebook profile; this
-      is the earliest located use of the name DAAT, and the text does not identify it with the later DAAT Crystal product.
+    claim: An article dated 2020-10-09 in the Arcanum12th archive links an auction of an artifact called "Daat or Artificial
+      Sephira" on Banchenko's personal Facebook profile; the article does not date the auction. This is the earliest located
+      use of the name DAAT, and the text does not identify the artifact with the later DAAT Crystal product.
     status: stated
     external: 'no'
-    say_en: The earliest use of the name DAAT found in the memory's sources is a 2020 school-era auction post; no document
-      ties that artifact to the later crystal study.
-    say_ru: Самое раннее найденное в источниках памяти употребление названия DAAT - аукцион 2020 года в материалах школы;
-      документов о связи этого артефакта с более поздним кристаллом нет.
+    say_en: The earliest use of the name DAAT found in the memory's sources is an auction linked in a school-archive article
+      dated 9 October 2020; that article does not identify the artifact with the later DAAT Crystal product.
+    say_ru: Самое раннее найденное в источниках памяти употребление названия DAAT - аукцион, на который ссылается статья из
+      архива школы от 9 октября 2020 года; эта статья не отождествляет артефакт с более поздним продуктом DAAT Crystal.
   qualifiers:
     as_of: '2020-10-09'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G1
-    supersedes: era-2020-school.daat-artifact-auction-2020@2026-11-20
+    supersedes: era-2020-school.daat-artifact-auction-2020@2020-10-09
   measurement: {}
   evidence:
     source:
       source_id: s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912
       relation: cited
       support: unknown
       availability: unknown
@@ -242,10 +270,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:134 -> content.en.md:133 New version 2026-12-21 (round
-      4 narrowing): "first appears" replaced by "earliest found in these sources".'
-    verified_by: provenance-auditor
+      4 narrowing): "first appears" replaced by "earliest found in these sources". New version 2026-12-25: 2020 is the date
+      of the article, not a stated date of the auction; "no document ties" narrowed to this article, because the archive''s
+      own hub records the 2020 artifact as the DAAT crystal.'
+    verified_by: agent:relready-2026-12-25
 - id: era-2020-school.covid-article-published-2020-10-09
-  revision: 2a10cf13f52c06e03837c1a67eeecc123b5e86c5749f66e9bcbed4755111206b
+  revision: fafa50f8d996808fb18a9d1d5ea9189ed1dfc00bc52fbd883dda5057ab9734ad
   order:
   - id
   - claim
@@ -260,18 +290,21 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
-    claim: 'The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09
-      in the archive metadata. It is not the earliest school text on the hub: "Why am I so complicated" is dated 2020-09-18.'
+    claim: 'The article about Covid-19 and creating courses, which describes the 2020 courses and an artifact auction, is
+      dated 2020-10-09 in the archive metadata. It is not the earliest text in the Arcanum12th document archive: the essay
+      "Why am I so complicated" is dated 2020-09-18, and the earliest text titled as a course fragment ("Adrenochrome, or
+      how to become a superhuman") is dated 2020-09-25.'
     status: proven
     external: caveat
-    say_en: The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school
-      text on the hub is 18 September 2020.
-    say_ru: Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста
-      на хабе — 18 сентября 2020 года.
+    say_en: The article about Covid-19 and creating courses is dated 9 October 2020 in the metadata of the Arcanum12th document
+      archive. The earliest date in that metadata is 18 September 2020; some texts there have no date.
+    say_ru: Статья о Covid-19 и создании курсов датирована в метаданных архива документов Arcanum12th 9 октября 2020 года.
+      Самая ранняя дата в этих метаданных — 18 сентября 2020 года; у части текстов даты нет.
   qualifiers:
     as_of: '2020-10-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G1
     supersedes: era-2020-school.covid-article-published-2020-10-09@2020-10-09
@@ -291,13 +324,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-797ace16a04b8d209ff07e6a7933d0ac214869dc74115432a4194dc60c45aa30
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2020-09-18 is the earliest date of any dated text in the archive, not of a "school text"
+      (that text is an opinion essay without a course); 11 texts have a null date.'
 - id: era-2020-school.press-mentions-2021-2024
-  revision: 632b2abfca7929d52bbdfa5654c51c1f85f599e2f251faff0229b13121495ce4
+  revision: bd7fac58492b27241905dc53fab46ec9b63a11c84c59fa82d1bd758a561fb56c
   order:
   - id
   - claim
@@ -314,17 +355,19 @@ statements:
   - also
   - note
   assertion:
-    claim: The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party
-      coverage, but eight of the 28 items that were read are written or co-written by ASRP people.
+    claim: 'The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. The archive''s README called its
+      content third-party press coverage, but the archive''s own records now class 11 of the 29 as ASRP''s own texts: eight
+      have a recorded ASRP byline or co-byline, and three archived Russian texts carry the line "Author: Denis Banchenko"
+      (in Russian), which no outlet page found so far confirms.'
     status: proven
     external: caveat
-    say_en: ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight
-      of the 28 read were written or co-written by ASRP people.
-    say_ru: В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь
-      из 28 прочитанных написаны людьми ASRP или при их участии.
+    say_en: 'ASRP''s original press archive lists 29 items dated August 2021 to June 2024. They are not 29 independent reports:
+      at least eight were written or co-written by ASRP people.'
+    say_ru: 'В исходном пресс-архиве ASRP 29 материалов с августа 2021 по июнь 2024 года. Это не 29 независимых публикаций:
+      не менее восьми из них написаны людьми ASRP или при их участии.'
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G1
     supersedes: era-2020-school.press-mentions-2021-2024@2024-06-10
@@ -338,13 +381,73 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-94ffa955947b81718919679c76a85f4949c4be405305dd9178be38400304bc4a
+    - source_id: s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1
+    - source_id: s-65bf109ac4cd5458b303783b5e56aa155575c9c2d7e6a81cbef2faf577912453
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bfa359dcc2dd3eb12d1ea239081d51175babd2b6633a7a6f4dc4be17863e315c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-86d9ebe42af220238e95d56d6577e62b27040750297d3ece84a5f0a7035bc144
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-98b98bea7c273a31881ec1dbf46c40bd9db81607ccc20045588c697b9658506b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3c86907d1c3f747a3e5606b1f349265ae78b9c594b8fbd786880aad77a8687b7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5f86812b8d95cdd08155b8632063698db61214c5d33226431e85f0c09f7cb22c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5bd7aed3795c30f09c420a8db57b2e257d86a653356928c8b116424bf1a74782
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e62faea71fd68845c1cab2a1287ba3d680dd3df512fb4acda879edb7d44b5930
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-276f024df0eba3b0a102a21ec4d01a5109991c4a70e8f12cc7c7a75bfb2bb688
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4e5a850ca16fbe5ae81657d14e1a37ed7b2ec9f964c0456ce0b2e92462f221d8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7fcbc9d29c1c4c8129456d60d06b082aed4f2a220e2845a36f82cc3ce55bb7ae
       relation: cited
       support: unknown
       availability: unknown
@@ -354,9 +457,10 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:facts-2026-12-24
-    note: 'New version 2026-12-24: "third-party" removed from the claim. The eight items are located in press-mentions-archive-2021-2024.typology;
-      one of them, the AiF item of 2022-02-22, is co-bylined.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Two of the eight bylined items are recorded with a co-byline or a second author: the AiF
+      Samara item of 2022-02-22 and the get-investor.ru item of 2023-09-15. The count of 11 is the archive''s own classification
+      as read in December 2026; the date range is that of the archive''s registry.'
 - id: era-2020-school.channels-17-15-daat-artifact
   revision: 3c1510b4048f1a1646f9435f69e830f44a965ab625d174937ab01b7b34edd992
   order:
@@ -495,7 +599,7 @@ statements:
     note: 'New version 2026-12-24: the two texts carry different hub dates.'
     verified_by: agent:fullcheck-2026-12-24
 - id: era-2020-school.first-published-on-medium-facebook
-  revision: 7a543b81e572bc4d9f9f3fe68d84a9b74455dc7a76bcba7e65ba5eb1faada1b6
+  revision: 7bf2f4f3bc4021af4cd5a0f6cef57646d1e52c6ff431e694ef6f7748278d8873
   order:
   - id
   - claim
@@ -510,20 +614,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'One 2020 lesson ("What are dreams") states that it was first published on Medium on 14 November 2020, which is
-      also its hub publish date; other lessons of that layer only name Medium or the author''s Facebook profile as a source
-      to credit. The hub publish times of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is
-      not informative.'
+      also its hub publish date. Some other texts of that layer only name the author''s Medium or Facebook profile as the
+      source to credit, others carry no such line; none of them states its own first-publication date. The hub publish times
+      of that layer share the tail 25:06.805Z, a sign of bulk import: the time of day is not informative.'
     status: proven
     external: caveat
-    say_en: One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Other
-      lessons only name Medium or Facebook as a source.
-    say_ru: Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Другие
-      уроки только называют Medium или Facebook источником.
+    say_en: One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Some
+      of the other 2020 texts name the author's Medium or Facebook page as the source to credit; none states when it was first
+      published.
+    say_ru: Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Часть остальных
+      текстов 2020 года называет источником страницу автора в Medium или Facebook; когда они впервые опубликованы, в них не
+      сказано.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: era-2020-school.first-published-on-medium-facebook@2020-11-14
@@ -549,13 +656,33 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-4eeae3320550e7750c3aafc64df6ddc51f82288f14a7d2bf4941eee46b3c8d75
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e09dcef6c1cde010d98761c23d75422a20ad89936389114fb1ec97d4e5e8fbeb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-67665c5ff24df2cefa49b2ed4b836d82347c87e672aa575600e9d48abe7c9b7b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Other lessons" is narrowed to "some": of the 20 hub texts dated 2020 some carry the credit
+      line and others do not; references to such lines are added.'
 - id: era-2020-school.thread-2020-to-2026
-  revision: cfb2f392189f9155a0d45cefe1360c29e1bb1f8d1b38936fa0f8e10499708110
+  revision: 20e8296a5451fc3b447e58d5f5859f0d10804828cd6d83c5b1eaa673c2ec72ef
   order:
   - id
   - claim
@@ -570,25 +697,31 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'The same four ideas run from the 2020 school texts to the 2025-2026 research texts: a made object meant to have
-      a "registrable" effect on a person (2020 artifact definition; 2026 DAAT study); a crystal grown in a device (2020 "DAAT
-      Ver. 2.0 grown in the magic machine"; 2026 "crystals grown under conditions that generate complex morphology"); numbered
-      channels (2020 system channels as arcana; later channel numbering in field experiments); the body''s centres (2020 chakras
-      "like computer ports"; 2025 chakras as neuro-endocrine nodes). The tone changes from assertion in 2020 to hypothesis
-      with stated limits in 2025-2026.'
+    claim: 'Four similar ideas can be found in the 2020 school texts and in later ASRP texts (a comparison made for this record;
+      the sources do not state a line of descent): a made object meant to have a "registrable" effect on a person (2020 artifact
+      definition; later the DAAT crystal offer in the ecosystem map, which lists EEG, heart-rate variability and electrodermal
+      response as measurements, study results pending); a specially grown crystal (2020: growth of crystals in the "Magic
+      Machine" to create "DAAT Ver. 2.0"; 2026: crystals "grown under conditions that generate complex morphology"); numbered
+      channels (2020: the 6th system channel described by the 6th Major Arcanum; later: channels 14, 17, 19 and 21 in the
+      agricultural study; no cited source says the numbers mean the same); the body''s centres (2020: chakras "similar to
+      computer ports"; 2025: chakras matched with nerve plexuses and endocrine structures). The 2020 passages cited here state
+      these ideas without reservation; the two crystal texts of 2025-2026 call some of their statements hypotheses or ask
+      for further validation, and state others strongly.'
     status: proven
     external: caveat
-    say_en: 'ASRP''s crystal study did not appear from nowhere: its ideas were taught as doctrine in 2020 and rewritten as
-      testable hypotheses in 2025-2026.'
-    say_ru: 'Исследование кристаллов ASRP возникло не на пустом месте: его идеи преподавались как доктрина в 2020 году и были
-      переписаны как проверяемые гипотезы в 2025-2026 годах.'
+    say_en: Several ideas in ASRP's 2025-2026 crystal texts resemble ideas already present in the 2020 school texts. The 2025-2026
+      texts call some of their statements hypotheses or ask for further validation, but state others strongly.
+    say_ru: Несколько идей из текстов ASRP о кристаллах 2025-2026 годов похожи на идеи, которые уже были в текстах школы 2020
+      года. Тексты 2025-2026 годов называют часть своих утверждений гипотезами или говорят о необходимости дальнейшей проверки,
+      но другие утверждения формулируют категорично.
   qualifiers:
     as_of: '2026-01-11'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: era-2020-school.thread-2020-to-2026@2026-01-11
   measurement: {}
   evidence:
     source:
@@ -605,13 +738,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a
+    - source_id: s-8dd17c4fe3a29af0d9bc95f99b43d13d9f2cd9e0f5d64f00f49cfeb0c4ebe9ac
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-8dd17c4fe3a29af0d9bc95f99b43d13d9f2cd9e0f5d64f00f49cfeb0c4ebe9ac
+    - source_id: s-a30c2310f8ad08bb3d69c4a0cb42d5eb7d77fd0c655499d255218496d5e698f0
       relation: cited
       support: unknown
       availability: unknown
@@ -623,9 +756,42 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-703cd671074e2912a4a4588d54dd8ceab63c7ff90ae258fa8217c8f0eda18464
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5997f71485798cc8c16264b87c237331bd85f020420a2628ef6b01c57fdd0a4b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fe20b301c1559f07f15a99fc658316b960530345f1623ea41da40610d77a4d52
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ccc24c820ca10003da754f186b30125eee9fb493c2d4307f1d4a96fa267c078f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5d90d3585479521b53cac7fa6e31eca825c4038f45875a3551b36be4a7f85432
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 6b6bdfeedd81d471e560c1590f225f05778bbbecaa4daeb513c00d94bc215e8f
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: A likeness of ideas is no longer presented as one line of development; two phrases in quotation
+      marks that the sources do not contain were replaced by the exact words; the 2026 quotation, the channel numbers and
+      the measurements now have references.'
+checksum: 0d8fbf1a62ad256d74c296f1c28c81ec13c9d3f78a4bb2fc23adb7b0d5fba5db

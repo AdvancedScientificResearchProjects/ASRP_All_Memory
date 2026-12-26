@@ -13,9 +13,10 @@ sources:
   s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
   s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
+  s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55: https://api.crossref.org/works/10.15761/JBN.1000134
 statements:
 - id: banchenko-algorithm.first-appearance
-  revision: 88cb3d449f7ace52631faec533937966b4bb803c64ed00f12b2bb64ad8dbdfd4
+  revision: 99e3275e3332354084479acf09880051731c5f5413f1dda7e2eedd712dc7b760
   order:
   - id
   - claim
@@ -44,7 +45,7 @@ statements:
       к 2022 году.
   qualifiers:
     as_of: '2023-03-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
     supersedes: banchenko-algorithm.first-appearance@2023-03-24
@@ -82,10 +83,18 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'New version 2026-12-24: the open date conflict and the two later reports are now named.'
-    verified_by: agent:fullcheck-2026-12-24
-checksum: 7842e0ff11280097ed39881efe432ab23a7aa0a6776f9b95ddcee468ea164f51
+    note: 'New version 2026-12-24: the open date conflict and the two later reports are now named. New version 2026-12-25:
+      One open reference added at the end: the Crossref record of the paper, which carries the issue year 2022; the wording
+      is unchanged.'
+    verified_by: agent:relready-2026-12-25
+checksum: 72fa07f44aad35608a01e00111e34a9b564d2b4a0dfec0d4322c7229ebeeecb1

@@ -8,10 +8,14 @@ metadata:
   entity: neurointerface
   visibility: public
 sources:
+  s-0ce189b389854ef9e43f4f2ab230257e6bf949a974ff3c3718a08f53ab2b1b6e: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2
+  s-114a0a0d57f3ad088923e25d489ef98097bc8806b906fa6a04aaa70624ea5f0b: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p4
+  s-83963903cbd6cd860601233f06fe73ded0eb61e96b7d816760167dee6d649972: sources/ecosystem-map/whitepaper/README.md:98
+  s-caf33b708e5b3a6d972bfcb059509e34baaf1a5752321f378862b0746d4053af: sources/ecosystem-map/whitepaper/README.md:110
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
 - id: neurointerface.definition
-  revision: 138ba9e0e1bc24f90b45f32d072b7a1f3e9713b4a215e8205b3cfaa739ca61d2
+  revision: 7689a6dd97ce348da57e379b779a880f0b9f73f4b6063d496a2e8ff830e5f665
   order:
   - id
   - claim
@@ -24,25 +28,60 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Neurointerface (deliberately NOT ''BCI''): transfer of states of consciousness between biological subjects.'
+    claim: 'In the 2025 GMS/GFS paper (J Invest Bank Finance, vol. 3, issue 1) the ASRP authors deliberately use the term
+      ''neurointerface'', not ''brain-computer interface'', as the closest to the goal of their research: seeking technological
+      solutions for transferring states from one biologically conditioned subject to another. Section 6 of the same paper
+      uses the word in its ordinary sense, for devices that allow interaction between the brain and external devices.'
     status: stated
     external: caveat
-    say_en: In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not
-      a product.
-    say_ru: В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт.
+    say_en: 'In their 2025 GMS/GFS paper, ASRP''s authors chose the word ''neurointerface'' as the closest to their research
+      goal: seeking technology to transfer states of consciousness from one subject to another. That is an aim of research,
+      not a working technology; elsewhere in the same paper the word has its ordinary meaning, a device linking the brain
+      with external devices.'
+    say_ru: 'В статье 2025 года о GMS/GFS авторы из ASRP выбрали слово «нейроинтерфейс» как самое близкое к цели своего исследования:
+      поиску технологий переноса состояний сознания от одного субъекта к другому. Это цель исследования, а не работающая технология;
+      в другом месте той же статьи слово употреблено в обычном смысле: устройство, связывающее мозг с внешними устройствами.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: neurointerface.definition@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-0ce189b389854ef9e43f4f2ab230257e6bf949a974ff3c3718a08f53ab2b1b6e
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-114a0a0d57f3ad088923e25d489ef98097bc8806b906fa6a04aaa70624ea5f0b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-83963903cbd6cd860601233f06fe73ded0eb61e96b7d816760167dee6d649972
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-caf33b708e5b3a6d972bfcb059509e34baaf1a5752321f378862b0746d4053af
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -53,4 +92,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 95caa690535c363c33506e040975f91f4e475b62f3e2f9f58a4a8c8abcd940c2
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The definition now follows the 2025 GMS/GFS paper: the term is chosen for a research goal
+      (seeking technology for transfer), and the same paper also uses the word in its ordinary sense. ASRP''s own summary
+      of the paper (whitepaper/README.md:110) is wider and defines the word as the technology for the transfer. Source closed
+      -> the paper''s PDF p2, with p4 and whitepaper/README.md:98, :110 added.'
+checksum: 02daac0645da57ac4094847f580aaac8fe2a66327170df93c20934d463f0a084

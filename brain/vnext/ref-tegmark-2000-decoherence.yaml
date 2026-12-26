@@ -14,7 +14,7 @@ sources:
   s-e3862135e7b1feb6dd86f60dd9893ddeacc41b8cee3990fa0f63ed601da20727: https://doi.org/10.1103/PhysRevE.65.061901
 statements:
 - id: ref-tegmark-2000-decoherence.record
-  revision: 9c27c384fee853a17c86cedc698769c2cb634e42edc06a4d749179d37df0ed78
+  revision: 9cdab07949189d6470b66db9f95a42a63072bf9322983420555d685f39b0088a
   order:
   - id
   - claim
@@ -29,19 +29,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 2000; 502 citing works in Crossref
       on 2026-11-20.'
     status: proven
     external: caveat
     say_en: 'External reference: Tegmark 2000, Phys. Rev. E 61:4194.'
-    say_ru: 'Внешняя работа: Tegmark, 2000, Phys. Rev. E.'
+    say_ru: 'Внешняя работа: Tegmark, 2000, Phys. Rev. E 61:4194.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-tegmark-2000-decoherence.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -58,13 +59,21 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    - source_id: s-a7c6c8924222a88fc8407086eb6e93b911944824d35d5bdaf93438d9d14ea721
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the volume and page (61:4194) as the English one does; the PubMed
+      record is added as a reference because the PMID in the claim is not in the DOI record.'
 - id: ref-tegmark-2000-decoherence.finding
-  revision: 58acd2e0ae6d62c9510e1ccfea222defc5a915be21731dcb569bd96df83ceeec
+  revision: a32bee6870ec3fb907afc3d06d8a5f6669bada1085ef244149366755da0e8ee5
   order:
   - id
   - claim
@@ -79,24 +88,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain, against dynamical time
       scales of about 10^-3 to 10^-1 s, for neuron firing and for microtubule excitations, and concludes that this "disagrees
-      with suggestions by Penrose and others that the brain acts as a quantum computer".
+      with suggestions by Penrose and others that the brain acts as a quantum computer". Hagan, Hameroff and Tuszynski (2002)
+      disputed the microtubule estimate and, for the Penrose-Hameroff (orch. OR) model, calculated 10^-5 to 10^-4 s.
     status: proven
     external: caveat
     say_en: Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s.
       The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff
-      and Tuszynski disputed these estimates in a 2002 reply.
+      and Tuszynski disputed the estimate for microtubules in a 2002 paper and calculated 10⁻⁵–10⁻⁴ s for the Penrose–Hameroff
+      model.
     say_ru: 'По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с.
       Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский
-      оспорили эти оценки в ответе 2002 года.'
+      в статье 2002 года оспорили оценку для микротрубочек и получили 10⁻⁵–10⁻⁴ с для модели Пенроуза — Хамероффа.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: ref-tegmark-2000-decoherence.finding@2026-11-20
+    supersedes: ref-tegmark-2000-decoherence.finding@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -110,16 +122,24 @@ statements:
     - source_id: s-a7c6c8924222a88fc8407086eb6e93b911944824d35d5bdaf93438d9d14ea721
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e3862135e7b1feb6dd86f60dd9893ddeacc41b8cee3990fa0f63ed601da20727
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The sentence on the 2002 paper said it disputed "these estimates"; by its abstract it disputes
+      only the microtubule estimate, so the sentence is narrowed, and it now stands in the claim with its own reference.'
 - id: ref-tegmark-2000-decoherence.reading
-  revision: 6fa51446a9b0a713170776a0b30554eea11405d81ea9406c3e3cdadd7ba59454
+  revision: 07a76e7615b510d8165a74b5ebe07a38255b8a426a3578919a4cb1a6bd0b8a5a
   order:
   - id
   - claim
@@ -135,6 +155,7 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: 'A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901);
       the dispute should be shown from both sides.'
@@ -142,13 +163,14 @@ statements:
     external: caveat
     say_en: Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002)
       replied.
-    say_ru: 'Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.'
+    say_ru: Tegmark (2000) утверждает, что декогеренция в мозге слишком быстра для квантовых вычислений; Hagan, Hameroff и
+      Tuszynski (2002) ответили на это.
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-tegmark-2000-decoherence.reading@2026-12-20
   measurement: {}
   evidence:
     source:
@@ -173,5 +195,7 @@ statements:
       author: Max Tegmark
       publisher: American Physical Society (APS)
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: da33419ce694e38c11aba55f56e1dff1c9662da64f4fb4ce72e0b027066632d4
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      The Russian line now says for what decoherence is too fast (quantum computation), as the English one does.'
+    verified_by: agent:relready-2026-12-25
+checksum: e3bea9efb6d2fb89f1419006bf0c52dbd264633a4141e9b98475c315969a3e41

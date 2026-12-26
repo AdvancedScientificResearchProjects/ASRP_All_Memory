@@ -12,9 +12,13 @@ sources:
   s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:217
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:182
+  s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
+  s-3eb60e44ed3a6fe21d6dcffef77a74d18e318aad57936b604e241b15c69c6c39: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:222
+  s-45932f39b8d332e013f9e59ce766125f5ce121a4a3feafa73ed819b1123ad24c: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:11
+  s-91c115cf06f8872612747287878bb4cf4943942b6d950f13c09f874acd91263c: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:5-13
 statements:
 - id: linkedin-asrp-llc.company-page
-  revision: f1bbf8cd2d4e1f5d89159c11f1f039b9da881a09b306f5c23cba2dc1673d67f4
+  revision: d78f7744a9b43bb3a029b6ebff61064bbb40524f3da9a657bf28f60967dcc41f
   order:
   - id
   - claim
@@ -31,16 +35,19 @@ statements:
   - note
   - verified_by
   assertion:
-    claim: 'LinkedIn company page ''ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC'' (plus a second company page and project groups
-      ASRP.art / ASRP.science): 50+ followers; the map calls LinkedIn the highest-yield single channel. Reach is stated, not
-      verified.'
+    claim: ASRP's ecosystem map (figures as of 2026-Q2) lists a LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS
+      LLC' with 50+ followers, says that ASRP runs two LinkedIn company pages plus project groups (ASRP.art, ASRP.science),
+      and calls LinkedIn the highest-yield single channel. The map marks these statements NOT VERIFIED and gives no company-page
+      URL; elsewhere it lists the project groups among platforms not yet represented in its public matrix.
     status: stated
     external: caveat
-    say_en: ASRP has a LinkedIn company page with 50+ followers.
-    say_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
+    say_en: By its own account, ASRP has a LinkedIn company page with 50+ followers (figure as of the second quarter of 2026,
+      not verified).
+    say_ru: По собственным данным ASRP, у неё есть страница компании в LinkedIn, 50+ подписчиков (данные на второй квартал
+      2026 года, не проверены).
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: linkedin-asrp-llc.company-page@2026-11-19
   measurement: {}
@@ -48,15 +55,15 @@ statements:
     source:
       source_id: s-fd6344dcd4aa904b1f0d4ef5ca399f024f9df9313f4f305c787c8593a80167a6
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
@@ -67,8 +74,26 @@ statements:
       level: LEVEL_U
     - source_id: s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3eb60e44ed3a6fe21d6dcffef77a74d18e318aad57936b604e241b15c69c6c39
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-45932f39b8d332e013f9e59ce766125f5ce121a4a3feafa73ed819b1123ad24c
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -80,10 +105,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     note: 'New version 2026-12-24: "50-65 followers", "8 employees" and "St. Petersburg FL" removed; the public source gives
-      only "50+ followers" (line 182), marked NOT VERIFIED.'
-    verified_by: agent:fullcheck-2026-12-24
+      only "50+ followers" (line 182), marked NOT VERIFIED. New version 2026-12-25: Follower count and channel statements
+      attributed to the ecosystem map with its own date (2026-Q2) and its NOT VERIFIED marks; the map''s differing line on
+      project groups added (:187); references :187, :222, :11 added.'
+    verified_by: agent:relready-2026-12-25
 - id: linkedin-asrp-llc.current-status
-  revision: 7b4709e149954614c601d235d843132fe170d5b82b0bba6b2202a97437555fcc
+  revision: 49d9cebdd9f7958bb9a16b68861276476e64f1f35dadde5f97580dc32a630ce2
   order:
   - id
   - claim
@@ -96,21 +123,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Activity not established: the channel inventory names the company page but gives no address, and no post date
-      is recorded.'
+    claim: 'Current activity of ASRP''s LinkedIn company page is not established: the channel inventory names the page but
+      gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything
+      newer was posted was not checked.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the channel inventory names the company page but gives no address, and no post date
-      is recorded.'
-    say_ru: 'Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде
-      не записаны.'
+    say_en: 'Current activity of ASRP''s LinkedIn company page is not established: the channel inventory names the page but
+      gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything
+      newer was posted was not checked.'
+    say_ru: 'Текущая активность страницы компании ASRP в LinkedIn не установлена: перечень каналов называет страницу, но адреса
+      не даёт. В архиве прессы ASRP записана одна публикация этой страницы, примерно от 14 сентября 2025 года; есть ли записи
+      новее, не проверялось.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: linkedin-asrp-llc.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -120,8 +153,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-91c115cf06f8872612747287878bb4cf4943942b6d950f13c09f874acd91263c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 3341ebbbb210385c650a88a8496842fae73bde7982fab5e23914c1d5fd69929c
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "No post date is recorded" was untrue: the press archive holds one post of the company
+      page, of about 14 September 2025 (meta.yaml:5-12, live page checked 2026-12-25); references meta.yaml:5-12 and MEDIA_AND_CHANNELS.md:217
+      added.'
+checksum: 4609b4e19fb6dcf04f3c9dcec25b15071b368b897a36a341eb380a25fb51fd32

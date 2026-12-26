@@ -8,13 +8,15 @@ metadata:
   entity: study-toolchain
   visibility: public
 sources:
-  s-da06d145ca204b07a389560ee0a78d7afb7dccd88d5e6200c51b4f88c011e03b: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3
-  s-ee280318dc90123f9ce7aaa9d98df9d2959af489b93b1ce204d7847e267e3357: sources/research-hub/studies/hyperbolic-saccharomyces/scripts/llm_analysis/providers.py:4
+  s-11ecea26b9fd026f154ec51248dae95a5257855ff54769f75b3e81201a73ef3a: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3-4
+  s-88bb2f78d188ff25c9e2a6967da978171571ce417f4c4f943a366da86d3ac867: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:80-138
+  s-34d86d206d7be09655722335009a30973225b152832e86054a14ad2b8297a253: sources/research-hub/studies/hyperbolic-saccharomyces/scripts/llm_analysis/providers.py:4-6
+  s-a733d9aad6d104d097c789ce4cfc149d0c87fca5a68fe4b2046e781994f1a361: sources/research-hub/studies/hyperbolic-saccharomyces/scripts/llm_analysis/providers.py:36-61
   s-8353311ef80e44e5030a465cbd5f19b23de62146ab2aa1c5364b9e5177739fe1: sources/research-hub/studies/hyperbolic-agricultural/scripts/llm_analysis/run_blind_panel.py:9
   s-961c72fa5842b1e184a0afbe5fb99e12929c273e5bad2bbabf34ee3d53724ed2: sources/research-hub/studies/hyperbolic-saccharomyces/results/llm_blind/blind_run_1.json:1
 statements:
 - id: study-toolchain.provider-layer-lineage
-  revision: 93b7622ee5c4bd2b87c49f75655d343a0ee7561b2efb31cfdc6fa407085a0350
+  revision: 832da2f2f0fdeb90f4f2a75b0764aa1553b809631a0e3396cfeeef910ccc24aa
   order:
   - id
   - claim
@@ -29,30 +31,44 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
-    claim: The multi-provider vision-LLM layer was adapted from an internal ASRP app into the blood-plasma study (8 providers),
-      then copied to the yeast study, where only the Anthropic / Claude Opus 4.8 entry is active.
+    claim: The multi-provider vision-LLM layer of the blood-plasma study was adapted from the asrp.science-llm app; its header
+      lists 8 providers, while its configuration has 9 entries (Perplexity is missing from the header). The provider layer
+      of the yeast study is modelled on it and has 3 entries, of which only the Anthropic / Claude Opus 4.8 entry is active.
     status: proven
     external: ok
     say_en: The image-scoring code of the yeast study was modelled on the plasma study's code.
     say_ru: Код оценки изображений в исследовании дрожжей построен по образцу кода исследования плазмы.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G2
-    supersedes: null
+    supersedes: study-toolchain.provider-layer-lineage@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-da06d145ca204b07a389560ee0a78d7afb7dccd88d5e6200c51b4f88c011e03b
+      source_id: s-11ecea26b9fd026f154ec51248dae95a5257855ff54769f75b3e81201a73ef3a
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-ee280318dc90123f9ce7aaa9d98df9d2959af489b93b1ce204d7847e267e3357
+    - source_id: s-88bb2f78d188ff25c9e2a6967da978171571ce417f4c4f943a366da86d3ac867
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-34d86d206d7be09655722335009a30973225b152832e86054a14ad2b8297a253
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a733d9aad6d104d097c789ce4cfc149d0c87fca5a68fe4b2046e781994f1a361
       relation: cited
       support: unknown
       availability: unknown
@@ -62,7 +78,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: "copied to the yeast study" -> "modelled on" (the file''s own word; 3 entries,
+      not the full set); "8 providers" -> 8 in the header, 9 in the configuration; references widened to the configurations.'
 - id: study-toolchain.blind-photo-protocol
   revision: a8896592efe04ee9f5a046831e6b969b1a882e6183084c4618ad0f5f829eeaa0
   order:
@@ -115,4 +133,4 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: 64feec0d83d0f619ab144cdfe3962563c2686123f433b29f1f1b6fc6a6f3e441
+checksum: 71098da14fb341f1d0dcde45dfefb66adcf331791d4034993b75cbd2ff8e0475

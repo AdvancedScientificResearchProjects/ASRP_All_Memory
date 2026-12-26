@@ -15,10 +15,10 @@ In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itsel
 - **Author:** Denis Banchenko
 - **Publisher:** ASRP.media
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.ru.md#L9
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.ru.md#L9
 - **Say (EN):** In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices and works with those who do. This describes the position at that date.
 - **Говорить (RU):** В интервью от 6 октября 2024 года Денис Банченко говорит, что ASRP сама не разрабатывает нейроинтерфейсы и устройства, а сотрудничает с теми, кто этим занимается. Это позиция на дату интервью.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.employee-dream-claim"></a>
 <a id="asrp-media-you-have-match-interview-2024.employee-dream-claim"></a>
@@ -31,10 +31,10 @@ Not for outside use (status: stated): Risky: predicting resignations or leaks fr
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L7
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L7
 - **Say (EN):** Not for outside use (status: stated): Risky: predicting resignations or leaks from employees' dreams is an unevidenced claim with workplace-surveillance implications; keep out of campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: предсказание увольнений или утечек по снам сотрудников — ничем не подтверждённое утверждение с подтекстом слежки на работе; в кампании не брать.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.onboarding-cost"></a>
 <a id="asrp-media-you-have-match-interview-2024.onboarding-cost"></a>
@@ -47,26 +47,27 @@ Not for outside use (status: stated): Third-party business figure from a convers
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L21
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L21
 - **Say (EN):** Not for outside use (status: stated): Third-party business figure from a conversation; not an ASRP number.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Сторонняя бизнес-цифра из беседы; не цифра ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.outside-voice-limits"></a>
 <a id="asrp-media-you-have-match-interview-2024.outside-voice-limits"></a>
 
 ### `asrp-media-you-have-match-interview-2024.outside-voice-limits`
 
-Asked whether recorded rhythms could be stored and matched automatically across employers, Bernadotte answers with limits: labelled data under identical conditions are needed; a repeated test "can be learned" so "a moment of cheating arises"; "to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including external conditions"; "Automation is possible, but it still falls into the category of expert opinions."
+Asked by Denis Banchenko whether brain rhythms of job candidates recorded during a team game could be stored and matched automatically with teams of other employers, Alexandra Bernadotte answers that it is possible, with limits: labelled data are needed, and "the more precise and identical the conditions, the better the result"; the test becomes one "that can be learned", so "a moment of cheating arises"; "to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including external conditions"; "Automation is possible, but it still falls into the category of expert opinions."
 
-- **Status:** stated · **source support:** supports · **as of** 2024-10-06 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2024-10-06 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L63-L79
-- **Say (EN):** The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully labelled, repeatable data and could be gamed by learning.
-- **Говорить (RU):** Сторонняя основательница нейротехнологической компании сказала ASRP.media, что база «подписей» состояний мозга потребует полностью размеченных воспроизводимых данных и её можно обмануть обучением.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L47-L79
+- **Say (EN):** Asked whether job candidates' recorded brain rhythms could be stored and matched to teams automatically, Alexandra Bernadotte told ASRP.media (interview published 6 October 2024) that it is possible, but needs data labelled as completely as possible, including external conditions, and that candidates could learn the "correct" reactions.
+- **Говорить (RU):** На вопрос, можно ли хранить записанные ритмы мозга соискателей и автоматически подбирать по ним команду, Александра Бернадотт ответила ASRP.media (интервью опубликовано 6 октября 2024 года), что это возможно, но нужна максимально полная разметка данных, включая внешние условия, и что кандидаты могут научиться «правильным» реакциям.
+- **Replaces:** `asrp-media-you-have-match-interview-2024.outside-voice-limits@2024-10-06`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.risky-health"></a>
 <a id="asrp-media-you-have-match-interview-2024.risky-health"></a>
@@ -75,14 +76,14 @@ Asked whether recorded rhythms could be stored and matched automatically across 
 
 Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation; never repeat.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-10-06 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L121-L127
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L121-L127
 - **Say (EN):** Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation; never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Рискованные формулировки о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.rng-ions"></a>
 <a id="asrp-media-you-have-match-interview-2024.rng-ions"></a>
@@ -95,10 +96,10 @@ Not for outside use (status: stated): A conference contact with the Institute of
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L91-L97
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L91-L97
 - **Say (EN):** Not for outside use (status: stated): A conference contact with the Institute of Noetic Sciences is mentioned without date or document; the tooltip misdescribes the institute.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Контакт с Институтом ноэтических наук упомянут без даты и документа; всплывающая подсказка описывает институт неверно.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.science-repeatable-quote"></a>
 <a id="asrp-media-you-have-match-interview-2024.science-repeatable-quote"></a>
@@ -111,10 +112,10 @@ Bernadotte: "Science does not define the nature of the experiment; it merely ass
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L117-L153
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L117-L153
 - **Say (EN):** Bernadotte, in an ASRP.media conversation: science does not restrict what you test, it requires that the experiment be repeatable and properly described. Reuse needs her permission.
 - **Говорить (RU):** Бернадотт в беседе ASRP.media: наука не ограничивает предмет опыта, она требует, чтобы опыт был воспроизводим и описан. Для цитирования нужно её разрешение.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-you-have-match-interview-2024.what"></a>
 <a id="asrp-media-you-have-match-interview-2024.what"></a>
@@ -124,7 +125,7 @@ Bernadotte: "Science does not define the nature of the experiment; it merely ass
 Long conversation piece with publication_date 2024-10-06 between Denis Banchenko and Alexandra Bernadotte, presented as founder of the neurotechnology companies Rebis and NeuroSputnik, about her team-compatibility tool (a neurointerface game that shows synchrony of brain signals as a colour), her HyperCortex project, and his idea of a database and market of "unique states of consciousness". The English text spells his surname several ways and embeds long tooltip biographies.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.en.md#L1-L157
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L1-L157
 - **Say (EN):** In October 2024 ASRP.media published a conversation with neurotechnology founder Alexandra Bernadotte on brain-signal synchrony in teams.
 - **Говорить (RU):** В октябре 2024 года ASRP.media опубликовало беседу с основательницей нейротехнологических компаний Александрой Бернадотт о синхронии сигналов мозга в командах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

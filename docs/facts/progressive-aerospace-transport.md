@@ -18,39 +18,41 @@ Not for outside use (status: stated): The article attributes PAT/AVF terms to th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
 - **Say (EN):** Not for outside use (status: stated): The article attributes PAT/AVF terms to the DoD; the quoted DoD text only contains UAP.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья приписывает термины ПАТ/АВФ Минобороны США; в приведённой цитате только НВЯ.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-progressive-aerospace-transport.term-usage"></a>
 <a id="progressive-aerospace-transport.term-usage"></a>
 
 ### `progressive-aerospace-transport.term-usage`
 
-The author uses 'progressive aerospace transport' (PAT, ПАТ) for craft of unknown origin, including reported UFOs/UAP and ancient 'vimanas'.
+In a 2021 article series the author uses 'progressive aerospace transport' (PAT, ПАТ) for reported UFOs/UAP and for the 'vimanas' of ancient times, which he calls 'precisely the same' as PAT.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-23 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
-- **Say (EN):** He uses PAT for craft of unknown origin and ancient vimanas.
-- **Говорить (RU):** Он использует ПАТ для аппаратов неизвестного происхождения и древних вимана.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In a 2021 article series Denis Banchenko uses the term 'progressive aerospace transport' (PAT) for reported UFOs/UAP and for the vimanas of ancient times, which he calls the same thing.
+- **Говорить (RU):** В серии статей 2021 года Денис Банченко называет «прогрессивным аэрокосмическим транспортом» (ПАТ) НЛО/НВЯ, о которых сообщают очевидцы, и древние виманы, которые, по его словам, и есть ПАТ.
+- **Replaces:** `progressive-aerospace-transport.term-usage@2021-06-23`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-progressive-aerospace-transport.terminology-matters"></a>
 <a id="progressive-aerospace-transport.terminology-matters"></a>
 
 ### `progressive-aerospace-transport.terminology-matters`
 
-The author argues that the change of official names is important because searching with old terms will not find current objective information.
+In part four of a 2021 article series the author argues that the change of the official names for UFOs is important because searching with the old terms will not find current objective information.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-10 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
-- **Say (EN):** He says new terms matter for finding current information.
-- **Говорить (RU):** Он считает смену терминов важной для поиска актуальной информации.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In a June 2021 article Denis Banchenko argued that the change of the official names for UFOs matters, because in his view searching with the old terms will not find current, objective information.
+- **Говорить (RU):** В статье от июня 2021 года Денис Банченко утверждал, что смена официальных названий НЛО важна: по его мнению, по старым терминам в поисковых системах не найти актуальной и объективной информации.
+- **Replaces:** `progressive-aerospace-transport.terminology-matters@2021-06-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-progressive-aerospace-transport.vimana-archaeological"></a>
 <a id="progressive-aerospace-transport.vimana-archaeological"></a>
@@ -66,4 +68,4 @@ Not for outside use (status: stated): He treats such craft as ancient artifacts.
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
 - **Say (EN):** Not for outside use (status: stated): He treats such craft as ancient artifacts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он считает такие аппараты древними артефактами.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -8,12 +8,15 @@ metadata:
   entity: kapustin-dream-match-search
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-242b1836ade1f27e427d89b700fe218fe4c43c41f5998338298979b657247fd8: sources/ecosystem-map/whitepaper/README.md:120
+  s-20bc65f5e4660427f88d1552ae1e311c438f8e72d7ee7cd373c1b07e3d61c332: sources/ecosystem-map/whitepaper/README.md:83
+  s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
   s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43: https://doi.org/10.33425/2690-8077.1119
+  s-098cf0373b48e36ced6de5430a19add3e743e31cbb044baffbe3717779990407: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5
   s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a: sources/research-hub/metadata.yaml:553
 statements:
 - id: kapustin-dream-match-search.definition
-  revision: 8026f6e367af1ee2acdb447202574d363d9bce2c714ad5e201f2615f96f43ca6
+  revision: 1ca4b66b651baef9b023cd283c3491a363bf1fdef9d08bd316716284cb9f3877
   order:
   - id
   - claim
@@ -26,6 +29,9 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).'
     status: stated
@@ -34,16 +40,29 @@ statements:
     say_ru: AI-модель сопоставления снов, автор М. Капустин.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: kapustin-dream-match-search.definition@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-242b1836ade1f27e427d89b700fe218fe4c43c41f5998338298979b657247fd8
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-20bc65f5e4660427f88d1552ae1e311c438f8e72d7ee7cd373c1b07e3d61c332
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -54,8 +73,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer: closed ASRP materials → public lines (the ecosystem map for the name, purpose,
+      author and CTO role; page 1 of the 2024 paper for the model and its author); text unchanged.'
 - id: kapustin-dream-match-search.stage4-in-2024-paper
-  revision: eb7f4dbcf19836611ec878c73602931ae2c544464211a961ad3cea1e758397a4
+  revision: be56b75472f40cbe3d077994c114eb68866f9622bd501fe61bad9632dbaafa4a
   order:
   - id
   - claim
@@ -73,31 +95,44 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'In the study''s summary of the 2024 forecasting paper the Kapustin Markers Algorithm is stage 4 of the method:
-      it matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity
-      index and notifies on a match.'
+    claim: In the 2024 paper "Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'" (p.
+      5), stage 4 of the method, "Data Merging and Analysis", first uses the Kapustin Markers algorithm to extract elements
+      from dreams and other data sources (such as locations, objects, individuals, company names and stocks). Matches between
+      dreams and real news are then compared; if several similar markers are found, Kapustin's AI Dream Matching Model attempts
+      to reconstruct the events, notes discrepancies and calculates a similarity index for the dream. If the similarities
+      are significant, a notification is sent to confirm the match.
     status: stated
     external: caveat
-    say_en: In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity
-      index.
-    say_ru: В статье 2024 года алгоритм сопоставления сравнивает сущности из снов с реальными событиями и вычисляет индекс
-      сходства.
+    say_en: 'The 2024 paper on forecasting with the ''Banchenko-Technology'' describes how dreams are compared with news in
+      stage 4 of its method: the Kapustin Markers algorithm extracts elements such as places, people and company names from
+      dreams and other data, and, if several markers are similar, Kapustin''s AI Dream Matching Model compares the dream with
+      real news and calculates a similarity index. This is the authors'' description of their method, not a test of its accuracy.'
+    say_ru: 'В статье 2024 года о прогнозировании по «Banchenko-Technology» описано, как на четвёртом этапе метода сны сопоставляют
+      с новостями: алгоритм маркеров Капустина выделяет из снов и других данных элементы, например места, людей и названия
+      компаний, а если похожих маркеров несколько, ИИ-модель сопоставления снов Капустина сравнивает сон с реальными новостями
+      и вычисляет индекс сходства. Это описание метода самими авторами, а не проверка его точности.'
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: kapustin-dream-match-search.stage4-in-2024-paper@2024-07-04
   measurement: {}
   evidence:
     source:
       source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-098cf0373b48e36ced6de5430a19add3e743e31cbb044baffbe3717779990407
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
       relation: cited
       support: unknown
@@ -112,7 +147,9 @@ statements:
       author: unknown
       publisher: SciVision Publishers LLC
       archive: unknown
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: dcb6116e9cb01f271716fc4dfeb0268f862bd087bbe142ebe382baf82aa7f2b0
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553 New version 2026-12-25:
+      By p. 5 of the paper: the similarity index is calculated by Kapustin''s AI Dream Matching Model, not by the Kapustin
+      Markers algorithm, which only extracts the elements; the page of the paper is added to also.'
+checksum: 7186990e35f09ccb2b71d810e78c2646a090fe3844c6dc8e3a363d3366ecda92

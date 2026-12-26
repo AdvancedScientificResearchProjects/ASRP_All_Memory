@@ -10,7 +10,13 @@ metadata:
 sources:
   s-75e06a6091144b15c1acbb7e9038d328eb55bcebc7f08c37c47e55542300a166: https://pub.orcid.org/v3.0/0009-0004-6680-7349
   s-8b2857bb98eca14154f7845c854893907d5d690b7e63f92f016dca441d996f96: sources/ecosystem-map/docs/TEAM.md:26
+  s-103809986a6bd6bc5c44f0f45d8ffa50d1fea99694a30ed76645908e7cd1c962: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:40
+  s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-55f070c39bd6366cade1c28d1304ef1014f57c42a768f6f840fb4e7ebe6402ff: sources/press/press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:86
+  s-a25e41e514ba61c004631e4b9a1ad0b466b3bbf79cbea07ac811e3920c03f05d: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  s-cfe8afc06272fcf2a8cfc434d7fd731af147adcd6535a2b10e89d504b96915f3: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml:5-11
+  s-440fc0784ba61180962cc3da6f49eeeaac02b7d729db38f5b47b9c01b3b21b18: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/meta.yaml:5-11
 statements:
 - id: mykhailo-kapustin.orcid
   revision: 6663fed86784869b600455997c43231dbccee86992171ba3c991c57716e8247c
@@ -53,7 +59,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: mykhailo-kapustin.role-cto
-  revision: 866b6e59e81cfdfe618837950f337afa5820e0713e67d46929b146ef11d83154
+  revision: eca4263800188d1b81c7fa2c1dbee4c0b8d2e686d07e1a4f44437f5c6b9de1c8
   order:
   - id
   - claim
@@ -68,26 +74,42 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching
-      AI model of the dream-research study is attributed to him.
+    claim: Kapustin is co-founder and CTO of ASRP per the team table; the Florida registry listing, as reproduced in the ecosystem
+      map, names Kapustin as an authorized member of the LLC; the dream-matching AI model of the dream-research study is attributed
+      to Kapustin in the paper.
     status: stated
     external: caveat
     say_en: Mykhailo Kapustin is co-founder and CTO of ASRP.
     say_ru: Михаил Капустин - сооснователь и CTO ASRP.
   qualifiers:
     as_of: '2026-11-17'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: mykhailo-kapustin.role-cto@2026-11-17
   measurement: {}
   evidence:
     source:
       source_id: s-8b2857bb98eca14154f7845c854893907d5d690b7e63f92f016dca441d996f96
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-103809986a6bd6bc5c44f0f45d8ffa50d1fea99694a30ed76645908e7cd1c962
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -98,9 +120,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Florida registry listing no longer stands as a ground for "co-founder and CTO": as
+      reproduced in the ecosystem map it names Kapustin only as an authorized member; references to that listing and to the
+      dream-synchronisation paper were added.'
 - id: mykhailo-kapustin.press-titles
-  revision: 36bee8b13ceef602c27e92d53d28eae50d86854e356e9c9ed38629cda27d8664
+  revision: cda824b144a2a608873a83262d7f69eef0a334b9ae33dd673b3d2c648d60a68d
   order:
   - id
   - claim
@@ -115,22 +140,51 @@ statements:
   - supersedes
   - note
   - verified_by
+  - also
   assertion:
-    claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); for some PRIME items the recorded date
-      differs from the date on the live page (status_note).
+    claim: Kapustin is titled 'CTO' in his own author byline on tproger (2024-12-09) and 'technical director' by Denis Banchenko
+      in an AiF Samara interview (2024-06-10); for some PRIME items the recorded date differs from the date on the live page
+      (status_note).
     status: stated
     external: 'no'
-    say_en: Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
-    say_ru: Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
+    say_en: Kapustin is called 'CTO' in his author byline on tproger and 'technical director' by Denis Banchenko in an AiF
+      Samara interview; neither text is a registry record.
+    say_ru: Капустин назван «CTO» в его авторской подписи на tproger и «техническим директором» — в словах Дениса Банченко
+      в интервью «АиФ — Самара»; ни один из этих текстов не является записью реестра.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: mykhailo-kapustin.press-titles@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-55f070c39bd6366cade1c28d1304ef1014f57c42a768f6f840fb4e7ebe6402ff
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a25e41e514ba61c004631e4b9a1ad0b466b3bbf79cbea07ac811e3920c03f05d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cfe8afc06272fcf2a8cfc434d7fd731af147adcd6535a2b10e89d504b96915f3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-440fc0784ba61180962cc3da6f49eeeaac02b7d729db38f5b47b9c01b3b21b18
       relation: cited
       support: unknown
       availability: unknown
@@ -144,6 +198,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    note: 'New version 2026-12-24: index.json and meta.yaml agree; the difference is with the live page.'
-    verified_by: agent:fullcheck-2026-12-24
-checksum: 939a324929cbbf93452a7a7effc5427bea0626c632ac01677eea3dcde0721624
+    note: 'New version 2026-12-25: Open references added; they show that ''CTO'' is the author''s own byline and ''technical
+      director'' is the interviewee''s wording, so the text no longer attributes the titles to the press. The recorded dates
+      of two PRIME items differ from the dates on the live pages (2023-10-01 against 2023-07-31; 2023-08-18 against 2023-07-18).'
+    verified_by: agent:relready-2026-12-25
+checksum: 6b9d4dac7de23ab046b127e968ce0e7505d9d42052fb3aceb451e22171656bbb

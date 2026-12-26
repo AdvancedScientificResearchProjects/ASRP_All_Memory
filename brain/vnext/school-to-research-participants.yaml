@@ -10,12 +10,13 @@ metadata:
 sources:
   s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb: sources/ecosystem-map/docs/ECOSYSTEM.md:164
   s-8188fe717d3d19191e3818aa71eea45169e54ae59cc3e1b0cd48c9e41e49f0f8: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:112
+  s-dbb84381a195a63c32100a61c85140335f4e616538a2119fc7956dc895e98d9a: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:104
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
   s-a80ea18de43536f37b0cb06688d58cc68f260253b31cd24360f730d301df9ee6: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
-  s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
+  s-e5e4f34c14d206331a07a6ec1cb14db8db75c51fcf12528aa35663a6a1efc4be: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.ru.md:67
 statements:
 - id: school-to-research-participants.biodata-claim-not-verified
-  revision: e17097d64bdc71d0f62fd6ca023d18fa3e147bb2c82fd3e5ac31eb04b358b274
+  revision: 231013459f2ab7877f38cc49fecca7349421bc2b9f35aa36581f7ccd5fff47f9
   order:
   - id
   - claim
@@ -29,19 +30,22 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
     claim: Ecosystem map claims Arcanum12th courses collect raw biological data from students (genetics, EEG, skin response,
       autonomic metrics) that feeds publications, GFS forecasts and GMS tokens; marked NOT VERIFIED.
     status: open
     external: 'no'
-    say_en: Do not claim the school collects participants' biodata or that it feeds forecasts.
-    say_ru: Не утверждать, что школа собирает биоданные учеников и питает прогнозы.
+    say_en: 'Not confirmed: the ecosystem map says that Arcanum12th courses collect biological data from students for publications
+      and forecasts, and itself marks this as not verified. Do not claim that this happens.'
+    say_ru: 'Не подтверждено: карта экосистемы говорит, что курсы Arcanum12th собирают у учеников биологические данные для
+      публикаций и прогнозов, и сама помечает это как непроверенное. Не утверждать, что это происходит.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: school-to-research-participants.biodata-claim-not-verified@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -55,9 +59,11 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines now explain what is not confirmed and who says so (the ecosystem map, which
+      itself marks the statement NOT VERIFIED); the meaning and the ban on claiming it are unchanged.'
 - id: school-to-research-participants.user-funnel-claim
-  revision: c0d698e3bcd2f52705c1adeb00b79a265fe5625b8f6a37aedd54413d74598cc6
+  revision: ad5ee4bd2b7cb2f4c2ecef3cf566c6f0a1a7a524a9838ad2b671b99522e9d607
   order:
   - id
   - claim
@@ -72,25 +78,36 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: PATHS_TO_MONEY_RESEARCH states that the bot and the courses collect dream and biosensor data that GFS ingests.
+    claim: PATHS_TO_MONEY_RESEARCH states that the bot and the courses collect dream and biosensor data that GFS ingests;
+      the same page marks the biosensor dataset as "stated, not verified".
     status: stated
     external: 'no'
-    say_en: Statement of the funnel design; the code ingests free-text dreams only.
-    say_ru: Описание воронки; код принимает только текст снов.
+    say_en: This is the page's own statement of the funnel; the same page marks the biosensor dataset as "stated, not verified".
+    say_ru: Это описание воронки со слов самой страницы; набор данных биосенсоров на той же странице помечен как заявленный,
+      но не проверенный («stated, not verified»).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: school-to-research-participants.user-funnel-claim@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8188fe717d3d19191e3818aa71eea45169e54ae59cc3e1b0cd48c9e41e49f0f8
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-dbb84381a195a63c32100a61c85140335f4e616538a2119fc7956dc895e98d9a
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -101,9 +118,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines no longer describe what the code accepts, because neither the claim nor the
+      cited page says it; they now give the page''s own mark on the biosensor dataset, "stated, not verified" (new reference
+      :104).'
 - id: school-to-research-participants.yeast-cohort-at-school
-  revision: fb4df27ddcda8612e36c3394cc484a7fcb5548d4017011bf8b1c1eee6ffe9794
+  revision: a0ceb5216859c7fa4b510fa5b05779c35fabcbb0836c0bbb1e4b23d55efe2f5c
   order:
   - id
   - claim
@@ -121,8 +141,7 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: Article 003 and the platform synthesis describe the yeast lab study as hosted at arcanum12th.education (April 2026
-      cohort).
+    claim: Article 003 describes the yeast work as a laboratory study at arcanum12th.education (April 2026 cohort).
     status: stated
     external: caveat
     say_en: Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort.
@@ -130,7 +149,7 @@ statements:
       года.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
     supersedes: school-to-research-participants.yeast-cohort-at-school@2026-11-20
@@ -140,7 +159,7 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -150,10 +169,10 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+    - source_id: s-e5e4f34c14d206331a07a6ec1cb14db8db75c51fcf12528aa35663a6a1efc4be
       relation: cited
-      support: not_supported
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -164,7 +183,9 @@ statements:
       author: Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
       publisher: ASRP.science
       archive: unknown
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
-checksum: 4208f53d09973a405f9ec1753c2e3fc1d22e15ee4d31d83309acb59e0b7b7e21
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      The mention of the platform synthesis is removed because no public source of the fact carries it; the reference to the
+      registry row sources/research-hub/metadata.yaml:615 (only a DOI) is replaced by the Russian text of the article.'
+checksum: 6b834fc50369db55c0bf937046f9cb4ed09bb25dbab9f4a2dadd1d8d9ea92548

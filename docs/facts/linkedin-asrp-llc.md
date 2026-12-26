@@ -9,27 +9,28 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `linkedin-asrp-llc.company-page`
 
-LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second company page and project groups ASRP.art / ASRP.science): 50+ followers; the map calls LinkedIn the highest-yield single channel. Reach is stated, not verified.
+ASRP's ecosystem map (figures as of 2026-Q2) lists a LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' with 50+ followers, says that ASRP runs two LinkedIn company pages plus project groups (ASRP.art, ASRP.science), and calls LinkedIn the highest-yield single channel. The map marks these statements NOT VERIFIED and gives no company-page URL; elsewhere it lists the project groups among platforms not yet represented in its public matrix.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L156
-- **Say (EN):** ASRP has a LinkedIn company page with 50+ followers.
-- **Говорить (RU):** У ASRP есть страница компании в LinkedIn (50+ подписчиков).
+- **Say (EN):** By its own account, ASRP has a LinkedIn company page with 50+ followers (figure as of the second quarter of 2026, not verified).
+- **Говорить (RU):** По собственным данным ASRP, у неё есть страница компании в LinkedIn, 50+ подписчиков (данные на второй квартал 2026 года, не проверены).
 - **Replaces:** `linkedin-asrp-llc.company-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-linkedin-asrp-llc.current-status"></a>
 <a id="linkedin-asrp-llc.current-status"></a>
 
 ### `linkedin-asrp-llc.current-status`
 
-Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded.
+Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L182
-- **Say (EN):** Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded.
-- **Говорить (RU):** Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде не записаны.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked.
+- **Говорить (RU):** Текущая активность страницы компании ASRP в LinkedIn не установлена: перечень каналов называет страницу, но адреса не даёт. В архиве прессы ASRP записана одна публикация этой страницы, примерно от 14 сентября 2025 года; есть ли записи новее, не проверялось.
+- **Replaces:** `linkedin-asrp-llc.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

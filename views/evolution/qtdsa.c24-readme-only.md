@@ -9,11 +9,13 @@
 
 [Evidence history](../evolution.md)
 
-QTDSA exists only as a specification; it is not tied to any ASRP patent filing.
+QTDSA is a concept and specification: its README, as archived on 19 November 2026, says that no hardware has been built and that the project does not tie to any existing ASRP filing with Kazpatent, the patent office of Kazakhstan.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-26
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-25 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports in part · outside use: allowed as worded · record: in use
+
+The source mark above comes from the review of 2026-11-20. The statement was checked again on 2026-12-25; that check is not in the journal yet.
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

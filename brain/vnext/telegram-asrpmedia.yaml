@@ -11,7 +11,7 @@ sources:
   s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc: https://asrp.media/en
 statements:
 - id: telegram-asrpmedia.current-status
-  revision: bb75dfd21a243937e85442eff4f07092f6d4741fd5a9012211805a37db8c3d60
+  revision: 044404365372be9501696ea2e61bac8827e6092ac5f7f25044c8bc85505aef1d
   order:
   - id
   - claim
@@ -26,18 +26,22 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
+    claim: The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than
+      a year earlier.
     status: stated
     external: caveat
-    say_en: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
-    say_ru: Канал открыт; последняя запись при проверке датирована 2025-08-10, больше года назад.
+    say_en: The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than
+      a year earlier.
+    say_ru: Telegram-канал ASRP.media открыт; при проверке 2026-12-24 его последняя запись была датирована 2025-08-10, больше
+      года назад.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: telegram-asrpmedia.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -55,5 +59,9 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-    note: The source gives the public address; the date was read on the public web page of the channel at the check.
-checksum: 122feaa019998ac63da2e06d29643cdf37d23d874778dee8906cd43eb29b7702
+    note: 'The source gives the public address; the date was read on the public web page of the channel at the check. New
+      version 2026-12-25: The text now names the channel and the date of the check. The source stays the site page that gives
+      the channel''s address; the date was read on the public web page of the channel, whose address is not written here because
+      the visibility rule of the memory keeps messenger addresses out of public files.'
+    verified_by: agent:relready-2026-12-25
+checksum: b1afc6824cb567edff32393825f42611c6b74305058c39b35adcbc0a952d9d2a

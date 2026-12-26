@@ -9,17 +9,19 @@ metadata:
   visibility: public
 sources:
   s-9a1fb3cf8359e547b5bcb00f790220ca24164cdc5a77d2dc5a54b4c7bb4f48c0: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/meta.yaml:11
-  s-0b83b11d9d5fa3b8699305ea9785558a492f95569daf93785498a3ca9ffec35e: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:3
-  s-52cbff3666fb4ef63c18afcb3b4f4e808983df8851b6787b2141c547a41df18d: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:57-59
+  s-245fb220e80834256f11eee0918512551dff11d5b49da8142086c32a25187f79: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:47
+  s-5c688b59b0365805635bda61199547704d7928c2717c69266027f9f57d590787: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:59
+  s-ea874bf5708c9b83737bfaaa0ebd141f33f0de606b32b42aaed53fde5fd77d76: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:7
+  s-36ac03545202e1d03ddd87fbab64aebc47cd9abd48f22e1c7d2893eae560eaa8: https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya
+  s-1d55477267cc339da4714919ccbe079abc82876e623518dfd22d47002064259d: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:59-63
   s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:17
   s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:21
   s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:25
   s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:41
   s-645ab48757a626db2aa7c814e3c641dba9a7dbd52869d36a0675df1e4e8e8814: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:51-53
-  s-245fb220e80834256f11eee0918512551dff11d5b49da8142086c32a25187f79: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:47
 statements:
 - id: press-2021-11-17-aif-keys-to-subconscious.what
-  revision: fbee421dde591f7c367d044a03aa214c0547443f1d484502ae17411e15464861
+  revision: 060a000ff9620ab248842485aa3668fe583cf141ba3ab97ac519c20d3d2a6207
   order:
   - id
   - claim
@@ -34,46 +36,68 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'AiF Samara article of 2021-11-17 by Marina Kutsina: an interview with Denis Banchenko plus two independent expert
-      comments (the head of a RAS sleep laboratory, and a St. Petersburg psychotherapist and sleep-laboratory head); archive
+    claim: 'AiF Samara article of 2021-11-17 by Marina Kutsina: an interview with Denis Banchenko plus comments by two sleep
+      specialists (the head of a RAS sleep laboratory, and a St. Petersburg psychotherapist and sleep-laboratory head); archive
       status live on 2026-07-10. It is the earliest lucid-dream press item in the archive and the one the 2022 announcements
       refer back to.'
     status: proven
     external: caveat
-    say_en: In November 2021 AiF Samara published an article on lucid dreams with Denis Banchenko and two independent sleep
-      specialists.
-    say_ru: В ноябре 2021 года «АиФ-Самара» опубликовала статью об осознанных снах с Денисом Банченко и двумя независимыми
-      специалистами по сну.
+    say_en: 'In November 2021 AiF Samara published an article on lucid dreams: an interview with Denis Banchenko and comments
+      by two sleep specialists.'
+    say_ru: 'В ноябре 2021 года «АиФ-Самара» опубликовала статью об осознанных снах: интервью с Денисом Банченко и комментарии
+      двух специалистов по сну.'
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-11-17-aif-keys-to-subconscious.what@2026-07-10
   measurement: {}
   evidence:
     source:
       source_id: s-9a1fb3cf8359e547b5bcb00f790220ca24164cdc5a77d2dc5a54b4c7bb4f48c0
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-0b83b11d9d5fa3b8699305ea9785558a492f95569daf93785498a3ca9ffec35e
+    - source_id: s-245fb220e80834256f11eee0918512551dff11d5b49da8142086c32a25187f79
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5c688b59b0365805635bda61199547704d7928c2717c69266027f9f57d590787
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ea874bf5708c9b83737bfaaa0ebd141f33f0de606b32b42aaed53fde5fd77d76
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-36ac03545202e1d03ddd87fbab64aebc47cd9abd48f22e1c7d2893eae560eaa8
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "independent" removed: the article does not call the two experts independent, and a January
+      2022 AiF item reports an agreed joint experiment of one of them with Banchenko; pointer study-of-clear-dreams-in-russia/article.en.md:3
+      → :7; references for the two experts and the February 2022 reference back added.'
 - id: press-2021-11-17-aif-keys-to-subconscious.polyakov-caution
-  revision: 0e7793ada8a633fbb43f735e148008616f78f810284797afabd76fb503104f82
+  revision: ce66553e8120b1cae3084fcc5859ba6e94d11dec5f237dacb0029063527f6901
   order:
   - id
   - claim
@@ -96,23 +120,25 @@ statements:
       disorders".'
     status: stated
     external: caveat
-    say_en: An independent psychotherapist and sleep specialist quoted beside ASRP in 2021 warned that deliberate lucid dreaming
-      is not fully studied and may be unsuitable for people with unstable mental health.
-    say_ru: 'Независимый сомнолог, процитированный рядом с ASRP в 2021 году, предупреждал: намеренные осознанные сны изучены
-      не до конца и могут не подходить людям с неустойчивой психикой.'
+    say_en: In a 2021 AiF Samara article on lucid dreaming, a psychotherapist and sleep specialist said that, in his view,
+      the essence of this interference with the nature of sleep is not yet studied, and that in people with unstable psyches
+      such methods can provoke mental disorders.
+    say_ru: В статье «АиФ-Самара» об осознанных сновидениях (2021) врач-психотерапевт и сомнолог сказал, что, на его взгляд,
+      суть этого вмешательства в природу сна ещё не изучена и что у людей с неустойчивой психикой такие методы могут спровоцировать
+      психические расстройства.
   qualifiers:
     as_of: '2021-11-17'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-11-17-aif-keys-to-subconscious.polyakov-caution@2021-11-17
   measurement: {}
   evidence:
     source:
-      source_id: s-52cbff3666fb4ef63c18afcb3b4f4e808983df8851b6787b2141c547a41df18d
+      source_id: s-1d55477267cc339da4714919ccbe079abc82876e623518dfd22d47002064259d
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -123,11 +149,14 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: say_en now names the speaker''s role as the article gives it (psychotherapist, sleep specialist;
-      article.en.md:55).'
+      article.en.md:55). New version 2026-12-25: Say_* brought to the words of the comment ("not yet studied", "can provoke
+      mental disorders") and RU now gives both specialties; "independent" and "beside ASRP" removed (the article does not
+      name ASRP); pointer article.en.md:57-59 -> :59-63, and the speaker''s role is on line 59, not 55 as the earlier note
+      said.'
 - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
-  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  revision: 7c8009c4f10c989a8fab95c5c85b4aa5e9c83617ad1a5794551d7516bf1cce90
   order:
   - id
   - claim
@@ -147,7 +176,8 @@ statements:
   assertion:
     claim: 'Banchenko''s statements in the article include: in a lucid dream a person "can influence their health, even to
       the point of rejuvenating their body or recovering lost memory"; one can "learn a foreign language"; "Absolutely all
-      dreams are prophetic"; mastering takes at most two years; "over a thousand techniques" exist.'
+      dreams are prophetic"; speaking from personal experience, the maximum time to master lucid dreaming is two years, with
+      "continuous attempts and discipline"; "over a thousand techniques" exist.'
     status: stated
     external: 'no'
     say_en: Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic) is Banchenko's own statement; no evidence
@@ -156,10 +186,10 @@ statements:
       Банченко; подтверждений в памяти нет; не повторять.
   qualifiers:
     as_of: '2021-11-17'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims@2026-11-21
+    supersedes: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims@2021-11-17
   measurement: {}
   evidence:
     source:
@@ -196,10 +226,12 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-37 -> article.en.md:17 New version 2026-12-21 (round
       4 narrowing): the sentence about both independent experts contradicting him removed (their comments were not compared
-      line by line).'
+      line by line). New version 2026-12-25: Two-year limit now carries the speaker''s own condition (personal experience,
+      continuous attempts and discipline): "mastering takes at most two years" was stronger than article.en.md:25; pointers
+      and say_* unchanged.'
 - id: press-2021-11-17-aif-keys-to-subconscious.dali-pushkin
   revision: 2d50483610cff4edb3e33c23fbdcdb8fc30189f7533edb6166349718ff23938f
   order:
@@ -258,4 +290,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:47-49 -> article.en.md:51-53'
-checksum: 9549098e4467558c9118a4dfc293e7f14984454782c01e9f97cd26bc87381169
+checksum: b51f4fc3af4bd6f155c9fb8d0823922b86535f7daec4d135a771b69cce566944

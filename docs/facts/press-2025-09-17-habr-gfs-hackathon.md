@@ -9,9 +9,9 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `press-2025-09-17-habr-gfs-hackathon.what`
 
-Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency), 2025-09-17, Russian: the ASRP team presented the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025; claims no win or prize; headline calls GFS "the first competitor of BlackRock's Aladdin"; says "more than twenty teams" took part and the team was the only one recording TikTok videos daily; describes inputs as dreams plus news, stock quotes, animal behaviour and DEFCON level; cites the 2024 Banchenko-Technology paper. No advertising label. Live 2026-11-21. The only ASRP-topic article among the author's ten Habr publications (the rest are engineering how-tos).
+Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency / The Future Is Here), 2025-09-17, Russian: the ASRP team presented the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025; claims no win or prize; the first subheading, not the headline, calls GFS "the first competitor of BlackRock's Aladdin"; says "more than twenty teams" took part and the team was the only one recording TikTok videos daily; describes inputs as dreams plus news, stock quotes, animal behaviour and DEFCON level; cites the 2024 Banchenko-Technology paper. No advertising label. Live 2026-12-25. The only ASRP-topic article among the ten publications on the author's Habr profile as of 2026-12-25 (the rest are engineering articles).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-09-17 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-09-17 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** habr.com
 - **Archive:** unknown
@@ -19,4 +19,4 @@ Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency), 2025-09-
 - **Say (EN):** ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the article does not mention an award.
 - **Говорить (RU):** CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025; о награде в статье не сказано.
 - **Replaces:** `press-2025-09-17-habr-gfs-hackathon.what@2025-09-17`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

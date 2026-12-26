@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `grivtsova-method.definition`
 
-Grivtsova stress diagnostics: stress diagnosis and management method (publication #4, 10.58372/2835-6276.1206; centre 'Strategy').
+Grivtsova stress diagnostics: stress diagnosis and management method (publication #4 in ASRP's archived publication list, 10.58372/2835-6276.1206; centre 'Strategy').
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Yurievich Banchenko
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
-- **Say (EN):** A stress diagnosis and management method by I. Grivtsova (publication #4).
-- **Говорить (RU):** Методика диагностики и управления стрессом И. Гривцовой (публикация #4).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The methodology for diagnosing and managing stress developed by I. Grivtsova is the subject of a 2024 article in the American Journal of Medical and Clinical Research & Reviews.
+- **Говорить (RU):** Методике диагностики и управления стрессом, разработанной И. Гривцовой, посвящена статья 2024 года в American Journal of Medical and Clinical Research & Reviews.
+- **Replaces:** `grivtsova-method.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

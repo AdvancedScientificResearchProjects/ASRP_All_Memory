@@ -10,9 +10,10 @@ metadata:
 sources:
   s-aa66a78f791880983bfe68054327a5af6ecd089e1e5653fc9ed0d2fe7339e8ab: https://doi.org/10.1161/01.CIR.93.5.1043
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-a0a6d5a5aaeff34e7362d4c69af149e5f9a234771db40d81936aa52285f654a1: http://web.archive.org/web/20180625092848/http://circ.ahajournals.org:80/content/93/5/1043.full
 statements:
 - id: ref-task-force-1996-hrv.record
-  revision: 831d77f93a61b91d53335f3e331af7dfa2521a701627821432c0e06e40be2843
+  revision: e6ca3f278367953d4afacefd9f2246a794ae8ed2c7fc32d64dffb2abe9aa78c2
   order:
   - id
   - claim
@@ -27,19 +28,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref: Circulation 93(5):1043-1065, March 1996; 12 134 citing works in Crossref on 2026-11-20. The standard
       reference for heart-rate-variability measurement.'
     status: proven
     external: caveat
     say_en: 'External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability.'
-    say_ru: 'Внешняя работа: Task Force, 1996, Circulation, стандарт измерения вариабельности сердечного ритма.'
+    say_ru: 'Внешняя работа: Task Force, 1996, Circulation 93:1043, стандарт измерения вариабельности сердечного ритма.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-task-force-1996-hrv.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -60,9 +62,10 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the volume and page (93:1043) as the English one does.'
 - id: ref-task-force-1996-hrv.reading
-  revision: 79b32a8ab9145727365f6ca6a93be48efc601ac2a955500d59c670bce42eb4bf
+  revision: 82a34a1d239009b4ab3af64a4e812b40ab7671b305df5b8fc7ed76a5f9aa6d08
   order:
   - id
   - claim
@@ -77,26 +80,38 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The Task Force paper is a methods standard for heart-rate-variability measurement (time and frequency domain, short
-      5-minute recordings); it says how to measure and supports no crystal or field effect.
+    claim: The Task Force paper sets standards for heart-rate-variability measurement (time- and frequency-domain methods;
+      5-minute short-term and nominal 24-hour long-term recordings) and also covers its physiological interpretation and clinical
+      use; it does not deal with crystals or their fields and supports no crystal or field effect.
     status: stated
     external: caveat
-    say_en: The 1996 Task Force paper is an HRV measurement standard, not evidence for any effect.
-    say_ru: Стандарт Task Force 1996 — методика измерения ВСР, а не доказательство эффекта.
+    say_en: The 1996 Task Force paper is a standard for measuring and interpreting heart rate variability; it does not deal
+      with crystals or their fields and is not evidence for a crystal or field effect.
+    say_ru: Документ Task Force 1996 года — стандарт измерения и толкования вариабельности сердечного ритма; о кристаллах
+      и их полях в нём речи нет, и доказательством действия кристалла или поля он не служит.
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-task-force-1996-hrv.reading@2026-12-20
   measurement: {}
   evidence:
     source:
       source_id: s-aa66a78f791880983bfe68054327a5af6ecd089e1e5653fc9ed0d2fe7339e8ab
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a0a6d5a5aaeff34e7362d4c69af149e5f9a234771db40d81936aa52285f654a1
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -107,5 +122,9 @@ statements:
       author: Task Force of the European Society of Cardiology the North A Electrophysiology
       publisher: Ovid Technologies (Wolters Kluwer Health)
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 4e58517e4a5e3f905580489984bf2f0388b8526089c19bf1800de05c2212d9b4
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      Say_en "not evidence for any effect" and say_ru «а не доказательство эффекта» were wider than the claim and the paper,
+      which also reviews clinical evidence; they now name crystals and fields, and the claim now covers 24-hour recordings,
+      interpretation and clinical use. An archived copy of the full text is added.'
+    verified_by: agent:relready-2026-12-25
+checksum: 9cd965fad229f9fa30286c9267a50a493373ec0fec6121cf9b4edc280f9c8c30

@@ -67,7 +67,7 @@ statements:
   extensions:
     basis: site crawl
 - id: embedded-systems.public-catalog-entry-2026-12-21
-  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  revision: f982f5a997ec2079ed140205a4ffd2ebb640df65983d1433779c2c4463d1c0b8
   order:
   - id
   - claim
@@ -82,21 +82,23 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Programming of Embedded Systems" as on sale on the Arcanum12th school website
       as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (15
       modules, 52 lessons).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on
-      the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (15 модулей); подробности и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course "Programming of Embedded Systems" is on sale on the Arcanum12th school website (15
+      modules); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс «Программирование встроенных систем» продаётся на сайте школы Arcanum12th (15 модулей); подробности
+      и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: embedded-systems.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -141,5 +143,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: eb96ec8d3844de9c26efd9de740a2482266f9c3ed20458ab9dfd82498340e6f5
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
+      short lines now name the course; the references are unchanged, CHANGELOG.md:31 is right at the pinned commit d08cf18.'
+    verified_by: agent:relready-2026-12-25
+checksum: adfed25f936af1e5795150a2c599145653eee69830f2f494589c8b196e9c6059

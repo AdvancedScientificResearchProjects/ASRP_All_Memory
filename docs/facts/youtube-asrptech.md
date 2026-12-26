@@ -9,16 +9,18 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `youtube-asrptech.current-status`
 
-The channel publishes: its newest video at the check was dated 2026-06-07.
+The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** youtube.com
 - **Archive:** unknown
 - **Source:** https://www.youtube.com/@ASRPtech
-- **Say (EN):** The channel publishes: its newest video at the check was dated 2026-06-07.
-- **Говорить (RU):** Канал публикует: самое новое видео при проверке датировано 2026-06-07.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **State of the source** https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug: not checked automatically
+- **Say (EN):** The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
+- **Говорить (RU):** На YouTube-канале @ASRPtech опубликованы видео; при проверке 2026-12-24 самое новое было датировано 2026-06-07.
+- **Replaces:** `youtube-asrptech.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-youtube-asrptech.main-reach"></a>
 <a id="youtube-asrptech.main-reach"></a>
@@ -27,7 +29,7 @@ The channel publishes: its newest video at the check was dated 2026-06-07.
 
 YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not re-measured, start date not checked).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -35,4 +37,4 @@ YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 video
 - **Say (EN):** ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
 - **Говорить (RU):** Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
 - **Replaces:** `youtube-asrptech.main-reach@2026-06-30`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -18,21 +18,21 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L286
 - **Say (EN):** The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested.
 - **Говорить (RU):** Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-arcanum12th-bot.media-chain"></a>
 <a id="arcanum12th-bot.media-chain"></a>
 
 ### `arcanum12th-bot.media-chain`
 
-Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article, which ends with a step "Go to the Arcanum12th bot".
+Media chain research to article to bot: the Banchenko-algorithm article refers readers by title (without a hyperlink) to the dream-dictionary article, which ends with a step "Go to the Arcanum12th bot".
 
-- **Status:** documented · **source support:** supports · **as of** 2023 · checked 2026-12-24 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
+- **Status:** documented · **source support:** not checked · **as of** 2023 · checked 2026-12-25 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Say (EN):** ASRP media articles on the dream research lead readers to the Arcanum12th bot.
 - **Говорить (RU):** Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
 - **Replaces:** `arcanum12th-bot.media-chain@2023`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-bot.origin-2023-media"></a>
 <a id="arcanum12th-bot.origin-2023-media"></a>
@@ -45,7 +45,7 @@ Media article states: in 2023 ASRP released the Arcanum12thBot Telegram bot, dev
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69
 - **Say (EN):** The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media).
 - **Говорить (RU):** Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

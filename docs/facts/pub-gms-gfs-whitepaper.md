@@ -11,31 +11,31 @@ Around these facts: [definition](../../pages/definitions.md#gmsgfs-whitepaper--p
 
 GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of. A version link to the journal article remains unverified.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified.
 - **Говорить (RU):** DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-gms-gfs-whitepaper.marketing-date-oct-2024"></a>
 <a id="pub-gms-gfs-whitepaper.marketing-date-oct-2024"></a>
 
 ### `pub-gms-gfs-whitepaper.marketing-date-oct-2024`
 
-Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
+Not for outside use (status: stated): The GMS/GFS whitepaper was published as a journal article on 23 January 2025 (submitted 11 December 2024). October 2024 is the date of its preprint: the OSF record gives 7 October 2024. Do not give October 2024 as the date of the journal article.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024). В хронологии маркетингового хаба октябрь 2024 теперь указан только для препринта; ни Research Hub, ни запись DOI эту дату препринта не подтверждают.
-- **Replaces:** `pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published as a journal article on 23 January 2025 (submitted 11 December 2024). October 2024 is the date of its preprint: the OSF record gives 7 October 2024. Do not give October 2024 as the date of the journal article.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован как журнальная статья 23 января 2025 года (подан 11 декабря 2024). Октябрь 2024 — это дата препринта: в записи OSF стоит 7 октября 2024 года. Не называйте октябрь 2024 датой журнальной статьи.
+- **Replaces:** `pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
 <a id="pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
@@ -44,12 +44,12 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 
 Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://api.osf.io/v2/guids/p9khu/
 - **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
 - **Replaces:** `pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-12-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-gms-gfs-whitepaper.published-2025-01"></a>
 <a id="pub-gms-gfs-whitepaper.published-2025-01"></a>
@@ -66,20 +66,21 @@ The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, D
 - **Say (EN):** The GMS/GFS paper titled “Technological Transformations…” appeared in Journal of Investment, Banking and Finance in January 2025 (DOI 10.33140/JIBF.03.01.03).
 - **Говорить (RU):** Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
 - **Replaces:** `pub-gms-gfs-whitepaper.published-2025-01@2025-01`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-gms-gfs-whitepaper.submit-accept-2024-12"></a>
 <a id="pub-gms-gfs-whitepaper.submit-accept-2024-12"></a>
 
 ### `pub-gms-gfs-whitepaper.submit-accept-2024-12`
 
-Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
+The GMS/GFS whitepaper was submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
 - **Говорить (RU):** Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Replaces:** `pub-gms-gfs-whitepaper.submit-accept-2024-12@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

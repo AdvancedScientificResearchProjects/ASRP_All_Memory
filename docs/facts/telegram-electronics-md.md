@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `telegram-electronics-md.current-status`
 
-The channel posts: the last entry at the check was dated 2026-09-24. The channel's own title is Enigma.
+On the public web page of the Telegram channel @electronics_MD, read on 2026-12-24, the last entry was dated 2026-09-24. The channel's own title there is Enigma.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L180
-- **Say (EN):** The channel posts: the last entry at the check was dated 2026-09-24. The channel's own title is Enigma.
-- **Говорить (RU):** Канал публикует: последняя запись при проверке датирована 2026-09-24. Собственное название канала — Enigma.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** On the public web page of the Telegram channel @electronics_MD, read on 24 December 2026, the last entry was dated 24 September 2026. The channel's own title there is Enigma.
+- **Говорить (RU):** На публичной странице Telegram-канала @electronics_MD, прочитанной 24 декабря 2026 года, последняя запись датирована 24 сентября 2026 года. Собственное название канала на ней — Enigma.
+- **Replaces:** `telegram-electronics-md.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

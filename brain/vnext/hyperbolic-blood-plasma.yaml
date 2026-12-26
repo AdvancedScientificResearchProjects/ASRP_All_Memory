@@ -18,63 +18,144 @@ sources:
   s-03bebb5c70244335674e72abd2ae9b1399cded480588c2343baf4a8f7d4683dc: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:22
   s-1da646b111183f839ef5b7608fc57f538dfbadab3417fc5dd2aeafea678e859b: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:23
   s-bbee0b633d304f8a1d76f679f00bff30e0ce7aabcf45a94aa4d14e6b5ac40ef5: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
-  s-0bbcf5f142c69343926960feae4fb66fba1652dabe5d8d329d51c9e641031f92: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+  s-7d1975e287d5419aa5c04ff04133ccb87fbe39d9443e842d54bdee8aca1aa4fc: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228-229
+  s-311d08ef695ecdd72da38890edf09142a19c915c96e16c9476c76a124283ef08: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:47-50
+  s-e5fd7e6fe22323886fed22d80037a65605f29e69f5c379f5c2d2d6f2ef8490a0: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-25_ai-analysis/report_en.md:75-78
+  s-84012474fbac5228f2f3c460dda4486fb07e1ba503eca20ed5ab30690789ac3a: sources/research-hub/studies/hyperbolic-blood-plasma/guide/RESULTS.md:49-55
   s-5784267740431358597768a9dab145facca1d2665916aa7b2db26144148aa8f9: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:222
+  s-de2100b2c947dac876fd76702175224b23a4744eb506b938a5851a9819d9a061: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:112-123
+  s-133754753559eba98cb02d131a140ff8594bf6b58c690bca141e90cbf557605e: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:209
   s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43
-  s-a40f8f46f085cbb718b96a46196f395ad00db86fb2b84f4039e475696712a3e2: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md
-  s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
+  s-c98a1afa3b03be2a4edc0995deffba6e1fd8537f5ea60fbc3ef6ce3c43c1daf4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49-53
+  s-ad1061bf4a2991f7855bdc41780385db3a880fce1a52b9769dc5b63fb9917dc9: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:39
+  s-4d8591f53b280dc8c7bea8a2e79fd3bd9bc954380b13bb2da61eb5fcb33d4a62: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:31
+  s-7279969a939139f845567c4d27c0ab9cfa656ec7408b2c06b84337f5f62153b1: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30-31
+  s-ab9a4aab271b6abb1fb02a5fb963707efab409038b0189d1efef938e8c365ee6: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/generate_charts.py:53
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
+  s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+  s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
+  s-fb7668aa7a59e28db1fcb7fa6de7cc16bafba0a8f3981d55d7636a0d9e16b026: sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:13
   s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
   s-ae3d2ac6e0436f4bf89c4a821120068e8dc443c28f04ad058e8dd4add73d397f: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
-  s-d8e0460e17735419ec26f8d78d2b1ac7820afb6ff4230d33c69d498610e53d57: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
-  s-680981327522592e8ce24fd8008332fe2a23063421aba08d2c29d198d393dd22: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md
+  s-6bd4ae1371cbca459261a9f524d7c66ac7d25164e79caf984d733ade0481ffd8: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:229
+  s-0bbcf5f142c69343926960feae4fb66fba1652dabe5d8d329d51c9e641031f92: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+  s-b9623c6b46b0b08eec09bac7681f2788c5ad48258a8f9d7e24d24692c7e4ebc0: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:234
+  s-a6dfbd36d47bd6bb5e6edb8cb70649dbb24ca6ae93a46615b99419b1a97a246d: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:150
+  s-4b542a70cf3cd829370f848b9688aff2d1b863fd2c46355848e1935d54d65de4: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:244
+  s-2bc16eebef6c677576798bf0545ab7c49404f55b00c3ab983cfc501470699d27: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:248
+  s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
+  s-09b67b665f670d17566446a0537359b4961c152d60c3af6ff97bcaf9322d02c1: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:57
+  s-d97d986a6a1fbe1b7151b9d3ff3ab464c7ee205ca77d6464f4e3ab5cca825ab3: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:28
+  s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
+  s-2bc043ac957f0a913806e175a4a99d033717eb3e495d1d03c36200a73bd7b748: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:40
+  s-19ae324e49a16b475936658df099666eb3a1e6809f7ad6cf8f4668fc4b75603e: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:482
+  s-d308cd389e2af72a64be1740ed2befa864aa7c8036b5b0271e5dd5767fef127f: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317
+  s-42d9729e7ed8a3d81d4b0996de077093b949cada9b4f2c656fa87e833b52c4d7: sources/research-hub/studies/hyperbolic-blood-plasma/archive/README_2026-11-19_pre-showcase.md:84
+  s-bcdd122b8bb4427b9264569bab6c0f82f3fa7427743c480a1ed71752767fbfa2: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:3-14
+  s-95ffbbb675fa4cfe01c21919c6d05665636788bd7a9bfc69e68555b3e1f72a9a: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/patient-01/en/README.md:2
   s-dcc1e58b90dc11a2f9ddb5040a8036cc9ff190f2a8bbd5f3069c1abd29b06728: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:24
   s-b3798c26c8fabe67c765712f59604c73c2dce44c502bbe0e71a32ffcef1b6bc5: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50
   s-ef1399a5649539f5673eff505387ba430e07a9faae098e4979ad174c3bf1b3da: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:41-43
+  s-9fc9f346a17b0b446e014a9187f67ccd58c2f8deec00d466632c6aef53d28913: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:151-182
+  s-7aa7a5947a854b3cd1a1cd507695a7df1ac64c155c02bd2786e1ee033baeeb1f: sources/research-hub/studies/hyperbolic-blood-plasma/guide/PUBLICATIONS.md:47
+  s-00538d94ad2d60f7dbb58623127f6cd33fa76d163de2345a1e6717caeee4be5f: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:9-10
+  s-7c63d8747d16450bb9f0405ba6ca72ec616f0b0bb016bdda3bcb90b64d1185d3: sources/research-hub/studies/hyperbolic-blood-plasma/archive/README_2026-11-19_pre-showcase.md:448
+  s-cdf85c08e0b6bcf53a986a9197f69002a8d178aa818ecafedd318d777be35563: sources/research-hub/studies/hyperbolic-blood-plasma/archive/README_2026-11-19_pre-showcase.md:159
+  s-d3696e6951ef914db4f006443143ffa245aa72c04cf6dbdb3a69d28e9b35693c: sources/research-hub/studies/hyperbolic-blood-plasma/archive/README_2026-11-19_pre-showcase.md:90
+  s-e81238e90ff0f5045187d8ba201debb1d00392a2c208d86b68bf03fb1965ac7a: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:102-118
+  s-d93a2c4fb9d1cb4f718678fd2b9c19427385ee0d76833b755dbb82fce3264453: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:194-209
   s-6c91e431ff1fe31aa64491c6eacc43c0870f14306d4da81c00f628e3f121dd57: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:44-49
-  s-06fe2e42003721551315efde86e0f2f1f3af5dd67f05af0bbc507fcc0dd140a3: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
+  s-c138d5c1ef77154250fbd99c1a8051c2abf69eefd74044c17254d4651bef83c5: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py:18
   s-f7256ce542bd38b9651c6812d3bd2b5a0a73390837742aa764ad7631ecae5718: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:52-61
-  s-b20a415d2fc2f911e87ac5ef02e81cb95adabb32d53a386612721ef82ac583c7: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md
+  s-d27de4bbfbff63d647c56816c638f3b57e32fa9d83bac7900d93ddbf8453e601: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:17-18
+  s-f809bf0bdedbc6866d63e98d1d99c23fc8cf2326eb877ee46e0435212b41748a: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:4-9
+  s-2be8819539e3b4fc643fd71520c145f6d6304175afe77eabb2c17012ae6966d0: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:158-177
+  s-9b30ffa1bfe2dddee1098b09b0185a3ef2161c58c9db6c0bf7c4c1c10e8fc28b: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:36-53
   s-be63d3109d037856096aa34e2e2146e8041aec6ba38caa142eefc845ec65ca4e: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
+  s-295eb8c44795bdd8d79c7aafa0e3018bd388f0faea3a22625cbb30c5fb46a2c3: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:23
+  s-d533d81a24b32007fbe0d3795118b82e8b1ad4f0b279f9b036ecb9123716f78c: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/patient-01/en/README.md:15
+  s-90d971b8f47debe0eb8f125c7f51d56d6ab39685ec3c10d6a01247be7bb904a0: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/patient-01/en/README.md:32-35
+  s-ede346c87606e74b742bab1868897eab765149ce8e826a368e35f3c5f0e8cec8: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:14
+  s-c431f16da9ad9778487056fd7c5f2ab3cbf5a26351404739afa0ac39391c0ba3: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:364
+  s-a877312f44f649a44c6a1fc4ee4b76c9f3027c1be26e28a020beb9b62dbf2ab4: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:75-82
+  s-6214e68ea5e74fbcab17a6ae03e11b73e28ac28ef470ed19b7a79b12b35e26d1: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:28-30
+  s-f4d71a9f099882b3a7f69ab13e999c7778c1bd037fd7a549e4daec3ec9dbeb8c: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md:32-33
+  s-42d2051e399c380c6b606acfc95973f82782040b8fb922893eff6f90fab91699: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:31
   s-8b18a5931636c7b9f2fcb640be4cc31632dbd8fc980f45558c20a7e750c84ebf: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
   s-f785e99b4d7de479e9b4b62c854aea5f4e41a3db8d20489d4778726bba6007de: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L96
   s-c64d7c4de6471d8d3257903de1f721c45f7b338eb45f13bfda92ec77c5371b9e: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L99
-  s-51713d49c960576344f17a48a8115d2524facc01c12d762b837ea6ce6417da9d: sources/research-hub/studies/hyperbolic-blood-plasma/README.md
+  s-417d12dcce9b3e5f2c08be7f675939e08b10919a3e374f5d43339e101cdbe606: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:326
+  s-3e97069290c49ac5aed024949abcf20564d0d206ded4c502919c5324973572b6: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:387
+  s-084f92a12bc91350556c430750798de40c71fd520fdee9cca6064d9cca4e26c2: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:25
+  s-109c3003cf5d19a6e1606d6d3f6f3be8ef9a25369d11b3dbcb93140a4f3e7ab7: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:43
+  s-095a41583702c847c3c6883d5a251f9ac37cd182a5cbf317c8317f5d5f54e4c4: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:25-28
+  s-fa3b5ea355e072fd9bad65c18aa2dff4c293db7b849a0861c09a8e0e8f80e6d4: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:151-155
+  s-f1f8227288a0fdc25a32df05a7e7afec6657fe713258f8b9019c8eea8609d815: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:179
+  s-b96fc056c8c3911cc2ca259542b0055462d37fa090c86f0dff458a37e7b9fce2: sources/research-hub/studies/hyperbolic-blood-plasma/archive/README_2026-11-19_pre-showcase.md:83
+  s-e80a2b7c38009b2068db662804254d5b1bb8c7b7255212dbf64e0a40fe622e0f: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:35-41
+  s-ee1a49637a48e3619946a27c6b1b929b6f4b1cddc972859d3be28e9058207f62: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:49
+  s-f9408d0a26d74ccbbc846e1afff804b479e31579a2d0091693dc0eb8c1a8069a: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:50
+  s-70f4040d1aee098aba760297e8f60a3aaa05f189b0dac62a1b71173e6b55283b: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:342
+  s-bee247aa3471671c66239ecb7368eb0f81779144b579aa3d410e5cbca2ea904e: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/issues/4
+  s-8589553ded315b255ed6a149d45f0882a74591bb7eee43de7fab363f8256ba81: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/issues/7
+  s-fa7747860834f231269982174753ee4ab66e54b5eb0c92317016dd502e4f79c2: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/issues/9
+  s-acf79e2f37bd8743dd685176eee4e0ce3f093e30a66b827a00abf2d2df4f01fb: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13-14
+  s-bb36dc78c9e442553e72ee4497538e9982b12a6a38cc15c0687d736275bc91e2: https://osf.io/gwa9e
+  s-c558e6d72426134f3dcd57af7f8f1e443a01c0669fafaa1dd27fe7eee43c15a0: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:3-6
+  s-8335ebebe24cae29d9dcfd098403d489cd5aaa89e19e4e6aa89589df44c43de3: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:112-119
   s-dbeeaf652e6dc479da7e73e4cae966b1dc9a79a446a1eed51342fc2deb6b86a8: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169
   s-e39dd983c03a50b202e0e07341c13d3f730c34b16d45ae5d200411e81ba13ac8: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
-  s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
   s-d108bdb5c47f2a3de1e1ebda4d277be8dbd53ea2ebd8756406ef72964d352444: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-cf773d025cd330bc16058f791102675319c99fa3780a126fb29ba221f4dea581: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:9
+  s-2a2dae86894b1f312a6576eee272c72a22981ed2f463140a407fbf4a519d8576: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:8-10
+  s-d6de10a09fe7eecf3b898355cebd9cbe6028b2c13a7d657c54214fe4adc63322: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:10-12
+  s-e0a27d21c1d72c081db5612618be8579c55795dd1636c77dbcf7014b02e9346e: https://api.osf.io/v2/registrations/gwa9e/
   s-8f1fcb21da63b5039aadb5ad60aa818a1be0e4b9db1487b18f71586927a2a43a: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:37-45
   s-ebb3cc4de56b9118a2559344638212006c47b9ecd55b6936ffe51957aaf871da: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:138
   s-dd1d67c606e2976062cec7e26bb093e1ccd0ac071f5a28410c914782354cf5c6: sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:29
-  s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  s-406b3030e1f7a3b7cb9cfdee5071c855c0ad7ebaf44305bcc305ac8f343b7ecc: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:226-229
   s-a798f8f6dee9fe620e72fad70233cee09d3396ca29114f8bd0c2ac3bf01ac428: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:41
   s-0e47f849149357c20b052e02070e136116fcda6999ead21cd78410c89a4d9953: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/compare/e6a8e69ac9235ee45f99ef2b3fce3984c244a147...6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
   s-d9cd7337435c7a52d32ef2c7185d14cdd102967bf043d8114e58fc6362966201: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/pull/13/files
   s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd: https://doi.org/10.17605/OSF.IO/GWA9E
-  s-e0a27d21c1d72c081db5612618be8579c55795dd1636c77dbcf7014b02e9346e: https://api.osf.io/v2/registrations/gwa9e/
   s-7293d0953bf4e478c19c3009ce8fa65dcc6d8f2b9c6090ffa80dcc4b1a9d17a5: https://api.datacite.org/dois/10.17605/osf.io/gwa9e
+  s-7a3858e5cd877b78cf1a874c5fa6d8a1abd64e0140cfe6122b51254a6e5a2821: https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/
   s-87163271911f80f1eadfbee99ee938c66253af34c0ce3e251d701f6cced972d6: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:78
   s-cd1a303a970b389226f37df71ba88637f0bf8fbd9df964834ba79b301f5c55c5: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:43
-  s-8b1908f7024ff4098e365b39e7b11a98b474742246199e9c6e057c00f5fdf387: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:4
+  s-ccd28629b1778bac7deeed40b1b3b9296406eb3ee3363835bc6d0e6db491013d: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:501
+  s-86711b2c8e747c700898ff4bf4a4bdee21eb5adf3da2b666bbe84b26c9484fc7: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:5
+  s-8fe6b40793fbca4b0846ace5ea5d809d65606149d237a7bdce90bb0a7fdd00e1: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:226-231
+  s-f52de71eedf3d7569fa23a7ae1e616590cf90ba16a574d48dff4d4b3484124b6: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:56-57
+  s-44b1e5a480ae39e4b1d0827e62e4675504ccb4e1d9ac54b0f2be2241373757ee: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:34
+  s-1d1388c975e907ed28ab7f88c17181d5c1d01fcf3942e6fb5457cdbf9fd1f1b0: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:44
   s-d522bee5d6271846e1cdd265cd32f118dd6e9eb8f89281371a7b9f04a5274b7f: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
   s-29d31027fb6aa46317e0e5cbed9caeb12a9693d53d11dc46ceaefcd78d9499a0: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:45
   s-c5636746982f8b444b518c5576ea24342e93febe3810910db66931b054c74c12: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:46
   s-b2379d38339979fee8dcb3d6cf1939fcb0840b5b1e6abf83ae2dae19f47a0bd5: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:76
-  s-06a739031101690680b1bec3e07b30c9dc800fa055b093875a493980744547b0: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:108
-  s-6091116451466b221f0a02e9bff7cc7adbdb83c7863175fae211b22fb737585b: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:152
+  s-fdca0c87974fcebc9c236e196883f06343d6b8f5c7c19f290b127b43ccb10070: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:108-109
+  s-53e9d268b1df24b509d7642be8121471da5e90edbd38076a85886b58a4844d7a: sources/research-hub/studies/hyperbolic-blood-plasma/guide/RESULTS.md:86-94
+  s-37cdcc95cbbddff026020ee89a5ac0a778a50c03d1ea2b80cda56220dd21e0c3: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/results/fullres_comparative_blinded_gemini/results.json:6-15
+  s-623235e89664f41b221e0b2cf30cea1d2b8db12bb8d68d0dbde145ed8099c047: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:367
+  s-aa07a4d9d9cb4c0cc1f245bd2085b7ecae69413f753028913fa5c78971ca4cd6: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:224-231
+  s-e46ee82ed96a1ce8d6179f2185e983486d7e4b185d9f008fa72bf294e6dd22f8: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:276-277
+  s-4eb523984b20d61fc434f11e0be73bd2c23cc6eb4d3c26760fcf12c903b97209: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:311
+  s-0e034f7b35371356c927c4b71417b9f262a2a23f23c66c1664087e3cd4f81bd8: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:207-208
   s-d876edab32d23a0cf5a1f805488ac6b1ba235c4ab3e47be0219af3f6621cd74d: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:224
   s-a5944e28f0e4c2f63aeb02ec524df11172370bd31a863a3dd39fdf3a67d7a228: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:3
-  s-a77f3fb5dd5105008b64b1c11711b2e329ca97d1675eb17cc766f18b503ce8f7: tools/import_corners.py:114-121
+  s-6f3857001b70a2c56388c915b9552e6df4e38bea912dd96f902411d9de9feb66: tools/import_corners.py:117-127
   s-3e9f320b65a6dd10796828e45ee26375af3fe59bb6dcf9c3c80d36230f2116f3: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:41
   s-adfac9e90b3b5373700950375f81bd6372a05f5ee43effe7b67a4f955cf6acde: sources/research-hub/studies/hyperbolic-blood-plasma/guide/ETHICS.md:24
+  s-f1aae5c1a85b50a41fb2c0767e48849d1e35c7d5bcc5e0255d95cf3ae7135260: sources/research-hub/studies/hyperbolic-blood-plasma/guide/ETHICS.md:13
+  s-77fb2a74f8bfaa320afba8dcdb8a73db044e9f06f7613899a5d7a84bb3bdde07: sources/research-hub/studies/hyperbolic-blood-plasma/guide/RESULTS.md:39
+  s-418eae825403e3539d386139e1ca34b5e35c9e461a3b6dbec837028acbb415c3: sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:50
   s-a6438f8f21132b6b7250b5d84478713eddc787cfde59ea936fa8f85013fe5539: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61
-  s-357a884d59e37d9d6fa578895407ca2204930646a5cc5921249f4275709fb56e: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108
-  s-70fa8e8a919d80094f9caeac83e589a5d8198ddcb32c1db1d3294b4276a79bf0: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/README.md:13
+  s-65125ba4ac21f14a82f6e86e5caa0763502c6341af1c4caa53be246d8aaa84d0: sources/research-hub/studies/hyperbolic-blood-plasma/guide/RESULTS.md:93
+  s-e5b62662f90008333391831257c1cd64eed1b3a8035748fe480a2e70c5842b92: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/README.md:19
   s-c13e6b6f977bf7bcee70cb56945af573d603ff47325ebc3dd26a65113b7d0c97: sources/research-hub/docs/studies/hyperbolic-blood-plasma.md:34
+  s-65ba7482247fbc03ba155708fdd94ff554e85d3e98dc9e1a645648670c0044ad: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/README.md:46
+  s-4c8dfb6ad764b775d4e54ee96030b0361168429709a19afbaaace4ca5e855cb5: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/README.md:49
 statements:
 - id: hyperbolic-blood-plasma.osf-prereg-8q42f
   revision: 5fb5a757b553bd379d862bb7441183036ffbe1dbf75b58d9c673d86f8a22def8
@@ -254,7 +335,7 @@ statements:
     verified_by: provenance-auditor
     ledger: C19
 - id: hyperbolic-blood-plasma.c19-detector
-  revision: e28c76aafeaeedd3e51d576837d9feb8e92968db5a3326af44be91c3bb479109
+  revision: b5efcb09be11f85bd18f19e6a41566a4eef56fdf75f6275704da020f8678cd12
   order:
   - id
   - claim
@@ -270,24 +351,51 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - note
   assertion:
-    claim: The -37 %/-42 % figures come from an automatic detector with a '95 %+ false positive rate'.
+    claim: In the blood-plasma photo study, the -37 % (mean clot count) and -42 % (total clot area) figures for channel 19
+      against control come from the automatic segment analysis (SAM-2 with computer vision); a later report of the study gives
+      its 'CV segment analysis (SAM-2 + HSV)' a '95%+ false positive rate', with glass tube walls detected as plasma.
     status: proven
     external: ok
-    say_en: The -37%/-42% figures come from a detector with over 95% false positives.
-    say_ru: Цифры -37%/-42% получены детектором с долей ложных срабатываний свыше 95%.
+    say_en: In the blood-plasma photo study, the figures of 37% fewer clots and 42% smaller clot area on channel 19 than in
+      control come from automatic image analysis to which the study's own later report gives a false positive rate of 95%
+      or more.
+    say_ru: В исследовании плазмы крови по фотографиям цифры «на 37% меньше сгустков» и «на 42% меньше их площадь» на канале
+      19 по сравнению с контролем получены автоматическим анализом снимков, для которого более поздний отчёт самого исследования
+      указывает долю ложных срабатываний 95% и более.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.c19-detector@2026-11-19
     derived_from:
     - series:plasma
     independent_sources: 1
   measurement: {}
   evidence:
     source:
-      source_id: s-0bbcf5f142c69343926960feae4fb66fba1652dabe5d8d329d51c9e641031f92
+      source_id: s-7d1975e287d5419aa5c04ff04133ccb87fbe39d9443e842d54bdee8aca1aa4fc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-311d08ef695ecdd72da38890edf09142a19c915c96e16c9476c76a124283ef08
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e5fd7e6fe22323886fed22d80037a65605f29e69f5c379f5c2d2d6f2ef8490a0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-84012474fbac5228f2f3c460dda4486fb07e1ba503eca20ed5ab30690789ac3a
       relation: cited
       support: unknown
       availability: unknown
@@ -297,10 +405,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     ledger: C19
+    note: 'New version 2026-12-25: The text was changed to say what fell by 37% and 42% (mean clot count and total clot area),
+      on which channel and against what, and "over 95%" was corrected to "95% or more", as in the source. The false positive
+      rate is given in a later report for the automatic segment analysis; the study''s own results page links it to the detector
+      behind these figures.'
 - id: hyperbolic-blood-plasma.c19-pvalue
-  revision: 952f5e60d71bef67640fbe3a72fda967f1645fc53620cb1f918cb80541adb2d6
+  revision: ef77138e86ce5d6a099a1af9e73eb8f77bac803c3fe309423d6e70aebd71c252
   order:
   - id
   - claim
@@ -317,17 +429,26 @@ statements:
   - ledger
   - supersedes
   - note
+  - verified_by
   assertion:
-    claim: p=0.027 is one run of one model (11 of 19); other models are at chance, batch 15/30 = 50 %; the exact one-sided
-      binomial for 11/19 at 1/3 is 0.024; the test named for 0.027 is that same one, so 0.027 does not reproduce, and no script
-      that produces it exists; blinding labels are fixed order (A control / B ch19 / C ch21), no shuffle.
+    claim: p=0.027 is one run of one model (Gemini, 11 of 19 photo triplets). In the same blinded triplet mode the other models
+      chose channel 19 in 44.4 % (Mistral, 8 of 18), 36.4 % (Perplexity), 33.3 % (Groq) and 23.6 % (GPT-5) of verdicts against
+      33.3 % by chance, and the blinded batch mode gave 15 of 30 = 50 %; the article reports no statistical significance for
+      any model but Gemini. The exact one-sided binomial for 11/19 at 1/3 is 0.024; the test named for 0.027 is that same
+      one, so 0.027 does not reproduce, and no script that computes it was found in the repository (a chart script holds it
+      as a typed label). The article says that 0.027 does not keep significance after correction for multiple comparisons.
+      Blinding labels are in fixed order (A control / B ch19 / C ch21), no shuffle.
     status: proven
     external: ok
-    say_en: The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.
-    say_ru: p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024.
+    say_en: In the ASRP blood-plasma pilot, p=0.027 rests on one run of one AI vision model, which picked channel 19 as the
+      most coagulated in 11 of 19 photo triplets with labels in a fixed order; the exact one-sided binomial test gives 0.024,
+      and the study's own article says the value does not keep its significance after correction for multiple comparisons.
+    say_ru: 'В пилотном исследовании плазмы крови ASRP p=0,027 основано на одном прогоне одной модели ИИ: она назвала канал
+      19 самым свернувшимся в 11 из 19 троек фотографий, порядок меток был фиксированным. Точный односторонний биномиальный
+      тест даёт 0,024, а статья самого исследования говорит, что после поправки на множественные сравнения значимость не сохраняется.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.c19-pvalue@2026-11-19
     derived_from:
@@ -349,19 +470,49 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-de2100b2c947dac876fd76702175224b23a4744eb506b938a5851a9819d9a061
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-133754753559eba98cb02d131a140ff8594bf6b58c690bca141e90cbf557605e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-a40f8f46f085cbb718b96a46196f395ad00db86fb2b84f4039e475696712a3e2
+    - source_id: s-c98a1afa3b03be2a4edc0995deffba6e1fd8537f5ea60fbc3ef6ce3c43c1daf4
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906
+    - source_id: s-ad1061bf4a2991f7855bdc41780385db3a880fce1a52b9769dc5b63fb9917dc9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4d8591f53b280dc8c7bea8a2e79fd3bd9bc954380b13bb2da61eb5fcb33d4a62
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7279969a939139f845567c4d27c0ab9cfa656ec7408b2c06b84337f5f62153b1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ab9a4aab271b6abb1fb02a5fb963707efab409038b0189d1efef938e8c365ee6
       relation: cited
       support: unknown
       availability: unknown
@@ -374,9 +525,14 @@ statements:
     ledger: C19
     note: 'New version 2026-12-24: the earlier wording said that no method is given for 0.027. The report of 2026-03-14 (section
       6) and article 003 name a one-sided binomial test at 33.3%. guide/OPEN.md:30 of the study still says that the method
-      is not stated.'
+      is not stated. New version 2026-12-25: ''Other models are at chance'' was not what the reports show: the values are
+      23.6-44.4 % in triplets and 50 % in batch, above chance for Mistral and Perplexity, with significance not reached; the
+      values replace the phrase. The quotes now say what 0.027 measures and that it does not survive correction. The bare
+      file reference guide/EVIDENCE.md gets lines. guide/OPEN.md:30 of the study still says that the method behind 0.027 is
+      not stated, although the report and the article name the test.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.c19-multiplicity
-  revision: 7e1a255e3deb3a81f29a9a1787c0f805badbe7d5a1d1510c7039bba588f45bcf
+  revision: f3751f3819fc154b0f1836f50c4aea8499f9acd2e03ff8df5005bf3d3b37c126
   order:
   - id
   - claim
@@ -395,16 +551,22 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: In the article the authors themselves state that significance does not survive correction for multiplicity.
+    claim: In the article the authors themselves state that the one statistically significant value of the blinded plasma-photo
+      analysis (p = 0.027, Gemini choosing channel 19 in 11 of 19 sets) does not retain significance after correction for
+      multiplicity, and that they treat it as exploratory.
     status: proven
     external: ok
-    say_en: The authors state the result does not survive multiplicity correction.
-    say_ru: Авторы сами пишут, что значимость не выдерживает поправки на множественность.
+    say_en: The authors of the ASRP report on plasma, yeast and plants state themselves that the only statistically significant
+      value in their blinded analysis of plasma photos (p = 0.027, one AI model, 11 of 19 photo sets) does not keep its significance
+      after correction for multiple comparisons.
+    say_ru: Авторы отчёта ASRP о плазме, дрожжах и растениях сами пишут, что единственное статистически значимое значение
+      в их слепом анализе фотографий плазмы (p = 0,027, одна модель ИИ, 11 из 19 наборов фото) теряет значимость после поправки
+      на множественные сравнения.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.c19-multiplicity@2026-11-19
     derived_from:
     - pub-chrono-regulatory.caveat-p-0.027-multiplicity
     independent_sources: 1
@@ -414,26 +576,39 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     ledger: C19
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+    note: 'New version 2026-12-25: Re-sourced 2026-12-25 to the public text of the article (section on blood plasma, interim
+      summary); the DOI stays as an additional reference because its landing page loads the text by script. The claim names
+      the value it speaks of (p = 0.027), since the article covers three studies.'
 - id: hyperbolic-blood-plasma.s-blp-1
-  revision: 3d5f728653f695619d7872d554cb3dad40183803977dfff3ef5ad98dbdf6b55e
+  revision: 71e08cae1235c3cd51b60f900cc834b92bbedaa6c323005312e4d79b9d6fd5e4
   order:
   - id
   - claim
@@ -447,17 +622,19 @@ statements:
   - ledger
   - supersedes
   - also
+  - verified_by
+  - note
   assertion:
-    claim: 'The dataset exists as described: 7 patients, 101 photos; photos match logs.'
+    claim: 'The dataset exists as described: 7 patients, 101 photos; the photo counts agree with the per-donor logs.'
     status: proven
     external: caveat
     say_en: The plasma dataset (7 participants, 101 photos) exists as described in its README.
     say_ru: Набор данных по плазме (7 участников, 101 фото) существует как описан в его README.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.s-blp-1@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -474,11 +651,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-fb7668aa7a59e28db1fcb7fa6de7cc16bafba0a8f3981d55d7636a0d9e16b026
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: S-BLP-1
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Reference added for the agreement with the logs (guide/DATA.md:13; README lines 21-22 carry
+      only the totals), and "photos match logs" -> "the photo counts agree with the per-donor logs", the wording that source
+      supports.'
 - id: hyperbolic-blood-plasma.s-blp-2
   revision: 308eea16028a77e9514a8ff74de844b480daf50104ddf5f13ec3a894637bcca6
   order:
@@ -564,7 +751,7 @@ statements:
   extensions:
     ledger: S-BLP-3
 - id: hyperbolic-blood-plasma.s-blp-4
-  revision: a9573fd56b1739c8b90fab8d0feff029e02b0f30714f572e957b860ec8950205
+  revision: 4b7cd27dd681be4fde2ac6e6f32d826c98ea8bfd98274d1d5c66aa5bcf6ffc98
   order:
   - id
   - claim
@@ -578,22 +765,60 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The study's own CV clot detector is rejected by the repo (false positives >95 %); exactly 1 of 101 photos shows
-      lysis (ch19), an n=1 observation.
+    claim: 'The 2026-02-26 report rejects the study''s own computer-vision methods: 95%+ false positive rate for the CV segment
+      analysis, glass artifacts and counter-intuitive results for the CV clot detection. In the same report one language model,
+      not blinded to the channels, labelled exactly 1 of 101 photos as lysis (ch19), an n=1 observation.'
     status: proven
     external: ok
-    say_en: The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis.
-    say_ru: Детектор сгустков отвергнут (ложных срабатываний более 95 %); один снимок из 101 показывает лизис.
+    say_en: 'ASRP''s plasma-study report of 26 February 2026 treats the study''s own computer-vision clot detection as unreliable,
+      because it picks up glass artifacts. In the same report one language model, which knew the channels and the expected
+      effects, labelled one photo of 101 as lysis: a single observation, not a confirmed effect.'
+    say_ru: 'Отчёт исследования плазмы ASRP от 26 февраля 2026 г. считает собственный компьютерный поиск сгустков ненадёжным,
+      потому что тот реагирует на артефакты стекла. В том же отчёте одна языковая модель, знавшая каналы и ожидаемый эффект,
+      отметила лизис на одном фото из 101: это единичное наблюдение, а не подтверждённый эффект.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-4@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-d8e0460e17735419ec26f8d78d2b1ac7820afb6ff4230d33c69d498610e53d57
+      source_id: s-6bd4ae1371cbca459261a9f524d7c66ac7d25164e79caf984d733ade0481ffd8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0bbcf5f142c69343926960feae4fb66fba1652dabe5d8d329d51c9e641031f92
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b9623c6b46b0b08eec09bac7681f2788c5ad48258a8f9d7e24d24692c7e4ebc0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a6dfbd36d47bd6bb5e6edb8cb70649dbb24ca6ae93a46615b99419b1a97a246d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4b542a70cf3cd829370f848b9688aff2d1b863fd2c46355848e1935d54d65de4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2bc16eebef6c677576798bf0545ab7c49404f55b00c3ab983cfc501470699d27
       relation: cited
       support: unknown
       availability: unknown
@@ -604,9 +829,13 @@ statements:
   disputes: []
   extensions:
     ledger: S-BLP-4
-    note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en.'
+    note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en. New version 2026-12-25: The false
+      positive rate (95%+) moved from the clot detector to the CV segment analysis (report_en.md:228-229); the lysis label
+      is attributed to one unblinded language model; line numbers added to the reference (whole file -> :229 and five more
+      lines).'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.s-blp-5
-  revision: 489902f86fff3005ba8d73f3c099d4779fa09eec7623a8e5021535f6dde536e6
+  revision: 2a388a967dbb86e5771b090e3826f02b7d24c444091b4df30ee223eebd4a8f62
   order:
   - id
   - claim
@@ -622,19 +851,27 @@ statements:
   - supersedes
   - also
   - note
+  - verified_by
   assertion:
-    claim: 'Claim: Issue 1 ''Hypothesis Supported''; README p=0.027 ''Significant''; Issue 8 ''statistically significant findings
-      ready for publication''. Behind p=0.027 is one blinded run; the one-sided binomial test named in the 2026-03-14 report
-      gives 0.024 for 11/19 at 1/3 (no script produces 0.027); -37 %/-42 % have no test.'
+    claim: 'Issue 1 says ''Hypothesis Supported''; the README before the rewrite of 2026-11-19 listed p = 0.027 (Gemini) as
+      ''Significant''; Issue 8 says ''Statistically significant findings ready for publication''. Behind p = 0.027 is one
+      blinded run of one model: Gemini 2.5 picked channel 19 in 11 of 19 photo triplets from 5 donors, and letter B always
+      stood for channel 19. The 2026-03-14 report names a one-sided binomial test at 33.3%; the exact value for 11/19 is 0.024,
+      and no statistics script exists in the repository that would give 0.027. No test stands behind the -37 % (clot count)
+      and -42 % (clot area) figures.'
     status: stated
     external: caveat
-    say_en: The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42%
-      have no test.
-    say_ru: Заявленная значимость (p=0,027) из репозитория не воспроизводится; точный односторонний биномиальный тест даёт
-      0,024, а для −37 %/−42 % теста нет.
+    say_en: The p = 0.027 presented as significant rests on one blinded run of one AI model, which picked channel 19 in 11
+      of 19 photo triplets from 5 donors, with letter B always standing for channel 19. The exact one-sided binomial test
+      gives 0.024, but the run cannot separate the channel from the letter position. No statistical test stands behind the
+      -37% (clot count) and -42% (clot area) figures.
+    say_ru: 'Значение p = 0,027, названное значимым, опирается на один слепой прогон одной модели ИИ: она выбрала канал 19
+      в 11 из 19 троек фотографий от 5 доноров, причём буква B всегда означала канал 19. Точный односторонний биномиальный
+      тест даёт 0,024, но этот прогон не позволяет отделить канал от позиции буквы. Для −37 % (число сгустков) и −42 % (площадь
+      сгустков) статистического теста нет.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-5@2026-11-19
   measurement: {}
@@ -653,13 +890,55 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+    - source_id: s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-09b67b665f670d17566446a0537359b4961c152d60c3af6ff97bcaf9322d02c1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d97d986a6a1fbe1b7151b9d3ff3ab464c7ee205ca77d6464f4e3ab5cca825ab3
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ad1061bf4a2991f7855bdc41780385db3a880fce1a52b9769dc5b63fb9917dc9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2bc043ac957f0a913806e175a4a99d033717eb3e495d1d03c36200a73bd7b748
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-19ae324e49a16b475936658df099666eb3a1e6809f7ad6cf8f4668fc4b75603e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d308cd389e2af72a64be1740ed2befa864aa7c8036b5b0271e5dd5767fef127f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-42d9729e7ed8a3d81d4b0996de077093b949cada9b4f2c656fa87e833b52c4d7
       relation: cited
       support: unknown
       availability: unknown
@@ -676,9 +955,13 @@ statements:
     ledger: S-BLP-5
     note: 'New version 2026-12-24: the earlier wording said that no method is given for 0.027. The report of 2026-03-14 (section
       6) and article 003 name a one-sided binomial test at 33.3%. guide/OPEN.md:30 of the study still says that the method
-      is not stated. The words "unblinded, no inferential test" are removed: the run was blinded and the test is named.'
+      is not stated. The words "unblinded, no inferential test" are removed: the run was blinded and the test is named. New
+      version 2026-12-25: "README" → the README before 2026-11-19, the conditions of the p-value are named, EN and RU now
+      say the same, and references for the Issue 1, Issue 8 and old README quotes are added; guide/OPEN.md:30 still says that
+      the method behind 0.027 is not stated, while the 2026-03-14 report (line 222) names the test.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.s-blp-6
-  revision: f398089df62bc9a626fe61047136c4ed8e6c412436a18249fc77f80dc0018ec2
+  revision: 6f5a18618da96e0b82ee1f2b8380e11a1f2fcb1b10e3b3aee5fa50732de1e7e5
   order:
   - id
   - claim
@@ -697,28 +980,41 @@ statements:
   - verified_by
   assertion:
     claim: 'Claim: peer-reviewed article April-May 2026; preregistration ''before data collection''; biochemistry (fibrinogen
-      r=0.72, D-dimer). No manuscript or submission record; registration dated 25.01.2026 with an earlier donor log; biochemistry
-      folders are ''planned'' with no data.'
+      r=0.72, D-dimer). As of the repository version of 2026-12-19 the study repository holds no manuscript and no submission
+      record; the registration is dated 25.01.2026, while one donor log is dated 24.01.2026; the biochemistry folders are
+      marked ''planned'' and hold no data. A combined ASRP report that includes the plasma experiment was published separately
+      under DOI 10.66082/asrp-2026-003; it is self-published, and its peer review is not documented.'
     status: stated
     external: caveat
-    say_en: No manuscript, submission record or biochemistry data exists; the preregistration date is later than an earlier
-      donor log.
-    say_ru: Рукописи, записи подачи и биохимических данных нет; дата регистрации позже раннего лога донора.
+    say_en: As of 19 December 2026 the repository of the ASRP blood-plasma study held no manuscript of the planned peer-reviewed
+      article, no submission record and no biochemistry data. The OSF preregistration is dated 25 January 2026, one day after
+      the date of the first donor log. A combined ASRP report that includes the plasma experiment was published separately;
+      its peer review is not documented.
+    say_ru: На 19 декабря 2026 года в репозитории исследования плазмы крови ASRP не было рукописи запланированной рецензируемой
+      статьи, записи о подаче и биохимических данных. Предварительная регистрация на OSF датирована 25 января 2026 года, на
+      день позже даты первого журнала донора. Сводный отчёт ASRP, куда вошёл опыт с плазмой, опубликован отдельно; его рецензирование
+      не задокументировано.
   qualifiers:
-    as_of: 2026-11-19
-    checked: '2026-12-24'
+    as_of: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-6@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-680981327522592e8ce24fd8008332fe2a23063421aba08d2c29d198d393dd22
+      source_id: s-bcdd122b8bb4427b9264569bab6c0f82f3fa7427743c480a1ed71752767fbfa2
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-95ffbbb675fa4cfe01c21919c6d05665636788bd7a9bfc69e68555b3e1f72a9a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-dcc1e58b90dc11a2f9ddb5040a8036cc9ff190f2a8bbd5f3069c1abd29b06728
       relation: cited
       support: unknown
@@ -737,6 +1033,24 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-9fc9f346a17b0b446e014a9187f67ccd58c2f8deec00d466632c6aef53d28913
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7aa7a5947a854b3cd1a1cd507695a7df1ac64c155c02bd2786e1ee033baeeb1f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-00538d94ad2d60f7dbb58623127f6cd33fa76d163de2345a1e6717caeee4be5f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -746,10 +1060,14 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     ledger: S-BLP-6
-    note: 'New version 2026-12-24: pointers added for the publication date, the donor log and the biochemistry.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: pointers added for the publication date, the donor log and the biochemistry. New version
+      2026-12-25: The negative is now limited to the study repository and dated: a combined report with the plasma experiment
+      exists under a DOI, so ''no manuscript exists'' was too wide. The date of the earlier donor log (24.01.2026) is given.
+      Pointer OSF_PREREGISTRATION.md without a line → :3-14; references added for the donor log, the biochemistry, the manuscript
+      and the published report.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.s-blp-7
-  revision: e733e74ccd128e2cd8cb23a296d10b1d61c3fc434cbb97d69a6e4c2fae7d41c8
+  revision: b711db587b75102773f241bfcd334d8fd4e36c45d1cca54a2a7394a65f0b3283
   order:
   - id
   - claim
@@ -767,28 +1085,57 @@ statements:
   - also
   - verified_by
   assertion:
-    claim: 'Claim: ''reproducible signal across different models'', ''time-lapse 1 frame/5 min'', patent ''protects technology''.
-      Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %); the dataset is 101 still photos; KZ 2025/1095.1
-      is an application not a patent.'
+    claim: 'Claim of the earlier README: ''reproducible signal across different models'', imaging at ''1 frame per 5 minutes'',
+      ''technology protected by patent''. In the blinded triplet comparison 6 of 11 runs are at or below chance (GPT-5 23.6
+      % and Groq 33.3 % over three runs each), while the blinded batch mode gives 15 of 30 = 50 %, so the result depends on
+      the model and the mode; the dataset is 101 still photos; KZ 2025/1095.1 is an application not a patent.'
     status: stated
     external: caveat
-    say_en: No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application.
-    say_ru: Воспроизводимого сигнала между моделями не показано; набор данных - статичные фотографии; KZ 2025/1095.1 - заявка.
+    say_en: 'In the ASRP blood-plasma pilot no reproducible signal across AI models is shown: the result changes with the
+      model and the mode of comparison. The dataset is 101 still photos, and KZ 2025/1095.1 is a patent application, not a
+      granted patent.'
+    say_ru: 'В пилотном исследовании плазмы крови ASRP воспроизводимый сигнал между моделями ИИ не показан: результат меняется
+      от модели к модели и от способа сравнения. Набор данных — 101 отдельная фотография, а KZ 2025/1095.1 — патентная заявка,
+      а не выданный патент.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-7@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+      source_id: s-7c63d8747d16450bb9f0405ba6ca72ec616f0b0bb016bdda3bcb90b64d1185d3
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-cdf85c08e0b6bcf53a986a9197f69002a8d178aa818ecafedd318d777be35563
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d3696e6951ef914db4f006443143ffa245aa72c04cf6dbdb3a69d28e9b35693c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e81238e90ff0f5045187d8ba201debb1d00392a2c208d86b68bf03fb1965ac7a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d93a2c4fb9d1cb4f718678fd2b9c19427385ee0d76833b755dbb82fce3264453
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-6c91e431ff1fe31aa64491c6eacc43c0870f14306d4da81c00f628e3f121dd57
       relation: cited
       support: unknown
@@ -804,12 +1151,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     ledger: S-BLP-7
-    note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (blind-run percentages and dataset
-      size stay in the claim). Review fixes (PR #89): RU says static photos, as EN. New version 2026-12-24: pointers added
-      for the time-lapse, model and patent statements.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-25: ''most blind runs are at or below chance'' is limited to the blinded triplet comparison
+      (6 of 11 runs), because the blinded batch mode is above chance. The quoted statements now point to the archived README,
+      and both short lines give the dataset size (101 still photos).'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.s-blp-8
-  revision: d975b66707a93cd491206f6eb39de933b5ac0cbd44e91dff7c14e40ddb72f7a1
+  revision: 7e948653c732ef5f835468f2b310f3d4942c950188564cbf2d3bfe296c83dfbf
   order:
   - id
   - claim
@@ -826,23 +1173,26 @@ statements:
   - also
   - verified_by
   assertion:
-    claim: 'Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding
-      labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only.'
+    claim: 'Not yet done according to the study repository (copy of 2026-12-19): clotting-time measurement (the predeclared
+      primary outcomes), biochemical panel, randomized blinding labels, manuscript, 30 donors; the repository holds no data
+      for these items, the A/B/C order is fixed, the manuscript and the 30 donors are plans only.'
     status: open
     external: caveat
-    say_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them,
-      and the A/B/C order is fixed.
-    say_ru: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет,
-      порядок A/B/C зафиксирован.
+    say_en: 'As of 19 December 2026 the repository of the blood-plasma study holds no clotting-time measurements and no biochemical
+      panel data, and the labels for blinded analysis are not randomized: A, B and C always stand for control, channel 19
+      and channel 21.'
+    say_ru: 'По состоянию на 19 декабря 2026 года в репозитории исследования плазмы крови нет измерений времени свёртывания
+      и данных биохимической панели, а метки для слепого анализа не рандомизированы: A, B и C всегда означают контроль, канал
+      19 и канал 21.'
   qualifiers:
-    as_of: 2026-11-19
-    checked: '2026-12-24'
+    as_of: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-8@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-06fe2e42003721551315efde86e0f2f1f3af5dd67f05af0bbc507fcc0dd140a3
+      source_id: s-c138d5c1ef77154250fbd99c1a8051c2abf69eefd74044c17254d4651bef83c5
       relation: cited
       support: unknown
       availability: unknown
@@ -860,11 +1210,12 @@ statements:
   disputes: []
   extensions:
     ledger: S-BLP-8
-    note: 'New version 2026-12-21 (round 4 narrowing): say_ru was a fragment of the claim; both languages now state the same
-      content. New version 2026-12-24: "no data yet" read as if the study had none; it has 101 photographs.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-25: The fact now says where and as of when the data are missing (the study repository, copy
+      of 2026-12-19) and names the study, because "not done" and "no data" stood without a place or date. The study does have
+      data of another kind: 101 photographs from 7 donors.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.oq-blp-1
-  revision: d9edf4804e1572c6e1d0b8987391a044a68cdb9fd76976fc9c57135f86cc40e7
+  revision: f7ad1ef68d0e24e847b67a493f02a3062266c4a30ff37112f0000070a266f58b
   order:
   - id
   - claim
@@ -877,25 +1228,50 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Protocols disagree: exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min windows in logs); tubes and centrifuge
-      (EDTA, 3000 rpm, 10 min in issue 3 vs no anticoagulant in issues 1-2 and 2000 rpm, 5 min in logs); anticoagulant type
-      NOT VERIFIED.'
+    claim: 'Protocol documents disagree. Exposure: about 1 h 12 min in total (protocol summary; issue 1, per patient), about
+      35-40 min per channel (issue 1), 30 min per channel (issue 3), windows of 68-94 min in the logs of five donors. Tubes
+      and centrifuge: EDTA, 3000 rpm, 10 min in issue 3 against anticoagulant-free tubes in issue 1 and 2000 rpm, 5 min in
+      issue 1, the protocol summary and the donor logs. The anticoagulant type is NOT VERIFIED.'
     status: open
     external: 'no'
-    say_en: The plasma protocols disagree on exposure time (from 30 to 94 minutes), tubes and centrifuge settings; the anticoagulant
-      type is not verified. Unresolved; cite these data only with this caveat.
-    say_ru: Протоколы по плазме расходятся во времени экспозиции (от 30 до 94 минут), пробирках и режиме центрифуги; тип антикоагулянта
-      не проверен. Не устранено; эти данные приводить только с оговоркой.
+    say_en: The plasma protocols disagree on exposure time (30 or 35-40 minutes per channel; about 72 minutes in total in
+      the protocol summary, 68 to 94 minutes in the donor logs), tubes and centrifuge settings; the anticoagulant type is
+      not verified. Unresolved.
+    say_ru: Протоколы по плазме расходятся во времени экспозиции (30 или 35–40 минут на канал; всего около 72 минут в сводке
+      протокола и от 68 до 94 минут в журналах доноров), пробирках и режиме центрифуги; тип антикоагулянта не проверен. Не
+      устранено.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.oq-blp-1@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-b20a415d2fc2f911e87ac5ef02e81cb95adabb32d53a386612721ef82ac583c7
+      source_id: s-d27de4bbfbff63d647c56816c638f3b57e32fa9d83bac7900d93ddbf8453e601
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f809bf0bdedbc6866d63e98d1d99c23fc8cf2326eb877ee46e0435212b41748a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2be8819539e3b4fc643fd71520c145f6d6304175afe77eabb2c17012ae6966d0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9b30ffa1bfe2dddee1098b09b0185a3ef2161c58c9db6c0bf7c4c1c10e8fc28b
       relation: cited
       support: unknown
       availability: unknown
@@ -906,8 +1282,13 @@ statements:
   disputes: []
   extensions:
     ledger: BLP-1
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''No anticoagulant in issues 1-2'' → issue 1 only: issue 2 says nothing about tubes. Times
+      per channel and in total are no longer put in one range (30 to 94 minutes mixed the two). The words ''cite these data
+      only with this caveat'' are removed, because the fact is marked as not for quoting outside. Pointer: the protocol summary
+      without a line → guide/OPEN.md:17-18, which holds the comparison; the primary documents are added with lines.'
 - id: hyperbolic-blood-plasma.oq-blp-2
-  revision: af3b8de21354cc099ea40cea0344bc6cc24ae37297ba5b1947483320aedee560
+  revision: 97ed23a49758410b82481dfdda771fc436231ab12e4cf42ec984845c8a6d84b4
   order:
   - id
   - claim
@@ -921,9 +1302,12 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
     claim: 'Clocks: photo EXIF times and protocol times mismatch for several donors (photos before or within the irradiation
-      window for four; a 3 h shift would reconcile but is undocumented), so a clotting-time axis cannot be built; OSF date
+      window for four). The study guide says a fixed offset of about three hours would reconcile all of them, but the offset
+      is undocumented and does not fit the logged times of one of the four. So a clotting-time axis cannot be built; OSF date
       25.01.2026 vs an earlier donor log.'
     status: open
     external: 'no'
@@ -935,7 +1319,7 @@ statements:
       числа без этой оговорки.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.oq-blp-2@2026-11-19
   measurement: {}
@@ -944,7 +1328,44 @@ statements:
       source_id: s-be63d3109d037856096aa34e2e2146e8041aec6ba38caa142eefc845ec65ca4e
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-295eb8c44795bdd8d79c7aafa0e3018bd388f0faea3a22625cbb30c5fb46a2c3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dcc1e58b90dc11a2f9ddb5040a8036cc9ff190f2a8bbd5f3069c1abd29b06728
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d533d81a24b32007fbe0d3795118b82e8b1ad4f0b279f9b036ecb9123716f78c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-90d971b8f47debe0eb8f125c7f51d56d6ab39685ec3c10d6a01247be7bb904a0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-95ffbbb675fa4cfe01c21919c6d05665636788bd7a9bfc69e68555b3e1f72a9a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ede346c87606e74b742bab1868897eab765149ce8e826a368e35f3c5f0e8cec8
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -952,11 +1373,12 @@ statements:
   disputes: []
   extensions:
     ledger: BLP-2
-    note: 'pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...n/original_research/data/ -> https://github.com/Advanc...7b/original_research/data
-      New version 2026-12-21 (round 4 narrowing): say_en and say_ru now carry the same content (RU was a copy of the claim,
-      EN a different sentence); the pointer is a directory at the pin, line anchors for the numbers are still to be added.'
+    note: 'New version 2026-12-25: The three-hour offset is now given as a statement of the study guide, because the logged
+      times of one donor do not fit it. The main pointer is the data folder at a fixed version; line references for the photo
+      times, the irradiation window and the registration date are listed with it.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.oq-blp-3
-  revision: 513f7f9986225cd396dff7496104bba4a56ae91d93069ac7095f4f4c933c9dad
+  revision: dc13064f56426beda29c5a8803ea4bbec23ce923193fca6166efb9f4f31de392
   order:
   - id
   - claim
@@ -971,6 +1393,7 @@ statements:
   - supersedes
   - also
   - note
+  - verified_by
   assertion:
     claim: 'Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 ''samples'', 19 triplets from 5 donors, ''41
       unique comparison sets''; 24 vs 34 multichannel photos (24+10 reconciles, an inference); p 0.027 vs exact 0.024 by the
@@ -985,20 +1408,56 @@ statements:
       же названному тесту, причина расхождения неизвестна'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.oq-blp-3@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+      source_id: s-c431f16da9ad9778487056fd7c5f2ab3cbf5a26351404739afa0ac39391c0ba3
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-a877312f44f649a44c6a1fc4ee4b76c9f3027c1be26e28a020beb9b62dbf2ab4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6214e68ea5e74fbcab17a6ae03e11b73e28ac28ef470ed19b7a79b12b35e26d1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1da646b111183f839ef5b7608fc57f538dfbadab3417fc5dd2aeafea678e859b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f4d71a9f099882b3a7f69ab13e999c7778c1bd037fd7a549e4daec3ec9dbeb8c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-42d2051e399c380c6b606acfc95973f82782040b8fb922893eff6f90fab91699
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-5784267740431358597768a9dab145facca1d2665916aa7b2db26144148aa8f9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-310715882b3753b11bf8c9b06388100589d2f23c1e1d12d4011acc21ce45288f
       relation: cited
       support: unknown
       availability: unknown
@@ -1010,9 +1469,12 @@ statements:
   extensions:
     ledger: BLP-3
     note: 'New version 2026-12-24: the earlier wording said that no method is given for 0.027. The report of 2026-03-14 (section
-      6) and article 003 name a one-sided binomial test at 33.3%.'
+      6) and article 003 name a one-sided binomial test at 33.3%. New version 2026-12-25: Text unchanged; references completed:
+      the cited reports did not carry the 40, 33, 24 and 34 counts at the cited places (whole report file -> :364, :75-82;
+      added guide/OPEN.md:28-30, data/README.md:23, experiment_protocol_en.md:32-33, CV report :31 and :233).'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.oq-blp-4
-  revision: bb5fb97dd3370a682164c622cc63964376a4c731addc6bed9175490f153bb1fa
+  revision: 78a7216c618444acb1eaa218f28c2524ef48467a79deb90e4e5cb5677fb1a3ab
   order:
   - id
   - claim
@@ -1027,10 +1489,12 @@ statements:
   - ledger
   - supersedes
   - note
+  - verified_by
   assertion:
-    claim: 'Within reports: the 02-25 report says ch19 has highest lysis but its table gives ch21 higher (0.626 vs 0.595);
-      03-12 ranks ch19 > ch21 > control though Gemini''s row has control 26.3 % above ch21 15.8 %; issue 5 fibrinogen ''In
-      Progress'' yet r=0.72; PT/APTT ''Complete'' with ''planned'' folders; ''8 LLM+CV models'' vs 4 provider families.'
+    claim: 'Within the study''s reports and issue files: the 02-25 report says ch19 has highest lysis but its table gives
+      ch21 higher (0.626 vs 0.595); 03-12 ranks ch19 > ch21 > control though Gemini''s row has control 26.3 % above ch21 15.8
+      %; issue 5 fibrinogen ''In Progress'' yet r=0.72; PT/APTT ''Complete'' with ''planned'' folders; ''8 LLM+CV models''
+      in the earlier README vs five LLM providers in the 03-12 blinded comparison (one of them, Mistral, only at 512 px).'
     status: open
     external: 'no'
     say_en: 'The plasma reports contradict themselves: the 25 February one gives channel 19 the highest lysis while its table
@@ -1041,7 +1505,7 @@ statements:
       с оговоркой.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.oq-blp-4@2026-11-19
   measurement: {}
@@ -1050,7 +1514,7 @@ statements:
       source_id: s-8b18a5931636c7b9f2fcb640be4cc31632dbd8fc980f45558c20a7e750c84ebf
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -1066,15 +1530,72 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-417d12dcce9b3e5f2c08be7f675939e08b10919a3e374f5d43339e101cdbe606
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3e97069290c49ac5aed024949abcf20564d0d206ded4c502919c5324973572b6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-084f92a12bc91350556c430750798de40c71fd520fdee9cca6064d9cca4e26c2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-109c3003cf5d19a6e1606d6d3f6f3be8ef9a25369d11b3dbcb93140a4f3e7ab7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-095a41583702c847c3c6883d5a251f9ac37cd182a5cbf317c8317f5d5f54e4c4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fa3b5ea355e072fd9bad65c18aa2dff4c293db7b849a0861c09a8e0e8f80e6d4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f1f8227288a0fdc25a32df05a7e7afec6657fe713258f8b9019c8eea8609d815
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b96fc056c8c3911cc2ca259542b0055462d37fa090c86f0dff458a37e7b9fce2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e80a2b7c38009b2068db662804254d5b1bb8c7b7255212dbf64e0a40fe622e0f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: BLP-4
     note: 'pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...riginal_research/reports/ -> https://github.com/Advanc...original_research/reports;
-      also + report_en.md#L96, #L99 (02-25 lysis row and ch19 sentence)'
+      also + report_en.md#L96, #L99 (02-25 lysis row and ch19 sentence) New version 2026-12-25: ''4 provider families'' ->
+      five LLM providers: the 03-12 report counts five, the count of four in guide/OPEN.md:41 leaves Mistral out; line references
+      added for the parts that are not in the reports folder (issue 5, earlier README).'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.oq-blp-7
-  revision: 6c321ce9302785de0f9f0b23f0c976b260d6eec3f282b0c072f2aff1e5219b09
+  revision: e99929c481a7aa3c0e745064d3deca8c06f57621973d5c013a328276b15cdad4
   order:
   - id
   - claim
@@ -1087,24 +1608,61 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The mirror README (423 lines) differs from the root README (504 in the earlier version); issues 4, 7, 9 exist only
-      as table rows.
+    claim: The mirror README (423 lines) differs from the root README (504 in the earlier version). In the repository files
+      issues 4, 7 and 9 exist only as table rows, without an issue document; on GitHub they are open issues with their own
+      text (checked 2026-12-25).
     status: open
     external: 'no'
-    say_en: In the plasma study the mirror README (423 lines) differs from the root one (504 in the earlier version); issues
-      4, 7 and 9 exist only as table rows. Unresolved; cite these data only with this caveat.
-    say_ru: В исследовании плазмы зеркальный README (423 строки) расходится с корневым (504 в прежней версии); задачи (issues)
-      4, 7 и 9 есть только как строки таблицы. Не устранено; эти данные приводить только с оговоркой.
+    say_en: In the plasma study the mirror README (423 lines) differs from the root one (504 in the earlier version). In the
+      repository files issues 4, 7 and 9 exist only as table rows; on GitHub they are open issues with their own text (checked
+      25 December 2026). Unresolved; cite these data only with this caveat.
+    say_ru: В исследовании плазмы зеркальный README (423 строки) расходится с корневым (504 в прежней версии). В файлах репозитория
+      задачи (issues) 4, 7 и 9 есть только как строки таблицы; на GitHub это открытые задачи с собственным текстом (проверено
+      25 декабря 2026 года). Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.oq-blp-7@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-51713d49c960576344f17a48a8115d2524facc01c12d762b837ea6ce6417da9d
+      source_id: s-ee1a49637a48e3619946a27c6b1b929b6f4b1cddc972859d3be28e9058207f62
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f9408d0a26d74ccbbc846e1afff804b479e31579a2d0091693dc0eb8c1a8069a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-70f4040d1aee098aba760297e8f60a3aaa05f189b0dac62a1b71173e6b55283b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bee247aa3471671c66239ecb7368eb0f81779144b579aa3d410e5cbca2ea904e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8589553ded315b255ed6a149d45f0882a74591bb7eee43de7fab363f8256ba81
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fa7747860834f231269982174753ee4ab66e54b5eb0c92317016dd502e4f79c2
       relation: cited
       support: unknown
       availability: unknown
@@ -1115,8 +1673,11 @@ statements:
   disputes: []
   extensions:
     ledger: BLP-7
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''Exist only as table rows'' is limited to the repository files: on GitHub issues 4, 7
+      and 9 are open and have their own text (API, 2026-12-25); pointer README.md without a line -> guide/OPEN.md:49 and README.md:342.'
 - id: hyperbolic-blood-plasma.data-collection-2026-01-24
-  revision: b09149619f5cebdf4869d7b570436fd1ef9dfe7c54edc330451dbcfe80368eb1
+  revision: f7b744e0a8c597dad458c31718d3a5ee43b2bf72d0025bf031037abe557032a6
   order:
   - id
   - claim
@@ -1142,7 +1703,7 @@ statements:
       днём позже первой сессии.'
   qualifiers:
     as_of: '2026-01-24'
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
     supersedes: null
   measurement: {}
@@ -1167,14 +1728,28 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-acf79e2f37bd8743dd685176eee4e0ce3f093e30a66b827a00abf2d2df4f01fb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bb36dc78c9e442553e72ee4497538e9982b12a6a38cc15c0687d736275bc91e2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-    note: Claim limited to what data/README shows (7 patients, 101 photos, period); the earlier '7 sessions' wording was dropped.
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The period, the 7 patients and the 101 photos come from the study''s data README; the OSF
+      registration date comes from OSF_PREREGISTRATION.md and the public OSF record. The earlier ''7 sessions'' wording was
+      dropped.'
 - id: hyperbolic-blood-plasma.llm-report-2026-02-26
-  revision: e47bb9e1206bffaa917bf29321e79699ddba7733b5bd2b63b0f42996bdb558ba
+  revision: d4739b62f4663a76dbf0bc86bfca50755dd0a46735d4d9fef70603be12d1f5bd
   order:
   - id
   - claim
@@ -1189,18 +1764,24 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - note
   assertion:
-    claim: 2026-02-26 LLM photo-analysis report; the repo itself rejects the CV clot detector (95%+ false positives).
+    claim: '2026-02-26 LLM photo-analysis report (101 photographs, not blinded). The report itself says that traditional computer-vision
+      methods fail on these photos: it gives a 95%+ false positive rate for the CV segment analysis (glass tube walls detected
+      as plasma) and notes "Counter-intuitive results; detects glass artifacts" for the CV clot detection.'
     status: proven
     external: ok
-    say_en: A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector
-      as unreliable.
-    say_ru: 26 февраля 2026 г. выполнен LLM-анализ фото плазмы; само исследование отвергает CV-детектор сгустков как ненадёжный.
+    say_en: A language model analysed 101 photos of ASRP's plasma study in a report of 26 February 2026; the analysis was
+      not blinded. The report itself treats the study's computer-vision clot detection as unreliable, because it picks up
+      glass artifacts.
+    say_ru: В отчёте от 26 февраля 2026 г. языковая модель разобрала 101 фото исследования плазмы ASRP; анализ не был слепым.
+      Сам отчёт считает компьютерный поиск сгустков на этих фото ненадёжным, потому что тот реагирует на артефакты стекла.
   qualifiers:
     as_of: '2026-02-26'
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.llm-report-2026-02-26@2026-02-26
     derived_from:
     - series:plasma
     independent_sources: 1
@@ -1213,13 +1794,41 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-6bd4ae1371cbca459261a9f524d7c66ac7d25164e79caf984d733ade0481ffd8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b9623c6b46b0b08eec09bac7681f2788c5ad48258a8f9d7e24d24692c7e4ebc0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4b542a70cf3cd829370f848b9688aff2d1b863fd2c46355848e1935d54d65de4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c558e6d72426134f3dcd57af7f8f1e443a01c0669fafaa1dd27fe7eee43c15a0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 95%+ false positive rate moved from the CV clot detector to the CV segment analysis,
+      as in report_en.md:228; the clot detection (line 229) is faulted for glass artifacts without a percentage. The study
+      guide (guide/EVIDENCE.md:28) merges the two rows.'
 - id: hyperbolic-blood-plasma.comparative-llm-2026-03-12
-  revision: 55037c3daa3a273479a3abbbbc93d1c43eea348a0b5a2dbd5fa0b224f101a5a6
+  revision: 08b26f8c7fe8c178e9cd3586d12319dc606164e3472da081a075cc7aa5a42a17
   order:
   - id
   - claim
@@ -1235,40 +1844,66 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   assertion:
-    claim: '2026-03-12/14 comparative blind LLM analysis: Gemini 11 of 19 triplets chose channel 19 (57.9%); the CV/ML report
-      states no CV model reaches p<0.05.'
+    claim: '2026-03-12/14 comparative blind LLM analysis: in one run Gemini, one of five LLM providers, picked channel 19
+      as the most coagulated in 11 of 19 triplets (57.9%; chance 33.3%); the other four picked it in 23.6% to 44.4% of verdicts.
+      The letters were fixed (channel 19 always sample B), so letter position is confounded with channel. The CV/ML report
+      states no CV model reaches p<0.05. The combined report 10.66082/asrp-2026-003 treats the Gemini result as exploratory,
+      not confirmatory.'
     status: proven
     external: caveat
-    say_en: 'Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory,
-      not confirmatory.'
-    say_ru: 'Слепое LLM-сравнение (март 2026 г.): 11 из 19 триплетов выбрали канал 19; ни одна CV/ML-модель не достигла p<0,05.
-      Разведочный результат.'
+    say_en: In a blinded comparison of plasma photos (March 2026) one of five AI models, Gemini, picked channel 19 as the
+      most coagulated in 11 of 19 photo sets (57.9%, chance 33.3%); the other four picked it in 23.6% to 44.4% of verdicts,
+      and no computer-vision model reached p<0.05. Channel 19 always carried the same letter, so a preference for that position
+      is not excluded. Exploratory, not confirmatory.
+    say_ru: В слепом сравнении фотографий плазмы (март 2026 г.) одна из пяти ИИ-моделей, Gemini, назвала канал 19 самым свернувшимся
+      в 11 из 19 наборов фото (57,9 %, случайный уровень 33,3 %); остальные четыре выбирали его в 23,6–44,4 % вердиктов, и
+      ни одна модель компьютерного зрения не достигла p<0,05. Канал 19 всегда стоял под одной и той же буквой, поэтому предпочтение
+      позиции не исключено. Результат разведочный, не подтверждающий.
   qualifiers:
     as_of: '2026-03-12'
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.comparative-llm-2026-03-12@2026-03-12
     derived_from:
     - series:plasma
     independent_sources: 1
   measurement: {}
   evidence:
     source:
-      source_id: s-dbeeaf652e6dc479da7e73e4cae966b1dc9a79a446a1eed51342fc2deb6b86a8
+      source_id: s-8335ebebe24cae29d9dcfd098403d489cd5aaa89e19e4e6aa89589df44c43de3
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-09b67b665f670d17566446a0537359b4961c152d60c3af6ff97bcaf9322d02c1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dbeeaf652e6dc479da7e73e4cae966b1dc9a79a446a1eed51342fc2deb6b86a8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-e39dd983c03a50b202e0e07341c13d3f730c34b16d45ae5d200411e81ba13ac8
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108
+    - source_id: s-ad1061bf4a2991f7855bdc41780385db3a880fce1a52b9769dc5b63fb9917dc9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
       relation: cited
       support: unknown
       availability: unknown
@@ -1278,9 +1913,12 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 11 of 19 is the result of Gemini alone; the quotes gave it as the result of the whole comparison.
+      Added: model name, the other providers'' range, chance level, the fixed letter map; RU now also says ''not confirmatory'';
+      main pointer moved to the results table (CV report :169 -> 03-12 report :112-119).'
 - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
-  revision: f20e16958c4d4e36435ccb48d4fe0883edeb107775e578c72854638ab2099010
+  revision: 8ac0d8aae0e21684ec3f9679c4456a08bc1a8f12ccafb7a5d654df04f8722d5f
   order:
   - id
   - claim
@@ -1293,18 +1931,21 @@ statements:
   - say_ru
   - supersedes
   - also
+  - verified_by
+  - note
   assertion:
-    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study (public; role: исследование;
-      language Jupyter Notebook; last push 2026-07-18) belongs to this entity.'
+    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study (role: research)
+      belongs to this entity. As read on GitHub on 2026-12-25, it is public, its main language is Jupyter Notebook and its
+      last push is of 2026-12-24.'
     status: proven
     external: ok
     say_en: The ASRP_Hyperbolic_Field_BloodPlasma_Study repository belongs to this project's codebase.
     say_ru: Репозиторий ASRP_Hyperbolic_Field_BloodPlasma_Study относится к кодовой базе проекта.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-11-19'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -1318,15 +1959,18 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Last push 2026-07-18 → 2026-12-24 (GitHub, read 2026-12-25); the old date was already out
+      of date on 2026-11-19, the former as_of; the Russian word in the English claim is translated.'
 - id: hyperbolic-blood-plasma.first-concept-text
-  revision: 15a1b4d6ba535da629f12d8c8852950b6def456301c1b21d76f3aef872797bab
+  revision: 1fed2c537a2c66117ec3688167a9c676b9c52add4cf9c07ee9ffd4afc090bc13
   order:
   - id
   - claim
@@ -1340,10 +1984,13 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The earliest text that describes processing blood plasma in hyperbolically modulated fields as a medical concept
-      is "Time as Medicine" (workspace record created 2026-01-26, no publication date), two days after plasma data collection
-      began (2026-01-24).
+    claim: '"Time as Medicine" describes processing blood plasma, among other carriers, in hyperbolically modulated fields
+      as a medical concept; its workspace record was created on 2026-01-26 and last updated on 2026-02-25, with no publication
+      date. It is not the earliest such text: the OSF registration 10.17605/OSF.IO/GWA9E of 2026-01-25 already describes blood
+      plasma exposed to structured hyperbolic fields. The plasma study''s data README gives an experiment period from 2026-01-24.'
     status: proven
     external: 'no'
     say_en: The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January
@@ -1352,20 +1999,32 @@ statements:
       не указана.
   qualifiers:
     as_of: '2026-01-26'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
     supersedes: hyperbolic-blood-plasma.first-concept-text@2026-01-26
   measurement: {}
   evidence:
     source:
-      source_id: s-cf773d025cd330bc16058f791102675319c99fa3780a126fb29ba221f4dea581
+      source_id: s-2a2dae86894b1f312a6576eee272c72a22981ed2f463140a407fbf4a519d8576
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-d6de10a09fe7eecf3b898355cebd9cbe6028b2c13a7d657c54214fe4adc63322
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e0a27d21c1d72c081db5612618be8579c55795dd1636c77dbcf7014b02e9346e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-bbee0b633d304f8a1d76f679f00bff30e0ce7aabcf45a94aa4d14e6b5ac40ef5
       relation: cited
       support: unknown
@@ -1375,9 +2034,13 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "the earliest text" → removed, because the OSF registration of 2026-01-25 already describes
+      blood plasma exposed to structured hyperbolic fields; "data collection began" → "experiment period from 2026-01-24",
+      the words of the data README; the text itself and the registration are added to the references.'
 - id: hyperbolic-blood-plasma.c19-data-unlocated
-  revision: 9f33040f34bba76e1dd111e162b10ae61619c45bf1a71f81ec75da823a38be41
+  revision: 12c773433db65c482e03245372d86dc20a4f5ac73ba8c6064307667328a14d25
   order:
   - id
   - claim
@@ -1394,15 +2057,20 @@ statements:
   - also
   - verified_by
   assertion:
-    claim: 'The 19 triplets come from 5 donors: P02 5 sets, P03 4, P04 1, P05 3, P07 6. The number of operators is not recorded
-      in the repository.'
+    claim: 'In the study repository the 19 photo triplets come from 5 donors: P02 5 sets, P03 4, P04 1, P05 3, P07 6. The
+      ASRP combined report (DOI 10.66082/asrp-2026-003) says that the plasma part has seven donors with complete triplets.
+      The number of operators is not recorded in the text files of the study repository (searched 2026-12-25).'
     status: stated
     external: caveat
-    say_en: The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
-    say_ru: Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано.
+    say_en: In the repository of the plasma study the comparison uses 19 triplets (sets of three photographs) from 5 donors,
+      while ASRP's combined report (DOI 10.66082/asrp-2026-003) speaks of seven donors with complete triplets; the text files
+      of the repository do not record the number of operators (as of 2026-12-25).
+    say_ru: В репозитории исследования плазмы в сравнении использованы 19 триплетов (наборов из трёх фотографий) от 5 доноров,
+      а в сводном отчёте ASRP (DOI 10.66082/asrp-2026-003) говорится о семи донорах с полными триплетами; в текстовых файлах
+      репозитория число операторов не указано (на 25.12.2026).
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.c19-data-unlocated@2026-11-20
   measurement: {}
@@ -1427,6 +2095,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -1435,12 +2109,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-    note: 'New version 2026-12-24: the donor count is located (README.md:138; table of sets per patient in the 2026-03-14
-      report, lines 37-45); the earlier version said it was not. The article DOI 10.66082/asrp-2026-003 says seven donors
-      with complete triplets; the repository table gives five. A single operator is still not found.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-25: The claim now gives both donor counts, five in the study repository (table of sets per
+      patient in the 2026-03-14 report, lines 37-45) and seven "with complete triplets" in the combined report (content.en.md:137),
+      and says where and when the number of operators was looked for. The combined report mentions a single operator only
+      for a later reproduction (content.en.md:41), not for the 19 triplets.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.comparative-llm-p-exact
-  revision: 009b316597483effd105680751bd11619b1d5e02031063dbd258b1e1fea44ac5
+  revision: 45c0925a51cecd2236f60603f1edd11625f5b789d279b3a86f8aa78961e097d7
   order:
   - id
   - claim
@@ -1456,18 +2131,26 @@ statements:
   - supersedes
   - also
   - note
+  - verified_by
   assertion:
-    claim: The exact one-sided binomial for 11 of 19 at 1/3 is 0.024. The 2026-03-14 report names this test and prints 0.027
-      for 11 of 19; its four other p-values reproduce exactly. No script in the study repository produces 0.027.
+    claim: The exact one-sided binomial for 11 of 19 at 1/3 is 0.024. The number is one blinded run of one model (Gemini)
+      that picked channel 19 in 11 of 19 photo sets. The 2026-03-14 report and the combined report 10.66082/asrp-2026-003
+      name this test and print 0.027 for 11 of 19; the four other p-values of the 2026-03-14 report reproduce exactly. No
+      script in the study repository computes 0.027; the chart script holds it as typed text. The value is not corrected for
+      the other models and modes tried.
     status: proven
     external: caveat
-    say_en: The 2026-03-14 report and article 003 print p = 0.027 for 11 of 19. The one-sided binomial test they name gives
-      0.024.
-    say_ru: В отчёте 2026-03-14 и в статье 003 для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный
-      тест даёт 0,024.
+    say_en: In one blinded run of the ASRP blood plasma study the Gemini model picked channel 19 as the most coagulated sample
+      in 11 of 19 photo sets. The study report of 14 March 2026 and the ASRP combined report 10.66082/asrp-2026-003 print
+      p = 0.027 for this. The one-sided binomial test they name, against a chance level of one third, gives 0.024. Neither
+      value is corrected for the other models and modes tried.
+    say_ru: В одном слепом прогоне исследования плазмы крови ASRP модель Gemini назвала образец канала 19 самым свернувшимся
+      в 11 из 19 наборов фото. В отчёте исследования от 14 марта 2026 года и в сводном отчёте ASRP 10.66082/asrp-2026-003
+      для этого напечатано p = 0,027. Названный в них односторонний биномиальный тест при случайном уровне в одну треть даёт
+      0,024. Ни то, ни другое значение не поправлено на остальные испытанные модели и режимы.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-blood-plasma.comparative-llm-p-exact@2026-11-20
     derived_from:
@@ -1483,7 +2166,19 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-406b3030e1f7a3b7cb9cfdee5071c855c0ad7ebaf44305bcc305ac8f343b7ecc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-310715882b3753b11bf8c9b06388100589d2f23c1e1d12d4011acc21ce45288f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108
       relation: cited
       support: unknown
       availability: unknown
@@ -1501,7 +2196,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ab9a4aab271b6abb1fb02a5fb963707efab409038b0189d1efef938e8c365ee6
       relation: cited
       support: unknown
       availability: unknown
@@ -1513,7 +2220,12 @@ statements:
   extensions:
     note: 'New version 2026-12-24: the earlier wording said that no method is given for 0.027. The report of 2026-03-14 (section
       6) and article 003 name a one-sided binomial test at 33.3%. guide/OPEN.md:30 of the study still says that the method
-      is not stated. Reproduced: 9/19 0.1462, 7/19 0.4569, 6/19 0.6481, 5/19 0.8121; 11/19 gives 0.0241.'
+      is not stated. Reproduced: 9/19 0.1462, 7/19 0.4569, 6/19 0.6481, 5/19 0.8121; 11/19 gives 0.0241. New version 2026-12-25:
+      The quotes did not say what 11 of 19 counts and used an internal article number: unit, model, chance level and the missing
+      correction added, ''article 003'' -> 10.66082/asrp-2026-003, now also named in the claim; ''no script produces 0.027''
+      -> ''computes'', because generate_charts.py:53 holds the value as typed text. guide/OPEN.md:30 still says the method
+      is not stated. Recomputed 2026-12-25: 11/19 0.0241, 9/19 0.1462, 7/19 0.4569, 6/19 0.6481, 5/19 0.8121.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.file-inventory-2026-11-19
   revision: 1ae8ea0d06bc96ec2c6f4178eaed8d6e991ec7512133f52567f02760332b294e
   order:
@@ -1614,7 +2326,7 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): EVIDENCE.md:48 -> https://github.com/Advanc...796eb9503bc2f215ab5f899f2'
 - id: hyperbolic-blood-plasma.gwa9e-timing-field
-  revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
+  revision: 20dc1564291b547b486e35ac78db762de75b1859287c44a77b13b6d6200e8070
   order:
   - id
   - claim
@@ -1630,20 +2342,21 @@ statements:
   - origin
   - note
   - basis
+  - verified_by
   assertion:
     claim: The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-01-25, DOI minted 2026-01-28) answers
       the timing question with 'Registration prior to creation of data', while the plasma data README gives an experiment
-      period starting 2026-01-24; the two records disagree by one day. One answer field still holds the unedited OSF template
-      example (cane sugar, 'brownie enjoyment index').
+      period starting 2026-01-24; the two records disagree by one day. The answer on data transformations speaks of cane sugar
+      and a 'brownie enjoyment index', the subject of the OSF form's example study, instead of the study's own variables.
     status: proven
     external: 'no'
-    say_en: The plasma OSF framework registration (2026-01-25) and the start of the data period in the study README (2026-01-24)
-      are one day apart; it is not a pre-registration of the results reported later.
-    say_ru: Рамочная регистрация OSF по плазме (2026-01-25) и начало периода сбора данных по README исследования (2026-01-24)
-      разнесены на один день; это не предрегистрация позднее описанных результатов.
+    say_en: The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment
+      period in the study README starts on 2026-01-24; the two records disagree by one day.
+    say_ru: В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента
+      в README исследования начинается 2026-01-24; записи расходятся на один день.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21
@@ -1653,7 +2366,7 @@ statements:
       source_id: s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -1675,15 +2388,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-7a3858e5cd877b78cf1a874c5fa6d8a1abd64e0140cfe6122b51254a6e5a2821
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     note: 'pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:14 -> https://doi.org/10.17605/OSF.IO/GWA9E New
-      version 2026-12-21 (round 4 narrowing): "first session" narrowed to the "experiment period" start the README gives.'
+      version 2026-12-21 (round 4 narrowing): "first session" narrowed to the "experiment period" start the README gives.
+      New version 2026-12-25: "holds the unedited OSF template example" → the answer on transformations uses the subject of
+      the form''s example study, but its text differs from the example; in say_en/say_ru "it is not a pre-registration of
+      the results reported later" → the registration''s own answer on timing, because no cited record states that conclusion.'
     basis: registration text (public OSF API)
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.readme-no-coagulation-measure
-  revision: 7027f62337a29c26a1306c318c068e505755634f45754d8d2fa3cef3ea030567
+  revision: 4039a0f6da47d5684ee827155fc6938af0599c51bda8265f33980417d029c940
   order:
   - id
   - claim
@@ -1698,6 +2421,7 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: Since the README rewrite of 2026-11-19 the study front page says there is no clotting-time, fibrinogen, D-dimer,
       PT or APTT measurement anywhere in the repository, that everything below the photographs is computed from pictures,
@@ -1705,14 +2429,16 @@ statements:
       and called the signal "reproducible", which the repository's own reports do not support.
     status: proven
     external: 'no'
-    say_en: The plasma study itself says clotting was never measured and that it only generates hypotheses.
-    say_ru: Исследование плазмы само пишет, что свёртываемость не измерялась и что оно только порождает гипотезы.
+    say_en: The plasma study itself says that its repository holds no clotting measurement and that the study should be read
+      as hypothesis-generating.
+    say_ru: Исследование плазмы само пишет, что в его репозитории нет измерений свёртываемости и что его следует читать как
+      порождающее гипотезы.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-13'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-13
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.readme-no-coagulation-measure@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1729,15 +2455,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-ccd28629b1778bac7deeed40b1b3b9296406eb3ee3363835bc6d0e6db491013d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
       (study-hyperbolic-blood-plasma S1). Limit: the study''s OSF_PREREGISTRATION.md:3 still headlines ''preregistered before
-      data collection''; the live site still says ''confirmed'' (see c19 facts).'
+      data collection''; the live site still says ''confirmed'' (see c19 facts). New version 2026-12-25: Say_en/say_ru "clotting
+      was never measured" and "only generates hypotheses" → the words of the README (no clotting measurement in the repository;
+      to be read as hypothesis-generating); README.md:501 added, the line with the restructuring date 2026-11-19; the claim
+      is unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.k-thesis
-  revision: c3eb11e12e0d8d1e37fd73b0b5d309f864788fc1758599b667f1f52851391e80
+  revision: b6a117a45b4709f60801ffa507f0a2fcb00810e67535a3c668cf064e6022829f
   order:
   - id
   - claim
@@ -1752,37 +2488,92 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
       19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best
-      blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel
-      19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive",
-      p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes
-      (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
+      blinded LLM run in the comparative mode picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter
+      B is always channel 19); the other LLM providers picked it in 23.6 % to 44.4 % of verdicts in that mode (chance 33.3
+      %); no CV/ML model reaches p below 0.05 (the best, 9 of 19, is above chance but "suggestive but inconclusive", p=0.1462);
+      and the repository holds no clotting-time, fibrinogen, D-dimer, PT or APTT data. It holds no measurement of the preregistered
+      primary outcomes (OSF, 2026-01-25). The patent link is a filed application, not a granted patent.'
     status: stated
     external: 'no'
     say_en: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
       19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best
-      blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel
-      19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive",
-      p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes
-      (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
+      blinded LLM run in the comparative mode picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter
+      B is always channel 19); the other LLM providers picked it in 23.6 % to 44.4 % of verdicts in that mode (chance 33.3
+      %); no CV/ML model reaches p below 0.05 (the best, 9 of 19, is above chance but "suggestive but inconclusive", p=0.1462);
+      and the repository holds no clotting-time, fibrinogen, D-dimer, PT or APTT data. It holds no measurement of the preregistered
+      primary outcomes (OSF, 2026-01-25). The patent link is a filed application, not a granted patent.'
     say_ru: 'Исследовательский пилот (7 доноров, 101 фотография плазмы на смартфон: контроль, гиперболический излучатель канал
       19 и канал 21) спрашивает, меняет ли поле свёртывание плазмы. Собственные отчёты исследования этого не показывают: лучший
-      слепой запуск LLM выбрал канал 19 в 11 из 19 триплетов (точное одностороннее p около 0,024, но буква B всегда означает
-      канал 19), остальные LLM-провайдеры и все модели CV/ML на уровне случайного или ниже (лучший результат CV — «наводящий,
-      но неубедительный», p=0,1462), а измерений времени свёртывания, фибриногена, D-димера, ПВ и АЧТВ нет. Предрегистрированные
-      первичные исходы (OSF, 25.01.2026) так и не были измерены. Патентная ссылка — поданная заявка, а не выданный патент.'
+      слепой запуск LLM в сравнительном режиме выбрал канал 19 в 11 из 19 триплетов (точное одностороннее p около 0,024, но
+      буква B всегда означает канал 19); остальные LLM-провайдеры выбирали его в этом режиме в 23,6–44,4 % вердиктов (случайный
+      уровень 33,3 %); ни одна модель CV/ML не достигает p ниже 0,05 (лучший результат, 9 из 19, выше случайного, но «наводящий,
+      но неубедительный», p=0,1462); данных о времени свёртывания, фибриногене, D-димере, ПВ и АЧТВ в репозитории нет. Измерений
+      предрегистрированных первичных исходов (OSF, 25.01.2026) в нём тоже нет. Патентная ссылка — поданная заявка, а не выданный
+      патент.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-blood-plasma:t-main
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.k-thesis@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-8b1908f7024ff4098e365b39e7b11a98b474742246199e9c6e057c00f5fdf387
+      source_id: s-86711b2c8e747c700898ff4bf4a4bdee21eb5adf3da2b666bbe84b26c9484fc7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-8335ebebe24cae29d9dcfd098403d489cd5aaa89e19e4e6aa89589df44c43de3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8fe6b40793fbca4b0846ace5ea5d809d65606149d237a7bdce90bb0a7fdd00e1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-faedf4361a1035c3d1ffcf30d953d458db8543eda0743a94f38c58faef92c1b8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f52de71eedf3d7569fa23a7ae1e616590cf90ba16a574d48dff4d4b3484124b6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ede346c87606e74b742bab1868897eab765149ce8e826a368e35f3c5f0e8cec8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-44b1e5a480ae39e4b1d0827e62e4675504ccb4e1d9ac54b0f2be2241373757ee
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7279969a939139f845567c4d27c0ab9cfa656ec7408b2c06b84337f5f62153b1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1d1388c975e907ed28ab7f88c17181d5c1d01fcf3942e6fb5457cdbf9fd1f1b0
       relation: cited
       support: unknown
       availability: unknown
@@ -1796,7 +2587,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-    note: Thesis of knowledge corner hyperbolic-blood-plasma (asrp-knowledge/1.0), global id hyperbolic-blood-plasma:t-main.
+    note: 'Thesis of knowledge corner hyperbolic-blood-plasma (asrp-knowledge/1.0), global id hyperbolic-blood-plasma:t-main.
+      New version 2026-12-25: ''At or below chance'' for the other LLM providers and every CV/ML model is contradicted by
+      the study''s reports (Mistral 44.4 %, Perplexity 36.4 %, DINOv2 47.4 %, BiomedCLIP 36.8 % against 33.3 %) -> the measured
+      range and ''no CV/ML model reaches p below 0.05''; ''no measurement exists'' and ''never measured'' -> no data in the
+      repository; pointer argument.yaml:4 -> :5. The thesis text of the knowledge corner (id t-main) still has the old wording.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.k-evidence
   revision: 2dac7bb6609976edb33dba4484bb2df53a1d00d6c7194107f5699223077cf210
   order:
@@ -1964,7 +2760,7 @@ statements:
       hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria. New version 2026-12-21 (round 3 verify):
       say_en/say_ru state the verdict instead of the "Critical premise" template.'
 - id: hyperbolic-blood-plasma.k-best-llm-run-confounded
-  revision: b04ea77418ca4d27e760b0632499ec805323852598f0d368c841a91e6c892fee
+  revision: 56c30d4c2fd1d7035a768533f3feda01a68bf4f7c78eb37f24599cf8a08652f1
   order:
   - id
   - claim
@@ -1979,27 +2775,48 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show
-      an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection,
-      and it is a single run mixing model variants.'
+    claim: 'The best blinded LLM run (Gemini 2.5 flash-lite, 11 of 19 triplets for channel 19, exact one-sided p about 0.024)
+      does not show an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel
+      selection, and it is a single run of one model.'
     status: stated
     external: 'no'
-    say_en: The plasma study record describes its strongest image-rating result as a single run that pooled model variants.
-      A fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
-    say_ru: В записи исследования плазмы самый сильный результат оценки изображений получен в одном запуске, объединившем
-      варианты модели. Фиксированный порядок ответов мог дать преимущество одной позиции, поэтому результат не устанавливает
-      эффект воздействия на плазму.
+    say_en: The plasma study's strongest blinded image-rating result comes from a single run of one model. A fixed answer
+      order could have favoured one position, so the result does not establish an effect on plasma.
+    say_ru: Самый сильный результат слепой оценки изображений в исследовании плазмы получен в одном запуске одной модели.
+      Фиксированный порядок ответов мог дать преимущество одной позиции, поэтому результат не устанавливает эффект воздействия
+      на плазму.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-blood-plasma:p-best-llm-run-confounded
     supersedes: hyperbolic-blood-plasma.k-best-llm-run-confounded@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-06a739031101690680b1bec3e07b30c9dc800fa055b093875a493980744547b0
+      source_id: s-fdca0c87974fcebc9c236e196883f06343d6b8f5c7c19f290b127b43ccb10070
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-53e9d268b1df24b509d7642be8121471da5e90edbd38076a85886b58a4844d7a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-37cdcc95cbbddff026020ee89a5ac0a778a50c03d1ea2b80cda56220dd21e0c3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-623235e89664f41b221e0b2cf30cea1d2b8db12bb8d68d0dbde145ed8099c047
       relation: cited
       support: unknown
       availability: unknown
@@ -2018,9 +2835,13 @@ statements:
       hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed,
       hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order, hyperbolic-blood-plasma:f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024,
       hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-model-split, hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-per-run-spread.
-      New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+      New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
+      New version 2026-12-25: "a single run mixing model variants" → "a single run of one model (gemini-2.5-flash-lite)":
+      the raw result file names one model, and the report places the model split between the unblinded and the blinded runs;
+      the argument record of the study still carries the old words.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.k-other-models-at-chance
-  revision: 29a9ed14afffd05800d8af8d756793a678dd47536af7c14e52600937f9f3d09c
+  revision: 9168813a652a8c5f2e5fa44753fa3e609aeb49d0965c5542f57509a938360454
   order:
   - id
   - claim
@@ -2035,27 +2856,65 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of
-      19, "suggestive but inconclusive", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution
-      or on tube-context cues.'
+    claim: 'No CV/ML model is significantly above the 33.3 % chance level on the 19 sets: the best, the DINOv2 probe, scores
+      9 of 19 (47.4 %, "suggestive but inconclusive", p = 0.1462), BiomedCLIP 7 of 19, the two SigLIP2 models 6 and 5 of 19.
+      Cropping to the plasma lowers DINOv2 from 47.8 % to 34.3 %: tube context contributes to its signal. In the comparative
+      blinded mode the other LLM providers picked channel 19 in 23.6 % (GPT-5), 33.3 % (Groq), 36.4 % (Perplexity) and 44.4
+      % (Mistral, 512 px) of verdicts; in the batch mode GPT-5 gave 46.7 % and Perplexity 53.3 % (15 verdicts each).'
     status: stated
     external: 'no'
-    say_en: The plasma study record places the other blinded language-model results and all computer-vision and machine-learning
-      results at or below chance. It describes the strongest computer-vision result as suggestive but inconclusive.
-    say_ru: В записи исследования плазмы результаты остальных языковых моделей при слепой оценке и всех моделей компьютерного
-      зрения и машинного обучения находятся на случайном уровне или ниже. Лучший результат компьютерного зрения охарактеризован
-      как указание на возможную закономерность без убедительного подтверждения.
+    say_en: In the plasma study's reports no computer-vision model is significantly above chance; the best one scored 9 of
+      19 (p = 0.1462), which the report calls suggestive but inconclusive. In the comparative blinded mode the language models
+      other than Gemini picked channel 19 in 23.6% to 44.4% of verdicts against a chance level of 33.3%; in the batch mode
+      two of them gave 46.7% and 53.3% on 15 verdicts each.
+    say_ru: По отчётам исследования плазмы ни одна модель компьютерного зрения не показала результата значимо выше случайного;
+      лучшая дала 9 из 19 (p = 0,1462), и отчёт называет это указанием на возможный сигнал без убедительного подтверждения.
+      В сравнительном слепом режиме языковые модели, кроме Gemini, выбирали канал 19 в 23,6–44,4 % вердиктов при случайном
+      уровне 33,3 %; в пакетном режиме две из них дали 46,7 % и 53,3 % на 15 вердиктах каждая.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-blood-plasma:p-other-models-at-chance
     supersedes: hyperbolic-blood-plasma.k-other-models-at-chance@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-6091116451466b221f0a02e9bff7cc7adbdb83c7863175fae211b22fb737585b
+      source_id: s-aa07a4d9d9cb4c0cc1f245bd2085b7ecae69413f753028913fa5c78971ca4cd6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-faedf4361a1035c3d1ffcf30d953d458db8543eda0743a94f38c58faef92c1b8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e46ee82ed96a1ce8d6179f2185e983486d7e4b185d9f008fa72bf294e6dd22f8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4eb523984b20d61fc434f11e0be73bd2c23cc6eb4d3c26760fcf12c903b97209
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8335ebebe24cae29d9dcfd098403d489cd5aaa89e19e4e6aa89589df44c43de3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0e034f7b35371356c927c4b71417b9f262a2a23f23c66c1664087e3cd4f81bd8
       relation: cited
       support: unknown
       availability: unknown
@@ -2076,7 +2935,12 @@ statements:
       hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-cv-p05-anomaly, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant,
       hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context, hyperbolic-blood-plasma:f-design-protocol-prereg-review-best-cv-result-inconclusive,
       hyperbolic-blood-plasma:f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant …. New version 2026-12-21
-      (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+      (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New version 2026-12-25:
+      ''At or below chance'' and the explanation of the above-chance results are contradicted by the study''s reports: DINOv2
+      47.4 % and BiomedCLIP 36.8 % are above 33.3 % (not significantly), and Perplexity and GPT-5 exceed it at full resolution.
+      Pointer knowledge/argument.yaml:152 (the study''s later summary, which still has the old wording, at :153) -> the two
+      reports it summarises.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test
   revision: f53476c52bb660b0c611544452abbeba246e62db4a140ac26532ef15e60c6193
   order:
@@ -2139,7 +3003,7 @@ statements:
       (round 4 narrowing): EN list reworded so that "inconsistent photo angles and unblinded ratings" are not read as things
       that lack validation (parity with RU). Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
 - id: hyperbolic-blood-plasma.k-sources
-  revision: 23716a73e16be2a096b2031b4bc7d02cc036ad7ba05bfa94a264a70529b3ec15
+  revision: a612bbbb157d14f8822fb9ef0f6b9ce09b3dd2faff33ced66eff654ae2bddebe
   order:
   - id
   - claim
@@ -2155,6 +3019,7 @@ statements:
   - supersedes
   - origin
   - also
+  - verified_by
   assertion:
     claim: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
       19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
@@ -2167,7 +3032,7 @@ statements:
       unknown 1.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-blood-plasma
     supersedes: null
@@ -2187,7 +3052,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-a77f3fb5dd5105008b64b1c11711b2e329ca97d1675eb17cc766f18b503ce8f7
+    - source_id: s-6f3857001b70a2c56388c915b9552e6df4e38bea912dd96f902411d9de9feb66
       relation: cited
       support: unknown
       availability: unknown
@@ -2204,9 +3069,12 @@ statements:
     note: 'ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet. pointer fixed 2026-12-21 (round
       4): sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:1 -> sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
       [also sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/sources.yaml:3, tools/import_corners.py:114-121].
-      Counts only the sources used by the core findings (tools/import_corners.py:114-121); all 20 are ASRP-linked and appraised.'
+      Counts only the sources used by the core findings (tools/import_corners.py:114-121); all 20 are ASRP-linked and appraised.
+      New version 2026-12-25: Pointer tools/import_corners.py:117-127 -> 117-127 (the counting starts at line 117 and the
+      sentence is built at lines 125-127); all totals recounted from the two files and unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.k-context
-  revision: a99c28c430d4866933c32b40c4eb9842e0a89e62031079141f17fd6e28904295
+  revision: cf3c81da3a147e95cc69082fba11ea30c93be92dcf2c27ca12b239b4184341ea
   order:
   - id
   - claim
@@ -2221,36 +3089,37 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
-    claim: 'No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma;
-      the OSF registration and the patent application are by the same group. The supporting works are general: LLM option-order
-      bias and false-positive risk from small, flexible analyses back the corner''s reading that a fixed A/B/C map and one
-      uncorrected p = 0.027 do not show an effect. No work against the thesis is listed: studies of other fields and exposures
-      on coagulation or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and
-      were removed on review. OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite
-      only.'
+    claim: 'The literature search recorded on 2026-12-07 found no independent literature on hyperbolic-field emitters, "time
+      acceleration" or their effect on plasma; the OSF registration and the patent application are by the same group. The
+      supporting works are general: LLM option-order bias and false-positive risk from small, flexible analyses back the corner''s
+      reading that a fixed A/B/C map and one uncorrected p = 0.027 do not show an effect. No work against the thesis is listed:
+      studies of other fields and exposures on coagulation or fibrinolysis (occupational, static magnetic) do not bear on
+      whether this study shows an effect and were removed on review. OpenAlex was unavailable (daily budget used), so the
+      search used PubMed, arXiv and DataCite only.'
     status: stated
     external: 'no'
-    say_en: 'No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma;
-      the OSF registration and the patent application are by the same group. The supporting works are general: LLM option-order
-      bias and false-positive risk from small, flexible analyses back the corner''s reading that a fixed A/B/C map and one
-      uncorrected p = 0.027 do not show an effect. No work against the thesis is listed: studies of other fields and exposures
-      on coagulation or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and
-      were removed on review. OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite
-      only.'
-    say_ru: 'Независимой литературы о гиперболических излучателях, «ускорении времени» и их влиянии на плазму нет; регистрация
-      OSF и патентная заявка принадлежат той же группе. Поддерживающие работы общие: смещение LLM по порядку вариантов и риск
-      ложных срабатываний при малых гибких анализах подтверждают вывод корпуса, что фиксированная карта A/B/C и одно нескорректированное
-      p = 0,027 не показывают эффекта. Работ против тезиса нет: исследования других полей и экспозиций на свёртывание или
-      фибринолиз (профессиональные, статическое магнитное поле) не относятся к вопросу, показывает ли это исследование эффект,
-      и убраны при проверке. OpenAlex был недоступен (дневной лимит исчерпан), поэтому поиск шёл только по PubMed, arXiv и
-      DataCite.'
+    say_en: 'The literature search recorded on 2026-12-07 found no independent literature on hyperbolic-field emitters, "time
+      acceleration" or their effect on plasma; the OSF registration and the patent application are by the same group. The
+      supporting works are general: LLM option-order bias and false-positive risk from small, flexible analyses back the corner''s
+      reading that a fixed A/B/C map and one uncorrected p = 0.027 do not show an effect. No work against the thesis is listed:
+      studies of other fields and exposures on coagulation or fibrinolysis (occupational, static magnetic) do not bear on
+      whether this study shows an effect and were removed on review. OpenAlex was unavailable (daily budget used), so the
+      search used PubMed, arXiv and DataCite only.'
+    say_ru: 'Поиск литературы, записанный 2026-12-07, не нашёл независимых работ о гиперболических излучателях, «ускорении
+      времени» и их влиянии на плазму; регистрация OSF и патентная заявка принадлежат той же группе. Поддерживающие работы
+      общие: смещение LLM по порядку вариантов и риск ложных срабатываний при малых гибких анализах подтверждают вывод корпуса,
+      что фиксированная карта A/B/C и одно нескорректированное p = 0,027 не показывают эффекта. Работы против тезиса в списке
+      не указаны: исследования других полей и экспозиций на свёртывание или фибринолиз (профессиональные, статическое магнитное
+      поле) не относятся к вопросу, показывает ли это исследование эффект, и убраны при проверке. OpenAlex был недоступен
+      (дневной лимит исчерпан), поэтому поиск шёл только по PubMed, arXiv и DataCite.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-blood-plasma:t-main
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.k-context@2026-12-07
   measurement: {}
   evidence:
     source:
@@ -2268,9 +3137,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-    note: 'Independent literature for the thesis: 5 for, 0 against (ADR-0007 D8; a sample, not a full review).'
+    note: 'New version 2026-12-25: "no independent literature exists" was narrowed to what the search recorded on 2026-12-07
+      found, because it covered only PubMed, arXiv and DataCite. The list has 5 works for the reading and 0 against; it is
+      a sample, not a full review.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.donor-files-under-review
-  revision: fbff19a26836f339d4b3d543547a789bc05b937543c7021fa27a280cf1fe7138
+  revision: 03d2b69660c7514e3c65de704675b131f020e679013a05994792d6ee1a8d83bd
   order:
   - id
   - claim
@@ -2285,22 +3157,49 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The study's donor-level files are under review; its showcase pages carry aggregates only.
+    claim: The study's ethics page says that its donor-level files should be treated as restricted, that a review of them
+      is needed, and that the study's pages carry aggregates only; other pages of the study do show photograph counts and
+      shares per anonymous donor code.
     status: stated
     external: caveat
-    say_en: Donor-level files of the plasma study are under review; use aggregates only.
-    say_ru: Файлы по отдельным донорам исследования плазмы на проверке; использовать только агрегаты.
+    say_en: The ethics page of the ASRP blood plasma study says that its donor-level files should be treated as restricted,
+      that a review of them is needed, and that the study's pages carry aggregates only; other pages of the study do show
+      photograph counts and shares per anonymous donor code.
+    say_ru: На странице об этике исследования плазмы крови ASRP сказано, что с файлами по отдельным донорам следует обращаться
+      как с материалом ограниченного доступа, что нужна их проверка и что на страницах исследования даны только агрегаты;
+      при этом на других страницах исследования показаны число и доли фотографий по анонимным кодам доноров.
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-19
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.donor-files-under-review@2026-12-19
   measurement: {}
   evidence:
     source:
       source_id: s-adfac9e90b3b5373700950375f81bd6372a05f5ee43effe7b67a4f955cf6acde
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f1aae5c1a85b50a41fb2c0767e48849d1e35c7d5bcc5e0255d95cf3ae7135260
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-77fb2a74f8bfaa320afba8dcdb8a73db044e9f06f7613899a5d7a84bb3bdde07
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-418eae825403e3539d386139e1ca34b5e35c9e461a3b6dbec837028acbb415c3
       relation: cited
       support: unknown
       availability: unknown
@@ -2314,7 +3213,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-    note: Short public form of the study's own ethics note (red-team fix, ADR-0009); details are in the closed module.
+    note: 'Short public form of the study''s own ethics note (red-team fix, ADR-0009); details are in the closed module. New
+      version 2026-12-25: ''Are under review'' -> ''a review is needed'': the page does not say that a review has started
+      (current page checked 2026-12-25, same wording); reference for the aggregates added (ETHICS.md:13). When quoting the
+      study, use aggregates only. Also: "The study''s showcase pages carry aggregates only" stood as a fact; it is the ethics
+      page''s own statement, so it is now attributed to that page, and the photograph counts and shares per anonymous donor
+      code that other pages of the study show are named (references RESULTS.md:39 and DATA.md:50 added).'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.reanalysis-tail
   revision: d7e864e9694235c1eca0764cc8e03abbe6d70dacdd4c83d221b2ab332128d50f
   order:
@@ -2399,7 +3304,7 @@ statements:
       6) and article 003 name a one-sided binomial test at 33.3%. guide/OPEN.md:30 of the study still says that the method
       is not stated.'
 - id: hyperbolic-blood-plasma.reanalysis-selection
-  revision: 490e31d24b7c72f8f231e60698c7f1d08ebecd840357fccad54bcdc026e8f83f
+  revision: 1a88d61cd9a9595664ed55c54b704d6ac5db5e460c90d9ad7aa7a3af28504af0
   order:
   - id
   - claim
@@ -2415,6 +3320,8 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - verified_by
+  - note
   assertion:
     claim: For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting
       the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
@@ -2423,13 +3330,13 @@ statements:
     say_en: For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting
       the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
     say_ru: Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072.
-      Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен.
+      Для самой частой метки p = 0,072215. Это условные расчёты, а не свидетельство физиологического эффекта.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.reanalysis-selection@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -2440,7 +3347,7 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-357a884d59e37d9d6fa578895407ca2204930646a5cc5921249f4275709fb56e
+    - source_id: s-65125ba4ac21f14a82f6e86e5caa0763502c6341af1c4caa53be246d8aaa84d0
       relation: cited
       support: unknown
       availability: unknown
@@ -2459,8 +3366,13 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The second reference pointed to this memory''s own fact file, which is not independent
+      evidence; it is replaced by guide/RESULTS.md:93 of the study, which gives the same one-sided probability rounded to
+      0.024. The value 0.072215 is a calculation: three times 0.024072, because two labels cannot both reach 11 of 19 votes.
+      The last sentence of the Russian line now says the same as the English one.'
 - id: hyperbolic-blood-plasma.current-status
-  revision: 38efdd7594f06d9944b8bcad18c93cea613a2f15b368bfd7ce8e6dc6e562daa4
+  revision: 8165992a8e8bde34cfff93e005e4a9158a416d44c031e8288fa77c2c0ab382a5
   order:
   - id
   - claim
@@ -2474,25 +3386,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are
       collected and scored, clotting parameters are not measured.
     status: proven
     external: caveat
-    say_en: The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are
-      collected and scored, clotting parameters are not measured.
-    say_ru: Исследование называет себя активным и предварительным, содержание обновлено 26 марта 2026 года; пилотные снимки
-      собраны и оценены, параметры свёртываемости не измерены.
+    say_en: The ASRP Hyperbolic Field Blood Plasma Study calls itself active research, preliminary, content last updated 26
+      March 2026; pilot photographs are collected and scored, clotting parameters are not measured.
+    say_ru: Исследование ASRP «Hyperbolic Field Blood Plasma Study» (плазма крови) называет себя активным и предварительным,
+      содержание обновлено 26 марта 2026 года; пилотные снимки собраны и оценены, параметры свёртываемости не измерены.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-70fa8e8a919d80094f9caeac83e589a5d8198ddcb32c1db1d3294b4276a79bf0
+      source_id: s-e5b62662f90008333391831257c1cd64eed1b3a8035748fe480a2e70c5842b92
       relation: cited
       support: unknown
       availability: unknown
@@ -2505,8 +3419,23 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-65ba7482247fbc03ba155708fdd94ff554e85d3e98dc9e1a645648670c0044ad
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4c8dfb6ad764b775d4e54ee96030b0361168429709a19afbaaace4ca5e855cb5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: ec48335cedfca72c8c181647e88e7a811612ec1a880d972b4bafdf96805a29fb
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer README.md:13 -> :19 (the README was rearranged); lines 46 and 49 added for the
+      photographs and the missing clotting measurements; the quotes now name the study.'
+checksum: 290a55d2197d4dbe146d6f28c0e472a8716d6772dfd49b464c980e1c3bd1ec8f

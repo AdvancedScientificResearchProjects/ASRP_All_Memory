@@ -10,7 +10,9 @@ metadata:
 sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
   s-0e2078a5e500e0364c70ed855febe820fcff8e32929c51621e480b74b8ee9c1f: sources/research-hub/metadata.yaml:484-637
-  s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
+  s-adcb963e61312f2fce939ac070bfca282348c588c40939868ab4556622b2160a: sources/research-hub/metadata.yaml:497-499
+  s-3e0d3736187be86dc3f21aa0c598af3532749c86f73e6fd31fe2d17bfbee98a2: sources/science-documents/documents/inspira-x/content.en.md:27-119
+  s-4e8af82b02f07d56f7b552a32cced154050a0c47e6b85d0af9660368cb891e12: sources/science-documents/documents/inspira-x/README.md:9-18
   s-4885041fc52c07f0e15e18114d746111cc2f5bf27faf1a4f0cf2d670441e06bc: sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:34
   s-974f05aa20f12d6d853edf278f174e271c51d7e463e8196c964dc7afae7c82f2: sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:27
   s-4130fd255f6e14801ab0a857a388b1bf101e5e80f1065f2f1f55cc88e0cd3bd5: sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:33
@@ -20,9 +22,10 @@ sources:
   s-e2b1b4d8f448970613a5d4e90a80120ecd0d300010d4c654b4a8599850291825: sources/research-hub/docs/studies/inspira-x.md:26
   s-ec263923315faa0d4acf1e5fe44195d3c1735f15051f216a64f555dc9aaf0fe6: sources/ecosystem-map/README.md:304
   s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
+  s-9a81dacdd2b736836b06777f329bb3a975235e656c3f900519a7d3157c2b2e2d: sources/science-documents/README.md:9
 statements:
 - id: inspira-x.k-2
-  revision: 26d8c5bccbb12ac007ad8524fdfa0c6424c7057ebe9e1dce951d7e81c8fa4132
+  revision: 9407021571422b288f843e5839d524d3d119ab1dd43759644a6cdceb38832681
   order:
   - id
   - claim
@@ -38,22 +41,21 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: The Research Hub lists one publication for Inspira-X, an ASRP Science article without independent review (DOI 10.66082/asrp-2026-001).
     status: stated
     external: 'no'
     say_en: ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research
-      Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest
-      support (3 supporting, 0 undermining findings).
+      Hub lists it as the sole publication for this project and reports no independent review.
     say_ru: Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном
-      хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту
-      ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
+      хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:inspira-x:p-2
-    supersedes: inspira-x.k-2@2026-12-07
+    supersedes: inspira-x.k-2@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -85,9 +87,12 @@ statements:
       review 2026-12-21: say names ASRP''s own imprint and the claim''s ''only paper'' point; the unsourced ''uniqueness not
       proven'' sentence dropped; also metadata.yaml:478 -> 473-490. Scope correction 2026-12-21: one entry tagged inspira-x
       in the publications list at hub revision 733df40. The count covers only that list. pointer moved with repin 2026-12-21:
-      sources/research-hub/metadata.yaml:472-625 -> 484-637'
+      sources/research-hub/metadata.yaml:472-625 -> 484-637 New version 2026-12-25: Removed from say_en/say_ru the sentence
+      "E1 as the strongest support (3 supporting, 0 undermining findings)": it is not in the claim or in a cited source, and
+      the public ASRP record of the article lists two undermining findings.'
+    verified_by: agent:relready-2026-12-25
 - id: inspira-x.k-3
-  revision: 7c8fdb0b1c534ec752a9d48b20726e6308e5009389d33945a88cd48db08957a5
+  revision: 7826657c8053fe49be9a076467c3022d8d345e3853b262f7beb2c1f961ed6faf
   order:
   - id
   - claim
@@ -103,6 +108,7 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: The article describes a 77-person before-and-after pilot. It reports neither a comparison group nor device readings,
       so it cannot establish efficacy. The hub judges the validation claim overstated.
@@ -113,7 +119,7 @@ statements:
     say_ru: Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:inspira-x:p-3
     supersedes: inspira-x.k-3@2026-12-07
@@ -127,7 +133,19 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+    - source_id: s-adcb963e61312f2fce939ac070bfca282348c588c40939868ab4556622b2160a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3e0d3736187be86dc3f21aa0c598af3532749c86f73e6fd31fe2d17bfbee98a2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4e8af82b02f07d56f7b552a32cced154050a0c47e6b85d0af9660368cb891e12
       relation: cited
       support: unknown
       availability: unknown
@@ -144,7 +162,10 @@ statements:
     note: 'Global id inspira-x:(closed ASRP materials); supports: inspira-x:(closed ASRP materials) Re-sourced 2026-12-19
       to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New
       version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. pointer
-      moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+      moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25: Pointer metadata.yaml:490
+      (the DOI line) -> 497-499 (the hub judgement); the public article text and its card were added, because the DOI page
+      serves no article text to a plain request.'
+    verified_by: agent:relready-2026-12-25
 - id: inspira-x.kz-2025-0914-1-filing-open
   revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
   order:
@@ -217,7 +238,7 @@ statements:
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:655 -> 667'
 - id: inspira-x.current-status
-  revision: 07f7e37a3d9364e74bc9a907afda42a71e499cf1e2fc38b0de30cd214fa727d9
+  revision: 677c88a8443c08299568f45bd72db43f49481aeb6b9aa4db43e5073fe8e7c9bc
   order:
   - id
   - claim
@@ -231,21 +252,26 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The Research Hub lists the study as planned, while the ecosystem map lists the product under active development;
-      one article is self-published under ASRP's own imprint and is not independently reviewed.
+    claim: The Research Hub lists the Inspira-X study as planned, while the ecosystem map lists the Inspira-X product under
+      active development; the one article linked to the study in the Research Hub is self-published under ASRP's own imprint,
+      and no independent peer review of it is documented.
     status: proven
     external: caveat
-    say_en: The Research Hub lists the study as planned, while the ecosystem map lists the product under active development;
-      one article is self-published under ASRP's own imprint and is not independently reviewed.
-    say_ru: Research Hub числит исследование запланированным, а карта экосистемы относит продукт к активной разработке; одна
-      статья издана в собственном импринте ASRP, независимого рецензирования не было.
+    say_en: As of 24 December 2026 the ASRP Research Hub lists the Inspira-X study as planned, while the ASRP ecosystem map
+      lists the Inspira-X product under active development; the one article linked to the study in the Research Hub is self-published
+      under ASRP's own imprint, and no independent peer review of it is documented there.
+    say_ru: На 24 декабря 2026 года Research Hub ASRP числит исследование Inspira-X запланированным, а карта экосистемы ASRP
+      относит продукт Inspira-X к активной разработке; единственная статья, связанная с исследованием в Research Hub, издана
+      в собственном импринте ASRP, и независимое рецензирование этой статьи там не задокументировано.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: inspira-x.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -274,8 +300,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-9a81dacdd2b736836b06777f329bb3a975235e656c3f900519a7d3157c2b2e2d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: ef76f90df6c2fcbfc1c8b4b0d4c8aa3fab64ee491a61b53e98336b8d554f1dd6
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: the study and the product are named, the statuses are dated in the wordings,
+      and ''one article'' is tied to the Research Hub list; the content is unchanged. Also: ''is not independently reviewed''
+      → ''no independent peer review of it is documented'': the journal''s own page says only that peer review is not documented;
+      reference sources/science-documents/README.md:9 added.'
+checksum: 2e1d6fe739b3e641dbc3cbfb56d1fa367fb12364494d314f5a2ecdedcb3c172b

@@ -9,16 +9,17 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-task-force-1996-hrv.reading`
 
-The Task Force paper is a methods standard for heart-rate-variability measurement (time and frequency domain, short 5-minute recordings); it says how to measure and supports no crystal or field effect.
+The Task Force paper sets standards for heart-rate-variability measurement (time- and frequency-domain methods; 5-minute short-term and nominal 24-hour long-term recordings) and also covers its physiological interpretation and clinical use; it does not deal with crystals or their fields and supports no crystal or field effect.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Task Force of the European Society of Cardiology the North A Electrophysiology
 - **Publisher:** Ovid Technologies (Wolters Kluwer Health)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1161/01.CIR.93.5.1043
-- **Say (EN):** The 1996 Task Force paper is an HRV measurement standard, not evidence for any effect.
-- **Говорить (RU):** Стандарт Task Force 1996 — методика измерения ВСР, а не доказательство эффекта.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** The 1996 Task Force paper is a standard for measuring and interpreting heart rate variability; it does not deal with crystals or their fields and is not evidence for a crystal or field effect.
+- **Говорить (RU):** Документ Task Force 1996 года — стандарт измерения и толкования вариабельности сердечного ритма; о кристаллах и их полях в нём речи нет, и доказательством действия кристалла или поля он не служит.
+- **Replaces:** `ref-task-force-1996-hrv.reading@2026-12-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-task-force-1996-hrv.record"></a>
 <a id="ref-task-force-1996-hrv.record"></a>
@@ -27,8 +28,9 @@ The Task Force paper is a methods standard for heart-rate-variability measuremen
 
 Crossref: Circulation 93(5):1043-1065, March 1996; 12 134 citing works in Crossref on 2026-11-20. The standard reference for heart-rate-variability measurement.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1161/01.CIR.93.5.1043
 - **Say (EN):** External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability.
-- **Говорить (RU):** Внешняя работа: Task Force, 1996, Circulation, стандарт измерения вариабельности сердечного ритма.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Task Force, 1996, Circulation 93:1043, стандарт измерения вариабельности сердечного ритма.
+- **Replaces:** `ref-task-force-1996-hrv.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

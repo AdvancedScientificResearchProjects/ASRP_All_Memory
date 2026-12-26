@@ -9,11 +9,16 @@ metadata:
   visibility: public
 sources:
   s-117eed0af6d55ec28fe810c8e9be8d0ef41c78a0f9618a4241571d70eca634f5: https://doi.org/10.31219/osf.io/3k7tn
+  s-0a533d058bfe181b5979544477bfc1a99a6d7787df02b16cca51388276fe1e8f: https://doi.org/10.17605/OSF.IO/ZC23W
+  s-0f4e1154f86760371ca100b4908fcbd5b15d5cf4e17e8335672a2f908cc8de33: https://doi.org/10.17605/OSF.IO/A26JP
   s-8b76e6d77d9f177b2dff4e02a66b29b0410eb5d56558c47ff64afc9a69af2c97: https://osf.io/3k7tn
   s-c6f7acd370fd1a8441df5871e6082c3964769aaa7659a598026ff8e2d26da32c: https://api.crossref.org/works/10.31219/osf.io/3k7tn
+  s-7067918b8aacb9d223a3db3ae0654b5dae03924a002787f95969e69d77774c7b: https://ideas.repec.org/p/osf/osfxxx/3k7tn.html
+  s-e3ca6c25b66352881157edf687d9529846a5ac42311c531ea13575e62b0a112b: https://nep.repec.org/nep-mac/2024-07-29
+  s-49ca99f869cc0a2c1bd60d64b7809f986515441692b854ee5cc83909a8738e80: https://nep.repec.org/nep-pay/2024-07-29
 statements:
 - id: pub-banchenko-business-model.osf-doi
-  revision: 965554e37c5058c9c50a405cc3bce5bad3e5f4df2d96eb111b6934a144741aee
+  revision: c8b8c54896d8f1e526df3332571cbf825e349aa2808daa155b15c22976e6edc9
   order:
   - id
   - claim
@@ -28,21 +33,39 @@ statements:
   - supersedes
   - note
   - verified_by
+  - also
   assertion:
-    claim: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn; no other DOI was found.
+    claim: 'Banchenko Business Model (NFT-funding variant) has the OSF preprint DOI 10.31219/osf.io/3k7tn (posted 2024-06-27).
+      Two related OSF records with the same title have their own DOIs, both registered in May 2023: the registration 10.17605/OSF.IO/ZC23W
+      and the project 10.17605/OSF.IO/A26JP.'
     status: stated
     external: caveat
-    say_en: An OSF preprint (10.31219/osf.io/3k7tn).
-    say_ru: Препринт на OSF (10.31219/osf.io/3k7tn).
+    say_en: The "Banchenko Business Model" is an OSF preprint posted on 27 June 2024 (DOI 10.31219/osf.io/3k7tn); a related
+      OSF registration and an OSF project with the same title, both from May 2023, have their own DOIs.
+    say_ru: «Бизнес-модель Банченко» — препринт на OSF от 27 июня 2024 года (DOI 10.31219/osf.io/3k7tn); у связанных с ним
+      регистрации и проекта на OSF с тем же названием, оба от мая 2023 года, есть свои DOI.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     supersedes: pub-banchenko-business-model.osf-doi@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-117eed0af6d55ec28fe810c8e9be8d0ef41c78a0f9618a4241571d70eca634f5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0a533d058bfe181b5979544477bfc1a99a6d7787df02b16cca51388276fe1e8f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0f4e1154f86760371ca100b4908fcbd5b15d5cf4e17e8335672a2f908cc8de33
       relation: cited
       support: unknown
       availability: unknown
@@ -56,10 +79,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    note: 'New version 2026-12-24: absence stated as a search result.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: absence stated as a search result. New version 2026-12-25: "no other DOI was found" was
+      wrong; Crossref and DataCite list 10.17605/OSF.IO/ZC23W (registration) and 10.17605/OSF.IO/A26JP (project) under the
+      same title.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-banchenko-business-model.osf-2024
-  revision: b2136b759be887cfcfec0f5563acbb61f5f89405a85f9d63a55e6eb056a501ff
+  revision: e6a63f3e29db4ea38e890893e6d22532be157375d7da5ae6df77bb541d621ba3
   order:
   - id
   - claim
@@ -74,21 +99,30 @@ statements:
   - supersedes
   - note
   - verified_by
+  - also
   assertion:
-    claim: Banchenko Business Model, OSF 3k7tn, listed under 2024.
+    claim: Banchenko Business Model, OSF 3k7tn, is a preprint record (Crossref type posted-content, subtype preprint), posted
+      2024-06-27.
     status: stated
     external: caveat
     say_en: The Banchenko Business Model text is an OSF preprint, not a journal article.
     say_ru: Banchenko Business Model — препринт на OSF, не журнальная статья.
   qualifiers:
     as_of: '2024'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: pub-banchenko-business-model.osf-2024@2024
   measurement: {}
   evidence:
     source:
       source_id: s-8b76e6d77d9f177b2dff4e02a66b29b0410eb5d56558c47ff64afc9a69af2c97
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c6f7acd370fd1a8441df5871e6082c3964769aaa7659a598026ff8e2d26da32c
       relation: cited
       support: unknown
       availability: unknown
@@ -102,8 +136,10 @@ statements:
       author: unknown
       publisher: osf.io
       archive: unknown
-    note: 'New version 2026-12-24: "#10" was a row number of an earlier README.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "#10" was a row number of an earlier README. New version 2026-12-25: The claim now states
+      the record type and the exact date (it said only "listed under 2024"), so that it carries what the say lines state;
+      say lines unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27
   revision: e4af5771fdba77d0e7f1f06b6ded93e8fdda72c318efdcf9fb1b76fe95a60436
   order:
@@ -157,4 +193,76 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 9255a609b99ea8b64ca3ef5d2705e6c080382d1b707107fbb1d348b8ccc9957a
+- id: pub-banchenko-business-model.nep-reports-2024-07-29
+  revision: 7104e7722b0fe33ac68e490b901edbb71426ac7a42bf596ff676143326678195
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - note
+  - origin
+  assertion:
+    claim: 'RePEc lists the OSF preprint ''The "Banchenko Business Model"'' (RePEc:osf:osfxxx:3k7tn, DOI 10.31219/osf.io/3k7tn)
+      as announced in two NEP reports of 2024-07-29: NEP-MAC (Macroeconomics), an issue of twenty papers chosen by its editor,
+      and NEP-PAY (Payment Systems and Financial Technology), an issue of 29 papers chosen by its editor; both issue pages
+      list the paper (pages read 2026-12-26). A NEP report announces new working papers that its editor selected by subject:
+      inclusion is not peer review, and the text remains a preprint.'
+    status: proven
+    external: caveat
+    say_en: The editors of two NEP subject reports on new working papers (NEP-MAC and NEP-PAY, issues of 29 July 2024, with
+      20 and 29 papers) included the "Banchenko Business Model" preprint. This is a selection by subject for an announcement
+      list, not peer review, and the text remains a preprint.
+    say_ru: Редакторы двух тематических рассылок NEP о новых работах (NEP-MAC и NEP-PAY, выпуски от 29 июля 2024 года, 20
+      и 29 работ) включили в них препринт «The Banchenko Business Model». Это отбор по теме для рассылки, а не рецензирование,
+      и текст остаётся препринтом.
+  qualifiers:
+    as_of: '2024-07-29'
+    checked: '2026-12-26'
+  provenance:
+    origin: owner:2026-12-26
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-117eed0af6d55ec28fe810c8e9be8d0ef41c78a0f9618a4241571d70eca634f5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-7067918b8aacb9d223a3db3ae0654b5dae03924a002787f95969e69d77774c7b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e3ca6c25b66352881157edf687d9529846a5ac42311c531ea13575e62b0a112b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-49ca99f869cc0a2c1bd60d64b7809f986515441692b854ee5cc83909a8738e80
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    verified_by: agent:relready-2026-12-26
+    note: 'Added 2026-12-26 at the owner''s request. The DOI identifies the work; the three pages in `also` carry the statement:
+      the RePEc card ("This paper has been announced in the following NEP Reports", with NEP-MAC-2024-07-29 and NEP-PAY-2024-07-29
+      listed) and the two issue pages ("twenty papers chosen by", "29 papers chosen by"), all read on 2026-12-26. The pages
+      give no rating of the paper and no share of selected papers; none is stated here.'
+checksum: 036e705b22a6cc6e0bb034da48c318e5cd7ca7b2d8fa9bafac25699df0beaf68

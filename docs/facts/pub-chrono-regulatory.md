@@ -9,43 +9,45 @@ Around these facts: [story page](../../pages/projects/pub-chrono-regulatory.md) 
 
 ### `pub-chrono-regulatory.caveat-affiliation-proprietary`
 
-Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication is excluded by the authors' own words.
+The authors disclose that they are affiliated with ASRP LLP, which the article names as the rights holder of application KZ 2025/1095.1; the public patent card says the application was filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 2026-06-06). The emitter is proprietary; in the authors' own words, independent reproduction by an external group from the published data is precluded.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The authors are affiliated with the patent applicants; independent replication is not possible.
-- **Говорить (RU):** Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Say (EN):** The authors disclose a conflict of interest over the device used: they are affiliated with ASRP LLP. ASRP's public patent card says that the application for this device was filed by ASRP researchers as individuals (as of 6 June 2026). By the article's own statement, an outside group cannot reproduce the work from the published data.
+- **Говорить (RU):** Авторы раскрывают конфликт интересов, связанный с использованным устройством: они аффилированы с ТОО ПНИР (ASRP LLP). В публичной патентной карточке ASRP сказано, что заявку на это устройство подали исследователи ASRP как физические лица (по состоянию на 6 июня 2026 г.). Как сказано в самой статье, сторонняя группа не может воспроизвести работу по опубликованным данным.
+- **Replaces:** `pub-chrono-regulatory.caveat-affiliation-proprietary@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.caveat-no-ethics"></a>
 <a id="pub-chrono-regulatory.caveat-no-ethics"></a>
 
 ### `pub-chrono-regulatory.caveat-no-ethics`
 
-Article 003 says in its section 10 that no ethics-committee approval and no documented informed donor consent are on record for the blood-plasma line (seven donors); the authors do not claim an approval they cannot confirm.
+Article 003 (June 2026) says in its section 10 that, at the time of report preparation, the available project documentation contained no records of ethics-committee approval or of documented informed donor consent for the blood-plasma line (seven donors); the authors do not claim an approval they cannot confirm.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-22 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Article 003 itself says no ethics-committee approval and no documented donor consent are on record for its plasma experiment.
-- **Говорить (RU):** В самой статье 003 сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-22
+- **Say (EN):** Article 003 itself (June 2026) says that, when the report was prepared, the available project documentation contained no records of ethics-committee approval or of documented informed donor consent for its plasma experiment.
+- **Говорить (RU):** В самой статье 003 (июнь 2026 года) сказано, что на момент подготовки отчёта в доступной проектной документации не было записей об одобрении этического комитета и о задокументированном информированном согласии доноров для опыта с плазмой.
+- **Replaces:** `pub-chrono-regulatory.caveat-no-ethics@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
 <a id="pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
 
 ### `pub-chrono-regulatory.caveat-p-0.027-multiplicity`
 
-Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%), says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published: the one-sided binomial test at 33.3% that the article names gives 0.024.
+Article 003 prints p = 0.027 for its only significant blinded plasma detector (one language model, Gemini 2.5 Flash, picked the CH19 sample as the most coagulated in 11 of 19 photo sets, chance level 33.3%), says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published: the one-sided binomial test at 33.3% that the article names gives 0.024.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The plasma result is exploratory and does not survive correction for multiple comparisons. The article prints p = 0.027; the one-sided binomial test it names gives 0.024 for 11 of 19 when recalculated.
-- **Говорить (RU):** Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения. В статье напечатано p = 0,027; названный в ней односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024.
+- **Say (EN):** The plasma result is exploratory and does not survive correction for multiple comparisons: in a blinded comparison one language model picked the CH19 sample as the most coagulated in 11 of 19 photo sets (chance level 33.3%). The article prints an uncorrected p = 0.027; the one-sided binomial test it names gives 0.024 when recalculated.
+- **Говорить (RU):** Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения: при слепом сравнении одна языковая модель назвала образец CH19 самым свернувшимся в 11 из 19 наборов фотографий (уровень случайности 33,3%). В статье напечатано p = 0,027 без поправки; названный в ней односторонний биномиальный тест при пересчёте даёт 0,024.
 - **Replaces:** `pub-chrono-regulatory.caveat-p-0.027-multiplicity@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.caveat-plants-rct-empty"></a>
 <a id="pub-chrono-regulatory.caveat-plants-rct-empty"></a>
@@ -54,34 +56,34 @@ Article 003 prints p = 0.027 for its only significant blinded plasma detector (1
 
 The planned plant RCT was not run — all 13 cells are empty.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The article's abstract reports plant measurements (a preliminary self-reported biomass measurement and a microscopy comparison it calls a preliminary, non-confirmatory signal); it gives no result of a randomized plant comparison.
 - **Говорить (RU):** В аннотации статьи есть измерения на растениях (предварительный самоотчётный замер биомассы и сравнение по микроскопии, которое статья называет предварительным, не подтверждающим сигналом); результата рандомизированного сравнения на растениях в ней нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.caveat-yeast-ch17"></a>
 <a id="pub-chrono-regulatory.caveat-yeast-ch17"></a>
 
 ### `pub-chrono-regulatory.caveat-yeast-ch17`
 
-Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
+The +83% for yeast channel CH17 is the difference from control in mean cell count per 100x microscope field, in cycles 2 and 3 of three. Cycle 1 has no such count: by another measure (share of the image covered by cells) and under a different imaging protocol, CH21 was the densest and CH17 second, which the article calls an inversion of the order.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The yeast CH17 figure of +83% is a difference in image cell counts from two of three cycles. Cycle 1 reverses the order.
-- **Говорить (RU):** Для дрожжей показатель CH17 +83% — разница в счёте клеток на снимках в двух из трёх циклов. В первом порядок обратный.
-- **Replaces:** `pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Say (EN):** The yeast CH17 figure of +83% is a difference from control in mean cell count per microscope field, from two of three cycles. Cycle 1 has no such count; by a different measure, the share of the image covered by cells, another channel (CH21) was the densest there.
+- **Говорить (RU):** Для дрожжей показатель CH17 +83% — разница с контролем в среднем числе клеток на поле микроскопа, по двум из трёх циклов. В первом цикле такого счёта нет; по другому показателю, доле снимка, занятой клетками, самым плотным там был другой канал (CH21).
+- **Replaces:** `pub-chrono-regulatory.caveat-yeast-ch17@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
 <a id="pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
 
 ### `pub-chrono-regulatory.doi-first-hyperbolic-pub`
 
-'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (combined report on three experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003; on the website since 2026-07-19, Crossref deposit date 2026-07-18.
+'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (combined report on three experimental studies, 4 authors) has self-published DOI 10.66082/asrp-2026-003; asrp.science dates it 2026-07-19. The DOI was registered with Crossref on 2026-07-19. ASRP's own journal files give 2026-07-18 as the publish date in that deposit; the public Crossref record shows no publication date (checked 2026-12-25).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-07-19 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -89,7 +91,7 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 - **Say (EN):** Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
 - **Говорить (RU):** Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано.
 - **Replaces:** `pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.nine-limitations"></a>
 <a id="pub-chrono-regulatory.nine-limitations"></a>
@@ -98,11 +100,11 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
 Section 8 lists nine limitations: small samples; pseudoreplication; no independent biological reference (no haematology, no OD600, no viability stain); imaging confounds; label priming; the plant part; the closed emitter ('independent reproduction by an external group from the published data is precluded - this is the principal structural limitation'); the reading instrument (AI models that 'change and become obsolete'); and the scale gap. The reference list has 53 entries.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed.
 - **Говорить (RU):** Статья перечисляет девять ограничений собственной работы; главное — посторонние пока не могут её воспроизвести, потому что устройство не раскрыто.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.percipient-at-chance"></a>
 <a id="pub-chrono-regulatory.percipient-at-chance"></a>
@@ -111,11 +113,11 @@ Section 8 lists nine limitations: small samples; pseudoreplication; no independe
 
 Not for outside use (status: documented): A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: documented): A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.plants-biomass-and-microscopy"></a>
 <a id="pub-chrono-regulatory.plants-biomass-and-microscopy"></a>
@@ -128,75 +130,80 @@ Not for outside use (status: documented): Not for outside use as a result: the p
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: documented): Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.plasma-method-as-stated"></a>
 <a id="pub-chrono-regulatory.plasma-method-as-stated"></a>
 
 ### `pub-chrono-regulatory.plasma-method-as-stated`
 
-Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, pooled and split into two controls (1.5 m from the emitters), one CH19 and one CH21 sample; exposure about 1 h 12 min at 17 C; smartphone time-lapse, one frame per 5 min for 24-48 h; final dataset 101 photographs. Four analysis passes, the main one a blinded panel of language models (channels renamed A/B/C, 164 verdicts). The headline 78 % / 65 % / 41 % clot frequencies come from the unblinded pass.
+Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, plasma from four tubes pooled and distributed into four samples: two controls (1.5 m from the emitters), one CH19 and one CH21; exposure about 1 h 12 min at 17 C; smartphone time-lapse, one frame per 5 min for 24-48 h; final dataset 101 photographs. Four analysis passes, the main one a blinded panel of language models (channels renamed A/B/C, 164 verdicts). The headline clot frequencies, 78 % for CH19, 65 % for control and 41 % for CH21, come from the unblinded pass (Claude Opus 4.6, pooled count, 55 photos).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which.
-- **Говорить (RU):** В пилоте с плазмой фотографии пробирок оценивали модели ИИ, читающие изображения, которые не знали, какая пробирка какая.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In the plasma pilot, the main scoring of the tube photographs was done by image-reading AI models under letter codes, without being told which tube was which; the headline clot frequencies come from a separate pass in which the model was not blinded.
+- **Говорить (RU):** В пилоте с плазмой основную оценку фотографий пробирок делали модели ИИ, читающие изображения: каналы были обозначены буквами, и моделям не сообщали, какая пробирка какая. Главные цифры частоты сгустков взяты из отдельного прохода, где модель не была ослеплена.
+- **Replaces:** `pub-chrono-regulatory.plasma-method-as-stated@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.priming-finding"></a>
 <a id="pub-chrono-regulatory.priming-finding"></a>
 
 ### `pub-chrono-regulatory.priming-finding`
 
-The article reports label priming as a finding of its own: one model 'never selected the control (0/15)' and gave '53% CH19' on identical photos in the blinded batch run 'versus 0% in the unblinded mode'; 'unblinded prompts invert the verdicts'. It concludes 'Blinding here is not a formality but a necessary condition'.
+The article reports label priming as a finding of its own: one model, Perplexity Sonar Pro, 'never selected the control (0/15)' and gave '53% CH19' on identical photos in the blinded batch run 'versus 0% in the unblinded mode (significance not reached)'. It says that 'unblinded prompts invert the verdicts owing to label priming' and adds in the English text that 'this is statistically significant for only one detector out of six (Gemini)'. It concludes 'Blinding here is not a formality but a necessary condition'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts.
-- **Говорить (RU):** Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The article reports that the verdicts of AI models changed when the prompts were not blinded. Its strongest example is one model: on the same photos it chose the CH19 sample in 53% of cases (8 of 15) in the blinded run and in 0% in the unblinded mode; statistical significance was not reached. The article calls blinding a necessary condition.
+- **Говорить (RU):** В статье сообщается, что оценки моделей ИИ менялись, когда запросы не были ослеплены. Самый сильный пример в ней — одна модель: на одних и тех же фото она выбирала образец CH19 в 53% случаев (8 из 15) при слепой оценке и в 0% при неслепой; статистическая значимость не достигнута. Слепую оценку статья называет необходимым условием.
+- **Replaces:** `pub-chrono-regulatory.priming-finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.published-2026-07-19"></a>
 <a id="pub-chrono-regulatory.published-2026-07-19"></a>
 
 ### `pub-chrono-regulatory.published-2026-07-19`
 
-Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19 - first publication on the hyperbolic field; Crossref deposit carries 2026-07-18.
+The article with DOI 10.66082/asrp-2026-003 (Issue No. 3) is dated 2026-07-19 on asrp.science; of the three articles listed in ASRP's own self-published journal it is the first and only one on the hyperbolic field. Its DOI was registered with Crossref on 2026-07-19; per the journal's public repository, the publish date given in the deposit was 2026-07-18.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-19 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-07-19 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published journal.
-- **Говорить (RU):** Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** The first article on the hyperbolic field in ASRP's own self-published journal is dated 19 July 2026 on asrp.science.
+- **Говорить (RU):** Первая статья о гиперболическом поле в собственном журнале ASRP (самиздат) датирована на asrp.science 19 июля 2026 г.
+- **Replaces:** `pub-chrono-regulatory.published-2026-07-19@2026-07-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.rejects-water-memory-morphic"></a>
 <a id="pub-chrono-regulatory.rejects-water-memory-morphic"></a>
 
 ### `pub-chrono-regulatory.rejects-water-memory-morphic`
 
-Section 7 explicitly sets aside popular notions: that intention, words or music alter freezing water, 'morphic resonance' and the 'pyramid effect' 'have no scientific confirmation and are not used here as evidence', citing Cowan et al. 2005 (hydrogen-bond correlations decay within about 50 fs), Ivanitskii and Narimanov 2002 and Maddox 1981.
+Section 7 explicitly sets aside popular notions: that 'intention', words or music alter the structure of freezing water, and that 'morphic resonance' or a 'shape effect' transfers a pattern, 'have no scientific confirmation and are not used here as evidence'. It says that the physics of hydrogen bonds rules out long-term 'memory' of water (correlations decay within about 50 fs, Cowan et al. 2005), that the 'pyramid effect' is explained by ordinary thermal physics (Ivanitskii and Narimanov 2002), and that the morphic-resonance hypothesis has been rejected as failing to meet the criteria of science (Maddox 1981).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case.
-- **Говорить (RU):** Статья прямо говорит, что «память воды» и «морфический резонанс» не имеют научного подтверждения и в её доводы не входят.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The 2026 ASRP report on the hyperbolic field says outright that 'morphic resonance' has no scientific confirmation and is not used as evidence, and that the physics of hydrogen bonds rules out a long-term 'memory' of water.
+- **Говорить (RU):** В отчёте ASRP 2026 года о гиперболическом поле прямо сказано, что «морфический резонанс» не имеет научного подтверждения и не используется как доказательство, а физика водородных связей исключает долговременную «память» воды.
+- **Replaces:** `pub-chrono-regulatory.rejects-water-memory-morphic@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.scale-gap-radical-pair"></a>
 <a id="pub-chrono-regulatory.scale-gap-radical-pair"></a>
 
 ### `pub-chrono-regulatory.scale-gap-radical-pair`
 
-The article places itself against mainstream physics: the only accepted mechanism for weak-field bioeffects (radical pairs) bounds plausible effects at about 10 ppm or lower (Hore 2019, eLife 8:e44179), 'orders of magnitude below the magnitudes observed here (+83% in yeast, +55% in nuclei), and this scale gap remains unexplained'. It adds that the term 'hyperbolic field' has an established physical meaning only in hyperbolic metamaterials and that the channel names 'are software identifiers, not physics'.
+The article sets its results against mainstream physics: the mechanism it calls the only physically plausible one for weak-field bioeffects (radical pairs) is estimated to bound effects at weak (ELF) fields at about 10 ppm or lower (Hore 2019, eLife 8:e44179), 'orders of magnitude below the magnitudes observed here (+83% in yeast, +55% in nuclei), and this scale gap remains unexplained'. It adds that the term 'hyperbolic field' has a correct physical meaning only in hyperbolic metamaterials and that the channel names are 'software identifiers', not that physics.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution.
-- **Говорить (RU):** Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In the 2026 ASRP report on the hyperbolic field, the authors write that the best-substantiated known mechanism of weak-field action (radical pairs) allows effects of only about 10 parts per million or lower, that the effects they report are orders of magnitude larger, and that this unexplained gap is a reason for caution.
+- **Говорить (RU):** В отчёте ASRP 2026 года о гиперболическом поле авторы пишут, что наиболее обоснованный известный механизм действия слабых полей (радикально-парный) допускает эффекты лишь порядка 10 миллионных долей или ниже, что описанные ими эффекты на порядки больше и что этот необъяснённый разрыв — повод для осторожности.
+- **Replaces:** `pub-chrono-regulatory.scale-gap-radical-pair@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.self-verdict-not-proof"></a>
 <a id="pub-chrono-regulatory.self-verdict-not-proof"></a>
@@ -205,21 +212,23 @@ The article places itself against mainstream physics: the only accepted mechanis
 
 The article's own verdict, in the abstract and again in the conclusion: 'This is a reproducible but preliminary cross-system signal, not proof' and 'This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference, and a fully populated RCT design'.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The authors themselves call the result 'a signal, not proof'.
-- **Говорить (RU):** Сами авторы называют результат «сигналом, а не доказательством».
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The authors of ASRP's self-published 2026 combined report on the hyperbolic field in blood plasma, yeast and plants write of its result: "This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference, and a fully populated RCT design".
+- **Говорить (RU):** Авторы сводного отчёта ASRP 2026 года о гиперболическом поле в плазме крови, дрожжах и растениях (издан самой ASRP) пишут о его результате: «Это не доказательство, а сигнал, требующий расширения выборки, единых протоколов съёмки, независимого эталона и заполненного дизайна РКИ».
+- **Replaces:** `pub-chrono-regulatory.self-verdict-not-proof@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-chrono-regulatory.yeast-numbers-and-negative"></a>
 <a id="pub-chrono-regulatory.yeast-numbers-and-negative"></a>
 
 ### `pub-chrono-regulatory.yeast-numbers-and-negative`
 
-Yeast arm as stated: 972 microscopy fields over three cycles, counted by three methods (Cellpose cyto2 at 100x on 398 fields, segmentation-free occupancy, blind language-model scoring of 920 fields; agreement Spearman 0.81-0.89). Cycles 2-3: CH17 mean 205 cells per field against 112 for control (+83 %), CH21 88 (-21 %), CH19 118 (+5 %). The predicted elongation of CH19 cells was not found ('The direct morphological test, however, did not confirm the prediction'), and cycle 1 inverts the order (CH21 densest, +74 %). The article asks for 'at least five cycles under a unified imaging protocol'.
+Yeast arm as stated: 972 microscopy fields over three cycles, read by three methods: segmentation-free occupancy (all 972 fields), Cellpose cyto2 cell counts (valid only at 100x, 398 fields) and blind language-model scoring (920 fields); agreement at 100x Spearman 0.81-0.89, at 10x (occupancy against language model) 0.62. Cycles 2-3, cell counts at 100x: CH17 mean 205 cells per field against 112 for control (+83 %), CH21 88 (-21 %), CH19 118 (+5 %). The predicted elongation of CH19 cells was not found ('The direct morphological test, however, did not confirm the prediction'). Cycle 1, for which only occupancy is available and which was imaged under a different protocol, inverts the order: CH21 is densest (+74 % occupancy against control) and CH17 is second. The article calls the signal preliminary and asks for 'at least five cycles under a unified imaging protocol'.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed.
-- **Говорить (RU):** В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий прогон дал обратный результат, и одно предсказание не подтвердилось.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In ASRP's self-published report on yeast, one setting (CH17) gave on average about 83 % more cells per microscope field than the control (205 against 112 at 100x) in the two of three runs where cells were counted. In the first run, where only the covered area was measured and the imaging protocol was different, another setting (CH21) was densest. The predicted elongation of cells under a third setting (CH19) was not found, and the report calls its result preliminary.
+- **Говорить (RU):** В самостоятельно изданном отчёте ASRP об опытах с дрожжами одна настройка (CH17) дала в среднем примерно на 83 % больше клеток в поле микроскопа, чем контроль (205 против 112 при увеличении 100×), в двух из трёх прогонов, где клетки считали. В первом прогоне, где измеряли только занятую клетками площадь и протокол съёмки был другим, самой плотной была другая настройка (CH21). Предсказанного вытягивания клеток при третьей настройке (CH19) не нашли, и сам отчёт называет результат предварительным.
+- **Replaces:** `pub-chrono-regulatory.yeast-numbers-and-negative@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

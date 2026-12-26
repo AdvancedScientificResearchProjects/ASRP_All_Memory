@@ -9,16 +9,17 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `kapusta-money.current-status`
 
-The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter.
+Kapusta.money is described on its site page as a means of settlement and a cryptocurrency, and in the ASRP ecosystem map also as a rating system; according to the same map, as read on 2026-12-25, no token is issued and no exchange is live. What is recorded as existing in internal ASRP materials is an internal activity counter.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L326
-- **Say (EN):** The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter.
-- **Говорить (RU):** Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только внутренний счётчик активности.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** The Kapusta.money site page describes a means of settlement and a cryptocurrency, and the ASRP ecosystem map also describes a rating system; according to that map, as read on 25 December 2026, no token is issued and no exchange is live. What internal ASRP materials record as existing is an internal activity counter.
+- **Говорить (RU):** Страница Kapusta.money на сайте описывает средство расчётов и криптовалюту, а карта экосистемы ASRP — ещё и систему рейтинга; по данным этой карты на 25 декабря 2026 года, токен не выпущен и биржа не запущена. Во внутренних материалах ASRP как существующий записан внутренний счётчик активности.
+- **Replaces:** `kapusta-money.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-kapusta-money.definition"></a>
 <a id="kapusta-money.definition"></a>
@@ -27,11 +28,12 @@ The rating and settlement system is described on the site, but no token is issue
 
 Kapusta: an internal activity counter in ASRP services (code: integer balance, +1 per published dream); 'rating substrate on QRL' is [design], not implemented.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
-- **Говорить (RU):** Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In ASRP's services Kapusta is recorded as an internal activity counter (as of 19 November 2026). The asrp.tech page also describes a blockchain-based cryptocurrency version, in the present tense, but ASRP's own public ecosystem map (second quarter of 2026) marks Kapusta.money and its quantum-resistant ledger as a concept.
+- **Говорить (RU):** В сервисах ASRP Kapusta записана как внутренний счётчик активности (на 19 ноября 2026 года). На странице asrp.tech описана, в настоящем времени, и версия с криптовалютой на блокчейне, но открытая карта экосистемы самой ASRP (второй квартал 2026 года) помечает Kapusta.money и её квантово-устойчивый реестр как концепцию.
+- **Replaces:** `kapusta-money.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

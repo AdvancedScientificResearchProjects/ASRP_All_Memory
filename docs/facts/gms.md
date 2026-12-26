@@ -18,7 +18,7 @@ The ecosystem map draws the path from GMS to the planned Banchenko-Market as eig
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L166
 - **Say (EN):** The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked.
 - **Говорить (RU):** Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года) и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов GMS работают или активно разрабатываются; это не перепроверяли.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.current-status"></a>
 <a id="gms.current-status"></a>
@@ -31,24 +31,24 @@ The Research Hub lists GMS as proposed and conceptual, not deployed, with no res
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/gms.md#L34
 - **Say (EN):** The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development.
 - **Говорить (RU):** Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит метку Development.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-gms.definition"></a>
 <a id="gms.definition"></a>
 
 ### `gms.definition`
 
-GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the public ecosystem map). Dream and biosensor input is listed there for GFS, not for GMS.
+GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the component list of the public ecosystem map). In that list dream and biosensor input is named for GFS, not for GMS.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
-- **Говорить (RU):** GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
+- **Say (EN):** GMS (Global Mental System) is an ASRP project; ASRP's public ecosystem map gives its focus as cognitive process synchronisation.
+- **Говорить (RU):** GMS (Global Mental System) — проект ASRP; публичная карта экосистемы ASRP называет его фокусом синхронизацию когнитивных процессов.
 - **Replaces:** `gms.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.k-3-whitepaper-mechanism"></a>
 <a id="gms.k-3-whitepaper-mechanism"></a>
@@ -65,4 +65,4 @@ Not for outside use (status: stated): The GMS/GFS white paper proposes assigning
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Белая книга (white paper) GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют ценообразование или юридическую силу токенов.
 - **Replaces:** `gms.k-3-whitepaper-mechanism@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

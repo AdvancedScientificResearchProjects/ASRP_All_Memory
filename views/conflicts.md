@@ -11,7 +11,7 @@ Places where memory or its sources disagreed when they were checked, places wher
 
 Type codes: F-F, two facts or sources differ; P-F, a page and a fact; M-H, the memory and another ASRP repository; ST-W and `say`↔`claim`, a status or a short phrase and the full claim; F-VER, two versions or dates; SRC, a statement and its source; ECHO, one origin repeated; EN-RU, the two languages; Инструкция, an instruction inside a ready phrase. A note after M-H: новее, the other repository has a newer version; вне памяти, both sides lie outside the memory. Importance: H high, M medium, L low. `resolved:A` or `resolved:B`: that side holds; `resolved:A+B`: each side holds in its own scope or settles its own part. `round-2 register, row N` is a row of an internal table that cannot be opened. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).
 
-Entries: 285 · open: 198 · resolved: 87
+Entries: 285 · open: 192 · resolved: 93
 
 | id | subject | type | importance | status | finding |
 |---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Entries: 285 · open: 198 · resolved: 87
 | [`W11`](#w11) | [`arcanum12th-education.lessons-zero-8-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14) | `say`↔`claim` | M | resolved:B |  |
 | [`W12`](#w12) | [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21) | `say`↔`claim` | M | resolved:B |  |
 | [`W13`](#w13) | — | `say`↔`claim` | M | open |  |
-| [`W14`](#w14) | — | `say`↔`claim` | M | open |  |
+| [`W14`](#w14) | — | `say`↔`claim` | M | resolved:B |  |
 | [`W15`](#w15) | — | ST-W | M | open |  |
 | [`W16`](#w16) | — | Инструкция (RU) | M | resolved:A |  |
 | [`B1`](#b1) | [All_Memory:README.md#L10](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/README.md#L10) | P-F, F-F | H | open |  |
@@ -143,12 +143,12 @@ Entries: 285 · open: 198 · resolved: 87
 | [`R3-F0200`](#r3-f0200) | [`asrp-media-interview-2023-dorokhov.keys-2021-comment`](../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment) | ST-W | M | open | open_question |
 | [`R3-F0222`](#r3-f0222) | [ASRP.media_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L1) | F-F | M | open | documented_disagreement |
 | [`R3-F0242`](#r3-f0242) | [`asrp-media.articles-2023-cluster`](../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster) | EN-RU | M | open | documented_disagreement |
-| [`R3-F0245`](#r3-f0245) | [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan) | ST-W | M | open | documented_disagreement |
+| [`R3-F0245`](#r3-f0245) | [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan) | ST-W | M | resolved:A | documented_disagreement |
 | [`R3-F0247`](#r3-f0247) | [ASRP.media_Documents:content.en.md#L35](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35) | SRC | M | open | open_question |
 | [`R3-F0253`](#r3-f0253) | [`asrp-media.coverage-gaps-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21) | SRC | M | open | open_question |
 | [`R3-F0255`](#r3-f0255) | [`asrp-media.dubna-2025-12-09`](../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09) | ST-W | M | open | documented_disagreement |
-| [`R3-F0260`](#r3-f0260) | [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished) | ST-W | M | open | documented_disagreement |
-| [`R3-F0261`](#r3-f0261) | [`asrp-media.giza-ufo-skeptic`](../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic) | SRC | M | open | documented_disagreement |
+| [`R3-F0260`](#r3-f0260) | [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished) | ST-W | M | resolved:A | documented_disagreement |
+| [`R3-F0261`](#r3-f0261) | [`asrp-media.giza-ufo-skeptic`](../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic) | SRC | M | resolved:B | documented_disagreement |
 | [`R3-F0263`](#r3-f0263) | [`asrp-media.hyperbolic-fields-2025-03-12`](../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12) | EN-RU | M | resolved:B | documented_disagreement |
 | [`R3-F0266`](#r3-f0266) | [`asrp-media.journal-listed-as-channel`](../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel) | ST-W | M | open | documented_disagreement |
 | [`R3-F0267`](#r3-f0267) | [`asrp-media.landing-shell-no-100-articles-claim`](../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim) | ST-W | M | resolved:A | documented_disagreement |
@@ -258,7 +258,7 @@ Entries: 285 · open: 198 · resolved: 87
 | [`R3-F0882`](#r3-f0882) | [ASRP.press_Documents:article.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L3) | SRC | M | open | documented_disagreement |
 | [`R3-F0885`](#r3-f0885) | [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L333-L336](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L333-L336) | SRC | M | open | open_question |
 | [`R3-F0899`](#r3-f0899) | [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L126](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126) | F-F | M | open | open_question |
-| [`R3-F0904`](#r3-f0904) | [`qtdsa.s-qtd-2`](../docs/facts/qtdsa.md#qtdsa.s-qtd-2) | SRC | M | open | documented_disagreement |
+| [`R3-F0904`](#r3-f0904) | [`qtdsa.s-qtd-2`](../docs/facts/qtdsa.md#qtdsa.s-qtd-2) | SRC | M | resolved:B | documented_disagreement |
 | [`R3-F0906`](#r3-f0906) | [`qtdsa.s-qtd-4`](../docs/facts/qtdsa.md#qtdsa.s-qtd-4) | ST-W | M | resolved:A | documented_disagreement |
 | [`R3-F0909`](#r3-f0909) | [`qtdsa.showcase-files-2026-11`](../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11) | ST-W | M | open | open_question |
 | [`R3-F0912`](#r3-f0912) | [`ref-aspy-2020-ildis.finding`](../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding) | ST-W | M | resolved:A | documented_disagreement |
@@ -294,14 +294,14 @@ Entries: 285 · open: 198 · resolved: 87
 | [`R3-F1097`](#r3-f1097) | [UAP_Reverse_Engineering_Study:README_2026-11-19_pre-showcase.md#L103](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L103) | SRC | M | open | documented_disagreement |
 | [`R3-F1105`](#r3-f1105) | `uap-reverse-engineering.repo-build-history` | SRC | M | open | open_question |
 | [`R3-F1106`](#r3-f1106) | [`uap-reverse-engineering.s-uap-1`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1) | SRC | M | open | documented_disagreement |
-| [`R3-F1108`](#r3-f1108) | [`uap-reverse-engineering.s-uap-3`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3) | SRC | M | open | documented_disagreement |
+| [`R3-F1108`](#r3-f1108) | [`uap-reverse-engineering.s-uap-3`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3) | SRC | M | resolved:B | documented_disagreement |
 | [`R3-F1118`](#r3-f1118) | [`us-copyrights.hub-three-related`](../docs/facts/us-copyrights.md#us-copyrights.hub-three-related) | SRC | M | open | documented_disagreement |
 | [`R3-F1130`](#r3-f1130) | [Arcanum12th_Documents:content.en.md#L7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L7) | F-F | M | open | open_question |
 | [`R3-F1136`](#r3-f1136) | [`way-home-series.unfinished`](../docs/facts/way-home-series.md#way-home-series.unfinished) | SRC | M | open | documented_disagreement |
 | [`R3-F2001`](#r3-f2001) | [`asrp-media.asrpart-what`](../docs/facts/asrp-media.md#asrp-media.asrpart-what) | F-F | L | resolved:B | documented_disagreement |
 | [`R3-F2002`](#r3-f2002) | [`asrp-media.no-independent-coverage-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21) | F-F | M | resolved:A+B | documented_disagreement |
 
-## Resolved (87)
+## Resolved (93)
 
 ### P1
 
@@ -747,6 +747,26 @@ Resolution (RU): Готовая фраза ограничена поиском 2
 Basis: round-2 register, row 80 (reconstructed)
 
 Deciding role (RU): Редактор мониторинга прессы
+
+### W14
+
+type ``say`↔`claim`` · importance M · status `resolved:B`
+
+Origin: round-2 register, row 82
+
+Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
+
+- **A** (RU): `say_en` приписывает g = 0,09 трём обзорам
+  - register-only: round-2 register, row 82 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+- **B** (RU): в claim — одному
+  - register-only: round-2 register, row 82 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Resolution (RU): Обе готовые фразы теперь относят g = 0,09 к одному обзору — метаанализу 90 экспериментов 2015 года.
+
+Basis: round-2 register, row 82 (reconstructed)
+
+Deciding role (RU): Библиограф научных обзоров
 
 ### W16
 
@@ -1195,6 +1215,65 @@ Resolution (RU): Готовая фраза теперь даёт счёт: по�
 Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L239-L241; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media-2023-lucid-wave.yaml#L248
 
 Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0245
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim говорит об отсутствии опубликованных данных зрителей.
+  - facts: [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)
+  - crosscheck: [All_Memory:asrp-media.yaml#L332-L334](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L332-L334)
+
+- **B** (RU): Поля en и ru распространяют это утверждение на все результаты интервью. Строка 63 называет препринт результатом совместной работы.
+  - facts: [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)
+  - crosscheck: [All_Memory:asrp-media.yaml#L341-L342](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L341-L342) · [All_Memory:asrp-media.yaml#L343-L344](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L343-L344) · [ASRP.media_Documents:content.en.md#L63](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L63)
+
+Resolution (RU): Готовые фразы сужены до слов claim: в интервью нет данных о зрителях. О результатах вообще они больше не говорят, поэтому препринт из строки 63 им не противоречит.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L332-L334; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L63
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0260
+
+type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): В поле claim и строке 33 участник говорит, что уравнение получено в общем виде, но ещё не достигло сопоставимого уровня.
+  - facts: [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)
+  - crosscheck: [All_Memory:asrp-media.yaml#L431-L433](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L431-L433) · [ASRP.media_Documents:content.en.md#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L33)
+
+- **B** (RU): Обе версии say передают это как отсутствие аналога. Английская версия также распространяет вывод о двумерной модели на всю теорию.
+  - facts: [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)
+  - crosscheck: [All_Memory:asrp-media.yaml#L440-L441](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L440-L441) · [All_Memory:asrp-media.yaml#L442-L443](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L442-L443)
+
+Resolution (RU): Готовые фразы исправлены: они передают слова об уравнении «уровня Максвелла» как сравнение, а не как отсутствие аналога, и относят двумерную модель только к выводам о космологии.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L431-L433; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L33; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L103
+
+Deciding role (RU): Редактор кратких формулировок
+
+### R3-F0261
+
+type `SRC` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim приписывает собеседнику категорическое утверждение об инженерном назначении пирамид и дистанционном действии строителей.
+  - facts: [`asrp-media.giza-ufo-skeptic`](../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)
+  - crosscheck: [All_Memory:asrp-media.yaml#L464-L467](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L464-L467)
+
+- **B** (RU): В строке 29 собеседник оценивает инженерное назначение как крайне вероятное, в строке 49 прямо приписывает строительство развитой цивилизации, а в строке 63 называет дистанционное строительство предположением.
+  - crosscheck: [ASRP.media_Documents:content.en.md#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29) · [ASRP.media_Documents:content.en.md#L49](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L49) · [ASRP.media_Documents:content.en.md#L63](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L63)
+
+Resolution (RU): Поле claim исправлено по интервью: инженерное назначение пирамид передано как «крайне вероятное», дистанционное строительство — как предположение, развитая цивилизация — как мнение собеседника.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L49; https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L63
+
+Deciding role (RU): Редактор ссылок и атрибуции
 
 ### R3-F0263
 
@@ -1864,6 +1943,25 @@ Evidence needed (RU): Узнать у авторов размер базы сн�
 
 Deciding role (RU): Редактор кратких формулировок
 
+### R3-F0904
+
+type `SRC` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim передаёт разрешение как диапазон.
+  - facts: [`qtdsa.s-qtd-2`](../docs/facts/qtdsa.md#qtdsa.s-qtd-2)
+  - crosscheck: [All_Memory:qtdsa.yaml#L55-L56](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L55-L56)
+
+- **B** (RU): В строке 134 перед диапазоном стоит знак верхней границы, а строки 62–65 задают проектный статус.
+  - crosscheck: [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L62-L63](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L63) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L65](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L65) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L134](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134)
+
+Resolution (RU): Поле claim исправлено: разрешение записано как «≤ 10–50 пс», как в строке 134, и названо проектной целью без оборудования и измерений.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134; https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L63
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
 ### R3-F0906
 
 type `ST-W` · importance M · status `resolved:A` · `documented_disagreement`
@@ -2103,6 +2201,25 @@ Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blo
 
 Deciding role (RU): Редактор кратких формулировок
 
+### R3-F1108
+
+type `SRC` · importance M · status `resolved:B` · `documented_disagreement`
+
+Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
+
+- **A** (RU): Поле claim выводит невозможность воспроизведения из отсутствия файла по исходному пути. Поле en вовсе опускает уточнение о пути.
+  - facts: [`uap-reverse-engineering.s-uap-3`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)
+  - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L43-L45](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L43-L45)
+
+- **B** (RU): README в строке 168 подтверждает число стадий, сохранённые результаты и отсутствие оригинала по указанному пути. Там же указана копия в каталоге контрольных изображений.
+  - crosscheck: [UAP_Reverse_Engineering_Study:README.md#L168](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L168)
+
+Resolution (RU): Факт исправлен: исходного фото нет по пути, который требует конвейер, поэтому из клона в исходном виде он не запускается; копия в каталоге контрольных изображений названа. Вывода о невозможности воспроизведения больше нет.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L168; https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/pipeline/config.py#L10; https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/pipeline/README.md#L32
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
 ### R3-F2001
 
 type `F-F` · importance L · status `resolved:B` · `documented_disagreement`
@@ -2142,7 +2259,7 @@ Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Doc
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
-## Open (198)
+## Open (192)
 
 ### P2
 
@@ -2395,7 +2512,7 @@ type `F-F` · importance M · status `open`
 
 Origin: round-2 register, row 36
 
-- **A** (RU): `brain/facts/arcanum12th-education.yaml:16` «6 show 1 to 33 lessons and 5 to 127 students each»
+- **A** (RU): `brain/facts/arcanum12th-education.yaml:37` «6 show 1 to 33 lessons»
   - snapshot (RU): Публичные версии раунда 2 по SHA в источниках стороны
   - facts: [`arcanum12th-education.lessons-zero-8-of-14`](../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)
   - legacy-source: [All_Memory:arcanum12th-education.yaml#L16-L27](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/arcanum12th-education.yaml#L16-L27)
@@ -2594,24 +2711,6 @@ Evidence needed (RU): Отделить дату интервью от заявл
 
 Deciding role (RU): Редактор хронологии ASRP.media
 
-### W14
-
-type ``say`↔`claim`` · importance M · status `open`
-
-Origin: round-2 register, row 82
-
-Snapshot (RU): Описание в регистре раунда 2. Снимок первичного свидетельства неизвестен.
-
-- **A** (RU): `say_en` приписывает g = 0,09 трём обзорам
-  - register-only: round-2 register, row 82 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-- **B** (RU): в claim — одному
-  - register-only: round-2 register, row 82 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
-
-Evidence needed (RU): Указать точный абзац и DOI обзора, к которому относится g = 0,09, и сверить область числа в обеих кратких фразах.
-
-Deciding role (RU): Библиограф научных обзоров
-
 ### W15
 
 type `ST-W` · importance M · status `open`
@@ -2625,6 +2724,10 @@ Snapshot (RU): Описание в регистре раунда 2. Снимок
 
 - **B** (RU): статус `open`
   - register-only: round-2 register, row 83 — Реестр даёт ID или описание поля без пути и диапазона строк. (RU)
+
+Partial conclusion (RU): В готовых фразах public-claims с пометкой NOT FOUND утверждения «no study … exists» больше нет: отсутствие ограничено памятью, публичными архивами ASRP или самим материалом. Исключение одно: фраза о таблетках мелатонина говорит «no ASRP study» без указания, где искали.
+
+Basis: round-2 register, row 83 (reconstructed)
 
 Deciding role (RU): Куратор статусов публичных заявлений
 
@@ -2659,6 +2762,10 @@ Origin: round-2 register, row 92
   - facts: [`pub-inspira-x-validation.no-device-signal-in-article`](../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article)
   - legacy-source: [All_Memory:pub-inspira-x-validation.yaml#L122-L138](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-inspira-x-validation.yaml#L122-L138)
 
+Partial conclusion (RU): Публичный факт уточнён: в статье нет данных, обозначенных как полученные с самого устройства, и не указано, какими приборами измерены показатели. Вывод, что приборы были другими, снят.
+
+Basis: round-2 register, row 92 (reconstructed)
+
 Deciding role (RU): Научный редактор публикации Inspira-X
 
 ### B5
@@ -2688,6 +2795,10 @@ Origin: round-2 register, row 94
   - legacy-source: [All_Memory:pub-lucid-dreaming-induction.yaml#L4-L20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-lucid-dreaming-induction.yaml#L4-L20) · [All_Memory:pub-lucid-dreaming-induction.yaml#L240-L260](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-lucid-dreaming-induction.yaml#L240-L260)
 
 - **B**: withheld (rests on non-public material)
+
+Partial conclusion (RU): Факт о DOI теперь приводит обе даты: у издателя том 8, 24.03.2023, в Crossref том 6, выпуск 2, 2022 год. Готовая фраза о журнале год выхода больше не называет.
+
+Basis: round-2 register, row 94 (reconstructed)
 
 Deciding role (RU): Библиограф публикации об индукции снов
 
@@ -2741,6 +2852,10 @@ Origin: round-2 register, row 97
   - legacy-source: [All_Memory:pub-chrono-regulatory.yaml#L58-L73](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/pub-chrono-regulatory.yaml#L58-L73)
 
 - **B**: withheld (rests on non-public material)
+
+Partial conclusion (RU): Готовая фраза больше не говорит об эффекте: +83% описаны как разница с контролем в среднем числе клеток по двум из трёх циклов. Для первого цикла назван другой показатель и другой канал.
+
+Basis: round-2 register, row 97 (reconstructed)
 
 Deciding role (RU): Научный редактор результатов публикации
 
@@ -2852,6 +2967,10 @@ Origin: round-2 register, row 113
 
 - **B**: withheld (rests on non-public material)
 
+Partial conclusion (RU): Готовая фраза факта теперь различает два прохода: в основной оценке моделям не сообщали, какая пробирка какая, а главные цифры частоты сгустков взяты из прохода без ослепления. Прежняя фраза этого не оговаривала.
+
+Basis: round-2 register, row 113 (reconstructed)
+
 Deciding role (RU): Рецензент методологии оценки
 
 ### R8
@@ -2913,6 +3032,10 @@ Origin: round-2 register, row 153
   - facts: [`asrp-llc-florida.crossref-prefix`](../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix)
   - register-only: round-2 register, row 153 — Хаб даёт даты как заявления. Первичные публичные выписки для обоих событий в строке отсутствуют. (RU)
   - legacy-source: [All_Memory:asrp-llc-florida.yaml](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-llc-florida.yaml) · [Ecosystem_Marketing:LEGAL_ENTITIES.md#L34](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L34) · [Ecosystem_Marketing:LEGAL_ENTITIES.md#L50](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/docs/LEGAL_ENTITIES.md#L50)
+
+Partial conclusion (RU): Дата по Флориде теперь есть в памяти: факт era-2017-founding.founded-2017-owner-statement приводит дату подачи 10 октября 2017 года со страницы карты экосистемы и говорит, что запись реестра не проверена. Факта с датой регистрации компании в Казахстане (27 января 2024 года на той же странице) по-прежнему нет.
+
+Basis: round-2 register, row 153 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L34; https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L50
 
 Deciding role (RU): Куратор корпоративных источников
 
@@ -3038,6 +3161,10 @@ Origin: round-2 register, row 166
   - legacy-source: [All_Memory:asrp-tech.yaml#L4-L6](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/9fb1bf2d1f937d101474aaf0b32522366ac9acfe/brain/facts/asrp-tech.yaml#L4-L6)
 
 - **B**: withheld (rests on non-public material)
+
+Partial conclusion (RU): Публичный факт исправлен: на странице сотрудничества девять карточек, а не девять отдельных партнёров, две карточки повторяют уже названные организации. Среди ссылок факта (поле also) теперь есть открытая страница asrp.tech; поле source по-прежнему называет закрытые материалы.
+
+Basis: round-2 register, row 166 (reconstructed)
 
 Deciding role (RU): Куратор списка партнёров
 
@@ -3624,24 +3751,6 @@ Evidence needed (RU): Обе версии добавляют хронологи�
 
 Deciding role (RU): Редактор двуязычных формулировок
 
-### R3-F0245
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim говорит об отсутствии опубликованных данных зрителей.
-  - facts: [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)
-  - crosscheck: [All_Memory:asrp-media.yaml#L332-L334](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L332-L334)
-
-- **B** (RU): Поля en и ru распространяют это утверждение на все результаты интервью. Строка 63 называет препринт результатом совместной работы.
-  - facts: [`asrp-media.asrpart-method-plan`](../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)
-  - crosscheck: [All_Memory:asrp-media.yaml#L341-L342](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L341-L342) · [All_Memory:asrp-media.yaml#L343-L344](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L343-L344) · [ASRP.media_Documents:content.en.md#L63](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L63)
-
-Evidence needed (RU): В видимых строках результаты измерений у зрителей не приведены. Строка 75 содержит заявление о записи, а строки 57 и 59 описывают план и заявленную стадию его реализации.
-
-Deciding role (RU): Редактор кратких формулировок
-
 ### R3-F0247
 
 type `SRC` · importance M · status `open` · `open_question`
@@ -3694,41 +3803,6 @@ Snapshot (RU): Память раунда 3 и снимки источников 
 Evidence needed (RU): Строка 11 устанавливает дату одной статьи. Ни один из двух выводов о первенстве из неё не следует.
 
 Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0260
-
-type `ST-W` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): В поле claim и строке 33 участник говорит, что уравнение получено в общем виде, но ещё не достигло сопоставимого уровня.
-  - facts: [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)
-  - crosscheck: [All_Memory:asrp-media.yaml#L431-L433](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L431-L433) · [ASRP.media_Documents:content.en.md#L33](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L33)
-
-- **B** (RU): Обе версии say передают это как отсутствие аналога. Английская версия также распространяет вывод о двумерной модели на всю теорию.
-  - facts: [`asrp-media.giza-theory-unfinished`](../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)
-  - crosscheck: [All_Memory:asrp-media.yaml#L440-L441](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L440-L441) · [All_Memory:asrp-media.yaml#L442-L443](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L442-L443)
-
-Evidence needed (RU): Сохранить сравнение по степени разработки из строки 33 и ограничить вывод о модели космологическим примером из строки 103.
-
-Deciding role (RU): Редактор кратких формулировок
-
-### R3-F0261
-
-type `SRC` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim приписывает собеседнику категорическое утверждение об инженерном назначении пирамид и дистанционном действии строителей.
-  - facts: [`asrp-media.giza-ufo-skeptic`](../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)
-  - crosscheck: [All_Memory:asrp-media.yaml#L464-L467](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L464-L467)
-
-- **B** (RU): В строке 29 собеседник оценивает инженерное назначение как крайне вероятное, в строке 49 прямо приписывает строительство развитой цивилизации, а в строке 63 называет дистанционное строительство предположением.
-  - crosscheck: [ASRP.media_Documents:content.en.md#L29](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29) · [ASRP.media_Documents:content.en.md#L49](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L49) · [ASRP.media_Documents:content.en.md#L63](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L63)
-
-Evidence needed (RU): Передать каждую часть с той степенью уверенности, которую выразил собеседник. Скепсис и предел скорости подтверждает строка 61, оценку идеи как фантастики — строка 67.
-
-Deciding role (RU): Редактор ссылок и атрибуции
 
 ### R3-F0266
 
@@ -4281,7 +4355,11 @@ Snapshot (RU): Память раунда 3 и снимки источников 
 - **B** (RU): В строках 36 и 60 файл перечисляет четыре условия исследования. В строке 3 авторы заявляют о регистрации до сбора данных.
   - crosscheck: [Hyperbolic_Field_SaccharomycesCerevisiae_Study:OSF_PREREGISTRATION.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L3) · [Hyperbolic_Field_SaccharomycesCerevisiae_Study:OSF_PREREGISTRATION.md#L36](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L36)
 
-Evidence needed (RU): Для описания условий используйте перечень строки 60. Дату регистрации может установить исходная запись OSF. Результат в доступной версии файла сам по себе эту дату не устанавливает.
+Partial conclusion (RU): Обе величины есть в документах исследования: README до 19 ноября 2026 года называет пять групп, включая CH17+CH19, а файл OSF_PREREGISTRATION.md — четыре условия. Поле en больше не отрицает регистрацию до сбора данных: теперь вопрос назван нерешённым.
+
+Basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L188; https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L60
+
+Evidence needed (RU): Нужна исходная запись OSF osf.io/vxkum от 4 апреля 2026 года с текстом гипотез и числом групп: она покажет дату и план. Файл в репозитории внесён 10 июня 2026 года и этого не доказывает.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 
@@ -5007,23 +5085,6 @@ Evidence needed (RU): Сопоставить датированные верси
 
 Deciding role (RU): Куратор сверки источников
 
-### R3-F0904
-
-type `SRC` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim передаёт разрешение как диапазон.
-  - facts: [`qtdsa.s-qtd-2`](../docs/facts/qtdsa.md#qtdsa.s-qtd-2)
-  - crosscheck: [All_Memory:qtdsa.yaml#L55-L56](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/qtdsa.yaml#L55-L56)
-
-- **B** (RU): В строке 134 перед диапазоном стоит знак верхней границы, а строки 62–65 задают проектный статус.
-  - crosscheck: [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L62-L63](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L63) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L65](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L65) · [Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA:README_2026-11-19_pre-showcase.md#L134](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134)
-
-Evidence needed (RU): Воспроизвести обозначение из строки 134 как проектное требование.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
 ### R3-F0909
 
 type `ST-W` · importance M · status `open` · `open_question`
@@ -5406,23 +5467,6 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - crosscheck: [UAP_Reverse_Engineering_Study:ecp_validation_report.md#L36-L38](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L36-L38) · [UAP_Reverse_Engineering_Study:ecp_validation_report.md#L43](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L43) · [UAP_Reverse_Engineering_Study:ecp_validation_report.md#L86-L89](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L86-L89) · [UAP_Reverse_Engineering_Study:ecp_validation_report.md#L93-L94](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L93-L94)
 
 Evidence needed (RU): Передать вывод в формулировке строк 93–94 и сохранить указанную в строке 43 причину.
-
-Deciding role (RU): Редактор ссылок и атрибуции
-
-### R3-F1108
-
-type `SRC` · importance M · status `open` · `documented_disagreement`
-
-Snapshot (RU): Память раунда 3 и снимки источников по указанным SHA.
-
-- **A** (RU): Поле claim выводит невозможность воспроизведения из отсутствия файла по исходному пути. Поле en вовсе опускает уточнение о пути.
-  - facts: [`uap-reverse-engineering.s-uap-3`](../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)
-  - crosscheck: [All_Memory:uap-reverse-engineering.yaml#L43-L45](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/uap-reverse-engineering.yaml#L43-L45)
-
-- **B** (RU): README в строке 168 подтверждает число стадий, сохранённые результаты и отсутствие оригинала по указанному пути. Там же указана копия в каталоге контрольных изображений.
-  - crosscheck: [UAP_Reverse_Engineering_Study:README.md#L168](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L168)
-
-Evidence needed (RU): Строка 168 подтверждает отсутствие файла по конкретному пути. Для вывода о воспроизводимости нужны сведения об идентичности копии и документированный результат запуска из клона.
 
 Deciding role (RU): Редактор ссылок и атрибуции
 

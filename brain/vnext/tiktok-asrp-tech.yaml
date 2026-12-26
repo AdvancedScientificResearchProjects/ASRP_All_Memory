@@ -11,6 +11,7 @@ sources:
   s-2c9e208edf9bebde8469fea5b84b0e1a8a6d1bd118c83dab6d6fe79ac8a62f87: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:168
   s-0d4d0d11d27ecbaa90206e9a3b9e622ad29f19b526ab5985260deb0a69d428c0: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:214
   s-5c4671d9b83e699696d7c8ba2be9bb6176002a413f647b487b13a2cc60394e31: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:152
+  s-4980f36223fb4b8da9d50e6caf3e6399edace2c0c42f4584e304f5f0b37c8b67: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-96216d873125b01e6c32830e692f316134a555ccd938b3af1978213d80d80ad5: https://www.tiktok.com/@asrp.tech
 statements:
@@ -69,7 +70,7 @@ statements:
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: "mostly derivative" is not in the source.'
 - id: tiktok-asrp-tech.same-brand-as-asrptech
-  revision: 36513b3c687592f3c5df49ff60a444ac3d39e7e7e758d56e020afb42b177142f
+  revision: dad3924b870b4645a1ab2b3138a29b42e14f31473c6e854b424faec255f86bb3
   order:
   - id
   - claim
@@ -83,6 +84,7 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - note
   assertion:
     claim: 'Dedup rule: @asrp.tech (TikTok) = @ASRPtech (YouTube/TG/X) — one brand under different handles is ONE entity (identity
       = concept, not handle).'
@@ -92,7 +94,7 @@ statements:
     say_ru: Один бренд использует разные хэндлы на разных платформах.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
   measurement: {}
@@ -105,6 +107,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-4980f36223fb4b8da9d50e6caf3e6399edace2c0c42f4584e304f5f0b37c8b67
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
@@ -115,7 +123,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Reference for the X handle added: line 152 covers TikTok, YouTube and Telegram only; @ASRPtech
+      on X is at line 184.'
 - id: tiktok-asrp-tech.current-status
   revision: adbf52157980fb6b5e34e65d0cd99bbe5e7af9303b2e5f8ce2e18a50b05ca430
   order:
@@ -160,4 +170,4 @@ statements:
       author: unknown
       publisher: tiktok.com
       archive: unknown
-checksum: 49715caae6a8c3c553462e35a69e30ce64efbc47f40b6c766c3a0403ab95d429
+checksum: 797d182e9af02289aebd2b4f0c736ab92da77015531d3c6fb6c73858deba805f

@@ -14,6 +14,7 @@ sources:
   s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
   s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
   s-daa054308fb06be4664618107c417b3c89a661b0f1c77ccf0dc2a7891971eb8e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.ru.md:47
+  s-6f1be7cc12406d6620fc88467b816bfe0bedd7b9a648802729e4a05310c065e5: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39-43
   s-2d3f09f94d021b96e0c5d3402642f0161d7c3da6054c6717e14dc3f22864b179: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3
 statements:
 - id: jambyl-childhood-encounter.setting
@@ -61,7 +62,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: jambyl-childhood-encounter.life-divider
-  revision: a7d97f521af78d099e1a41367036e1e87090cfeea4152580ae2fc2295446f7ab
+  revision: 8b6ef803512b25f613f3e1032131a3693c9f58eca604a2b6c5372a95929bd629
   order:
   - id
   - claim
@@ -75,22 +76,34 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
     claim: The author says the roughly 15-minute event divided his life into before and after.
     status: stated
     external: caveat
-    say_en: He says that evening split his life into before and after.
-    say_ru: Он говорит, что тот вечер разделил его жизнь на до и после.
+    say_en: In a 2021 memoir essay the author says that 15 minutes of one evening in his childhood, when he says he saw an
+      aircraft of unknown shape, split his life into before and after.
+    say_ru: В мемуарном очерке 2021 года автор говорит, что 15 минут одного вечера в детстве, когда он, по его словам, увидел
+      летательный аппарат неизвестной формы, разделили его жизнь на до и после.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: jambyl-childhood-encounter.life-divider@2021-06-18
   measurement: {}
   evidence:
     source:
       source_id: s-3a00e2f8561df74b265fbba492257f4b0afccb08c8bf7f2294c7e2edc7089a2d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
       relation: cited
       support: unknown
       availability: unknown
@@ -104,6 +117,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: the wordings now say who speaks and about what (''He'' and ''that evening''
+      were unclear without the card) and give the 15 minutes, as in the claim; the claim is unchanged.'
 - id: jambyl-childhood-encounter.object-description
   revision: 6dba1e0f9f18e3dab72c856163e1c077a826316ee9eb0581d7f6ff6f3a160963
   order:
@@ -174,7 +190,7 @@ statements:
     note: 'New version 2026-12-24: the Russian original says three to four metres.'
     verified_by: agent:fullcheck-2026-12-24
 - id: jambyl-childhood-encounter.classification-p1
-  revision: 6c50cd860edae53efef01eb62bf6070bec25885ddd977e01bc40415356c2df9d
+  revision: 69f5f0c1a8c07532ff856b1c968565bbf0916e2e313d6cb58a2585a2fa9264bd
   order:
   - id
   - claim
@@ -188,25 +204,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The author matches the object to type 'P1' in a witness-based classifier of reported UFO shapes.
+    claim: The author says the object was closest in shape to the image marked 'P1' in a chart of UFO types reported by witnesses.
     status: stated
     external: 'no'
-    say_en: He classifies the object as type P1 in a published UFO shape chart.
-    say_ru: Он относит объект к типу P1 в опубликованной классификации форм НЛО.
+    say_en: He says the object was closest in shape to type P1 in a chart of UFO types reported by witnesses.
+    say_ru: Он говорит, что объект по форме был ближе всего к типу P1 на схеме типов НЛО, описанных очевидцами.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: jambyl-childhood-encounter.classification-p1@2021-06-18
   measurement: {}
   evidence:
     source:
-      source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
+      source_id: s-6f1be7cc12406d6620fc88467b816bfe0bedd7b9a648802729e4a05310c065e5
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -217,8 +235,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Matches / classifies as type P1 in a published chart" -> "closest in shape to P1 in a
+      chart": the author states a resemblance and does not say that the chart was published; pointer 39 -> 39-43 to include
+      the chart caption.'
 - id: jambyl-childhood-encounter.aftermath
-  revision: 4c109580cc72be1ccce2a46c7b8e2888a82fc8e93d382d65d1903ad391e9bb3b
+  revision: 16b3cf56f8f83a581394e7c301048f7acddc3e338c5172266bc599e70c3e5d02
   order:
   - id
   - claim
@@ -232,18 +254,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and
-      says he later regretted not observing and sketching it calmly.
+    claim: 'He says that he ran into the house shouting while the object was drifting away towards the poplars, that on running
+      back out he found only broken branches between the poplars in the direction it had flown, and, looking back, that his
+      reaction was foolish: it would have been better to keep observing the object and then sketch it.'
     status: stated
     external: caveat
-    say_en: After a childhood sighting the author found only broken branches and recalls later regretting not having calmly
-      observed and sketched the object.
-    say_ru: После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел
-      и не зарисовал объект.
+    say_en: In his memoir account of a childhood sighting (2021), the author says he ran into the house shouting and, on running
+      back out, found only broken branches; looking back, he writes that it would have been better to keep observing the object
+      and then sketch it.
+    say_ru: В мемуарном рассказе о случае из детства (2021) автор пишет, что с криком побежал в дом, а выбежав обратно, нашёл
+      лишь сломанные ветки; оглядываясь назад, он считает, что лучше было бы продолжать наблюдать за объектом, а потом зарисовать
+      его.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
     supersedes: jambyl-childhood-encounter.aftermath@2021-06-18
@@ -264,6 +291,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: ''later regretted'' removed: the text does not speak of regret, it judges the
+      reaction foolish in hindsight; the order of events follows the text (he ran in while the object was still leaving).'
 - id: jambyl-childhood-encounter.lazar-caption
   revision: 7629223a5aac8fff958acb1f6f7aeb8a7ead09c39d5950ee3a14a7a251b02538
   order:
@@ -310,7 +340,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: jambyl-childhood-encounter.rational-explanation-search
-  revision: 69c9c52bff635d34f199c6c72f4527edeb618ff4e9098a634a537fa872e8563b
+  revision: d0d5cd6286e9f75175ae1b7cc955021c5fd3197a5fc551e7368530eaa2057b0a
   order:
   - id
   - claim
@@ -331,11 +361,13 @@ statements:
       result in the next part.
     status: stated
     external: caveat
-    say_en: He says that while writing he also looked for the most rational earthly explanation.
-    say_ru: Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение.
+    say_en: In a 2021 memoir essay about a childhood sighting, the author says that while writing it he also tried to find
+      the most rational earthly origin of the object he describes.
+    say_ru: В мемуарном очерке 2021 года о случае из детства автор говорит, что во время работы над текстом пытался найти
+      и наиболее рациональное земное происхождение описанного объекта.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
     supersedes: jambyl-childhood-encounter.rational-explanation-search@2021-06-18
@@ -358,6 +390,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: 'rechecked 2026-12-21 (round 4): the last sentences of line 45 at 8c9d2df say the author tried to find the most
       rational earthly origin and promises the result in the next part; wording unchanged. New version 2026-12-24: "first"
-      is not in the text.'
-    verified_by: agent:fullcheck-2026-12-24
-checksum: 0dfdbe16d897306c15a816e541fc3b8e19b63c5c3fd414db17f7527771cbdb36
+      is not in the text. New version 2026-12-25: 2026-12-25: the wordings now say who speaks and what was to be explained
+      (unclear without the card); the claim is unchanged.'
+    verified_by: agent:relready-2026-12-25
+checksum: 33dd13bd253297f4828d632d9e9be8b5ffa700c58d2d7f68adc5136fc7a72679

@@ -10,7 +10,7 @@ project:
   role: public memory map of ASRP - neurons, facts with source and status, curated links and suggested links; holds no study code
   status: active
   visibility: public
-  as_of: '2026-12-24'
+  as_of: '2026-12-26'
 rights_holder: Advanced Scientific Research Projects LLC (Florida, USA)
 license:
   text_and_data: CC-BY-4.0

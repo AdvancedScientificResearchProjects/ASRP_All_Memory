@@ -19,7 +19,7 @@ The newest post in the account feed at the check was dated 2023-05-28.
 - **State of the source** https://medium.com/@lorddenisbanchenko: not checked automatically
 - **Say (EN):** The newest post in the account feed at the check was dated 2023-05-28.
 - **Говорить (RU):** Самая новая запись в ленте аккаунта при проверке датирована 2023-05-28.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-medium-lorddenisbanchenko.profile"></a>
 <a id="medium-lorddenisbanchenko.profile"></a>
@@ -28,12 +28,14 @@ The newest post in the account feed at the check was dated 2023-05-28.
 
 Not for outside use (status: stated): A dormant Medium mirror of interviews.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://medium.com/@lorddenisbanchenko
 - **State of the source** https://medium.com/@lorddenisbanchenko: not checked automatically
+- **State of the source** https://medium.com/feed/@lorddenisbanchenko: not checked automatically
 - **Say (EN):** Not for outside use (status: stated): A dormant Medium mirror of interviews.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Неактивное зеркало интервью на Medium.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `medium-lorddenisbanchenko.profile@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -8,14 +8,19 @@ metadata:
   entity: asrp-media-interview-2023-raduga
   visibility: public
 sources:
-  s-025ecbb62fc58654f55ae79d29797b4e49324487d6c07d63960e2d9c9563ee5f: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:20-52
+  s-7d40b880806e12533e6d119e91ae17962896f24969ec6fbab5d35c2b588095b0: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:3-52
+  s-a49664f1e2c7267617dda61c71f81615550bc153080e3f032609d86bd8be99dd: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/metadata.yaml:5
+  s-a851f7a53a866b48b54460bd011adb024d82a28363d344c2faaa046bf02c1309: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/metadata.yaml:11
+  s-846529c36a21fe127cffec3dcf44999c09acda1dfb656a0b764a8006c3d79dbf: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.ru.md:20-40
   s-959894d4fd27230d3ba2c22e88260510e6c7ffa1cba9bc6eb3110ea80aaf5d14: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:16
-  s-0be551b360fa5c260533cf7c2f890252293f1a52fcecbc6503b3f88775043cb0: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:40
-  s-a828a001e0d80cf4d90c2110135cb9a9eb748a997415b2602077c813915af891: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:24
+  s-46f9faf18232514e75ff7a05cda66e4b368f37ef6ff2f36eccf3c15086f2397a: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:36-40
+  s-ebc05ec440c0c5102b1c35ee6a3f53e14de46e7ebb446c35253bf68120814dbb: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.ru.md:36-40
+  s-5ad58f1b8f7dd37da4fd21a74712f9cc7c92a8cd3b1ede817b743e1c96bd593b: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:20-24
+  s-706cf3d50a076f8f6a5af46fe9275362a154211f196a0b1c1f5f9fa37bebad32: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.ru.md:20-24
   s-f22379082cdc5d3362dd264c1bf1c343c8fb21b8fbe2fb667bd6e8bdfeef7b35: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:28-32
 statements:
 - id: asrp-media-interview-2023-raduga.what
-  revision: 26f69f3b75b7c587e7f56ebafa5d5f13853737fdcab713f7c1141eef56b49f9a
+  revision: 3deae06dde9885990d4cf63d2babf6c97f31375a240f623bb6b5950498a94e8d
   order:
   - id
   - claim
@@ -29,35 +34,59 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Short Q&A interview (6 questions) with phase-state researcher Michael Raduga, publication_date 2023-03-10, topic
       tag "Technology and AI"; byline: an ASRP.media author, translation and editing Mikhail Kapustin. The English text renders
-      the Russian abbreviation for lucid dreams (OS) as "operating system" / "OS" in several questions (machine-translation
-      artefact).'
+      the Russian abbreviation for lucid dreams (ОС) as "OS" or "operating system(s)" in several questions and answers (a
+      mistranslation).'
     status: proven
     external: caveat
     say_en: ASRP.media published a short interview with Michael Raduga in March 2023.
     say_ru: ASRP.media опубликовало короткое интервью с Михаилом Радугой в марте 2023 года.
   qualifiers:
     as_of: '2023-03-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-raduga.what@2023-03-10
   measurement: {}
   evidence:
     source:
-      source_id: s-025ecbb62fc58654f55ae79d29797b4e49324487d6c07d63960e2d9c9563ee5f
+      source_id: s-7d40b880806e12533e6d119e91ae17962896f24969ec6fbab5d35c2b588095b0
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a49664f1e2c7267617dda61c71f81615550bc153080e3f032609d86bd8be99dd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a851f7a53a866b48b54460bd011adb024d82a28363d344c2faaa046bf02c1309
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-846529c36a21fe127cffec3dcf44999c09acda1dfb656a0b764a8006c3d79dbf
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer content.en.md:20-52 → 3-52 (the first two of the six questions are on lines 3 and
+      11); metadata.yaml:5 and :11 added for topic and date, content.ru.md:20-40 for the Russian abbreviation; "machine-translation
+      artefact" → "a mistranslation", because no source says the text was machine-translated and the byline names a translator.'
 - id: asrp-media-interview-2023-raduga.prevalence-88
   revision: 0f40c49186079091fe3dadad7a878aa84a30412cea82199a601c0bb124bacbaa
   order:
@@ -111,7 +140,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-raduga.niche-until-device
-  revision: a7d2a0492824be8d4784e1872ce8dcae749ad6a0bcd660184a24ba9c6d3c8b2c
+  revision: bab2bc49ee0e7fd9df79bc964efcefa585ac7686add58a4d0415791dc904cb7f
   order:
   - id
   - claim
@@ -126,6 +155,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Asked about the future market, Raduga says: until there is a "magical" device that lets anyone easily enter a
       lucid dream, it will always be a niche topic with a relatively small market.'
@@ -138,65 +169,21 @@ statements:
       Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
   qualifiers:
     as_of: '2023-03-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-raduga.niche-until-device@2023-03-10
   measurement: {}
   evidence:
     source:
-      source_id: s-0be551b360fa5c260533cf7c2f890252293f1a52fcecbc6503b3f88775043cb0
+      source_id: s-46f9faf18232514e75ff7a05cda66e4b368f37ef6ff2f36eccf3c15086f2397a
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: asrp-media-interview-2023-raduga.alternative-reality-quote
-  revision: a3c1da303e21ad2a51af883495be263e4330517816484f5f1af2ce898b656d84
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: Raduga describes the dream world as "a full-fledged alternative reality, where, unlike virtual reality, there are
-      all sensations" and names as the most fantastic technology communication between people in lucid dreams and access "through
-      a button".
-    status: stated
-    external: caveat
-    say_en: Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media
-      interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media
-      interview, never as an endorsement.
-    say_ru: Радуга называет осознанный сон полноценной альтернативной реальностью со всеми ощущениями, в отличие от VR. Цитировать
-      на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-  qualifiers:
-    as_of: '2023-03-10'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-a828a001e0d80cf4d90c2110135cb9a9eb748a997415b2602077c813915af891
+    also:
+    - source_id: s-ebc05ec440c0c5102b1c35ee6a3f53e14de46e7ebb446c35253bf68120814dbb
       relation: cited
       support: unknown
       availability: unknown
@@ -210,7 +197,74 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Text unchanged. Pointer content.en.md:40 → 36-40 (question and answer), and the Russian
+      text is added: the English one mistranslates ОС (lucid dream) as "OS" / "operating systems", so alone it does not carry
+      "lucid dream".'
+- id: asrp-media-interview-2023-raduga.alternative-reality-quote
+  revision: 93a499c452e3a584af0a4b5624c9ea18ab52c3f8808e4e5a859ad90d5ebc19f1
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - also
+  - note
+  assertion:
+    claim: Raduga describes the dream world as "a full-fledged alternative reality, where, unlike virtual reality, there are
+      all sensations" and names as the most fantastic technology communication between people in lucid dreams and access "through
+      a button".
+    status: stated
+    external: caveat
+    say_en: Raduga calls the world of dreams a full-fledged alternative reality with all sensations, unlike VR (his words
+      in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission;
+      cite as an ASRP.media interview, never as an endorsement.
+    say_ru: Радуга называет мир сна полноценной альтернативной реальностью со всеми ощущениями, в отличие от VR (его слова
+      в интервью ASRP.media). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а
+      не поддержка проекта.
+  qualifiers:
+    as_of: '2023-03-10'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: asrp-media-interview-2023-raduga.alternative-reality-quote@2023-03-10
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-5ad58f1b8f7dd37da4fd21a74712f9cc7c92a8cd3b1ede817b743e1c96bd593b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-706cf3d50a076f8f6a5af46fe9275362a154211f196a0b1c1f5f9fa37bebad32
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines named "lucid dreaming" as the object of the quote; the interview says "the
+      world of dreams" (мир сна), as the claim does. Pointer content.en.md:24 → 20-24 (the question is on line 20); the Russian
+      text is added because the English one renders ОС (lucid dream) as "operating system".'
 - id: asrp-media-interview-2023-raduga.researcher-count-question
   revision: d31c8ff9b009911200ecbf40b80dbc561dbf668e8d70822d63a9b7c39be47ab4
   order:
@@ -258,4 +312,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: cfd64e2a7dc9ae66248d2bfe51aaf29a0db0a3b313a2b3ad477a94bfe723554f
+checksum: d69bfe613f3c100d2afebadfa3c90a78d0f18a8dd951db036f14d1e9fe70aa43

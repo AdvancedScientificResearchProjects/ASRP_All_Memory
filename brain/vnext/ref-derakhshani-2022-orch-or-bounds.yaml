@@ -13,7 +13,7 @@ sources:
   s-9d347b9089701d7cc96eae8e83453660604196693368aa54d7a92038f6759f5f: https://pubmed.ncbi.nlm.nih.gov/35617922/
 statements:
 - id: ref-derakhshani-2022-orch-or-bounds.record
-  revision: 06159ef8668f4749636865f1f8f97d0030a875d6a68fdb714b5854cf03b8e442
+  revision: 175809eb8fa4e3f456658e8ea61a0957d8df46ed465ef4935677ae2b7af9c37a
   order:
   - id
   - claim
@@ -28,19 +28,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 35617922): Physics of Life Reviews 42:8-14, Sept 2022; PubMed lists a published comment
       (Phys Life Rev 2023;47:93-94).'
     status: proven
     external: caveat
     say_en: 'External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8.'
-    say_ru: 'Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev.'
+    say_ru: 'Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev. 42:8.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-derakhshani-2022-orch-or-bounds.record@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -61,9 +62,10 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru: volume and first page added (42:8), as in say_en; checked in Crossref on 2026-12-25.'
 - id: ref-derakhshani-2022-orch-or-bounds.finding
-  revision: 21ec4d7d44e01cb173e309e465249ead1f7a077558931d6d092eb792e60dc729
+  revision: cdb6e4b999b4c3844a35ae0b7d2c668e26b7bd04c7b03a0cdf6dfbc1fbaa7623
   order:
   - id
   - claim
@@ -78,41 +80,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The abstract concludes that the Orch OR theory, "when based on the simplest version of gravity-related dynamical
       collapse, is highly implausible in all the cases analyzed", using results from the search for spontaneous radiation;
-      it names the limits and the need for more realistic collapse models.
+      it says that the paper also discusses limitations and future plans "toward the development of more realistic gravity-related
+      collapse models".
     status: proven
     external: caveat
-    say_en: An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model
-      "highly implausible" (Derakhshani et al., 2022); other versions remain untested.
-    say_ru: Экспериментальный поиск излучения коллапса признал простейшую версию модели Пенроуза-Хамероффа «крайне неправдоподобной»
-      (Derakhshani и др., 2022); другие версии не проверены.
+    say_en: Derakhshani et al. (2022) set the Orch OR theory of consciousness against results of the search for spontaneous
+      radiation and concluded that the theory, when based on the simplest version of gravity-related collapse, is "highly
+      implausible in all the cases analyzed"; they name more realistic collapse models as future work.
+    say_ru: Derakhshani и др. (2022) сопоставили теорию сознания Orch OR с результатами поиска спонтанного излучения и заключили,
+      что теория, если она основана на простейшей версии динамического коллапса, связанного с гравитацией, «крайне неправдоподобна
+      во всех рассмотренных случаях»; более реалистичные модели такого коллапса они относят к будущей работе.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-derakhshani-2022-orch-or-bounds.finding@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c8e8e70e746e54f191276ce766a3d3499df06d8463aed47e6f14294bb4a19373
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9d347b9089701d7cc96eae8e83453660604196693368aa54d7a92038f6759f5f
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 6041eebc625b19693df2cce38f0b1daf7a58c54787582b631f341b88d2459579
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru: "an experimental search found" → a critical analysis that uses experimental
+      results; "other versions remain untested" removed (not in the abstract); the condition "in all the cases analyzed" restored;
+      the end of the claim brought to the words of the abstract.'
+checksum: 81dfc8ec35c545102ce1ba482be38d88523c83b63379dc8fa32a994fb8476442

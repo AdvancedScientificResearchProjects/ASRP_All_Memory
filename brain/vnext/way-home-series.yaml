@@ -19,21 +19,39 @@ sources:
   s-daec6cfb6d3d36423684c08153b5ba43905233523a996da6b41b7c485411a085: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml:8
   s-4fad165fc941fca6bff7bd63bb16497656adb014a9c4333b16d88882210b0716: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/metadata.yaml:8
   s-cc6a968e1fee1e03cdc64108608062dfff7bd04376055f80381fac8d0732b713: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:8
-  s-d3cc97eb4c97679c0e55d096d37b1ab640b1098808fd40c566b537a80cfe5b0d: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
-  s-2319be50ee3e75bb4d85552872abbc7e2ec65b5c0b432bec41b31dc1344e5adb: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
-  s-36c8e8e1a93a119f42fb9af7a5e6e11bbe3eb4d8bd984a14ecdc01fd49e67a11: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
   s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
-  s-c0962964dae47ed960cbfb20f26b00e6f76c8da615adaebda496b6479675af27: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:12
-  s-8f051d93b5306036fcc804bc57cd1ea90d2c15a998c3b6aad260258182a731c0: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:55
+  s-3ff32cdc46f80cc201138ec1952ca518f6ccd999a2bd0f83d12b304080f08516: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:74
+  s-2319be50ee3e75bb4d85552872abbc7e2ec65b5c0b432bec41b31dc1344e5adb: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
+  s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
+  s-adc7d908fcb159ab4eb7fab7e27c9a044099ca4f682c3f7f36fdcef3e3d6ea30: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.ru.md:72
+  s-77b8a0afda7ac823ef525ea52158ab4d9b143ac47526ed9a1a3b7b205b6d4139: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:12
+  s-9216c0074f9b3cc3ed6d615f3ce6805073928a92a5653094319ddca7b82ad16b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/metadata.yaml:12
+  s-b86730cad01f0e1aa35df63430bce3922a34f888ca02bb12913bac984b9b4f0c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml:12
+  s-4a1ae5f43654358c447deb4d26e918dee20fce109f5f0ae08ed24069e2b33bbd: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:80
+  s-a8d567bf33883827b045fc7b3b852fb458510fa1a1d379135c3d531870985a1f: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:66
+  s-98381ef0457c639661a34ff5acf2785c09e1bcba3f98cbcbeccb6455598c83d1: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3
   s-ab2b98b38d28dc09e7a850207531aa826e36762948339c0506a1af885462f0fe: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:43
+  s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
+  s-14947ccba4590419a2f0c793004053b99a40ada007d820459cdf8504de6c211b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
+  s-943f7279abe245bbf94d9c3f27bae9661369427eeabc2e17d646b19c6559de5c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:7
+  s-4ee9fd8fd83dffa06861059bd34d85224ecf2ef54de73449b7d65375ddd6d57c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:13
+  s-cf531844c6491caf33e14c668d68fe4d964e813d5ca8c4d04f4a9effb21cde1a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
   s-03eb0b976e51f0a6f506996820082e0182f1407a24179f8602a16c1308f863c2: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  s-c86798a85d526e4aaf3c0608b2087efea5d282defc6c41bfe60778551e195a08: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
   s-1a4e5c10b30424cad7797fe307f8e704e96ead5feb37904ed125fd73a3d351b9: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
   s-8225ca29448855bafc1566f952cc44f2965d9f39df35e005f70334ef9aab7057: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+  s-4606983f3167fa30a3a2014f0da6c52143f7cdb6d5ced249a797bcfb281ab25a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:9
   s-4ccaa7fc27472338b054240829eb76dbde2216f110786c8de39ff5298cca7512: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+  s-9c2ddbb30ba2af6e8c2b8dc787c9fa123b4024bbb0666c04697015c3fa0f57ad: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
   s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
   s-fd53d141ffc5a233ed3ade5cbe71f8927bbf8ecbe89f217d8be523b1613a9886: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+  s-745d0c622df91da8b3385e0ea6bfabcd9a13aecac8f42e6dc3d5490ecb510a3f: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
   s-8106cea0308f77c2d36385dddb6b0872d0d8b573b73f91e64d00b3eff17639b0: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
+  s-b2599c3682ff91a2166f0b7dbd3a1cd45d4af97588edc1e8562f393e75ffb7a4: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+  s-ba4d236d663597b755a4ddeb3e141201e719b07b09be2ed0af8427b6a639d1f1: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:32
   s-b671b9ecad03cac56392032e248ff7a5040446205af95db556e1ba6d9d429d5b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:65
+  s-8905616c1f941ce2f4d613843ee9643a1afbd299b75d2a6993dfcccdc4a2f31a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:17
+  s-cea82ce5ba424621593c31cd5f9048bb65ab6237a8b255c7ad7dc2e2cf352730: sources/knowledge/arcanum12th-documents/guide/series/how-i-found-my-way-home.md:7
   s-7abbca8f7ad5f75357945c9f012b1f0a85f32e2a3975f373a9277e2a9137ffb2: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:1-97
   s-0ae20b7caa4ba0a1f9edd4b086e59493fca51ab33eb22ecfa46dfc086156322a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:1-74
   s-50000aed0e22e67e74a309ba7d5ecc3648bd1b62306db39c8f0a2a33af670a08: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:1-48
@@ -45,21 +63,35 @@ sources:
   s-fa462bcf50139157024a0b31e74091ced85d2c5ad49642239497e21fe844716f: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:1-66
   s-3e40e8837bce01944bb7ef41b1dd5a7be3d4c53fbed312f720fc761d9aa847ae: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:1-65
   s-abf32c9699d2a549ecafc64ff8ff4668a430af2812035966b49b7ea527d74e5c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1-71
-  s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
-  s-14947ccba4590419a2f0c793004053b99a40ada007d820459cdf8504de6c211b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
-  s-cf531844c6491caf33e14c668d68fe4d964e813d5ca8c4d04f4a9effb21cde1a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+  s-c19976c403a7e81af017981d68069b40fd3c6f12625d59917e884be8dfffa103: sources/knowledge/arcanum12th-documents/guide/series/how-i-found-my-way-home.md:7-9
+  s-1cdec3edb5f1aa6d852ed27300397e03326af27901cb595a9a204dbf92736a68: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
+  s-9197b395f3c27df8c7785448983b66c083acc93eaf92a5bf5050c279cae798df: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:35
+  s-b1054eed7f0aacac44cd8e0978093e287d27fb27e41d852de07e56894383e9c0: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:37
   s-cbb51c47bf09c4349115fc470d3430371c6867abda38770e740360bb7efd368c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+  s-7c225e476855cb81a891203e5fb8e8339708701e8dab3cac3ab3e3f8daec2522: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:3
+  s-033779d964b241151b3bb7ead4d5ce3415d80af3262657d1f45e4b279a6f2063: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+  s-f5eb318c58d4e8e5e904e6e646bada61c5a586bd473933130ae2ab29a7049641: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:27
   s-24f8a556194406b2d95d958548f38f730f674e16446a6c2840b28ad4d67ec5e9: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11
   s-b07fd176ad570b6775ea6b25f523a3701447db16d32a66b01efab40dde82e7c1: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:23
-  s-745d0c622df91da8b3385e0ea6bfabcd9a13aecac8f42e6dc3d5490ecb510a3f: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
+  s-17655f5399c176f35d8abef9d530835515459973554e01c19d97a4f2c57024ec: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6-10
+  s-3706dfdfaec24ea3b4d82dfc7fa8a58ebaac6c43ee8315f8ed01ec59f9415b02: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
   s-b997b4484ff9730690f17f2c637d6898cfc8ed7cb34e91e43bf323b633c4a700: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:34
+  s-5d4608555b953540f585bd37550fc8e12221ef1d53702803f5dbf51ee2035b1a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
   s-5d75d3cae5f30802f363b80de181546be6410eefebce34362b927fec76bbdaf3: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:57
   s-54d8e3461664146bfbc91c95ff7204dd3ee668c3102bea6db23f5f38257b6a9d: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:48
+  s-550927b70cbced3dd73e8fb14a58b75af69b1abc3da536edb8dbed6b7f0bd31a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:49
   s-1100fffdc53e8a874bf36cb6cf4b21d1dca4afe8283e46cddbce01b77e8080d8: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:48
+  s-396b25d069c0dfeaa94c85337731ac3f37bddadd9741e7154238723f25d02ca4: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:49
+  s-5155b84eb039e66ebf0079cb3c4350859450dcedcbc738b75bf5ea6707a74adf: sources/knowledge/arcanum12th-documents/NOTICE:13
   s-7a9570686277195731871492cecec842e0a40af80fbf66f4414477bfa46efdbd: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
-  s-1cdec3edb5f1aa6d852ed27300397e03326af27901cb595a9a204dbf92736a68: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
+  s-f40d64c05a80c9e959d116ca117cb850987adf4befaf711d3f12eaa4019feb89: https://web.archive.org/web/20210124130826/https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
+  s-4c193356c5262d0054da96164cd77c54c61d63d0317b94284ec3982b38bc489b: https://web.archive.org/web/20201130021927/https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/
   s-ece822a8f1a0afaab22c468750ca562f0b3404bf1b27cc2f7df1f20abe649b44: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:13
   s-21500cc0fe06f5fc4b537aef2eef1c4ef9b889375e750d60419c1fc402c70b32: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+  s-cc74fc096262a6da315f0efe3fe5de04d38cd5a4f65ca78170719db56e649b35: https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%B8%D1%81%D0%BA
+  s-d40aa34e1f1a72ca227b3bc0d7a448561abca07b2e60671184d1658bc5e72a61: https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5_%C2%AB%D0%9C%D0%B8%D1%80%C2%BB%2C_%C2%AB%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%C2%BB%2C_%C2%AB%D0%A1%D0%A1%D0%A1%D0%A0%C2%BB
+  s-4a198e9f0ac8365f277aed068bd844197c33340d2abf30bb02316af64beeb00f: https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%B7%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5
+  s-d50681a4cc86508859c7be4deb7e288749bc3598319cc21ec1e60bc8cbffd031: https://en.wikipedia.org/wiki/Kosmopoisk
 statements:
 - id: way-home-series.publication
   revision: 72c0f76e82f104ab91d71aa828a4886344083ce0a21824deb3c54ccde0a772df
@@ -164,7 +196,7 @@ statements:
   disputes: []
   extensions: {}
 - id: way-home-series.author-byline
-  revision: 83df93f4f620fe06b7c8a76ef79f5bfcc07a45ef2bafbfea233cb721a94c7bc8
+  revision: 648feff2501a3327c406f760d88394d4e4025c89d607c0e7ac35bec185749b42
   order:
   - id
   - claim
@@ -179,48 +211,82 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The text credits the author of the articles (photo and hashtags) as 'Lord Banchenko Denis Yurievich'; the metadata
-      field author_id is empty.
+    claim: 'In parts two, eight and nine a photo caption names the author of the articles as ''Lord Banchenko Denis Yurievich'',
+      and the hashtags include #LordDenisBanchenko; the metadata field author_id is empty.'
     status: stated
     external: caveat
-    say_en: Photos in the series are credited to Denis Y. Banchenko.
-    say_ru: Фотографии в серии подписаны Денисом Юрьевичем Банченко.
+    say_en: In the series "How I found my way home", photo captions in parts two, eight and nine name Denis Yurievich Banchenko
+      as the author of the articles.
+    say_ru: В серии «Как я нашёл дорогу домой» подписи к фото во второй, восьмой и девятой частях называют автором статей
+      Дениса Юрьевича Банченко.
   qualifiers:
-    as_of: '2021-06-08'
-    checked: '2026-11-20'
+    as_of: '2021-06-23'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.author-byline@2021-06-08
   measurement: {}
   evidence:
     source:
-      source_id: s-d3cc97eb4c97679c0e55d096d37b1ab640b1098808fd40c566b537a80cfe5b0d
+      source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-3ff32cdc46f80cc201138ec1952ca518f6ccd999a2bd0f83d12b304080f08516
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-2319be50ee3e75bb4d85552872abbc7e2ec65b5c0b432bec41b31dc1344e5adb
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-36c8e8e1a93a119f42fb9af7a5e6e11bbe3eb4d8bd984a14ecdc01fd49e67a11
+    - source_id: s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
+    - source_id: s-adc7d908fcb159ab4eb7fab7e27c9a044099ca4f682c3f7f36fdcef3e3d6ea30
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-c0962964dae47ed960cbfb20f26b00e6f76c8da615adaebda496b6479675af27
+    - source_id: s-77b8a0afda7ac823ef525ea52158ab4d9b143ac47526ed9a1a3b7b205b6d4139
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9216c0074f9b3cc3ed6d615f3ce6805073928a92a5653094319ddca7b82ad16b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b86730cad01f0e1aa35df63430bce3922a34f888ca02bb12913bac984b9b4f0c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4a1ae5f43654358c447deb4d26e918dee20fce109f5f0ae08ed24069e2b33bbd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a8d567bf33883827b045fc7b3b852fb458510fa1a1d379135c3d531870985a1f
       relation: cited
       support: unknown
       availability: unknown
@@ -234,8 +300,17 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* no longer present the captions as photo credits for the whole series: they name the
+      author of the articles under a photo in parts two, eight and nine; pointers part two :70 → :72, part nine :62 → :64,
+      hashtags added at part two :74. Also: as_of 2021-06-08 (part two) -> 2021-06-23 (part nine, the latest of the three
+      parts named); hashtag pointers added for part eight :80 and part nine :66. New version 2026-12-25: Say_* no longer present
+      the captions as photo credits for the whole series: they name the author of the articles under a photo in parts two,
+      eight and nine; pointers part two :70 → :72, part nine :62 → :64, hashtags added at part two :74. Also: as_of 2021-06-08
+      (part two) -> 2021-06-23 (part nine, the latest of the three parts named); hashtag pointers added for part eight :80
+      and part nine :66.'
 - id: way-home-series.parts-overview
-  revision: fa6abfa6acf4ede9b9d2358d7cec61f46daba040380bb530f5d62cd1a24cd49b
+  revision: a1b5eade3557dee2e14f033ca5fad106f082b7e45fe30662856483708c58e45a
   order:
   - id
   - claim
@@ -249,27 +324,30 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Overview of the arc: parts 1-3 the Arecibo message and an alleged reply; part 4 official UK/US government UFO/UAP
-      records; part 5 the author''s childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc
-      claims; part 9 the ''genetic bracelet'' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk,
-      CAUS and a Soviet popular-science publisher.'
+    claim: 'Overview of the arc: part 1 the Arecibo message and an alleged reply; part 2 the 1962 radio message from Evpatoria
+      and an 1876 book on contact with extraterrestrial civilizations; part 3 the alleged reply and a second pictogram; part
+      4 official UK/US government UFO/UAP records; part 5 the author''s childhood encounter; parts 6-7 Area 51 and Bob Lazar;
+      part 8 a 1998 sighting and Soviet-disc claims; part 9 the ''genetic bracelet'' episode; part 10 silicon-based life and
+      Mars; part 10 II background on Cosmopoisk, CAUS and a Soviet popular-science publisher.'
     status: proven
     external: ok
-    say_en: The series moves from interstellar messages, through official UFO records and the author's own sightings, to the
-      author's ideas about other civilizations.
-    say_ru: Серия идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям
-      о других цивилизациях.
+    say_en: The series "How I found my way home" moves from interstellar messages, through official UFO records and the author's
+      own sightings, to the author's ideas about other civilizations.
+    say_ru: Серия «Как я нашёл дорогу домой» идёт от межзвёздных сообщений через официальные документы об НЛО и собственные
+      наблюдения автора к его идеям о других цивилизациях.
   qualifiers:
     as_of: '2021-06-30'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.parts-overview@2021-06-30
   measurement: {}
   evidence:
     source:
-      source_id: s-8f051d93b5306036fcc804bc57cd1ea90d2c15a998c3b6aad260258182a731c0
+      source_id: s-98381ef0457c639661a34ff5acf2785c09e1bcba3f98cbcbeccb6455598c83d1
       relation: cited
       support: unknown
       availability: unknown
@@ -282,7 +360,43 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-14947ccba4590419a2f0c793004053b99a40ada007d820459cdf8504de6c211b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-943f7279abe245bbf94d9c3f27bae9661369427eeabc2e17d646b19c6559de5c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4ee9fd8fd83dffa06861059bd34d85224ecf2ef54de73449b7d65375ddd6d57c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cf531844c6491caf33e14c668d68fe4d964e813d5ca8c4d04f4a9effb21cde1a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-03eb0b976e51f0a6f506996820082e0182f1407a24179f8602a16c1308f863c2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c86798a85d526e4aaf3c0608b2087efea5d282defc6c41bfe60778551e195a08
       relation: cited
       support: unknown
       availability: unknown
@@ -300,7 +414,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-4606983f3167fa30a3a2014f0da6c52143f7cdb6d5ced249a797bcfb281ab25a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-4ccaa7fc27472338b054240829eb76dbde2216f110786c8de39ff5298cca7512
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9c2ddbb30ba2af6e8c2b8dc787c9fa123b4024bbb0666c04697015c3fa0f57ad
       relation: cited
       support: unknown
       availability: unknown
@@ -318,7 +444,25 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-745d0c622df91da8b3385e0ea6bfabcd9a13aecac8f42e6dc3d5490ecb510a3f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-8106cea0308f77c2d36385dddb6b0872d0d8b573b73f91e64d00b3eff17639b0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b2599c3682ff91a2166f0b7dbd3a1cd45d4af97588edc1e8562f393e75ffb7a4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ba4d236d663597b755a4ddeb3e141201e719b07b09be2ed0af8427b6a639d1f1
       relation: cited
       support: unknown
       availability: unknown
@@ -327,9 +471,13 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Part 2 is about the 1962 Evpatoria message and an 1876 book, not the Arecibo message and
+      its alleged reply; source part ten :55 (a navigation link) → part one :3, with references for every part; say_* now
+      name the series.'
 - id: way-home-series.unfinished
-  revision: 6a63c827056fb1e671c5efef89e4cc681beebe3b380c1818f77af3cb465e120e
+  revision: 5e02a8010db836daa96ab207acb53b2a45639f2ffbd4258aaf964bd84a2d59f7
   order:
   - id
   - claim
@@ -342,18 +490,25 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: Part ten ends with the words 'To be continued...'; no later part exists in the document set.
+    claim: The first text of part ten ends with the words 'To be continued...'. The document set also holds 'Part ten Part
+      II', with the same publication date (2021-06-30), and no part after it (as of 2026-12-25).
     status: proven
     external: ok
-    say_en: The series was left open-ended after part ten.
-    say_ru: Серия осталась незавершённой после десятой части.
+    say_en: In the series "How I found my way home", part ten ends with "To be continued..."; a second text, "Part ten Part
+      II", has the same date, 30 June 2021. The ASRP document set holds no part after it (as of 25 December 2026).
+    say_ru: В серии «Как я нашёл дорогу домой» десятая часть кончается словами «Продолжение следует…»; второй текст, «часть
+      десятая часть II», имеет ту же дату, 30 июня 2021 года. Более поздних частей в наборе документов ASRP нет (на 25 декабря
+      2026 года).
   qualifiers:
-    as_of: '2021-06-30'
-    checked: '2026-12-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.unfinished@2021-06-30
   measurement: {}
   evidence:
     source:
@@ -363,12 +518,35 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-8905616c1f941ce2f4d613843ee9643a1afbd299b75d2a6993dfcccdc4a2f31a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cc6a968e1fee1e03cdc64108608062dfff7bd04376055f80381fac8d0732b713
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cea82ce5ba424621593c31cd5f9048bb65ab6237a8b255c7ad7dc2e2cf352730
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "No later part exists" is corrected: the document set also holds "Part ten Part II" of
+      the same date, 2021-06-30, and nothing after it. References to that text and to the series page are added; the date
+      of the fact is moved from 2021-06-30 to 2026-12-25, the day the document set was checked.'
 - id: way-home-series.title-meaning-open
-  revision: 0410b84e4fef6a0f2d5028922ab4163f6562ff72def3b6ec9f54e94778027d85
+  revision: a44c5365d6dd9d2d312c5cbbc6dc21cc02691493c2392ecb6d8fc82c034923ac
   order:
   - id
   - claim
@@ -382,19 +560,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the
-      title is not elaborated.
+    claim: No passage explaining what 'my way home' means was found in the eleven texts of the series (parts one to ten, part
+      ten in two texts; searched 2026-11-20); the title is not elaborated.
     status: open
     external: caveat
-    say_en: The text does not say what 'home' refers to in the title.
-    say_ru: В тексте не объясняется, что именно значит «дорога домой» в названии.
+    say_en: In the eleven texts of the series "How I found my way home", searched on 20 November 2026, no passage was found
+      that explains what "my way home" means.
+    say_ru: В одиннадцати текстах серии «Как я нашёл дорогу домой» при поиске 20 ноября 2026 года не найдено места, где объясняется,
+      что значит «дорога домой».
   qualifiers:
-    as_of: '2021-06-09'
-    checked: '2026-12-24'
+    as_of: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.title-meaning-open@2021-06-09
   measurement: {}
   evidence:
     source:
@@ -465,12 +647,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-c19976c403a7e81af017981d68069b40fd3c6f12625d59917e884be8dfffa103
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the series, the scope and the date of the search; ''parts 1-11'' →
+      eleven texts in ten parts; as_of 2021-06-09 → 2021-06-30, the date of the last text.'
 - id: way-home-series.part2-messaging-history
-  revision: bc70e347de6b84985559f2ac696ffe7df6c37f29ba452b4e84687f0c77a90836
+  revision: d38d22137f3a81eb8dec7c438dd60420d1a2aa178a1ed065b39feaf206a8f663
   order:
   - id
   - claim
@@ -485,33 +676,60 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpatoria message; an 1876 book by
-      a Russian-Finnish engineer) as precursors to the Arecibo message.
+    claim: 'Part two recounts two episodes earlier than the Arecibo message: the radio transmission of the words ''Peace'',
+      ''Lenin'' and ''USSR'' from Evpatoria in November 1962, which the text calls a precursor to interstellar radio messages
+      while noting that the experiment did not aim to communicate with extraterrestrial civilizations; and an 1876 book by
+      Edvard Neovius, a military engineer born in Helsingfors (now Helsinki), which proposed light signals for contact with
+      possible inhabitants of Mars.'
     status: stated
     external: caveat
-    say_en: Part two gives the history of earlier attempts to signal other worlds.
-    say_ru: Вторая часть излагает историю более ранних попыток послать сигнал другим мирам.
+    say_en: Part two of the series "How I found my way home" tells of the 1962 radio transmission from Evpatoria, which it
+      calls a precursor to interstellar radio messages though not aimed at extraterrestrial civilizations, and of an 1876
+      book by Edvard Neovius that proposed contacting possible inhabitants of Mars with light signals.
+    say_ru: Вторая часть серии «Как я нашёл дорогу домой» рассказывает о радиопередаче из Евпатории 1962 года, которую называет
+      предшественником межзвёздных радиосообщений, хотя связь с внеземными цивилизациями не была её задачей, и о книге Эдварда
+      Неовиуса 1876 года, где предлагалось связаться с возможными обитателями Марса с помощью световых сигналов.
   qualifiers:
     as_of: '2021-06-08'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.part2-messaging-history@2021-06-08
   measurement: {}
   evidence:
     source:
       source_id: s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-1cdec3edb5f1aa6d852ed27300397e03326af27901cb595a9a204dbf92736a68
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-14947ccba4590419a2f0c793004053b99a40ada007d820459cdf8504de6c211b
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9197b395f3c27df8c7785448983b66c083acc93eaf92a5bf5050c279cae798df
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b1054eed7f0aacac44cd8e0978093e287d27fb27e41d852de07e56894383e9c0
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -522,8 +740,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 1962 Evpatoria message was sent, not proposed, and the text calls only it a precursor,
+      of interstellar radio messages in general; the 1876 book is described separately; the quotes no longer say ''attempts
+      to signal other worlds''.'
 - id: way-home-series.part4-official-records
-  revision: ae6d69679bb05010b1528b967dc7a1ba12752e647b4013c65ae8631d9e5c24ef
+  revision: 3972d6127b0c6b32d9b1c513a876691617d23329d122c1a1758e9ef311387743
   order:
   - id
   - claim
@@ -538,19 +760,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: Part four presents UK Ministry of Defence UFO files released through 2010 and a 2020 US Department of Defense announcement
       of a UAP task force as evidence that governments take the topic seriously.
     status: stated
     external: caveat
-    say_en: Part four cites government UFO/UAP records from the UK and the US.
-    say_ru: Четвёртая часть приводит государственные документы об НЛО/НЯВ из Великобритании и США.
+    say_en: Part four of the series "How I found my way home" cites UFO files of the UK Ministry of Defence and a 2020 US
+      Department of Defense announcement of a task force on unidentified aerial phenomena (UAP).
+    say_ru: Четвёртая часть серии «Как я нашёл дорогу домой» приводит документы Министерства обороны Великобритании об НЛО
+      и заявление Министерства обороны США 2020 года о создании целевой группы по неопознанным воздушным явлениям (НВЯ).
   qualifiers:
     as_of: '2021-06-10'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.part4-official-records@2021-06-10
   measurement: {}
   evidence:
     source:
@@ -573,6 +799,12 @@ statements:
       availability: available
       inferred: null
       level: LEVEL_U
+    - source_id: s-7c225e476855cb81a891203e5fb8e8339708701e8dab3cac3ab3e3f8daec2522
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -581,8 +813,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru: НЯВ → НВЯ, the abbreviation used in the source; say_* now name the series and say
+      what is cited from each country; reference part four :3 added for "takes the topic seriously".'
 - id: way-home-series.part6-7-area51
-  revision: 76a058199fee2a96c156ac92323403ee744f903a0081b1843bcd5f08e8295d38
+  revision: dc4ddc370fa4dd70ee9868023e1328c260694305a22e25b10a25306847e59ea6
   order:
   - id
   - claim
@@ -596,18 +831,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: Parts six and seven describe the history of the Area 51 test site and the account of Bob Lazar.
     status: proven
     external: ok
-    say_en: Parts six and seven cover Area 51 and the Bob Lazar story.
-    say_ru: Шестая и седьмая части посвящены Зоне 51 и истории Боба Лазара.
+    say_en: Parts six and seven of the series "How I found my way home" cover Area 51 and the Bob Lazar story.
+    say_ru: Шестая и седьмая части серии «Как я нашёл дорогу домой» посвящены Зоне 51 и истории Боба Лазара.
   qualifiers:
     as_of: '2021-06-21'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.part6-7-area51@2021-06-21
   measurement: {}
   evidence:
     source:
@@ -618,6 +855,18 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-033779d964b241151b3bb7ead4d5ce3415d80af3262657d1f45e4b279a6f2063
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f5eb318c58d4e8e5e904e6e646bada61c5a586bd473933130ae2ab29a7049641
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-24f8a556194406b2d95d958548f38f730f674e16446a6c2840b28ad4d67ec5e9
       relation: cited
       support: unknown
@@ -627,7 +876,10 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the series; references added for the history of the site (part six,
+      lines 5 and 27), since line 3 is a caption about Lazar.'
 - id: way-home-series.part10-silicon-mars
   revision: b2ebe02ff50796a56fe32e93f837121e6329f94a9c0c56dd575e8fcf0753df02
   order:
@@ -688,7 +940,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: way-home-series.part10ii-background
-  revision: 37d82b2e2be3b104beb7bf935c1cfe67ceaf40bc5c9cd7676033e4d31a149100
+  revision: ba32f6af52d4fa3cbb08fe9bd06d7e82fa6eb169f33c51c0048f18e7283db237
   order:
   - id
   - claim
@@ -702,19 +954,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: Part ten II is mostly encyclopedic background on the Cosmopoisk association (founded 1980), the CAUS disclosure
       group (1977) and a 1979 newspaper report on CIA UFO files, with a personal note about the author's childhood reading.
     status: proven
     external: ok
-    say_en: Part ten II collects background on UFO research groups and disclosure lawsuits.
-    say_ru: Часть десятая II собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
+    say_en: The second text of part ten of the series "How I found my way home" collects background on UFO research groups
+      and disclosure lawsuits.
+    say_ru: Второй текст десятой части серии «Как я нашёл дорогу домой» собирает справочный материал об НЛО-организациях и
+      судах о раскрытии документов.
   qualifiers:
     as_of: '2021-06-30'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.part10ii-background@2021-06-30
   measurement: {}
   evidence:
     source:
@@ -725,7 +981,25 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-17655f5399c176f35d8abef9d530835515459973554e01c19d97a4f2c57024ec
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3706dfdfaec24ea3b4d82dfc7fa8a58ebaac6c43ee8315f8ed01ec59f9415b02
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-b997b4484ff9730690f17f2c637d6898cfc8ed7cb34e91e43bf323b633c4a700
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5d4608555b953540f585bd37550fc8e12221ef1d53702803f5dbf51ee2035b1a
       relation: cited
       support: unknown
       availability: unknown
@@ -740,9 +1014,12 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the series; references added for the 1979 newspaper report (lines 6-10),
+      the childhood reading (line 15) and the lawsuits (line 47).'
 - id: way-home-series.license
-  revision: cbf79a37e985d4619c6ae9dcd2b745461a61230e7694a29dedb7e927e93b00cd
+  revision: 1c1168e29fab1555e807bc3aa06e7c789f6bc2c2902910aabb1b42231c19af06
   order:
   - id
   - claim
@@ -756,41 +1033,69 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The metadata marks the material as free public material from the source export, with copyright belonging to the
-      original authors or right holders.
+    claim: The metadata gives the licence CC BY 4.0 and marks the material as free public material from the source export,
+      with copyright belonging to the original authors or right holders; the repository NOTICE says that third-party material
+      is not covered by the licence.
     status: proven
     external: caveat
-    say_en: The series is public material; copyright stays with its author.
-    say_ru: Серия — публичный материал; авторские права остаются у автора.
+    say_en: The series "How I found my way home" is published as free public material under CC BY 4.0; copyright belongs to
+      the original authors or right holders. Third-party material in it is not covered by that licence.
+    say_ru: Серия «Как я нашёл дорогу домой» опубликована как свободный публичный материал по лицензии CC BY 4.0; авторские
+      права принадлежат первоначальным авторам или правообладателям. На сторонние материалы в ней эта лицензия не распространяется.
   qualifiers:
-    as_of: '2025-05-12'
-    checked: '2026-11-20'
+    as_of: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: way-home-series.license@2025-05-12
   measurement: {}
   evidence:
     source:
       source_id: s-54d8e3461664146bfbc91c95ff7204dd3ee668c3102bea6db23f5f38257b6a9d
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-550927b70cbced3dd73e8fb14a58b75af69b1abc3da536edb8dbed6b7f0bd31a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-1100fffdc53e8a874bf36cb6cf4b21d1dca4afe8283e46cddbce01b77e8080d8
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-396b25d069c0dfeaa94c85337731ac3f37bddadd9741e7154238723f25d02ca4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5155b84eb039e66ebf0079cb3c4350859450dcedcbc738b75bf5ea6707a74adf
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The lines for quoting said that copyright "stays with its author"; the source says that
+      it belongs to the original authors or right holders. The licence CC BY 4.0 and the exclusion of third-party material
+      are now stated, with references to the metadata and the NOTICE; the date is moved from 2025-05-12 to 2026-12-19, the
+      day the licence was added to the metadata and the NOTICE.'
 - id: way-home-series.moscovium-naming-year
-  revision: b368f0c164caebc3894a594300f13f0593ffc4bbacfd2b8f44357b6ba94b01c9
+  revision: c795616dada3ebfa88c9134e750ff1d7a84ae06be2c81d24259680cd9c2a3f0b
   order:
   - id
   - claim
@@ -805,6 +1110,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: Part seven says element 115 'in 2015 was named Moscovium'; IUPAC only recognised the discovery on 2015-12-30 (temporary
       name ununpentium) and approved the name moscovium on 2016-11-28.
@@ -814,7 +1121,7 @@ statements:
     say_ru: Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
     supersedes: null
@@ -827,6 +1134,19 @@ statements:
       availability: available
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-f40d64c05a80c9e959d116ca117cb850987adf4befaf711d3f12eaa4019feb89
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4c193356c5262d0054da96164cd77c54c61d63d0317b94284ec3982b38bc489b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -835,10 +1155,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    note: School line re-read at 52d1e4f; IUPAC pages read in the deep study (verify/src-12.yaml, pass; covers the 'named
-      in 2015' part only).
+    note: 'School line re-read at 52d1e4f; IUPAC pages read in the deep study (verify/src-12.yaml, pass; covers the ''named
+      in 2015'' part only). New version 2026-12-25: Text unchanged; the two IUPAC pages (archived copies, because the live
+      pages refuse scripts) are added, since the school article carries only the wrong year and none of the IUPAC dates.'
+    verified_by: agent:relready-2026-12-25
 - id: way-home-series.cited-en-wikipedia-pages-missing
-  revision: d751591e9ec400caea75c1aecfb881460f0f227768949e70c8fff36281f49fd7
+  revision: 8edf699c946d1555624ec710654e51d84a48c4a5027a98fe84b32811e39c6ce1
   order:
   - id
   - claim
@@ -854,20 +1176,23 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
-    claim: Four English Wikipedia pages cited in the series (Biogenic_radiation, National_Center_for_Space_Communications,
-      Oleg_Rzhiga, Cosmopoisk) return HTTP 404; the quoted wording exists on Russian-language Wikipedia pages, so the links
-      point to missing English pages.
+    claim: 'Some English Wikipedia pages cited in the series do not exist. National_Center_for_Space_Communications, Oleg_Rzhiga
+      and Cosmopoisk return HTTP 404 (checked 2026-12-25), and so does Biogenic_radiation, cited in a separate article on
+      psychokinesis; for these four the quoted wording exists on Russian-language Wikipedia pages. For Cosmopoisk an English
+      article exists under the spelling Kosmopoisk. The list is not complete: other English pages cited in the series also
+      return 404, for example A_Message_to_the_Aliens (part two) and Discoid_Aircraft (part eight).'
     status: stated
     external: 'no'
     say_en: Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
     say_ru: Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
   qualifiers:
-    as_of: '2026-12-12'
-    checked: '2026-12-12'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: null
+    supersedes: way-home-series.cited-en-wikipedia-pages-missing@2026-12-12
   measurement: {}
   evidence:
     source:
@@ -878,6 +1203,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ece822a8f1a0afaab22c468750ca562f0b3404bf1b27cc2f7df1f20abe649b44
       relation: cited
       support: unknown
@@ -885,6 +1216,36 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-21500cc0fe06f5fc4b537aef2eef1c4ef9b889375e750d60419c1fc402c70b32
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cc74fc096262a6da315f0efe3fe5de04d38cd5a4f65ca78170719db56e649b35
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d40aa34e1f1a72ca227b3bc0d7a448561abca07b2e60671184d1658bc5e72a61
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4a198e9f0ac8365f277aed068bd844197c33340d2abf30bb02316af64beeb00f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d50681a4cc86508859c7be4deb7e288749bc3598319cc21ec1e60bc8cbffd031
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9c2ddbb30ba2af6e8c2b8dc787c9fa123b4024bbb0666c04697015c3fa0f57ad
       relation: cited
       support: unknown
       availability: unknown
@@ -898,7 +1259,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    note: HTTP status of all four URLs re-run by the writer on 2026-12-12 (404 each). Russian-page wording checked in the
-      deep study (verify/src-19.yaml; planes3 attack-supported N5). The psychokinesis article is not part of this series but
-      cites one of the four pages.
-checksum: 74d3c6b54f01b1a99a664d36b63f55ffca574fcf4c544aa273a73fe0d26c6aee
+    note: 'New version 2026-12-25: Biogenic_radiation is cited in a separate article on psychokinesis, not in the series,
+      so the count of four pages in the series is removed. All four pages were checked again on 2026-12-25 (404 each); other
+      pages cited in the series are missing too, so the list is marked as not complete. The English article Kosmopoisk and
+      the Russian pages with the quoted wording are added.'
+    verified_by: agent:relready-2026-12-25
+checksum: 9b602d699ea457c708d8098a1fff675c1e76e63fd4da6847928e82ec4a06629c

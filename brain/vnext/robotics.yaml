@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: robotics.public-catalog-entry-2026-12-21
-  revision: cddfcbaad2949b9c0ecdbda3cfbc4fe7ac44ecbb86534272866d9e9d05f616cf
+  revision: 3f5c179cc9ec75156ec165a5a255716677dfa13e78a4d38adc57a96d33eadfbc
   order:
   - id
   - claim
@@ -85,19 +85,20 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Robotics" as on sale on the Arcanum12th school website as of 2026-12-21
       (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons
       listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the
-      page); details and purchase on the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности
-      и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the "Robotics" course is on sale on the Arcanum12th school website (4 modules, no lessons listed
+      on the page); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс «Робототехника» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены);
+      подробности и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: robotics.public-catalog-entry-2026-12-21@2026-12-21
@@ -145,5 +146,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 20de72fc885e995c6fe8ac38ff53f8a312ade0fef699320209ea49d975c4292a
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: Say_*
+      now name the course; the claim and all references are unchanged (CHANGELOG.md:31 is right at the pinned commit d08cf18).
+      There was only one reading of this fact.'
+    verified_by: agent:relready-2026-12-25
+checksum: f19eb101078309a9f2c8cbca8581062c9e0616fa10331821ac1525e1429a35a1

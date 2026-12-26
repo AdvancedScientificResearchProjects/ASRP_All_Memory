@@ -9,11 +9,11 @@ metadata:
   visibility: public
 sources:
   s-8c07eef3b922e3251602b98d5542c5437164d9c3371f04e40e5c19fb4c51f0fb: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-fabf6d5371ba7ef2ed4caa762ff41ce84ccfa4721b69f0b8b565f4c7640e5471: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:58-63
+  s-897d5503cf8f097e76c3839147d3458f849e7788e2a6b66fa10cfa55892fb908: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:219
 statements:
 - id: vidrush.derivative-fanout
-  revision: af7e312c84b4923556d191c2a8bddc8d28b938d19951ea22d607dc9f46b93b72
+  revision: 8f5abc82da7c121d9a84b9cb8cd10d51aa0a06ace6794d499793e5cabecf2f78
   order:
   - id
   - claim
@@ -41,7 +41,7 @@ statements:
       цель, а не работающую систему.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: vidrush.derivative-fanout@2026-11-19
   measurement: {}
@@ -54,16 +54,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-fabf6d5371ba7ef2ed4caa762ff41ce84ccfa4721b69f0b8b565f4c7640e5471
       relation: cited
       support: partial
       availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-897d5503cf8f097e76c3839147d3458f849e7788e2a6b66fa10cfa55892fb908
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -74,6 +74,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it.'
-checksum: 77a785c332703f85150d4729b2a6f1672166ae8164481c3bd30df7cce2e609d8
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it. 2026-12-25: text unchanged;
+      the reference that a reader could not open is replaced by MEDIA_AND_CHANNELS.md:219, where the public map lists the
+      running content factory as not verified; with lines 51 and 58-63 the public map carries the whole claim.'
+checksum: 9310b641ea1568afa0f8b921035ee351d94e2f6424b902f06a2fc8054820642a

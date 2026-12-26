@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `spr-sensing-platform.definition`
 
-SPR - Sensing Platform of Reactions: wording of the website / ecosystem-map for the ASRP.art method; the axionetic-art study repo does not use the abbreviation (0 hits); the application title is expanded as 'Axionetic Sensing Reactions Platform in Art' (C17).
+SPR - Sensing Platform of Reactions: the ecosystem map's name for the measurable layer of ASRP.art; the axionetic-art study repo does not use the abbreviation (0 hits). 'Axionetic Sensing Reactions Platform in Art' is the name the Patents Hub gives to the family of the application KZ 2025/0592.1; as the official title its card lists a different one. The abbreviation was not found on the asrp.tech pages for patents, researches, projects, ASRP.art and the Axionetic research, nor on asrp.art/ru (checked 2026-12-25).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** SPR is the website's name for the ASRP.art method.
-- **Говорить (RU):** SPR — название метода ASRP.art на сайте.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L21
+- **Say (EN):** SPR (Sensing Platform of Reactions) is the name the ASRP ecosystem map gives to the measurable layer of ASRP.art.
+- **Говорить (RU):** SPR (Sensing Platform of Reactions) — так карта экосистемы ASRP называет измеримый слой ASRP.art.
+- **Replaces:** `spr-sensing-platform.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

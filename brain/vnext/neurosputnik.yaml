@@ -11,7 +11,7 @@ sources:
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
 statements:
 - id: neurosputnik.partner-collaborations-page
-  revision: 7df00918cf22a3426b401e95eea3b31dbda1e6900c2a47f08112a6c79dafe505
+  revision: e1167c1ea0a91c40057177c8708ad31c431d720f28a5c5f2c39b51377533af78
   order:
   - id
   - claim
@@ -25,18 +25,20 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - note
   assertion:
-    claim: NeuroSputnik (neurotechnology lab) is listed in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture,
-      adaptive interfaces, collective intelligence) on the collaborations page; no repo docs.
+    claim: NeuroSputnik (described there as a "laboratory of neuroresearch and prototyping of cognitive systems") is listed
+      in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive interfaces, collective intelligence) on
+      the collaborations page.
     status: stated
     external: caveat
     say_en: NeuroSputnik is listed as a collaboration partner on the ASRP site.
-    say_ru: NeuroSputnik указан как партнёр на сайте ASRP.
+    say_ru: NeuroSputnik указан на сайте ASRP как партнёр по совместной работе.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: neurosputnik.partner-collaborations-page@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -54,5 +56,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: provenance-auditor
-checksum: 31a5cc3adb719e007c241de3239d9239ee0e2f25b7c5c531adfbdff175a9ee28
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "No repo docs" removed: the public media-documents repository has an ASRP.media interview
+      that describes NeuroSputnik; "neurotechnology lab" replaced by the wording of the page; the Russian line now says "partner
+      for joint work", as the English one does.'
+checksum: e0aef86dba833ac76342f34134a4372b2603a495cad3307b2eda0652c2486cd2

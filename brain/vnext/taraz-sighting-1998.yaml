@@ -11,6 +11,8 @@ sources:
   s-4ccaa7fc27472338b054240829eb76dbde2216f110786c8de39ff5298cca7512: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
   s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
   s-e01d8674b7703b3f81c59528b4be2b8df63150766abff6a48c82b19a1c18dd77: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
+  s-b2cc7bf6d5be64fd896a242f6417393ffba95b92c18acdf3d757177fd828d35b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.ru.md:11
+  s-267cc6bfb1fb343272b7a4f64dbab54eec406d3b00bee569e1e0ea43bb85f5e9: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.ru.md:17
   s-dd0d45a3d6d0454124c92d61aa11b384295a11447b71036fce62e7c0cb1a5d73: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:23
   s-02a692b0143e86e70134aa727c2f60786c6ce23683981c0c9cf2918ed84b0f62: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
   s-9c2ddbb30ba2af6e8c2b8dc787c9fa123b4024bbb0666c04697015c3fa0f57ad: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
@@ -18,7 +20,7 @@ sources:
   s-323da40b58692c5563b2694a39e2c40d73a75111c8ea5b04938912f286fd1936: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:49
 statements:
 - id: taraz-sighting-1998.date-place
-  revision: d673387ef3850c4086f5d767fdedbd52c2712fa1a5106085879755e27584f97f
+  revision: 33fb2573025477b25aced5bce0c5e0425986e00caae1d8cf7693fe613de69310
   order:
   - id
   - claim
@@ -33,19 +35,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The author reports that on April 21-22, 1998 he and a friend saw an unusual object in the sky near the main building
       of Taraz State University (Taraz, Kazakhstan).
     status: stated
     external: caveat
-    say_en: He reports a sighting over Taraz in April 1998 with a friend.
-    say_ru: Он сообщает о наблюдении над Таразом в апреле 1998 года вместе с другом.
+    say_en: In a first-person article, the author reports that in April 1998, in Taraz (Kazakhstan), the author and a friend
+      saw an unusual object in the sky.
+    say_ru: В статье от первого лица автор сообщает, что в апреле 1998 года в Таразе (Казахстан) вместе с другом увидел в
+      небе необычный объект.
   qualifiers:
     as_of: '1998-04-21'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: taraz-sighting-1998.date-place@1998-04-21
   measurement: {}
   evidence:
     source:
@@ -70,8 +76,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The lines to quote said "he" and "a sighting" without a speaker or an object; both are
+      now named as in the claim, the facts are unchanged.'
 - id: taraz-sighting-1998.object-behaviour
-  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  revision: e8871334f22bb236e58d464779aef9d78feef7ae77c2badbef3e4abbc589051e
   order:
   - id
   - claim
@@ -86,19 +95,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: He describes a bubble-shaped object at about two kilometres altitude that crossed the sky in 10-20 seconds, paused
-      and rotated 360 degrees, and matches it to type 'L2' of the shape classifier.
+    claim: He describes an object shaped like an incomplete bagel (one line of the English text says "bubble"; the Russian
+      text there says «бублик», bagel) at about two kilometres altitude that crossed the sky in 10-20 seconds, periodically
+      paused and rotated 360 degrees, and matches it to type 'L2' of the shape classifier.
     status: stated
     external: 'no'
-    say_en: He describes a fast bubble-shaped object that paused and rotated.
-    say_ru: Он описывает быстрый пузыреобразный объект, который останавливался и вращался.
+    say_en: He describes a fast object shaped like an incomplete bagel that periodically paused and rotated.
+    say_ru: Он описывает быстрый объект в форме неполного бублика, который периодически останавливался и вращался.
   qualifiers:
     as_of: '1998-04-21'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: taraz-sighting-1998.object-behaviour@1998-04-21
   measurement: {}
   evidence:
     source:
@@ -115,6 +127,18 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-b2cc7bf6d5be64fd896a242f6417393ffba95b92c18acdf3d757177fd828d35b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-267cc6bfb1fb343272b7a4f64dbab54eec406d3b00bee569e1e0ea43bb85f5e9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -123,8 +147,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Shape corrected: "bubble-shaped" → "shaped like an incomplete bagel"; "bubble" in content.en.md:11
+      is a mistranslation of «бублик» (content.ru.md:11), and content.en.md:17 itself says "incomplete bagel"; the two Russian
+      lines are added to also.'
 - id: taraz-sighting-1998.calculation-next-day
-  revision: 9e60b589016ef54b5cba0bc62eeca8675f23a9631cb1278d402870c5c18d0765
+  revision: 33ca6395cc01e9d0ef533f045b63095c7fff3fc1eb554c20155a059ec5dac56d
   order:
   - id
   - claim
@@ -138,25 +166,44 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The next day he and the friend, with an acquaintance, calculated the object's parameters from the observations.
+    claim: The author reports that the day after the sighting of April 21-22, 1998 near Taraz State University he and the
+      friend, with an acquaintance, calculated the object's parameters from the observations.
     status: stated
     external: caveat
-    say_en: The next day they calculated the object's parameters.
-    say_ru: На следующий день они рассчитали параметры объекта.
+    say_en: In a first-person article, the author reports that the day after the author and a friend saw an unusual object
+      in the sky in Taraz in April 1998, they and an acquaintance calculated the object's parameters.
+    say_ru: В статье от первого лица автор сообщает, что на следующий день после того, как в апреле 1998 года вместе с другом
+      увидел в небе над Таразом необычный объект, они со знакомым рассчитали параметры этого объекта.
   qualifiers:
     as_of: '1998-04-22'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: taraz-sighting-1998.calculation-next-day@1998-04-22
   measurement: {}
   evidence:
     source:
       source_id: s-dd0d45a3d6d0454124c92d61aa11b384295a11447b71036fce62e7c0cb1a5d73
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4ccaa7fc27472338b054240829eb76dbde2216f110786c8de39ff5298cca7512
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5bb4a1a89442f7430149664d11c49bceefb46ded0ccbafe35913379458098172
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -167,6 +214,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The lines to quote named neither the speaker nor the object; the author''s report, the
+      April 1998 sighting in Taraz and the acquaintance are now stated, and lines 5 and 11 are added for date, place and object.'
 - id: taraz-sighting-1998.secondhand-army-account
   revision: af35006354b03cc480de31bdf0ad6eea42c1b9989602de2a14029f2e4f1dbd45
   order:
@@ -275,4 +325,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 97f0ab5b6af72e5baa8edc164a44262c690f8298956bd8b91a42c17ab76851bc
+checksum: 7efa9a0b808a9ef1004804054653a3af8041ab84056a2610fc3ee77018bc157d

@@ -19,17 +19,18 @@ Banchenko-Market: a concept of a market for lucid dreaming and other transcenden
 - **Say (EN):** Banchenko-Market is ASRP's concept of a market for lucid dreams and other transcendental states of consciousness (concept, not an operating market).
 - **Говорить (RU):** Banchenko-Market — концепция ASRP рынка осознанных сновидений и других трансцендентных состояний сознания (концепция, не работающий рынок).
 - **Replaces:** `banchenko-market.definition@2026-12-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-market.first-appearance"></a>
 <a id="banchenko-market.first-appearance"></a>
 
 ### `banchenko-market.first-appearance`
 
-The earliest dated text in the archive on the funding-of-lucid-dream-research theme is the Digital Report article by Banchenko of 2022-01-25; the NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article "Banchenko-Market" 2023-08; the whitepaper of 2025-01-23 calls itself its continuation.
+The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the item "Lucid Dreams Will Be Studied in Russia", dated 2022-01-18 in the archive (its original page is only a probable match); the Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2022-01-25 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5
-- **Say (EN):** The market idea has a printed trail from January 2022.
-- **Говорить (RU):** У идеи рынка есть печатный след с января 2022 года.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** not checked · **as of** 2022-01-18 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/meta.yaml#L5
+- **Say (EN):** In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are dated January 2022; the journal article on the "Banchenko market" was published in August 2023.
+- **Говорить (RU):** В архиве прессы ASRP самые ранние найденные тексты о финансировании исследований осознанных сновидений и о связанном с ним NFT-токене датированы январём 2022 года; журнальная статья о «рынке Банченко» (Banchenko market) вышла в августе 2023 года.
+- **Replaces:** `banchenko-market.first-appearance@2022-01-25`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

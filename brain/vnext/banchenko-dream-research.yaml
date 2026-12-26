@@ -14,7 +14,12 @@ sources:
   s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
   s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73: https://doi.org/10.15761/JBN.1000134
+  s-4af963f6a94dad3ef8e1aa8623cf4cd3fdebf0119a97d843fea9132c565d1da1: sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:36
+  s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p7
+  s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67: sources/research-hub/metadata.yaml:589
+  s-83f07914ea80202ee6c3a83cb2d50023c8bc2967ac174012054b2b79e0ab5f6f: sources/research-hub/reports/banchenko-dream-synchronization/images/fig-02-global-synchronization-map/image.png
+  s-ba83e574fdf64ec52ca0a531563c4ef35251288d31d22ece5a793734463530a6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8
   s-db3e81ec510c190aa772d7489c0d0234107cc26b84d54691786676dff55af466: sources/research-hub/docs/studies/banchenko-dream-research.md:34
   s-fcb80c85dc87590589ca277f5e3801714d5d0e57a007f101e95fbe133883f440: sources/research-hub/docs/studies/banchenko-dream-research.md:26
   s-ee7e473122c74cecd0c55a247367a60193ab7e5d6f31ea95af9f26f4e74db4a0: sources/research-hub/docs/studies/banchenko-dream-research.md:38
@@ -77,7 +82,7 @@ statements:
       cut to the content of say_en (extra dates and percentages stay in the claim). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553
       -> 565'
 - id: banchenko-dream-research.s-drm-2
-  revision: eff9e6e73a5a6064cb01affb41e4226fe115e09ecbda1c47378302adadf7275f
+  revision: a26dcad64ca9a226723b9b3c272640a06b4f62c06214fe6c81e64b6a98ae3728
   order:
   - id
   - claim
@@ -92,19 +97,23 @@ statements:
   - ledger
   - supersedes
   - note
+  - verified_by
   assertion:
-    claim: 'Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining
-      11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated
-      denominator.'
+    claim: 'The 2023 paper on inducing lucid dreams with the "Banchenko Algorithm" (PDF): 18 volunteers started and 11 dropped
+      out before the midpoint (p. 4); p. 5 then says "of the remaining 11 participants, 7 completed", which contradicts 18
+      - 11 = 7; the 90 %/10 % shares (p. 7: better sleep quality and more vivid dreams / increased anxiety) are given without
+      a stated denominator.'
     status: proven
     external: ok
-    say_en: 'Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper''s 90 %/10 % shares
-      do not state their denominator.'
-    say_ru: 'Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан
-      знаменатель.'
+    say_en: 'The 2023 paper on inducing lucid dreams with the "Banchenko Algorithm" describes a small self-report group: 18
+      people started, 11 dropped out and 7 completed, although one sentence of the paper speaks of "the remaining 11 participants".
+      The paper does not say how many people its shares for changes in sleep (90 %) and anxiety (10 %) are counted from.'
+    say_ru: 'В статье 2023 года об индукции осознанных сновидений по «алгоритму Банченко» описана малая группа с самоотчётом:
+      начали 18 человек, выбыли 11, завершили 7, хотя в одной фразе статьи говорится об «оставшихся 11 участниках». От какого
+      числа людей посчитаны доли по изменениям сна (90 %) и тревожности (10 %), в статье не указано.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     supersedes: banchenko-dream-research.s-drm-2@2026-11-19
   measurement: {}
@@ -113,20 +122,20 @@ statements:
       source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
@@ -135,22 +144,17 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
-      relation: cited
-      support: not_applicable
-      availability: available
-      inferred: null
-      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: S-DRM-2
-    note: 'New version 2026-12-21 (round 3 verify, top-5 #1): old claim "11 remained, 7 completed" and "shares of this small
-      group" are not what the PDF shows; re-sourced to the public PDF in the research hub (pp. 4, 5, 7). pointer moved with
-      repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
+    note: 'New version 2026-12-25: Rewritten on 2026-12-21 from the public PDF in the research hub (pp. 4, 5 and 7): the earlier
+      wording "11 remained, 7 completed" and "shares of this small group" did not match what the paper shows. The registry
+      line of the research hub is no longer cited, because it carries only the DOI and none of these figures.'
+    verified_by: agent:relready-2026-12-25
 - id: banchenko-dream-research.dream-sync-experiment-2023
-  revision: b8feca48ea23400fe9f98ee9a99a3aeda3188be9c0ba111097514332110c7834
+  revision: 5ffc510a446993273c71133e7284500513455f4a4ad62a10c086999fbb0a6f5e
   order:
   - id
   - claim
@@ -166,24 +170,25 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: 'Dream-synchronisation experiment May-July 2023: 8 participants, 366 dreams (before/after 164/202); published in
-      2024 as #6.'
+    claim: 'Dream-synchronisation experiment, analysis period 5 May to 30 July 2023: 8 participants, 366 dreams (164 in the
+      30 days before the start of synchronisation, 202 in the 30 days from its start); published in 2024, row 6 of the ASRP
+      publication registry.'
     status: proven
     external: ok
     say_en: A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams.
     say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'
   qualifiers:
     as_of: 2023-05
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: banchenko-dream-research.dream-sync-experiment-2023@2023-05
   measurement: {}
   evidence:
     source:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -193,15 +198,35 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-4af963f6a94dad3ef8e1aa8623cf4cd3fdebf0119a97d843fea9132c565d1da1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565 New version 2026-12-25:
+      "Before/after" made exact: the second period runs from the start of synchronisation and so includes it; "#6" explained
+      as the registry row, and its source line and the pages with the numbers added.'
 - id: banchenko-dream-research.sync-viewing-dates-2023
-  revision: 3f1d172254c046fafe2271817b515e350d3a8fb1ca0c53f9ee93250036bd3044
+  revision: 7061c42a1bc29957c41c63e6e9bd3f37bf21f29c4bdb92c28f1e385023738d89
   order:
   - id
   - claim
@@ -215,43 +240,47 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
-    claim: 'Track 2: synchronised viewing 2023-06-04..2023-06-24 (21 calendar days; the text says ''16 days''); dream collection
-      2023-05-05..2023-07-30.'
+    claim: The paper on dream synchronisation (published 2024) gives the synchronised viewing as 2023-06-04..2023-06-24 (21
+      calendar days; the text also says '16 days, one episode per day') and the analysis period of the dream database as 2023-05-05..2023-07-30.
     status: proven
     external: caveat
-    say_en: The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the
-      dates.
-    say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
+    say_en: The paper on dream synchronisation (DOI 10.33140/iimj.02.01.06) dates the synchronised viewing to 4-24 June 2023,
+      which is 21 calendar days, and also says that it took 16 days, one episode per day; the two figures do not match.
+    say_ru: В статье о синхронизации сновидений (DOI 10.33140/iimj.02.01.06) синхронный просмотр датирован 4–24 июня 2023
+      года, то есть 21 календарным днём, и там же сказано, что он занял 16 дней, по серии в день; эти цифры не совпадают.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: banchenko-dream-research.sync-viewing-dates-2023@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+    note: 'New version 2026-12-25: The dates and the "16 days" are cited from page 7 of the published paper (DOI and the public
+      PDF in the research hub). The registry line of the research hub is no longer cited, because it carries only the DOI
+      and no dates of the viewing.'
+    verified_by: agent:relready-2026-12-25
 - id: banchenko-dream-research.sync-pilot-adherence
-  revision: d9770cc779dee6bc8a66cc2b3757c1ab6d694b3cbcfdb95bbbf67e4ebab7f813
+  revision: 7d547ea3c5aaf269bf00ad771ec774218ad712b2d5079e9fae78fb2db6f58e2d
   order:
   - id
   - claim
@@ -266,43 +295,56 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals regularly and 5 of 8 attended the
-      shared viewings regularly; dreams featuring the group rose from 21 before to 55 after.
+      shared viewings regularly; dreams featuring the group or its members rose from 21 (of 164 recorded) in the 30 days before
+      synchronisation to 55 (of 202) in the 30 days after its start. The authors do not rule out an effect of dream-recall
+      training and more disciplined journaling.
     status: proven
     external: caveat
-    say_en: In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members
-      rose from 21 to 55.
-    say_ru: В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло
-      с 21 до 55.
+    say_en: In the 2023 pilot half of the eight participants kept their journals regularly. Dreams featuring the group or
+      its members numbered 21 of 164 recorded in the 30 days before synchronisation and 55 of 202 in the 30 days after its
+      start; the authors do not rule out an effect of dream-recall training and more disciplined journaling.
+    say_ru: В пилоте 2023 года регулярно вели дневник половина из восьми участников. Снов с группой или её участниками было
+      21 из 164 записанных за 30 дней до синхронизации и 55 из 202 за 30 дней после её начала; авторы не исключают влияния
+      тренировки запоминания снов и более дисциплинированного ведения дневника.
   qualifiers:
     as_of: '2024-01-29'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: banchenko-dream-research.sync-pilot-adherence@2024-01-29
   measurement: {}
   evidence:
     source:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+    note: 'New version 2026-12-25: Source: the published article (DOI 10.33140/iimj.02.01.06); the line references point to
+      its text in the research hub. The counts 21 and 55 carry their 30-day periods, their totals (164 and 202 recorded dreams)
+      and the authors'' reservation since 2026-12-25.'
+    verified_by: agent:relready-2026-12-25
 - id: banchenko-dream-research.induction-paper-consent-line
   revision: d40f8e2f343ff4401a8ec246d63dd669585c63716522ef5e58dfceee11e8acb3
   order:
@@ -357,7 +399,7 @@ statements:
       registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
       sources/research-hub/metadata.yaml:577 -> 589'
 - id: banchenko-dream-research.sync-map-figure
-  revision: c6b7260c39de941bacf4ac5ffe7244df8269903c261758da033b2bdac2110821
+  revision: 7b8e1758cb17e8340a56f245cfb22e0a5a2cdc0c0a7552f9e514d5ba25fcb1ba
   order:
   - id
   - claim
@@ -372,30 +414,51 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: Figure 2 of the synchronisation paper (rendered copy in the study) is a world map with pins and local-time clocks
-      for Mexico, England, Germany, Switzerland, Cyprus and Russia and male/female icons; it shows no names or photographs.
+    claim: Figure 2 of the synchronisation paper (rendered copy in the research hub) is a world map with pins and local-time
+      clocks for Mexico, England, Germany, Switzerland, Cyprus and Russia and male/female icons; it shows no names or photographs.
     status: proven
     external: caveat
-    say_en: The 2023 pilot linked participants in six countries across time zones.
-    say_ru: Пилот 2023 года связал участников из шести стран в разных часовых поясах.
+    say_en: Figure 2 of the 2024 dream-synchronisation paper is a world map of participants from six countries who watched
+      a series at the same time; it shows no names or photographs.
+    say_ru: Рисунок 2 в статье 2024 года о синхронизации сновидений — карта мира с участниками из шести стран, которые одновременно
+      смотрели сериал; имён и фотографий на нём нет.
   qualifiers:
     as_of: '2024-01-29'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: banchenko-dream-research.sync-map-figure@2024-01-29
   measurement: {}
   evidence:
     source:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-83f07914ea80202ee6c3a83cb2d50023c8bc2967ac174012054b2b79e0ab5f6f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ba83e574fdf64ec52ca0a531563c4ef35251288d31d22ece5a793734463530a6
       relation: cited
       support: unknown
       availability: unknown
@@ -407,9 +470,14 @@ statements:
   extensions:
     note: 'Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked. Re-sourced 2026-12-19 to the public
       record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with
-      repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+      repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565 New version 2026-12-25: Say lines now describe the figure
+      of the claim: ''linked participants'' (which did not say how) → participants who watched a series at the same time;
+      the cited copy of the figure is in the research hub; the image and PDF p. 7 are now cited. Also: Page 8 of the PDF,
+      where Figure 2 is printed, added to the references; page 7 stays for the six countries and the joint viewing of the
+      series.'
+    verified_by: agent:relready-2026-12-25
 - id: banchenko-dream-research.current-status
-  revision: 9cf4e15b810a5064913107b7e21173bf48a344e464882753a235c70ccfa670d2
+  revision: b671d45d5ff566b68f4d87034fb3eef7977cbc9fc2bb657cea6cfc0088ba290a
   order:
   - id
   - claim
@@ -423,21 +491,24 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
-      (2023) and dream synchronisation (2024) are published.
+    claim: As of 24 December 2026, the ASRP Research Hub lists the Banchenko Dream Research study as planned and claims no
+      results for it; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
     status: proven
     external: caveat
-    say_en: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
-      (2023) and dream synchronisation (2024) are published.
-    say_ru: Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние
-      статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
+    say_en: As of 24 December 2026, the ASRP Research Hub lists the Banchenko Dream Research study as planned and claims no
+      results for it; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
+    say_ru: По состоянию на 24 декабря 2026 года ASRP Research Hub числит исследование Banchenko Dream Research запланированным
+      и результатов по нему не заявляет; отдельно опубликованы более ранние статьи об индукции осознанных снов (2023) и синхронизации
+      снов (2024).
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: banchenko-dream-research.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -469,7 +540,10 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''the study'' → ''the Banchenko Dream Research study'', and the date of the hub''s state
+      added, so that the negative can be quoted without the card; the content is unchanged.'
 - id: banchenko-dream-research.k-content-change
   revision: eb88ba823e9885702e760ee2d62aa69959eafaaf6b3869d7b932e9294f7e6de3
   order:
@@ -533,7 +607,7 @@ statements:
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.k-lucid-not-raised
-  revision: e62388609712d26957af97cc02ef09de4b0aa9104a08e518c8c1c57353963c70
+  revision: 2fd723b5dcd3bffcc93ace98270e36908d42483335900bd3fb28df02c10aa1e9
   order:
   - id
   - claim
@@ -549,9 +623,12 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
-    claim: 'In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams
-      among group-featuring dreams fell from 20 of 21 to 10 of 55.'
+    claim: 'The dream synchronisation pilot reports that the number of lucid dreams did not increase: 62 were recorded in
+      the 30 days before synchronisation began and 48 in the first 30 days after it began; among dreams featuring the group
+      or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. This before-and-after comparison does not establish
+      a causal effect of synchronisation on lucid dreaming.'
     status: stated
     external: 'no'
     say_en: The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before
@@ -563,7 +640,7 @@ statements:
       сновидения.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:banchenko-dream-research:p-lucid-not-raised
     supersedes: banchenko-dream-research.k-lucid-not-raised@2026-12-07
@@ -573,11 +650,17 @@ statements:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
       availability: unknown
@@ -594,9 +677,13 @@ statements:
     note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
-      premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+      premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565 New version 2026-12-25:
+      New version: ''synchronization did not raise the number'' → the pilot''s report of a before-and-after count, with the
+      periods named; the causal limit already in the short lines is now in the claim, and page 9 of the article, which holds
+      the numbers, is added as a reference.'
+    verified_by: agent:relready-2026-12-25
 - id: banchenko-dream-research.k-pilot-small-uncontrolled
-  revision: 217fc783be30505ed471db7f8d5cf5a0ff0add67b7fbcfc09a92cae3d630a83b
+  revision: 50156415c9efada8646b420ba70cd774849d84a733607d28b2b153dd0a9f2b6f
   order:
   - id
   - claim
@@ -612,19 +699,20 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that
       synchronization caused the change.
     status: stated
     external: 'no'
-    say_en: The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares
+    say_en: The dream study reports data from eight participants in six countries and 366 dream records. The design compares
       two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
-    say_ru: В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В
+    say_ru: В отчёте об исследовании сновидений приведены данные восьми участников из шести стран и 366 записей о снах. В
       исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный
       эффект синхронизации нельзя.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:banchenko-dream-research:p-pilot-small-uncontrolled
     supersedes: banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07
@@ -655,5 +743,8 @@ statements:
     note: 'Global id banchenko-dream-research:(closed ASRP materials); supports: banchenko-dream-research:(closed ASRP materials)
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
-      premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
-checksum: 5c83dc9c386a50ffc6f2979920e7b492f9d94769e48063fd7834277926618a86
+      premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565 New version 2026-12-25:
+      The word "pilot" is no longer attributed to the paper in say_en and say_ru: the paper does not call itself a pilot;
+      the word stays in the claim as our own assessment.'
+    verified_by: agent:relready-2026-12-25
+checksum: c54a18f28108c4fd1fac4681d4b72870430bc1cc09c63c76631e378564859324

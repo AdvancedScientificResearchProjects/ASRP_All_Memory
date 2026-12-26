@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `asrp-fashion.current-status`
 
-A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.
+ASRP.fashion (living textiles) is a product idea: the ecosystem map lists it under active development. The map also states that such textiles are produced, and marks that as stated, their existence not re-checked. As of 2026-12-24 neither the map nor the project page on asrp.tech documents a prototype or an experiment.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L306
-- **Say (EN):** A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.
-- **Говорить (RU):** Продуктовая идея: карта экосистемы относит её к активной разработке; ни прототип, ни эксперимент не задокументированы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** ASRP.fashion (living textiles) is a product idea that the ASRP ecosystem map lists under active development. The map also states that such textiles are produced but notes that their existence was not re-checked; as of 24 December 2026 neither the map nor the project page on asrp.tech documents a prototype or an experiment.
+- **Говорить (RU):** ASRP.fashion (живые ткани) — продуктовая идея, которую карта экосистемы ASRP относит к активной разработке. В карте также заявлено, что такие ткани производятся, но отмечено, что их существование не перепроверялось; на 24 декабря 2026 года ни в карте, ни на странице проекта на asrp.tech не задокументированы ни прототип, ни эксперимент.
+- **Replaces:** `asrp-fashion.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
