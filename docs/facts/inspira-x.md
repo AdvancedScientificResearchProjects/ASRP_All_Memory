@@ -23,16 +23,16 @@ The Research Hub lists the Inspira-X study as planned, while the ecosystem map l
 
 ### `inspira-x.k-2`
 
-Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review.
+Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования.
-- **Replaces:** `inspira-x.k-2@2026-12-21`
+- **Say (EN):** Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
+- **Replaces:** `inspira-x.k-2@2026-12-07`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-inspira-x.k-3"></a>

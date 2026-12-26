@@ -88,32 +88,28 @@ facts:
     is now the source; the reports folder also holds metadata files; the location of the closed copy is no longer named.'
 - id: pub-banchenko-market.what-it-is
   claim: 'The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace;
-    company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research on
-    the sale of authors'' own NFT tokens; its body proposes the ''NFT Creator'' model. It describes a ''Banchenko Market''
-    made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential
-    oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among ''notable examples
-    utilizing NFTs for partial project financing'', but the article gives no amount, token or sale record for it.'
+    company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of
+    authors'' own NFT tokens, and describes a ''Banchenko Market'' as the sum of adjacent markets (induction devices, breathing
+    trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no
+    money raised.'
   status: proven
   source: https://doi.org/10.55186/2413046X_2023_8_8_414
   also:
-  - https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf
   - sources/research-hub/metadata.yaml:577
   - sources/research-hub/reports/banchenko-market-nft-funding/README.md:28-30
   as_of: '2026-11-20'
-  checked: '2026-12-25'
-  verified_by: agent:relready-2026-12-25
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers'
-    own digital tokens; it gives no amounts or sale records for such funding.
+    own digital tokens; it describes an idea, not a result.
   say_ru: Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей
-    авторских цифровых токенов; сумм и данных о продажах для такого финансирования в нём нет.
+    авторских цифровых токенов; описана идея, а не результат.
   supersedes: pub-banchenko-market.what-it-is@2026-11-20
   origin: agent:2026-11-20
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
-    the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model. New version 2026-12-25: "reports
-    no sale, no token and no money raised" replaced, because the abstract names a study as an example of partial NFT financing
-    (without amount, token or sale record); medicines added to the markets; the "NFT Creator" model of the body added.'
+    the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model.'
 - id: pub-banchenko-market.device-comparison-table
   claim: Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM detection, availability and price
     in USD (for example NovaDreamer 450, Aurora 300, Remee 95, REM-Dreamer 170, Hypnodyne ZMax over 1000, iBand 300, Neuroon

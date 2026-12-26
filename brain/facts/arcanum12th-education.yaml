@@ -414,7 +414,7 @@ facts:
   claim: 'In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded
     Systems and 26 for AI Agents. The Robotics page''s lesson counter showed zero, while its published syllabus named
     four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces.
-    The counter does not establish lesson availability.'
+    The catalogue did not list individual lessons for Robotics.'
   status: proven
   source: ext/ASRP_Courses_Catalog/README.md:94-102
   also:
@@ -425,11 +425,11 @@ facts:
   say_en: 'In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded
     Systems and 26 for AI Agents. The Robotics page''s lesson counter showed zero, while its published syllabus named
     four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces.
-    The counter does not establish lesson availability.'
+    The catalogue did not list individual lessons for Robotics.'
   say_ru: 'При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых
     систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная
     программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия
-    с человеком. По счётчику нельзя определить доступность уроков.'
+    с человеком. Отдельные уроки по робототехнике в каталоге не перечислены.'
   supersedes: null
   origin: agent:2026-12-26
 - id: arcanum12th-education.catalogue-programme-revisions

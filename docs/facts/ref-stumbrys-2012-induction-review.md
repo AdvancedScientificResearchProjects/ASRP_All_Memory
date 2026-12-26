@@ -25,11 +25,12 @@ When ASRP texts cite this review, two points are to be kept: the review is from 
 
 The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 field; 26 cognitive techniques, 11 external stimulation, 1 drug): methodological quality "relatively low"; "None of the induction techniques were verified to induce lucid dreams reliably and consistently, although some of them look promising."
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012).
-- **Говорить (RU):** Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно и стабильно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
+- **Replaces:** `ref-stumbrys-2012-induction-review.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-26
 
 <a id="f-ref-stumbrys-2012-induction-review.record"></a>
 <a id="ref-stumbrys-2012-induction-review.record"></a>

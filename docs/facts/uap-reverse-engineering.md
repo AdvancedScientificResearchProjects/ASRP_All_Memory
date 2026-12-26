@@ -113,15 +113,15 @@ Not for outside use (status: stated): Independent literature on the study's narr
 
 ### `uap-reverse-engineering.k-ecp-matches-descriptive`
 
-Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the parameters were scored after the reference was disclosed, some matches lacked a corresponding reference value and blinding was compromised.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-26 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L86
-- **Say (EN):** Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку эталон оценивался после раскрытия, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
+- **Say (EN):** Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the parameters were scored after the reference was disclosed, some matches lacked a corresponding reference value and blinding was compromised.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку параметры оценивались после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
 - **Replaces:** `uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
@@ -285,15 +285,14 @@ Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan)
 
 The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers"; investment link "pending") and states a commercialisation loop: research, repository, a UAP reverse-engineering course on the Arcanum-12 platform (in development, pending course-page confirmation), an engineering-education licence, then patron and investment income. The page itself calls the loop a stated model, not a result.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L218
-- **Say (EN):** The UAP study asks for patron support and plans a course. As of 20 November 2026 its front page calls the loop from research and course to patron and investment income a stated model, not a result, and does not claim that the course is live.
-- **Говорить (RU):** Исследование UAP просит поддержки меценатов и планирует курс. На 20 ноября 2026 г. его главная страница называет цепочку от исследования и курса до дохода от меценатов и инвестиций заявленной моделью, а не результатом, и не утверждает, что курс запущен.
-- **Replaces:** `uap-reverse-engineering.patrons-and-course-loop@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Say (EN):** The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
+- **Говорить (RU):** Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-05-20
 
 <a id="f-uap-reverse-engineering.pursue-disk-counts"></a>
 <a id="uap-reverse-engineering.pursue-disk-counts"></a>

@@ -9,14 +9,13 @@ Around these facts: [story page](../../pages/projects/pub-chrono-regulatory.md) 
 
 ### `pub-chrono-regulatory.caveat-affiliation-proprietary`
 
-The authors disclose that they are affiliated with ASRP LLP, which the article names as the rights holder of application KZ 2025/1095.1; the public patent card says the application was filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 2026-06-06). The emitter is proprietary; in the authors' own words, independent reproduction by an external group from the published data is precluded.
+Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication is excluded by the authors' own words.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The authors disclose a conflict of interest over the device used: they are affiliated with ASRP LLP. ASRP's public patent card says that the application for this device was filed by ASRP researchers as individuals (as of 6 June 2026). By the article's own statement, an outside group cannot reproduce the work from the published data.
-- **Говорить (RU):** Авторы раскрывают конфликт интересов, связанный с использованным устройством: они аффилированы с ТОО ПНИР (ASRP LLP). В публичной патентной карточке ASRP сказано, что заявку на это устройство подали исследователи ASRP как физические лица (по состоянию на 6 июня 2026 г.). Как сказано в самой статье, сторонняя группа не может воспроизвести работу по опубликованным данным.
-- **Replaces:** `pub-chrono-regulatory.caveat-affiliation-proprietary@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Say (EN):** The authors are affiliated with the patent applicants; independent replication is not possible.
+- **Говорить (RU):** Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.caveat-no-ethics"></a>
 <a id="pub-chrono-regulatory.caveat-no-ethics"></a>

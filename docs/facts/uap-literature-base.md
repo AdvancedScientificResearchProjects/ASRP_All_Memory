@@ -96,10 +96,11 @@ Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measur
 
 NASA's UAP Independent Study Team report (14 Sep 2023) states: "At this point there is no reason to conclude that existing UAP reports have an extraterrestrial source" (PDF p. 35), and that analysis "is hampered by poor sensor calibration, the lack of multiple measurements, the lack of sensor metadata, and the lack of baseline data" (PDF p. 5).
 
-- **Status:** documented · **source support:** supports · **as of** 2023-09-14 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2023-09-14 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L16
-- **Say (EN):** NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).
-- **Говорить (RU):** NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).
+- **Say (EN):** NASA, 2023: "At this point there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).
+- **Говорить (RU):** NASA, 2023: «На данный момент нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).
+- **Replaces:** `uap-literature-base.nasa-2023-no-et-source@2023-09-14`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.non-trivial-prediction-sentence"></a>

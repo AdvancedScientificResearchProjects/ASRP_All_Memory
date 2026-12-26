@@ -24,53 +24,36 @@ facts:
   note: 'New version 2026-12-25: Say_en and say_ru now keep the limit of the claim (an internal summary, not a company statement)
     and no longer call all three ideas connected: the claim names a joining hypothesis only for cores 1 and 2.'
 - id: asrp.team-roles-stated
-  claim: 'As of 17 November 2026 (commit 5f75412) the leadership table of the ecosystem map listed seven people: two co-founders
-    (one of them Kapustin, CTO), a chief scientific officer, a senior AI engineer, a lead front-end developer, a lead back-end
-    developer and Banchenko (CEO, founder). The page names the asrp.tech team page as its source; the table was not compared
-    with it.'
+  claim: 'The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three
+    lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page
+    and was not compared with it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31
+  source: sources/ecosystem-map/docs/TEAM.md:25
   also:
-  - sources/ecosystem-map/docs/TEAM.md:17
   - sources/ecosystem-map/docs/TEAM.md:42
   as_of: '2026-11-17'
-  checked: '2026-12-25'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with
-    the public team page it names as its source.
-  say_ru: На 17 ноября 2026 года таблица руководства в карте экосистемы называла семь человек; с публичной страницей команды,
-    которую она указывает как источник, её не сверяли.
-  supersedes: asrp.team-roles-stated@2026-11-17
+  say_en: The public team page names founders and five lead engineers and scientists.
+  say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.
+  supersedes: null
   origin: fill:G1
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Claim dated to the version of 17 November 2026 (commit 5f75412) and brought to its literal
-    titles; "copy" → "names as its source"; say_*: "the public team page … five" → the leadership table, seven people; source
-    TEAM.md:25 (current line, since reworded) → the table at commit 5f75412, lines 25-31.'
+  verified_by: provenance-auditor
 - id: asrp.whitepaper-seven-coauthors
-  claim: 'The GMS/GFS whitepaper credits seven co-authors: four of the seven people on the ecosystem map''s leadership table
-    plus three more, whose roles are given per preprint credit (a CRO, a CPO, and the founder and CEO of the Stress Relief
-    Center "Strategy"). The map''s evidence list, checked on 17 November 2026, marks these three roles NOT VERIFIED and names
-    no external record.'
+  claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
+    preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/TEAM.md:21
   as_of: '2026-11-17'
-  checked: '2026-12-25'
+  checked: '2026-11-20'
   external: 'no'
   say_en: The flagship whitepaper has seven credited authors, not only the founders.
   say_ru: У флагманского whitepaper семь указанных авторов, не только основатели.
-  supersedes: asrp.whitepaper-seven-coauthors@2026-11-17
+  supersedes: null
   origin: fill:G1
-  verified_by: agent:relready-2026-12-25
-  also:
-  - sources/ecosystem-map/docs/TEAM.md:46
-  - sources/ecosystem-map/whitepaper/README.md:23
-  - sources/ecosystem-map/whitepaper/README.md:84-87
-  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
-  note: 'New version 2026-12-25: "the four leadership members on the team table" → "four of the seven people on the leadership
-    table"; "no external record" is now attributed to the map''s evidence list of 17 November 2026; "a stress-clinic director"
-    → the literal title; TEAM.md:46, whitepaper/README.md and the article PDF added to the references.'
+  verified_by: provenance-auditor
 - id: asrp.ror-id
   claim: ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.
   status: stated

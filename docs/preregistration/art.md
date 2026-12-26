@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-The cited record gives an interview about ASRP.art dated 2024-12-18 as the earliest located use of the term Mental Object. It supplies no accuracy table.
+The cited record gives the OSF preprint of the GMS/GFS paper, published 2024-10-07, as the earliest located use of the term Mental Object. The interview about ASRP.art dated 2024-12-18 is later. Neither supplies an accuracy table.
 
 ## Design, variables and controls
 

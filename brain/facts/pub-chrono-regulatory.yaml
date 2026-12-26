@@ -31,33 +31,24 @@ facts:
     ''first publication on the hyperbolic field'' removed because the cited sources do not say it; the earlier remark that
     the DOI was not independently resolved is withdrawn.'
 - id: pub-chrono-regulatory.caveat-affiliation-proprietary
-  claim: The authors disclose that they are affiliated with ASRP LLP, which the article names as the rights holder of application
-    KZ 2025/1095.1; the public patent card says the application was filed by ASRP researchers as individuals and that no assignment
-    to the company is documented (as of 2026-06-06). The emitter is proprietary; in the authors' own words, independent reproduction
-    by an external group from the published data is precluded.
+  claim: Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication
+    is excluded by the authors' own words.
   status: proven
   source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
-  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
-  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
-  - sources/legal/patents-hub/docs/applications/kz-2025-1095-1.md:21
+  - sources/research-hub/metadata.yaml:615
   as_of: '2026-11-19'
-  checked: '2026-12-25'
+  checked: '2026-11-20'
   external: caveat
-  say_en: 'The authors disclose a conflict of interest over the device used: they are affiliated with ASRP LLP. ASRP''s public
-    patent card says that the application for this device was filed by ASRP researchers as individuals (as of 6 June 2026).
-    By the article''s own statement, an outside group cannot reproduce the work from the published data.'
-  say_ru: 'Авторы раскрывают конфликт интересов, связанный с использованным устройством: они аффилированы с ТОО ПНИР (ASRP
-    LLP). В публичной патентной карточке ASRP сказано, что заявку на это устройство подали исследователи ASRP как физические
-    лица (по состоянию на 6 июня 2026 г.). Как сказано в самой статье, сторонняя группа не может воспроизвести работу по опубликованным
-    данным.'
-  supersedes: pub-chrono-regulatory.caveat-affiliation-proprietary@2026-11-19
-  note: 'New version 2026-12-25: "affiliated with the applicants" was replaced by what the sources say: the article discloses
-    affiliation with ASRP LLP and calls it the rights holder, while the public patent card says the application was filed
-    by individuals and no assignment is documented. "Independent replication is not possible" was narrowed to the statement
-    of the article about an outside group and the published data.'
-  verified_by: agent:relready-2026-12-25
+  say_en: The authors are affiliated with the patent applicants; independent replication is not possible.
+  say_ru: Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
+  supersedes: null
+  note: 'l.149 confirms author affiliation/COI and l.29,137 the closed emitter; "independent replication excluded" is an inference
+    (authors call for independent verification). NB l.149 calls ASRP LLP the "rights holder" - conflicts with owner decision
+    2026-11-19 (applicants are individuals). Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository
+    that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603
+    -> 615'
+  verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
   claim: 'Article 003 prints p = 0.027 for its only significant blinded plasma detector (one language model, Gemini 2.5 Flash,
     picked the CH19 sample as the most coagulated in 11 of 19 photo sets, chance level 33.3%), says that the result does not

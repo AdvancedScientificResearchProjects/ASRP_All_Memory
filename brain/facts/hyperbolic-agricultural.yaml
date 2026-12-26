@@ -440,18 +440,22 @@ facts:
   claim: The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and
     control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times
     on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that harvested
-    biomass is 'tracked separately' and not used; no biomass file is in the repository.
+    biomass is 'tracked separately' and not used; no biomass file is in the repository. The report's conclusion says that
+    the model placed the more vigorous-looking growth on the treated side in 10 of 10 runs and that preliminary pixel metrics
+    did not confirm this signal.
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:29-46
   as_of: '2026-06-16'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: caveat
   say_en: In a pilot of the ASRP agricultural study, one AI vision model was shown a single photo of radish trays, treated
-    and control side by side, ten times without being told which were treated (five times mirrored); the report says these
-    runs are not independent.
+    and control side by side, ten times without being told which were treated (five times mirrored); it placed the more vigorous-looking
+    growth on the treated side in all ten runs. The report calls this a preliminary signal that its preliminary pixel metrics
+    did not confirm, and says that the runs are not independent.
   say_ru: В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где облучённые
-    и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); отчёт говорит, что эти прогоны
-    не независимы.
+    и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); во всех десяти прогонах она
+    отнесла более сильный на вид рост к облучённой стороне. Отчёт называет это предварительным сигналом, который предварительные
+    пиксельные метрики не подтвердили, и говорит, что прогоны не независимы.
   supersedes: hyperbolic-agricultural.radish-frame-design@2026-06-16
   origin: agent:2026-11-20
   also:
@@ -459,11 +463,14 @@ facts:
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:74-84
   - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:104
   - sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:37
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:125
   verified_by: agent:relready-2026-12-25
   note: 'New version 2026-12-25: Say_en and say_ru gave an outcome that the claim does not carry (ten of ten, ''pixel measurements
     found no difference''), and wider than the report, where a preliminary canopy check found no difference and a leaf metric
     ''did not favour'' the treated side; they now describe the design only. The limit ''runs are not independent'' is added
-    to the claim; pointer :35 → :29-46 with references for the model, the confidence, the limit and the capture date.'
+    to the claim; pointer :35 → :29-46 with references for the model, the confidence, the limit and the capture date. New
+    version 2026-12-26: The outcome is back, now in the claim as well and in the words of the report''s conclusion (report_en.md:125):
+    10 of 10 runs, a preliminary signal that preliminary pixel metrics did not confirm.'
 - id: hyperbolic-agricultural.substrate-matrix
   claim: 'The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil,
     Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. As of 2026-11-19

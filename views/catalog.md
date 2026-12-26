@@ -202,7 +202,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `arcanum12th-education` | Arcanum12th.education | 21 | active |
 | `arcanum12th-bot` | Arcanum12th_BOT | 3 | active |
 | `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 9 | active |
-| `research-hub` | ASRP research hub (studies + reports) | 24 | active |
+| `research-hub` | ASRP research hub (studies + reports) | 25 | active |
 | `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 3 | active |
 | `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 2 | planned |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 1 | planned |

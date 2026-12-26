@@ -193,13 +193,13 @@ Not for outside use (status: documented): The workspace record for "Time as Medi
 
 ### `hyperbolic-blood-plasma.gwa9e-timing-field`
 
-Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day.
+Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of the results reported later.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-26 · external: no
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **State of the source** https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/: not checked automatically
-- **Say (EN):** Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента в README исследования начинается 2026-01-24; записи расходятся на один день.
+- **Say (EN):** Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of the results reported later.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента в README исследования начинается 2026-01-24; записи расходятся на один день. Это не предрегистрация позднее описанных результатов.
 - **Replaces:** `hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

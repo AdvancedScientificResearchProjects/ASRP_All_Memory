@@ -27,15 +27,16 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/22841958/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-26'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and
     consistently, although some looked promising (Stumbrys et al., 2012).
-  say_ru: Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно вызывающая осознанные
-    сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
-  supersedes: null
+  say_ru: Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно и стабильно вызывающая
+    осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
+  supersedes: ref-stumbrys-2012-induction-review.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-26: Say_ru: the word "consistently" of the abstract added («и стабильно»).'
 - id: ref-stumbrys-2012-induction-review.asrp-use
   claim: 'When ASRP texts cite this review, two points are to be kept: the review is from 2012, so say "a 2012 review"; and
     keep the second half of its conclusion ("although some of them look promising"), because two later studies (Adventure-Heart

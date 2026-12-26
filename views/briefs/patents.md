@@ -7,41 +7,41 @@
 
 # Patent specialist brief
 
-Every line links to its fact card: source, date and status. A line marked (caveat) may be quoted only together with its caveat; the others may be quoted as written.
+Every line links to its fact card: source, date and status. Quote lines marked (caveat) only with the source date and the stated limitations. Other lines may be quoted as written.
 
 Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`). Not every application has its own line here; the full list, with a card for each application, is in the [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## Headlines (from the backing facts, with date and status)
 
-- **The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 6 June 2026). (as of 2026-06-06, Patents Hub; stated)** <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- **The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates. (as of 2026-07-14, Patents Hub)** <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- **The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (as of 2026-06-06, Patents Hub; stated) (caveat)** <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- **The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates. (as of 2026-07-14, Patents Hub) (caveat)** <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 
 ## All facts
 
 <details><summary><b>ASRP.drift patent application (Kazakhstan)</b> (1)</summary>
 
-- The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant. (as of 2026-07-14, Patents Hub) <sub>[drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
+- The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant. (as of 2026-07-14, Patents Hub) (caveat) <sub>[drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
 
 </details>
 
 <details><summary><b>Inspira-X</b> (1)</summary>
 
-- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (as of 2025-12-17, Patents Hub) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
+- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (as of 2025-12-17, Patents Hub) (caveat) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 6 June 2026). (as of 2026-06-06, Patents Hub; stated) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (as of 2026-07-14, Patents Hub) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
-- The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates. (as of 2026-07-14, Patents Hub) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
-- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (as of 2026-05-12, Patents Hub) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+- The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (as of 2026-06-06, Patents Hub; stated) (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (as of 2026-07-14, Patents Hub) (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates. (as of 2026-07-14, Patents Hub) (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (as of 2026-05-12, Patents Hub) (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 
 <details><summary><b>US copyright registrations</b> (1)</summary>
 
-- The ASRP Patents Hub lists three US copyright registrations and relates two of them to families of patent applications; for the third, Body Food System, it says that no patent application is confirmed (as of 2026-12-21). A wider list in this memory adds a fourth, for a tarot course. These registrations cover works, not patents or patent applications. (as of 2026-12-21, Patents Hub) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications. (as of 2026-12-21, Patents Hub) (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 
 </details>
 

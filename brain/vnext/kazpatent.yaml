@@ -117,7 +117,7 @@ statements:
   disputes: []
   extensions: {}
 - id: kazpatent.filed-by-individuals-no-assignment
-  revision: 12e2bbf8e568b4a6a98c791d72f779ad7f95f901443d0f96d1cb6583c984a67b
+  revision: e2a6f820ad7bc1a1f0e50f07b2a2613caf3279b5ea1acacb7ceb0b899bbf7cbf
   order:
   - id
   - claim
@@ -131,31 +131,30 @@ statements:
   - say_ru
   - origin
   - supersedes
-  - verified_by
-  - note
   assertion:
     claim: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment
       of the applications to the company is documented (as of 2026-06-06).
     status: stated
     external: caveat
-    say_en: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment
-      to the company is documented (as of 6 June 2026).
-    say_ru: Хаб патентов ASRP указывает, что заявки поданы исследователями ASRP как физическими лицами и что передача прав
-      компании не задокументирована (на 6 июня 2026 года).
+    say_en: The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the
+      authority to dispose of each application are established by each application's own documents; a confirmed chain of title
+      is not presented in this overview.
+    say_ru: Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия
+      на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена.
   qualifiers:
     as_of: '2026-06-06'
-    checked: '2026-12-25'
+    checked: '2026-12-21'
   provenance:
     origin: agent:2026-12-21
-    supersedes: kazpatent.filed-by-individuals-no-assignment@2026-06-06
+    supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-da5179226af5a4b77a766211b96c1af4931420117151d750845d618317256ce2
       relation: cited
-      support: supports
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -165,9 +164,6 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Say_en/say_ru brought to the literal words of README.md:23 with their date; the sentence
-      on applicants, authority to dispose and chain of title was removed because the cited source does not contain it.'
 - id: kazpatent.no-grant-documented
   revision: d3875a750daff00b9d4c81d9cdd671836245f13b1ec0aa4b385513997da038dd
   order:
@@ -234,4 +230,4 @@ statements:
     note: 'New version 2026-12-25: The short lines now name the hub, the number of applications and the date limit in the
       words of the hub README, because the earlier lines did not say which filings they meant or as of when. One of the 7
       applications, the PCT one, is listed there as deemed withdrawn since 2026-05-12.'
-checksum: 5ab67eeaad254eb870a3c67154b6352505634088ac44b9724491ce8821cf6fb4
+checksum: 7fed8247fe8dbbf318ba3be7091f1fb6c6df04e494f074393741a5b648734be2

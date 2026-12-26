@@ -84,6 +84,8 @@ visibility: public
 - Необычного происхождения фрагмента. Контрольный тест его не подтверждает и не исключает [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.s-uap-2).
 - Лабораторных измерений объекта. В репозитории их нет [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.own-experiment-inventory).
 
+На главной странице исследования просят о поддержке меценатов и описывают запланированный курс. Доход от меценатов или действующий курс не задокументированы [f:uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.patrons-and-course-loop).
+
 ## Что не задокументировано
 
 - Выводы за пределами описания. Research Hub указывает описательные результаты [f:uap-reverse-engineering.current-status](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.current-status).

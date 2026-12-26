@@ -111,13 +111,13 @@ The study labels itself preliminary results and states that its irradiation and 
 
 Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupancy_full.csv and the journal mapping: CH0 0.141 (24 fields), CH17 0.189 (62, including two frames the journal did not log; 0.186 over 60 without them), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21 values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305. The report says that cycle 1 contradicts the CH17-up, CH21-down ordering of the other two cycles and that its different imaging protocol limits the comparison.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183
-- **Say (EN):** In cycle 1 of the yeast study CH21 had the highest mean texture occupancy (0.246 over 48 photos, against 0.141 over 24 control photos), although in neutral medium CH17 was slightly above it (0.196 against 0.187). This contradicts the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol, so the comparison is limited.
-- **Говорить (RU):** В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против 0,141 по 24 контрольным), хотя в нейтральной среде CH17 немного его опережал (0,196 против 0,187). Это противоречит двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу, поэтому сравнение ограничено.
+- **Say (EN):** In cycle 1 of the yeast study CH21 had the highest mean texture occupancy (0.246 over 48 photos, against 0.141 over 24 control photos); the report gives only these two means, and the other figures were recomputed by an ASRP agent from the study's data table. By that recount CH17 was slightly above CH21 in neutral medium (0.196 against 0.187). This contradicts the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol, so the comparison is limited.
+- **Говорить (RU):** В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против 0,141 по 24 контрольным); в отчёте есть только эти два средних, остальные числа пересчитал агент ASRP по таблице данных исследования. По этому пересчёту в нейтральной среде CH17 немного опережал CH21 (0,196 против 0,187). Это противоречит двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу, поэтому сравнение ограничено.
 - **Replaces:** `hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
@@ -441,12 +441,12 @@ Not for outside use (status: open): The yeast preregistration file already conta
 
 ### `hyperbolic-saccharomyces.oq-sac-2`
 
-Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; do not cite these data outside.
+Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-26 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L18-L20
-- **Say (EN):** Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; do not cite these data outside.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; вовне эти данные не приводить.
+- **Say (EN):** Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `hyperbolic-saccharomyces.oq-sac-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

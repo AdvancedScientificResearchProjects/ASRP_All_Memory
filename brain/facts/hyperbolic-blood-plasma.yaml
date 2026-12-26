@@ -725,19 +725,23 @@ facts:
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
   - https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/
   as_of: '2026-11-21'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: 'no'
   say_en: The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment
-    period in the study README starts on 2026-01-24; the two records disagree by one day.
+    period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of
+    the results reported later.
   say_ru: В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента
-    в README исследования начинается 2026-01-24; записи расходятся на один день.
+    в README исследования начинается 2026-01-24; записи расходятся на один день. Это не предрегистрация позднее описанных
+    результатов.
   supersedes: hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21
   origin: agent:2026-11-21
   note: 'pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:14 -> https://doi.org/10.17605/OSF.IO/GWA9E New
     version 2026-12-21 (round 4 narrowing): "first session" narrowed to the "experiment period" start the README gives. New
     version 2026-12-25: "holds the unedited OSF template example" → the answer on transformations uses the subject of the
     form''s example study, but its text differs from the example; in say_en/say_ru "it is not a pre-registration of the results
-    reported later" → the registration''s own answer on timing, because no cited record states that conclusion.'
+    reported later" → the registration''s own answer on timing, because no cited record states that conclusion. New version
+    2026-12-26: The sentence "it is not a pre-registration of the results reported later" is back in say_en and say_ru, after
+    the registration''s own answer on timing.'
   basis: registration text (public OSF API)
   verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.readme-no-coagulation-measure

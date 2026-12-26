@@ -9,14 +9,12 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
-  s-b9c3b90209afe48025824fab52e013b427ff5acbdb78fdfe799412e514c21bc6: sources/ecosystem-map/docs/ECOSYSTEM.md:60
-  s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009: https://asrp.tech/en/projects/kapusta.money
   s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16: sources/ecosystem-map/README.md:326
+  s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009: https://asrp.tech/en/projects/kapusta.money
   s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f: sources/ecosystem-map/docs/VALUATION.md:363
 statements:
 - id: kapusta-money.definition
-  revision: 1b43422ddd7e7ed2d2429dbd6c3724cc940dbc94ec6a0370a055230ac49a5678
+  revision: 4da16a76b25abb3fb7d82acaeed6cd8b359e6a034b53c9d1883f075c1472f258
   order:
   - id
   - claim
@@ -29,52 +27,26 @@ statements:
   - say_en
   - say_ru
   - supersedes
-  - also
-  - verified_by
-  - note
   assertion:
     claim: 'Kapusta: an internal activity counter in ASRP services (code: integer balance, +1 per published dream); ''rating
       substrate on QRL'' is [design], not implemented.'
     status: stated
     external: caveat
-    say_en: In ASRP's services Kapusta is recorded as an internal activity counter (as of 19 November 2026). The asrp.tech
-      page also describes a blockchain-based cryptocurrency version, in the present tense, but ASRP's own public ecosystem
-      map (second quarter of 2026) marks Kapusta.money and its quantum-resistant ledger as a concept.
-    say_ru: В сервисах ASRP Kapusta записана как внутренний счётчик активности (на 19 ноября 2026 года). На странице asrp.tech
-      описана, в настоящем времени, и версия с криптовалютой на блокчейне, но открытая карта экосистемы самой ASRP (второй
-      квартал 2026 года) помечает Kapusta.money и её квантово-устойчивый реестр как концепцию.
+    say_en: Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
+    say_ru: Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-25'
+    checked: '2026-11-19'
   provenance:
-    supersedes: kapusta-money.definition@2026-11-19
+    supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unavailable
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-b9c3b90209afe48025824fab52e013b427ff5acbdb78fdfe799412e514c21bc6
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      availability: pointer_off
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -84,9 +56,6 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Say_*: the flat "not a cryptocurrency or ledger" replaced, because asrp.tech itself describes
-      a cryptocurrency version, which ASRP''s public map marks as a concept; three public references added.'
 - id: kapusta-money.current-status
   revision: 587e8a46fd8f0d19b356ee9e035fa5b3dd3da3a724d877493e6a41796870e937
   order:
@@ -164,4 +133,4 @@ statements:
       EN and RU, has no word about a rating); the project is named, the negative is attributed and dated, and the activity
       counter is marked as resting on internal materials. Also: "only" removed from say_en and say_ru: the claim does not
       have it and the internal materials do not establish that nothing else exists.'
-checksum: 6dac607e4c50e967dacb8ebdc5e82d110dbd51fbe56de7e4cbcf344b6cd151db
+checksum: 5ace3f6e8ffe8c82154d93742f5099bd654271d0ae69d3bf6965ad6cbe9340b3

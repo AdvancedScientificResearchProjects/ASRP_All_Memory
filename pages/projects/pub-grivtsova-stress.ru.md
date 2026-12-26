@@ -50,7 +50,7 @@ visibility: public
 |---|---|---|---|
 | 10 дней | От получения рукописи до принятия | Неприменимо | Показатель работы журнала [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages) |
 | 0 | Цитирования в Crossref | Неприменимо | На момент онлайн-проверки [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.venue-status-2026-11-20) |
-| Числа результатов нет | Оценка результата, по которой можно установить клиническую эффективность, не задокументирована | Не задокументировано | Не задокументировано в открытых фактах |
+| Отдельные показания ЭЭГ | В статье есть графики показаний в альфа-диапазоне для отдельных участников | Всего 25 участников. Размеры подгрупп не приведены | В статье не описаны отдельная контрольная группа и статистические тесты. Исследование не устанавливает клиническую эффективность [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.article-sample-and-follow-up) |
 
 ## Известные проблемы, зафиксированные в памяти
 

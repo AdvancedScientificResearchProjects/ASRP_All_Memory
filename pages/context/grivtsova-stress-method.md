@@ -20,7 +20,7 @@ visibility: public
 ## What ASRP states
 - ASRP lists a method that the publication describes as stress diagnosis and management as its publication #4, DOI 10.58372/2835-6276.1206. [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition) In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method, who heads a Tomsk centre that offers binaural-beat tracks chosen individually after an EEG recording. [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what) This page therefore compares with research on binaural beats.
 - The paper was published in 2024 in the "American Journal of Medical and Clinical Research & Reviews"; as of a web check on 2026-11-20 the journal was not in DOAJ and had no NLM Catalog record (not PubMed/MEDLINE-indexed). [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
-- ASRP has published no group statistics or control-group comparison for this method in the sources opened on this page.
+- The paper charts alpha-range EEG readings for selected participants. It reports 25 participants overall and gives no subgroup sizes, separate control group or statistical tests. The study does not establish clinical efficacy [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up).
 
 ## What published research reports
 | Statement | Kind of source | Reference | What it found |

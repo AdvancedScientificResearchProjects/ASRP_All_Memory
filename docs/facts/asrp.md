@@ -56,16 +56,15 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 
 ### `asrp.team-roles-stated`
 
-Not for outside use (status: stated): As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with the public team page it names as its source.
+Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31
-- **Say (EN):** Not for outside use (status: stated): As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with the public team page it names as its source.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 17 ноября 2026 года таблица руководства в карте экосистемы называла семь человек; с публичной страницей команды, которую она указывает как источник, её не сверяли.
-- **Replaces:** `asrp.team-roles-stated@2026-11-17`
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25
+- **Say (EN):** Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.three-cores"></a>
@@ -92,12 +91,11 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 
 Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-11-20 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L21
 - **Say (EN):** Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): У флагманского whitepaper семь указанных авторов, не только основатели.
-- **Replaces:** `asrp.whitepaper-seven-coauthors@2026-11-17`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

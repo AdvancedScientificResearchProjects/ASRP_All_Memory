@@ -215,28 +215,23 @@ facts:
   origin: fill:G5
   verified_by: provenance-auditor
 - id: asrp-ecosystem-map.six-clusters
-  claim: 'The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published
-    journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families,
-    none granted, and 3 US copyright registrations); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic
-    field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental
-    System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
+  claim: 'The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal,
+    research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field
+    studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System,
+    ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:37-44
-  as_of: '2026-12-24'
-  checked: '2026-12-25'
-  verified_by: agent:relready-2026-12-25
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:39
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:44
+  as_of: '2026-11-20'
+  checked: '2026-11-21'
+  verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: 'The ASRP ecosystem map lists six core clusters: Education; Science; Media; R&D / Deep Tech; Consciousness Technology;
-    Commerce & Lifestyle.'
-  say_ru: 'Карта экосистемы ASRP называет шесть ключевых кластеров: образование; наука; медиа; R&D / Deep Tech; технологии
-    сознания; коммерция и lifestyle.'
-  supersedes: asrp-ecosystem-map.six-clusters@2026-11-20
+  say_en: ASRP describes itself as six clusters.
+  say_ru: ASRP описывает себя как шесть кластеров.
+  supersedes: null
   origin: agent:2026-11-20
-  note: 'New version 2026-12-25: Say lines now name the map''s list of core clusters instead of ''ASRP describes itself as''
-    (the taxonomy diagram on the same page, ECOSYSTEM.md:60, links five clusters); Science line brought to the current text
-    (''IP portfolio'' was replaced in the map on 2026-12-21), as_of 2026-11-20 → 2026-12-24; pointer ECOSYSTEM.md:39 and :44
-    → :37-44.'
 - id: asrp-ecosystem-map.designed-data-flow
   claim: The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer that produces
     publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate;
@@ -791,40 +786,29 @@ facts:
   supersedes: asrp-ecosystem-map.kc-study-stages-stronger-than-studies@2026-12-09
   origin: agent:2026-12-09
 - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
-  claim: The track record says a GFS early flag matched later public events, with no dated forecast published, and itself
-    grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names
-    B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code
-    records are closed ASRP materials.
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:109
-  say_en: The track record says a GFS early flag matched later public events, with no dated forecast published, and itself
-    grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names
-    B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code
-    records are closed ASRP materials.
-  say_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, но датированный прогноз
-    не опубликован, и сама помечает это утверждение как NOT VERIFIED; страница экосистемы описывает GFS как анализ снов и
-    биосенсорных данных, дающий прогнозы, называет прогнозы для B2G и B2B целью монетизации и говорит, что контрактов B2B/B2G
-    пока не подписано; связанные записи исследований и кода — закрытые материалы ASRP.
+  claim: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and
+    biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed
+    ASRP materials.
+  source: sources/ecosystem-map/knowledge/claims.yaml:637
+  say_en: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and
+    biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed
+    ASRP materials.
+  say_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы
+    описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; связанные записи
+    исследований и кода — закрытые материалы ASRP.
   note: 'Hub claim ecosystem-map:c-gfs-forecast-match-without-accuracy (2 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the hub closed the research
-    and code records it used to name here. New version 2026-12-25: "Sold to B2G and B2B clients" -> "a monetisation target,
-    no contract signed yet", as the ecosystem page says; the track record''s own reservation added; source moved from the
-    hub claim (claims.yaml:637, which still says "sold to") to the pages.'
+    and code records it used to name here.'
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   as_of: '2026-12-24'
-  checked: '2026-12-25'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-24
+  supersedes: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy@2026-12-09
   origin: agent:2026-12-09
-  also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:21
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:28
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:68
-  - sources/ecosystem-map/knowledge/claims.yaml:637
-  verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-uap-line-beyond-checks
   claim: As of 11 December 2026, the README named UAP reverse engineering as a research line, the ecosystem page listed the
     UAP study with NDA-tier materials for defense clients, and the track record named a federal first reader and a lineage
@@ -855,47 +839,25 @@ facts:
   - sources/ecosystem-map/knowledge/claims.yaml:770
   verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
-  claim: As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla
-    Business Program accreditation, and graded this statement NOT VERIFIED in its own evidence section; the README and the
-    research-and-IP page also graded both items NOT VERIFIED and said the DARPA item is portal access, not an award. Since
-    2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the
-    DARPA item an account to submit proposals, not an award, and the research-and-IP page says the Tesla item is not an accreditation.
-    As of 2026-12-24 all three pages still grade both items NOT VERIFIED, and the market pages find no public source for the
-    DARPA access being 'already active'.
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:25
-  say_en: As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla
-    Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access,
-    not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an
-    endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three
-    pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access
-    being 'already active'.
-  say_ru: На 2026-12-11 страница экосистемы утверждала, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию
-    Tesla Business Program; README и страница исследований и IP уже тогда говорили, что пункт DARPA — доступ к порталу, а
-    не награда. С 2026-12-21 страница экосистемы называет пункт Tesla регистрацией в клиентской программе, а не знаком одобрения,
-    а страница исследований и IP говорит, что это не аккредитация. И на 2026-12-11, и на 2026-12-24 все три страницы помечали
-    оба пункта как NOT VERIFIED, а рыночные страницы на 2026-12-24 не находят публичного источника для того, что доступ DARPA
-    «уже активен».
-  note: 'Hub claim ecosystem-map:c-darpa-tesla-stated-and-graded (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
-    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Old wording dated: the Tesla
-    "accreditation" stood on the ecosystem page until commit 5998080 (2026-12-21), which changed it to "registration"; the
-    ecosystem page grades both items NOT VERIFIED too; source claims.yaml:772 -> ECOSYSTEM.md:25 with the pages themselves.'
+  claim: The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program
+    accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal
+    access, not an award; the market pages find no public source for 'already active'.
+  source: sources/ecosystem-map/knowledge/claims.yaml:772
+  say_en: The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program
+    accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal
+    access, not an award; the market pages find no public source for 'already active'.
+  say_ru: Страница экосистемы утверждает, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business
+    Program, тогда как README и страница исследований и IP оценивают оба пункта как NOT VERIFIED и говорят, что пункт DARPA
+    — доступ к порталу, а не награда; рыночные страницы не находят публичного источника для «уже активен».
+  note: Hub claim ecosystem-map:c-darpa-tesla-stated-and-graded (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
+    A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
-  as_of: '2026-12-24'
-  checked: '2026-12-25'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
   external: 'no'
-  supersedes: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded@2026-12-09
+  supersedes: null
   origin: agent:2026-12-09
-  also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:161
-  - sources/ecosystem-map/README.md:205
-  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:99
-  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:100
-  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:56
-  - sources/ecosystem-map/docs/TARGET_MARKETS.md:124
-  - sources/ecosystem-map/docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:317
-  - sources/ecosystem-map/knowledge/claims.yaml:772
-  verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-en-ru-versions-differ
   claim: 'At least seven pages of the ecosystem map record that their English and Russian texts differ. Among them, the ecosystem
     page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications
@@ -1187,38 +1149,26 @@ facts:
   - sources/ecosystem-map/README.md:207
   verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims
-  claim: 'Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is
-    published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail
-    pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the
-    track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
+  claim: 'Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical
+    or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page
+    says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
   source: sources/ecosystem-map/knowledge/claims.yaml:1884
-  say_en: 'Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is
-    published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail
-    pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the
-    track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
-  say_ru: 'Несколько страниц сами ограничивают свои утверждения: README в состоянии на 2026-12-24 говорит, что признанная
-    выручка не опубликована, договоров B2B/B2G не подписано, а клинических и регуляторных утверждений он не делает, и предупреждает,
-    что подробные страницы местами сильнее показанных данных; страница исследований и IP говорит, что пункт DARPA — не награда;
-    страница достижений называет пункты DAAT сигналами пилотного уровня, а не стадией выручки.'
-  note: 'Hub claim ecosystem-map:c-pages-limit-their-own-claims (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
-    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: README part brought to its
-    present words: ''audited revenue, signed customers'' → ''no recognised revenue is published, no B2B/B2G contract is signed''
-    (the line was replaced on 2026-12-21, commit 7d6b683; the hub claim keeps the old words); as_of 2026-12-09 → 2026-12-24;
-    page lines added to also.'
+  say_en: 'Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical
+    or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page
+    says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
+  say_ru: 'Несколько страниц сами ограничивают свои утверждения: README не заявляет аудированной выручки, подписанных клиентов,
+    клинических или регуляторных утверждений и предупреждает, что подробные страницы местами сильнее показанных данных; страница
+    исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами пилотного
+    уровня, а не стадией выручки.'
+  note: Hub claim ecosystem-map:c-pages-limit-their-own-claims (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
+    A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
-  as_of: '2026-12-24'
-  checked: '2026-12-25'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
   external: 'no'
-  supersedes: asrp-ecosystem-map.kc-pages-limit-their-own-claims@2026-12-09
+  supersedes: null
   origin: agent:2026-12-09
-  also:
-  - sources/ecosystem-map/README.md:102
-  - sources/ecosystem-map/README.md:103
-  - sources/ecosystem-map/README.md:1147
-  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:56
-  - sources/ecosystem-map/docs/TRACK_RECORD.md:46
-  verified_by: agent:relready-2026-12-25
 - id: asrp-ecosystem-map.components-live-4
   claim: The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the
     lists are the project's own, dated 2026-Q2.
@@ -1346,8 +1296,7 @@ facts:
   note: Row moved from the README to docs/VALUATION.md; values unchanged; owner statement dated 2026-12-01.
 - id: asrp-ecosystem-map.stated-product-revenue-38240
   claim: The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals
-    x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so the README
-    puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+    x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
   status: stated
   provenance:
     author: unknown
@@ -1355,62 +1304,39 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/VALUATION.md:32
   as_of: '2026-12-24'
-  checked: '2026-12-25'
+  checked: '2026-12-24'
   external: caveat
   value: 38240
   unit: USD
   amount_public: true
-  say_en: 'The owner states $38,240 of product orders and sales, with all 10 DAAT crystals counted at the $3,500 list price:
-    the crystals are under contracts or prepayments and not yet shipped (at most $35,000, since 3 of the 10 were below full
-    price), plus about $3,240 of chocolate sales; not independently verified. The amount of funds received and of recognised
-    revenue is not confirmed here.'
-  say_ru: 'По словам владельца, заказы и продажи продуктов - $38 240, если считать все 10 кристаллов DAAT по прейскурантной
-    цене $3500: кристаллы — по договорам и предоплатам, ещё не отгружены (не более $35 000, так как 3 из 10 — ниже полной
-    цены), плюс около $3240 от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь
-    не подтверждён.'
-  supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-24
+  say_en: The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet
+    shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised
+    revenue is not confirmed here.
+  say_ru: 'По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы
+    DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной
+    выручки здесь не подтверждён.'
+  supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-21
   origin: agent:2026-12-21
   note: 'Claim names the valuation page instead of the README; values unchanged. README.md:644 says the DAAT part is at most
     35,000 USD (3 of 10 below full price), so 38,240 USD is an upper figure. New version 2026-12-24: the page now calls the
-    figure ''product orders and sales'', not ''product revenue''; the figure is unchanged. New version 2026-12-25: Condition
-    of the source added to claim and say_*: 3 of the 10 crystals were below full price or on prepayment terms, so 35,000 USD
-    is the most the crystal part can be (README.md:644); all amounts unchanged; the exact sum is left to the owner.'
-  also:
-  - sources/ecosystem-map/docs/VALUATION.md:46
-  - sources/ecosystem-map/docs/VALUATION.md:47
-  - sources/ecosystem-map/docs/VALUATION.md:48
-  - sources/ecosystem-map/README.md:644
-  verified_by: agent:relready-2026-12-25
+    figure ''product orders and sales'', not ''product revenue''; the figure is unchanged.'
 - id: asrp-ecosystem-map.model-repo-portfolio-1-81m
-  claim: 'Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17 sibling
-    repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50 values of
-    the sibling repositories'' own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives 1.03 million
-    as newly measured in that run). This is a cost basis, not a market value.'
+  claim: 'Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus
+    the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly
+    measured in that run). This is a cost estimate, not a market value.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:30
   as_of: '2026-12-01'
-  checked: '2026-12-25'
+  checked: '2026-12-21'
   external: caveat
   value: 1810000
   unit: USD
   amount_public: true
-  say_en: The project's own valuation page puts the cost basis of its repositories at about $1.81M as of 1 December 2026 (a
-    cost approach plus published median values from the project's own models); this is a model estimate, not a market value.
-  say_ru: Страница оценки самого проекта даёт для его репозиториев затратную базу около $1,81 млн на 1 декабря 2026 года (затратный
-    подход плюс опубликованные медианные значения собственных моделей проекта); это модельная оценка, а не рыночная цена.
+  say_en: A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value).
+  say_ru: Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).
   origin: agent:2026-12-21
-  supersedes: asrp-ecosystem-map.model-repo-portfolio-1-81m@2026-12-01
-  also:
-  - sources/ecosystem-map/docs/VALUATION.md:29
-  - sources/ecosystem-map/docs/VALUATION.md:186
-  - sources/ecosystem-map/docs/VALUATION.md:187
-  - sources/ecosystem-map/docs/VALUATION.md:25
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Basis brought to the page''s words: ''cost approach'' → ''cost approach + published P50s''
-    (VALUATION.md:187), since 1,282,595 of the 1,810,908 USD is the P50 of published valuation models; the page''s ''17 sibling
-    repositories'' and ''1.03 million newly measured'' disagree with its own data file (17 rows with this repository; 528,313
-    USD) and are left to the owner.'
+  supersedes: null
 - id: asrp-ecosystem-map.model-web-properties-140-7k
   claim: 'Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education)
     are valued at 140.7 thousand USD from measured content plus platform analogies.'

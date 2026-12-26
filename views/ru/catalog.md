@@ -225,7 +225,7 @@
 | `qtdsa` | [QTDSA (Quantum-Grade Time Deviation Sensor Array) — массив датчиков отклонения времени](../../pages/projects/qtdsa.ru.md) | 26 | запланировано |
 | `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.ru.md) | 35 | действует |
 | `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 9 | действует |
-| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 24 | действует |
+| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 25 | действует |
 
 ## Исследования (2)
 

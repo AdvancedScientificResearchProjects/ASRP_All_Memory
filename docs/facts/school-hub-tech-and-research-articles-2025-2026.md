@@ -11,11 +11,11 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · c
 
 "My personal exam: how I built an MVP LLM agent on Google ADK" (hub record dated 2025-10-16) describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-10-16 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2025-10-16 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
-- **Say (EN):** According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested Google ADK in educational scenarios and built a prototype knowledge-assessment system, and LLM agents were by then already supporting students on the Arcanum12th platform.
+- **Say (EN):** According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by then already supporting students on the Arcanum12th platform.
 - **Говорить (RU):** По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам на платформе Arcanum12th.
-- **Replaces:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09`
+- **Replaces:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.docling-asrp-science"></a>

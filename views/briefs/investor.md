@@ -35,8 +35,8 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- ASRP's website says the organisation is accredited in the Tesla for Business programme and dates this to 22 August 2025. ASRP's own ecosystem README calls the same item a registration in a business-customer programme, not an accreditation, partnership or contract, and marks it not verified (both read on 25 December 2026). (caveat) <sub>[tesla-business-program.accreditation](../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
-- ASRP reports a registration in the Tesla Business Program, a programme for business customers, dated 22 August 2025. ASRP's own ecosystem README says it is not an accreditation or partnership and marks it not verified (read on 25 December 2026). (caveat) <sub>[tesla-business-program.accredited-2025-08-22](../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
+- ASRP reports accreditation in Tesla’s business partner programme as of 22 August 2025. This does not establish a commercial contract. (caveat) <sub>[tesla-business-program.accreditation](../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP reports accreditation in the Tesla Business Program in August 2025. (caveat) <sub>[tesla-business-program.accredited-2025-08-22](../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>
 
@@ -90,7 +90,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 6 June 2026). (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
 - The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
@@ -122,7 +122,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - Between March and November 2023 ASRP.media published interviews with researchers, among them Michael Schredl, Mikhail Raduga, Alexis Karkotis, Vladimir Dorokhov, Ilya Blokhin, Samuel Gorelik and Daniel Erlacher. An interview is not an endorsement of ASRP's methods. (caveat) <sub>[public-claims.first-media-interviews-2023](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - The study of the Banchenko Algorithm, a method of inducing lucid dreams, is published in the journal Brain and Nerves (DOI 10.15761/JBN.1000134). Sources differ on the year: the Crossref record gives 2022, and the PDF of the article gives 24 March 2023. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
-- The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. Use “published in” or “quoted by”. (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's research among them. Use “published in” or “quoted by”. (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
 - Stated only: in a June 2024 interview with AiF Samara, the ASRP founder said "We have already learned to partially synchronize dreams" and spoke of a group of seven people. The team's 2024 paper on dream synchronisation reports 8 participants and compares counts of dream elements over two 30-day periods, before and after synchronisation began. It describes no control group and says that the possible effect of dream recall training and more disciplined dream journaling should not be ruled out. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
@@ -144,7 +144,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 <details><summary><b>ASRP trademark KZ certificate No. 94456</b> (1)</summary>
 
-- According to ASRP's own media site, the ASRP logo is a registered trademark in Kazakhstan, certificate No. 94456 of 30 September 2024; this concerns the logo, not a product. <sub>[asrp-trademark-kz-94456.logo-mark](../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
+- Kazakhstan trademark 94456 protects the ASRP logo, not a product. <sub>[asrp-trademark-kz-94456.logo-mark](../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
 
 </details>
 
@@ -157,7 +157,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 <details><summary><b>Patrons</b> (2)</summary>
 
 - ASRP's public funding page gives patron gifts of about $165k from 22 named patrons (its itemised list adds up to $164.1k). The figure is self-reported by the company and not independently verified. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
-- The amounts ASRP itself lists publicly for 22 named patrons add up to $164.1k (added up on 17 November 2026; self-reported by ASRP, payments not verified). <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
+- The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>
 
@@ -167,7 +167,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 <details><summary><b>US copyright registrations</b> (3)</summary>
 
 - Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>[us-copyrights.four-registrations](../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
-- The ASRP Patents Hub lists three US copyright registrations and relates two of them to families of patent applications; for the third, Body Food System, it says that no patent application is confirmed (as of 2026-12-21). A wider list in this memory adds a fourth, for a tarot course. These registrations cover works, not patents or patent applications. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 - TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>[us-copyrights.not-a-patent](../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>

@@ -138,30 +138,25 @@ facts:
     researcher here.'
 - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks
   claim: Banchenko announces a study that "will overturn the understanding of the value of dreams" and says "an entire new
-    generation of dream books will appear with very high accuracy and value"; asked for a forecast of the dreams market, he
-    also says that "new treatment methods are already appearing for diseases without medication through sleep correction".
+    generation of dream books will appear with very high accuracy and value"; he also forecasts "new treatment methods ...
+    for diseases without medication through sleep correction".
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:85-87
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   as_of: '2024-06-10'
-  checked: '2026-12-25'
-  verified_by: agent:relready-2026-12-25
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
-  say_en: The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment
-    methods are already appearing are unproven; do not repeat.
-  say_ru: Прогноз из интервью 2024 года о сонниках «с очень высокой точностью» и утверждение, что методики лечения без лекарств
-    уже появляются, не доказаны; не повторять.
+  say_en: Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
+  say_ru: Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
   supersedes: press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10
   origin: agent:2026-11-20
   also:
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
-  note: 'New version 2026-12-25: The shortened treatment quote had left out "are already appearing"; the speaker states this
-    as a present fact, not a forecast (article.en.md:87), so the claim and both say lines were corrected. The source range
-    is narrowed from lines 83-87 to 85-87 (the question about the forecast and the answer); line 91 (the announced study and
-    the dream books) stays.'
+  note: 'New version 2026-12-24: pointer added for the dream-book quote.'
 - id: press-2024-06-10-economy-of-dreams.padova-contact
   claim: 'Banchenko says: "Recently we had a large conference with our colleagues from University of Padova in Italy", a team
     led by Patrizio Tressoldi, and that they "are now looking for ways to combine our research".'

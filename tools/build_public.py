@@ -1232,7 +1232,9 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
     ru = path.endswith(".ru.md")
     lang = "ru" if ru else "en"
     trail = [(L[lang][crumb], SECTIONS[crumb][ru])] if crumb else []
-    if path.startswith("pages/context/") and not Path(path).name.startswith("README"):
+    if path in ("pages/context/README.md", "pages/context/README.ru.md"):
+        trail = []
+    elif path.startswith("pages/context/"):
         trail = [("Научный контекст", "pages/context/README.ru.md") if ru else ("Research context", "pages/context/README.md")]
     trail.append((esc(fm.get("title") or (short_name(e, ru) if e else path)), None))
     en_path = path.removesuffix(".ru.md") + ".md" if ru else path

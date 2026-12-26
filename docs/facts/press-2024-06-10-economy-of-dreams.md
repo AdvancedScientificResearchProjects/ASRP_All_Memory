@@ -77,15 +77,15 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 
 ### `press-2024-06-10-economy-of-dreams.prophetic-dreambooks`
 
-Not for outside use (status: stated): The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment methods are already appearing are unproven; do not repeat.
+Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L85-L87
-- **Say (EN):** Not for outside use (status: stated): The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment methods are already appearing are unproven; do not repeat.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Прогноз из интервью 2024 года о сонниках «с очень высокой точностью» и утверждение, что методики лечения без лекарств уже появляются, не доказаны; не повторять.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
+- **Say (EN):** Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

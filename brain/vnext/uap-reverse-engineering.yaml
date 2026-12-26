@@ -152,8 +152,6 @@ sources:
   s-ce9a962fe592cc35aa274d3c8a36503f38a183d525d5c06cb8ae0613d2f8e8c5: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:114
   s-26d2b7bcb62f21c35c2441c14493a0bda1c6f791789220fe8b3b9fe78b54e2fc: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218
   s-1f71a3772a5eba5269e4862252aff777d0e0f876c12abf5c054361adbe94f78c: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:32
-  s-3fd5a2683d9864652481014ed775676f8e0567eef6a84222d1311cb6b59b887e: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:35
-  s-fc5d2d3308eda159639c8ed886c12fab520b91a389b482207e7b62474d42f57b: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:224
   s-123396b3ada28c676aa4978c9173f68c39749c43483f97ea87fde425c6192e4e: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:229
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
   s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
@@ -2264,7 +2262,7 @@ statements:
   extensions:
     basis: ASRP document
 - id: uap-reverse-engineering.patrons-and-course-loop
-  revision: 3f2ab419268e197e382942445dab1742b36687da812cbf7cf68def076eb4452f
+  revision: 57c4e70328e2284bc13f3f1f191b67f28a27dd7ca625f79e8d91195a0657ce20
   order:
   - id
   - claim
@@ -2280,8 +2278,6 @@ statements:
   - say_ru
   - supersedes
   - origin
-  - verified_by
-  - note
   assertion:
     claim: 'The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers"; investment link "pending") and
       states a commercialisation loop: research, repository, a UAP reverse-engineering course on the Arcanum-12 platform (in
@@ -2289,51 +2285,35 @@ statements:
       The page itself calls the loop a stated model, not a result.'
     status: stated
     external: caveat
-    say_en: The UAP study asks for patron support and plans a course. As of 20 November 2026 its front page calls the loop
-      from research and course to patron and investment income a stated model, not a result, and does not claim that the course
-      is live.
-    say_ru: Исследование UAP просит поддержки меценатов и планирует курс. На 20 ноября 2026 г. его главная страница называет
-      цепочку от исследования и курса до дохода от меценатов и инвестиций заявленной моделью, а не результатом, и не утверждает,
-      что курс запущен.
+    say_en: The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
+    say_ru: Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-25'
+    checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-21
-    supersedes: uap-reverse-engineering.patrons-and-course-loop@2026-11-20
+    supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-26d2b7bcb62f21c35c2441c14493a0bda1c6f791789220fe8b3b9fe78b54e2fc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-1f71a3772a5eba5269e4862252aff777d0e0f876c12abf5c054361adbe94f78c
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-3fd5a2683d9864652481014ed775676f8e0567eef6a84222d1311cb6b59b887e
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-fc5d2d3308eda159639c8ed886c12fab520b91a389b482207e7b62474d42f57b
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-123396b3ada28c676aa4978c9173f68c39749c43483f97ea87fde425c6192e4e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2344,10 +2324,6 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     basis: ASRP document
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Say_en/say_ru: the open negative "neither income nor a live course is documented" is replaced
-      by what the front page says, with its date; references added for the investment line (35) and for the course (224).
-      Lines 218, 32 and 229 are right at the pinned commit.'
 - id: uap-reverse-engineering.site-listing
   revision: 4ab68cb41c7fdd09eb7cf3b68ec25fb1648dae3816bb71a3578145639edcb15a
   order:
@@ -2592,7 +2568,7 @@ statements:
       [also sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:85-210]. Recount 2026-12-07/2026-12-21
       matches.'
 - id: uap-reverse-engineering.k-ecp-matches-descriptive
-  revision: f90ce9e0ca01426cbe05e9a142ab9dc11eafb2dafbfd9e9f9e5be83bfa1146f3
+  revision: 37a958bcacecc7c38cbe8296e70f016322c7ab52d36db23190d5dc1ba6547c94
   order:
   - id
   - claim
@@ -2616,14 +2592,15 @@ statements:
       own count blinding was compromised for two of three percipients (the first is recorded as partly blind).'
     status: stated
     external: 'no'
-    say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference
-      was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+    say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the parameters
+      were scored after the reference was disclosed, some matches lacked a corresponding reference value and blinding was
+      compromised.
     say_ru: Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер,
-      поскольку эталон оценивался после раскрытия, для части совпадений не было соответствующего эталонного значения, а ослепление
-      было нарушено.
+      поскольку параметры оценивались после раскрытия эталона, для части совпадений не было соответствующего эталонного значения,
+      а ослепление было нарушено.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: corner:uap-reverse-engineering:p-ecp-matches-descriptive
     supersedes: uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07
@@ -2689,7 +2666,8 @@ statements:
       supersedes chain is kept. New version 2026-12-25: "Shows 7 of 10 matching exactly" → the report''s summary says 7/10
       (line 87) but its per-parameter table marks 6 as exact (lines 71-75 and 80); the partial blinding of the first percipient
       (line 36) is added so that the fact agrees with oq-uap-2; primary lines added to also; say_en and say_ru give no count
-      and stay unchanged.'
+      and stay unchanged. New version 2026-12-26: Say_en and say_ru follow the claim: the parameters were scored after the
+      reference was disclosed (ecp_validation_report.md:87).'
     verified_by: agent:relready-2026-12-25
 - id: uap-reverse-engineering.k-vision-no-discrimination
   revision: 888653af8eaa9c13e49c16a4174b17946c812764e9a751a47dbbd4ba45a9a2cc
@@ -3374,4 +3352,4 @@ statements:
     note: 'New version 2026-12-25: The control-test sentence now carries the limits of the source (one image classifier, five
       fossils, appearance alone, question not settled); the session is named as the study''s one experiment. README.md:13
       is right at the pinned commit and is kept.'
-checksum: 368d924365d692d0b2a8591b0586992f56d0162db6040b38a126c7f60ef4044d
+checksum: 3ccdfab0aefb63f108fa1061433b4e721757de1e3f38aa4ad6013ad1091b0a69
