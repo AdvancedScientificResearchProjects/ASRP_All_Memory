@@ -1,5 +1,25 @@
 # Releases of the public memory map, newest first. CHANGELOG.md / CHANGELOG.ru.md are rendered from this file by
 # tools/build_public.py. One entry per release; `date` feeds the map's single as_of date.
+- version: "2026.12.1"
+  date: 2026-12-26
+  en:
+    - "List of changes since 2026.12: every changed public fact with its class and, where a statement was corrected or narrowed, the reason (ADR-0019)."
+    - "Facts, pages and links were read again in full against their sources; what a source does not carry was corrected, narrowed or marked as refuted."
+    - "Cards show whether the source was read and supports the fact; the stored status `proven` is shown as documented (ADR-0010)."
+    - "One dated fact on the current state of each project and channel; the citations follow the current versions of the source hubs."
+    - "Registry of hypotheses with predictions fixed in the journal; no outcome is recorded yet (ADR-0019)."
+    - "Archived copies of external sources and the state of their pages (ADR-0020)."
+    - "Every page in pages/ and every fact card in docs/facts/ now has a Russian version next to the English one."
+    - "Reader test before the release: its numbers are in brain/eval/2026.12.1.yaml; the questions and answers stay closed."
+  ru:
+    - "Список изменений с выпуска 2026.12: каждый изменившийся публичный факт с классом, а где утверждение исправлено или сужено — с причиной (ADR-0019)."
+    - "Факты, страницы и связи полностью перечитаны по источникам; то, чего источник не подтверждает, исправлено, сужено или отмечено как опровергнутое."
+    - "На карточках видно, прочитан ли источник и подтверждает ли он факт; хранимый статус `proven` показывается как «задокументировано» (ADR-0010)."
+    - "О текущем состоянии каждого проекта и канала есть один факт с датой; ссылки ведут на текущие версии хабов-источников."
+    - "Реестр гипотез: предсказания закреплены в журнале, исходов пока нет (ADR-0019)."
+    - "Архивные копии внешних источников и состояние их страниц (ADR-0020)."
+    - "У каждой страницы в pages/ и каждой карточки фактов в docs/facts/ теперь есть русская версия рядом с английской."
+    - "Перед выпуском пройден тест читателей: числа — в brain/eval/2026.12.1.yaml, вопросы и ответы закрыты."
 - version: "2026.12"
   date: 2026-12-19
   en:

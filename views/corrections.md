@@ -13,4 +13,1324 @@ Records can leave the public map for reasons of privacy or law. They are not lis
 
 [Feed (JSON Feed)](../docs/data/feed.json) · [Changelog](../CHANGELOG.md)
 
-No release with a list of changes yet. Claims that this memory already marks as refuted are in [Claims vs documents](claims.md).
+## 2026.12.1 — 2026-12-26
+
+[All changes of this release](../docs/data/changes/2026.12.1.json)
+
+### `hyperbolic-daat-crystal.osf-m9h6g` · Refuted
+
+- Was: ~~A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g).~~
+- Now: Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol.
+- Reason: The OSF API returns a user account for this identifier, not a protocol or a registration.
+- Source: `https://api.osf.io/v2/guids/m9h6g/`
+
+### `hyperbolic-fish-caviar.osf-prereg-jgt3h` · Refuted
+
+- Was: ~~A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication.~~
+- Now: Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is not a pre-registration of ASRP's fish-caviar study: as of 25 December 2026 it is an OSF project, not a registration, and its title and description concern yeast fermentation only. No registration identifier for the fish-caviar study is documented: the ASRP Research Hub says only that filing one was planned for 22 April 2026 and does not record whether it was done.
+- Reason: The OSF page is a project about yeast fermentation, not a registration; no registration of the fish-caviar study is documented.
+- Source: `https://api.osf.io/v2/nodes/jgt3h/`
+
+### `hyperbolic-plants.osf-prereg-jgt3h` · Refuted
+
+- Was: ~~A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication.~~
+- Now: Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP's ecosystem map mentions one for plants only as planned for 22 April 2026.
+- Reason: The OSF page is a project about yeast fermentation, not a registration; no registration of the plants study is documented.
+- Source: `https://api.osf.io/v2/nodes/jgt3h/`
+
+### `osf.prereg-jgt3h-2026-04-22` · Refuted
+
+- Was: ~~osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication.~~
+- Now: Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study.
+- Reason: The OSF record shows a project, not a registration.
+- Source: `https://api.osf.io/v2/nodes/jgt3h/`
+
+### `arcanum12th-documents.autonomic-text-kox-study-place` · Value corrected
+
+- Now: Not for outside use (status: stated): The 2014 study the text relies on was done in the Netherlands, in one small trial.
+- Source: `sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47`
+
+### `arcanum12th-documents.k-checks` · Value corrected
+
+- Now: Not for outside use (status: stated): As of 2026-12-24 the knowledge corner of arcanum12th-documents holds 276 claim-check findings that compare what the articles attribute to outside sources with the text reached: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Only passed checks with a verdict other than not-checkable are counted. Funding, valuation and legal-entity content was removed from the corner.
+- Source: `sources/knowledge/arcanum12th-documents/knowledge/hub.md:272`
+
+### `arcanum12th-documents.k-checks-2026-12-13` · Value corrected
+
+- Now: Not for outside use (status: stated): At commit 98a3b14 of 2026-12-13 the knowledge corner of arcanum12th-documents holds 276 findings that check what the articles attribute to outside sources: unconfirmed 176, consistent 88, contradicted 12. Later the same day (commit c06febd) 143 of the 176 were re-labelled partly and 33 stayed unconfirmed. Funding, valuation and legal-entity content was removed from the corner.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L271`
+
+### `arcanum12th-documents.k-evidence` · Value corrected
+
+- Now: Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-09: E0 1331, E1 904 (2235 findings); core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub \`proven\` on own-text means only that the document says it.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/hub.md#L26`
+
+### `arcanum12th-documents.kc-gaia-peer-review-deferred` · Value corrected
+
+- Now: Not for outside use (status: stated): Seven documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts \| Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
+- Source: `sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:206`
+
+### `arcanum12th-documents.kc-lm-studio-guide-twice` · Value corrected
+
+- Now: Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
+- Source: `sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2492`
+
+### `arcanum12th-documents.kc-seven-bodies` · Value corrected
+
+- Now: Not for outside use (status: stated): Three documents teach that a person is a complex of seven bodies of which the physical is one; two of them add that each body has its own sense organs, and one of these two also gives the bodies mass and structure. The sources they name are the author's own courses and book. A fourth document, on totems, speaks of an "Animal Mental Body" but does not name seven bodies.
+- Source: `sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:97`
+
+### `arcanum12th-education.hub-layers` · Value corrected
+
+- Was: ~~The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles.~~
+- Now: The 68 texts of the school archive are, roughly: fragments of its esoteric courses (mostly 2020-2021), personal and worldview essays, an 11-part memoir series that also deals with UFOs, two texts of a hypothesis about crystals (no data), and technical articles with one or two research-style essays, most of this group undated.
+- Reason: The texts were recounted: 13 course texts and about 22 technical ones; most of the technical ones have no date, so they cannot be called recent.
+- Source: `sources/knowledge/arcanum12th-documents/README.md:37`
+
+### `arcanum12th-education.lessons-zero-8-of-14` · Value corrected
+
+- Was: ~~Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction.~~
+- Now: On 9 July 2026, 8 of the 14 courses in the public catalogue of the Arcanum12th school showed zero lessons.
+- Reason: The catalogue shows 8 of 14 courses without lessons, which is more than half.
+- Source: `closed ASRP materials`
+
+### `arecibo-response-claim.silicon-life-link` · Value corrected
+
+- Now: Not for outside use (status: stated): He sets the reply next to theories of silicon-based life and to 1969 research on silicon in carbon-based life.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:17`
+
+### `art-of-dreaming-first-gates-2020.cocoon-thesis` · Value corrected
+
+- Was: ~~In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception.~~
+- Now: The lecture "What is Cocoon" (text of 2021-03-15, from the school's dreaming course) teaches that the world consists of unevenly distributed information and that a living being differs from an inanimate object by a mobile "cocoon" with an "assembly point".
+- Reason: The lecture text is dated 15 March 2021, not 2020.
+- Source: `sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23`
+
+### `art-of-dreaming-first-gates-2020.course-shape` · Value corrected
+
+- Was: ~~The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.~~
+- Now: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the school's article of 9 October 2020 counts six cycles, one per weekend.
+- Reason: The number of cycles had been inferred from the lecture numbering; the school's article of 9 October 2020 gives six, not four.
+- Source: `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135`
+
+### `art-of-dreaming-first-gates-2020.dreams-lecture-sources` · Value corrected
+
+- Now: Not for outside use (status: documented): The lecture draws on popular and parapsychology books, a 1981 book on ultra-weak emissions in intercellular interactions and a 2011 TV programme.
+- Source: `sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:15`
+
+### `artifacts.channels-as-data-lines` · Value corrected
+
+- Was: ~~The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server.~~
+- Now: The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels.
+- Reason: In the lecture the data centre and the backup server are comparisons for sephiroth, not for channels.
+- Source: `sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:163`
+
+### `artifacts.hub-lessons` · Value corrected
+
+- Was: ~~The Artifacts course has four published fragments on the school site, from 2020 to 2025.~~
+- Now: As of 24 December 2026, six lessons on the school's public document hub carry the id of its Artifacts course; they are dated from 2020 to 2025.
+- Reason: Six lessons carry the course id, not four; they were counted on the school's document hub, not on the school site.
+- Source: `sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13`
+
+### `asrp-ecosystem-map.claims-vs-evidence-count` · Value corrected
+
+- Now: Not for outside use (status: stated): The ecosystem map is a self-portrait; more than 100 entries in its evidence-status sections are marked not verified.
+- Source: `sources/ecosystem-map/docs/LEGAL_ENTITIES.md:93-101`
+
+### `asrp-ecosystem-map.k-bridges` · Value corrected
+
+- Now: Not for outside use (status: stated): Document records of ecosystem-map hold 59 links to research from 9 documents (relation qualifies 30, disputed\_by 15, same\_topic 9, explains 4, supports 1; strength unknown 51, direct 7, thematic 1; target corners closed 51, hyperbolic-blood-plasma 2, research-hub 2, uap-reverse-engineering 2, hyperbolic-agricultural 1, hyperbolic-saccharomyces 1); document records verified: pending 9.
+- Source: `sources/ecosystem-map/knowledge/documents/claim-checks-and-scenarios.yaml:64-84`
+
+### `asrp-ecosystem-map.k-checks` · Value corrected
+
+- Now: Not for outside use (status: stated): As of 2026-12-24 (commit 60125a8) the knowledge files of ecosystem-map hold 48 claim-check findings: unconfirmed 15, contradicted 13, partly 10, not\_comparable 4, consistent 3, not\_checked 3. Of them 39 check statements of the repository and 9 check what the knowledge files attribute to a source. The README says that statements of the repository about money (patron totals, sales, valuation) and legal-entity numbers are not recorded.
+- Source: `sources/ecosystem-map/knowledge/findings/claim-checks-and-scenarios.yaml:349`
+
+### `asrp-ecosystem-map.k-checks-2026-12-13` · Value corrected
+
+- Now: Not for outside use (status: stated): On 13 December 2026, at commit 7107d1e, the knowledge corner of ecosystem-map held 48 check findings: unconfirmed 25, contradicted 13, not\_comparable 4, consistent 3, not\_checked 3. Later that day ten of the 25 were re-labelled 'partly'.
+- Source: `sources/ecosystem-map/knowledge/hub.md:29`
+
+### `asrp-ecosystem-map.k-claims` · Value corrected
+
+- Now: Not for outside use (status: stated): Hub claim registry of ecosystem-map, as checked on 2026-12-11: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open.
+- Source: `sources/ecosystem-map/knowledge/hub.md:8`
+
+### `asrp-ecosystem-map.k-corpus` · Value corrected
+
+- Now: Not for outside use (status: stated): Knowledge corner ecosystem-map (standard 1.2, content hub): 9 document records, 244 findings (core 66, raw 178; record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 51 sources (resolved 16, probable 35, unresolved 0; 52 before merging duplicates), 5 run records.
+- Source: `sources/ecosystem-map/knowledge/manifest.yaml:4-16`
+
+### `asrp-ecosystem-map.kc-en-ru-versions-differ` · Value corrected
+
+- Now: Not for outside use (status: stated): At least seven pages of the ecosystem map record that their English and Russian texts differ. Among them, the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page words the title of press item 7 differently: how the exchange works and how you earn on it in English, types of venues and how to earn on them in Russian.
+- Source: `sources/ecosystem-map/knowledge/claims.yaml:1066`
+
+### `asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf` · Value corrected
+
+- Now: Not for outside use (status: stated): The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024, extended preprint, article in the Journal of Investment Banking and Finance, January 2025). At the map's commit d22a2c86 the whitepaper page gave it the DOI 10.17605/OSF.IO/P9KHU; as of 2026-12-24 the page gives the article DOI 10.33140/JIBF.03.01.03 and names P9KHU as an OSF registration.
+- Source: `sources/ecosystem-map/knowledge/claims.yaml:1411`
+
+### `asrp-media-2023-lucid-wave.bylines` · Value corrected
+
+- Was: ~~The 2023 articles carry named author bylines and a named translator-editor.~~
+- Now: In the English texts of the 20 ASRP.media pieces dated 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview spells the name Mikhail Kapustin, and the dream-dictionary article has no translator credit.
+- Reason: A count of the 20 pieces showed that not every one carries the same translator credit, and one has none.
+- Source: `sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91`
+
+### `asrp-media-2023-lucid-wave.composition` · Value corrected
+
+- Now: In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers, and ten short explainers.
+- Reason: Two of the ten explainers call the reader to the school bot or channel; the record said that all of them do.
+- Source: `sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25`
+
+### `asrp-media-2023-lucid-wave.nelin-interview` · Value corrected
+
+- Now: Not for outside use (status: stated): A 2023 interview with a lucid-dream fiction author describes dream-map folklore; both the English and the Russian versions mislabel the speaker. Practitioner lore, not research.
+- Source: `sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:5-27`
+
+### `asrp-media-2023-lucid-wave.prestigious-journal-wording` · Value corrected
+
+- Now: Not for outside use (status: stated): Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British journal".
+- Source: `sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1`
+
+### `asrp-media-banchenko-uap-interview-2025.art-civilisation-quote` · Value corrected
+
+- Was: ~~Founder's line usable for ASRP.art: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed."~~
+- Now: In an interview published by ASRP.media on 10 August 2025, Denis Banchenko said: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed."
+- Reason: The Russian quotation was a translation back from English; it now gives the published words, and the speaker and interview are named.
+- Source: `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:286`
+
+### `asrp-media-banchenko-uap-interview-2025.named-companies` · Value corrected
+
+- Now: Not for outside use (status: stated): Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
+- Source: `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-272`
+
+### `asrp-media-banchenko-uap-interview-2025.why-own-media` · Value corrected
+
+- Was: ~~ASRP says it built its own media outlet to give independent researchers a voice.~~
+- Now: In an interview published by ASRP.media in August 2025, Denis Banchenko says that the ASRP alliance created its own media system "to give a voice to everyone who has something to say".
+- Reason: The interview speaks of a voice for everyone who has something to say, not for independent researchers.
+- Source: `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:33-35`
+
+### `asrp-media-blockjam-interviews-2025.what` · Value corrected
+
+- Now: ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
+- Reason: ASRP's CTO is named as interviewer in only one of the two texts, and the third question is about the conference and the cloud platform, not the hackathon.
+- Source: `sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3-19`
+
+### `asrp-media-dubna-interview-2025.editorial-psycholinguistic-note` · Value corrected
+
+- Now: Not for outside use (status: stated): Do not reuse: the editorial note reads changes in the interviewee's speech as confirmation of involvement in reverse engineering and suggests classified work. The interviewee did not say this; the answer was only that practical application is not yet possible. It is an insinuation about a named institute.
+- Source: `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:95-115`
+
+### `asrp-media-dubna-interview-2025.no-practical-use` · Value corrected
+
+- Was: ~~The physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and they live for fractions of a second.~~
+- Now: In an interview recorded in September 2021 and published by ASRP.media in December 2025, an unnamed representative of the Joint Institute for Nuclear Research in Dubna said there will be no practical application for the superheavy elements themselves: "We obtain single atoms that live for fractions of a second." Asked about element 115 as spacecraft fuel, the representative said practical application "is not yet possible".
+- Reason: About element 115 the interviewee said "not yet possible", not that it has no practical use; the source does not call the interviewee a physicist.
+- Source: `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:69-115`
+
+### `asrp-media-dubna-interview-2025.physics-content` · Value corrected
+
+- Was: ~~A JINR representative told ASRP.media in 2021 that the Superheavy Element Factory produced about 70 moscovium atoms in 40 days in its first run (his figure).~~
+- Now: An unnamed JINR representative told ASRP.media, in an interview the editors date to 28 September 2021, that the first experiment at the Superheavy Element Factory produced about 70 moscovium atoms in 40 days, with interruptions. This is the interviewee's figure; the publication's own summary says 65.
+- Reason: The source says that representatives of 18 countries work at JINR, not that it has members from 18 countries.
+- Source: `sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21-152`
+
+### `asrp-media-interview-2023-dorokhov.academic-council` · Value corrected
+
+- Was: ~~Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.~~
+- Now: Dorokhov says a lucid-dream dissertation topic was approved at his institute although the academic council at first did not want to support it, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
+- Reason: The interview describes a council that at first did not want to support the topic and then voted for it, not a refusal; it does not name the institute.
+- Source: `sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7`
+
+### `asrp-media-interview-2023-dorokhov.keys-2021-comment` · Value corrected
+
+- Was: ~~Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.~~
+- Now: Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as a comment to AiF Samara (17 November 2021), never as an endorsement.
+- Reason: The words were given to AiF Samara, not to ASRP.media.
+- Source: `sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:43-49`
+
+### `asrp-media-interview-2023-raduga.alternative-reality-quote` · Value corrected
+
+- Was: ~~Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.~~
+- Now: Raduga calls the world of dreams a full-fledged alternative reality with all sensations, unlike VR (his words in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
+- Reason: The quoted words are about the world of dreams, not about lucid dreaming.
+- Source: `sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:20-24`
+
+### `asrp-media.about-us-seven-topics-stated` · Value corrected
+
+- Was: ~~Describe the block as third-party mentions archived in the press repo, not as a count of outlets.~~
+- Now: In an archived copy of 12 July 2026, the "They talk about us" block on the asrp.tech about page listed 10 titles; 4 of them are marked in the ASRP press archive as ASRP's own publications, so the block is not a count of independent outlets. On 25 December 2026 the block was not found in the HTML served for that page.
+- Reason: Four of the 10 titles in the block are ASRP's own publications, so it is not a block of third-party mentions only.
+- Source: `sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:223`
+
+### `asrp-media.asrpart-forgetting-quote` · Value corrected
+
+- Was: ~~"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media, December 2024)~~
+- Now: "Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (Denis Banchenko, interview with ASRP.media, December 2024)
+- Reason: The Russian quotation was a translation back from English; it now gives the published words, and the speaker is named.
+- Source: `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:129-133`
+
+### `asrp-media.asrpart-partner-logo-line` · Value corrected
+
+- Now: Not for outside use (status: stated): Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
+- Source: `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41`
+
+### `asrp-media.giza-risky` · Value corrected
+
+- Now: Not for outside use (status: stated): Hyperbolic-field statements in the interview belong to a theory that, in the interviewee's words, is not yet fully created; none is accepted physics. Crystal pages must not borrow them as fact.
+- Source: `sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-161`
+
+### `asrp-media.giza-theory-unfinished` · Value corrected
+
+- Was: ~~The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission.~~
+- Now: In an ASRP.media interview published in March 2025, Dmitry Pavlov says of the theory of hyperbolic fields he works on ("our theory") that it is not yet fully created and that they cannot boast of an equation at the level of Maxwell's; its cosmology results come from a two-dimensional toy model. Reuse of his words needs his permission.
+- Reason: The two-dimensional toy model concerns only the cosmology results, not the whole theory.
+- Source: `sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31-139`
+
+### `asrp-media.journal-cites-media` · Value corrected
+
+- Now: Some ASRP papers cite ASRP.media interviews as sources.
+- Reason: The forecasting paper cites ten ASRP.media pieces of 2023, not eight; the Moscow Economic Journal paper cites five interviews, not one.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14`
+
+### `asrp-media.no-journal-links` · Value corrected
+
+- Now: Not for outside use (status: open): Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found.
+- Source: `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3-7`
+
+### `asrp-media.ot-temnoj-2025-08-10` · Value corrected
+
+- Was: ~~UAP appears in media in 2025-08 as an interview.~~
+- Now: The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label "UAP and Cosmology" is on other interviews, for example the Pavlov interview of 12 March 2025.
+- Reason: August 2025 was not the first appearance: an interview of 12 March 2025 already carries the UAP topic label.
+- Source: `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:5-11`
+
+### `asrp-media.uap-lineage-claims` · Value corrected
+
+- Now: Not for outside use (status: stated): Interview claim; do not repeat as fact.
+- Source: `sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:256-264`
+
+### `asrp-press.k-bridges-2026-12-19` · Value corrected
+
+- Now: Not for outside use (status: stated): At press corner snapshot 7bfc845 (2026-12-19), the links\_research field is empty in all 55 document records of press; 24 of them hold 34 links to research in another field, links\_other\_hubs. Document records verified: pass 38, pending 17. Later the same day, at 1aa6154, the 34 links stand in links\_research.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents`
+
+### `asrp-press.k-checks` · Value corrected
+
+- Now: Not for outside use (status: stated): Snapshot of the press knowledge corner at commit a170b65 (2026-12-14): 16 claim-check findings compare statements made in the archived press pieces with sources; result: consistent 8, partly 8. Funding, valuation and legal-entity content was removed from the corner in a privacy sweep.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/findings`
+
+### `asrp-press.k-checks-2026-12-13` · Value corrected
+
+- Now: Not for outside use (status: stated): Snapshot of the press knowledge corner at commit a767ced (2026-12-12): 16 claim-check findings compare statements made in the archived press pieces with sources; result: consistent 8, unconfirmed 8 (these 8 are "partly" verdicts, stored as unconfirmed because the closed list had no such value). Funding, valuation and legal-entity content was removed from the corner in a privacy sweep.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/findings`
+
+### `asrp-press.k-checks-2026-12-19` · Value corrected
+
+- Now: Not for outside use (status: stated): The press knowledge corner holds 16 source checks with a result, in which statements retold in archived press pieces are compared with the sources behind them: consistent 8, partly 8 (standard 1.2). Eight of the 16, including 7 of the 8 consistent ones, concern ASRP's own synchronisation preprint, which is not an independent source. Funding, valuation and legal-entity content was removed from the corner.
+- Source: `sources/press/knowledge/hub.md:189-190`
+
+### `asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things` · Value corrected
+
+- Now: Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm study, was the press corpus's most-used source as of 9 December 2026 (4 documents) and is cited for different results: programmers were among the leaders in entering lucid dreams and had longer, brighter dreams (2023-10), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in relatively healthy elderly people (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.
+- Source: `sources/press/knowledge/claims.yaml:1245`
+
+### `asrp-press.kc-incandescent-lamp-basis-shifts` · Value corrected
+
+- Now: Not for outside use (status: stated): In an interview of 2022-12 Banchenko says, naming no study, that of the available artificial light sources only tungsten incandescent lamps have a smooth spectrum relatively close to sunlight. An article of 2024-01 says that he and his colleagues did research in which they noted the advantages of that lamp, and calls its spectrum smooth and close to sunlight compared with other artificial sources; it does not say "only" and does not name the research.
+- Source: `sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25`
+
+### `asrp-press.kc-soviet-psi-tradition-as-basis` · Value corrected
+
+- Now: Not for outside use (status: stated): Banchenko's psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works: rabbit 'telepathy' experiments (1965-1967, published 1978 and 1984), results said to be registered as a discovery and published in a 1981 book on ultra-weak emissions, and Ministry of Defence journal articles of 2019; he also claims personal use of 'metacontact' with no details.
+- Source: `sources/press/knowledge/claims.yaml:1744`
+
+### `asrp-tech.public-partner-count` · Value corrected
+
+- Was: ~~ASRP lists nine public partners on its collaborations page.~~
+- Now: The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
+- Reason: The page has nine entries, not nine partners: two entries repeat names already listed, and two describe accreditation in programmes.
+- Source: `closed ASRP materials`
+
+### `astanahub-asrp-blog-posts.what` · Value corrected
+
+- Was: ~~ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked.~~
+- Now: On 21 November 2026 search returned two ASRP posts on the Astana Hub blog: an overview of brain-computer interfaces (BCI) and "From pet project to scientific research". Both pages returned 403 to automated fetch. An archived copy of the second is dated 27 October 2025 and names Mykhailo Kapustin as author; the author, date and text of the BCI post were not checked.
+- Reason: The tproger guest article with the same title is dated 5 October 2023, not 5 September; an archived copy now gives the date and author of one post.
+- Source: `https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir`
+
+### `banchenko-dream-research.s-drm-2` · Value corrected
+
+- Was: ~~Track 1 is a small self-report group (18 started, 7 completed).~~
+- Now: The 2023 paper on inducing lucid dreams with the "Banchenko Algorithm" describes a small self-report group: 18 people started, 11 dropped out and 7 completed, although one sentence of the paper speaks of "the remaining 11 participants". The paper does not say how many people its shares for changes in sleep (90 %) and anxiety (10 %) are counted from.
+- Reason: The paper says that 11 of 18 dropped out, contradicts this on the next page, and gives no base for its 90% and 10% shares.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4`
+
+### `banchenko-market.first-appearance` · Value corrected
+
+- Was: ~~The market idea has a printed trail from January 2022.~~
+- Now: In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are dated January 2022; the journal article on the "Banchenko market" was published in August 2023.
+- Reason: The earliest text found is dated 18 January 2022, not 25 January; the January texts speak of funding and a token, not of a market.
+- Source: `sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:5`
+
+### `blokhin-dreaming-cell.definition` · Value corrected
+
+- Was: ~~The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina.~~
+- Now: Blokhin's Dreaming Cell (Dream Network) Concept, named after Ilya S. Blokhin, is a theoretical idea: a "cell" of seven sleepers, six in ordinary sleep and one in a lucid dream. The 2024 paper that uses it credits the underlying theory to Blokhin and Tsesarsky and assumes a physical connection between the sleepers. Not to be confused with Tatyana Blokhina.
+- Reason: The paper credits the underlying theory to Blokhin and Tsesarsky; the earlier record named Blokhin alone and gave Dorokhov as the co-author.
+- Source: `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16`
+
+### `bob-lazar.author-confirmation-argument` · Value corrected
+
+- Now: Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35`
+
+### `crystals-chakras-article-2025.four-testable-pathways` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The Arcanum12th school’s 2025 article on crystals and chakras lists four possible mechanisms of interaction between crystals and the body and says they can be tested experimentally.
+- Reason: The article says only that the mechanisms can be tested; the words that it does not present them as findings were ours, not the article's.
+- Source: `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:95`
+
+### `crystals-chakras-article-2025.lai-2012-eeg-as-reported` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, compares with a recording without touch and describes no control object, sham or blinding.
+- Reason: The original paper reports energy larger in 11 of 20 people, smaller in 7 and unchanged in 2, and it does compare with a recording without touch.
+- Source: `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:121`
+
+### `crystals-chakras-article-2025.pmc8981232-identified` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: An outside 2020 study (Rowold and Hewson) measured high-frequency skin-surface signals at seven body sites in 20 biofield practitioners and a group of students; its authors say neither sample was representative of the general population and leave the relation to health as a question for future research.
+- Reason: The paper gives the number of students as 24, 45 and 44 in different places, so the total of 44 people is removed; health is left to future research.
+- Source: `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:105`
+
+### `crystals-chakras-article-2025.strong-wording-fluids` · Value corrected
+
+- Now: Not for outside use (status: documented): Some sentences of the article are stronger than its evidence and should not be quoted on a campaign page.
+- Source: `sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:73`
+
+### `doe-los-alamos.c22-first-reader` · Value corrected
+
+- Now: Not for outside use (status: stated): No evidence supports the claim that DoE/LANL was a first reader of the repo.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:53`
+
+### `ecp-protocol.definition` · Value corrected
+
+- Now: Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87`
+
+### `era-2020-school.covid-article-published-2020-10-09` · Value corrected
+
+- Was: ~~The earliest school-era article in the archive is dated October 2020.~~
+- Now: The article about Covid-19 and creating courses is dated 9 October 2020 in the metadata of the Arcanum12th document archive. The earliest date in that metadata is 18 September 2020; some texts there have no date.
+- Reason: The article is not the earliest dated text in the archive: other texts there are dated 18 and 25 September 2020.
+- Source: `sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8`
+
+### `era-2020-school.system-channels-are-arcana` · Value corrected
+
+- Now: Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
+- Source: `sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39`
+
+### `facebook-asrp-tech.crosspost` · Value corrected
+
+- Was: ~~ASRP has a Facebook page used for cross-posting.~~
+- Now: ASRP has a Facebook page, described as a cross-industry AI solutions page.
+- Reason: The source describes a page on AI solutions; it does not say cross-posting.
+- Source: `sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183`
+
+### `gfs.paper-2024-self-critique` · Value corrected
+
+- Was: ~~The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.~~
+- Now: The 2024 forecasting paper itself says that coincidences between dreams and events attract attention mainly because failed predictions are forgotten, although its Discussion claims correlations. Neither of its two printed regression tables shows a coefficient significant at the 5% level.
+- Reason: The paper prints two regression tables, not one, and does not tie its plotted regression to the ten rows.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9`
+
+### `hyperbolic-agricultural.no-backer-object` · Value corrected
+
+- Now: Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.
+- Source: `sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:23`
+
+### `hyperbolic-agricultural.photo-set-labelled-pair` · Value corrected
+
+- Was: ~~Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy.~~
+- Now: In the study's set of 23 plant tray photos (May to June 2026) only one pair carries irradiated and non-irradiated labels in the frame, and the study's inventory records heavy white mould on one of the three trays in the control photo, the microgreen tray, and says that no comparison should be drawn from that frame.
+- Reason: The inventory records mould on one of the three trays in the control photo, not on the whole control.
+- Source: `sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:23-27`
+
+### `hyperbolic-agricultural.s-agr-6` · Value corrected
+
+- Was: ~~Percipient impressions on plant trays have no evidential value by the repo's own assessment.~~
+- Now: Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective, coded afterwards, and by the study's own summary good for hypotheses, not for proof.
+- Reason: The plant session was blind to the percipient; the source says “not blind, zero evidential value” of other sessions, with fractals. The impressions still do not prove any effect.
+- Source: `sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:17`
+
+### `hyperbolic-blood-plasma.c19-data-unlocated` · Value corrected
+
+- Was: ~~The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here.~~
+- Now: In the repository of the plasma study the comparison uses 19 triplets (sets of three photographs) from 5 donors, while ASRP's combined report (DOI 10.66082/asrp-2026-003) speaks of seven donors with complete triplets; the text files of the repository do not record the number of operators (as of 2026-12-25).
+- Reason: The study report does list the sets of 5 donors, which the earlier text called not confirmed; ASRP's combined report says seven, so the two sources disagree.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:37-45`
+
+### `hyperbolic-blood-plasma.c19-detector` · Value corrected
+
+- Was: ~~The -37%/-42% figures come from a detector with over 95% false positives.~~
+- Now: In the blood-plasma photo study, the figures of 37% fewer clots and 42% smaller clot area on channel 19 than in control come from automatic image analysis to which the study's own later report gives a false positive rate of 95% or more.
+- Reason: The source gives a rate of wrong detections of 95% or more, not over 95%.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228-229`
+
+### `hyperbolic-blood-plasma.c19-pvalue` · Value corrected
+
+- Was: ~~The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.~~
+- Now: In the ASRP blood-plasma pilot, p=0.027 rests on one run of one AI vision model, which picked channel 19 as the most coagulated in 11 of 19 photo triplets with labels in a fixed order; the exact one-sided binomial test gives 0.024, and the study's own article says the value does not keep its significance after correction for multiple comparisons.
+- Reason: The reports do name the test for 0.027. The other models picked channel 19 in 23.6% to 50% of verdicts, not all at chance; no significance is reported for any of them.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233`
+
+### `hyperbolic-blood-plasma.comparative-llm-p-exact` · Value corrected
+
+- Was: ~~The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024.~~
+- Now: In one blinded run of the ASRP blood plasma study the Gemini model picked channel 19 as the most coagulated sample in 11 of 19 photo sets. The study report of 14 March 2026 and the ASRP combined report 10.66082/asrp-2026-003 print p = 0.027 for this. The one-sided binomial test they name, against a chance level of one third, gives 0.024. Neither value is corrected for the other models and modes tried.
+- Reason: The earlier wording said that 0.027 has no documented method; the study reports do name the test, but it gives 0.024.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:222`
+
+### `hyperbolic-blood-plasma.donor-files-under-review` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The ethics page of the ASRP blood plasma study says that its donor-level files should be treated as restricted, that a review of them is needed, and that the study's pages carry aggregates only; other pages of the study do show photograph counts and shares per anonymous donor code.
+- Reason: The study's ethics page says that a review is needed, not that one is under way. The rule to quote aggregates only still stands.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/guide/ETHICS.md:24`
+
+### `hyperbolic-blood-plasma.first-concept-text` · Value corrected
+
+- Now: Not for outside use (status: documented): The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January 2026. No publication date is given.
+- Source: `sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:8-10`
+
+### `hyperbolic-blood-plasma.k-best-llm-run-confounded` · Value corrected
+
+- Now: Not for outside use (status: stated): The plasma study's strongest blinded image-rating result comes from a single run of one model. A fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:108-109`
+
+### `hyperbolic-blood-plasma.k-other-models-at-chance` · Value corrected
+
+- Now: Not for outside use (status: stated): In the plasma study's reports no computer-vision model is significantly above chance; the best one scored 9 of 19 (p = 0.1462), which the report calls suggestive but inconclusive. In the comparative blinded mode the language models other than Gemini picked channel 19 in 23.6% to 44.4% of verdicts against a chance level of 33.3%; in the batch mode two of them gave 46.7% and 53.3% on 15 verdicts each.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:224-231`
+
+### `hyperbolic-blood-plasma.k-thesis` · Value corrected
+
+- Now: Not for outside use (status: stated): An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel 19 and channel 21) asks whether the field changes plasma coagulation. The study's own reports do not show it: the best blinded LLM run in the comparative mode picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel 19); the other LLM providers picked it in 23.6 % to 44.4 % of verdicts in that mode (chance 33.3 %); no CV/ML model reaches p below 0.05 (the best, 9 of 19, is above chance but "suggestive but inconclusive", p=0.1462); and the repository holds no clotting-time, fibrinogen, D-dimer, PT or APTT data. It holds no measurement of the preregistered primary outcomes (OSF, 2026-01-25). The patent link is a filed application, not a granted patent.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:5`
+
+### `hyperbolic-blood-plasma.llm-report-2026-02-26` · Value corrected
+
+- Was: ~~A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable.~~
+- Now: A language model analysed 101 photos of ASRP's plasma study in a report of 26 February 2026; the analysis was not blinded. The report itself treats the study's computer-vision clot detection as unreliable, because it picks up glass artifacts.
+- Reason: The 95% rate of wrong detections belongs to the segment analysis; the clot detection is faulted for glass artifacts, without a percentage.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228`
+
+### `hyperbolic-blood-plasma.oq-blp-1` · Value corrected
+
+- Now: Not for outside use (status: open): The plasma protocols disagree on exposure time (30 or 35-40 minutes per channel; about 72 minutes in total in the protocol summary, 68 to 94 minutes in the donor logs), tubes and centrifuge settings; the anticoagulant type is not verified. Unresolved.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:17-18`
+
+### `hyperbolic-blood-plasma.oq-blp-4` · Value corrected
+
+- Now: Not for outside use (status: open): The plasma reports contradict themselves: the 25 February one gives channel 19 the highest lysis while its table has channel 21 higher (0.626 against 0.595); fibrinogen is 'In Progress' yet has r = 0.72. Unresolved; cite these data only with this caveat.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports`
+
+### `hyperbolic-blood-plasma.s-blp-4` · Value corrected
+
+- Was: ~~The clot detector was rejected (false positives \>95 %); one photo of 101 shows lysis.~~
+- Now: ASRP's plasma-study report of 26 February 2026 treats the study's own computer-vision clot detection as unreliable, because it picks up glass artifacts. In the same report one language model, which knew the channels and the expected effects, labelled one photo of 101 as lysis: a single observation, not a confirmed effect.
+- Reason: The 95% rate belongs to the segment analysis, not to the clot detector; the lysis label comes from one language model that knew the channels.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:229`
+
+### `hyperbolic-blood-plasma.s-blp-5` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The p = 0.027 presented as significant rests on one blinded run of one AI model, which picked channel 19 in 11 of 19 photo triplets from 5 donors, with letter B always standing for channel 19. The exact one-sided binomial test gives 0.024, but the run cannot separate the channel from the letter position. No statistical test stands behind the -37% (clot count) and -42% (clot area) figures.
+- Reason: The run behind 0.027 was blinded and the report names the test, contrary to the earlier record; but that test gives 0.024, and channel and letter position cannot be separated.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233`
+
+### `hyperbolic-field.osf-jgt3h-live-2026-11-20` · Value corrected
+
+- Now: Not for outside use (status: open): Checked through the public OSF API on 20 November 2026: jgt3h is a public OSF project of the yeast study, not a registration; the record of vxkum is not publicly readable; m9h6g is a user account. None of the three identifiers shows a publicly readable registration.
+- Source: `https://api.osf.io/v2/nodes/jgt3h/`
+
+### `hyperbolic-saccharomyces.asset-inventory-2026-11-20` · Value corrected
+
+- Was: ~~The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure.~~
+- Now: As of 19 November 2026 the yeast study repository holds 990 microscopy images of the analysed batch (972 taken through the eyepiece and 18 digital microscopy frames) and five report charts; it has no photo of the emitter or of the dishes during exposure.
+- Reason: The batch has 990 microscopy images, not 972: 972 taken through the eyepiece and 18 digital microscope frames.
+- Source: `sources/research-hub/studies/hyperbolic-saccharomyces/guide/FIGURES.md:48-52`
+
+### `hyperbolic-saccharomyces.k-context` · Value corrected
+
+- Now: Not for outside use (status: stated): No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability; 1.5 T static and 900 and 2400 MHz exposures report no significant change in growth; a 0.5 T static exposure left the electrorotation spectra of yeast (an electrical property, not growth) unchanged. This literature neither supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.
+- Source: `sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:77-82`
+
+### `hyperbolic-saccharomyces.k-density-order` · Value corrected
+
+- Now: Not for outside use (status: stated): The yeast study record reports that across the two cycles with cell counts, channel 17 had more cells than the control and channel 21 fewer. Channel 17 ranked first and channel 21 last in every analysis method.
+- Source: `sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92`
+
+### `hyperbolic-saccharomyces.medium-split-recomputed` · Value corrected
+
+- Now: Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are counts on images; they do not establish an effect.
+- Source: `sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:2-399`
+
+### `hyperbolic-saccharomyces.morphometry-area` · Value corrected
+
+- Was: ~~Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel.~~
+- Now: In 100× microscope images from two yeast cycles, mean cell area in all three exposed groups was smaller than in control (by about 6 to 13 percent), so smaller cells are not specific to channel 19. The comparison is descriptive: images from one cycle are not independent.
+- Reason: The report names three measurements as the minimum proper test, not the growth curve alone; the cells were smaller by about 6 to 13 percent, not "slightly".
+- Source: `sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201`
+
+### `hyperbolic-saccharomyces.oq-sac-1` · Value corrected
+
+- Now: Not for outside use (status: open): The yeast preregistration file already contains the result and was first committed on 10 June 2026, after the data and the report; its primary outcome differs from the early README. The frozen April OSF text is needed. Unresolved; cite these data only with this caveat.
+- Source: `sources/research-hub/studies/hyperbolic-saccharomyces/guide/OPEN.md:17`
+
+### `jambyl-childhood-encounter.object-description` · Value corrected
+
+- Now: Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39`
+
+### `jambyl-childhood-encounter.rational-explanation-search` · Value corrected
+
+- Was: ~~He says he looked for an earthly explanation first.~~
+- Now: In a 2021 memoir essay about a childhood sighting, the author says that while writing it he also tried to find the most rational earthly origin of the object he describes.
+- Reason: The author says "also", not "first".
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45`
+
+### `kapustin-dream-match-search.stage4-in-2024-paper` · Value corrected
+
+- Was: ~~In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity index.~~
+- Now: The 2024 paper on forecasting with the 'Banchenko-Technology' describes how dreams are compared with news in stage 4 of its method: the Kapustin Markers algorithm extracts elements such as places, people and company names from dreams and other data, and, if several markers are similar, Kapustin's AI Dream Matching Model compares the dream with real news and calculates a similarity index. This is the authors' description of their method, not a test of its accuracy.
+- Reason: In the paper the similarity index is calculated by the AI Dream Matching Model; the Kapustin Markers algorithm only extracts the elements.
+- Source: `https://doi.org/10.33425/2690-8077.1119`
+
+### `media-documents.k-bridges` · Value corrected
+
+- Now: Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same\_topic 44, qualifies 13, explains 3, disputed\_by 2, hypothesis\_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering 3, research-hub 1); document records verified: pending 20, pass 10, none 1.
+- Source: `sources/knowledge/media-documents/knowledge/hub.md:120`
+
+### `media-documents.k-checks` · Value corrected
+
+- Now: Not for outside use (status: stated): As of 2026-12-24 (commit 163947b) the knowledge corner of media-documents holds 76 findings that compare what an article or interview attributes to a source with the source itself: partly 50, consistent 18, unconfirmed 5, contradicted 3. The corner README says that funding, valuation and legal-entity content was removed in a privacy sweep.
+- Source: `sources/knowledge/media-documents/knowledge/hub.md:256-262`
+
+### `media-documents.k-checks-2026-12-13` · Value corrected
+
+- Now: Not for outside use (status: stated): At commit 50b2a81 (2026-12-12) the knowledge corner of media-documents held 76 findings that compare what an article or interview attributes to a source with the source itself: unconfirmed 55, consistent 18, contradicted 3. On 2026-12-13 (commit cd0bacd) 50 of the 55 were relabelled partly, which left unconfirmed 5. The corner README says that funding, valuation and legal-entity content was removed in a privacy sweep.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/commit/50b2a8185dccad4a0f0fee0e4e604a8ba6342252`
+
+### `media-documents.k-corpus` · Value corrected
+
+- Now: Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw 1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge`
+
+### `media-documents.k-evidence` · Value corrected
+
+- Now: Not for outside use (status: stated): Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text 152, study-text 85. In a content hub \`proven\` on own-text means only that the document says it.
+- Source: `sources/knowledge/media-documents/knowledge/README.md:28`
+
+### `media-documents.kc-algorithm-articles-stronger-than-study` · Value corrected
+
+- Now: Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results 'can also be considered subjective'; the hub's own claim on this point says that the study judged success by self-report. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:562`
+
+### `media-documents.kc-explainer-cluster-cites-itself` · Value corrected
+
+- Now: Not for outside use (status: stated): Of the eight explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI dream book, gadgets), five point the reader to other pieces of the same group: the algorithm article to the dream-book, LaBerge and history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book; Al-Hazen to the LaBerge and history pieces; gadgets to the algorithm article. These pointers are cross-references inside ASRP.media, not support from outside it.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:1654`
+
+### `media-documents.kc-guests-decline-the-questions-premises` · Value corrected
+
+- Now: Not for outside use (status: stated): A pattern across seven interviews: the editor's question carries a premise (participants lost their abilities, shared dreams are established, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar's fuel theory, anyone can sell dream art) and the guest does not endorse it.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:1474`
+
+### `media-documents.kc-health-claims-without-evidence` · Value corrected
+
+- Now: Not for outside use (status: stated): Health benefits are claimed in at least three documents with no measure: the algorithm promises 'benefits for your physical and psychological well-being', the bot rests on a method 'that has a positive impact on health', and alpha neurotraining is called 'effective for overcoming any types of addiction' and said to have 'no contraindications' (as of 9 December 2026 the interview on alpha neurotraining also offered anonymous case examples as support); Michael Schredl, asked about pharmacology and special menus for lucid dreaming, says the data on substances and types of food are inconclusive.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:1800`
+
+### `media-documents.kc-history-pieces-name-figures-not-passages` · Value corrected
+
+- Now: Not for outside use (status: stated): The four history and profile explainers rest on named figures (Aristotle, Al-Hazen, Freud, LaBerge) but quote no passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming is retold, not shown.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:1689`
+
+### `media-documents.kc-lazar-element-115-shared-frame` · Value corrected
+
+- Now: Not for outside use (status: stated): Bob Lazar is cited in two 2025 pieces in different ways: the Dubna article uses his element-115 story to frame a JINR interview and reads the speaker's restrained reply as indirect evidence of classified work, while the Banchenko interview cites Lazar on EG&G's secret programmes and does not mention element 115; the JINR speaker himself says superheavy elements are obtained as single atoms that live for fractions of a second and have no practical application. The UAP research study records such archive tracks as claims recorded, not validated.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:1279`
+
+### `media-documents.kc-lucid-rehearsal-improves-skills` · Value corrected
+
+- Now: Not for outside use (status: stated): Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that simple motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory; Erlacher thinks the same mechanisms should work for semantic material such as languages, but says it must first be learned awake.
+- Source: `sources/knowledge/media-documents/knowledge/claims.yaml:446`
+
+### `mental-object.first-appearance` · Value corrected
+
+- Was: ~~The Mental Object idea is first met in a December 2024 interview about ASRP.art.~~
+- Now: The earliest use of "mental object" located in ASRP's public sources as of 25 December 2026 is in the GMS/GFS preprint published on OSF on 7 October 2024. The ASRP.art interview of 18 December 2024 uses the term later and names a preprint of the same title. Earlier texts that were not located may exist.
+- Reason: An earlier use was found: the GMS/GFS preprint published on OSF on 7 October 2024, before the interview of 18 December 2024.
+- Source: `https://osf.io/yq5wt`
+
+### `mental-object.first-in-papers` · Value corrected
+
+- Was: ~~Mental Object is a 2025 whitepaper concept.~~
+- Now: Among the ASRP papers checked on 25 December 2026, the term "Mental Objects" first appears in the GMS/GFS whitepaper (preprint October 2024, journal version January 2025).
+- Reason: The term is already in the preprint of the whitepaper published in October 2024, not first in the journal version of January 2025.
+- Source: `sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2`
+
+### `mykhailo-kapustin.press-titles` · Value corrected
+
+- Now: Not for outside use (status: stated): Kapustin is called 'CTO' in his author byline on tproger and 'technical director' by Denis Banchenko in an AiF Samara interview; neither text is a registry record.
+- Source: `closed ASRP materials`
+
+### `patrons.c4-165k` · Value corrected
+
+- Was: ~~ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company.~~
+- Now: ASRP's public funding page gives patron gifts of about $165k from 22 named patrons (its itemised list adds up to $164.1k). The figure is self-reported by the company and not independently verified.
+- Reason: The count was given as "22+"; the list names 22 patrons, and the sum is described as gifts.
+- Source: `sources/ecosystem-map/docs/FUNDING.md:21`
+
+### `portfolio.site-lists-18-projects` · Value corrected
+
+- Was: ~~The asrp.tech projects page lists 18 projects.~~
+- Now: The asrp.tech projects page listed 19 projects on 25 December 2026.
+- Reason: The page shows 19 projects, not 18; an archived copy of 7 August 2026 shows the same 19.
+- Source: `closed ASRP materials`
+
+### `portfolio.site-no-label-nine` · Value corrected
+
+- Was: ~~Nine of the 18 projects have no status label on the site.~~
+- Now: On 25 December 2026, nine of the 19 projects listed on asrp.tech had no status label on its research page, because that page did not include them.
+- Reason: The page lists 19 projects, not 18; the nine without a label are simply not on the research page.
+- Source: `closed ASRP materials`
+
+### `portfolio.site-order-products-then-studies` · Value corrected
+
+- Was: ~~The site lists 13 products or platforms first and then five research studies.~~
+- Now: On 25 December 2026 the asrp.tech projects page listed 13 products or platforms first, then five research studies, with the Fractal Biomedical Hyperbolic Field System between the fourth and the fifth.
+- Reason: The page has 19 cards, not 18: the Fractal Biomedical Hyperbolic Field System stands between the fourth and the fifth study.
+- Source: `closed ASRP materials`
+
+### `press-2021-08-10-aif-neurorevolution.laser-lightcraft` · Value corrected
+
+- Was: ~~The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea.~~
+- Now: In a 2021 AiF Samara interview Denis Banchenko describes a craft driven by a laser beam from the ground as a launch idea that needs no fuel, and refers to a 2008 article on the subject on the OSTI site of the US Department of Energy.
+- Reason: The interview does not use the word "lightcraft"; it describes the craft and refers to a 2008 article.
+- Source: `sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:35-37`
+
+### `press-2021-11-17-aif-keys-to-subconscious.polyakov-caution` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: In a 2021 AiF Samara article on lucid dreaming, a psychotherapist and sleep specialist said that, in his view, the essence of this interference with the nature of sleep is not yet studied, and that in people with unstable psyches such methods can provoke mental disorders.
+- Reason: The article does not name ASRP and does not call the specialist independent; the comment is now given in the words of the article.
+- Source: `sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:59-63`
+
+### `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18` · Value corrected
+
+- Now: Not for outside use (status: stated): An AiF Samara item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the URL in the archive card leads to a different article, and the original page was found on 25 December 2026.
+- Source: `sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:9-13`
+
+### `press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin` · Value corrected
+
+- Now: Not for outside use (status: stated): Health claims in 2022-2024 press materials (LED damage to melatonin synthesis, pharmacy melatonin that can lead to cancer, pineal calcification as the main cause of sleep disturbance in relatively healthy elderly people) are unsupported; never repeat.
+- Source: `sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25`
+
+### `press-2022-12-21-mospravda-insomnia.what` · Value corrected
+
+- Now: In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia.
+- Reason: The long explainer on insomnia is only in the archive copy, not on the newspaper page.
+- Source: `sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml:5-11`
+
+### `press-2024-06-10-economy-of-dreams.dual-use-and-personal` · Value corrected
+
+- Now: Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology" framing should stay out of campaigns.
+- Source: `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115`
+
+### `press-2024-06-10-economy-of-dreams.tdi-advertising` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for ways to invade dreams, and an American company's test in which, according to the brand's own representatives, 5 of 18 test subjects dreamed of the advertised product; the interview names neither the company nor a publication of the test.
+- Reason: The interview cites an essay, not a 2021 open letter, and its Russian original names the University of Montreal, not McGill. Concerns about such advertising are not withdrawn.
+- Source: `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41`
+
+### `press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld` · Value corrected
+
+- Was: ~~A 2022 interview text (original not found online) gives standard beginner advice from a RAS-laboratory specialist: dream journal, reality checks, a dream plan, and sleep interruption only rarely.~~
+- Now: In a Pravda.Ru interview of 24 January 2022 a specialist of a Russian Academy of Sciences sleep laboratory gives beginners advice on lucid dreaming: a dream journal, reality checks, a dream plan, and sleep interruption only rarely.
+- Reason: The outside original was found: Pravda.Ru published the interview on 24 January 2022.
+- Source: `sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:19-48`
+
+### `press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god` · Value corrected
+
+- Was: ~~Quoted by AiF Samara as an AI researcher (February 2023).~~
+- Now: AiF Samara quoted Denis Banchenko as a researcher testing ChatGPT, in an article on technology and religion (February 2023).
+- Reason: The newspaper calls the person quoted a researcher testing ChatGPT; "AI researcher" was the wording of the archive card.
+- Source: `sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:3-11`
+
+### `press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market` · Value corrected
+
+- Now: Not for outside use (status: stated): The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity, dream recall or sleep and carries its own medical disclaimer; never present them as advice.
+- Source: `sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:9-13`
+
+### `press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code` · Value corrected
+
+- Now: Not for outside use (status: stated): A 2023 guest article says programmers were among the leaders by profession in the lucid-dream induction study; no result by profession was found in the paper's text (checked 2026-12-25).
+- Source: `sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19`
+
+### `press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies` · Value corrected
+
+- Now: Not for outside use (status: stated): Not for citing: a neurologist quoted in the article calls the induction paper proof of lifelong neuroplasticity, but the paper reports no test of neuroplasticity: the word is not in its text, and new connections in the brain appear there only as a hypothesis about walking backwards (checked 2026-12-25).
+- Source: `sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:9-33`
+
+### `press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project` · Value corrected
+
+- Now: Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
+- Source: `sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:1-41`
+
+### `press-mentions-archive-2021-2024.2024-01-10-postnews-sleep` · Value corrected
+
+- Now: Not for outside use (status: stated): The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article cites it as other research.
+- Source: `sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:3-17`
+
+### `press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest` · Value corrected
+
+- Was: ~~An outside digest of the shared-dream preprint: daytime topics showed up in dreams and dreams featuring group members rose 2.5 times; lucid dreams did not increase; not peer reviewed.~~
+- Now: A digest published on 18 January 2024 by Phase Today (phasetoday.com), a news site about lucid dreams, retells a preprint on shared dreams: according to the authors, daytime topics showed up in dreams and the number of dreams involving group members rose 2.5 times, while the number of lucid dreams did not increase. The digest says that the article had not been peer reviewed.
+- Reason: The outside original was found at Phase Today, where the earlier record said there was none; the results are now given as the authors' statements.
+- Source: `sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:1-17`
+
+### `press-mentions-archive-2021-2024.live-count-by-reading` · Value corrected
+
+- Was: ~~About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.~~
+- Now: Of the 29 items of the original press archive, 24 were marked as having a live outside URL in July 2026; re-check each link before citing it on a page.
+- Reason: The archive marks 24 of 29 items as live; the earlier record counted 23 of 28.
+- Source: `sources/press/archive/README_pre-showcase_52b5a7a.md:87`
+
+### `press-mentions-archive-2021-2024.typology` · Value corrected
+
+- Was: ~~ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in" or "quoted by", not "covered by".~~
+- Now: Of the 29 items ASRP's press archive held on 10 July 2026, ASRP contributors wrote or co-wrote at least ten: eight in outside outlets and two with no outside original found. Interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
+- Reason: The count now covers all 29 items, not 28; ASRP people wrote or co-wrote at least ten of them, not eight.
+- Source: `sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70`
+
+### `pub-banchenko-business-model.osf-doi` · Value corrected
+
+- Was: ~~An OSF preprint (10.31219/osf.io/3k7tn).~~
+- Now: The "Banchenko Business Model" is an OSF preprint posted on 27 June 2024 (DOI 10.31219/osf.io/3k7tn); a related OSF registration and an OSF project with the same title, both from May 2023, have their own DOIs.
+- Reason: The record used to say that there was no other DOI; two related OSF records with the same title have their own.
+- Source: `https://doi.org/10.31219/osf.io/3k7tn`
+
+### `pub-banchenko-market.full-text-located` · Value corrected
+
+- Was: ~~The 2023 Moscow Economic Journal article is a 27-page text with 48 references.~~
+- Now: The 2023 Moscow Economic Journal article takes up pages 599-620 of issue 8 and lists 48 references.
+- Reason: The publisher's open PDF has 26 pages; 27 was the count of another copy.
+- Source: `closed ASRP materials`
+
+### `pub-banchenko-market.grant-time-statistic` · Value corrected
+
+- Was: ~~A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average.~~
+- Now: A 2013 BMJ Open study of Australian health and medical research grant proposals submitted in 2012 found that a new proposal took on average 38 working days of researchers' time in total, 27 of them by the lead researcher.
+- Reason: 38 working days is the time of all researchers on one proposal together, not of one researcher.
+- Source: `closed ASRP materials`
+
+### `pub-banchenko-market.nft-partial-funding-claim` · Value corrected
+
+- Now: Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
+- Source: `https://doi.org/10.55186/2413046X_2023_8_8_414`
+
+### `pub-banchenko-market.what-it-is` · Value corrected
+
+- Now: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result.
+- Reason: The published abstract names the sale of authors' tokens as the funding model.
+- Source: `https://doi.org/10.55186/2413046X_2023_8_8_414`
+
+### `pub-bci-neural-review.no-own-experiment` · Value corrected
+
+- Now: Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
+- Source: `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2`
+
+### `pub-bci-neural-review.what-it-is` · Value corrected
+
+- Now: A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
+- Reason: The report ends with one third-party patent description, not several, and its device cards are mostly, not only, about EEG products.
+- Source: `sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1`
+
+### `pub-chrono-regulatory.caveat-plants-rct-empty` · Value corrected
+
+- Was: ~~The plant experiment has not been carried out.~~
+- Now: The article's abstract reports plant measurements (a preliminary self-reported biomass measurement and a microscopy comparison it calls a preliminary, non-confirmatory signal); it gives no result of a randomized plant comparison.
+- Reason: The abstract reports preliminary plant measurements; what is missing is a result of a randomized plant comparison.
+- Source: `https://doi.org/10.66082/asrp-2026-003`
+
+### `pub-chrono-regulatory.doi-first-hyperbolic-pub` · Value corrected
+
+- Was: ~~Self-published report (DOI 10.66082/asrp-2026-003); no peer review.~~
+- Now: Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
+- Reason: The DOI was registered with Crossref on 19 July 2026, not 18 July; the record shows only that no peer review is documented.
+- Source: `https://doi.org/10.66082/asrp-2026-003`
+
+### `pub-chrono-regulatory.yeast-numbers-and-negative` · Value corrected
+
+- Was: ~~In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed.~~
+- Now: In ASRP's self-published report on yeast, one setting (CH17) gave on average about 83 % more cells per microscope field than the control (205 against 112 at 100x) in the two of three runs where cells were counted. In the first run, where only the covered area was measured and the imaging protocol was different, another setting (CH21) was densest. The predicted elongation of cells under a third setting (CH19) was not found, and the report calls its result preliminary.
+- Reason: It was the first run, not the third, that differed; it had no cell count, and CH17 was second there, not reversed.
+- Source: `https://doi.org/10.66082/asrp-2026-003`
+
+### `pub-dream-synchronisation.emotion-reporting-fell` · Value corrected
+
+- Was: ~~Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams.~~
+- Now: Not everything moved one way: in the 30 days after the joint viewing began, the paper counted fewer dreams with joy, fear or surprise than in the 30 days before, but more with anger or irritation. Two of the eight participants had negative dreams more often, which the authors say might be related to personal experiences.
+- Reason: The table counts dreams, not emotion words, and dreams with anger or irritation became more frequent, so emotions did not fall across the board.
+- Source: `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p12`
+
+### `pub-dream-synchronisation.funding-coi-limitation` · Value corrected
+
+- Was: ~~The paper states that it received no funding and that its main limit is the small number of participants.~~
+- Now: The 2024 dream-synchronisation paper states that it received no funding; its 'Limitations' section names one limitation, the number of subjects (eight participants).
+- Reason: The paper names one limitation, the number of subjects; it does not call it the main one, and the conflict statement names seven of the eight authors.
+- Source: `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17`
+
+### `pub-dream-synchronisation.mechanism-is-hypothesis-only` · Value corrected
+
+- Now: Not for outside use (status: documented): The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
+- Source: `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16`
+
+### `pub-dream-synchronisation.train-example` · Value corrected
+
+- Was: ~~One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before.~~
+- Now: In this study of eight people, trains appeared in 1 of the 164 dreams recorded in the 30 days before the synchronisation started and in 7 of the 202 dreams, from four people, recorded in the 30 days after the start. The paper notes that shortly before the start one member had a vivid experience related to a train.
+- Reason: The paper speaks of a vivid experience related to a train, not of a train journey.
+- Source: `sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11`
+
+### `pub-dream-synchronisation.venue-status-2026-11-20` · Value corrected
+
+- Was: ~~Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF.~~
+- Now: Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
+- Reason: The journal lists sleep medicine among its subjects, so the study is not outside its field; the check of the catalogues is now dated.
+- Source: `https://doi.org/10.33140/IIMJ.02.01.06`
+
+### `pub-forecasting-banchenko-technology.cites-own-media-and-school` · Value corrected
+
+- Was: ~~The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023.~~
+- Now: The 2024 'Banchenko-Technology' forecasting paper cites ten 2023 pieces of ASRP's own media outlet: nine interviews on sleep and dreams and one article on Stephen LaBerge's techniques and research.
+- Reason: One of the ten cited pieces is an article on Stephen LaBerge's techniques and research, not an interview.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14`
+
+### `pub-forecasting-banchenko-technology.data-pipeline-as-stated` · Value corrected
+
+- Was: ~~The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no results from that system.~~
+- Now: The 2024 'Banchenko-Technology' forecasting paper describes a system that compares dream diaries with news and stock prices; it gives no counts of the system's users, matched dreams or confirmed matches.
+- Reason: The paper does say that the system "has shown great promise"; what it does not give is counts of users, matched dreams or confirmed matches.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4`
+
+### `pub-forecasting-banchenko-technology.four-hypotheses` · Value corrected
+
+- Now: Not for outside use (status: documented): The paper proposes four untested ideas about how dreams could carry information about the future.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11`
+
+### `pub-forecasting-banchenko-technology.psi-meta-analyses-cited` · Value corrected
+
+- Was: ~~The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very small pooled effect (g = 0.09).~~
+- Now: The section on event predictability in the 2024 'Banchenko-Technology' paper rests on three published reviews by other authors; one of them, a 2015 meta-analysis of 90 experiments, reports a very small pooled effect (Hedges g = 0.09).
+- Reason: The effect g = 0.09 is the result of one of the three reviews, not of all three; the reference numbers in the text match the list.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3`
+
+### `pub-forecasting-banchenko-technology.regression-tables-values` · Value corrected
+
+- Was: ~~The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices (R² = 0.111).~~
+- Now: In the paper's two regression tables no coefficient with a printed p-value is significant at the 5 % level. For the actual change in share price against the direction seen in the dream, a figure caption gives R² = 0.111 and no p-value; the paper's data table has ten rows (December 2022 to August 2023).
+- Reason: The regression is not the paper's only statistics: there are two regression tables and a separate figure, and R² = 0.111 belongs to the figure.
+- Source: `sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6`
+
+### `pub-grivtsova-stress.no-group-statistics` · Value corrected
+
+- Now: Not for outside use (status: documented): The paper charts EEG readings of selected participants and values by group of participants, without statistical tests or group sizes; it does not establish that the method works.
+- Source: `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10`
+
+### `pub-grivtsova-stress.state-transfer-not-tested` · Value corrected
+
+- Now: Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
+- Source: `sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12`
+
+### `pub-lucid-dreaming-induction.control-group-is-dropouts` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The 2023 paper on lucid-dreaming induction describes no randomised or pre-defined control group: on page 5 it calls the participants who dropped out its control group, and it reports no separate outcome results for them.
+- Reason: The paper does give blood-test entries for people who dropped out, but no separate outcome results; it still describes no randomised or pre-defined control group.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5`
+
+### `pub-lucid-dreaming-induction.lucid-dream-counts-table2` · Value corrected
+
+- Was: ~~The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended.~~
+- Now: Of the 18 volunteers who started the 68-day course, seven finished; 19 lucid dreams are reported for them in all, from one to six each, two of which came shortly after the course ended. Lucid dreaming was judged by awareness criteria, without EEG.
+- Reason: Two of the 19 lucid dreams are marked as recorded after the course, so not all of them fall within the 68 days.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5`
+
+### `pub-lucid-dreaming-induction.no-eeg-self-report` · Value corrected
+
+- Was: ~~Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective.~~
+- Now: In the 2023 paper on the Banchenko Algorithm, lucid dreams were self-reported and judged against seven awareness criteria, without EEG; the authors call the results positive but write that 'they can also be considered subjective' and that further work with EEG is needed to confirm them.
+- Reason: The authors call the results positive and add that they "can also be considered subjective"; they do not simply call them subjective.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1`
+
+### `pub-lucid-dreaming-induction.participant-table-names` · Value corrected
+
+- Now: Not for outside use (status: documented): Tables 1, 2 and 3 of the lucid-dreaming induction paper print participant names alongside data, and names also appear in two figures and in the text. Do not reproduce the names or Tables 1-3.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4`
+
+### `pub-lucid-dreaming-induction.routine-components` · Value corrected
+
+- Was: ~~The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks.~~
+- Now: The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a dream journal and reality checks several times a day.
+- Reason: The paper does not say the journal is handwritten; reality checks are hourly only on the first two days.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3`
+
+### `pub-lucid-dreaming-induction.sample-and-dropout` · Value corrected
+
+- Was: ~~A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it.~~
+- Now: A study published in 2023 reports that 18 volunteers started a 68-day course; 11 dropped out before the midpoint and 7 finished it.
+- Reason: 2023 is the year of publication, not of the study, and the paper does not call the study a pilot.
+- Source: `sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4`
+
+### `public-claims.chrono-reproducible-signal-2026` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: ASRP's 2026 combined report on experiments with a hyperbolic field on blood plasma, yeast and plants calls its result "a reproducible but preliminary cross-system signal, not proof". "Preliminary" and "not proof" are fair; reproducibility is not shown. In plasma only one blinded AI detector gave a significant result: it picked the sample from field channel 19 as the most coagulated in 11 of 19 sets (published p = 0.027, recalculated as 0.024), and the report itself says this does not survive correction for multiple comparisons. In yeast, field channel 17 gave the highest cell density and field channel 21 the lowest in two cycles, but in the remaining cycle channel 21 was the densest and channel 17 second. The planned randomised plant trial was not conducted.
+- Reason: The report prints other p-values too; 0.027 is the only significant one among the blinded plasma detectors. Reproducibility is still not shown.
+- Source: `https://doi.org/10.66082/asrp-2026-003`
+
+### `public-claims.gfs-beats-aladdin-2025` · Value corrected
+
+- Now: Not for outside use (status: open): Not confirmed: a Habr article by ASRP's CTO (17 September 2025) says that a system like GFS, ASRP's forecasting system, can surpass BlackRock's Aladdin in forecasting power. ASRP's own 2024 paper, whose printed data table has ten rows, shows no significant coefficient in its regressions, so the comparison has no evidence. Never compare GFS with Aladdin.
+- Source: `https://habr.com/ru/articles/947040/`
+
+### `public-claims.media-13-languages-100-articles` · Value corrected
+
+- Now: Original claim refuted. Correction — The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many articles are translated into each language was not counted.
+- Source: `https://arcanum12th.education/en`
+
+### `public-claims.neurointerface-partner-logo-2024` · Value corrected
+
+- Now: Not for outside use (status: open): Not confirmed: a caption in a 2024 ASRP.media piece names ASRP among the partners of a neurointerface maker. The captioned picture, a screenshot of the maker's website, does not contain the word "partners". No partnership document is in memory.
+- Source: `sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41`
+
+### `public-claims.obe-room-accuracy-2022` · Value corrected
+
+- Now: Not for outside use (status: open): Not confirmed: a 2022 digital-report.ru essay says that a number of scientific articles describe subjects who, after a lucid dream, recounted with remarkable accuracy how, for example, having left their body, they found themselves in an adjacent room where they had never been before the experiment. The essay gives no reference for this statement.
+- Source: `sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:33`
+
+### `public-claims.press-third-party-mentions` · Value corrected
+
+- Was: ~~Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by".~~
+- Now: The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's research among them. Use “published in” or “quoted by”.
+- Reason: The breakdown, "about half" guest articles and eight expert comments, was wrong; the count of authorship is kept in a separate record.
+- Source: `sources/press/archive/README_pre-showcase_52b5a7a.md:52`
+
+### `public-claims.programmers-led-induction-2023` · Value corrected
+
+- Now: Not for outside use (status: open): Not confirmed: a 2023 article by an ASRP author on tproger.ru says that in the Banchenko Algorithm study programmers entered lucid dreams more often than people of other professions. No breakdown by profession has been located in the paper itself.
+- Source: `sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19`
+
+### `public-claims.seven-person-sync-2024` · Value corrected
+
+- Was: ~~Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation.~~
+- Now: Stated only: in a June 2024 interview with AiF Samara, the ASRP founder said "We have already learned to partially synchronize dreams" and spoke of a group of seven people. The team's 2024 paper on dream synchronisation reports 8 participants and compares counts of dream elements over two 30-day periods, before and after synchronisation began. It describes no control group and says that the possible effect of dream recall training and more disciplined dream journaling should not be ruled out.
+- Reason: The participant numbers were wrong: the synchronisation paper reports 8 participants; seven is the interview's figure.
+- Source: `sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113`
+
+### `qtdsa.showcase-files-2026-11` · Value corrected
+
+- Was: ~~The public QTDSA repository contains documentation only.~~
+- Now: As of 20 November 2026 the public QTDSA repository held documentation, diagrams, the scripts that build and check them, and a test file; it held no hardware, firmware or measurement data.
+- Reason: The repository held more than documentation: also the scripts that build and check it and a test file.
+- Source: `ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18-19`
+
+### `ref-babcock-2024-superradiance.finding` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: A 2024 paper (Babcock et al.) predicts a collective quantum optical effect, superradiance, in large networks of the amino acid tryptophan in microtubules, and reports laboratory fluorescence measurements on tubulin structures at thermal equilibrium that agree with the prediction. Its abstract says nothing about consciousness or crystals.
+- Reason: The paper gives a theoretical prediction supported by fluorescence measurements; it is not only an experiment, as we had written.
+- Source: `https://doi.org/10.1021/acs.jpcb.3c07936`
+
+### `ref-derakhshani-2022-orch-or-bounds.finding` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: Derakhshani et al. (2022) set the Orch OR theory of consciousness against results of the search for spontaneous radiation and concluded that the theory, when based on the simplest version of gravity-related collapse, is "highly implausible in all the cases analyzed"; they name more realistic collapse models as future work.
+- Reason: The paper is an analysis that uses results of an experimental search, not the search itself; its abstract does not say that other versions are untested.
+- Source: `https://doi.org/10.1016/j.plrev.2022.05.004`
+
+### `ref-erlacher-stumbrys-2020-wbtb-mild.finding` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: In a sleep-laboratory study (Erlacher & Stumbrys, 2020), after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified.
+- Reason: Practice lasted 30 or 60 minutes, not always an hour; one of the three MILD groups had lower rates, 36% and 14%.
+- Source: `https://doi.org/10.3389/fpsyg.2020.01383`
+
+### `ref-erlacher-stumbrys-2020-wbtb-mild.reading` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each, the control group (11) two nights with a break; quote rates with that caveat.
+- Reason: The paper shows one night for each MILD group and two nights for the control group of 11.
+- Source: `https://doi.org/10.3389/fpsyg.2020.01383`
+
+### `ref-jain-mills-2010-biofield.finding` · Value corrected
+
+- Now: Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.
+- Source: `https://doi.org/10.1007/s12529-009-9062-4`
+
+### `ref-laberge-2000-lucid-dreaming.what-it-is` · Value corrected
+
+- Was: ~~LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981.~~
+- Now: The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
+- Reason: The publisher lists the 2000 item as a Brief Report; the experiment is cited to the 1981 paper.
+- Source: `https://doi.org/10.1017/S0140525X00574020`
+
+### `ref-montagnier-2009-dna-em.record` · Value corrected
+
+- Now: External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81.
+- Reason: In the abstract, "very low frequency" describes the ambient electromagnetic background, not the waves said to come from the DNA.
+- Source: `https://doi.org/10.1007/s12539-009-0036-7`
+
+### `ref-pavlov-2020-vacuum-diode.finding` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: The authors of a 2020 paper on experiments at the Terek-2 electron accelerator report, on the destroyed anodes, chemical elements that were not found in the original anode material, and call this finding preliminary. They leave the question of the mechanism open and report no detection of a hyperbolic field. The Proton-21 results, which they say they reproduced, were not independently checked in this review.
+- Reason: "Preliminary" is said of the finding on elements, not of all results; the lens idea comes from a paper by two of the six authors.
+- Source: `https://doi.org/10.22363/2224-7580-2020-4-115-125`
+
+### `ref-storm-2017-dream-esp-meta.pooled-effect` · Value corrected
+
+- Now: Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
+- Source: `https://doi.org/10.11588/ijodr.2017.2.34888`
+
+### `research-hub.k-thesis` · Value corrected
+
+- Now: Not for outside use (status: stated): The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they share authors with the programme and are not independent validation, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift any claim above E1. Of the 11 works in the hub registry as of 24 December 2026, 3 are self-published by ASRP and 6 appeared with outside publishers.
+- Source: `sources/research-hub/knowledge/argument.yaml:5-7`
+
+### `research-hub.kc-blind-llm-panels-near-chance-on-field-images` · Value corrected
+
+- Now: Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the hub describes the few above-chance results as single runs or single frames. The blood-plasma report also has above-chance batch results over 3 runs per provider: channel 19 was picked in 7 of 15 verdicts by GPT-5 and in 8 of 15 by Perplexity, against a 33% baseline; the report calls its sample too small for significance testing, and channel 19 was always sample B. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.
+- Source: `sources/research-hub/knowledge/claims.yaml:37`
+
+### `school-essays-magic-worldview-2020-2023.caste-series-2020` · Value corrected
+
+- Now: Not for outside use (status: stated): The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:67`
+
+### `school-essays-magic-worldview-2020-2023.does-magic-exist-2023` · Value corrected
+
+- Now: The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope.
+- Reason: The text defines magic as an art that uses devices, commands and closed information, not as acting by one's own means.
+- Source: `sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:130`
+
+### `school-essays-magic-worldview-2020-2023.memoir-pieces` · Value corrected
+
+- Was: ~~The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself.~~
+- Now: The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding; experiments in a group in Baikonur came later.
+- Reason: The memoir tells of a move from Baikonur to Kaliningrad, not to Baikonur; it does not say that the night of reading began the group experiments.
+- Source: `sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:13`
+
+### `school-essays-magic-worldview-2020-2023.psychokinesis-2021` · Value corrected
+
+- Now: Not for outside use (status: stated): The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
+- Source: `sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150`
+
+### `school-essays-magic-worldview-2020-2023.service-and-donation-texts` · Value corrected
+
+- Now: Not for outside use (status: documented): Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes a paid service, the other explains donations and lists ways to donate.
+- Source: `sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:7`
+
+### `school-essays-magic-worldview-2020-2023.what-it-is` · Value corrected
+
+- Was: ~~About twenty essays from the 2020-2023 school years are kept on the school site as an archive.~~
+- Now: About twenty essays from the 2020-2023 school years are kept in the public documents repository of the Arcanum12th school.
+- Reason: The essays are kept in the public documents repository of the school, not on the school site.
+- Source: `sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8`
+
+### `school-hub-tech-and-research-articles-2025-2026.adk-agent-course` · Value corrected
+
+- Was: ~~ASRP tested LLM agents inside its own school platform.~~
+- Now: According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by then already supporting students on the Arcanum12th platform.
+- Reason: What was tested is Google ADK in educational scenarios; the agents on the school platform are described as already in use, not as a test.
+- Source: `sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1`
+
+### `school-hub-tech-and-research-articles-2025-2026.electronics-lessons` · Value corrected
+
+- Now: The school has beginner lessons on digital electronics in Russian.
+- Reason: Numbered references are in three of the five texts, not in all, and the fifth text is not marked as a lesson.
+- Source: `sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:1`
+
+### `school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams` · Value corrected
+
+- Was: ~~ASRP's engineering articles name dream analysis among its research fields.~~
+- Now: A 2025 ASRP engineering article on voice AI names dream analysis among ASRP's research fields.
+- Reason: The article speaks of the research of ASRP, not of the author's own interests, and it is one article, not several.
+- Source: `sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9`
+
+### `school-hub-tech-and-research-articles-2025-2026.what-it-is` · Value corrected
+
+- Was: ~~Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony.~~
+- Now: The public document hub of the Arcanum12th school also holds engineering lessons and articles on electronics, AI agents and telephony, most of them with record dates of 2025-2026.
+- Reason: The texts are in the document hub, and not all came from the school site; three of the 21 have no date in their records.
+- Source: `sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml:8`
+
+### `school-media-journal.flows-evidence` · Value corrected
+
+- Now: Not for outside use (status: open): Texts of ASRP's media, school and journal show only individual cross-links: for example, one ASRP.media article links to the Arcanum12th bot, one to a school course, and one journal article cites the school's platform. A single account for every service, and the use of students' biological data in publications, are marked as not verified on the ecosystem page (checked on 17 November 2026); do not present them as working.
+- Source: `sources/ecosystem-map/docs/ECOSYSTEM.md:159`
+
+### `sixth-channel-tarot-spread-article-2020.tree-time-columns` · Value corrected
+
+- Now: In the school's map the dream state has its own place on the Tree, in the column of the future.
+- Reason: The words "to the right" for both side columns are not a translation slip: the Russian text says the same.
+- Source: `sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:221`
+
+### `stanford-nolan.c22-admin-handoff` · Value corrected
+
+- Now: Not for outside use (status: stated): The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover of materials is documented (as of 2026-11-19).
+- Source: `sources/research-hub/studies/uap-reverse-engineering/graph/README.md:107-109`
+
+### `study-toolchain.provider-layer-lineage` · Value corrected
+
+- Now: The image-scoring code of the yeast study was modelled on the plasma study's code.
+- Reason: The yeast study's code was modelled on the plasma study's code, not copied; the plasma configuration has 9 provider entries, while its header lists 8.
+- Source: `sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/providers.py:3-4`
+
+### `taraz-sighting-1998.object-behaviour` · Value corrected
+
+- Now: Not for outside use (status: stated): He describes a fast object shaped like an incomplete bagel that periodically paused and rotated.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11`
+
+### `three-dimensional-time.definition` · Value corrected
+
+- Now: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
+- Reason: The T+/T0/T- notation is ASRP's own; the abstract of the external paper does not use it.
+- Source: `https://doi.org/10.1142/S2424942425500045`
+
+### `uap-literature-base.half-life-range-sentence` · Value corrected
+
+- Was: ~~No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.~~
+- Now: Original claim refuted. Correction — The study's sentence that no isotope of elements 113–118 lives longer than about one second is wrong: the NUBASE2020 table gives a half-life of about 12 s for ²⁸⁶Nh (element 113) and about 2.1 s for ²⁸⁹Fl (element 114). For element 115 itself, every measured isotope in that table has a half-life below about one second.
+- Reason: The study's sentence fails only for elements 113 and 114; the earlier text said that it held for element 115 alone.
+- Source: `ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/MASTER_claims.md:65`
+
+### `uap-literature-base.ubatuba-precedent` · Value corrected
+
+- Was: The old wording is not repeated here.
+- Now: A 2022 paper (Powell et al., Journal of Scientific Exploration) reports tests of one sample of the Ubatuba fragment by two commercial laboratories in 2017-2018. Its abstract says the magnesium isotope ratios were within terrestrial limits; in the body, one laboratory's result agrees with terrestrial values for two of the three isotopes and not quite for the third, and the other's falls off the terrestrial line, most likely, the authors say, because of a measurement error. Trace-element isotope results were inconclusive. The authors say neither laboratory was expert in the isotopes measured and the sample is not conclusively tied to a UFO event.
+- Reason: The statement that both laboratories found terrestrial ratios is the abstract's summary; in the body only one result comes close to them.
+- Source: `ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:15`
+
+### `uap-reverse-engineering.ai-control-2026-04-09` · Value corrected
+
+- Was: ~~An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike.~~
+- Now: An AI control test of 9 April 2026 found that, by a photograph alone, the image classifier does not statistically distinguish the artefact from real sea-urchin fossils (five comparison images). As a limit of the method, the report adds that the model cannot tell a genuine fossil from a non-biological object with a similar surface shape; only laboratory analysis can. The only non-biological objects among the control images were a rusty metal part and a stone.
+- Reason: The test compared the artefact with real fossils; the sentence about non-biological look-alikes is a limit of the method, not a test result.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234`
+
+### `uap-reverse-engineering.control-test-numbers` · Value corrected
+
+- Was: ~~In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).~~
+- Now: In a control test of 9 April 2026 one image classifier gave the fragment's photograph 0.89 for looking biological or organic (its best-scoring description was "a coral or sea urchin fossil"), inside the 0.44-0.99 range that five visually similar sea-urchin fossils got for the same category (a sixth, low-resolution image was left out); five biological images grouped as dissimilar scored 0.21 or less. The score describes appearance, not material or origin.
+- Reason: The score 0.2093 belongs to an image of a living sea urchin; the two non-biological controls score 0.0226 and 0.0001.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71`
+
+### `uap-reverse-engineering.k-context` · Value corrected
+
+- Now: Not for outside use (status: stated): Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are two meta-analyses and one umbrella review of meta-analyses on remote viewing and psi, one assessment of the evidence and one quasi-experiment with mixed results, mostly written by researchers of the field; they would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:81`
+
+### `uap-reverse-engineering.oq-uap-2` · Value corrected
+
+- Now: Not for outside use (status: open): Blinding in the UAP session is worse than '2 of 3': the first participant was also only partly blind (had seen the object earlier, without explanation), and the 10 parameters were scored after the reference data on the object were revealed. The AI gave the photo of the object 0.8912 on its 'bio/organic' scale and a control photo of a sea-urchin fossil 0.9870; this is not reconciled with the reference data, which call the material 'biometal'. Unresolved; cite these data only with this caveat.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:36-43`
+
+### `uap-reverse-engineering.oq-uap-4` · Value corrected
+
+- Now: Not for outside use (status: open): The Russian text of the previous README of the UAP study calls Track 10 (the Gershtein archive) reserved, although it holds 62 transcripts. The ASRP.media interview with a representative of the nuclear research institute in Dubna is archived in two tracks, which link to each other. The repository name in the README and the folder name differ. Unresolved; cite these data only with this caveat.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:108`
+
+### `uap-reverse-engineering.pursue-r01-163-files-161-records` · Value corrected
+
+- Was: ~~Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source.~~
+- Now: ASRP's manifest of PURSUE Release 01 (US government UAP records released on 8 May 2026) lists 163 files for 161 index records; five of the 121 PDFs are exact copies of others. The raw files are not kept in git, and one PDF is corrupt at source.
+- Reason: The duplicates form three groups (2, 2 and 3 names), not three pairs, and the 16+ GB is the size of the whole raw folder, not of the 163 files.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/manifest.json:26`
+
+### `uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study` · Value corrected
+
+- Was: ~~The ASRP\_UAP\_Reverse\_Engineering\_Study repository belongs to this project's codebase.~~
+- Now: The public GitHub repository ASRP\_UAP\_Reverse\_Engineering\_Study belongs to ASRP's UAP Reverse Engineering Study.
+- Reason: On 9 October 2026 only two archive branches were renamed; before the update of 19 November the main branch last changed on 18 July.
+- Source: `https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study`
+
+### `uap-reverse-engineering.s-uap-5` · Value corrected
+
+- Was: ~~UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.~~
+- Now: In the public repository of the UAP study (checked 25 December 2026), outreach and funding targets appear only as graph nodes without a source field; it holds no letters or replies. Three of the four outreach nodes name a time (February 2026, 2025-10-01, 2026-Q2), without a document for it.
+- Reason: Three of the four outreach nodes do name a time; there is still no document for it.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/README.md:48`
+
+### `uap-reverse-engineering.timeline-2026-04-to-05` · Value corrected
+
+- Now: Not for outside use (status: stated): The UAP study has a documented working timeline in April-May 2026 (ECP session, taxonomy, OSINT notes, public-release tracking).
+- Source: `sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:148`
+
+### `vadim-chernobrov.ru-patent-2003110067` · Value corrected
+
+- Was: ~~Chernobrov's RU application 2003110067 was discontinued and never granted.~~
+- Now: According to the archive, proceedings on RU application 2003110067, which names Frolov and Chernobrov as inventors, ended in 2005 without a grant.
+- Reason: The archive names two inventors in this application; the earlier record called it the application of one of them.
+- Source: `sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224`
+
+### `way-home-series.author-byline` · Value corrected
+
+- Was: ~~Photos in the series are credited to Denis Y. Banchenko.~~
+- Now: In the series "How I found my way home", photo captions in parts two, eight and nine name Denis Yurievich Banchenko as the author of the articles.
+- Reason: The captions in parts two, eight and nine name the author of the articles; they are not photo credits for the series.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72`
+
+### `way-home-series.cited-en-wikipedia-pages-missing` · Value corrected
+
+- Now: Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13`
+
+### `way-home-series.license` · Value corrected
+
+- Was: ~~The series is public material; copyright stays with its author.~~
+- Now: The series "How I found my way home" is published as free public material under CC BY 4.0; copyright belongs to the original authors or right holders. Third-party material in it is not covered by that licence.
+- Reason: The source says that copyright belongs to the original authors or right holders, not that it stays with the author of the series.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:48`
+
+### `way-home-series.part2-messaging-history` · Value corrected
+
+- Was: ~~Part two gives the history of earlier attempts to signal other worlds.~~
+- Now: Part two of the series "How I found my way home" tells of the 1962 radio transmission from Evpatoria, which it calls a precursor to interstellar radio messages though not aimed at extraterrestrial civilizations, and of an 1876 book by Edvard Neovius that proposed contacting possible inhabitants of Mars with light signals.
+- Reason: The 1962 Evpatoria message was sent, not proposed, and the text says it was not aimed at extraterrestrial civilizations.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3`
+
+### `way-home-series.parts-overview` · Value corrected
+
+- Was: ~~The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.~~
+- Now: The series "How I found my way home" moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.
+- Reason: Part two is about the 1962 message from Evpatoria and an 1876 book, not about the Arecibo message and its alleged reply.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3`
+
+### `way-home-series.unfinished` · Value corrected
+
+- Was: ~~The series was left open-ended after part ten.~~
+- Now: In the series "How I found my way home", part ten ends with "To be continued..."; a second text, "Part ten Part II", has the same date, 30 June 2021. The ASRP document set holds no part after it (as of 25 December 2026).
+- Reason: Part ten has a second text, "Part ten Part II", with the same date; the earlier text said that nothing followed.
+- Source: `sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:65`

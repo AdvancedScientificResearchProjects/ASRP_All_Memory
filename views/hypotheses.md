@@ -23,7 +23,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `detector.1` · Plasma · measurement error
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: False positives ≤5% on the reported negative controls.
 - Already known from the cited record: A later report of the study gives a false positive rate of 95% or more. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.
@@ -35,7 +35,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `priming.1` · Plasma · label sensitivity
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Choice rates differ by ≤5 pp with labels disclosed.
 - Already known from the cited record: The paper reports that one AI model picked channel 19 in 53% of verdicts with labels hidden and in 0% with labels disclosed, on identical photos. The study report calls this the most extreme case.
@@ -47,7 +47,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `frames.1` · Plants · classification
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Balanced accuracy ≥0.90 holds on independent groups.
 - Already known from the cited record: A classifier separating treated from control broccoli-leaf frames reported balanced accuracy 0.921 across 52 frames, with data leakage. The blind AI-model panel scored 51%, which is chance level. Neither score can be recomputed from the totals. Pseudoreplication prevents inferring a treatment effect.
@@ -58,7 +58,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `daat.1` · DAAT · recognition
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Correct choices exceed 55% in a block.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -70,7 +70,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `synchrony.1` · Dreams · synchrony
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Excess same-night overlap ≥5 pp beyond control.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -82,7 +82,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `induction.1` · Lucid dreaming · induction
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Excess reporting ≥5 pp over diary alone.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -95,7 +95,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `inspira.1` · Inspira-X · comparative change
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Relative RR decrease exceeds control by ≥5 pp.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -108,7 +108,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `gfs.1` · GFS · prediction
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Brier loss improves by ≥0.02.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -120,7 +120,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `gms.1` · GMS · reproducible categories
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Agreement advantage ≥0.10 in κ.
 - Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -132,7 +132,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `art.1` · Art · recognizability
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Balanced accuracy ≥0.60 on unseen works.
 - Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -144,7 +144,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `neuro.1` · Neurointegration · transfer
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Accuracy gain ≥5 pp over baseline.
 - Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -157,7 +157,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `ecp.1` · UAP · ECP agreement
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Exact matches exceed decoys by ≥10 pp.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -169,7 +169,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 ### `qtdsa.1` · QTDSA · instability
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Prediction: Balanced accuracy ≥0.75.
 - Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
@@ -186,7 +186,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `field.1` · Hyperbolic field · replication
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: At least 2 domains have independent positive replications.
 - Already known from the cited record: ASRP calls the observations preliminary. The cited record reports no independent replication and says external replication is not possible because the emitter is proprietary.
@@ -197,7 +197,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `density.1` · Yeast · density
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: The pooled contrast rounds to +83%.
 - Already known from the cited record: Mean cells per field, 205 for CH17 vs 112 for the control in cycles 2–3, give +83.04%. Cycle 1 has a different ranking and lacks the comparable count. The preregistration file postdates the data. ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -208,7 +208,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `composition.1` · Yeast · composition of the pooled table
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: The sign of the median contrast survives common weighting.
 - Already known from the cited record: The published medians for CH19 (290) and the control CH0 (310) give −6.45%. The sign reverses under common class weights in an exploratory recalculation. ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -219,7 +219,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `morphology.1` · Yeast · specificity
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: The group singled out for a shape change has the largest area decrease.
 - Already known from the cited record: The shape prediction for CH19 was unsupported. Area fell in all exposed groups (CH17 −12.7%, CH19 −7.6%, CH21 −6.1%). ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -230,7 +230,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `plasma.1` · Plasma · model choice
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: Tested statement: an exact tail reproduces the reported p = 0.027. The recalculation below gives 0.024072.
 - Already known from the cited record: In one run, one AI model picked channel 19 in 11 of 19 photo sets. In the blinded triplet runs, the other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. A batch run gave 15 of 30 (50%). The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction. ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -242,7 +242,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `radish.1` · Radish · agreement
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: Both methods report a positive contrast against the control side.
 - Already known from the cited record: The vote total checks out (10/10 on one frame). Pixel metrics did not confirm the choice. Paired totals are missing. ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -253,7 +253,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `plants.1` · Plants · planned comparison
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: All 13 table cells contain results.
 - Already known from the cited record: The planned randomized plant trial was not run. By the cited article, all 13 of its cells are empty.
@@ -264,7 +264,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `fish.1` · Fish eggs · evidence availability
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: At least 1 comparative final table is cited.
 - Already known from the cited record: The Research Hub says only that a preregistration on the Open Science Framework (OSF) was planned for 2026-04-22. It does not record whether it was made. No outcome is reported.
@@ -275,7 +275,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `motifs.1` · Dream reports · motifs
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: Relative count ratio ≥2 for doors vs cars.
 - Already known from the cited record: Doors appeared in 5 dreams before the shared viewing of a series and in 10 after it, cars in 8 and 4. This gives a ratio of 4. There was no group that only kept a diary. ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -286,7 +286,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `lucidity.1` · Shared viewing · lucidity
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: Reported share increases by >0 pp.
 - Already known from the cited record: Lucid dreams went from 62 to 48 and their share from 37.8% to 23.8% (−14 pp). ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -298,7 +298,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `percentages.1` · Inspira-X · arithmetic
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: All 12 percentages reconcile.
 - Already known from the cited record: By the cited record, 5/12 percentages in the article do not follow from their own before and after values. For the respiratory rate (RR) the article prints 32.00%, recalculation gives 27.6%. ([recalculation](../docs/preregistration/arithmetic.tsv))
@@ -310,7 +310,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 
 ### `artifact.1` · UAP · visual separation
 
-**no outcome recorded yet · open in 0 releases**
+**no outcome recorded yet · open in 1 releases**
 
 - Statement: The score exceeds every reference score.
 - Already known from the cited record: The image of the object scored 0.8912, inside the 0.4441–0.9870 range of five sea-urchin fossils and above the negative controls. An image cannot establish composition or origin. ([recalculation](../docs/preregistration/arithmetic.tsv))

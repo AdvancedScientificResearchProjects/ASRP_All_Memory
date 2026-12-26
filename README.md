@@ -301,9 +301,9 @@ Citation metadata: [`CITATION.cff`](CITATION.cff).
   author       = {{Advanced Scientific Research Projects LLC}},
   title        = {ASRP memory map: the public record of Advanced Scientific Research Projects},
   year         = {2026},
-  version      = {2026.12},
+  version      = {2026.12.1},
   howpublished = {\url{https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory}},
-  note         = {Dataset, CC BY 4.0, released 2026-12-19}
+  note         = {Dataset, CC BY 4.0, released 2026-12-26}
 }
 ```
 
