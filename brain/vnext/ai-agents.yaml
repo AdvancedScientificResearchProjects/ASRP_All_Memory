@@ -142,9 +142,9 @@ statements:
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7fcd5a4fabf396d96d3a3ab56f57ff4ce38e66c5ea83a64b5841ee90aeaafce2
       relation: cited
@@ -177,4 +177,4 @@ statements:
     note: Lines 7, 8 and 12 of the course card support the group, frame and title (read 2026-12-25). At the pinned revision
       d08cf18 the catalogue records the re-check of statuses, titles and counts on line 31 of its changelog.
     verified_by: agent:relready-2026-12-25
-checksum: f4b4c139956492d0f1eac44f1c69039d86fe7f071fc929413929bf322fd8bb26
+checksum: ed7de8c8889195cecfcdc419aec0f76aabbd543a5fe7b12703ec6d4c8a54b7f5
