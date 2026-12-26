@@ -14,7 +14,7 @@ sources:
   s-5b8f1145762066b4440ec00fbe99003dff9e3b6456f12c743e5f675f65c4ae79: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:46
   s-1bf363b8f9b93e871014ba827c4900f0fe9b7a08f2903737b81358fedd9fbdcd: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:49
   s-4aed3bf62719dc04e210316f2f21bc77b361e6e79c1bb1cd53f2f744c3dd835e: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:28
-  s-abffc90a0a35cb4dd54a30cc5979bc396e73f5ddc32d25b4211fe439f5c658c0: ext/ASRP_Courses_Catalog/CHANGELOG.md:36
+  s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   s-7fcd5a4fabf396d96d3a3ab56f57ff4ce38e66c5ea83a64b5841ee90aeaafce2: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:173
   s-dd36de7f75c892942edee9e2c43e5f0d38d1c7c653cc4af0ae51cfa44dba0f04: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:7
   s-d6686842a0943976858e1477bf01aebd9991b86df6e0dd749a4beadb0c99f9ac: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:8
@@ -73,7 +73,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: ai-agents.public-catalog-entry-2026-12-21
-  revision: a6e0ada1a60309a30c36954e662da9d78a9041645d638b54c49226c527eb201b
+  revision: 01704c519e08593941c25b695e340de321fb966d1b15a41aaecd6e1b9c9ff794
   order:
   - id
   - claim
@@ -140,11 +140,11 @@ statements:
       availability: available
       inferred: false
       level: LEVEL_U
-    - source_id: s-abffc90a0a35cb4dd54a30cc5979bc396e73f5ddc32d25b4211fe439f5c658c0
+    - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-7fcd5a4fabf396d96d3a3ab56f57ff4ce38e66c5ea83a64b5841ee90aeaafce2
       relation: cited
@@ -174,9 +174,7 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: Lines
-      7, 8 and 12 of the course card added for group, frame and title (read 2026-12-25). New version 2026-12-25: Pointer of
-      the 2026-12-21 site re-check moved: ext/ASRP_Courses_Catalog/CHANGELOG.md:31 (a blank line) -> 36; lines 7, 8 and 12
-      of the course card added for group, frame and title (read 2026-12-25).'
+    note: Lines 7, 8 and 12 of the course card support the group, frame and title (read 2026-12-25). At the pinned revision
+      d08cf18 the catalogue records the re-check of statuses, titles and counts on line 31 of its changelog.
     verified_by: agent:relready-2026-12-25
-checksum: d59176e72ab5fa9931ccefe268992d1f6b4586c9043da757713e13989f3f1317
+checksum: f4b4c139956492d0f1eac44f1c69039d86fe7f071fc929413929bf322fd8bb26

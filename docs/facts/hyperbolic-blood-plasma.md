@@ -370,7 +370,7 @@ Not for outside use (status: stated): Core of hyperbolic-blood-plasma rests on 2
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L3
-- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/sources.yaml#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/tools/import_corners.py#L117-127>
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/sources.yaml#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/tools/import_corners.py#L117-L127>
 - **Say (EN):** Not for outside use (status: stated): Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP's own; appraised 20 (read: abstract 1, full-text 19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро hyperbolic-blood-plasma опирается на 20 источников, из них собственных ASRP 20; оценено 20 (прочитано: abstract 1, full-text 19; уровень источников: E0 19, E1 1; верность цитирования: matches 19, not-checked 1); судьба источников: unknown 1.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
