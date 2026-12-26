@@ -12,7 +12,7 @@ Validates the new event together with the existing journal (vnext_events) before
 copy file and the journal must be as committed except for this session's own work: the journal may only have grown by appended
 events, and the copy may differ from HEAD only in verdict fields and checksum (the edge lines do not move). Several verdicts can
 therefore be appended before one commit. Other uncommitted files do not matter. Refuses while rules/vnext-switch.yaml says
-canonical: v2 (until the switch verdicts go to brain/vnext-support/ sidecars). After appending it regenerates the copy
+canonical: v2. After appending it regenerates the copy
 (vnext_corpus.write). No CHECKPOINTS edit is needed: CI checks the journal against the merge base (vnext_events.check_base).
 Reads only the public tree; private/ is never opened.
 """
@@ -29,10 +29,13 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vnext_corpus as vc  # noqa: E402
 import vnext_events as ve  # noqa: E402
-import vnext_switch as sw  # noqa: E402
 from migrate_vnext import digest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+REPO_URL = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
+EVENT_ORDER = ("id", "claim", "event", "slot", "position", "occurrence", "occurrences", "source_id", "revision",
+               "claim_sha", "support", "availability", "inferred", "by", "date", "recorded", "source", "link",
+               "note", "thesis", "thesis_sha")
 
 
 class Refused(Exception):
@@ -144,12 +147,12 @@ def new_event(root, a, head, today, taken, head_text=None):
          "occurrence": occ, "occurrences": total, "source_id": sid, "revision": st["revision"],
          "claim_sha": st["sha"], "support": a.support, "availability": a.availability, "inferred": a.inferred,
          "by": a.by, "date": today, "recorded": today, "source": f"{rel}:{line}",
-         "link": f"{sw.REPO_URL}/blob/{head}/{rel}#L{line}"}
+         "link": f"{REPO_URL}/blob/{head}/{rel}#L{line}"}
     if a.note is not None:
         e["note"] = a.note
     e["thesis"] = a.thesis
     e["thesis_sha"] = thesis_sha
-    return {k: e[k] for k in sw.EVENT_ORDER if k in e}
+    return {k: e[k] for k in EVENT_ORDER if k in e}
 
 
 def judge(root, a, today=None):
@@ -157,7 +160,7 @@ def judge(root, a, today=None):
     root = Path(root)
     today = today or datetime.date.today()
     if vc.switch(root)[0] != "vnext":
-        raise Refused("rules/vnext-switch.yaml says canonical: v2; use brain/vnext-support/ sidecars (tools/vnext_support.py) until the switch")
+        raise Refused("rules/vnext-switch.yaml says canonical: v2; verdicts are recorded only under canonical: vnext (sidecars are retired)")
     if a.slot not in ("source", "also"):
         raise Refused("slot must be source or also")
     head_text = check_tree(root, a.entity)

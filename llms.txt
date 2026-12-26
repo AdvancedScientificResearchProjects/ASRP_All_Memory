@@ -104,6 +104,7 @@ Paths are relative to this file; keep the branch, tag or commit you fetched it f
 - [ADR-0018](decisions/ADR-0018-grounds-graph.md): ASRP grounds graph: claims across repositories, pinned to versions (accepted; in Russian)
 - [ADR-0019](decisions/ADR-0019-trust-and-time.md): Trust and time (knowledge standard 1.5) (accepted; in Russian)
 - [ADR-0020](decisions/ADR-0020-source-archive-releases.md): Source archive and verifiable releases (accepted; in Russian)
+- [ADR-0021](decisions/ADR-0021-retired-tools.md): Retired tools: the sleep process, the link label map, v1 fields, one-off switch programs (accepted; in Russian)
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications

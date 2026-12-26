@@ -1,5 +1,0 @@
-# ADR-0009: the visibility gate and its rules change only with the owner review
-/rules/visibility.yaml @AdvancedScientificResearchProjects/owners
-/rules/deny.hmac @AdvancedScientificResearchProjects/owners
-/tools/check_visibility.py @AdvancedScientificResearchProjects/owners
-/.github/ @AdvancedScientificResearchProjects/owners

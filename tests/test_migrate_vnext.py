@@ -1,7 +1,6 @@
 """Изолированные примеры. Тесты не открывают файлы памяти."""
 import json
 from pathlib import Path
-import subprocess
 import sys
 import unittest
 from copy import deepcopy
@@ -36,11 +35,6 @@ def sample():
         }],
         "header": {"statements": [], "format": 0},
     }
-
-
-def run_cli(mode, data):
-    return subprocess.run([sys.executable, "-IB", str(TOOLS / "migrate_vnext.py"), mode],
-                          input=data, capture_output=True, check=False)
 
 
 class Migration(unittest.TestCase):
@@ -158,26 +152,20 @@ class Migration(unittest.TestCase):
             with self.assertRaises(m.Invalid):
                 m.reverse(graph)
 
-    def test_cli_serialization_and_metrics(self):
+    def test_transform_serialization_and_metrics(self):
         raw = b"# comment\n" + m.dump(self.doc)
-        check = run_cli("check", raw)
-        self.assertEqual(check.returncode, 0)
-        self.assertEqual(json.loads(check.stdout), {
+        self.assertEqual(json.loads(m.transform("check", raw)), {
             "facts": 1, "fields": len(self.fact), "sources": 2,
             "semantic_equal": True, "byte_equal": False,
         })
-        wire = run_cli("forward", raw)
-        back = run_cli("reverse", wire.stdout)
-        self.assertEqual((wire.returncode, back.returncode), (0, 0))
-        self.assertEqual(back.stdout, m.dump(self.doc))
+        self.assertEqual(m.transform("reverse", m.transform("forward", raw)), m.dump(self.doc))
 
-    def test_cli_failure_no_payload(self):
+    def test_transform_failure_no_payload(self):
         for mode, data in (("check", b"marker: ["), ("reverse", b"format: marker"),
                            ("forward", b"entity: marker"), ("check", b"x: !!bool marker")):
-            result = run_cli(mode, data)
-            self.assertEqual(result.returncode, 2)
-            self.assertEqual(result.stdout, b"")
-            self.assertNotIn(b"marker", result.stderr)
+            with self.subTest(mode=mode, data=data), self.assertRaises(m.Invalid) as r:
+                m.transform(mode, data)
+            self.assertNotIn("marker", str(r.exception))
 
 
     def test_bad_maps(self):

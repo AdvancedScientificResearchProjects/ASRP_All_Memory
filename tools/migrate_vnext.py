@@ -1,12 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
-"""ADR-0014. Один явно выбранный публичный документ YAML через stdin/stdout."""
-import argparse
+"""ADR-0014. Проекция публичного документа фактов в граф v-next и обратно: forward, reverse, downgrade, digest. Модуль без CLI."""
 import datetime as dt
 import hashlib
 import json
 import math
-import sys
 from copy import deepcopy
 
 import yaml
@@ -246,18 +244,3 @@ def transform(mode, data):
         "byte_equal": data == restored,
     }
     return (json.dumps(metrics, sort_keys=True) + "\n").encode("ascii")
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["check", "forward", "reverse"])
-    args = parser.parse_args()
-    try:
-        output = transform(args.mode, sys.stdin.buffer.read())
-    except (yaml.YAMLError, ValueError, TypeError, OverflowError, RecursionError):
-        parser.exit(2, "Ошибка формата, видимости или целостности. Вывод отменён.\n")
-    sys.stdout.buffer.write(output)
-
-
-if __name__ == "__main__":
-    main()

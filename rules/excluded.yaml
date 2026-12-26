@@ -1,5 +1,5 @@
-# Sources that must never enter the memory (owner rulings). Tools read this list:
-# coverage.py and weave.py never walk them, check.py fails on any fact/link that cites them.
+# Sources that must never enter the memory (owner rulings).
+# tools/check.py fails on any fact/link that cites them, tools/import_corners.py skips them.
 # A path matches when it equals a prefix or starts with "<prefix>/" or "<prefix>:".
 - prefix: ext/documents/backups
   why: platform database backup, not memory material
