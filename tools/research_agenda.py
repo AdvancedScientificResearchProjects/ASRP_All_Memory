@@ -160,7 +160,7 @@ def render(root: Path) -> dict[Path, str]:
                         '[power.py](power.py) · [power.tsv](power.tsv)']
                 else:
                     draft.append(L('Census of the specified published totals. Sample size is fixed by the record. No population test, power calculation or multiplicity claim applies. Use the single primary comparison above. Report inputs, discrepancy and direction. Missing values or ambiguous rounding yield “undetermined” for the underlying comparison. Missing documentation can fail a completeness rule only.',
-                             'Проверяются все указанные опубликованные итоги. Объём задан источником. Проверка на популяции, расчёт мощности и выводы о множественных сравнениях здесь неприменимы. Одна первичная сверка выше. Публиковать входные числа, расхождение и знак. Пропуски и неоднозначное округление оставляют исходное сравнение неопределённым. Отсутствие документации может нарушить только критерий полноты.'))
+                             'Проверяются все указанные опубликованные итоги. Объём задан источником. Статистический вывод о популяции, расчёт мощности и выводы о множественных сравнениях здесь неприменимы. Одна первичная сверка выше. Публиковать входные числа, расхождение и знак. Пропуски и неоднозначное округление оставляют исходное сравнение неопределённым. Отсутствие документации может нарушить только критерий полноты.'))
                 if key in ar:
                     draft.append('[arithmetic.tsv](arithmetic.tsv) · [power.py](power.py) · `'+key+'`')
                 draft+=[L('## Evidence profile and reporting','## Профиль доказательств и отчётность'),

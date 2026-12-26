@@ -35,6 +35,8 @@ Some press items have no text of record and were not extracted (listed in the co
 ## What some of the pieces say
 These are examples, not a full list. A quoted opinion is not evidence.
 
+**Read with care: health.** Some pieces present sleep as a lever of health and give lucid dreams powers over body and health with no data; a diet story is never referenced, the team's own studies are cited but cannot be identified, and stances on the safety of lucid dreaming differ.
+
 **Sleep and light.** SeverPost quoted Denis Banchenko in April 2023 on sleeping during the polar day (red evening light) [f:press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day).
 A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage, which links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted [f:asrp-press.forbes-column-names-asrp-2026-02-26](../../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26).
 
@@ -42,7 +44,7 @@ A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP 
 A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who says that ASRP's dream research began as a pet project [f:asrp-press.tproger-expert-roundup-2024-03-25](../../docs/facts/asrp-press.md#asrp-press.tproger-expert-roundup-2024-03-25).
 Denis Banchenko's column on lucid-dream research and ideas of consciousness (7 May 2025) appeared on the author's own Dzen channel; it is an own publication, not outside coverage [f:asrp-press.dzen-founder-column-2025-05-07](../../docs/facts/asrp-press.md#asrp-press.dzen-founder-column-2025-05-07).
 
-**ASRP research retold.** A digest of the shared-dream preprint (archive date 18 January 2024) reports that daytime topics showed up in dreams, that dreams featuring group members rose 2.5 times and that lucid dreams did not increase. By the digest, the preprint was not peer reviewed [f:press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest).
+**ASRP research retold.** A digest of the shared-dream preprint (archive date 18 January 2024, no outside original found) reports that daytime topics showed up in dreams, that dreams featuring group members rose 2.5 times and that lucid dreams did not increase. By the digest, the preprint was not peer reviewed [f:press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest).
 ASRP's later journal paper on dream synchronisation says that its software counted objects in dream texts and that people checked the output by hand; it reports no accuracy figure [f:pub-dream-synchronisation.model-limits-stated](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.model-limits-stated).
 
 **Expert comments and technology.** Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023 and named Advanced Scientific Research Projects in full [f:asrp-press.mospravda-chatgpt-comment-2023-02-08](../../docs/facts/asrp-press.md#asrp-press.mospravda-chatgpt-comment-2023-02-08).

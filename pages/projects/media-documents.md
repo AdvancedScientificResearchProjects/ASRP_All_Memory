@@ -50,6 +50,7 @@ passed a second agent's check, and links. This page retells only facts that may 
 - Schredl calls a dream a subjective experience during sleep, not a separate reality, yet a real experience for the dreamer [f:asrp-media-interview-2023-schredl.dream-is-real-experience](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.dream-is-real-experience).
 
 **How to use the texts.**
+- Read with care: in several texts health benefits are claimed with no measure. Clinical use for nightmares and PTSD is named, with one paper cited, and the EEG-matched alpha method is retold without its limits.
 - No endorsement of ASRP's methods by outside researchers was found in the 29 documents [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
 - Of the short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham, only the LaBerge and Freud pieces are safe to reuse without re-checking [f:asrp-media-2023-lucid-wave.history-explainers](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.history-explainers).
 - On substances and foods for lucid dreaming, Schredl said the evidence is inconclusive and gave no recommendations [f:asrp-media-interview-2023-schredl.no-food-substance-advice](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.no-food-substance-advice).

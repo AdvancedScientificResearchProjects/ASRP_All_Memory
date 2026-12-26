@@ -1277,7 +1277,8 @@ entries:
   type: '`say`↔`claim`'
   importance: M
   status: resolved:B
-  resolution: 'Готовая фраза ограничена поиском 21.11.2026: внешних публикаций не найдено.'
+  resolution: 'Готовая фраза ограничена поиском 21.11.2026: внешних публикаций об исследованиях ASRP по гиперболическому полю,
+    DAAT, Inspira-X и UAP не найдено.'
   resolution_basis: round-2 register, row 80 (reconstructed)
   deciding_role: Редактор мониторинга прессы
   register_context: '`asrp-media.coverage-gaps-2026-11-21`'
@@ -2379,12 +2380,9 @@ entries:
   register_row: round-2 register, row 169
   type: M-H
   importance: M
-  status: resolved:B
-  resolution: 'Карта экосистемы исправлена: авторская регистрация Body Food System датирована 8 сентября 2018 года.'
-  resolution_basis: round-2 register, row 169 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L475;
-    https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/RESEARCH_AND_IP.md#L96
+  status: open
   deciding_role: Редактор хронологии авторских прав
-  evidence_needed: Приложить запись U.S. Copyright Office по номеру TXu002116250.
+  evidence_needed: Сверить TXu002116250 и дату 08.09.2018 по карточке реестра и исправить год в карте экосистемы.
   sides:
   - label: A
     register_text: '`sources/ecosystem-map/README.md:468` «2024, US Copyright · BFS»'
@@ -3609,7 +3607,7 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L3
       source_pin: ee81dcdcb8396d389f593b320fb163722cd3647a
   - label: B
-    register_text: 'Строки 5–7 — ответ:  «песочница» — внутренний личный мир, куда человек попадает, осознав себя во сне.'
+    register_text: 'Строки 5–7 — ответ: «песочница» — внутренний личный мир, куда человек попадает, осознав себя во сне.'
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
     sources:
     - source_kind: crosscheck
@@ -5344,15 +5342,13 @@ entries:
   second_key: F0358
   type: F-F
   importance: M
+  status: open
   finding: open_question
   review_axis: sources_disagree
   review_verdict: supports
-  status: resolved:A+B
-  resolution: Обе записи называют TXu 2-122-428 и дату 23.10.2018. Название курса дано в двух вариантах; официальное — из
-    регистрационной записи, с её написанием «couse».
-  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39;
-    https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-tarot-copyright.yaml#L4
   deciding_role: Куратор сверки источников
+  evidence_needed: Для официального названия используйте поле регистрационной записи, сохраняя написание «couse». Номер и
+    дата в обоих источниках совпадают. Нет подтверждённого публичного якоря для всей формулировки B.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -5360,16 +5356,17 @@ entries:
     source_pin: 8c9d2df19e2e84f397ba4410f35be7c88e0eb692
   sides:
   - label: A
-    register_text: 'Статья школы: свидетельство TXu 2-122-428 от 23.10.2018 на «A Short Course on Tarot Card Divination for
-      Beginners».'
+    register_text: Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
     sources:
     - source_kind: crosscheck
       field: source
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39
       source_pin: 8c9d2df19e2e84f397ba4410f35be7c88e0eb692
+    evidence_missing:
+    - Нужна безопасная публичная формулировка этой стороны.
   - label: B
-    register_text: 'Факт: регистрация TXu002122428 от 23.10.2018 на текст курса таро для начинающих.'
+    register_text: Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
     snapshot: Память раунда 3 и снимки источников по указанным SHA.
     facts:
     - banchenko-tarot-copyright.registration
@@ -5378,6 +5375,10 @@ entries:
       source_address: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-tarot-copyright.yaml#L4
       source_pin: a68bb91fd70083051438c4302cca1ed0b17a4e1b
       scope: Запись памяти, породившая вопрос. Первичное свидетельство для этой стороны отсутствует.
+    evidence_missing:
+    - Нет подтверждённого публичного якоря для всей формулировки B.
+    - Нужен фрагмент с явным утверждением о том же свойстве и в той же области.
+    - Часть проверенных указателей не удалось привязать к стороне и диапазону.
 - id: R3-F0370
   second_key: F0370
   type: F-F

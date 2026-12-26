@@ -182,18 +182,17 @@ def cites():
     return 1 if bad else 0
 
 
-# Pages that still cite a fact with `external: no`: the replacement touches patents, roles, money, health or an outside legal entity,
-# so the owner decides on the wording. The list only shrinks: an entry whose page no longer cites the fact is an error.
+# Pages that still cite a fact with `external: no`: the replacement touches patents, roles, money or an outside legal entity,
+# so the owner decides on the wording. In pages/company.md the DAAT sales and the course price are restored wording that waits for the owner.
+# The list only shrinks: an entry whose page no longer cites the fact is an error.
 EXTERNAL_NO_WAITS_FOR_OWNER = {
     "pages/company.md": ("asrp-ecosystem-map.claims-vs-evidence-count", "asrp-ecosystem-map.uk-reinstatement-claim", "asrp-science.003-patent-holder-wording", "asrp.team-roles-stated", "asrp.whitepaper-seven-coauthors", "direct-sales-daat.c6-realised", "era-2020-school.course-format-and-price", "patrons.payments-not-documented",),
-    "pages/directions/consciousness-dreams.md": ("art-of-dreaming-first-gates-2020.adrenochrome-lecture", "art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims",
-                                                 "asrp-science.003-patent-holder-wording", "pub-lucid-dreaming-induction.health-claim-single-case",),
+    "pages/directions/consciousness-dreams.md": ("asrp-science.003-patent-holder-wording",),
     "pages/flows/research-to-journal.md": ("asrp-science.003-patent-holder-wording",),
     "pages/people/denis-banchenko.md": ("asrp.team-roles-stated",),
     "pages/people/mykhailo-kapustin.md": ("asrp.team-roles-stated",),
     "pages/projects/arcanum12th-documents.md": ("arcanum12th-documents.kc-chakra-gland-map",),
     "pages/projects/asrp-science-journal.md": ("asrp-science.003-patent-holder-wording",),
-    "pages/projects/inspira-x.md": ("pub-inspira-x-validation.sample-composition",),
 }
 
 
