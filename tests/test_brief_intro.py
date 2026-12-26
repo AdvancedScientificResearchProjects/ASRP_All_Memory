@@ -13,11 +13,22 @@ MONTHS = {name: n for names in (
     "January February March April May June July August September October November December",
     "января февраля марта апреля мая июня июля августа сентября октября ноября декабря",
     "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec") for n, name in enumerate(names.split(), 1)}
-WORDS = {"two": "2", "three": "3", "seven": "7", "две": "2", "три": "3", "семь": "7"}
+WORDS = {word: str(n) for names in (
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty",
+    "ноль один два три четыре пять шесть семь восемь девять десять одиннадцать двенадцать тринадцать четырнадцать пятнадцать шестнадцать "
+    "семнадцать восемнадцать девятнадцать двадцать",
+    "нуля одного двух трёх четырёх пяти шести семи восьми девяти десяти одиннадцати двенадцати тринадцати четырнадцати пятнадцати шестнадцати "
+    "семнадцати восемнадцати девятнадцати двадцати",
+    "нулю одному двум трём четырём", "нулём одним двумя тремя четырьмя пятью шестью семью восемью девятью десятью") for n, word in enumerate(names.split())}
+WORDS |= {"одна": "1", "одно": "1", "одну": "1", "одной": "1", "две": "2"}
+WORDS |= {word: str(n) for names in ("thirty forty fifty sixty seventy eighty ninety hundred", "тридцать сорок пятьдесят шестьдесят семьдесят восемьдесят девяносто сто",
+                                     "тридцати сорока пятидесяти шестидесяти семидесяти восьмидесяти девяноста ста")
+          for n, word in zip(range(30, 101, 10), names.split())}
 
 
 def numbers(text):
-    """Dates as YYYY-MM-DD, then every other number, digits or a small number word."""
+    """Dates as YYYY-MM-DD, then every other number, digits or a number word; "ни один" (none of) is not a number."""
+    text = re.sub(r"\bни (?:один|одна|одно|одной|одного)\b", "", text, flags=re.I)
     text = re.sub(r"\]\([^)]*\)", "]", text)
     text = re.sub(r"\b(\d\d)\.(\d\d)\.(\d{4})\b", r"\3-\2-\1", text)
     text = re.sub(r"\b(\d{1,2}) (%s)\.? (\d{4})" % "|".join(MONTHS), lambda m: f"{m[3]}-{MONTHS[m[2]]:02d}-{int(m[1]):02d}", text)
@@ -40,13 +51,15 @@ class Intro(unittest.TestCase):
     def test_numbers_keep_the_sign_and_the_fraction(self):
         self.assertEqual(numbers("-424242 0.027 0.999"), {"-424242", "0.027", "0.999"})
 
+    def test_number_words_count_as_numbers(self):
+        self.assertEqual(numbers("Eight papers, twelve tests; Восемь работ, из трёх одна, ни один"), {"8", "12", "3", "1"})
+
     def test_numbers_and_dates_come_from_the_cited_facts(self):
         for key, row in DOC["rows"].items():
             cited = [self.facts[i] for i in row["facts"]]
             for lang, say in (("en", "say_en"), ("ru", "say_ru")):
                 known = numbers(" ".join(f"{f[say]} {f['claim']} {f['as_of']}" for f in cited))
                 known |= {day[:4] for day in known if re.fullmatch(r"\d{4}-\d\d-\d\d", day)}
-                known |= {str(len(cited))} if key == "studies" else set()
                 with self.subTest(row=key, lang=lang):
                     self.assertLessEqual(numbers(row[lang][1]), known)
 

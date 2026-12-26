@@ -51,11 +51,11 @@ class Indexes(unittest.TestCase):
 
 class EvidenceDay(unittest.TestCase):
     def test_the_day_in_the_id_beats_the_day_of_the_last_check(self):
-        """A dated count re-read later keeps its own day; at the same day the running record wins."""
+        """A dated count re-read after the running record keeps its own, earlier day, so the running record wins."""
         import evidence_chart
         fact = lambda i, claim, day: {"id": i, "neuron": "c", "claim": claim, "as_of": day}  # noqa: E731
         mem = {"neurons": [{"id": "c", "direction": None}],
-               "facts": [fact("c.k-evidence-2026-12-12", "E0 10, E1 2", "2026-12-24"), fact("c.k-evidence", "E0 9, E1 1", "2026-12-24")]}
+               "facts": [fact("c.k-evidence-2026-12-12", "E0 10, E1 2", "2026-12-25"), fact("c.k-evidence", "E0 9, E1 1", "2026-12-24")]}
         self.assertEqual(evidence_chart.corner_levels(mem)[0]["fact"], "c.k-evidence")
 
 

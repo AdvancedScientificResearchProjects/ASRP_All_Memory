@@ -469,12 +469,12 @@ def render(root, facts, public, out, write, tr):
     index = [f"# {title}", "", tr(
         "Each line is one recorded statement with a link to its history. After it stand two marks. First, the evidence level: "
         "E0, claimed only, no document shows data; E1, a document exists, but the data are not shown or not reproducible; E2, shown on "
-        "data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication or "
-        "documented external peer review. Then what the cited source does for the recorded wording. A source check does not establish the effect.",
+        "data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication. "
+        "Then what the cited source does for the recorded wording. A source check does not establish the effect.",
         "Каждая строка — одна записанная формулировка со ссылкой на её историю. После неё две пометки. Сначала уровень свидетельства: "
         "E0 — только заявлено, документа с данными нет; E1 — документ есть, но данные не показаны или не воспроизводимы; E2 — показано на "
-        "данных, анализ воспроизводим; E3 — показано с предрегистрацией, сделанной до данных; E4 — независимый повтор или "
-        "задокументированное внешнее рецензирование. Затем — что даёт для этой формулировки указанный источник. Сверка с источником не "
+        "данных, анализ воспроизводим; E3 — показано с предрегистрацией, сделанной до данных; E4 — независимый повтор. "
+        "Затем — что даёт для этой формулировки указанный источник. Сверка с источником не "
         "доказывает эффект."), ""]
     project_path = out / "evolution" / "research-projects.md"
     index.extend([f"[{tr(*project_events.TITLE)}](evolution/research-projects.md)", ""])
