@@ -38,7 +38,8 @@ class IsolatedQuotes(unittest.TestCase):
                                       say_ru=build_public.export_say(fact, True))}
         for ru in (False, True):
             up = "../../" if ru else "../"
-            link = f"[record]({up}docs/facts/demo.md#demo.prize)"
+            ext = ".ru.md" if ru else ".md"
+            link = f"[record]({up}docs/facts/demo{ext}#demo.prize)"
             marker = "_(опровергнуто)_" if ru else "_(refuted)_"
             for timeline, template in ((True, "- **2025** · {} " + marker + " · Team " + link),
                                        (False, "- {} " + link)):
@@ -49,7 +50,7 @@ class IsolatedQuotes(unittest.TestCase):
                     self.assertFalse(q.index_correction(valid.replace("2025", "2024"), exported, ru, timeline))
                 for bad in (valid.replace("docs/facts/", "../docs/facts/"), template.format(fact["claim"]), template.format(q.verdict(fact, ru) + fact["claim"]),
                             template.format(fact["claim"] + " — " + quote), valid.replace(link, ""),
-                            valid.replace(link, fact["claim"]), valid.replace("demo.md", "other.md")):
+                            valid.replace(link, fact["claim"]), valid.replace("demo" + ext, "other" + ext)):
                     self.assertFalse(q.index_correction(bad, exported, ru, timeline))
         self.assertNotIn(fact["claim"], index_text(dict(fact, say_ru=None), True))
 

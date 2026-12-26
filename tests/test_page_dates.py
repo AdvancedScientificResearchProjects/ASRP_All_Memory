@@ -14,7 +14,7 @@ class FactDates(unittest.TestCase):
         for suffix, heading in [(".md", "Fact dates"), (".ru.md", "Даты фактов")]:
             s = fact_dates(data, "pages/context/demo" + suffix, fm)
             self.assertIn(heading, s)
-            self.assertIn("[Event](../../docs/facts/demo.md#demo.event) 2023-05", s)
+            self.assertIn(f"[Event](../../docs/facts/demo{suffix}#demo.event) 2023-05", s)
             self.assertNotIn("2026-12-21", s)
             self.assertNotIn("2025-01-01", s)
             self.assertNotIn("2023-05-", s)

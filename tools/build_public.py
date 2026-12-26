@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import functools
 import hashlib
+from html import escape as html_escape
 import json
 import os
 import re
@@ -173,7 +174,7 @@ ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; gene
              "The record itself is `brain/facts/<neuron>.yaml`. \"Claims vs documents\" gives the source path:line instead of a fact link: "
              "find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.",
              "Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые представления (views) дают ссылку на сам идентификатор факта. "
-             "Обе ссылки открывают карточку факта `docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
+             "Обе ссылки открывают карточку факта `docs/facts/<neuron>.ru.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
              "Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: "
              "факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.")
 
@@ -570,15 +571,23 @@ def fref(x, frm: str) -> str:
     one with external: no is not cited on a page."""
     if not x or x.get("external") not in gen_views.CLEARED:
         return ""
-    return f" [[f:{x['id']}]]({rel(frm, 'docs/facts/' + x['_e'] + '.md#' + x['id'])})"
+    ext = ".ru.md" if frm.endswith(".ru.md") else ".md"
+    return f" [[f:{x['id']}]]({rel(frm, 'docs/facts/' + x['_e'] + ext + '#' + x['id'])})"
 
 
 def page_link(frm: str, e: dict, lang: str, full: bool = False) -> str:
     ru = lang == "ru" and e["kind"] != "person"  # people keep the Latin form of their name in both languages
     name = esc(full_name(e, ru) if full else short_name(e, ru))
-    if not e.get("home"):
-        return name
-    return f"[{name}]({rel(frm, e['home'])})" + (" (EN)" if lang == "ru" else "")
+    home = e.get("home")
+    if lang == "en":
+        return f"[{name}]({rel(frm, home)})" if home else name
+    if home:
+        page_ru = str(Path(home).with_suffix(".ru.md"))
+        name = (f"[{name}]({rel(frm, page_ru)})" if (ROOT / page_ru).exists()
+                else f"[{name}]({rel(frm, home)}) (EN)")
+    if e["nf"]:
+        name += f" · [факты]({rel(frm, 'docs/facts/' + e['id'] + '.ru.md')})"
+    return name
 
 
 def full_name(e: dict, ru: bool = False) -> str:
@@ -1089,7 +1098,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
               f"no network and no CDN (Cytoscape from `graph/libs/`). It shows the same {len(D['lm_nodes'])} neurons and "
               f"{len(D['lm_edges'])} links, the same legend and the same dashing for suggested links. It works with the keyboard "
               f"(Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.",
-              f"**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html) — откройте его из клона (двойной щелчок); "
+              f"**Интерактивный просмотрщик:** [`docs/graph/memory-map.html`](memory-map.html#ru) — откройте его из клона (двойной щелчок); "
               f"сеть и CDN не нужны (Cytoscape из `graph/libs/`). В нём те же {len(D['lm_nodes'])} нейронов и {len(D['lm_edges'])} связей, "
               f"та же легенда и тот же пунктир для предполагаемых связей. Он работает с клавиатуры "
               f"(Tab — к поиску, переключателю и кнопкам соседей). GitHub не запускает HTML, поэтому главная карта — SVG выше."), "",
@@ -1126,7 +1135,8 @@ def fact_dates(D: dict, path: str, fm: dict) -> str:
             raise ValueError(f"{path}: no dated public fact for {fid}")
         if fact.get("external") not in gen_views.CLEARED:
             raise ValueError(f"{path}: {fid} is external: no, a page does not cite it")
-        target = rel(path, f"docs/facts/{fact['_e']}.md#{fid}")
+        ext = ".ru.md" if ru else ".md"
+        target = rel(path, f"docs/facts/{fact['_e']}{ext}#{fid}")
         entries.append(f"[{esc(label)}]({target}) {fact['as_of']}")
     return f"> {heading} " + " · ".join(entries)
 
@@ -1352,6 +1362,114 @@ def fact_url(x) -> str:
     return f"{BLOB}docs/facts/{x['_e']}.md#{x['id']}"
 
 
+def fact_heading(fid, aliases_by_fact):
+    anchors = [f'<a id="f-{fid}"></a>']
+    for alias in aliases_by_fact.get(fid, []):
+        anchors += [f'<a id="f-{alias}"></a>', f'<a id="{alias}"></a>']
+    return anchors + [f'<a id="{fid}"></a>', "", f"### `{fid}`", ""]
+
+
+RU_MONTHS = ("января", "февраля", "марта", "апреля", "мая", "июня",
+             "июля", "августа", "сентября", "октября", "ноября", "декабря")
+RU_MONTH_NAMES = ("январь", "февраль", "март", "апрель", "май", "июнь",
+                  "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь")
+RU_CLOSED = "источник хранится в закрытом репозитории ASRP"
+RU_EXTERNAL = {"ok": "разрешено", "caveat": "с оговоркой", "no": "не разрешено"}
+RU_REVIEW = {"current": "срок не истёк", "due": "срок наступил", "overdue": "срок истёк",
+             "unverifiable": "срок не определён"}
+RU_SOURCE = {"changed": "страница изменилась после проверки", "moved": "страница перемещена",
+             "not_checked": "автоматическая проверка не выполнена", "refused": "источник отклонил запрос",
+             "gone_with_capture": "доступна архивная копия", "gone": "источник не открывается"}
+
+
+def date_ru(value):
+    text = str(value or "")
+    day = iso_day(text)
+    if day:
+        return f"{day.day} {RU_MONTHS[day.month - 1]} {day.year} г."
+    month = re.fullmatch(r"(\d{4})-(0[1-9]|1[0-2])", text)
+    if month:
+        return f"{RU_MONTH_NAMES[int(month[2]) - 1]} {month[1]} г."
+    return f"{text} г." if re.fullmatch(r"\d{4}", text) else text or "—"
+
+
+def english_details(label, text):
+    return ["", f"<details><summary>{label} (на английском)</summary>", "",
+            html_escape(str(text).strip()), "", "</details>"]
+
+
+def fact_page_ru(D, e, facts):
+    neuron = e["id"]
+    frm = f"docs/facts/{neuron}.ru.md"
+    name = e.get("name_ru") or e["name"]
+    home = e.get("home")
+    back = []
+    if home:
+        page_ru = str(Path(home).with_suffix(".ru.md"))
+        if (ROOT / page_ru).exists():
+            back.append(("Страница нейрона", page_ru))
+        else:
+            section = page_section(home)[1]
+            if section:
+                back.append((L["ru"][section], SECTIONS[section][1]))
+    for _, context in cross_refs()["ctx"].get(neuron, []):
+        page_ru = str(Path(context).with_suffix(".ru.md"))
+        if (ROOT / page_ru).exists():
+            back.append((front((ROOT / page_ru).read_text(encoding="utf-8")).get("title") or "Контекст", page_ru))
+    if not back:
+        back.append(("Реестр фактов", "views/ru/claims.md"))
+    lines = [switch(f"{neuron}.md", frm, "ru"), "",
+             crumbs(frm, "ru", [*back, ("Карточка фактов", None)]), "",
+             f"# {name} — факты", "",
+             "Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение "
+             "есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы "
+             "подтверждают формулировку. При цитировании указывайте дату факта. Дата проверки и срок следующей проверки указаны отдельно.", ""]
+    for x in facts:
+        lines += fact_heading(x["id"], D["aliases_by_fact"])
+        say = export_say(x, True)
+        if say:
+            lines += [say.replace(CLOSED, RU_CLOSED), ""]
+        else:
+            lines += [quotations.verdict(x, True) + "Русская формулировка отсутствует.", ""]
+        lines.append(f"- **Статус:** {SW('ru', x['status'])} · **поддержка источников:** {fact_support.words(support_of(x), 'ru')} "
+                     f"· **дата факта:** {date_ru(x.get('as_of'))} · **проверено:** {date_ru(x['last_verified_at'])} "
+                     f"· **внешнее использование:** {RU_EXTERNAL[x['external']]}")
+        for field, value in exported_provenance(x).get("provenance", {}).items():
+            label = {"author": "Автор", "publisher": "Издатель", "archive": "Архив"}[field]
+            value = {CLOSED: RU_CLOSED, "unknown": "не указан"}.get(value, value)
+            lines.append(f"- **{label}:** {value}")
+        if x.get("value") is not None:
+            lines.append(f"- **Значение:** {x['value']} {x.get('unit') or ''}".rstrip())
+        if x.get("reproduction"):
+            import reproduction_links
+            labels, code, result = reproduction_links.checked(x)
+            lines.append(f"- **Воспроизведение расчёта:** {labels[1]} · [код](../../{code}) · [результат](../../{result})")
+        source = source_label(x.get("source"))
+        if source.startswith("owner ruling "):
+            source = "решение владельца от " + date_ru(source.removeprefix("owner ruling "))
+        elif source == CLOSED:
+            source = RU_CLOSED
+        lines.append(f"- **Источник:** {source}")
+        records = archive_sources.of_fact(x, source_records())
+        for record in records:
+            state = RU_SOURCE.get(record["state"])
+            if state:
+                lines.append(f"- **Состояние источника** {record['url']}: {state} · проверено {date_ru(record.get('checked'))}")
+        if x.get("supersedes"):
+            lines.append(f"- **Заменяет:** `{x['supersedes']}`")
+        lines.append(f"- **График проверки** (на {date_ru(D['review_as_of'])}): {RU_REVIEW[x['review_status']]} "
+                     f"· **следующая проверка:** {date_ru(x['next_review_at'])}")
+        claim = claim_text(x)
+        if claim:
+            lines += english_details("Формулировка записи", claim)
+        for record in records:
+            quote = record.get("quote")
+            if quote:
+                lines += english_details("Цитата источника", open_text(quote["text"]))
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def fact_pages(D: dict) -> dict:
     """docs/facts/<neuron>.md: every public fact under a stable anchor `#<fact-id>` (marketing and other repos link here)."""
     by = {}
@@ -1377,11 +1495,8 @@ def fact_pages(D: dict) -> dict:
         L += ["Around these facts: " + " · ".join(here) + ". Facts with `external: no` (shown as \"Not for outside use\", or as the "
               "correction of a refuted claim): read them, do not quote them outside.", ""]
         for x in fs:
-            for alias in [x["id"], *D["aliases_by_fact"].get(x["id"], [])]:
-                L.append(f'<a id="f-{alias}"></a>')
-                if alias != x["id"]:
-                    L.append(f'<a id="{alias}"></a>')
-            L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(claim_text(x) or "").strip(), "",
+            L += fact_heading(x["id"], D["aliases_by_fact"])
+            L += [str(claim_text(x) or "").strip(), "",
                   f"- **Status:** {SW('en', x.get('status'))} · **source support:** {fact_support.words(support_of(x))} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
             for field, value in exported_provenance(x).get("provenance", {}).items():
                 L.append(f"- **{field.title()}:** {value}")
@@ -1406,6 +1521,7 @@ def fact_pages(D: dict) -> dict:
             L.append(f"- **Review schedule** (snapshot {D['review_as_of']}; not a date of the fact): {x['review_status']} · next {x['next_review_at'] or '—'}")
             L.append("")
         out[ROOT / "docs/facts" / f"{i}.md"] = "\n".join(L).rstrip() + "\n"
+        out[ROOT / "docs/facts" / f"{i}.ru.md"] = fact_page_ru(D, e, fs)
     return out
 
 

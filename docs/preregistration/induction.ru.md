@@ -52,7 +52,7 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_C (наблюдательн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout) · `brain/facts/pub-lucid-dreaming-induction.yaml:70` · caveat
-- [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts) · `brain/facts/pub-lucid-dreaming-induction.yaml:85` · caveat
-- [f:pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report) · `brain/facts/pub-lucid-dreaming-induction.yaml:115` · caveat
-- [f:pub-lucid-dreaming-induction.lucid-dream-counts-table2](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2) · `brain/facts/pub-lucid-dreaming-induction.yaml:99` · caveat
+- [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.ru.md#pub-lucid-dreaming-induction.sample-and-dropout) · `brain/facts/pub-lucid-dreaming-induction.yaml:70` · caveat
+- [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.ru.md#pub-lucid-dreaming-induction.control-group-is-dropouts) · `brain/facts/pub-lucid-dreaming-induction.yaml:85` · caveat
+- [f:pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.ru.md#pub-lucid-dreaming-induction.no-eeg-self-report) · `brain/facts/pub-lucid-dreaming-induction.yaml:115` · caveat
+- [f:pub-lucid-dreaming-induction.lucid-dream-counts-table2](../../docs/facts/pub-lucid-dreaming-induction.ru.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2) · `brain/facts/pub-lucid-dreaming-induction.yaml:99` · caveat

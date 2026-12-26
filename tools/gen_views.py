@@ -118,7 +118,8 @@ def card(x, out, text=None):
     if (x["_e"], x["id"]) not in PUBLIC:
         return t
     up = "../" * len(out.resolve().relative_to(ROOT).parts)
-    return f"[{t}]({up}docs/facts/{x['_e']}.md#{x['id']})"
+    ext = ".ru.md" if out.is_relative_to(V / "ru") else ".md"
+    return f"[{t}]({up}docs/facts/{x['_e']}{ext}#{x['id']})"
 
 
 def esc(s):

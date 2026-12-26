@@ -50,5 +50,5 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (в этих источн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:research-hub.registry-8-families](../../docs/facts/research-hub.md#research-hub.registry-8-families) · `brain/facts/research-hub.yaml:310` · caveat
-- [f:pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.what-it-is) · `brain/facts/pub-bci-neural-review.yaml:26` · caveat
+- [f:research-hub.registry-8-families](../../docs/facts/research-hub.ru.md#research-hub.registry-8-families) · `brain/facts/research-hub.yaml:310` · caveat
+- [f:pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.ru.md#pub-bci-neural-review.what-it-is) · `brain/facts/pub-bci-neural-review.yaml:26` · caveat

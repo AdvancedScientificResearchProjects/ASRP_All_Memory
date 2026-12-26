@@ -50,6 +50,6 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (в этих источн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras) · `brain/facts/hyperbolic-daat-crystal.yaml:15` · caveat
-- [f:crystals-chakras-article-2025.no-conclusion-no-product](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.no-conclusion-no-product) · `brain/facts/crystals-chakras-article-2025.yaml:231` · caveat
-- [f:crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical) · `brain/facts/crystals-chakras-article-2025.yaml:126` · caveat
+- [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras) · `brain/facts/hyperbolic-daat-crystal.yaml:15` · caveat
+- [f:crystals-chakras-article-2025.no-conclusion-no-product](../../docs/facts/crystals-chakras-article-2025.ru.md#crystals-chakras-article-2025.no-conclusion-no-product) · `brain/facts/crystals-chakras-article-2025.yaml:231` · caveat
+- [f:crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical](../../docs/facts/crystals-chakras-article-2025.ru.md#crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical) · `brain/facts/crystals-chakras-article-2025.yaml:126` · caveat

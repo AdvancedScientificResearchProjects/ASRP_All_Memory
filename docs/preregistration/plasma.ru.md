@@ -44,7 +44,7 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D (доклиническо
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) · `brain/facts/hyperbolic-blood-plasma.yaml:60` · ok
-- [f:hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact) · `brain/facts/hyperbolic-blood-plasma.yaml:378` · caveat
-- [f:hyperbolic-blood-plasma.c19-multiplicity](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity) · `brain/facts/hyperbolic-blood-plasma.yaml:76` · ok
-- [f:hyperbolic-blood-plasma.s-blp-3](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3) · `brain/facts/hyperbolic-blood-plasma.yaml:121` · ok
+- [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.ru.md#hyperbolic-blood-plasma.c19-pvalue) · `brain/facts/hyperbolic-blood-plasma.yaml:60` · ok
+- [f:hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.ru.md#hyperbolic-blood-plasma.comparative-llm-p-exact) · `brain/facts/hyperbolic-blood-plasma.yaml:378` · caveat
+- [f:hyperbolic-blood-plasma.c19-multiplicity](../../docs/facts/hyperbolic-blood-plasma.ru.md#hyperbolic-blood-plasma.c19-multiplicity) · `brain/facts/hyperbolic-blood-plasma.yaml:76` · ok
+- [f:hyperbolic-blood-plasma.s-blp-3](../../docs/facts/hyperbolic-blood-plasma.ru.md#hyperbolic-blood-plasma.s-blp-3) · `brain/facts/hyperbolic-blood-plasma.yaml:121` · ok

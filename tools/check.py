@@ -218,6 +218,7 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
     """Page refs come as `[f:id]` or `[f:id](relative/path/docs/facts/<entity>.md#id)`; the link form must point at the fact's own entity page and anchor."""
     out = []
     rel = f.relative_to(ROOT)
+    ext = ".ru.md" if f.name.endswith(".ru.md") else ".md"
     for r, href in re.findall(r"\[f:([^\]\s]+)\]\(([^)\s]*)\)", t):
         path, _, anchor = href.partition("#")
         if r == "private":
@@ -226,13 +227,13 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
         want = fent.get(r)
         if want is None:
             continue  # unknown id is reported by the existence check
-        if (f.parent / path).resolve() != (ROOT / "docs/facts" / f"{want}.md").resolve():
-            out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}.md")
+        if (f.parent / path).resolve() != (ROOT / "docs/facts" / f"{want}{ext}").resolve():
+            out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}{ext}")
         if anchor not in (r, f"f-{r}"):
             out.append(f"{rel}: [f:{r}] link anchor #{anchor} must be #{r} or #f-{r}")
-        card = ROOT / "docs/facts" / f"{want}.md"
+        card = ROOT / "docs/facts" / f"{want}{ext}"
         if not card.exists() or f'<a id="{anchor}">' not in card.read_text(encoding="utf-8"):
-            out.append(f"{rel}: [f:{r}] has no anchor in docs/facts/{want}.md (no public card)")
+            out.append(f"{rel}: [f:{r}] has no anchor in docs/facts/{want}{ext} (no public card)")
     return out
 
 

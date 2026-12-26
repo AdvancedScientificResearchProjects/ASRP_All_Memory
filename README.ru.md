@@ -96,13 +96,13 @@
 | Что запланировано и какой результат будет засчитан? | [Исследовательская повестка](pages/research-agenda.ru.md) · [Реестр гипотез](views/ru/hypotheses.md) |
 | Что открыто или опровергнуто? | [Открытые вопросы](views/ru/open-questions.md) · [Заявления и документы](views/ru/claims.md) · [Исправления](views/ru/corrections.md) |
 
-Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые представления (views) дают ссылку на сам идентификатор факта. Обе ссылки открывают карточку факта `docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.
+Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые представления (views) дают ссылку на сам идентификатор факта. Обе ссылки открывают карточку факта `docs/facts/<neuron>.ru.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.
 
 ## Направления
 
 - **[Направление «сознание и сновидения»](pages/directions/consciousness-dreams.md) (EN)** — нейронов с меткой: 19, фактов: 87
-- **[Гиперболическое поле](pages/directions/hyperbolic-field.md) (EN)** — нейронов с меткой: 8, фактов: 22
-- **[Направление: школа, медиа, журнал](pages/directions/school-media-journal.md) (EN)** — нейронов с меткой: 14, фактов: 205
+- **[Гиперболическое поле](pages/directions/hyperbolic-field.md) (EN) · [факты](docs/facts/hyperbolic-field.ru.md)** — нейронов с меткой: 8, фактов: 22
+- **[Направление: школа, медиа, журнал](pages/directions/school-media-journal.md) (EN) · [факты](docs/facts/school-media-journal.ru.md)** — нейронов с меткой: 14, фактов: 205
 - **[Направление UAP](pages/directions/uap.md) (EN)** — нейронов с меткой: 1, фактов: 12
 
 Все метки направлений и потоки между ними: [Направления](pages/directions/README.ru.md).
@@ -111,34 +111,34 @@
 
 Проектов, продуктов, исследований и каналов: 54; со страницей-рассказом из них — 17:
 
-- [ASRP.art — нейрофизиологическая оценка искусства](pages/projects/asrp-art.md) (EN) — фактов: 3 (0 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
-- [ASRP.drift (PlayOne)](pages/projects/asrp-drift.md) (EN) — фактов: 1 (1 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто)
-- [ASRP.media — официальное СМИ](pages/projects/asrp-media.md) (EN) — фактов: 47 (8 задокументировано, 38 заявлено, 1 открыто, 0 опровергнуто)
-- [ASRP.science — собственный журнал ASRP (собственный импринт ASRP)](pages/projects/asrp-science-journal.md) (EN) — фактов: 15 (5 задокументировано, 7 заявлено, 3 открыто, 0 опровергнуто)
-- [Banchenko Dream Research Study](pages/projects/banchenko-dream-research.md) (EN) — фактов: 11 (8 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
-- [Исследование глобальной системы прогнозирования](pages/projects/global-forecasting-system.md) (EN) — фактов: 2 (1 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто)
-- [Global Mental System](pages/projects/gms.md) (EN) — фактов: 4 (1 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
-- [Hyperbolic Field Agricultural Study — агро-исследование](pages/projects/hyperbolic-agricultural.md) (EN) — фактов: 39 (16 задокументировано, 18 заявлено, 4 открыто, 1 опровергнуто)
-- [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](pages/projects/hyperbolic-blood-plasma.md) (EN) — фактов: 42 (18 задокументировано, 17 заявлено, 6 открыто, 1 опровергнуто)
-- [Hyperbolic Field DAAT Crystal Study — исследование кристалла](pages/projects/hyperbolic-daat-crystal.md) (EN) — фактов: 3 (1 задокументировано, 0 заявлено, 1 открыто, 1 опровергнуто)
-- [Hyperbolic Field Fish Caviar Study](pages/projects/hyperbolic-fish-caviar.md) (EN) — фактов: 3 (2 задокументировано, 0 заявлено, 0 открыто, 1 опровергнуто)
-- [Hyperbolic Field Plants Study](pages/projects/hyperbolic-plants.md) (EN) — фактов: 3 (1 задокументировано, 1 заявлено, 0 открыто, 1 опровергнуто)
-- [Исследование платформы гиперболических полей](pages/projects/hyperbolic-platform.md) (EN) — фактов: 1 (1 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто)
-- [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](pages/projects/hyperbolic-saccharomyces.md) (EN) — фактов: 49 (22 задокументировано, 22 заявлено, 4 открыто, 1 опровергнуто)
-- [Inspira-X — двухканальный пневмограф + ЭКГ](pages/projects/inspira-x.md) (EN) — фактов: 4 (2 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто)
-- [QTDSA (Quantum-Grade Time Deviation Sensor Array)](pages/projects/qtdsa.md) (EN) — фактов: 26 (7 задокументировано, 14 заявлено, 4 открыто, 1 опровергнуто)
-- [UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом](pages/projects/uap-reverse-engineering.md) (EN) — фактов: 35 (15 задокументировано, 15 заявлено, 5 открыто, 0 опровергнуто)
+- [ASRP.art — нейрофизиологическая оценка искусства](pages/projects/asrp-art.md) (EN) · [факты](docs/facts/asrp-art.ru.md) — фактов: 3 (0 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
+- [ASRP.drift (PlayOne)](pages/projects/asrp-drift.md) (EN) · [факты](docs/facts/asrp-drift.ru.md) — фактов: 1 (1 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто)
+- [ASRP.media — официальное СМИ](pages/projects/asrp-media.md) (EN) · [факты](docs/facts/asrp-media.ru.md) — фактов: 47 (8 задокументировано, 38 заявлено, 1 открыто, 0 опровергнуто)
+- [ASRP.science — собственный журнал ASRP (собственный импринт ASRP)](pages/projects/asrp-science-journal.md) (EN) · [факты](docs/facts/asrp-science.ru.md) — фактов: 15 (5 задокументировано, 7 заявлено, 3 открыто, 0 опровергнуто)
+- [Banchenko Dream Research Study](pages/projects/banchenko-dream-research.md) (EN) · [факты](docs/facts/banchenko-dream-research.ru.md) — фактов: 11 (8 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
+- [Исследование глобальной системы прогнозирования](pages/projects/global-forecasting-system.md) (EN) · [факты](docs/facts/global-forecasting-system.ru.md) — фактов: 2 (1 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто)
+- [Global Mental System](pages/projects/gms.md) (EN) · [факты](docs/facts/gms.ru.md) — фактов: 4 (1 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
+- [Hyperbolic Field Agricultural Study — агро-исследование](pages/projects/hyperbolic-agricultural.md) (EN) · [факты](docs/facts/hyperbolic-agricultural.ru.md) — фактов: 39 (16 задокументировано, 18 заявлено, 4 открыто, 1 опровергнуто)
+- [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](pages/projects/hyperbolic-blood-plasma.md) (EN) · [факты](docs/facts/hyperbolic-blood-plasma.ru.md) — фактов: 42 (18 задокументировано, 17 заявлено, 6 открыто, 1 опровергнуто)
+- [Hyperbolic Field DAAT Crystal Study — исследование кристалла](pages/projects/hyperbolic-daat-crystal.md) (EN) · [факты](docs/facts/hyperbolic-daat-crystal.ru.md) — фактов: 3 (1 задокументировано, 0 заявлено, 1 открыто, 1 опровергнуто)
+- [Hyperbolic Field Fish Caviar Study](pages/projects/hyperbolic-fish-caviar.md) (EN) · [факты](docs/facts/hyperbolic-fish-caviar.ru.md) — фактов: 3 (2 задокументировано, 0 заявлено, 0 открыто, 1 опровергнуто)
+- [Hyperbolic Field Plants Study](pages/projects/hyperbolic-plants.md) (EN) · [факты](docs/facts/hyperbolic-plants.ru.md) — фактов: 3 (1 задокументировано, 1 заявлено, 0 открыто, 1 опровергнуто)
+- [Исследование платформы гиперболических полей](pages/projects/hyperbolic-platform.md) (EN) · [факты](docs/facts/hyperbolic-platform.ru.md) — фактов: 1 (1 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто)
+- [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](pages/projects/hyperbolic-saccharomyces.md) (EN) · [факты](docs/facts/hyperbolic-saccharomyces.ru.md) — фактов: 49 (22 задокументировано, 22 заявлено, 4 открыто, 1 опровергнуто)
+- [Inspira-X — двухканальный пневмограф + ЭКГ](pages/projects/inspira-x.md) (EN) · [факты](docs/facts/inspira-x.ru.md) — фактов: 4 (2 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто)
+- [QTDSA (Quantum-Grade Time Deviation Sensor Array)](pages/projects/qtdsa.md) (EN) · [факты](docs/facts/qtdsa.ru.md) — фактов: 26 (7 задокументировано, 14 заявлено, 4 открыто, 1 опровергнуто)
+- [UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом](pages/projects/uap-reverse-engineering.md) (EN) · [факты](docs/facts/uap-reverse-engineering.ru.md) — фактов: 35 (15 задокументировано, 15 заявлено, 5 открыто, 0 опровергнуто)
 
 Работы и другие нейроны со страницей-рассказом (8; не входят в 54 выше):
 
-- [Документы школы Arcanum12th](pages/projects/arcanum12th-documents.md) (EN) — фактов: 37 (2 задокументировано, 35 заявлено, 0 открыто, 0 опровергнуто)
-- [Архив прессы ASRP](pages/projects/asrp-press.md) (EN) — фактов: 41 (2 задокументировано, 39 заявлено, 0 открыто, 0 опровергнуто)
-- [Документы ASRP.media](pages/projects/media-documents.md) (EN) — фактов: 33 (0 задокументировано, 33 заявлено, 0 открыто, 0 опровергнуто)
-- [Документы ASRP.science (собственный импринт ASRP)](pages/projects/science-documents.md) (EN) — фактов: 13 (2 задокументировано, 11 заявлено, 0 открыто, 0 опровергнуто)
-- [Banchenko-Market — финансирование фундаментальной науки на блокчейне](pages/projects/pub-banchenko-market.md) (EN) — фактов: 13 (11 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто)
-- [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](pages/projects/pub-chrono-regulatory.md) (EN) — фактов: 16 (13 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
-- [Гривцова — диагностика и управление стрессом](pages/projects/pub-grivtsova-stress.md) (EN) — фактов: 7 (4 задокументировано, 2 заявлено, 0 открыто, 1 опровергнуто)
-- [Реинкарнация как объект междисциплинарного исследования](pages/projects/pub-reincarnation.md) (EN) — фактов: 8 (6 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто)
+- [Документы школы Arcanum12th](pages/projects/arcanum12th-documents.md) (EN) · [факты](docs/facts/arcanum12th-documents.ru.md) — фактов: 37 (2 задокументировано, 35 заявлено, 0 открыто, 0 опровергнуто)
+- [Архив прессы ASRP](pages/projects/asrp-press.md) (EN) · [факты](docs/facts/asrp-press.ru.md) — фактов: 41 (2 задокументировано, 39 заявлено, 0 открыто, 0 опровергнуто)
+- [Документы ASRP.media](pages/projects/media-documents.md) (EN) · [факты](docs/facts/media-documents.ru.md) — фактов: 33 (0 задокументировано, 33 заявлено, 0 открыто, 0 опровергнуто)
+- [Документы ASRP.science (собственный импринт ASRP)](pages/projects/science-documents.md) (EN) · [факты](docs/facts/science-documents.ru.md) — фактов: 13 (2 задокументировано, 11 заявлено, 0 открыто, 0 опровергнуто)
+- [Banchenko-Market — финансирование фундаментальной науки на блокчейне](pages/projects/pub-banchenko-market.md) (EN) · [факты](docs/facts/pub-banchenko-market.ru.md) — фактов: 13 (11 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто)
+- [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](pages/projects/pub-chrono-regulatory.md) (EN) · [факты](docs/facts/pub-chrono-regulatory.ru.md) — фактов: 16 (13 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто)
+- [Гривцова — диагностика и управление стрессом](pages/projects/pub-grivtsova-stress.md) (EN) · [факты](docs/facts/pub-grivtsova-stress.ru.md) — фактов: 7 (4 задокументировано, 2 заявлено, 0 открыто, 1 опровергнуто)
+- [Реинкарнация как объект междисциплинарного исследования](pages/projects/pub-reincarnation.md) (EN) · [факты](docs/facts/pub-reincarnation.ru.md) — фактов: 8 (6 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто)
 
 Полный список: [Проекты](pages/projects/README.ru.md).
 
@@ -150,14 +150,14 @@
 
 | Имя | Публичная роль |
 |---|---|
-| Bob Lazar | внешняя публичная фигура; роли в ASRP нет |
-| [Denis Y. Banchenko](pages/people/denis-banchenko.md) (EN) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [[f:denis-banchenko.role-founder-ceo]](docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) |
+| Bob Lazar · [факты](docs/facts/bob-lazar.ru.md) | внешняя публичная фигура; роли в ASRP нет |
+| [Denis Y. Banchenko](pages/people/denis-banchenko.md) (EN) · [факты](docs/facts/denis-banchenko.ru.md) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [[f:denis-banchenko.role-founder-ceo]](docs/facts/denis-banchenko.ru.md#denis-banchenko.role-founder-ceo) |
 | Dr. Garry Nolan | внешняя публичная фигура; роли в ASRP нет |
 | Ilya S. Blokhin | внешняя публичная фигура; роли в ASRP нет |
 | Irina V. Grivtsova | член команды и соавтор (по связи; факта о роли пока нет) |
-| [Mykhailo M. Kapustin](pages/people/mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [[f:mykhailo-kapustin.role-cto]](docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) |
-| Vadim Chernobrov | внешняя публичная фигура; роли в ASRP нет |
-| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) (EN) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [[f:valeria-ovseannicova.role-founder-cbe]](docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe) |
+| [Mykhailo M. Kapustin](pages/people/mykhailo-kapustin.md) (EN) · [факты](docs/facts/mykhailo-kapustin.ru.md) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [[f:mykhailo-kapustin.role-cto]](docs/facts/mykhailo-kapustin.ru.md#mykhailo-kapustin.role-cto) |
+| Vadim Chernobrov · [факты](docs/facts/vadim-chernobrov.ru.md) | внешняя публичная фигура; роли в ASRP нет |
+| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) (EN) · [факты](docs/facts/valeria-ovseannicova.ru.md) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [[f:valeria-ovseannicova.role-founder-cbe]](docs/facts/valeria-ovseannicova.ru.md#valeria-ovseannicova.role-founder-cbe) |
 
 Только имена и роли: без контактов, без портретов, без частных лиц (ADR-0009).
 
@@ -303,7 +303,7 @@ ASRP_All_Memory/
 
 ## Контакты
 
-ПНИР — Перспективные научно-исследовательские разработки (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52) [[f:asrp.ror-id]](docs/facts/asrp.md#asrp.ror-id)
+ПНИР — Перспективные научно-исследовательские разработки (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52) [[f:asrp.ror-id]](docs/facts/asrp.ru.md#asrp.ror-id)
 
 ## Отказ от ответственности
 

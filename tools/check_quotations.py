@@ -88,7 +88,8 @@ def quotation_errors(path, text):
 
 def index_correction(line, facts, ru=False, timeline=False):
     """The verdict and correction must precede titles and links in refuted entries."""
-    matches = re.findall(r"\]\(((?:\.\./)+)docs/facts/([a-z0-9.-]+)\.md#([a-z0-9.-]+)\)", line)
+    ext = r"\.ru\.md" if ru else r"\.md"
+    matches = re.findall(rf"\]\(((?:\.\./)+)docs/facts/([a-z0-9.-]+){ext}#([a-z0-9.-]+)\)", line)
     if len(matches) != 1:
         return False
     up, neuron, fid = matches[0]

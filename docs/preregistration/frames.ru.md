@@ -50,5 +50,5 @@ RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (в этих источн
 
 Номера строк ниже относятся к ASRP_All_Memory на коммите `240e5c1cca8a34832f28eb1f100d666927c424aa`. Ссылки на факты открывают текущую версию. [sources.tsv](sources.tsv)
 
-- [f:hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3) · `brain/facts/hyperbolic-agricultural.yaml:83` · ok
-- [f:hyperbolic-agricultural.microscopy-07-03-details](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details) · `brain/facts/hyperbolic-agricultural.yaml:312` · caveat
+- [f:hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.ru.md#hyperbolic-agricultural.s-agr-3) · `brain/facts/hyperbolic-agricultural.yaml:83` · ok
+- [f:hyperbolic-agricultural.microscopy-07-03-details](../../docs/facts/hyperbolic-agricultural.ru.md#hyperbolic-agricultural.microscopy-07-03-details) · `brain/facts/hyperbolic-agricultural.yaml:312` · caveat

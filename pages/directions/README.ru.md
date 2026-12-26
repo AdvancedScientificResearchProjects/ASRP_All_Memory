@@ -21,8 +21,8 @@ generated: tools/build_public.py
 | Направление | Нейронов с меткой | Фактов |
 |---|--:|--:|
 | [Направление «сознание и сновидения»](consciousness-dreams.md) (EN) | 19 | 87 |
-| [Гиперболическое поле](hyperbolic-field.md) (EN) | 8 | 22 |
-| [Направление: школа, медиа, журнал](school-media-journal.md) (EN) | 14 | 205 |
+| [Гиперболическое поле](hyperbolic-field.md) (EN) · [факты](../../docs/facts/hyperbolic-field.ru.md) | 8 | 22 |
+| [Направление: школа, медиа, журнал](school-media-journal.md) (EN) · [факты](../../docs/facts/school-media-journal.ru.md) | 14 | 205 |
 | [Направление UAP](uap.md) (EN) | 1 | 12 |
 
 ## Факты по меткам направлений
@@ -58,10 +58,10 @@ generated: tools/build_public.py
 
 | Поток | Фактов |
 |---|--:|
-| Поток: публичные заявления ASRP для внешней аудитории | 50 |
+| Поток: публичные заявления ASRP для внешней аудитории · [факты](../../docs/facts/public-claims.ru.md) | 50 |
 | [Поток: медиа — журнал](../flows/media-to-journal.md) (EN) | 0 |
-| [Поток: медиа, школа и журнал](../flows/media-to-school-to-journal.md) (EN) | 1 |
-| Поток: от школы к участникам исследований и данным | 3 |
+| [Поток: медиа, школа и журнал](../flows/media-to-school-to-journal.md) (EN) · [факты](../../docs/facts/media-to-school-to-journal.ru.md) | 1 |
+| Поток: от школы к участникам исследований и данным · [факты](../../docs/facts/school-to-research-participants.ru.md) | 3 |
 | [Поток: исследования — статьи журнала](../flows/research-to-journal.md) (EN) | 0 |
 | [Поток: интервью об НЛО — исследование UAP](../flows/uap-media-to-study.md) (EN) | 0 |
 

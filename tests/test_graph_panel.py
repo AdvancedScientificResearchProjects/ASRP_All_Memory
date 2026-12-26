@@ -18,7 +18,8 @@ class GraphPanelTests(unittest.TestCase):
         self.assertTrue(nodes)
         for node in nodes:
             if sum(node["facts"].values()):
-                self.assertTrue((ROOT / "docs/facts" / (node["id"] + ".md")).is_file())
+                for ext in (".md", ".ru.md"):
+                    self.assertTrue((ROOT / "docs/facts" / (node["id"] + ext)).is_file())
                 self.assertTrue((ROOT / "brain/facts" / (node["id"] + ".yaml")).is_file())
 
     def test_weak_links_are_not_called_hypotheses(self):
@@ -34,7 +35,7 @@ class GraphPanelTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "Node required to render the JavaScript panel")
     def test_links_in_both_languages(self):
         source = VIEWER.read_text()
-        labels = source[source.index("  const S = {"):source.index("  let lang = 'en'")]
+        labels = source[source.index("  const S = {"):source.index("  let lang = ")]
         panel = source[source.index("  function stGlyph("):source.index("  function focus(")]
         harness = """
 const target = {};
@@ -53,10 +54,10 @@ for (lang of ['en', 'ru']) {
         output = subprocess.check_output(["node", "-"], input=labels + panel + harness, text=True)
         results = [json.loads(line) for line in output.splitlines()]
         self.assertEqual(len(results), 4)
-        for start, label in [(0, "Fact cards and citation limits"), (2, "Карточки и условия цитирования")]:
+        for start, ext, label in [(0, ".md", "Fact cards and citation limits"), (2, ".ru.md", "Карточки и условия цитирования")]:
             empty, populated = results[start:start + 2]
             self.assertNotIn("href=", empty)
-            self.assertIn(f'href="../facts/example.md">{label}</a>', populated)
+            self.assertIn(f'href="../facts/example{ext}">{label}</a>', populated)
             self.assertIn('href="../../brain/facts/example.yaml"', populated)
 
     @unittest.skipUnless(shutil.which("node"), "Node required for offline search")
@@ -133,7 +134,7 @@ assert.equal(opened,null);
     @unittest.skipUnless(shutil.which("node"), "Node required for the bundled graph library")
     def test_hypothesis_toggle_updates_panel_and_highlights(self):
         source = VIEWER.read_text()
-        labels = source[source.index("  const S = {"):source.index("  let lang = 'en'")]
+        labels = source[source.index("  const S = {"):source.index("  let lang = ")]
         panel = source[source.index("  function stGlyph("):source.index("  function relabel()")]
         toggle = source[source.index("  document.getElementById('weak').onclick"):source.index("  const reduce =")]
         setup = """

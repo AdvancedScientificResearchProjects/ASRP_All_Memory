@@ -22,7 +22,8 @@ class ClaimVersions(unittest.TestCase):
                 self.assertEqual(len(set(rows)), 3)
                 for row, fact in zip(rows[:2], (a, b)):
                     up = "../../" if ru else "../"
-                    self.assertIn("](" + up + "docs/facts/demo.md#" + fact["id"] + ")", row)
+                    ext = ".ru.md" if ru else ".md"
+                    self.assertIn(f"]({up}docs/facts/demo{ext}#{fact['id']})", row)
                     self.assertIn(fact["as_of"], row)
                     old = views.claim_row(fact, "Demo", ru)
                     self.assertEqual(row.split(" | ", 1)[1], old.split(" | ", 1)[1])
