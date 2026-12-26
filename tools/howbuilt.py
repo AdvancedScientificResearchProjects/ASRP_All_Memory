@@ -617,7 +617,9 @@ def _pub_priv(c, x, y, w, s, T, M, mobile):
     yy = c.para(bx1 + 12, by + 24, T["pub_h"], M["body"], bw - 24, M["lh"], weight=700)
     yy = c.para(bx1 + 12, yy, T["pub_v"], M["small"], bw - 24, M["lh"] - 2, mono=True, cls="mut") + 2
     for ln in T["pub_c"]:
-        yy = c.para(bx1 + 12, yy, ln, M["small"], bw - 20, M["lh"] - 2)  # «предполагаемых» needs 121 px of the 141
+        if not mobile:
+            ln = ln.replace("предполагаем", "предпола- гаем")  # the word is wider than the desktop box: break it at a syllable
+        yy = c.para(bx1 + 12, yy, ln, M["small"], bw - 24, M["lh"] - 2)
     e1 = yy
     if mobile:
         sx, sy = x + P, e1 - M["lh"] + 16
