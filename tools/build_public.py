@@ -873,7 +873,7 @@ def readme(D: dict, lang: str) -> str:
         "whose link verdicts come from the journal `brain/vnext-edge-events.jsonl`. "
         "`python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical "
         "and parses the JSON-LD. Figures are drawn by `tools/public_figures.py` (the header by `tools/brain_header.py`) on the hub's engine (`tools/svg_engine.py`, "
-        "theme `tools/theme/`); the build aborts on text overflow or text below the size floor. CI steps proposed for the owner to install: `tools/ci/`. "
+        "theme `tools/theme/`); the build aborts on text overflow or text below the size floor. "
         "Decision: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).",
         "[`tools/build_public.py`](tools/build_public.py) генерирует только из публичного дерева (он вызывает `tools/gen_views.py`): README, CHANGELOG, `CITATION.cff`, `llms.txt`, `.asrp/project.yaml`, `publications/`, `views/`, "
         "`docs/` (кроме `docs/agents/`, `docs/VERIFY*.md` и `docs/preregistration/power.py`), исследовательскую повестку, оглавления и области навигации в `pages/`, а также копию `brain/vnext/`, "
@@ -881,7 +881,7 @@ def readme(D: dict, lang: str) -> str:
         "`python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска "
         "дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` (шапку — `tools/brain_header.py`) на движке хаба "
         "(`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней "
-        "границы размера. Шаги CI, предложенные владельцу к установке: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted)."), "", "</details>", ""]
+        "границы размера. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted)."), "", "</details>", ""]
     # Security
     out += [T("## Security", "## Безопасность"), "", T(
         "The public tree holds only `public` records (ADR-0009). Internal and closed material lives in `private/`, a "
