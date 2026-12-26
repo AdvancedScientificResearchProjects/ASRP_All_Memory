@@ -31,7 +31,7 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 | Question as stated | Title: "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback" [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi) |
 | Kind | Empirical: pilot observational before/after study [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
 | Design | The article reports a before-and-after pilot. It describes no comparison group, randomisation, blinding or statistical tests and includes no ethics or conflict-of-interest section. [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
-| Sample | The article reports 77 participants recruited outside a clinic [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design). The article provides no ethics statement [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3). Completion count unknown |
+| Sample | The article reports 77 participants recruited outside a clinic [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design). The sample included five children. The article contains no ethics or consent statement [f:pub-inspira-x-validation.sample-composition](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.sample-composition). Completion count unknown |
 | Intervention | The article describes 4 weeks, 6-7 sessions a week of 10-20 minutes, in three breathing modes (static diaphragmatic breathing under visual control; slow paced diaphragmatic breathing; structured patterns 4-4-4-4 and 4-7-8) [f:pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol) |
 | Outcome measures | Instrument-based and self-report: SpO2, respiratory rate, heart rate, FEV1, FVC, mMRC dyspnoea scale, 0-100 quality-of-life score, assessed before and after [f:pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol). The article names none of the instruments or who measured; it shows no recording from the device itself [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article) |
 | Pre-registration | Not documented in public facts |
@@ -67,14 +67,14 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 - Number of participants who completed the 4 weeks.
 - Names of the measuring instruments and who measured.
 - Hardware specification, accuracy or calibration of the device.
-- Ethics approval: the article provides no ethics statement [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3).
+- The article does not say whether the study received ethics approval or participants gave informed consent.
 - Independent replication.
 
 ## Research context
 What published research with a DOI reports on these topics ([all topics](../context/README.md)):
 - [Inspira-X and breathing training](../context/inspira-x-breathing-training.md) · [RU](../context/inspira-x-breathing-training.ru.md)
 
-> **Public use.** The article title is bibliographic. The pilot does not establish a treatment benefit or superiority over other devices. The materials provided do not let readers verify ethics review.
+> **Public use.** The article title is bibliographic. The pilot does not establish a treatment benefit or superiority over other devices. The materials provided do not let readers verify ethics review or the basis for children’s participation.
 
 ## Built on
 - [[study-toolchain]]
