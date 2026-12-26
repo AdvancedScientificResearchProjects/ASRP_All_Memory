@@ -20,9 +20,6 @@ sources:
   s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676: https://doi.org/10.31219/osf.io/trbq5
   s-711b88248a52c73ec5103d6750d55b5ab64c7afbcba71009052a43106817fbf5: sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:35
   s-65d7c7163c6d9f443de6f225de84b7e247cc9e6a0dfacf45e734d096a1379616: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
-  s-35b5b83cb0cfc2c18fc915435c94d9c1c46c9fe46e5d48fe806f087f5297cbb6: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:364-384
-  s-2db978fde6d2c75502b0d16d40ece7b3e0bd4d210b41114b1eccf85a7ed8c107: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:528-540
-  s-a1fb2414307bef4ec6002559beb90ff73a967dff04e847b9bdf95a43fcdf27bb: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:565-568
   s-89abf4be10159739e1ea0b600c364767d9a4368809eac8a612739aee42c0b7b7: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6
   s-045c241deeda84f6aad974d0bd9be1624251d94c4a1025ec63a2bdcb6678e2ce: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p9
   s-13460e808c9fba7349b51bf0adc23893361192c47ee181d3a99d4d3482d85419: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
@@ -35,7 +32,10 @@ sources:
   s-c314dabbf760dcc8225b8b6d4e0d9d6cf2412586249757ac6406e05dd048299d: https://ajmcrr.com/
   s-73dd1fe0667888b0ae95d55c9170cceff20ffb0b206c30a4f641f06c21d03dd3: https://portal.issn.org/resource/ISSN/2835-6276
   s-f2e4c6a305e5ad1db8b38364cd765d9e2cea567704841451a85946a35dd2b2ca: https://api.openalex.org/sources/issn:2835-6276
+  s-35b5b83cb0cfc2c18fc915435c94d9c1c46c9fe46e5d48fe806f087f5297cbb6: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:364-384
   s-d55deb22cafb63a2d749a56a1d9ba7d562f511a9d6dc986aba43adb6acd41a0b: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:480-485
+  s-2db978fde6d2c75502b0d16d40ece7b3e0bd4d210b41114b1eccf85a7ed8c107: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:528-540
+  s-a1fb2414307bef4ec6002559beb90ff73a967dff04e847b9bdf95a43fcdf27bb: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:565-568
 statements:
 - id: pub-grivtsova-stress.doi
   revision: 0247188081853e8b6a577fa00c94058cdec8a2d8d71279871f6a27f838fcb189
@@ -257,7 +257,7 @@ statements:
       text is unchanged.'
     verified_by: agent:relready-2026-12-25
 - id: pub-grivtsova-stress.no-group-statistics
-  revision: 735f5229f16a1dd4ea8c510ea455593b1e7040cb15c7ddaef39994ec448911b9
+  revision: 22bda0f2fc9d1c0772cafd01d998216f59b70d9602c2d2733577be58a1a67c96
   order:
   - id
   - claim
@@ -305,24 +305,6 @@ statements:
       inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-35b5b83cb0cfc2c18fc915435c94d9c1c46c9fe46e5d48fe806f087f5297cbb6
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-2db978fde6d2c75502b0d16d40ece7b3e0bd4d210b41114b1eccf85a7ed8c107
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-a1fb2414307bef4ec6002559beb90ff73a967dff04e847b9bdf95a43fcdf27bb
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-89abf4be10159739e1ea0b600c364767d9a4368809eac8a612739aee42c0b7b7
       relation: cited
       support: partial
@@ -646,4 +628,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 9ec63f0624f6339d3d342f4b50ab4182519e18a18c9db30e5f94f597a19adb7d
+checksum: 78b3baa820fe65ec7a2fb21174c790e94aa73d5c8b5d12671063bef454a434fc
