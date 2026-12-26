@@ -571,7 +571,7 @@ Protocol exposure conditions: 80 minutes per session, Petri dishes, basement (-1
 
 The protocol names the organism as Saccharomyces cerevisiae from Dr. Oetker dry yeast (7 g, batch L329 M68); the photographed packet with the same code is a sachet of dry baker's yeast. The protocol lists two media per condition, N 'neutral solution' and P 'nutrient solution', and does not give the composition of either.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L7-L10
 - **Say (EN):** The yeast pilot used dry baker's yeast from a sachet in two media (neutral and nutrient). The study's published protocol does not give the composition of the media (checked 2026-12-25).
 - **Говорить (RU):** В пилоте с дрожжами использованы сухие пекарские дрожжи из пакетика в двух средах (нейтральной и питательной). В опубликованном протоколе исследования состав сред не указан (проверено 2026-12-25).

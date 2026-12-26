@@ -27,7 +27,7 @@ facts:
   provenance: {"author": "Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone", "publisher": "SAGE Publications", "archive": "unknown"}
   source: https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2026-11-20'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: For the statement that lucid dreaming was verified by signals given during REM sleep, cite La Berge et al. 1981
@@ -40,7 +40,6 @@ facts:
   - https://doi.org/10.1055/s-0043-1776749
   - https://doi.org/10.1093/sleep/32.9.1191
   - https://doi.org/10.1017/s0140525x00574020
-  - closed ASRP materials
   note: 'New version 2026-12-25: The sentence quoted as campaign wording was removed, because the campaign text does not say
     it in those words; the dossier line reference (the dossier could not be opened) and "eye-signal method" (the abstract
     speaks only of signals) were also removed; the 1981 result now carries its condition, 5 selected subjects in REM sleep,
@@ -49,4 +48,5 @@ facts:
     (the dossier could not be opened) and "eye-signal method" (the abstract speaks only of signals) were also removed; the
     1981 result now carries its condition, 5 selected subjects in REM sleep, and references for Voss 2009, LaBerge 2000 and
     the closed materials were added. Also: "The primary report" → "a primary report, though not the earliest": an article
-    of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added.'
+    of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added. New version 2026-12-26: The reference
+    to closed materials is removed: it had no entry in the list of closed sources.'
