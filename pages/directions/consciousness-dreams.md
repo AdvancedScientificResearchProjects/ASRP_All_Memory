@@ -24,8 +24,7 @@ visibility: public
 The oldest research line of ASRP: dreams (lucid dreaming first) as a measurable state of consciousness, then
 the attempt to turn dreams and states of consciousness into data, forecasts and tradable objects. It holds two
 small self-report studies, lucid-dream induction and dream synchronisation, both published in outside journals
-[f:pub-lucid-dreaming-induction.venue-status-2026-11-20](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20) [f:pub-dream-synchronisation.venue-status-2026-11-20](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20); a forecasting paper that prints its own null result
-[f:pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values); one bot; and design papers (GMS, the Global Mental System; GFS, the Global
+[f:pub-lucid-dreaming-induction.venue-status-2026-11-20](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20) [f:pub-dream-synchronisation.venue-status-2026-11-20](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20); one bot; and design papers (GMS, the Global Mental System; GFS, the Global
 Forecasting System; Mental Object; Kapusta) for which no working forecast product is documented.
 
 ## What ASRP explores
