@@ -9905,7 +9905,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-laberge-1981-volitional-communication.asrp-use"
      },
-     "value": "2027-12-25"
+     "value": "2027-12-26"
     },
     {
      "@type": "PropertyValue",
@@ -32224,7 +32224,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L7-L10",
    "dateCreated": "2026-06-09",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.protocol-organism-batch",
    "sameAs": [],
    "isPartOf": {
@@ -42889,7 +42889,7 @@
    },
    "citation": "https://doi.org/10.2466/pms.1981.52.3.727",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/ref-laberge-1981-volitional-communication.asrp-use",
    "sameAs": [],
    "isPartOf": {
