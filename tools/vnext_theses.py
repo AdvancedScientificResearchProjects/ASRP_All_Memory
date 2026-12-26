@@ -7,7 +7,6 @@
 
 Reads only the public tree (brain/vnext/, brain/vnext-theses/). private/ is never opened.
 check(root, files=None) -> (errors, warnings); also called from tools/check.py --schema.
-load(root, entity) -> {statement: {"revision": str, "ids": set}} for tools/vnext_support.py (best effort, no validation).
 """
 import re
 import sys
@@ -23,28 +22,6 @@ STMT = {"statement", "revision", "theses"}
 THESIS = {"id", "text_en"}
 TEXT_MAX = 1000
 THESIS_ID = re.compile(r"(.+)#t([1-9]\d*)")
-
-
-RULE_PREFIX = "RULE:"
-
-
-def load(root, entity):
-    """Best-effort index of a theses file; {} when absent or unreadable."""
-    p = Path(root) / DIR / f"{entity}.yaml"
-    try:
-        data = yaml.safe_load(p.read_text(encoding="utf-8"))
-    except (yaml.YAMLError, OSError, UnicodeDecodeError):
-        return {}
-    out = {}
-    if isinstance(data, dict) and isinstance(data.get("statements"), list):
-        for s in data["statements"]:
-            if isinstance(s, dict) and isinstance(s.get("statement"), str) and isinstance(s.get("theses"), list):
-                ts = [t for t in s["theses"] if isinstance(t, dict) and isinstance(t.get("id"), str)]
-                out[s["statement"]] = {"revision": s.get("revision"),
-                                       "ids": {t["id"] for t in ts},
-                                       # editorial-rule theses ("RULE: cite X for Y"): a pointer to which source to cite
-                                       "rules": {t["id"] for t in ts if str(t.get("text_en", "")).startswith(RULE_PREFIX)}}
-    return out
 
 
 def check_file(root, path):

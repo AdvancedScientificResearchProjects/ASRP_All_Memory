@@ -5,7 +5,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: arcanum12th-bot
   name: Arcanum12th_BOT
@@ -17,11 +16,9 @@
   - Telegram-бот Arcanum
   - dream journal bot
   kind: project
-  v1_type: project
   direction: education
   status: active
   since: 2023
-  v1_status: verified
   visibility: public
 - id: arcanum12th-documents
   name: Arcanum12th school documents (texts of the school; knowledge corner)
@@ -48,14 +45,10 @@
   - arcanum12th.education
   - school
   kind: project
-  v1_type: project
   direction: education
   status: active
-  v1_status: verified
   folded:
   - school
-  v1_extra:
-  - maps/articles/school.md
   visibility: public
 - id: arecibo-response-claim
   name: Arecibo reply claim (Chilbolton 2001, as presented in the series)
@@ -84,7 +77,6 @@
   direction: education
   status: active
   since: 2020-09-30
-  v1_status: draft
   visibility: public
 - id: artifacts-lecture-2020-03-22
   name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively verified)
@@ -117,17 +109,12 @@
   - Study dossier — ASRP.art — Axionetic Sensing Reactions Platform in Art
   - axionetic-art
   kind: project
-  v1_type: project
   direction: consciousness
   status: active
-  v1_status: verified
   folded:
   - axionetic-art
   - linkedin-group-asrp-art
   - asrpart-exp-001
-  v1_extra:
-  - maps/studies/axionetic-art.md
-  - pages/projects/axionetic-art.md
   home: pages/projects/asrp-art.md
   visibility: public
 - id: asrp-drift
@@ -138,12 +125,8 @@
   - ASRP.drift
   - PlayOne
   kind: project
-  v1_type: project
   direction: consciousness
   status: planned
-  v1_status: verified
-  v1_extra:
-  - maps/studies/asrp-drift.md
   home: pages/projects/asrp-drift.md
   visibility: public
 - id: asrp-ecosystem-map
@@ -165,10 +148,8 @@
   - ASRP Market
   - ASRP.exchange
   kind: project
-  v1_type: project
   direction: commerce
   status: planned
-  v1_status: verified
   visibility: public
 - id: asrp-fashion
   name: ASRP.fashion
@@ -177,10 +158,8 @@
   - ASRP Fashion
   - ASRP.fashion
   kind: project
-  v1_type: project
   direction: commerce
   status: planned
-  v1_status: verified
   visibility: public
 - id: asrp-journal-first-record-2026-04
   name: First article record in the ASRP self-published journal
@@ -198,11 +177,9 @@
   - Advanced Scientific Research Projects LLC
   - АСРП ООО
   kind: legal-entity
-  v1_type: legal-entity
   status: unknown
   ids:
     registry_url: https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC
-  v1_status: verified
   visibility: public
 - id: asrp-media
   name: ASRP.media
@@ -213,16 +190,12 @@
   - asrp.media
   - media
   kind: project
-  v1_type: project
   direction: media
   status: dormant
-  v1_status: verified
   home: pages/projects/asrp-media.md
   folded:
   - media
   - asrppromos-bot
-  v1_extra:
-  - maps/articles/media.md
   visibility: public
 - id: asrp-media-2023-lucid-wave
   name: ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)
@@ -375,16 +348,11 @@
   - asrp-science-journal
   - asrp.science
   kind: project
-  v1_type: project
   direction: science
   status: active
-  v1_status: verified
   folded:
   - asrp-science-journal
   - linkedin-group-asrp-science
-  v1_extra:
-  - maps/studies/asrp-science-journal.md
-  - pages/projects/asrp-science-journal.md
   home: pages/projects/asrp-science-journal.md
   visibility: public
 - id: asrp-shop
@@ -394,10 +362,8 @@
   - ASRP shop
   - ASRPshop
   kind: project
-  v1_type: project
   direction: commerce
   status: planned
-  v1_status: verified
   visibility: public
 - id: asrp-tech
   name: asrp.tech
@@ -405,10 +371,8 @@
   aliases:
   - asrp.tech
   kind: project
-  v1_type: project
   direction: media
   status: active
-  v1_status: verified
   folded:
   - gitex-ai-central-asia-2026
   - traktor-camp-6
@@ -421,11 +385,9 @@
   - Передовые научно-исследовательские разработки
   - ТОО ПНИР
   kind: legal-entity
-  v1_type: legal-entity
   status: unknown
   ids: {}
   since: '2024-01-27'
-  v1_status: verified
   visibility: public
 - id: asrp-trademark-kz-94456
   name: ASRP trademark KZ certificate No. 94456
@@ -435,20 +397,16 @@
   - свидетельство № 94456
   - товарный знак ASRP
   kind: ip-record
-  v1_type: legal-disclosure
   direction: commerce
   status: unknown
-  v1_status: draft
   visibility: public
 - id: asrp-uk-entity
   name: ASRP UK entity (dissolved 2019)
   aliases:
   - ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD
   kind: legal-entity
-  v1_type: legal-entity
   status: unknown
   ids: {}
-  v1_status: verified
   visibility: public
 - id: asrpart-interview-2024-12
   name: ASRPART interview, 2024-12-18 (earliest located "mental object")
@@ -494,10 +452,8 @@
   - Алгоритм Банченко
   - алгоритм Банченко
   kind: idea
-  v1_type: theory-anchor
   direction: science
   status: unknown
-  v1_status: draft
   home: pages/projects/banchenko-dream-research.md
   visibility: public
 - id: banchenko-dream-research
@@ -507,12 +463,8 @@
   - Banchenko Dream Research
   - Banchenko Dream Research Study
   kind: project
-  v1_type: project
   direction: science
   status: planned
-  v1_status: draft
-  v1_extra:
-  - maps/studies/banchenko-dream-research.md
   home: pages/projects/banchenko-dream-research.md
   visibility: public
 - id: banchenko-market
@@ -543,13 +495,11 @@
   - TXu 2–122–428
   - TXu002122428
   kind: ip-record
-  v1_type: legal-disclosure
   direction: education
   status: unknown
   ids:
     us_copyright: TXu002122428
   since: '2018-10-23'
-  v1_status: draft
   visibility: public
 - id: blokhin-dreaming-cell
   name: Blokhin's Dreaming Cell Concept
@@ -563,10 +513,8 @@
   - клетки Блохина
   - ячейк Блохина
   kind: idea
-  v1_type: theory-anchor
   direction: science
   status: unknown
-  v1_status: draft
   visibility: public
 - id: bob-lazar
   name: Bob Lazar
@@ -576,10 +524,9 @@
   - Боба Лазара
   - Бобом Лазаром
   kind: person
-  v1_type: person·external
+  person_type: external
   direction: rnd
   status: unknown
-  v1_status: verified
   visibility: public
 - id: body-building
   name: 'Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card
@@ -591,7 +538,6 @@
   direction: education
   status: active
   since: 2026-06-27
-  v1_status: draft
   visibility: public
 - id: body-food-system
   name: Body Food System
@@ -607,14 +553,10 @@
   - Система Питания Тела
   - питание по генетическому коду
   kind: project
-  v1_type: project
   direction: commerce
   status: planned
-  v1_status: verified
   folded:
   - body-food-patent
-  v1_extra:
-  - maps/entities/body-food-patent.md
   ids:
     us_copyright: TXu002116250
   visibility: public
@@ -637,7 +579,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: channel-19-21-taxonomy
   name: Channel-19 / Channel-21 taxonomy
@@ -651,10 +592,8 @@
   - Channel-19
   - Channel-21
   kind: idea
-  v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1_status: verified
   visibility: public
 - id: communication-protocols
   name: Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)
@@ -663,7 +602,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: consciousness-dreams
   name: Consciousness and dreams direction
@@ -742,10 +680,8 @@
   - кристалл DAAT
   - кристаллы DAAT
   kind: project
-  v1_type: project
   direction: consciousness
   status: unknown
-  v1_status: external-unverified
   visibility: public
 - id: denis-banchenko
   name: Denis Y. Banchenko
@@ -753,42 +689,33 @@
   - Banchenko
   - Банченко
   kind: person
-  v1_type: person·team
+  person_type: team
   status: unknown
   ids:
     orcid: 0000-0002-1286-2981
-  v1_status: verified
   home: pages/people/denis-banchenko.md
   visibility: public
 - id: direct-sales-daat
   name: Direct sales (DAAT crystals)
   kind: organization
-  v1_type: funding-source
   direction: commerce
   status: unknown
-  v1_status: verified
   visibility: public
 - id: doe-los-alamos
   name: 'DoE / Los Alamos: claimed first-reader event (no source found)'
   kind: event
-  v1_type: outreach
   direction: rnd
   status: unknown
-  v1_status: external-unverified
   visibility: public
 - id: drift-patent
   name: ASRP.drift patent application (Kazakhstan)
   aliases:
   - drift
   kind: patent-application
-  v1_type: patent
   direction: rnd
   status: unknown
-  v1_status: verified
   folded:
   - drift
-  v1_extra:
-  - maps/patents/drift.md
   name_ru: Патентная заявка ASRP.drift (Казахстан)
   ids:
     kz_patent: KZ 2026/0347.1
@@ -796,10 +723,8 @@
 - id: ecp-2026-04-04-session
   name: ECP-2026-04-04 session
   kind: event
-  v1_type: event
   direction: rnd
   status: unknown
-  v1_status: external-unverified
   visibility: public
 - id: ecp-protocol
   name: ECP perception-session protocol
@@ -815,7 +740,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: engineering-portfolio
   name: ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`)
@@ -887,15 +811,12 @@
   direction: education
   status: active
   since: 2026-06-23
-  v1_status: draft
   visibility: public
 - id: facebook-asrp-tech
   name: Facebook /asrp.tech/
   kind: channel
-  v1_type: channel
   direction: media
   status: unknown
-  v1_status: verified
   visibility: public
 - id: finsler-geometry
   name: Finsler geometry (course repo finsler-geometry-course, draft)
@@ -904,7 +825,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: garry-nolan
   name: Dr. Garry Nolan
@@ -914,9 +834,8 @@
   - Nolan Lab
   - Гарри Нолан
   kind: person
-  v1_type: person·external
+  person_type: external
   status: unknown
-  v1_status: verified
   visibility: public
 - id: genetic-bracelet-episode
   name: Genetic bracelet episode (author's account)
@@ -938,31 +857,24 @@
   - Глобальная система прогнозирования
   - Глобальной системы прогнозирования
   kind: project
-  v1_type: project
   direction: rnd
   status: planned
-  v1_status: verified
-  v1_extra:
-  - maps/patents/gfs.md
   visibility: public
 - id: gfs-patent
   name: GFS — Global Forecasting System (Kazpatent)
   aliases:
   - 2025/1096.1
   kind: patent-application
-  v1_type: patent
   direction: rnd
   status: unknown
   ids:
     kz_patent: KZ 2025/1096.1
-  v1_status: verified
   visibility: public
 - id: global-forecasting-system
   name: Global Forecasting System Study
   name_ru: Исследование глобальной системы прогнозирования (GFS)
   kind: study
   status: planned
-  v1_status: draft
   home: pages/projects/global-forecasting-system.md
   visibility: public
 - id: gms
@@ -974,12 +886,8 @@
   - Глобальная ментальная система
   - Глобальной ментальной систем
   kind: project
-  v1_type: project
   direction: consciousness
   status: planned
-  v1_status: verified
-  v1_extra:
-  - maps/studies/gms.md
   home: pages/projects/gms.md
   visibility: public
 - id: grivtsova-method
@@ -993,10 +901,8 @@
   - метод Гривцовой
   - методик Гривцовой
   kind: idea
-  v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1_status: draft
   visibility: public
 - id: hyperbolic-agricultural
   name: Hyperbolic_Field_Agricultural_Study
@@ -1007,12 +913,8 @@
   - Hyperbolic Field Agricultural
   - Hyperbolic_Field_Agricultural_Study
   kind: project
-  v1_type: project
   direction: rnd
   status: planned
-  v1_status: verified
-  v1_extra:
-  - maps/studies/hyperbolic-agricultural.md
   home: pages/projects/hyperbolic-agricultural.md
   visibility: public
 - id: hyperbolic-blood-plasma
@@ -1024,12 +926,8 @@
   - плазма крови
   - плазмы крови
   kind: project
-  v1_type: project
   direction: rnd
   status: active
-  v1_status: verified
-  v1_extra:
-  - maps/studies/hyperbolic-blood-plasma.md
   home: pages/projects/hyperbolic-blood-plasma.md
   visibility: public
 - id: hyperbolic-daat-crystal
@@ -1038,12 +936,8 @@
   aliases:
   - DAAT Crystal Study
   kind: project
-  v1_type: project
   direction: hyperbolic-field
   status: unknown
-  v1_status: verified
-  v1_extra:
-  - maps/studies/hyperbolic-daat-crystal.md
   home: pages/projects/hyperbolic-daat-crystal.md
   visibility: public
 - id: hyperbolic-field
@@ -1070,10 +964,8 @@
   - гиперболических полей
   - гиперболического поля
   kind: idea
-  v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1_status: draft
   visibility: public
 - id: hyperbolic-fish-caviar
   name: Hyperbolic Field Fish Caviar Study
@@ -1082,10 +974,8 @@
   - Hyperbolic Field Fish Caviar Study
   - fish caviar
   kind: project
-  v1_type: project
   direction: rnd
   status: planned
-  v1_status: verified
   home: pages/projects/hyperbolic-fish-caviar.md
   visibility: public
 - id: hyperbolic-plants
@@ -1094,10 +984,8 @@
   aliases:
   - Hyperbolic Field Plants Study
   kind: project
-  v1_type: project
   direction: rnd
   status: planned
-  v1_status: verified
   home: pages/projects/hyperbolic-plants.md
   visibility: public
 - id: hyperbolic-platform
@@ -1105,7 +993,6 @@
   name_ru: Исследование платформы гиперболических полей
   kind: study
   status: planned
-  v1_status: draft
   aliases:
   - Hyperbolic Field Platform
   - Hyperbolic Field Platform Study
@@ -1113,9 +1000,6 @@
   - hyperbolic-field-platform
   folded:
   - hyperbolic-field-platform
-  v1_extra:
-  - maps/entities/hyperbolic-field-platform.md
-  v1_type: project
   direction: rnd
   home: pages/projects/hyperbolic-platform.md
   visibility: public
@@ -1128,12 +1012,8 @@
   - Saccharomyces
   - дрожж
   kind: project
-  v1_type: project
   direction: rnd
   status: active
-  v1_status: draft
-  v1_extra:
-  - maps/studies/hyperbolic-saccharomyces.md
   home: pages/projects/hyperbolic-saccharomyces.md
   visibility: public
 - id: hypercomplex-hyperbolic-math
@@ -1157,10 +1037,8 @@
   - Institute of Higher Nervous Activity and Neurophysiology RAS
   - ИВНД РАН
   kind: organization
-  v1_type: institution
   direction: science
   status: unknown
-  v1_status: draft
   visibility: public
 - id: ilya-blokhin
   name: Ilya S. Blokhin
@@ -1172,10 +1050,9 @@
   - Блохин
   - Илья Блохин
   kind: person
-  v1_type: person·external
+  person_type: external
   direction: science
   status: unknown
-  v1_status: draft
   visibility: public
 - id: inspira-x
   name: Inspira-X
@@ -1186,22 +1063,15 @@
   - Инспира-Х
   - пневмограф
   kind: project
-  v1_type: project
   direction: rnd
   status: planned
-  v1_status: verified
-  v1_extra:
-  - maps/studies/inspira-x.md
-  - maps/patents/inspira-x.md
   home: pages/projects/inspira-x.md
   visibility: public
 - id: instagram-asrp-media
   name: Instagram @asrp.media
   kind: channel
-  v1_type: channel
   direction: media
   status: unknown
-  v1_status: verified
   visibility: public
 - id: irina-grivtsova
   name: Irina V. Grivtsova
@@ -1210,9 +1080,8 @@
   - Гривцова
   - Гривцовой
   kind: person
-  v1_type: person·team
+  person_type: team
   status: unknown
-  v1_status: verified
   visibility: public
 - id: jambyl-childhood-encounter
   name: Author's childhood UAP encounter in Jambul
@@ -1234,10 +1103,8 @@
   - Дубна
   - ОИЯИ
   kind: organization
-  v1_type: institution
   direction: rnd
   status: unknown
-  v1_status: verified
   visibility: public
 - id: kapusta-money
   name: Kapusta.money
@@ -1247,10 +1114,8 @@
   - Kapusta.money
   - Капуста
   kind: project
-  v1_type: project
   direction: commerce
   status: planned
-  v1_status: verified
   visibility: public
 - id: kapustin-dream-match-search
   name: Kapustin Dream Match Search AI Model
@@ -1265,10 +1130,8 @@
   - Kazpatent
   - Казпатент
   kind: organization
-  v1_type: institution
   direction: science
   status: unknown
-  v1_status: verified
   visibility: public
 - id: kokarev-pavlov-book
   name: Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024)
@@ -1289,18 +1152,14 @@
   - Media License No. KZ20VPY00087939
   - медиа-лицензия
   kind: ip-record
-  v1_type: legal-disclosure
   direction: commerce
   status: unknown
-  v1_status: draft
   visibility: public
 - id: linkedin-asrp-llc
   name: LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC
   kind: channel
-  v1_type: channel
   direction: media
   status: unknown
-  v1_status: verified
   visibility: public
   folded:
   - linkedin-asrp-second-company
@@ -1310,7 +1169,6 @@
   kind: work
   direction: education
   status: active
-  v1_status: draft
   visibility: public
 - id: market-of-magic-lecture-2020
   name: '"Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21)'
@@ -1375,10 +1233,8 @@
   name: Medium (planned per-project)
   name_ru: Medium — публикации по проектам (в планах)
   kind: channel
-  v1_type: channel
   direction: media
   status: planned
-  v1_status: verified
   visibility: public
 - id: mental-object
   name: Mental Object
@@ -1389,10 +1245,8 @@
   - ментальный объект
   - ментальных объектов
   kind: idea
-  v1_type: theory-anchor
   direction: consciousness
   status: unknown
-  v1_status: draft
   visibility: public
 - id: microelectronics
   name: Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)
@@ -1401,7 +1255,6 @@
   direction: education
   status: active
   since: 2026-06-27
-  v1_status: draft
   visibility: public
 - id: mnemonic-dream-synchronization
   name: Mnemonic Dream Synchronization Method (Banchenko)
@@ -1412,10 +1265,8 @@
   - Mnemonic Synchronization
   - мнемонической синхронизации
   kind: idea
-  v1_type: theory-anchor
   direction: science
   status: unknown
-  v1_status: draft
   home: pages/ideas/mnemonic-dream-synchronization.md
   visibility: public
 - id: mykhailo-kapustin
@@ -1424,11 +1275,10 @@
   - Kapustin
   - Капустин
   kind: person
-  v1_type: person·team
+  person_type: team
   status: unknown
   ids:
     orcid: 0009-0004-6680-7349
-  v1_status: verified
   home: pages/people/mykhailo-kapustin.md
   visibility: public
 - id: neurointerface
@@ -1450,10 +1300,8 @@
 - id: nswc-ihd-outreach
   name: NSWC IHD — LinkedIn engagement
   kind: event
-  v1_type: outreach
   direction: rnd
   status: unknown
-  v1_status: external-unverified
   visibility: public
 - id: osf
   name: Open Science Framework (OSF)
@@ -1461,18 +1309,14 @@
   - Open Science Framework
   - osf.io
   kind: organization
-  v1_type: institution
   direction: science
   status: unknown
-  v1_status: verified
   visibility: public
 - id: patrons
   name: Patrons
   kind: organization
-  v1_type: funding-source
   direction: commerce
   status: unknown
-  v1_status: verified
   visibility: public
 - id: pavlov-hyperbolic-fields-interview-2025
   name: ASRP.media interview "Hyperbolic fields and the pyramids of Giza" (2025-03-12)
@@ -1495,10 +1339,8 @@
   name: Pinterest boards (planned)
   name_ru: Доски Pinterest (в планах)
   kind: channel
-  v1_type: channel
   direction: media
   status: planned
-  v1_status: verified
   folded:
   - pinterest-hourly-automation
   visibility: public
@@ -1650,13 +1492,11 @@
   - Banchenko Business Model
   - osf.io/3k7tn
   kind: work
-  v1_type: publication
   direction: science
   status: active
   ids:
     doi: 10.31219/osf.io/3k7tn
   since: '2024-06-27'
-  v1_status: draft
   visibility: public
 - id: pub-banchenko-market
   name: Banchenko-Market — Funding for Fundamental Science via Blockchain
@@ -1665,13 +1505,11 @@
   - 10.55186/2413046X_2023_8_8_414
   - banchenko-market-nft-funding
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.55186/2413046X_2023_8_8_414
     registry_url: https://www.researchgate.net/publication/378492156
   since: '2023-08-21'
-  v1_status: verified
   home: pages/projects/pub-banchenko-market.md
   visibility: public
 - id: pub-bci-neural-review
@@ -1683,12 +1521,10 @@
   - Technological Review of BCI
   - bci-systems-and-neural-interfaces-review
   kind: work
-  v1_type: publication
   status: active
   ids:
     registry_url: https://www.researchgate.net/publication/396126506
   since: 2025
-  v1_status: verified
   visibility: public
 - id: pub-chrono-regulatory
   name: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants
@@ -1698,13 +1534,11 @@
   - Chrono-Regulatory
   - Chrono-regulatory effects of the hyperbolic field
   kind: work
-  v1_type: publication
   direction: rnd
   status: active
   ids:
     doi: 10.66082/asrp-2026-003
   since: '2026-07-19'
-  v1_status: draft
   home: pages/projects/pub-chrono-regulatory.md
   visibility: public
 - id: pub-dream-synchronisation
@@ -1719,13 +1553,11 @@
   - синхронизации сновидений
   - синхронизация сновидений
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.33140/IIMJ.02.01.06
     registry_url: https://www.researchgate.net/publication/378492219
   since: '2024-01-29'
-  v1_status: verified
   visibility: public
 - id: pub-forecasting-banchenko-technology
   name: Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
@@ -1737,13 +1569,11 @@
   - forecasting-banchenko-technology
   - Банченко-технолог
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.33425/2690-8077.1119
     registry_url: https://www.researchgate.net/publication/381995064
   since: '2024-07-04'
-  v1_status: verified
   visibility: public
 - id: pub-gms-gfs-whitepaper
   name: Technological Transformations — GMS / GFS architectural whitepaper
@@ -1753,13 +1583,11 @@
   - Technological Transformations
   - gms-gfs-architectural-whitepaper
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.33140/JIBF.03.01.03
     registry_url: https://www.researchgate.net/publication/388438082
   since: '2025-01-23'
-  v1_status: verified
   visibility: public
 - id: pub-grivtsova-stress
   name: Grivtsova stress diagnostics & management
@@ -1770,13 +1598,11 @@
   - stress diagnostics
   - Диагностика стресса по методу Гривцовой
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.58372/2835-6276.1206
     registry_url: https://www.researchgate.net/publication/394039715
   since: '2024-09-05'
-  v1_status: verified
   home: pages/projects/pub-grivtsova-stress.md
   visibility: public
 - id: pub-inspira-x-validation
@@ -1786,13 +1612,11 @@
   - 10.66082/asrp-2026-001
   - Clinical Validation of Inspira-X
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.66082/asrp-2026-001
     registry_url: https://www.researchgate.net/publication/404163473
   since: '2026-04-11'
-  v1_status: verified
   visibility: public
 - id: pub-lucid-dreaming-induction
   name: Research on methods of inducing lucid dreaming (Banchenko Algorithm)
@@ -1803,13 +1627,11 @@
   - banchenko-lucid-dreaming-induction
   - Индукция осознанных сновидений
   kind: work
-  v1_type: publication
   status: active
   ids:
     doi: 10.15761/JBN.1000134
     registry_url: https://www.researchgate.net/publication/370913525
   since: '2023-03-24'
-  v1_status: verified
   visibility: public
 - id: pub-reincarnation
   name: Reincarnation as an Object of Interdisciplinary Research
@@ -1818,13 +1640,11 @@
   - 10.66082/asrp-2026-002
   - Reincarnation as an Object of Interdisciplinary Research
   kind: work
-  v1_type: publication
   direction: science
   status: active
   ids:
     doi: 10.66082/asrp-2026-002
   since: '2026-05-17'
-  v1_status: draft
   home: pages/projects/pub-reincarnation.md
   visibility: public
 - id: public-claims
@@ -1848,12 +1668,8 @@
   - Quantum-Grade Time Deviation Sensor Array
   - qtdsa-quantum-time-deviation-sensor-array
   kind: project
-  v1_type: project
   direction: rnd
   status: planned
-  v1_status: draft
-  v1_extra:
-  - maps/studies/qtdsa.md
   home: pages/projects/qtdsa.md
   note: '"Quantum Time Deviation Sensor Array" was the README title until 2026-07-18; qtdsa-quantum-time-deviation-sensor-array
     was the planned repository name, removed the same day.'
@@ -1866,10 +1682,8 @@
   - quantum-resistant ledger
   - квантово-устойчив
   kind: idea
-  v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1_status: verified
   visibility: public
 - id: rebis
   name: Rebis
@@ -1879,10 +1693,8 @@
   - Hermes interface
   - Rebis
   kind: organization
-  v1_type: institution
   direction: rnd
   status: unknown
-  v1_status: draft
   visibility: public
 - id: ref-aspy-2020-ildis
   name: 'Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol.
@@ -2257,10 +2069,8 @@
   aliases:
   - researchgate.net/lab
   kind: channel
-  v1_type: channel
   direction: science
   status: unknown
-  v1_status: verified
   visibility: public
 - id: robotics
   name: 'Robotics: systems design of robots (course repo robotics-course, draft)'
@@ -2269,7 +2079,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: rtos-embedded-os
   name: RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)
@@ -2278,7 +2087,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: school-essays-magic-worldview-2020-2023
   name: Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)
@@ -2356,7 +2164,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1_status: draft
   visibility: public
 - id: sixth-channel-tarot-spread-article-2020
   name: Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread
@@ -2380,19 +2187,15 @@
   - SPR — Sensing Platform of Reactions
   - Sensing Platform of Reactions
   kind: idea
-  v1_type: theory-anchor
   direction: consciousness
   status: unknown
-  v1_status: draft
   visibility: public
 - id: stanford-nolan
   name: 'Stanford / Nolan Lab: claimed admin handoff, Feb 2026 (not documented)'
   name_ru: 'Stanford / Nolan Lab: заявленная «admin-передача» (admin handoff), февраль 2026 (не задокументирована)'
   kind: event
-  v1_type: outreach
   direction: rnd
   status: unknown
-  v1_status: external-unverified
   visibility: public
 - id: strategy-medical-center
   name: Medical Center / Stress Relief Center «Strategy»
@@ -2406,10 +2209,8 @@
   - Центр «Стратегия»
   - центр «Стратегия»
   kind: organization
-  v1_type: institution
   direction: rnd
   status: unknown
-  v1_status: draft
   visibility: public
 - id: study-hub
   name: study hub (memory term)
@@ -2465,7 +2266,6 @@
   kind: work
   direction: education
   status: active
-  v1_status: draft
   visibility: public
 - id: telegram-asrpmedia
   name: Telegram @asrpmedia
@@ -2478,20 +2278,16 @@
 - id: telegram-asrptech
   name: Telegram @ASRPtech
   kind: channel
-  v1_type: channel
   direction: media
   status: dormant
-  v1_status: verified
   visibility: public
 - id: telegram-electronics-md
   name: Telegram @electronics_MD
   aliases:
   - Enigma
   kind: channel
-  v1_type: channel
   direction: media
   status: active
-  v1_status: verified
   visibility: public
 - id: temporal-desynchronization
   name: Temporal-desynchronization hypothesis
@@ -2502,17 +2298,13 @@
   - временная десинхронизация
   - темпоральная десинхронизация
   kind: idea
-  v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1_status: verified
   visibility: public
 - id: tesla-business-program
   name: Tesla Business Program accreditation
   kind: ip-record
-  v1_type: accreditation
   status: unknown
-  v1_status: verified
   visibility: public
 - id: theta-hackathon-berlin
   name: Theta Network Hackathon — Berlin
@@ -2521,11 +2313,9 @@
   - Theta EuroCon
   - Theta hackathon
   kind: event
-  v1_type: event
   direction: rnd
   status: closed
   since: '2025-09-07'
-  v1_status: verified
   visibility: public
 - id: three-dimensional-time
   name: Three-Dimensional Time framework by Kletetschka
@@ -2536,52 +2326,40 @@
   - three-dimensional time
   - трёхмерное время
   kind: idea
-  v1_type: theory-anchor
   direction: rnd
   status: unknown
   ids:
     doi: 10.1142/S2424942425500045
-  v1_status: verified
   visibility: public
 - id: tiktok-arcanum12th
   name: TikTok @arcanum12th
   kind: channel
-  v1_type: channel
   direction: education
   status: planned
-  v1_status: verified
   visibility: public
 - id: tiktok-asrp-art
   name: TikTok @asrp.art
   kind: channel
-  v1_type: channel
   direction: consciousness
   status: dormant
-  v1_status: verified
   visibility: public
 - id: tiktok-asrp-media
   name: TikTok @asrp.media
   kind: channel
-  v1_type: channel
   direction: media
   status: dormant
-  v1_status: verified
   visibility: public
 - id: tiktok-asrp-science
   name: TikTok @asrp.science
   kind: channel
-  v1_type: channel
   direction: science
   status: dormant
-  v1_status: verified
   visibility: public
 - id: tiktok-asrp-tech
   name: TikTok @asrp.tech
   kind: channel
-  v1_type: channel
   direction: media
   status: active
-  v1_status: verified
   visibility: public
 - id: time-as-medicine-article-2026
   name: '"Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education…'
@@ -2634,10 +2412,8 @@
   - Proof of Concept for a New Class of Energy and Propulsion Technologies
   - UAP Proof of Concept
   kind: event
-  v1_type: event
   direction: media
   status: unknown
-  v1_status: draft
   visibility: public
 - id: uap-reverse-engineering
   name: UAP_Reverse_Engineering_Study
@@ -2648,13 +2424,8 @@
   - UAP_Reverse_Engineering_Study
   - реверс-инжиниринг UAP
   kind: project
-  v1_type: project
   direction: rnd
   status: active
-  v1_status: draft
-  v1_extra:
-  - maps/studies/uap-reverse-engineering.md
-  - maps/courses/uap-reverse-engineering.md
   home: pages/projects/uap-reverse-engineering.md
   visibility: public
 - id: udemy-denis-banchenko
@@ -2682,10 +2453,8 @@
   - U.S. Copyright Office
   - Бюро по авторским правам США
   kind: organization
-  v1_type: institution
   direction: science
   status: unknown
-  v1_status: verified
   note: The U.S. Patent and Trademark Office (USPTO) is a separate office; the id keeps the earlier combined name.
   visibility: public
 - id: vadim-chernobrov
@@ -2694,10 +2463,9 @@
   - Chernobrov
   - Чернобров
   kind: person
-  v1_type: person·external
+  person_type: external
   direction: rnd
   status: unknown
-  v1_status: verified
   visibility: public
 - id: valeria-ovseannicova
   name: Valeria A. Ovseannicova
@@ -2709,19 +2477,16 @@
   - Овсянникова
   - Овсянниковой
   kind: person
-  v1_type: person·team
+  person_type: team
   status: unknown
-  v1_status: verified
   home: pages/people/valeria-ovseannicova.md
   visibility: public
 - id: vidrush
   name: Vidrush — AI production class
   name_ru: Vidrush — класс инструментов для производства материалов с ИИ
   kind: method
-  v1_type: tooling-class
   direction: media
   status: unknown
-  v1_status: verified
   folded:
   - dohoo
   visibility: public
@@ -2729,10 +2494,8 @@
   name: VK (planned)
   name_ru: VK (в планах)
   kind: channel
-  v1_type: channel
   direction: media
   status: planned
-  v1_status: verified
   visibility: public
 - id: waverox
   name: Waverox
@@ -2760,56 +2523,42 @@
   aliases:
   - Woolf University
   kind: organization
-  v1_type: institution
   direction: education
   status: unknown
-  v1_status: draft
   visibility: public
 - id: x-asrptech
   name: X (Twitter) @ASRPtech
   kind: channel
-  v1_type: channel
   direction: media
   status: unknown
-  v1_status: verified
   visibility: public
 - id: youtube-arcanum12th
   name: YouTube @Arcanum12th
   kind: channel
-  v1_type: channel
   direction: education
   status: planned
-  v1_status: verified
   visibility: public
 - id: youtube-asrpart
   name: YouTube @ASRPart
   kind: channel
-  v1_type: channel
   direction: consciousness
   status: planned
-  v1_status: verified
   visibility: public
 - id: youtube-asrpfashion
   name: YouTube @ASRPfashion
   kind: channel
-  v1_type: channel
   direction: commerce
   status: planned
-  v1_status: verified
   visibility: public
 - id: youtube-asrpmedia
   name: YouTube @ASRPmedia
   kind: channel
-  v1_type: channel
   direction: media
   status: dormant
-  v1_status: verified
   visibility: public
 - id: youtube-asrptech
   name: YouTube @ASRPtech
   kind: channel
-  v1_type: channel
   direction: media
   status: active
-  v1_status: verified
   visibility: public

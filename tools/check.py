@@ -499,7 +499,7 @@ def status_words_check():
 
 
 def vnext_support_check(warn):
-    """ADR-0014: per-edge verdict sidecars brain/vnext-support/ (tools/vnext_support.py); warnings go to `warn`."""
+    """ADR-0014: verdict sidecars brain/vnext-support/ are retired, any file there is an error (tools/vnext_support.py)."""
     import vnext_support
     e, w = vnext_support.check(ROOT)
     warn.extend(f"vnext-support: {m}" for m in w)

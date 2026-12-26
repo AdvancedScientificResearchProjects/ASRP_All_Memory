@@ -7,7 +7,7 @@
     python3 tools/vnext_corpus.py --check    # stale/extra/missing copy, reverse(copy) == original, emit(copy) == original, exit 1 on error
     python3 tools/vnext_corpus.py --emit [--out DIR]   # step 4: rebuild the v2 tree from brain/vnext only (downgrade), compare with brain/facts
 
-Read-only for brain/facts/: the projection is migrate_vnext.forward, unchanged. Readers: vnext_events, vnext_judge, vnext_support.
+Read-only for brain/facts/: the projection is migrate_vnext.forward, unchanged. Readers: vnext_events, vnext_judge.
 --emit never writes brain/facts: without --out it emits to a temp dir and compares; with --out DIR it writes DIR/brain/facts/*.yaml
 (DIR must be outside brain/facts). The switch flag is rules/vnext-switch.yaml (canonical: v2|vnext); while it is v2 nothing else changes.
 canonical: vnext (enabled): the copy is materialize(forward(brain/facts), replay(brain/vnext-edge-events.jsonl)), so a write
