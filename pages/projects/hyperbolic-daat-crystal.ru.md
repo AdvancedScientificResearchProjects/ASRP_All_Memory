@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследование кристалла DAAT**
 
-> Нейрон `hyperbolic-daat-crystal` · вид `project` · публичных фактов: 3 (1 задокументировано, 0 заявлено, 1 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-daat-crystal.ru.md)
+> Нейрон `hyperbolic-daat-crystal` · вид `project` · публичных фактов: 3 (1 задокументировано, 0 заявлено, 1 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-daat-crystal.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#исследование-daat-crystal--hyperbolic-daat-crystal) · [хронология](../chronology.ru.md) (событий с датой: 1)
 

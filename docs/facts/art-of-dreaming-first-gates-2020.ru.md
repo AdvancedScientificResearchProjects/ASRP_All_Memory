@@ -4,7 +4,7 @@
 
 # Курс «Искусство сновиденья — Первые врата» (2020-06-27 — 2020-08-08) и фрагменты его лекций — факты
 
-Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы подтверждают формулировку. При цитировании указывайте дату факта. Дата проверки и срок следующей проверки указаны отдельно.
+Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы подтверждают формулировку. Для цитирования выбирайте записи, разрешённые для внешнего использования. Сохраняйте указанные оговорки и приводите дату факта. Дата проверки и срок следующей проверки указаны отдельно.
 
 <a id="f-art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage"></a>
 <a id="art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage"></a>
@@ -382,7 +382,7 @@ The lecture gives a long textbook-style account of the pineal gland: size not ab
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L43
-- **Состояние источника** https://www.frontiersin.org/articles/10.3389/fncom.2017.00048/full: страница перемещена · проверено 26 декабря 2026 г.
+- **Состояние источника** https://www.frontiersin.org/articles/10.3389/fncom.2017.00048/full: Материал перенесён на https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2017.00048/full (проверено 2026-12-26)
 - **Заменяет:** `art-of-dreaming-first-gates-2020.eleven-dimensions-thesis@2020-09-28`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Идеи](README.ru.md) › **Синхронизация снов: мнемонический метод Банченко**
 
-> Нейрон `mnemonic-dream-synchronization` · вид `idea` · публичных фактов: 1 (0 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/mnemonic-dream-synchronization.ru.md)
+> Нейрон `mnemonic-dream-synchronization` · вид `idea` · публичных фактов: 1 (0 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/mnemonic-dream-synchronization.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

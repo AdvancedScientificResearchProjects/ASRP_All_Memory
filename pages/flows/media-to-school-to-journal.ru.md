@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Потоки](README.ru.md) › **Поток: медиа, школа и журнал**
 
-> Нейрон `media-to-school-to-journal` · вид `flow` · публичных фактов: 1 (0 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/media-to-school-to-journal.ru.md)
+> Нейрон `media-to-school-to-journal` · вид `flow` · публичных фактов: 1 (0 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/media-to-school-to-journal.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

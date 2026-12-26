@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследование гиперболического поля на рыбьей икре**
 
-> Нейрон `hyperbolic-fish-caviar` · вид `project` · публичных фактов: 3 (2 задокументировано, 0 заявлено, 0 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-fish-caviar.ru.md)
+> Нейрон `hyperbolic-fish-caviar` · вид `project` · публичных фактов: 3 (2 задокументировано, 0 заявлено, 0 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-fish-caviar.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > [История исследования](../../views/ru/evolution/study-hyperbolic-fish-caviar.md)
 

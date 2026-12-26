@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Banchenko-Market: финансирование фундаментальной науки через блокчейн**
 
-> Нейрон `pub-banchenko-market` · вид `work` · публичных фактов: 13 (11 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/pub-banchenko-market.ru.md)
+> Нейрон `pub-banchenko-market` · вид `work` · публичных фактов: 13 (11 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/pub-banchenko-market.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#статья-banchenko-market--pub-banchenko-market) · [хронология](../chronology.ru.md) (событий с датой: 1)
 

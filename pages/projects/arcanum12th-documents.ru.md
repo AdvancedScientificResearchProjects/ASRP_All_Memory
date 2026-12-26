@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Документы школы Arcanum12th — тексты школы как уголок знаний**
 
-> Нейрон `arcanum12th-documents` · вид `work` · публичных фактов: 39 (4 задокументировано, 35 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/arcanum12th-documents.ru.md)
+> Нейрон `arcanum12th-documents` · вид `work` · публичных фактов: 39 (4 задокументировано, 35 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/arcanum12th-documents.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#документы-школы-arcanum12th--arcanum12th-documents)
 

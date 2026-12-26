@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Реинкарнация как объект междисциплинарного исследования**
 
-> Нейрон `pub-reincarnation` · вид `work` · публичных фактов: 8 (6 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/pub-reincarnation.ru.md)
+> Нейрон `pub-reincarnation` · вид `work` · публичных фактов: 8 (6 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/pub-reincarnation.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#статья-о-реинкарнации-asrpscience-002--pub-reincarnation) · [хронология](../chronology.ru.md) (событий с датой: 1) · научный контекст: [Реинкарнация](../context/reincarnation-cases.ru.md)
 
@@ -65,7 +65,7 @@ visibility: public
 
 - Экспериментальной проверки. В статье сказано, что у предложенной метафизической модели её нет [f:pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.speculative-disclaimer).
 - Предсказательной силы Таро. В статье такого утверждения нет [f:pub-reincarnation.tarot-section-no-predictive-claim](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.tarot-section-no-predictive-claim).
-- Нового опыта. Статья лишь ссылается на результаты других работ ASRP [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.structure-five-aspects).
+- Нового эксперимента. Статья не описывает его, а лишь ссылается на результаты других работ ASRP [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.ru.md#pub-reincarnation.structure-five-aspects).
 
 ## Что не задокументировано
 

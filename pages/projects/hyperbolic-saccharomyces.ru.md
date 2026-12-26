@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследование гиперболического поля на дрожжах**
 
-> Нейрон `hyperbolic-saccharomyces` · вид `project` · публичных фактов: 49 (22 задокументировано, 22 заявлено, 4 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-saccharomyces.ru.md)
+> Нейрон `hyperbolic-saccharomyces` · вид `project` · публичных фактов: 49 (22 задокументировано, 22 заявлено, 4 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-saccharomyces.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#исследование-дрожжей-saccharomyces-cerevisiae--hyperbolic-saccharomyces) · [хронология](../chronology.ru.md) (событий с датой: 3) · научный контекст: [Эксперименты с гиперболическим полем](../context/hyperbolic-field-bioeffects.ru.md), [Оценка изображений моделью компьютерного зрения в экспериментах ASRP](../context/llm-blind-image-scoring.ru.md)
 

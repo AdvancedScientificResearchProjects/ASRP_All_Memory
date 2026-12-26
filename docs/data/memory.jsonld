@@ -19547,7 +19547,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L17",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-ecosystem-map.uk-reinstatement-claim",
@@ -24981,7 +24981,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-uk-entity"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-25",
    "alternateName": "asrp:fact/asrp-uk-entity.mf15-uk",
@@ -38085,7 +38085,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475",
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-25",
    "alternateName": "asrp:fact/pub-gms-gfs-whitepaper.marketing-date-oct-2024",

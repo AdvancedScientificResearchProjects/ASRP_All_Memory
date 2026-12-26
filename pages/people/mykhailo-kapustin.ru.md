@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Люди](README.ru.md) › **Михаил Капустин**
 
-> Нейрон `mykhailo-kapustin` · вид `person` · публичных фактов: 3 (1 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/mykhailo-kapustin.ru.md)
+> Нейрон `mykhailo-kapustin` · вид `person` · публичных фактов: 3 (1 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/mykhailo-kapustin.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

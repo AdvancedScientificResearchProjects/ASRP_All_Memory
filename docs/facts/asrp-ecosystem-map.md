@@ -908,7 +908,7 @@ The ecosystem README no longer counts 7 research studies: it lists 5 public stud
 Original claim refuted. Correction — The UK entity is dissolved; no reinstatement is documented.
 
 - **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L17
 - **Say (EN):** Original claim refuted. Correction — The UK entity is dissolved; no reinstatement is documented.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британское юрлицо ликвидировано; восстановление не документировано.
 - **Replaces:** `asrp-ecosystem-map.uk-reinstatement-claim@2026-11-20`

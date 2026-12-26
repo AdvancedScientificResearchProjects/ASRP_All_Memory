@@ -15,9 +15,9 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Inspira-X**
 
-> Нейрон `inspira-x` · вид `project` · публичных фактов: 4 (2 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/inspira-x.ru.md)
+> Нейрон `inspira-x` · вид `project` · публичных фактов: 4 (2 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/inspira-x.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
-> См. также: [определение](../definitions.ru.md#inspira-x--inspira-x) · [хронология](../chronology.ru.md) (событий с датой: 1)
+> См. также: [определение](../definitions.ru.md#inspira-x--inspira-x) · [хронология](../chronology.ru.md) (событий с датой: 1) · [контекст исследований](#контекст-исследований)
 
 > [История исследования](../../views/ru/evolution/study-inspira-x.md)
 
@@ -61,7 +61,7 @@ Inspira-X — проект ASRP. В названии нейрона он опи�
 - Проценты в таблицах не сходятся с приведёнными в статье значениями [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.c18-percent).
 - Дата в шапке и год в DOI расходятся [f:pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.journal-record-2026-04-11).
 - В статье заявлен эффект, «практически недостижимый другими методами», при этом группа сравнения не описана [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3).
-- В README экосистемы ASRP краудфандинг Inspira-X указан как запланированный, запуск не указан [f:asrp-ecosystem-map.components-planned-3](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.components-planned-3).
+- В README экосистемы ASRP краудфандинг Inspira-X указан как запланированный, а не как запущенный [f:asrp-ecosystem-map.components-planned-3](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.components-planned-3).
 
 ## Чего материалы не показывают
 - В статье о пилоте нет записей с самого устройства [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.no-device-signal-in-article).

@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследование обратной разработки UAP**
 
-> Нейрон `uap-reverse-engineering` · вид `project` · публичных фактов: 35 (15 задокументировано, 15 заявлено, 5 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/uap-reverse-engineering.ru.md)
+> Нейрон `uap-reverse-engineering` · вид `project` · публичных фактов: 35 (15 задокументировано, 15 заявлено, 5 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/uap-reverse-engineering.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#исследование-uap-reverse-engineering--uap-reverse-engineering) · [хронология](../chronology.ru.md) (событий с датой: 2) · научный контекст: [Наблюдение в небе над Таразом (1998) и архивы UAP](../context/taraz-sighting-and-archives.ru.md), [Сессия ECP с перципиентами](../context/uap-ecp-percipient-protocol.ru.md), [Фрагмент UAP-FRAG-001](../context/uap-fragment-material-analysis.ru.md)
 

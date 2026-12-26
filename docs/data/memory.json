@@ -5036,7 +5036,7 @@
    "say_en": "Original claim refuted. Correction — The UK entity is dissolved; no reinstatement is documented.",
    "say_ru": "Исходное утверждение опровергнуто. Поправка — Британское юрлицо ликвидировано; восстановление не документировано.",
    "short_id": "asrp:fact/asrp-ecosystem-map.uk-reinstatement-claim",
-   "source": "[source held in a closed ASRP repository]",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L17",
    "source_check_complete": true,
    "source_state": [
     {
@@ -5046,7 +5046,7 @@
     }
    ],
    "source_support": "supports",
-   "source_url": "source held in a closed ASRP repository",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L17",
    "status": "refuted",
    "status_label": "refuted",
    "supersedes": "asrp-ecosystem-map.uk-reinstatement-claim@2026-11-20",
@@ -11634,7 +11634,7 @@
    "say_en": "Original claim refuted. Correction — The UK entity was dissolved on 26 March 2019 (Companies House). The earlier statement that it is being reinstated is refuted.",
    "say_ru": "Исходное утверждение опровергнуто. Поправка — Британская компания ликвидирована 26 марта 2019 года (Companies House). Прежнее заявление о том, что её восстанавливают, опровергнуто.",
    "short_id": "asrp:fact/asrp-uk-entity.mf15-uk",
-   "source": "[source held in a closed ASRP repository]",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23",
    "source_check_complete": true,
    "source_state": [
     {
@@ -11644,7 +11644,7 @@
     }
    ],
    "source_support": "partial",
-   "source_url": "source held in a closed ASRP repository",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23",
    "status": "refuted",
    "status_label": "refuted",
    "supersedes": "asrp-uk-entity.mf15-uk@2026-12-24",
@@ -27641,7 +27641,7 @@
    "say_en": "Not for outside use (status: stated): The GMS/GFS whitepaper was published as a journal article on 23 January 2025 (submitted 11 December 2024). October 2024 is the date of its preprint: the OSF record gives 7 October 2024. Do not give October 2024 as the date of the journal article.",
    "say_ru": "Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован как журнальная статья 23 января 2025 года (подан 11 декабря 2024). Октябрь 2024 — это дата препринта: в записи OSF стоит 7 октября 2024 года. Не называйте октябрь 2024 датой журнальной статьи.",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.marketing-date-oct-2024",
-   "source": "[source held in a closed ASRP repository]",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475",
    "source_check_complete": true,
    "source_state": [
     {
@@ -27656,7 +27656,7 @@
     }
    ],
    "source_support": "partial",
-   "source_url": "source held in a closed ASRP repository",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475",
    "status": "stated",
    "status_label": "stated",
    "supersedes": "pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-24",

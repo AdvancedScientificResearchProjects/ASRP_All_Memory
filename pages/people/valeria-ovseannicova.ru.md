@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Люди](README.ru.md) › **Валерия Овсянникова**
 
-> Нейрон `valeria-ovseannicova` · вид `person` · публичных фактов: 1 (0 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/valeria-ovseannicova.ru.md)
+> Нейрон `valeria-ovseannicova` · вид `person` · публичных фактов: 1 (0 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/valeria-ovseannicova.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

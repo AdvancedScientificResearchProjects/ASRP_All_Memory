@@ -4,7 +4,7 @@
 
 # Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives — факты
 
-Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы подтверждают формулировку. При цитировании указывайте дату факта. Дата проверки и срок следующей проверки указаны отдельно.
+Карточка сформирована автоматически. Статус «задокументировано» означает, что утверждение есть в документе. Поддержка источников показывает, в какой мере прочитанные материалы подтверждают формулировку. Для цитирования выбирайте записи, разрешённые для внешнего использования. Сохраняйте указанные оговорки и приводите дату факта. Дата проверки и срок следующей проверки указаны отдельно.
 
 <a id="f-crystals-chakras-article-2025.en-file-is-russian"></a>
 <a id="crystals-chakras-article-2025.en-file-is-russian"></a>
@@ -184,7 +184,7 @@ The article itself states limits: measurements at chakra sites suffer from diffe
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L105
-- **Состояние источника** https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML: автоматическая проверка не выполнена · проверено 26 декабря 2026 г.
+- **Состояние источника** https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML: Пока не проверено
 - **Заменяет:** `crystals-chakras-article-2025.pmc8981232-identified@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

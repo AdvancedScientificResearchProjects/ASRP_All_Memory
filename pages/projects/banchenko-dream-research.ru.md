@@ -19,7 +19,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследования сновидений Банченко**
 
-> Нейрон `banchenko-dream-research` · вид `project` · публичных фактов: 11 (8 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/banchenko-dream-research.ru.md)
+> Нейрон `banchenko-dream-research` · вид `project` · публичных фактов: 11 (8 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/banchenko-dream-research.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#исследование-сновидений--banchenko-dream-research) · [хронология](../chronology.ru.md) (событий с датой: 1) · научный контекст: [Синхронизация снов](../context/dream-synchronisation.ru.md)
 

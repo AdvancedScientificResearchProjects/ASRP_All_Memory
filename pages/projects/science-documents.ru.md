@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Документы ASRP.science: статьи журнала как раздел базы знаний**
 
-> Нейрон `science-documents` · вид `work` · публичных фактов: 13 (2 задокументировано, 11 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/science-documents.ru.md)
+> Нейрон `science-documents` · вид `work` · публичных фактов: 13 (2 задокументировано, 11 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/science-documents.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#документы-asrpscience--science-documents)
 

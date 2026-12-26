@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **QTDSA (Quantum-Grade Time Deviation Sensor Array): массив датчиков отклонения времени**
 
-> Нейрон `qtdsa` · вид `project` · публичных фактов: 26 (7 задокументировано, 14 заявлено, 4 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/qtdsa.ru.md)
+> Нейрон `qtdsa` · вид `project` · публичных фактов: 26 (7 задокументировано, 14 заявлено, 4 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/qtdsa.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#qtdsa--qtdsa) · научный контекст: [Концепция массива генераторов QTDSA](../context/time-deviation-qtdsa.ru.md)
 

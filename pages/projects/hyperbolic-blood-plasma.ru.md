@@ -20,7 +20,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследование гиперболического поля на плазме крови**
 
-> Нейрон `hyperbolic-blood-plasma` · вид `project` · публичных фактов: 42 (18 задокументировано, 17 заявлено, 6 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-blood-plasma.ru.md)
+> Нейрон `hyperbolic-blood-plasma` · вид `project` · публичных фактов: 42 (18 задокументировано, 17 заявлено, 6 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-blood-plasma.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#исследование-плазмы-крови--hyperbolic-blood-plasma) · [хронология](../chronology.ru.md) (событий с датой: 2) · научный контекст: [Эксперименты с гиперболическим полем](../context/hyperbolic-field-bioeffects.ru.md), [Оценка изображений моделью компьютерного зрения в экспериментах ASRP](../context/llm-blind-image-scoring.ru.md)
 

@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Исследование Глобальной системы прогнозирования (GFS)**
 
-> Нейрон `global-forecasting-system` · вид `study` · публичных фактов: 2 (1 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/global-forecasting-system.ru.md)
+> Нейрон `global-forecasting-system` · вид `study` · публичных фактов: 2 (1 задокументировано, 1 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/global-forecasting-system.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#исследование-gfs--global-forecasting-system)
 
