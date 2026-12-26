@@ -20,7 +20,7 @@ sources:
   s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
   s-1a1859107c0a8b1f6e53ecf53cb08517bd1ad680158970ee2203d0214ac66b5b: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
   s-b2e3a03b62433274518b041dfbe907b7e2ac0fd55c122a13db997934f40ae774: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
-  s-5c0e6e8fef0f1c585ba74719a00c91786a095dd93d66bc2e0aa3e29222c0b612: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:85-87
+  s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   s-5824750fab8c83f97c2a19cc5daa1f153c3462d456e6074189fde2783332affe: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
   s-02ed72b264e5daa7b9bd210c982aec5dec7f03588a223bac79588d9c8612aaa7: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:119
   s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
@@ -391,7 +391,7 @@ statements:
     note: 'New version 2026-12-24: pointer :111 -> :115; the interview calls the work with Blokhin joint, so he is not an
       outside researcher here.'
 - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks
-  revision: ce8f816b6fd840408eb3f4a992afbaab9ee6dc9ac7d3fc47994b2fdeab32bde4
+  revision: 703272ffb03a775d9a5234fd7b852b5ebaa8bf226b97b9c99da0b2ad3e669dc0
   order:
   - id
   - claim
@@ -410,35 +410,33 @@ statements:
   - note
   assertion:
     claim: Banchenko announces a study that "will overturn the understanding of the value of dreams" and says "an entire new
-      generation of dream books will appear with very high accuracy and value"; asked for a forecast of the dreams market,
-      he also says that "new treatment methods are already appearing for diseases without medication through sleep correction".
+      generation of dream books will appear with very high accuracy and value"; he also forecasts "new treatment methods ...
+      for diseases without medication through sleep correction".
     status: stated
     external: 'no'
-    say_en: The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment
-      methods are already appearing are unproven; do not repeat.
-    say_ru: Прогноз из интервью 2024 года о сонниках «с очень высокой точностью» и утверждение, что методики лечения без лекарств
-      уже появляются, не доказаны; не повторять.
+    say_en: Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
+    say_ru: Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-12-25'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
     supersedes: press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-5c0e6e8fef0f1c585ba74719a00c91786a095dd93d66bc2e0aa3e29222c0b612
+      source_id: s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5824750fab8c83f97c2a19cc5daa1f153c3462d456e6074189fde2783332affe
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -448,11 +446,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: The shortened treatment quote had left out "are already appearing"; the speaker states
-      this as a present fact, not a forecast (article.en.md:87), so the claim and both say lines were corrected. The source
-      range is narrowed from lines 83-87 to 85-87 (the question about the forecast and the answer); line 91 (the announced
-      study and the dream books) stays.'
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: pointer added for the dream-book quote.'
 - id: press-2024-06-10-economy-of-dreams.padova-contact
   revision: 819f7b43f4f2b934a519359b457dbd3298527afff3a06fc5311e683ccbf4c8cc
   order:
@@ -552,4 +547,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: pointer :43 -> :47.'
-checksum: 11b158a4e0669d43befe61da938c50d929008c1e9be7260a38fa146fe0374a22
+checksum: aa2a79985e413d738546990adb4d6c10d6bbe6810982b3db9ab163c043bc838d

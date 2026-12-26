@@ -21,9 +21,9 @@ facts:
 - id: banchenko-market.first-appearance
   claim: The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the
     item "Lucid Dreams Will Be Studied in Russia", dated 2022-01-18 in the archive (its original page is only a probable match);
-    the Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow
-    Economic Journal article on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of
-    that article.
+    the same item announces the release of an NFT token (printed there as "NTF token"). The Digital Report article by Banchenko
+    follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article on the "Banchenko
+    market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.
   status: proven
   source: sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:5
   also:
@@ -34,16 +34,17 @@ facts:
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p18
   as_of: '2022-01-18'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: caveat
   say_en: In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are
     dated January 2022; the journal article on the "Banchenko market" was published in August 2023.
   say_ru: В архиве прессы ASRP самые ранние найденные тексты о финансировании исследований осознанных сновидений и о связанном
     с ним NFT-токене датированы январём 2022 года; журнальная статья о «рынке Банченко» (Banchenko market) вышла в августе
     2023 года.
-  supersedes: banchenko-market.first-appearance@2022-01-25
+  supersedes: banchenko-market.first-appearance@2022-01-18
   origin: sleep:B1
   verified_by: agent:relready-2026-12-25
   note: 'New version 2026-12-25: Earliest text corrected: 2022-01-25 (Digital Report) -> 2022-01-18 (press item on own funds
     and an NFT token); the January 2022 texts speak of funding and a token, not of a market, so say_en and say_ru are narrowed;
-    the closed reference is replaced by public ones for every part.'
+    the closed reference is replaced by public ones for every part. New version 2026-12-26: The claim now names the NFT token
+    announced in the item of 2022-01-18 (article.en.md:13), which say_en and say_ru already mentioned.'

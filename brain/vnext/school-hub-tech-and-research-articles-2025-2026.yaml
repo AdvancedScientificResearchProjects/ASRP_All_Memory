@@ -306,7 +306,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
-  revision: 52aca92e61be8edd20850ea1e405b52312a84bdc38dfbd4ee53c5970b5108f18
+  revision: 0bbc22026a9d9c46cbb54e888b80462276ea6622401403ef8c46fb6d0dc30f94
   order:
   - id
   - claim
@@ -330,17 +330,17 @@ statements:
     status: proven
     external: caveat
     say_en: According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested
-      Google ADK in educational scenarios and built a prototype knowledge-assessment system, and LLM agents were by then already
-      supporting students on the Arcanum12th platform.
+      Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by
+      then already supporting students on the Arcanum12th platform.
     say_ru: По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала
       Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали
       ученикам на платформе Arcanum12th.
   qualifiers:
     as_of: '2025-10-16'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09
+    supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16
   measurement: {}
   evidence:
     source:
@@ -376,7 +376,8 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: As_of 2026-07-09 → 2025-10-16 (date of the article record); the say lines now give that
       date and attribute both statements to the article, so "already" is not read as the state of today; what was tested is
-      Google ADK, as the source says.'
+      Google ADK, as the source says. New version 2026-12-26: Say_en: "built a prototype" → "was building a prototype", as
+      the article and say_ru have it.'
 - id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
   revision: bf34ba19640fa34f12ad5e4a8edefeb794c30ecfe702e1bf12b05269eeee3160
   order:
@@ -789,4 +790,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: School line re-read at 52d1e4f; blog table read in the deep study (verify/src-13.yaml, pass).
-checksum: d584100d11d75092aead8175ca33b0863cfff561b3337cca0c7b2f1d1bf5f422
+checksum: ea7ec224b3145928d5e740a99e208c5ad529c386ce6870df81e1c97d773d6249

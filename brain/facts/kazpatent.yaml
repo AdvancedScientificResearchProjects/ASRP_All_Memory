@@ -43,17 +43,16 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub"}
   source: sources/legal/patents-hub/README.md:23
   as_of: '2026-06-06'
-  checked: '2026-12-25'
+  checked: '2026-12-21'
   external: caveat
-  say_en: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment
-    to the company is documented (as of 6 June 2026).
-  say_ru: Хаб патентов ASRP указывает, что заявки поданы исследователями ASRP как физическими лицами и что передача прав компании
-    не задокументирована (на 6 июня 2026 года).
+  say_en: "The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and
+    the authority to dispose of each application are established by each application's own documents; a confirmed chain of
+    title is not presented in this overview."
+  say_ru: "Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия
+    на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не
+    представлена."
   origin: agent:2026-12-21
-  supersedes: kazpatent.filed-by-individuals-no-assignment@2026-06-06
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Say_en/say_ru brought to the literal words of README.md:23 with their date; the sentence
-    on applicants, authority to dispose and chain of title was removed because the cited source does not contain it.'
+  supersedes: null
 - id: kazpatent.no-grant-documented
   claim: The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents
     (as of each card's source date, latest stage date 2026-07-14).

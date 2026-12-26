@@ -64,9 +64,7 @@ and two Astana Hub posts that could not be opened [f:astanahub-asrp-blog-posts.w
 **Repetition.** Much outside material retells ASRP's own: the pet-project article reappears on Astana Hub, tproger retells
 two ASRP.media interviews, the insomnia explainer runs twice [f:asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21).
 
-**Gaps.** A search on 2026-11-21 found no outside coverage of the 2026 research (DAAT crystal, yeast, plasma, plants, Inspira-X,
-the UAP study, the journal); much coverage (lamps, melatonin, crypto, lunar programme, Atlantis, extraterrestrials) has no ASRP
-research behind it [f:asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21).
+**Gaps.** An agent’s comparison on 2026-11-21 found no outside coverage of the hyperbolic-field, DAAT, Inspira-X or UAP research, or of the journal. The ASRP press archive as extended on 2026-12-19 had no entries on the hyperbolic-field, DAAT or Inspira-X research. [f:asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21).
 
 **Public claims.** The claims from these items are registered with their support status; none of the
 medical claims is supported. See the public claims register ([`views/claims.md`](../../views/claims.md))

@@ -206,12 +206,17 @@ facts:
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nasa2023.md:14
   - https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf
   as_of: '2023-09-14'
-  checked: '2026-11-21'
+  checked: '2026-12-26'
   external: caveat
-  say_en: 'NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).'
-  say_ru: 'NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).'
-  supersedes: null
+  say_en: 'NASA, 2023: "At this point there is no reason to conclude that existing UAP reports have an extraterrestrial source"
+    (p. 35).'
+  say_ru: 'NASA, 2023: «На данный момент нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник»
+    (с. 35).'
+  supersedes: uap-literature-base.nasa-2023-no-et-source@2023-09-14
   origin: agent:2026-11-21
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-26: The quotation in say_en and say_ru is given with its opening words "At this point", as in
+    the claim.'
 - id: uap-literature-base.odni-report-counts
   claim: ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US government sources, 80 with multiple sensors,
     one identified as a deflating balloon; the 2022 annual report counted 510 reports as of 30 Aug 2022, of which 163 of the

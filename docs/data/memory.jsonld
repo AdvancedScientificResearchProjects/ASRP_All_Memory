@@ -3689,7 +3689,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-daat-crystal.current-status"
      },
-     "value": "2027-06-23"
+     "value": "2027-06-22"
     },
     {
      "@type": "PropertyValue",
@@ -3697,15 +3697,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-daat-crystal.definition"
      },
-     "value": "current"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "next_review_at",
-     "valueReference": {
-      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-daat-crystal.definition"
-     },
-     "value": "2027-06-23"
+     "value": "unverifiable"
     },
     {
      "@type": "PropertyValue",
@@ -7209,7 +7201,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-banchenko-market.what-it-is"
      },
-     "value": "2027-12-25"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -7257,7 +7249,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-chrono-regulatory.caveat-affiliation-proprietary"
      },
-     "value": "2027-12-25"
+     "value": "2027-11-20"
     },
     {
      "@type": "PropertyValue",
@@ -10401,7 +10393,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-stumbrys-2012-induction-review.finding"
      },
-     "value": "2027-11-21"
+     "value": "2027-12-26"
     },
     {
      "@type": "PropertyValue",
@@ -11873,7 +11865,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.patrons-and-course-loop"
      },
-     "value": "2027-06-23"
+     "value": "2027-05-20"
     },
     {
      "@type": "PropertyValue",
@@ -18667,20 +18659,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded"
    },
    "identifier": "asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded",
-   "text": "Not for outside use (status: stated): As of 2026-12-11 the ecosystem page stated that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation; the README and the research-and-IP page already said that the DARPA item is portal access, not an award. Since 2026-12-21 the ecosystem page calls the Tesla item a registration in a customer programme, not an endorsement, and the research-and-IP page says it is not an accreditation. Both on 2026-12-11 and on 2026-12-24 the three pages graded both items NOT VERIFIED, and as of 2026-12-24 the market pages find no public source for the DARPA access being 'already active'.",
+   "text": "Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for 'already active'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L25",
-   "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L772",
+   "dateCreated": "2026-12-09",
+   "dateModified": "2026-12-09",
    "alternateName": "asrp:fact/asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -18719,13 +18711,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy"
    },
    "identifier": "asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy",
-   "text": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, with no dated forecast published, and itself grades the statement NOT VERIFIED; the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, names B2G and B2B forecasts as a monetisation target and says no B2B/B2G contract is signed yet; the related research and code records are closed ASRP materials.",
+   "text": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed ASRP materials.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L109",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L637",
    "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -18901,20 +18893,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-pages-limit-their-own-claims"
    },
    "identifier": "asrp-ecosystem-map.kc-pages-limit-their-own-claims",
-   "text": "Not for outside use (status: stated): Several pages limit their own statements: the README, as read on 2026-12-24, says that no recognised revenue is published, that no B2B/B2G contract is signed and that it makes no clinical or regulatory claims, and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.",
+   "text": "Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/claims.yaml#L1884",
-   "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "dateCreated": "2026-12-09",
+   "dateModified": "2026-12-09",
    "alternateName": "asrp:fact/asrp-ecosystem-map.kc-pages-limit-their-own-claims",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -19187,20 +19179,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m"
    },
    "identifier": "asrp-ecosystem-map.model-repo-portfolio-1-81m",
-   "text": "Model estimate in the ecosystem valuation page: the measured repository portfolio, which the page counts as 17 sibling repositories plus the ecosystem repo, has a cost basis of 1.81 million USD (cost approach plus published P50 values of the sibling repositories' own valuation models, 2026-12-01, tools/ecosystem_valuation.py; the page gives 1.03 million as newly measured in that run). This is a cost basis, not a market value.",
+   "text": "Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L30",
    "dateCreated": "2026-12-01",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp-ecosystem-map.model-repo-portfolio-1-81m",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -19421,13 +19413,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters"
    },
    "identifier": "asrp-ecosystem-map.six-clusters",
-   "text": "The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (self-published journal with peer review not documented, research repositories, 7 patent applications by ASRP researchers in 6 families, none granted, and 3 US copyright registrations); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).",
+   "text": "The ecosystem map names six core clusters: Education (Arcanum12th platform, Telegram bot, courses); Science (journal, research repositories, IP portfolio); Media (official outlet); R&D / Deep Tech (UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System, ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L37-L44",
-   "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L39",
+   "dateCreated": "2026-11-20",
+   "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/asrp-ecosystem-map.six-clusters",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -19499,20 +19491,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-product-revenue-38240"
    },
    "identifier": "asrp-ecosystem-map.stated-product-revenue-38240",
-   "text": "The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending; 3 of the 10 below full price / on prepayment terms, so the README puts the crystal part at no more than 35,000 USD) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
+   "text": "The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L32",
    "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-ecosystem-map.stated-product-revenue-38240",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -22313,7 +22305,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/README.md#L17-L88",
    "dateCreated": "2026-11-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/asrp-media.coverage-gaps-2026-11-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -22879,13 +22871,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.outside-voices-register"
    },
    "identifier": "asrp-media.outside-voices-register",
-   "text": "Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin), a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution is unclear.",
+   "text": "Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin), a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution is unclear. Apart from that passage, no statement of support for ASRP's own methods by an outside researcher was found in these texts.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L23-L24",
    "dateCreated": "2025-12-09",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/asrp-media.outside-voices-register",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -23015,7 +23007,7 @@
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-07-09",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/asrp-media.site-about-scope",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -24287,16 +24279,16 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L149",
+   "citation": "https://doi.org/10.66082/asrp-2026-003",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/asrp-science.003-patent-holder-wording",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -24959,20 +24951,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark"
    },
    "identifier": "asrp-trademark-kz-94456.logo-mark",
-   "text": "A caption in an ASRP.media article says the ASRP logo is an officially registered trademark, certificate No. 94456, issued by the RGP National Institute of Intellectual Property of the Ministry of Justice of the Republic of Kazakhstan, 2024-09-30. It concerns the logo, not a product.",
+   "text": "KZ trademark No. 94456 (RGP National Institute of Intellectual Property, Ministry of Justice of KZ, 2024-09-30) covers the ASRP logo, not a product (verified media-documents/asrpart 2026-07-14).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-trademark-kz-94456"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L43",
    "dateCreated": "2024-09-30",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/asrp-trademark-kz-94456.logo-mark",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part",
     "external use: ok"
    ]
   },
@@ -25089,13 +25081,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-roles-stated"
    },
    "identifier": "asrp.team-roles-stated",
-   "text": "Not for outside use (status: stated): As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with the public team page it names as its source.",
+   "text": "Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp.team-roles-stated",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -25147,7 +25139,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L21",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/asrp.whitepaper-seven-coauthors",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -25557,13 +25549,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-market.md#banchenko-market.first-appearance"
    },
    "identifier": "banchenko-market.first-appearance",
-   "text": "The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the item \"Lucid Dreams Will Be Studied in Russia\", dated 2022-01-18 in the archive (its original page is only a probable match); the Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article on the \"Banchenko market\" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.",
+   "text": "The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the item \"Lucid Dreams Will Be Studied in Russia\", dated 2022-01-18 in the archive (its original page is only a probable match); the same item announces the release of an NFT token (printed there as \"NTF token\"). The Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article on the \"Banchenko market\" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-market"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/meta.yaml#L5",
    "dateCreated": "2022-01-18",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/banchenko-market.first-appearance",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -26545,20 +26537,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/daat-crystal.md#daat-crystal.current-status"
    },
    "identifier": "daat-crystal.current-status",
-   "text": "No verified state: the ecosystem map reports 10 DAAT crystals booked with shipment pending, and separately says that crystals were acquired by the executive cohort of an unnamed financial institution for a pilot in the testing phase (both owner-stated, not verified); as read on 2026-12-24, the map contains no delivery record.",
+   "text": "No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-daat-crystal"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46",
    "dateCreated": "2026-12-24",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/daat-crystal.current-status",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -26571,20 +26563,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/daat-crystal.md#daat-crystal.definition"
    },
    "identifier": "daat-crystal.definition",
-   "text": "DAAT Crystal: a product name in the public ASRP ecosystem map, which describes it as a stack of crystal + Inspira-X + neurointerface [stated], links it to the patent applications KZ 2025/1095.1 (FBHFS) and KZ 2026/0347.1 (ASRP.drift), neither granted, and says that no results are published. The asrp.tech project pages read on 2026-12-25 present a DAAT Crystal study, not a product, and do not mention the stack. No spelled-out form of DAAT as an abbreviation was found in the public ASRP repositories searched on 2026-12-25; a school text dated 2020-10-21 uses the name \"DAAT or Artificial Sephira\" for an auction and shows a \"Crystal DAAT Ver. 2.0\", without saying whether it is the same product.",
+   "text": "DAAT Crystal: product name of a 'crystal' based on FBHFS; the stack crystal + Inspira-X + neurointerface is [stated] by the website; the expansion of DAAT is not found in the corpus.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-daat-crystal"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115",
-   "dateCreated": "2026-12-25",
-   "dateModified": "2026-12-25",
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-11-19",
+   "dateModified": "2026-11-19",
    "alternateName": "asrp:fact/daat-crystal.definition",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -26935,20 +26927,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid"
    },
    "identifier": "direct-sales-daat.stated-10-units-prepaid",
-   "text": "The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms. The README of the same map gives the total as at most 35,000 USD, since 3 of the 10 were below full price.",
+   "text": "The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-direct-sales-daat"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46",
    "dateCreated": "2026-12-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/direct-sales-daat.stated-10-units-prepaid",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -29119,20 +29111,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design"
    },
    "identifier": "hyperbolic-agricultural.radish-frame-design",
-   "text": "The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that harvested biomass is 'tracked separately' and not used; no biomass file is in the repository.",
+   "text": "The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that harvested biomass is 'tracked separately' and not used; no biomass file is in the repository. The report's conclusion says that the model placed the more vigorous-looking growth on the treated side in 10 of 10 runs and that preliminary pixel metrics did not confirm this signal.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L29-L46",
    "dateCreated": "2026-06-16",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/hyperbolic-agricultural.radish-frame-design",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -29873,13 +29865,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.gwa9e-timing-field"
    },
    "identifier": "hyperbolic-blood-plasma.gwa9e-timing-field",
-   "text": "Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day.",
+   "text": "Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of the results reported later.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://doi.org/10.17605/OSF.IO/GWA9E",
    "dateCreated": "2026-11-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -31231,7 +31223,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.cycle1-occupancy-recomputed",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -31771,13 +31763,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.oq-sac-2"
    },
    "identifier": "hyperbolic-saccharomyces.oq-sac-2",
-   "text": "Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; do not cite these data outside.",
+   "text": "Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L18-L20",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.oq-sac-2",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -32343,13 +32335,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.k-2"
    },
    "identifier": "inspira-x.k-2",
-   "text": "Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review.",
+   "text": "Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-001",
    "dateCreated": "2026-12-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/inspira-x.k-2",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -32687,14 +32679,14 @@
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-19",
    "alternateName": "asrp:fact/kapusta-money.definition",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -32765,7 +32757,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L23",
    "dateCreated": "2026-06-06",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/kazpatent.filed-by-individuals-no-assignment",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -33201,20 +33193,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.kc-algorithm-articles-stronger-than-study"
    },
    "identifier": "media-documents.kc-algorithm-articles-stronger-than-study",
-   "text": "Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results 'can also be considered subjective'. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.",
+   "text": "Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results 'can also be considered subjective'; the hub's own claim on this point says that the study judged success by self-report. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L562",
    "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/media-documents.kc-algorithm-articles-stronger-than-study",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -34189,13 +34181,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto"
    },
    "identifier": "mykhailo-kapustin.role-cto",
-   "text": "Kapustin is co-founder and CTO of ASRP per the team table; the Florida registry listing, as reproduced in the ecosystem map, names Kapustin as an authorized member of the LLC; the dream-matching AI model of the dream-research study is attributed to Kapustin in the paper.",
+   "text": "Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI model of the dream-research study is attributed to him.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-mykhailo-kapustin"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L26",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/mykhailo-kapustin.role-cto",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -34345,13 +34337,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/patrons.md#patrons.table-sums-164k"
    },
    "identifier": "patrons.table-sums-164k",
-   "text": "The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the page's evidence list calls the \"about $165k\" figure this sum rounded, while its metrics table says it is that sum rounded or includes gifts not itemised, to be confirmed by the owner.",
+   "text": "The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the \"about $165k\" figure is that sum rounded.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-patrons"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L95",
    "dateCreated": "2026-11-17",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/patrons.table-sums-164k",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -35411,20 +35403,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.prophetic-dreambooks"
    },
    "identifier": "press-2024-06-10-economy-of-dreams.prophetic-dreambooks",
-   "text": "Not for outside use (status: stated): The 2024 interview's forecast of dream books \"with very high accuracy\" and its statement that drug-free treatment methods are already appearing are unproven; do not repeat.",
+   "text": "Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-06-10-economy-of-dreams"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L85-L87",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87",
    "dateCreated": "2024-06-10",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-2024-06-10-economy-of-dreams.prophetic-dreambooks",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: no"
    ]
   },
@@ -36087,13 +36079,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases"
    },
    "identifier": "press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases",
-   "text": "Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.",
+   "text": "Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements about third parties stay internal.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L28-L38",
    "dateCreated": "2023-09-15",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -36171,7 +36163,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L87",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.live-count-by-reading",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -36737,20 +36729,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is"
    },
    "identifier": "pub-banchenko-market.what-it-is",
-   "text": "The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research on the sale of authors' own NFT tokens; its body proposes the 'NFT Creator' model. It describes a 'Banchenko Market' made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among 'notable examples utilizing NFTs for partial project financing', but the article gives no amount, token or sale record for it.",
+   "text": "The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of authors' own NFT tokens, and describes a 'Banchenko Market' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-banchenko-market"
    },
    "citation": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-banchenko-market.what-it-is",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -36867,20 +36859,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-affiliation-proprietary"
    },
    "identifier": "pub-chrono-regulatory.caveat-affiliation-proprietary",
-   "text": "The authors disclose that they are affiliated with ASRP LLP, which the article names as the rights holder of application KZ 2025/1095.1; the public patent card says the application was filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 2026-06-06). The emitter is proprietary; in the authors' own words, independent reproduction by an external group from the published data is precluded.",
+   "text": "Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication is excluded by the authors' own words.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-chrono-regulatory"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-003",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/pub-chrono-regulatory.caveat-affiliation-proprietary",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -39675,13 +39667,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.drug-free-treatment-2024"
    },
    "identifier": "public-claims.drug-free-treatment-2024",
-   "text": "Not for outside use (status: open): In a June 2024 interview ASRP's founder said that drug-free treatment methods through sleep correction are already appearing; this is not supported by clinical evidence and is not medical advice. NOT FOUND: the interview names no study behind the treatment statement.",
+   "text": "Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast with no study behind it.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L85-L91",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87",
    "dateCreated": "2024-06-10",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.drug-free-treatment-2024",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -40487,7 +40479,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L52",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/public-claims.press-third-party-mentions",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -42957,7 +42949,7 @@
    },
    "citation": "https://doi.org/10.1016/j.concog.2012.07.003",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/ref-stumbrys-2012-induction-review.finding",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -44387,7 +44379,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1",
    "dateCreated": "2025-10-16",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/school-hub-tech-and-research-articles-2025-2026.adk-agent-course",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -45395,20 +45387,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition"
    },
    "identifier": "spr-sensing-platform.definition",
-   "text": "SPR - Sensing Platform of Reactions: the ecosystem map's name for the measurable layer of ASRP.art; the axionetic-art study repo does not use the abbreviation (0 hits). 'Axionetic Sensing Reactions Platform in Art' is the name the Patents Hub gives to the family of the application KZ 2025/0592.1; as the official title its card lists a different one. The abbreviation was not found on the asrp.tech pages for patents, researches, projects, ASRP.art and the Axionetic research, nor on asrp.art/ru (checked 2026-12-25).",
+   "text": "SPR - Sensing Platform of Reactions: wording of the website / ecosystem-map for the ASRP.art method; the axionetic-art study repo does not use the abbreviation (0 hits); the application title is expanded as 'Axionetic Sensing Reactions Platform in Art' (C17).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-spr-sensing-platform"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L21",
-   "dateCreated": "2026-12-25",
-   "dateModified": "2026-12-25",
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-11-19",
+   "dateModified": "2026-11-19",
    "alternateName": "asrp:fact/spr-sensing-platform.definition",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -45837,13 +45829,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tesla-business-program.md#tesla-business-program.accreditation"
    },
    "identifier": "tesla-business-program.accreditation",
-   "text": "ASRP's website says ASRP is accredited in the 'Tesla for Business corporate program' (collaborations page) and dates the Tesla Business Program accreditation to 2025-08-22 (chronology page). ASRP's ecosystem README, with the same date, calls the item a registration in a business-customer programme, not an accreditation, partnership or contract, and grades it NOT VERIFIED (both read on 2026-12-25).",
+   "text": "ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations page; it is an accreditation, not a contract.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tesla-business-program"
    },
    "citation": "https://asrp.tech/en/collaborations",
-   "dateCreated": "2026-12-25",
-   "dateModified": "2026-12-25",
+   "dateCreated": "2025-08-22",
+   "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/tesla-business-program.accreditation",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -45863,20 +45855,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22"
    },
    "identifier": "tesla-business-program.accredited-2025-08-22",
-   "text": "ASRP's ecosystem README lists a Tesla Business Program registration dated 2025-08-22, calls it a business-customer programme, not an accreditation or partnership, and grades it NOT VERIFIED (read on 2026-12-25).",
+   "text": "Tesla Business Program accreditation dated 2025-08-22.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tesla-business-program"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L460",
+   "citation": "source held in a closed ASRP repository",
    "dateCreated": "2025-08-22",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-19",
    "alternateName": "asrp:fact/tesla-business-program.accredited-2025-08-22",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -46415,7 +46407,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L16",
    "dateCreated": "2023-09-14",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/uap-literature-base.nasa-2023-no-et-source",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -46773,13 +46765,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.k-ecp-matches-descriptive"
    },
    "identifier": "uap-reverse-engineering.k-ecp-matches-descriptive",
-   "text": "Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.",
+   "text": "Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the parameters were scored after the reference was disclosed, some matches lacked a corresponding reference value and blinding was compromised.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L86",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/uap-reverse-engineering.k-ecp-matches-descriptive",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -47065,14 +47057,14 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L218",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/uap-reverse-engineering.patrons-and-course-loop",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
@@ -47579,13 +47571,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/us-copyrights.md#us-copyrights.hub-three-related"
    },
    "identifier": "us-copyrights.hub-three-related",
-   "text": "The ASRP Patents Hub lists 3 US Copyright Office registrations and says that a copyright registration registers a work and is not a patent or a patent application. It relates two of them to application families: TXu002114560 (Global Foresight System) to Global Forecasting System (GFS) and VAu001586295 (Bearer of Souls) to ASRP.art. For TXu002116250 (Body Food System) it gives no family: \"no patent application is confirmed for this work\". Memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not list.",
+   "text": "The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work, not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not link to a family.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-us-copyrights"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11",
    "dateCreated": "2026-12-21",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/us-copyrights.hub-three-related",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"

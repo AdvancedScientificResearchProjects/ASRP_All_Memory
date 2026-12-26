@@ -8,22 +8,11 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
-  checked: '2026-12-25'
+  checked: '2026-11-19'
   external: caveat
-  say_en: In ASRP's services Kapusta is recorded as an internal activity counter (as of 19 November 2026). The asrp.tech page
-    also describes a blockchain-based cryptocurrency version, in the present tense, but ASRP's own public ecosystem map (second
-    quarter of 2026) marks Kapusta.money and its quantum-resistant ledger as a concept.
-  say_ru: В сервисах ASRP Kapusta записана как внутренний счётчик активности (на 19 ноября 2026 года). На странице asrp.tech
-    описана, в настоящем времени, и версия с криптовалютой на блокчейне, но открытая карта экосистемы самой ASRP (второй квартал
-    2026 года) помечает Kapusta.money и её квантово-устойчивый реестр как концепцию.
-  supersedes: kapusta-money.definition@2026-11-19
-  also:
-  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:60
-  - https://asrp.tech/en/projects/kapusta.money
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Say_*: the flat "not a cryptocurrency or ledger" replaced, because asrp.tech itself describes
-    a cryptocurrency version, which ASRP''s public map marks as a concept; three public references added.'
+  say_en: Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
+  say_ru: Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
+  supersedes: null
 - id: kapusta-money.current-status
   claim: Kapusta.money is described on its site page as a means of settlement and a cryptocurrency, and in the ASRP ecosystem
     map also as a rating system; according to the same map, as read on 2026-12-25, no token is issued and no exchange is live.

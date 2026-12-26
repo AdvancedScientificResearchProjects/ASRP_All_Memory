@@ -35,33 +35,18 @@ facts:
   origin: fill:G5
   note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
 - id: us-copyrights.hub-three-related
-  claim: 'The ASRP Patents Hub lists 3 US Copyright Office registrations and says that a copyright registration registers
-    a work and is not a patent or a patent application. It relates two of them to application families: TXu002114560 (Global
-    Foresight System) to Global Forecasting System (GFS) and VAu001586295 (Bearer of Souls) to ASRP.art. For TXu002116250
-    (Body Food System) it gives no family: "no patent application is confirmed for this work". Memory''s wider list (us-copyrights.four-registrations)
-    adds TXu002122428 (tarot course), which the hub does not list.'
+  claim: The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560
+    Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work,
+    not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course),
+    which the hub does not link to a family.
   status: proven
   source: sources/legal/patents-hub/docs/copyrights/README.md:11
   as_of: '2026-12-21'
-  checked: '2026-12-25'
+  checked: '2026-12-24'
   external: caveat
   value: 3
   unit: count
-  say_en: The ASRP Patents Hub lists three US copyright registrations and relates two of them to families of patent applications;
-    for the third, Body Food System, it says that no patent application is confirmed (as of 2026-12-21). A wider list in this
-    memory adds a fourth, for a tarot course. These registrations cover works, not patents or patent applications.
-  say_ru: В патентном хабе ASRP перечислены три регистрации авторских прав США; две из них хаб связывает с семействами патентных
-    заявок, а о третьей, Body Food System, пишет, что патентная заявка не подтверждена (на 21.12.2026). В более широком перечне
-    этой памяти есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
+  say_en: "The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications."
+  say_ru: "Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки."
   origin: agent:2026-12-21
   supersedes: us-copyrights.hub-three-related@2026-12-21
-  also:
-  - sources/legal/patents-hub/docs/copyrights/README.md:24
-  - sources/legal/patents-hub/docs/copyrights/README.md:38
-  - sources/legal/patents-hub/docs/copyrights/README.md:40
-  - sources/legal/patents-hub/docs/copyrights/README.md:54
-  - https://publicrecords.copyright.gov/detailed-record/30533452
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Edited 2026-12-25: the hub relates 2 of the 3 registrations to application families, not
-    all 3; the Body Food System card gives "none: no patent application is confirmed for this work" (README.md:38). Card lines
-    and the register record of TXu002122428 added to also.'

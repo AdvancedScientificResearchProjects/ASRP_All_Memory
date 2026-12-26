@@ -15,10 +15,6 @@ sources:
   s-1c4b577396249114f64b93d32a7892473b8b07d514a65389051fcd63b6d88ff3: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:7
   s-f3254f5eea992bed52dcc37ed573b32b3dd99398f04f535a715d91f20fa2ed3a: sources/research-hub/metadata.yaml:609
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
-  s-48f592eeff72e4be7e99e31974bd7134519107a0d364cefc920d5549466990ba: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
-  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
-  s-beec664fdd83253fbd4c3d32041b83c94d2355433a9b87cfb1d08a049940f09b: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:149
-  s-3b2220242c84b6901e100d450c271d85cce56a1e9aead58ced6a0f31e340393f: sources/legal/patents-hub/docs/applications/kz-2025-1095-1.md:21
   s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43
   s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
   s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
@@ -38,6 +34,7 @@ sources:
   s-5f32854f8a8bf88be934e0431b8cee9388c65398ba79ba45bd65544661603355: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111
   s-f0bea34d13dc68578dadc3a552b91bd22be29c3d51a58b9d234638d9925ab84e: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:113
   s-fce4863ceb9b6d33dd1a53ff5470f3d531a54047700c1b7275afc0b2e2e26853: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
   s-c90ae8dfb1a338e0bd8c3185db1349f5c91e0c606c363c4806ae4020f452c6d3: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:241
   s-e1faa54375d0c67d04cdadeb870a7ed38b872f807a62c3a27770caa6335c8666: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:133
   s-8a8ae84dd5f860cd1dbdedba3c411af62ce9d32ecfd8d6b27811c0f29aa73cc4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:213
@@ -144,7 +141,7 @@ statements:
       report; ''first publication on the hyperbolic field'' removed because the cited sources do not say it; the earlier remark
       that the DOI was not independently resolved is withdrawn.'
 - id: pub-chrono-regulatory.caveat-affiliation-proprietary
-  revision: fc10311db9c62197bac33a72ca4126376c1a8a63bfd51e7f6488d86965eca155
+  revision: e961c31b26a0954dfaf1f431f28a409dabdbd9a7f50345911893b422abd1f6c3
   order:
   - id
   - claim
@@ -160,67 +157,43 @@ statements:
   - note
   - verified_by
   assertion:
-    claim: The authors disclose that they are affiliated with ASRP LLP, which the article names as the rights holder of application
-      KZ 2025/1095.1; the public patent card says the application was filed by ASRP researchers as individuals and that no
-      assignment to the company is documented (as of 2026-06-06). The emitter is proprietary; in the authors' own words, independent
-      reproduction by an external group from the published data is precluded.
+    claim: Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is proprietary; independent replication
+      is excluded by the authors' own words.
     status: proven
     external: caveat
-    say_en: 'The authors disclose a conflict of interest over the device used: they are affiliated with ASRP LLP. ASRP''s
-      public patent card says that the application for this device was filed by ASRP researchers as individuals (as of 6 June
-      2026). By the article''s own statement, an outside group cannot reproduce the work from the published data.'
-    say_ru: 'Авторы раскрывают конфликт интересов, связанный с использованным устройством: они аффилированы с ТОО ПНИР (ASRP
-      LLP). В публичной патентной карточке ASRP сказано, что заявку на это устройство подали исследователи ASRP как физические
-      лица (по состоянию на 6 июня 2026 г.). Как сказано в самой статье, сторонняя группа не может воспроизвести работу по
-      опубликованным данным.'
+    say_en: The authors are affiliated with the patent applicants; independent replication is not possible.
+    say_ru: Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-25'
+    checked: '2026-11-20'
   provenance:
-    supersedes: pub-chrono-regulatory.caveat-affiliation-proprietary@2026-11-19
+    supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unavailable
+      inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-48f592eeff72e4be7e99e31974bd7134519107a0d364cefc920d5549466990ba
+    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: partial
+      support: not_applicable
       availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-beec664fdd83253fbd4c3d32041b83c94d2355433a9b87cfb1d08a049940f09b
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-3b2220242c84b6901e100d450c271d85cce56a1e9aead58ced6a0f31e340393f
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'New version 2026-12-25: "affiliated with the applicants" was replaced by what the sources say: the article discloses
-      affiliation with ASRP LLP and calls it the rights holder, while the public patent card says the application was filed
-      by individuals and no assignment is documented. "Independent replication is not possible" was narrowed to the statement
-      of the article about an outside group and the published data.'
-    verified_by: agent:relready-2026-12-25
+    note: 'l.149 confirms author affiliation/COI and l.29,137 the closed emitter; "independent replication excluded" is an
+      inference (authors call for independent verification). NB l.149 calls ASRP LLP the "rights holder" - conflicts with
+      owner decision 2026-11-19 (applicants are individuals). Re-sourced 2026-12-19 to the public record (DOI / hub registry);
+      the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603
+      -> 615'
+    verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
   revision: 1254db419c93cfc38aba539122d75e6a72f79adfa8a6c46a024979a787dec31c
   order:
@@ -1277,4 +1250,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Wording brought to the article''s own words: the negative now says where the records were
       looked for and when; closed reference -> public article text, content.en.md:145.'
-checksum: 1d7c303f61e03156fbd280364a5b51309fbcd9506d32f0d71a175d4487f22fbf
+checksum: c1ca9bfad1a2513fb0da8782a73012a5559e09690b268465dcb3f28d26832d1c

@@ -18,7 +18,7 @@ visibility: public
 # Биосигналы и реакции на искусство: контекст опубликованных исследований
 
 ## Что заявляет ASRP
-- ASRP заявляет, что «SPR» (Sensing Platform of Reactions) — название измеримого слоя ASRP.art в карте экосистемы. В Patents Hub «Axionetic Sensing Reactions Platform in Art» — название семейства заявки KZ 2025/0592.1. В карточке заявки приведён английский перевод «Platform for noogenetic measurement of reactions to art». [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
+- ASRP заявляет, что «SPR» (Sensing Platform of Reactions) — название измеримого слоя ASRP.art в карте экосистемы. [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
 - Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI» № 6, 2024 (с. 66-69). [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
 - ASRP не публиковала измерений того, что регистрируется или измеряется в реакциях на искусство, в изученных источниках.
 
@@ -43,7 +43,7 @@ visibility: public
 ## Сопоставление
 | Опубликованные исследования | Что заявляет ASRP | Что закрыло бы разрыв |
 |---|---|---|
-| Групповые корреляты восприятия искусства существуют; в прочитанных обзорах вегетативные и мимические сигналы не обеспечили разделения эмоций по категориям (позиция оспаривается) | «Axionetic Sensing Reactions Platform in Art» как название семейства заявки KZ 2025/0592.1 [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | определённый конструкт реакции, список датчиков, n, повторное тестирование у одного человека, валидация по самоотчёту, точность предсказания на отложенной выборке |
+| Групповые корреляты восприятия искусства существуют; в прочитанных обзорах вегетативные и мимические сигналы не обеспечили разделения эмоций по категориям (позиция оспаривается) | Карта экосистемы называет SPR измеримым слоем ASRP.art [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | определённый конструкт реакции, список датчиков, n, повторное тестирование у одного человека, валидация по самоотчёту, точность предсказания на отложенной выборке |
 | В исследованиях используют контроли (оригинал и репродукция) | ASRP не публиковала измерений по этому вопросу | предрегистрированный набор стимулов и контрольное условие |
 
 ## Одной фразой

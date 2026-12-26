@@ -10,8 +10,6 @@ metadata:
 sources:
   s-75e06a6091144b15c1acbb7e9038d328eb55bcebc7f08c37c47e55542300a166: https://pub.orcid.org/v3.0/0009-0004-6680-7349
   s-8b2857bb98eca14154f7845c854893907d5d690b7e63f92f016dca441d996f96: sources/ecosystem-map/docs/TEAM.md:26
-  s-103809986a6bd6bc5c44f0f45d8ffa50d1fea99694a30ed76645908e7cd1c962: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:40
-  s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-55f070c39bd6366cade1c28d1304ef1014f57c42a768f6f840fb4e7ebe6402ff: sources/press/press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:86
   s-a25e41e514ba61c004631e4b9a1ad0b466b3bbf79cbea07ac811e3920c03f05d: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
@@ -59,7 +57,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: mykhailo-kapustin.role-cto
-  revision: eca4263800188d1b81c7fa2c1dbee4c0b8d2e686d07e1a4f44437f5c6b9de1c8
+  revision: 866b6e59e81cfdfe618837950f337afa5820e0713e67d46929b146ef11d83154
   order:
   - id
   - claim
@@ -74,22 +72,19 @@ statements:
   - supersedes
   - origin
   - verified_by
-  - also
-  - note
   assertion:
-    claim: Kapustin is co-founder and CTO of ASRP per the team table; the Florida registry listing, as reproduced in the ecosystem
-      map, names Kapustin as an authorized member of the LLC; the dream-matching AI model of the dream-research study is attributed
-      to Kapustin in the paper.
+    claim: Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching
+      AI model of the dream-research study is attributed to him.
     status: stated
     external: caveat
     say_en: Mykhailo Kapustin is co-founder and CTO of ASRP.
     say_ru: Михаил Капустин - сооснователь и CTO ASRP.
   qualifiers:
     as_of: '2026-11-17'
-    checked: '2026-12-25'
+    checked: '2026-12-21'
   provenance:
     origin: fill:G1
-    supersedes: mykhailo-kapustin.role-cto@2026-11-17
+    supersedes: null
   measurement: {}
   evidence:
     source:
@@ -97,20 +92,7 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-103809986a6bd6bc5c44f0f45d8ffa50d1fea99694a30ed76645908e7cd1c962
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
-      level: LEVEL_U
-    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -120,10 +102,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: The Florida registry listing no longer stands as a ground for "co-founder and CTO": as
-      reproduced in the ecosystem map it names Kapustin only as an authorized member; references to that listing and to the
-      dream-synchronisation paper were added.'
+    verified_by: provenance-auditor
 - id: mykhailo-kapustin.press-titles
   revision: cda824b144a2a608873a83262d7f69eef0a334b9ae33dd673b3d2c648d60a68d
   order:
@@ -202,4 +181,4 @@ statements:
       director'' is the interviewee''s wording, so the text no longer attributes the titles to the press. The recorded dates
       of two PRIME items differ from the dates on the live pages (2023-10-01 against 2023-07-31; 2023-08-18 against 2023-07-18).'
     verified_by: agent:relready-2026-12-25
-checksum: 93daadbe9f9e568d2e91f696b205de3b4c56e0887be47aa013aa23ac8e935ba8
+checksum: 2f7a156bb5fff149bb55fafae5b10b6f302b50a6c78195b5f4dd09b2db0f8e9c

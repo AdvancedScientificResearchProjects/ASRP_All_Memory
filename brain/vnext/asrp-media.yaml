@@ -2577,7 +2577,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.site-about-scope
-  revision: 9bf90a07fdde1c75a6950cfab9466c55d962ed43ce8f669afe39a8a03906f050
+  revision: ea708315e63bf4d987037142c0c65ad744e27cae4ade9c23992074e3bb34e189
   order:
   - id
   - claim
@@ -2601,11 +2601,11 @@ statements:
     external: caveat
     say_en: On its about page ASRP.media calls itself "an independent platform for interdisciplinary research". That it closely
       collaborates with leading scientists and research groups is the page's own statement.
-    say_ru: На странице «О нас» ASRP.media называет себя независимой платформой о междисциплинарных исследованиях. О тесном
+    say_ru: На странице «О нас» ASRP.media называет себя независимой платформой для междисциплинарных исследований. О тесном
       сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media.site-about-scope@2026-07-09
@@ -2632,7 +2632,8 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Say_en and say_ru were an editing instruction with an unfinished phrase and a quote that
       is not on the page; now they give the page''s words as its own statement. Wording advice for authors: instead of ''collaborates
-      with leading scientists'' say that ASRP.media has interviewed researchers, and name them.'
+      with leading scientists'' say that ASRP.media has interviewed researchers, and name them. New version 2026-12-26: Say_ru:
+      «платформой о» → «платформой для», as the page and say_en have it.'
 - id: asrp-media.site-support-block
   revision: 4c69431f37a95b4a515164bba376474c7a9c6bdb7cec1ccd73e10bd82fc00962
   order:
@@ -2685,7 +2686,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.outside-voices-register
-  revision: d4e523a53edfe16e71f5a1e68e3e83c23a2445dc422f293921a6159dbdf497b7
+  revision: 2ed7bb1392ce466c96d68931e22a5a2376f34498cc1c345b7f7c733cd50e9971
   order:
   - id
   - claim
@@ -2712,20 +2713,21 @@ statements:
       (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their
       own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words
       of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview,
-      so its attribution is unclear.'
+      so its attribution is unclear. Apart from that passage, no statement of support for ASRP''s own methods by an outside
+      researcher was found in these texts.'
     status: stated
     external: caveat
-    say_en: In the 29 documents several outside interviewees answer cautiously. One interview prints a favourable description
-      of practices from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is
-      printed in another interview as someone else's words, so it should not be quoted as outside support until its origin
-      is checked.
-    say_ru: В 29 материалах несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик
-      из исследования под руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст
-      в другом интервью напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не
-      проверено его происхождение.
+    say_en: In the 29 documents no clearly attributed statement of support for ASRP's own methods by an outside researcher
+      was found, and several outside interviewees answer cautiously. One interview prints a favourable description of practices
+      from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed in another
+      interview as someone else's words, so it should not be quoted as outside support until its origin is checked.
+    say_ru: В 29 материалах не найдено ясно атрибутированных заявлений внешних исследователей в поддержку методов ASRP, а
+      несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под
+      руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью
+      напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media.outside-voices-register@2025-12-09
@@ -2796,7 +2798,9 @@ statements:
       interview of Anna Budanova; references to these three places added. Also: three descriptions of speakers brought to
       the words of the texts: "nuclear physicist" → representative of JINR, "biophysicist-inventor" → researcher of weak electromagnetic
       fields and sleep (Blokhin), "physicist-engineer" → Candidate of Technical Sciences and institute director (Pavlov);
-      a reference to the table of speakers added.'
+      a reference to the table of speakers added. New version 2026-12-26: The conclusion of the reading is back in a narrower
+      form: apart from the one passage of unclear attribution, the texts hold no statement of support for ASRP''s own methods
+      by an outside researcher.'
 - id: asrp-media.site-live-2026-11-21
   revision: 32b8aa7c8d1e36ae4e6af9c87f3199dcff0bc41d3ea069d4d313063b90dbd378
   order:
@@ -3281,7 +3285,7 @@ statements:
       split now follows the archive''s origin labels (interviews 4 → 5; ''8 expert comments'' has no source and is removed);
       the quotes carry the date and size of the sample; source README.md:5 (navigation line) → guide/CATALOG.md:19-94.'
 - id: asrp-media.coverage-gaps-2026-11-21
-  revision: 9664fd5bad63440ab13b9cd79849e3e357033e5d3b2c8a83b043120487e81354
+  revision: c04a67a70e0f8a158c7ab09aa9c5003d14af2250550e99274c7e487f7bdab1c6
   order:
   - id
   - claim
@@ -3314,12 +3318,14 @@ statements:
     status: stated
     external: caveat
     say_en: An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field,
-      DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on them either.
+      DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on the hyperbolic-field,
+      DAAT or Inspira-X research either.
     say_ru: Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому
-      полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей о них тоже нет.
+      полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому
+      полю, DAAT и Inspira-X тоже нет.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-21
     supersedes: asrp-media.coverage-gaps-2026-11-21@2026-11-21
@@ -3379,7 +3385,8 @@ statements:
       behind it" is narrowed to what the comparison found, and pineal calcification is qualified: a 2024 postnews.ru piece
       links to ASRP''s 2023 paper; whether the paper bears out the wording of that piece is not judged here. The short lines
       now say that this was an agent''s comparison of topics and that the press archive has no entry on the four topics; the
-      source points to the list of entries instead of a navigation line.'
+      source points to the list of entries instead of a navigation line. New version 2026-12-26: Say_en and say_ru: the words
+      on the press archive now cover only the topics the claim names for it, without the UAP study.'
 - id: asrp-media.tone-2026-11-21
   revision: 5e7f97530159d8e5779197ba44664a873f296f9c079593ac7aa9a0e22e83b60b
   order:
@@ -3638,4 +3645,4 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-checksum: 23992708e6a913cb5039fa4dfd49a60e397e23aa1cb14c06f1aea42f1267e419
+checksum: 6e444954c5f99e6804fbc0a99fd4d33594220e26718a50747ac3bc6f8dc93880

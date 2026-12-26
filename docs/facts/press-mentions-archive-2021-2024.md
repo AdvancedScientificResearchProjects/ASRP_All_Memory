@@ -275,14 +275,14 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 ### `press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases`
 
-Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
+Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements about third parties stay internal.
 
-- **Status:** stated · **source support:** supports · **as of** 2023-09-15 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-09-15 · checked 2026-12-26 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L28-L38
-- **Say (EN):** Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
+- **Say (EN):** Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements about third parties stay internal.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases@2023-09-15`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -328,13 +328,13 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?",
 
 Of the 29 items of the original press archive (2021–2024), 24 are marked live as of 2026-07-10 and 5 as not found by web search. Two of the 24 are only probable matches, not confirmed by text (postnews.ru and the 2022-01-18 announcement), and one, a digest of a Moscow Economic Journal paper, is live at phasetoday.com, not at the journal's address. Not found: "Nutrition Based on Genetic Code" (2021-10-07), "How to Learn Lucid Dreaming" (2022-01-24), the BTC/NFT article (2022-09-23), the insomnia explainer (2023-02-28) and the shared-dream article (2024-01-18). Two of the five were found later, on 2026-12-25: the BTC/NFT article on samara.aif.ru and the shared-dream article on phasetoday.com (see the facts on these two items).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L87
-- **Say (EN):** About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.
-- **Говорить (RU):** Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
+- **Say (EN):** Of the 29 items of the original press archive, 24 were marked as having a live outside URL in July 2026; re-check each link before citing it on a page.
+- **Говорить (RU):** Из 29 материалов исходного архива прессы 24 были отмечены как имеющие живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
 - **Replaces:** `press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

@@ -11,14 +11,13 @@ Around these facts: [story page](../../pages/projects/asrp-science-journal.md) �
 
 Not for outside use (status: stated): Say 'patent application filed by the inventors as individuals'.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: no
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L149
+- **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: stated): Say 'patent application filed by the inventors as individuals'.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Заявка на патент подана изобретателями как физлицами».
-- **Replaces:** `asrp-science.003-patent-holder-wording@2026-11-20`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.003-uses-school-cohort"></a>

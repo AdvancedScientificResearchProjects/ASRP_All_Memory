@@ -432,18 +432,19 @@ facts:
   - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:11
   - https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij
   as_of: '2023-09-15'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party
-    statements stay internal.
+  say_en: A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements
+    about third parties stay internal.
   say_ru: Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги
     и слова о третьих лицах — внутреннее.
   supersedes: press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases@2023-09-15
   origin: agent:2026-11-20
   note: 'New version 2026-12-25: Both Body Food System attempts are only the first of the article''s two cases, the second
     is about another startup; the source pointer is now article.en.md:28-38 (line 19, given on 2026-12-21, is only a heading),
-    with line 42 for the second case; archived copy of the publisher page added.'
+    with line 42 for the second case; archived copy of the publisher page added. New version 2026-12-26: Say_en brought in
+    line with say_ru: statements about third parties.'
 - id: press-mentions-archive-2021-2024.2024-01-10-postnews-sleep
   claim: 'Archived text "How Sleep Quality Affects Health" (archive date 2024-01-10; the archive attributes it to postnews.ru,
     but the linked page https://postnews.ru/a/28162 is a different article published 2024-03-18, and no outside original of
@@ -517,18 +518,20 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/archive/README_pre-showcase_52b5a7a.md:87
   as_of: '2026-07-10'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.
-  say_ru: Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку
-    проверить заново.
+  say_en: Of the 29 items of the original press archive, 24 were marked as having a live outside URL in July 2026; re-check
+    each link before citing it on a page.
+  say_ru: Из 29 материалов исходного архива прессы 24 были отмечены как имеющие живую внешнюю ссылку в июле 2026 года; перед
+    цитированием каждую ссылку проверить заново.
   supersedes: press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10
   origin: agent:2026-11-20
   note: 'New version 2026-12-25: The count now follows the archive, 24 live and 5 not found of 29. The earlier 23 of 28 was
     this memory''s own reading: it left out the item on nutrition and genetic code and counted the digest of the Moscow Economic
     Journal paper as having no live original, although phasetoday.com is the page of the digest itself. Two of the five items
-    not found in July 2026 were found on 2026-12-25.'
+    not found in July 2026 were found on 2026-12-25. New version 2026-12-26: Say_en and say_ru give the count of the claim,
+    24 of 29, in place of "about two dozen".'
   also:
   - sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   - sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:111

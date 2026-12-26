@@ -1191,7 +1191,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: media-documents.kc-algorithm-articles-stronger-than-study
-  revision: bee143d24f9a321c3d85b5027be6d5f365fe176f79850f53caa570e544b456f6
+  revision: 70b4809c17e22958a9e3c567e24071ddc3b85fa23209e71b5c3308db97ffcb94
   order:
   - id
   - claim
@@ -1212,23 +1212,26 @@ statements:
     claim: ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading
       method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says
       that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers
-      dropped out, and it says that its positive results 'can also be considered subjective'. In a separate ASRP.media interview
-      Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
+      dropped out, and it says that its positive results 'can also be considered subjective'; the hub's own claim on this
+      point says that the study judged success by self-report. In a separate ASRP.media interview Professors Fan and Tan say
+      they have not yet been able to induce lucid dreaming in laboratory conditions.
     status: stated
     external: 'no'
     say_en: ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading
       method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says
       that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers
-      dropped out, and it says that its positive results 'can also be considered subjective'. In a separate ASRP.media interview
-      Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
+      dropped out, and it says that its positive results 'can also be considered subjective'; the hub's own claim on this
+      point says that the study judged success by self-report. In a separate ASRP.media interview Professors Fan and Tan say
+      they have not yet been able to induce lucid dreaming in laboratory conditions.
     say_ru: Тексты ASRP.media говорят, что алгоритм Банченко не требует особой склонности и предварительной подготовки, что
       он «ведущий метод» в своей области и полезен для здоровья. Исследование алгоритма (Brain and Nerves, 2023) тоже говорит,
       что склонность к осознанным снам и особая подготовка не нужны; оно проведено без ЭЭГ, 11 из 18 добровольцев выбыли,
-      а о своих положительных результатах в нём сказано, что их «можно также считать субъективными». В отдельном интервью
-      ASRP.media профессора Фань и Тань говорят, что в лабораторных условиях вызвать осознанные сновидения им пока не удалось.
+      а о своих положительных результатах в нём сказано, что их «можно также считать субъективными»; в утверждении самого
+      хаба сказано, что об успехе в исследовании судили по самоотчёту. В отдельном интервью ASRP.media профессора Фань и Тань
+      говорят, что в лабораторных условиях вызвать осознанные сновидения им пока не удалось.
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-12-09
     supersedes: media-documents.kc-algorithm-articles-stronger-than-study@2026-12-09
@@ -1292,7 +1295,9 @@ statements:
       does not go beyond the study (its abstract says the same), and "ASRP-connected" is left out for Professors Fan and Tan,
       because the only answer that ties them to research guided by Denis Banchenko (line 23 of their interview) is also printed
       under another speaker and its attribution is unsettled; "judged success by self-report" replaced by the paper''s own
-      words (no EEG, "can also be considered subjective"). The hub claim claims.yaml:562 still has the old wording.'
+      words (no EEG, "can also be considered subjective"). The hub claim claims.yaml:562 still has the old wording. New version
+      2026-12-26: The hub claim''s words that the study judged success by self-report (claims.yaml:562) are back, next to
+      the paper''s own words.'
     provenance:
       author: unknown
       publisher: unknown
@@ -2473,4 +2478,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 7be82916d7fe4592f2c6e756473c0122c170bcebac5996fbfb3b56c90c511428
+checksum: fbaee3ce6dccc2099184b6b5636cf7361b1e404ef64404358960c740022cf23a

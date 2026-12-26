@@ -35,8 +35,8 @@
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- На сайте ASRP сказано, что организация аккредитована в программе Tesla for Business, с датой 22 августа 2025 года. README экосистемы самой ASRP называет этот же пункт регистрацией в программе для корпоративных клиентов, а не аккредитацией, партнёрством или контрактом, и помечает его как непроверенный (оба источника прочитаны 25 декабря 2026 года). (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
-- ASRP сообщает о регистрации в Tesla Business Program, программе для корпоративных клиентов, от 22 августа 2025 года. README экосистемы самой ASRP говорит, что это не аккредитация и не партнёрство, и помечает пункт как непроверенный (прочитано 25 декабря 2026 года). (с оговоркой) <sub>[tesla-business-program.accredited-2025-08-22](../../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
+- ASRP сообщает об аккредитации в бизнес-программе Tesla на 22 августа 2025 года. Это не подтверждает наличие коммерческого договора. (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. (с оговоркой) <sub>[tesla-business-program.accredited-2025-08-22](../../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>
 
@@ -90,7 +90,7 @@
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- Хаб патентов ASRP указывает, что заявки поданы исследователями ASRP как физическими лицами и что передача прав компании не задокументирована (на 6 июня 2026 года). (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена. (с оговоркой) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
 - Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты. (с оговоркой) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - В ASRP Patents Hub перечислены 7 патентных заявок, а не патентов; ни по одной из них выдача патента не задокументирована на дату источника в каждой карточке (самая поздняя — 14 июля 2026 года), после этих дат ничего не подтверждено. (с оговоркой) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration. (с оговоркой) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
@@ -134,7 +134,7 @@
 - С марта по ноябрь 2023 года ASRP.media опубликовало интервью с исследователями, среди которых Михаэль Шредль, Михаил Радуга, Алексис Каркотис, Владимир Дорохов, Илья Блохин, Самуил Горелик и Даниэль Эрлахер. Интервью не означает одобрения методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - Исследование алгоритма Банченко — метода вызова осознанных снов — опубликовано в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). Год в источниках расходится: в записи Crossref указан 2022 год, а в PDF статьи — 24 марта 2023 года. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
-- Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован». (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди них не найдено. Говорите «опубликовано в» или «процитирован». (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
 - Только заявлено: в интервью «АиФ — Самара» в июне 2024 года основатель ASRP сказал: «Мы уже научились частично синхронизировать сны» — и назвал группу из семи человек. В статье команды 2024 года о синхронизации снов указаны 8 участников и сравниваются подсчёты элементов снов за два периода по 30 дней: до начала синхронизации и после него. Контрольная группа в ней не описана, и сказано, что нельзя исключать возможное влияние тренировки запоминания снов и более дисциплинированного ведения дневника. (с оговоркой) <sub>[public-claims.seven-person-sync-2024](../../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
@@ -151,13 +151,13 @@
 <details><summary><b>Patrons</b> (2)</summary>
 
 - На открытой странице ASRP о финансировании указаны пожертвования патронов: около $165k от 22 названных по имени патронов (сумма по списку — $164,1k). Это данные самой компании, независимо не проверенные. (дата факта: 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
-- Суммы, которые сама ASRP публично указывает для 22 названных патронов, складываются в 164,1 тыс. долларов США (подсчёт на 17 ноября 2026 года; данные самой ASRP, платежи не проверены). <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
+- Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>
 
 <details><summary><b>Товарный знак ASRP, свидетельство РК № 94456</b> (1)</summary>
 
-- По сообщению собственного медиа ASRP, логотип ASRP зарегистрирован как товарный знак в Казахстане, свидетельство № 94456 от 30 сентября 2024 года; речь о логотипе, а не о продукте. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
+- Товарный знак РК № 94456 защищает логотип ASRP, не продукт. <sub>[asrp-trademark-kz-94456.logo-mark](../../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
 
 </details>
 
@@ -167,7 +167,7 @@
 <details><summary><b>US-копирайты</b> (3)</summary>
 
 - Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>[us-copyrights.four-registrations](../../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
-- В патентном хабе ASRP перечислены три регистрации авторских прав США; две из них хаб связывает с семействами патентных заявок, а о третьей, Body Food System, пишет, что патентная заявка не подтверждена (на 21.12.2026). В более широком перечне этой памяти есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки. (с оговоркой) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 - TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>[us-copyrights.not-a-patent](../../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>

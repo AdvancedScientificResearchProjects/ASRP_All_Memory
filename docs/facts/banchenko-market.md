@@ -26,11 +26,11 @@ Banchenko-Market: a concept of a market for lucid dreaming and other transcenden
 
 ### `banchenko-market.first-appearance`
 
-The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the item "Lucid Dreams Will Be Studied in Russia", dated 2022-01-18 in the archive (its original page is only a probable match); the Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.
+The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the item "Lucid Dreams Will Be Studied in Russia", dated 2022-01-18 in the archive (its original page is only a probable match); the same item announces the release of an NFT token (printed there as "NTF token"). The Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of that article.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/meta.yaml#L5
 - **Say (EN):** In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are dated January 2022; the journal article on the "Banchenko market" was published in August 2023.
 - **Говорить (RU):** В архиве прессы ASRP самые ранние найденные тексты о финансировании исследований осознанных сновидений и о связанном с ним NFT-токене датированы январём 2022 года; журнальная статья о «рынке Банченко» (Banchenko market) вышла в августе 2023 года.
-- **Replaces:** `banchenko-market.first-appearance@2022-01-25`
+- **Replaces:** `banchenko-market.first-appearance@2022-01-18`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

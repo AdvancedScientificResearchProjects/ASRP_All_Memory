@@ -2326,7 +2326,7 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): EVIDENCE.md:48 -> https://github.com/Advanc...796eb9503bc2f215ab5f899f2'
 - id: hyperbolic-blood-plasma.gwa9e-timing-field
-  revision: 20dc1564291b547b486e35ac78db762de75b1859287c44a77b13b6d6200e8070
+  revision: 073d3e6c1518b14180410d240ae24fef9120c4dd2e44a32b900f5ff450f23b88
   order:
   - id
   - claim
@@ -2351,12 +2351,14 @@ statements:
     status: proven
     external: 'no'
     say_en: The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment
-      period in the study README starts on 2026-01-24; the two records disagree by one day.
+      period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of
+      the results reported later.
     say_ru: В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента
-      в README исследования начинается 2026-01-24; записи расходятся на один день.
+      в README исследования начинается 2026-01-24; записи расходятся на один день. Это не предрегистрация позднее описанных
+      результатов.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-21
     supersedes: hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21
@@ -2402,7 +2404,9 @@ statements:
       version 2026-12-21 (round 4 narrowing): "first session" narrowed to the "experiment period" start the README gives.
       New version 2026-12-25: "holds the unedited OSF template example" → the answer on transformations uses the subject of
       the form''s example study, but its text differs from the example; in say_en/say_ru "it is not a pre-registration of
-      the results reported later" → the registration''s own answer on timing, because no cited record states that conclusion.'
+      the results reported later" → the registration''s own answer on timing, because no cited record states that conclusion.
+      New version 2026-12-26: The sentence "it is not a pre-registration of the results reported later" is back in say_en
+      and say_ru, after the registration''s own answer on timing.'
     basis: registration text (public OSF API)
     verified_by: agent:relready-2026-12-25
 - id: hyperbolic-blood-plasma.readme-no-coagulation-measure
@@ -3438,4 +3442,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Pointer README.md:13 -> :19 (the README was rearranged); lines 46 and 49 added for the
       photographs and the missing clotting measurements; the quotes now name the study.'
-checksum: dd6f4b571261f88eb3618d9034aa30fba4c53b965c66a0c51ca9a5e4b371b134
+checksum: 2ef2661851ac8478e332548bcc22cbcdd579bc7c72bc5f0524749dd286880d74

@@ -18,7 +18,7 @@ visibility: public
 # SPR (Sensing Platform of Reactions) и поверхностный плазмонный резонанс: контекст опубликованных исследований
 
 ## Что заявляет ASRP
-- ASRP заявляет, что «SPR» означает «Sensing Platform of Reactions» — название измеримого слоя ASRP.art в карте экосистемы; название заявки раскрывается как «Axionetic Sensing Reactions Platform in Art». [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
+- ASRP заявляет, что «SPR» означает «Sensing Platform of Reactions» — название измеримого слоя ASRP.art в карте экосистемы. [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
 - Аббревиатура «SPR» также используется в физике и биохимии для поверхностного плазмонного резонанса — это другая тема; в определении ASRP принцип измерения не назван. Дизайн исследования ASRP.art, объявленный в декабре 2024 года: записать сон художника, затем активность мозга (ЭЭГ) во время работы, затем ЭЭГ зрителей перед холстом [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan).
 - ASRP не публиковала измерений для этой платформы в изученных источниках.
 

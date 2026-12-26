@@ -225,13 +225,13 @@ The dream-dictionary article has a 'Go to the Arcanum12th bot' step; the gadgets
 
 Agent comparison of topics, made on 21 November 2026: research with no outside coverage found - the DAAT crystal study, the hyperbolic-field yeast, plasma and plant experiments (2026), Inspira-X, the UAP study and its perception session, the ASRP.science journal itself; the press archive, as extended on 19 December 2026, has no entry on the first four either; for GFS the same archive lists only pieces by ASRP or its authors (LinkedIn, Habr and Astana Hub posts of 2025; a 2024 tproger.ru column also names it). Coverage for which the comparison found no ASRP research - health advice on LED lamps, melatonin pills and pineal calcification, expert comments on the lunar programme, FacePay, AI and religion, IQ decline, crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements (made in ASRP.media's own interview with Denis Banchenko); on pineal calcification the archive shows a link, since the postnews.ru piece dated 10 January 2024 there refers to ASRP's 2023 "Banchenko Algorithm" paper, which discusses calcification among its hypotheses. Covered and researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/README.md#L17-L88
-- **Say (EN):** An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on them either.
-- **Говорить (RU):** Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей о них тоже нет.
+- **Say (EN):** An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on the hyperbolic-field, DAAT or Inspira-X research either.
+- **Говорить (RU):** Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому полю, DAAT и Inspira-X тоже нет.
 - **Replaces:** `asrp-media.coverage-gaps-2026-11-21@2026-11-21`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
@@ -584,15 +584,15 @@ Agent tally of outside items 2021-2025 (29 archived plus 5 found on the web 2026
 
 ### `asrp-media.outside-voices-register`
 
-Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin), a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution is unclear.
+Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov, Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin), a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview, so its attribution is unclear. Apart from that passage, no statement of support for ASRP's own methods by an outside researcher was found in these texts.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L23-L24
-- **Say (EN):** In the 29 documents several outside interviewees answer cautiously. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed in another interview as someone else's words, so it should not be quoted as outside support until its origin is checked.
-- **Говорить (RU):** В 29 материалах несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
+- **Say (EN):** In the 29 documents no clearly attributed statement of support for ASRP's own methods by an outside researcher was found, and several outside interviewees answer cautiously. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed in another interview as someone else's words, so it should not be quoted as outside support until its origin is checked.
+- **Говорить (RU):** В 29 материалах не найдено ясно атрибутированных заявлений внешних исследователей в поддержку методов ASRP, а несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
 - **Replaces:** `asrp-media.outside-voices-register@2025-12-09`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
@@ -671,10 +671,10 @@ ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its 
 
 The asrp.media about page calls it "an independent platform for interdisciplinary research" exploring "lucid dreaming, parallel worlds, higher and extraterrestrial civilizations, time travel", and says "We closely collaborate with leading scientists and research groups".
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-12-26 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** On its about page ASRP.media calls itself "an independent platform for interdisciplinary research". That it closely collaborates with leading scientists and research groups is the page's own statement.
-- **Говорить (RU):** На странице «О нас» ASRP.media называет себя независимой платформой о междисциплинарных исследованиях. О тесном сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
+- **Говорить (RU):** На странице «О нас» ASRP.media называет себя независимой платформой для междисциплинарных исследований. О тесном сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
 - **Replaces:** `asrp-media.site-about-scope@2026-07-09`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

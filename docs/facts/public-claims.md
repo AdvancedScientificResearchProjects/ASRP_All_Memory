@@ -167,7 +167,7 @@ Not for outside use (status: open): NOT CONFIRMED: an October 2023 article on tp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
 - **State of the source** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: an October 2023 article on tproger.ru by ASRP's CTO says that dreams were synchronized between participants and that the AI model showed a statistically significant increase in accuracy. ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: в статье технического директора ASRP на tproger.ru (октябрь 2023 года) сказано, что сны участников синхронизировались, а ИИ-модель показала статистически значимый рост точности. Собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Научная статья называет ИИ-модель эффективной, но не приводит ни показателя точности, ни проверки значимости.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: в статье технического директора ASRP на tproger.ru (октябрь 2023 года) сказано, что сны участников синхронизировались, а ИИ-модель показала статистически значимый рост точности; собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Научная статья называет ИИ-модель эффективной, но не приводит ни показателя точности, ни проверки значимости.
 - **Replaces:** `public-claims.dream-sync-confirmed-2023@2023-09-05`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
@@ -176,13 +176,12 @@ Not for outside use (status: open): NOT CONFIRMED: an October 2023 article on tp
 
 ### `public-claims.drug-free-treatment-2024`
 
-Not for outside use (status: open): In a June 2024 interview ASRP's founder said that drug-free treatment methods through sleep correction are already appearing; this is not supported by clinical evidence and is not medical advice. NOT FOUND: the interview names no study behind the treatment statement.
+Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast with no study behind it.
 
-- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L85-L91
-- **Say (EN):** Not for outside use (status: open): In a June 2024 interview ASRP's founder said that drug-free treatment methods through sleep correction are already appearing; this is not supported by clinical evidence and is not medical advice. NOT FOUND: the interview names no study behind the treatment statement.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью в июне 2024 года основатель ASRP сказал, что методики лечения без лекарств через коррекцию сна уже появляются; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследование, на котором основано утверждение о лечении, в интервью не названо.
-- **Replaces:** `public-claims.drug-free-treatment-2024@2024-06-10`
+- **Status:** open · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
+- **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast with no study behind it.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: прогноз без исследования.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.dubna-115-in-2010"></a>
@@ -618,13 +617,13 @@ Not for outside use (status: open): A text by ASRP's founder in the ASRP press a
 
 The archived README of the press repository describes the whole archive, which includes the original set of 29 mentions from 2021–2024, as third-party press coverage; some of those 29 are texts written by ASRP people.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-26 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L52
-- **Say (EN):** The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. Use “published in” or “quoted by”.
-- **Говорить (RU):** Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован».
+- **Say (EN):** The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's research among them. Use “published in” or “quoted by”.
+- **Говорить (RU):** Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди них не найдено. Говорите «опубликовано в» или «процитирован».
 - **Replaces:** `public-claims.press-third-party-mentions@2026-07-10`
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 

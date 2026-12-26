@@ -70,7 +70,7 @@ statements:
     note: Source text changed 957c07f -> 9d18e62 ('✅ realised' -> '🟡 orders, shipment pending'). closed-sources key direct-sales-daat.c6-realised
       (origin v1 claims-ledger:48) describes the old version only.
 - id: direct-sales-daat.stated-10-units-prepaid
-  revision: 49ead96b8c73aefa45508c2783f14704095c6751966025dffcbd1fab2bee9cc4
+  revision: 0f0b8340b3b102b17f9ff672b69ab7b76cbe856d09768247901421ca410a7983
   order:
   - id
   - claim
@@ -89,11 +89,10 @@ statements:
   - supersedes
   - origin
   - note
-  - verified_by
   assertion:
     claim: The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500
       USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment
-      terms. The README of the same map gives the total as at most 35,000 USD, since 3 of the 10 were below full price.
+      terms.
     status: stated
     external: caveat
     say_en: The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full
@@ -102,7 +101,7 @@ statements:
       3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-25'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
     supersedes: direct-sales-daat.stated-10-units-prepaid@2026-12-21
@@ -113,16 +112,16 @@ statements:
     source:
       source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9
       relation: cited
       support: partial
       availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -133,8 +132,6 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-    note: 'New version 2026-12-25: Pointer in this note corrected: README.md:639 → README.md:644 (the row "at most $35,000,
-      since 3 of 10 were below full price"), and that wording is now in the claim; the row had moved README.md:129 (957c07f)
-      → docs/VALUATION.md:46 with values unchanged; owner statement dated 2026-12-01.'
-    verified_by: agent:relready-2026-12-25
-checksum: c8c78fabc02313197ca026360badeb0679c2ddf0ee06b649eeb293f183b3d7b5
+    note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:46; values unchanged. README.md:639 now says the DAAT total
+      is at most 35,000 USD because 3 of 10 were below full price; owner statement dated 2026-12-01.
+checksum: 3facd2caef092fb9d5a70a132b55e955e7ff774a521b7c5db1ca291c900d7178

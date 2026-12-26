@@ -660,7 +660,7 @@ statements:
       held only the verdict word); lines added for the Lomas, Vallee, Grosvenor and Medina cards and for the DOI on the Szydagis
       card; text unchanged.'
 - id: uap-literature-base.nasa-2023-no-et-source
-  revision: 6117988376d2091173251cd42d3770ea5e273c932c405a2f19b6c0ced602d2a2
+  revision: a66e353ffc26c2538d0296522f89a28e7495f7f04b0017ea0b8984d0419280f7
   order:
   - id
   - claim
@@ -675,6 +675,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'NASA''s UAP Independent Study Team report (14 Sep 2023) states: "At this point there is no reason to conclude
       that existing UAP reports have an extraterrestrial source" (PDF p. 35), and that analysis "is hampered by poor sensor
@@ -682,14 +684,16 @@ statements:
       5).'
     status: proven
     external: caveat
-    say_en: 'NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).'
-    say_ru: 'NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).'
+    say_en: 'NASA, 2023: "At this point there is no reason to conclude that existing UAP reports have an extraterrestrial
+      source" (p. 35).'
+    say_ru: 'NASA, 2023: «На данный момент нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник»
+      (с. 35).'
   qualifiers:
     as_of: '2023-09-14'
-    checked: '2026-11-21'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.nasa-2023-no-et-source@2023-09-14
   measurement: {}
   evidence:
     source:
@@ -717,6 +721,9 @@ statements:
   disputes: []
   extensions:
     basis: official statement (full text)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-26: The quotation in say_en and say_ru is given with its opening words "At this point", as
+      in the claim.'
 - id: uap-literature-base.odni-report-counts
   revision: ea9f28bef494dde697f002d6bf4c453b42067b93a186de749a26d6ef887e48a8
   order:
@@ -1025,4 +1032,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: "New, unpublished" → "separate": the layer was committed on 2026-11-21 and is served from
       the public main branch (HTTP 200 on 2026-12-25); reference for the test gate added (line 11).'
-checksum: f5e557ddb3e8606c850fb201d356657459e7fd33a3746dd9f11a4540691db417
+checksum: 353c066d25e84dd72e0eb4dc17d702276ba3b8bcd37b0358b01ba2b0b7a25064

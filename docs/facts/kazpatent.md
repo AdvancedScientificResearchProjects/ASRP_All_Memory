@@ -11,14 +11,13 @@ Around these facts: [definition](../../pages/definitions.md#kazpatent--kazpatent
 
 The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment of the applications to the company is documented (as of 2026-06-06).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-06-06 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-06-06 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L23
-- **Say (EN):** The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment to the company is documented (as of 6 June 2026).
-- **Говорить (RU):** Хаб патентов ASRP указывает, что заявки поданы исследователями ASRP как физическими лицами и что передача прав компании не задокументирована (на 6 июня 2026 года).
-- **Replaces:** `kazpatent.filed-by-individuals-no-assignment@2026-06-06`
+- **Say (EN):** The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview.
+- **Говорить (RU):** Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-kazpatent.hub-7-applications-6-families"></a>

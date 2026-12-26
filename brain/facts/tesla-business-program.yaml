@@ -2,55 +2,26 @@ entity: tesla-business-program
 visibility: public
 facts:
 - id: tesla-business-program.accreditation
-  claim: ASRP's website says ASRP is accredited in the 'Tesla for Business corporate program' (collaborations page) and dates
-    the Tesla Business Program accreditation to 2025-08-22 (chronology page). ASRP's ecosystem README, with the same date,
-    calls the item a registration in a business-customer programme, not an accreditation, partnership or contract, and grades
-    it NOT VERIFIED (both read on 2026-12-25).
+  claim: ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations
+    page; it is an accreditation, not a contract.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://asrp.tech/en/collaborations
-  as_of: '2026-12-25'
-  checked: '2026-12-25'
+  as_of: '2025-08-22'
+  checked: '2026-11-20'
   external: caveat
-  say_en: ASRP's website says the organisation is accredited in the Tesla for Business programme and dates this to 22 August
-    2025. ASRP's own ecosystem README calls the same item a registration in a business-customer programme, not an accreditation,
-    partnership or contract, and marks it not verified (both read on 25 December 2026).
-  say_ru: На сайте ASRP сказано, что организация аккредитована в программе Tesla for Business, с датой 22 августа 2025 года.
-    README экосистемы самой ASRP называет этот же пункт регистрацией в программе для корпоративных клиентов, а не аккредитацией,
-    партнёрством или контрактом, и помечает его как непроверенный (оба источника прочитаны 25 декабря 2026 года).
-  supersedes: tesla-business-program.accreditation@2025-08-22
-  verified_by: agent:relready-2026-12-25
-  also:
-  - https://asrp.tech/en/chronology
-  - sources/ecosystem-map/README.md:205
-  - sources/ecosystem-map/README.md:455
-  - sources/ecosystem-map/README.md:460
-  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:100
-  note: 'New version 2026-12-25: "It is an accreditation, not a contract" removed: ASRP''s ecosystem README calls the item
-    a customer-programme registration, not an accreditation, and grades it NOT VERIFIED, while the website still says "accredited";
-    the date, absent from the collaborations page, is now cited to the chronology page and README.md:460; as_of 2025-08-22
-    (date of the item) → 2026-12-25 (date both texts were read).'
+  say_en: ASRP reports accreditation in Tesla’s business partner programme as of 22 August 2025. This does not establish a commercial contract.
+  say_ru: ASRP сообщает об аккредитации в бизнес-программе Tesla на 22 августа 2025 года. Это не подтверждает наличие коммерческого договора.
+  supersedes: null
+  verified_by: provenance-auditor
 - id: tesla-business-program.accredited-2025-08-22
-  claim: ASRP's ecosystem README lists a Tesla Business Program registration dated 2025-08-22, calls it a business-customer
-    programme, not an accreditation or partnership, and grades it NOT VERIFIED (read on 2026-12-25).
+  claim: Tesla Business Program accreditation dated 2025-08-22.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
-  source: sources/ecosystem-map/README.md:460
+  source: closed ASRP materials
   as_of: '2025-08-22'
-  checked: '2026-12-25'
+  checked: '2026-11-19'
   external: caveat
-  say_en: ASRP reports a registration in the Tesla Business Program, a programme for business customers, dated 22 August 2025.
-    ASRP's own ecosystem README says it is not an accreditation or partnership and marks it not verified (read on 25 December
-    2026).
-  say_ru: ASRP сообщает о регистрации в Tesla Business Program, программе для корпоративных клиентов, от 22 августа 2025 года.
-    README экосистемы самой ASRP говорит, что это не аккредитация и не партнёрство, и помечает пункт как непроверенный (прочитано
-    25 декабря 2026 года).
-  supersedes: tesla-business-program.accredited-2025-08-22@2025-08-22
-  also:
-  - sources/ecosystem-map/README.md:205
-  - sources/ecosystem-map/README.md:455
-  - closed ASRP materials
-  verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: "Accreditation" → "registration": ASRP''s ecosystem README says the Tesla item is not an
-    accreditation and grades it NOT VERIFIED; source "closed ASRP materials" → README.md:460, the closed reference moved to
-    also; the date 2025-08-22 is unchanged.'
+  say_en: ASRP reports accreditation in the Tesla Business Program in August 2025.
+  say_ru: ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г.
+  supersedes: null

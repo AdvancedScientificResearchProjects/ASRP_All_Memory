@@ -68,7 +68,7 @@ Each item starts with the answer to one question: does the published number repr
 - The artefact's function and "biometal" and "variable radioactivity" properties are unsupported by any measurement [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4).
 - Outreach and funding-target claims are graph nodes only; no correspondence is documented [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5).
 - The graph's patent anchor is not supported; the course-licence loop is described in the study's README, not in the graph, and only as a stated model [f:uap-reverse-engineering.s-uap-6](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-6).
-- The front page states a commercialisation loop; the page itself calls it a stated model, not a result [f:uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop).
+- The study’s front page asks for patron support and describes a planned course. It documents neither income nor a live course [f:uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop).
 - Not done: repeat blinded session, lab analysis, chance baseline, OSF registration, patent application [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7).
 
 ## What it does not show

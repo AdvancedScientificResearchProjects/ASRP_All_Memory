@@ -33,7 +33,7 @@ sources:
   s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22: https://asrp.media/en/researches
   s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
   s-c83501d5a4916b1f9f5dde5499ae0eec645562587a4f703f87f19d6b5369df32: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p11
-  s-06446f3d5dc24dab822bdc11d3fb112de92c41752a9c2df9462b193f980e46d9: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:85-91
+  s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
   s-ce3233614e9ddf78f716c927c3a3ffc2fab72a716fc877c7843998afc12d32db: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:129-136
   s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
@@ -770,7 +770,7 @@ statements:
     note: 'New version 2026-12-24: pointer :43 -> :47.'
     verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.drug-free-treatment-2024
-  revision: b8b7c85f14623b4352efd1fdc1096be295b54e3b78af12219476f1ed1d8b218d
+  revision: c3b0e3253245989d565b51d46fb98b6151c3399b57cc5773cf3ce5b06d7b07d2
   order:
   - id
   - claim
@@ -787,42 +787,29 @@ statements:
   - support
   - area
   - refs
-  - also
-  - verified_by
-  - note
   assertion:
-    claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): "new treatment methods are already appearing for diseases
-      without medication through sleep correction"; the same interview forecasts a new generation of dream books "with very
-      high accuracy". Not supported by clinical evidence.'
+    claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): forecasts "new treatment methods ... for diseases without
+      medication through sleep correction" and dream books "with very high accuracy". Not supported by clinical evidence.'
     status: open
     external: 'no'
-    say_en: 'In a June 2024 interview ASRP''s founder said that drug-free treatment methods through sleep correction are already
-      appearing; this is not supported by clinical evidence and is not medical advice. NOT FOUND: the interview names no study
-      behind the treatment statement.'
-    say_ru: 'В интервью в июне 2024 года основатель ASRP сказал, что методики лечения без лекарств через коррекцию сна уже
-      появляются; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследование, на котором основано
-      утверждение о лечении, в интервью не названо.'
+    say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast
+      with no study behind it.'
+    say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: прогноз
+      без исследования.'
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-12-25'
+    checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-21
-    supersedes: public-claims.drug-free-treatment-2024@2024-06-10
+    supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-06446f3d5dc24dab822bdc11d3fb112de92c41752a9c2df9462b193f980e46d9
+      source_id: s-5efdd27ec133e412611dada1962f4feebac5fe8d408b4d652ecc9f690912a211
       relation: cited
       support: partial
       availability: available
-      inferred: false
-      level: LEVEL_U
-    also:
-    - source_id: s-8b1d39bcff08cc628cced01da48a18f0fc85961f7be795c984bdfec7b9e70657
-      relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -833,10 +820,6 @@ statements:
     area: medical
     refs:
     - press-2024-06-10-economy-of-dreams.prophetic-dreambooks
-    verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: 2026-12-25: the ellipsis hid "are already appearing"; the interview states the drug-free
-      methods as existing now and forecasts only the market boom and the dream books. Pointer :83-87 -> :85-91; :125 added
-      for the speaker''s role.'
 - id: public-claims.rhythms-predict-disease-2022
   revision: 212a6d98d17a339045ccfa61009a827d3ab7efaf7d527cb45cf9c98204bb38b5
   order:
@@ -1292,7 +1275,7 @@ statements:
       are added as references.'
     verified_by: agent:relready-2026-12-25
 - id: public-claims.dream-sync-confirmed-2023
-  revision: 31d7a68f40b917b9d5598b6d47125c63bcffdb6595ec8473dad3c9f21a66edf3
+  revision: 42d16952807fcc3de4c59fe60c842b605783057c9e43e163baa8881145a5ae15
   order:
   - id
   - claim
@@ -1325,7 +1308,7 @@ statements:
       that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is
       a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.'
     say_ru: 'НЕ ПОДТВЕРЖДЕНО: в статье технического директора ASRP на tproger.ru (октябрь 2023 года) сказано, что сны участников
-      синхронизировались, а ИИ-модель показала статистически значимый рост точности. Собственная статья ASRP (восемь участников,
+      синхронизировались, а ИИ-модель показала статистически значимый рост точности; собственная статья ASRP (восемь участников,
       без группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений
       объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза.
       Научная статья называет ИИ-модель эффективной, но не приводит ни показателя точности, ни проверки значимости.'
@@ -2473,7 +2456,7 @@ statements:
       quotes only what the block literally shows ("Languages 13 Articles 100+ Authors 23+").'
     verified_by: agent:relready-2026-12-25
 - id: public-claims.press-third-party-mentions
-  revision: f7c221fdffbb518edaf0554563be36468111f61fc089ed8fc169bf284952b225
+  revision: 6ea0fffe28eaf2ee7bcda75979591ecddda546ea2eece476abb5704481903bd4
   order:
   - id
   - claim
@@ -2500,12 +2483,14 @@ statements:
     status: stated
     external: caveat
     say_en: The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original
-      29 items from 2021–2024 were written by ASRP people. Use “published in” or “quoted by”.
+      29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's
+      research among them. Use “published in” or “quoted by”.
     say_ru: Архивный README пресс-репозитория ASRP называет архив сторонним освещением в прессе, но часть из исходных 29 материалов
-      за 2021–2024 годы написана людьми ASRP. Говорите «опубликовано в» или «процитирован».
+      за 2021–2024 годы написана людьми ASRP. При чтении этих материалов независимых репортажей об исследованиях ASRP среди
+      них не найдено. Говорите «опубликовано в» или «процитирован».
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-12-21
     supersedes: public-claims.press-third-party-mentions@2026-07-10
@@ -2553,7 +2538,9 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     note: 'New version 2026-12-25: The archived README gives the size of the original set (29 items) and calls the archive
       third-party coverage; it does not say who wrote each item. The authorship of the 29 items is counted in the fact press-mentions-archive-2021-2024.typology,
-      so no authorship count is repeated here.'
+      so no authorship count is repeated here. New version 2026-12-26: The result of the reading is back in say_en and say_ru
+      in one sentence: no independent reporting on ASRP''s research among these items (see the typology fact of the press
+      archive).'
     basis: ASRP document (archive reading)
     support: stated only
     area: status
@@ -3821,4 +3808,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 9404558a2c079bed48fd6a729fa872efc19b04185dc9b78e47027cf683814edf
+checksum: ac3ca3834d608f66a750d8c1e2a3e85c2dc2afc731b9e57f3ff768b55326678c

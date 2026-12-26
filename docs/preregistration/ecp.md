@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-One ECP session (Extended Cognitive Perception, a perception-session protocol) gave 7 exact, 2 partial and 1 miss across 10 attributes. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.
+One ECP session (Extended Cognitive Perception, a perception-session protocol) is counted in the report's summary as 7 exact, 2 partial and 1 miss across 10 attributes; the report's own row table shows 6 exact, 2 partial or indirect and 2 with no match. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.
 
 ## Design, variables and controls
 

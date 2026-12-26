@@ -182,11 +182,11 @@ Not for outside use (status: documented): Do not reuse the article's statements 
 
 ### `pub-banchenko-market.what-it-is`
 
-The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales). Its abstract bases the funding model for lucid-dream research on the sale of authors' own NFT tokens; its body proposes the 'NFT Creator' model. It describes a 'Banchenko Market' made up of adjacent markets (among them medicines, induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). The abstract names a joint study with D.Y. Banchenko among 'notable examples utilizing NFTs for partial project financing', but the article gives no amount, token or sale record for it.
+The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of authors' own NFT tokens, and describes a 'Banchenko Market' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it gives no amounts or sale records for such funding.
-- **Говорить (RU):** Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; сумм и данных о продажах для такого финансирования в нём нет.
+- **Say (EN):** A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result.
+- **Говорить (RU):** Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат.
 - **Replaces:** `pub-banchenko-market.what-it-is@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-24

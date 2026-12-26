@@ -1195,7 +1195,7 @@ statements:
     note: 'New version 2026-12-25: ''occlusion'' → ''occupancy'' (the primary outcome named in the file); pointer moved from
       the whole OSF_PREREGISTRATION.md to guide/OPEN.md:17 with the file''s own lines added.'
 - id: hyperbolic-saccharomyces.oq-sac-2
-  revision: c9abe546a8ddff8ffc35e6697d854b394aad1daac7d14e9e603c22b3e7e211e1
+  revision: e4d7bca157dcfac8911302cf098d6d5402afad15e94faf7641ba84412a7ef887
   order:
   - id
   - claim
@@ -1220,12 +1220,13 @@ statements:
     external: 'no'
     say_en: The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet
       a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved;
-      do not cite these data outside.
+      cite these data only with this caveat.
     say_ru: Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible
-      effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; вовне эти данные не приводить.
+      effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только
+      с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     supersedes: hyperbolic-saccharomyces.oq-sac-2@2026-11-19
   measurement: {}
@@ -1283,7 +1284,8 @@ statements:
     note: 'New version 2026-12-25: Source report_en.md (no line) → guide/OPEN.md:18-20, where the three disagreements are
       listed, with the primary lines in the references; the words in quotation marks about channel numbers and stain strength
       are brought to the exact text of the documents; in say_en/say_ru the permission to cite with a caveat is removed, because
-      the fact is marked external: no.'
+      the fact is marked external: no. New version 2026-12-26: Say_en and say_ru again allow citing these data with the caveat,
+      as before 2026-12-25; the stricter wording had no ground in guide/OPEN.md:18-20.'
 - id: hyperbolic-saccharomyces.oq-sac-3
   revision: 7c8e794c2c0f4bfb6869fa0f5c873081932d733f24e36ae40734afda1497099f
   order:
@@ -2532,7 +2534,7 @@ statements:
     note: 'New version 2026-12-25: White_counts.csv:1 (header only) → white_counts.csv:2-399; the journal mapping (channel
       of each photo) and the pilot key added; the numbers were computed again and agree.'
 - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
-  revision: 3db47bdf3a59a815e7eb10ac9b60bdea60d0d879635e278a936c58aa25e9d673
+  revision: 0bc899c521d7787d84c7a061549f6ae270e9197a20f87529295a27ae1b5ced3f
   order:
   - id
   - claim
@@ -2560,16 +2562,18 @@ statements:
     status: stated
     external: caveat
     say_en: In cycle 1 of the yeast study CH21 had the highest mean texture occupancy (0.246 over 48 photos, against 0.141
-      over 24 control photos), although in neutral medium CH17 was slightly above it (0.196 against 0.187). This contradicts
-      the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol, so
-      the comparison is limited.
+      over 24 control photos); the report gives only these two means, and the other figures were recomputed by an ASRP agent
+      from the study's data table. By that recount CH17 was slightly above CH21 in neutral medium (0.196 against 0.187). This
+      contradicts the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol,
+      so the comparison is limited.
     say_ru: В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против
-      0,141 по 24 контрольным), хотя в нейтральной среде CH17 немного его опережал (0,196 против 0,187). Это противоречит
+      0,141 по 24 контрольным); в отчёте есть только эти два средних, остальные числа пересчитал агент ASRP по таблице данных
+      исследования. По этому пересчёту в нейтральной среде CH17 немного опережал CH21 (0,196 против 0,187). Это противоречит
       двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу,
       поэтому сравнение ограничено.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20
@@ -2611,7 +2615,8 @@ statements:
       moves from lowest to highest while CH17 stays above control; the different imaging protocol and the two CH17 frames
       missing from the journal log were added. The means per channel and per medium are a recount from the CSV file and the
       journal mapping; the report itself gives only the CH0 and CH21 means for cycle 1, and the CH17 nutrient mean (0.184)
-      includes those two frames.'
+      includes those two frames. New version 2026-12-26: Say_en and say_ru now say which figures are in the report and which
+      were recomputed by the agent, as the claim does.'
 - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20
   revision: 442636f41585ee4698463590d601733d1ee672768a7e2e2873d6fb0f2cad83d6
   order:
@@ -3801,4 +3806,4 @@ statements:
     note: 'New version 2026-12-25: The claim adds that the irradiation and fermentation track is stated as ongoing (README.md:497,
       dated June 2026), and the say lines name the study and give "not yet reproducible" as its own wording. Pointers now
       lead to the status badge (README.md:19) and to the report''s date (report_en.md:5) and its wording on the effect (report_en.md:205).'
-checksum: 4c8be99ff67137915f3cef47aba1583137a4762546a2081423d99ad1ae4fd1e7
+checksum: a67ba2df5746b0a942d8080904ace6eb83951a6ad777d5bcdaf48545af19c537
