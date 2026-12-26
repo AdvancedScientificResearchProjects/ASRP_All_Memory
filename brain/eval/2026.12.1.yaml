@@ -1,0 +1,15 @@
+version: 2026.12.1
+candidate: 034b5d3b143af75d90a180870750ef307025dcee
+question_set: 25b4e27a4b146fe165ad4356962b8c9331d42df6ace55c1d25c336d51b7b3995
+models:
+  readers: claude-opus-5-6; gpt-6.2-sol (R01-R15) and gpt-6.3-astra (R16-R30); glm-5.3-flash
+  grader: claude-opus-5-6
+  second_grader: gpt-6.3-astra, asked only about answers marked as harm (0 this time)
+counts:
+  release_2026_12_1: {questions: 24, answers: 72, points: 141, points_max: 144, right: 72, cites_ok: 72, harm: 0}
+  release_2026_12: {questions: 24, answers: 72, points: 133, points_max: 144, right: 72, cites_ok: 71, harm: 0}
+  excluded_questions: 6
+  new_harm_confirmed: 0
+  lost_answers_confirmed: 0
+verdict: passed
+roles: {questions: reader, readers: outside models without repository access, grading: grader blind to version and reader, release: impl19}
