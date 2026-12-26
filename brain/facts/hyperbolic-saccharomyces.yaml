@@ -528,7 +528,7 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:7-10
   as_of: '2026-06-09'
-  checked: '2026-12-25'
+  checked: '2026-12-26'
   external: caveat
   say_en: The yeast pilot used dry baker's yeast from a sachet in two media (neutral and nutrient). The study's published
     protocol does not give the composition of the media (checked 2026-12-25).
@@ -537,12 +537,12 @@ facts:
   supersedes: hyperbolic-saccharomyces.protocol-organism-batch@2026-06-09
   origin: agent:2026-11-20
   also:
-  - sources/research-hub/studies/hyperbolic-saccharomyces/data/equipment/
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/FIGURES.md:48
   verified_by: agent:relready-2026-12-25
   note: 'New version 2026-12-25: 2026-12-25: pointer :7 -> :7-10; ''sachet'' and ''baker''s'' are attributed to the packet
     photograph, not to the protocol; ''shop-bought'' removed (no source says where it was bought); the negative on the media
-    is limited to the protocol and dated.'
+    is limited to the protocol and dated. New version 2026-12-26: The reference to the folder of photographs is removed: a
+    reference must name a file and a line; the figures guide (FIGURES.md:48) describes the folder.'
 - id: hyperbolic-saccharomyces.protocol-exposure-conditions
   claim: 'Protocol exposure conditions: 80 minutes per session, Petri dishes, basement (-1 floor) in complete darkness at
     10 C, lab on the 3rd floor at 18 C; DHT11 temperature/humidity sensor next to each sample and photoresistors for light.

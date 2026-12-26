@@ -12,7 +12,6 @@ sources:
   s-854266437a306acf78e24a92507115931f6498f1a5770eb9c62711b7aeb53446: https://doi.org/10.1055/s-0043-1776749
   s-703151ed38918ab16a7791b1d25f9141beebdc9f67d9eb1cf745e8aa92a56ee3: https://doi.org/10.1093/sleep/32.9.1191
   s-99f84ac5cb4decdc389be7dd831119a5ab88b3151d6a4da6caa8774db94a9dc2: https://doi.org/10.1017/s0140525x00574020
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
 - id: ref-laberge-1981-volitional-communication.record
   revision: 4ffc11a0c50a7a00ae9dbb8402ec1ba346623adda28eae8f8c0f91bc8f60f98a
@@ -60,7 +59,7 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Say_ru now gives the same DOI as say_en (10.2466/pms.1981.52.3.727); nothing else changed.'
 - id: ref-laberge-1981-volitional-communication.asrp-use
-  revision: 400db0d63c151ac6741e0148dd9218d63d699cb0671e888fdf53279984d3c589
+  revision: e0ab70776559443de28407b0bb16447bcab72dd8d8bc59e2c8d8ac0d6e985d65
   order:
   - id
   - claim
@@ -92,7 +91,7 @@ statements:
       Berge и др., 1981 (5 отобранных испытуемых).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: ref-laberge-1981-volitional-communication.asrp-use@2026-11-20
@@ -124,12 +123,6 @@ statements:
       availability: available
       inferred: false
       level: LEVEL_U
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
-      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -147,5 +140,6 @@ statements:
       (the dossier could not be opened) and "eye-signal method" (the abstract speaks only of signals) were also removed; the
       1981 result now carries its condition, 5 selected subjects in REM sleep, and references for Voss 2009, LaBerge 2000
       and the closed materials were added. Also: "The primary report" → "a primary report, though not the earliest": an article
-      of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added.'
-checksum: d83bc68296bfad3a6f544621d81e709953cf96ed994b9ccb141f8c30cc7d83aa
+      of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added. New version 2026-12-26: The
+      reference to closed materials is removed: it had no entry in the list of closed sources.'
+checksum: 38d4dd3fdadee62c75d72c2081d6f2befb45794d082096c5bed1de826ebee63a

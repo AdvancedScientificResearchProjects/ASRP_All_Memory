@@ -85,7 +85,6 @@ sources:
   s-40847b1ffee4d1e028745c06b94e9410a27a58510a6fed6cfa864149f804c4bc: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   s-9bff70939fe1e92a5a0893d7e6fa054ff388bbc5f8cc6b5f634adff45159192d: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/README.md:42
   s-1dd8de3c036c697e4557a9e4721651d1c58252fdcc3c369729001e84574cff8e: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:7-10
-  s-73cc56f0c23a07e5505a47cc6ba7225e18df3de791cbc91f9e9cf80546754fea: sources/research-hub/studies/hyperbolic-saccharomyces/data/equipment/
   s-dd325a099447dfb96100e06494b9e00d1a639c8ea891d7bd84124289b4308dcf: sources/research-hub/studies/hyperbolic-saccharomyces/guide/FIGURES.md:48
   s-dee00e12707cd421902f50f8d0ba409008173d598e8da4dfe7ab4bf0db6fe462: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:16
   s-79c1e9dc3adfd47917de1407e3af04538167ff4e373312230d307331ed16611c: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:87
@@ -1780,7 +1779,7 @@ statements:
     note: 'New version 2026-12-25: "language Python; last push 2026-07-18", given without a reading date, → "JavaScript; last
       push 2026-12-24, as read on 2026-12-25"; "this entity" and "this project" → the study by name.'
 - id: hyperbolic-saccharomyces.protocol-organism-batch
-  revision: 3e59d938b3606efb342562cc84d18f2a219708dfb1fae11e11ffc09db22ee381
+  revision: fcd8c57c4da0fce2c03d3d59b1a784c75bdf83e6520bcca6e8c1a8f0a4cac02c
   order:
   - id
   - claim
@@ -1808,7 +1807,7 @@ statements:
       В опубликованном протоколе исследования состав сред не указан (проверено 2026-12-25).
   qualifiers:
     as_of: '2026-06-09'
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: hyperbolic-saccharomyces.protocol-organism-batch@2026-06-09
@@ -1822,12 +1821,6 @@ statements:
       inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-73cc56f0c23a07e5505a47cc6ba7225e18df3de791cbc91f9e9cf80546754fea
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
     - source_id: s-dd325a099447dfb96100e06494b9e00d1a639c8ea891d7bd84124289b4308dcf
       relation: cited
       support: partial
@@ -1841,7 +1834,8 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: 2026-12-25: pointer :7 -> :7-10; ''sachet'' and ''baker''s'' are attributed to the packet
       photograph, not to the protocol; ''shop-bought'' removed (no source says where it was bought); the negative on the media
-      is limited to the protocol and dated.'
+      is limited to the protocol and dated. New version 2026-12-26: The reference to the folder of photographs is removed:
+      a reference must name a file and a line; the figures guide (FIGURES.md:48) describes the folder.'
 - id: hyperbolic-saccharomyces.protocol-exposure-conditions
   revision: e3e6d194549f9449584634bbc9ab7a4008ad0736ed3d1ad29547dd07d9417a7d
   order:
@@ -3806,4 +3800,4 @@ statements:
     note: 'New version 2026-12-25: The claim adds that the irradiation and fermentation track is stated as ongoing (README.md:497,
       dated June 2026), and the say lines name the study and give "not yet reproducible" as its own wording. Pointers now
       lead to the status badge (README.md:19) and to the report''s date (report_en.md:5) and its wording on the effect (report_en.md:205).'
-checksum: a67ba2df5746b0a942d8080904ace6eb83951a6ad777d5bcdaf48545af19c537
+checksum: d4163381064e4f51f02b45f08cf0815297b9c03db6b204c4f188c24bba6df7a1
