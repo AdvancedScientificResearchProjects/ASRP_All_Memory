@@ -95,16 +95,16 @@ statements:
     source:
       source_id: s-c4d90740651278046b52f5ec79e5c7ea62ff07b15a7112de58a65e314ca59f02
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ea21abb36b18b8d92342f5266fd4eca86bd6d4ba1b6a163e73f9238e2f6672a2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -113,4 +113,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: "Showed no posts" -> a counter of 22 posts without dates (page metadata, plain request
       on 2026-12-25); the account is named and the check is dated.'
-checksum: b63e2176e4aef7ba3a3aa2e7468ae813aa6f5b22cae4302e398b49044e7a5791
+checksum: f4189c097207a1f1f3ced486e1219f7e2fef2ab94efe141e9bf1c22d07ed737d

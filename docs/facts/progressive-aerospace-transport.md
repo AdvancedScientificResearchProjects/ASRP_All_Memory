@@ -27,7 +27,7 @@ Not for outside use (status: stated): The article attributes PAT/AVF terms to th
 
 In a 2021 article series the author uses 'progressive aerospace transport' (PAT, ПАТ) for reported UFOs/UAP and for the 'vimanas' of ancient times, which he calls 'precisely the same' as PAT.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -44,7 +44,7 @@ In a 2021 article series the author uses 'progressive aerospace transport' (PAT,
 
 In part four of a 2021 article series the author argues that the change of the official names for UFOs is important because searching with the old terms will not find current objective information.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-06-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

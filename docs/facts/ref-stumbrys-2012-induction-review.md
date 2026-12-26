@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 When ASRP texts cite this review, two points are to be kept: the review is from 2012, so say "a 2012 review"; and keep the second half of its conclusion ("although some of them look promising"), because two later studies (Adventure-Heart (Aspy) 2020; Erlacher & Stumbrys 2020) did report induction.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** A 2012 systematic review of 35 studies found that none of the induction techniques had been verified to induce lucid dreams reliably and consistently, "although some of them look promising" (Stumbrys et al., 2012). Two later studies, both from 2020, reported that some techniques can induce lucid dreams.
 - **Говорить (RU):** Систематический обзор 2012 года (35 исследований) заключил: ни для одной техники не подтверждено, что она вызывает осознанные сны надёжно и стабильно, «хотя некоторые из них выглядят перспективно» (Stumbrys и др., 2012). Две более поздние работы, обе 2020 года, сообщили, что некоторые техники могут вызывать осознанные сны.
@@ -38,7 +38,7 @@ The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 
 
 Crossref and PubMed (PMID 22841958): Consciousness and Cognition 21(3):1456-1475, Sept 2012; 115 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.
 - **Говорить (RU):** Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.

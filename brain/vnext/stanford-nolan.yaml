@@ -51,28 +51,28 @@ statements:
     source:
       source_id: s-cd32b1d7354150d9f755e3829d838c3cd07ab6c30d2e13457d3d121ffdb9bca4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-00a77662149926628570193d90ebc33b41a48be7f93753c38505b71e22a28d66
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2bea9ec075ff561d050f086773e8b35cf0b5fa9bbc1f95c2210d6f7e420436ee
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1bcca06bf9e6b6647522fe8dff9ec11eceef0aa42e75a44c1dd550f90c0bd54d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -89,4 +89,4 @@ statements:
       confirm contact or a handover of materials. Evidence review 2026-12-21: say states that the graph itself asserts the
       handoff. New version 2026-12-25: 2026-12-25: say_ru «передачу администрации» -> «admin-передачу», the graph''s own Russian
       label; references added for the handoff record (uap_kumu.json#L367) and for the absence of correspondence (guide/EVIDENCE.md:53).'
-checksum: 0abd5e0421e6b86879061a1f2fe70974bef11037e9654c80b481b2f853fa5942
+checksum: 5b4c1c5e082925f74234b79617bed38e2c026c55b6bf21c32f872ac8bdf66223

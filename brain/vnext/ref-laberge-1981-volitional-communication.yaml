@@ -49,9 +49,9 @@ statements:
     source:
       source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -101,33 +101,33 @@ statements:
     source:
       source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-854266437a306acf78e24a92507115931f6498f1a5770eb9c62711b7aeb53446
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-703151ed38918ab16a7791b1d25f9141beebdc9f67d9eb1cf745e8aa92a56ee3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-99f84ac5cb4decdc389be7dd831119a5ab88b3151d6a4da6caa8774db94a9dc2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -148,4 +148,4 @@ statements:
       1981 result now carries its condition, 5 selected subjects in REM sleep, and references for Voss 2009, LaBerge 2000
       and the closed materials were added. Also: "The primary report" → "a primary report, though not the earliest": an article
       of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added.'
-checksum: 29092d1b6fd33d3e5f3ddb54b61665bf56c947fa4c54086fa10578e14dba1ec8
+checksum: d83bc68296bfad3a6f544621d81e709953cf96ed994b9ccb141f8c30cc7d83aa

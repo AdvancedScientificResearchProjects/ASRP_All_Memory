@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

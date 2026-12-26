@@ -143,46 +143,46 @@ statements:
     source:
       source_id: s-e9f63cfad90a33dd0414c004c6f1e6aa49db4865558b7e37f2cfe001fe6e0474
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-d97e2a7f14da22616f10aa87394d0ce0b74ce1e9e9923845b3d1cdee4ad9a9e4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-3ea3458f657f8d37fb63b90a57b4b488e4a8c61c882def564416ca264635079c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-20f165cfda808dff7573cae733d14baa750c22c57da462390ec77a58852000a1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f2d63a64de7c5d98582e6caa58fa3988ef530ecb917b2be5d43ac261bad8a91e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ea5eb97ded2b9b03330d5adcd738cce943fffcb78c3f74067ce71ae45e551f2b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -429,22 +429,22 @@ statements:
     source:
       source_id: s-8243c992c43d43f2fef6f3cdc71c8d389558976573d9bb542c81c87259ccfdd9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -646,4 +646,4 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
-checksum: 930f9e58ef6ef17d512b09a56845e6d01de54416e0d3b4a39b07bca9557909c6
+checksum: c834accc740c1cd080d3a0464536a3fc3e82e932d79a1165a788e687b884a6bf

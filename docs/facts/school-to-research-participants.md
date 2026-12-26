@@ -25,7 +25,7 @@ Not for outside use (status: open): Not confirmed: the ecosystem map says that A
 
 Not for outside use (status: stated): This is the page's own statement of the funnel; the same page marks the biosensor dataset as "stated, not verified".
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -42,7 +42,7 @@ Not for outside use (status: stated): This is the page's own statement of the fu
 
 Article 003 describes the yeast work as a laboratory study at arcanum12th.education (April 2026 cohort).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown

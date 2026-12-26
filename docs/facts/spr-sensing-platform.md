@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 SPR - Sensing Platform of Reactions: the ecosystem map's name for the measurable layer of ASRP.art; the axionetic-art study repo does not use the abbreviation (0 hits). 'Axionetic Sensing Reactions Platform in Art' is the name the Patents Hub gives to the family of the application KZ 2025/0592.1; as the official title its card lists a different one. The abbreviation was not found on the asrp.tech pages for patents, researches, projects, ASRP.art and the Axionetic research, nor on asrp.art/ru (checked 2026-12-25).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

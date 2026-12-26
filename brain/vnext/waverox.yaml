@@ -48,16 +48,16 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-bb33d91d9d1b13f8546cad2a29b1161a9e26d6ede2c73daaa78059a6e335a236
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -70,4 +70,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Waverox "co-mentioned with another neurointerface maker" → one joint entry "Neiry / Waverox",
       a group of companies; "no repo docs" removed, because a public ASRP article names the WaveRox brand; page re-read 2026-12-25.'
-checksum: bc09daf457e44bb93cb915fdd47c1716cb0beb11842820318fbb8abe4095d269
+checksum: d1e5477a6e5abb63567e161f8d73e2115a8f18bdbf60f1a84362d9831a3fee09

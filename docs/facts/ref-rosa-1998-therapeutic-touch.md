@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract reports that 21 Therapeutic Touch practitioners, tested blind on which of their hands was nearer the investigator's unseen hand, were right in 123 of 280 trials (44 %), close to the 50 % expected by chance.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
 - **Say (EN):** In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
 - **Говорить (RU):** В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле человека», определил положение скрытой руки в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
@@ -25,7 +25,7 @@ The abstract reports that 21 Therapeutic Touch practitioners, tested blind on wh
 
 The study is a template for a blinded detection check: can a person locate a target without seeing it? In it, 21 practitioners of Therapeutic Touch had to say which of their hands was closest to the investigator's unseen hand, and were right in 123 of 280 trials (44%; 50% would be expected by chance). PubMed lists twelve published comments and an author reply; no retraction is attached.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Linda Rosa
 - **Publisher:** American Medical Association (AMA)
 - **Archive:** unknown
@@ -42,7 +42,7 @@ The study is a template for a blinded detection check: can a person locate a tar
 
 Crossref and PubMed (PMID 9533499): JAMA 279(13):1005-1010, 1 April 1998. PubMed lists twelve published comments and an author reply (JAMA 280(22), December 1998).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
 - **Say (EN):** External reference: Rosa et al. 1998, JAMA 279:1005.
 - **Говорить (RU):** Внешняя работа: Rosa и др., 1998, JAMA 279:1005.

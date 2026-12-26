@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-plants.md) · [
 
 For the Hyperbolic Field Plants Study only a plan is documented: an OSF pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L42
 - **Say (EN):** For ASRP's Hyperbolic Field Plants Study, the Research Hub and the ecosystem map show only a plan as of 24 December 2026: an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether it was made.
 - **Говорить (RU):** По исследованию растений ASRP (Hyperbolic Field Plants Study) в Research Hub и на карте экосистемы на 24 декабря 2026 г. есть только план: предрегистрация на OSF намечалась на 22 апреля 2026 г., и Research Hub не записывает, состоялась ли она.
@@ -25,7 +25,7 @@ For the Hyperbolic Field Plants Study only a plan is documented: an OSF pre-regi
 
 Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP's ecosystem map mentions one for plants only as planned for 22 April 2026.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-04-22 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** supports · **as of** 2026-04-22 · checked 2026-12-25 · external: caveat
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
 - **State of the source** https://api.osf.io/v2/nodes/jgt3h/registrations/: not checked automatically
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP's ecosystem map mentions one for plants only as planned for 22 April 2026.
@@ -40,7 +40,7 @@ Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is a
 
 The plant photographs and microscopy found in the memory on 2026-11-20 (tray photos, the radish frame, experiment 29, broccoli microscopy) sit in the agricultural study repository; no file there is attributed to a separate 'Plants Study'. The kale and radish harvest biomass is reported in the combined article 10.66082/asrp-2026-003, not in that repository's description of its pilot data. Whether the two names mean one study is recorded as open elsewhere in the memory.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study

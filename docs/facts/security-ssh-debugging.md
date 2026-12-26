@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: documented): The course has a card in the school catalogue.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.

@@ -64,22 +64,22 @@ statements:
     source:
       source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-b3887e15c63632f730c6ad02889fdcd60fae266d952052202519bee667faaa75
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -97,4 +97,4 @@ statements:
       was none. New version 2026-12-25: The Aladdin wording is the first subheading, not the headline; third hub added; "how-tos"
       -> "articles" (some are overviews); references added for the list of publications and the CTO role.'
     verified_by: agent:relready-2026-12-25
-checksum: 9b96c5b18c03acbd55323bcabd0af199e7262b740c3cf82c614b38a29da19d14
+checksum: 9eee0cbc3cc0cb02772ee6bd2b6aacb97186f0fe1796164455969c41a9efc4f9

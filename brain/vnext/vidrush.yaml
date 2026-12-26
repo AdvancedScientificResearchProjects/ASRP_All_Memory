@@ -51,20 +51,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-fabf6d5371ba7ef2ed4caa762ff41ce84ccfa4721b69f0b8b565f4c7640e5471
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-897d5503cf8f097e76c3839147d3458f849e7788e2a6b66fa10cfa55892fb908
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -78,4 +78,4 @@ statements:
     note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it. 2026-12-25: text unchanged;
       the reference that a reader could not open is replaced by MEDIA_AND_CHANNELS.md:219, where the public map lists the
       running content factory as not verified; with lines 51 and 58-63 the public map carries the whole claim.'
-checksum: 9310b641ea1568afa0f8b921035ee351d94e2f6424b902f06a2fc8054820642a
+checksum: 74bd12ff04b2e49686b1648f92910a3ab20e8bbfe0261886df8653d4b1825697

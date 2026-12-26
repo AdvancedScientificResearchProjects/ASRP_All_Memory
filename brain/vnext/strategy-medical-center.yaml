@@ -48,16 +48,16 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -71,4 +71,4 @@ statements:
     note: 'New version 2026-12-25: 2026-12-25: "not confirmed by the centre" now says where it was looked for (the collaborations
       page) and when; "the centre''s method" -> the article''s own wording "methodology implemented by the ''Strategy'' center";
       the publication is added as a reference; as_of 2026-11-19 -> 2026-12-25 (page re-read).'
-checksum: 41085679d9a37cb3f2037611defa703ccb5470713c86badacd24d41924c8ba58
+checksum: 4d9e423db2db09e7c35d76996bcbd4effe0c373efa2769a95f98c84d90573049

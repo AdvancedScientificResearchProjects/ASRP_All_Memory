@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ASRP_Courses_Catalog lists the course "Neuroengineering: extrasensory perception course (full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric and health); per the school page it is a multi-module programme (9 modules, 40 lessons).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/extrasensory.yaml#L6
 - **Say (EN):** As of 21 Dec 2026 the extrasensory perception course of the Arcanum12th school is on sale on the school website (9 modules); details and purchase on the school site. The ASRP course catalog describes it as practice and the school's author's approach, not a scientifically confirmed method; it is not medical advice.
 - **Говорить (RU):** На 21.12.2026 курс экстрасенсорного восприятия школы Arcanum12th продаётся на сайте школы (9 модулей); подробности и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.

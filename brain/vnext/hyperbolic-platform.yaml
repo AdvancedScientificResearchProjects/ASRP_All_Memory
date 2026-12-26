@@ -48,16 +48,16 @@ statements:
     source:
       source_id: s-ee0a00526aa30488295e4319a9c0dc58a64226df9737d8b4263a2f54dff5b6f9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-980727c858f2d78d412d8104a08a0cd667f9593d527a57f784e0749d2ecf34ca
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -66,4 +66,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: "It" replaced by the name of the study, and the date added to the quotes; the content is
       unchanged.'
-checksum: 753f773a9f8795f3d6f1d72a7a3bc118b5bf8cd6ea8f30699a3049fb0f6f116e
+checksum: edb6a4d169323c4aa319b4eb51deb3acee5952bfd7338303fc157fa4ea8c5fe2

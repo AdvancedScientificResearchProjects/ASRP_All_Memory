@@ -45,15 +45,15 @@ statements:
       source_id: s-b9f4da39055c465e28f135da93b908ae374847d1a3ef2688c59ca2138ffae892
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-7f774127505f696143ae3a72a7c4dede9eabbcb9f9efa5d82dd2eb2993e6bb70
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -111,4 +111,4 @@ statements:
       author: unknown
       publisher: medium.com
       archive: unknown
-checksum: 3edbfa8eb28a50b01bd7131e67a66df0ead3ac24c121a1123ffb77dd22baac03
+checksum: fbf218fb13bd07991b3ab01298bd39635802e5106f8f3de6fcbdbc1e8257fa3c

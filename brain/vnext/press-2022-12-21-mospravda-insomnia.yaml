@@ -61,28 +61,28 @@ statements:
     source:
       source_id: s-ca41af3dcdde69c6dc6b1c27ae6a85481f3e65284493894e7c8c1574cd9bf9ee
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2b37cf6454ad2b911f6060a7a910aebb761d0df8d0644a1ccb098e31b442ab8c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-3e8fb3d02b19590c26585d383d2a7161c8b8215dc39358f4d289b06393987bde
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-aa4408108a202ddf0b8510c354d1ac140cfdfcea0495776b9ace9a8877110005
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -130,9 +130,9 @@ statements:
     source:
       source_id: s-078811f5ef217a2aa33b448d2100d43b0829672b3187f2e93225b27fd1b8b1cf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -273,34 +273,34 @@ statements:
     source:
       source_id: s-637627ce47da76ffce1dcad01554784d8de51db06a6d8e854f470c5e07c734c4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a3edc0686cc0dc3a9a7b5f07ba0d1d5dc88ff568efe074f7b2d0c1ec8063c356
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-08f572c76296f3834065cfff5078dfd45883f4497dcf18c5ef585c5dae639a63
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -351,9 +351,9 @@ statements:
     source:
       source_id: s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -367,4 +367,4 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35 New version 2026-12-25: Shortened
       quote "monitoring rhythms allows ... to predict" replaced by the full sentence of article.en.md:35, which says "monitoring
       and correcting" and gives it as the content of the report; say_* unchanged.'
-checksum: e38e66fffe800e9ec88052e97428f1e8c6847191fcf31092a35f02a41a67213c
+checksum: f59650796f30cf4b0e2c199a347f985e1b3cd5fc2ac4f73d7b0f5fbe0c816b45

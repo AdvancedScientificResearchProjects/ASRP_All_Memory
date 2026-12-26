@@ -47,9 +47,9 @@ statements:
     source:
       source_id: s-dc602edaca1e3a22b3213440f2587ad4ea0b49c4a506459838afd158c98d9d56
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -61,4 +61,4 @@ statements:
       archive: unknown
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The say lines now name the account and the date of the check; the numbers did not change.'
-checksum: 1aacad15e9db338d471f11591005cfcff600bf7501e676df8b95f73bade3fb57
+checksum: 6e1ef487d6435ec78311618ea280c146769db2f76c1cb3c7841b46f3e8997875

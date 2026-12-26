@@ -44,7 +44,7 @@ Not for outside use (status: stated): Patron contributions are founder-disclosed
 
 The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the page's evidence list calls the "about $165k" figure this sum rounded, while its metrics table says it is that sum rounded or includes gifts not itemised, to be confirmed by the owner.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-17 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L95
 - **Say (EN):** The amounts ASRP itself lists publicly for 22 named patrons add up to $164.1k (added up on 17 November 2026; self-reported by ASRP, payments not verified).
 - **Говорить (RU):** Суммы, которые сама ASRP публично указывает для 22 названных патронов, складываются в 164,1 тыс. долларов США (подсчёт на 17 ноября 2026 года; данные самой ASRP, платежи не проверены).

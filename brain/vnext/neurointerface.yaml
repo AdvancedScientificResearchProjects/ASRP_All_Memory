@@ -55,34 +55,34 @@ statements:
     source:
       source_id: s-0ce189b389854ef9e43f4f2ab230257e6bf949a974ff3c3718a08f53ab2b1b6e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-114a0a0d57f3ad088923e25d489ef98097bc8806b906fa6a04aaa70624ea5f0b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-83963903cbd6cd860601233f06fe73ded0eb61e96b7d816760167dee6d649972
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-caf33b708e5b3a6d972bfcb059509e34baaf1a5752321f378862b0746d4053af
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -97,4 +97,4 @@ statements:
       (seeking technology for transfer), and the same paper also uses the word in its ordinary sense. ASRP''s own summary
       of the paper (whitepaper/README.md:110) is wider and defines the word as the technology for the transfer. Source closed
       -> the paper''s PDF p2, with p4 and whitepaper/README.md:98, :110 added.'
-checksum: 02daac0645da57ac4094847f580aaac8fe2a66327170df93c20934d463f0a084
+checksum: de60edef03f24125403ea941da68acf9a977010ba76c06a5380921c77e11cada

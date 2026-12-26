@@ -54,22 +54,22 @@ statements:
     source:
       source_id: s-117eed0af6d55ec28fe810c8e9be8d0ef41c78a0f9618a4241571d70eca634f5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0a533d058bfe181b5979544477bfc1a99a6d7787df02b16cca51388276fe1e8f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0f4e1154f86760371ca100b4908fcbd5b15d5cf4e17e8335672a2f908cc8de33
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -117,16 +117,16 @@ statements:
     source:
       source_id: s-8b76e6d77d9f177b2dff4e02a66b29b0410eb5d56558c47ff64afc9a69af2c97
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c6f7acd370fd1a8441df5871e6082c3964769aaa7659a598026ff8e2d26da32c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -233,27 +233,27 @@ statements:
     source:
       source_id: s-117eed0af6d55ec28fe810c8e9be8d0ef41c78a0f9618a4241571d70eca634f5
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-7067918b8aacb9d223a3db3ae0654b5dae03924a002787f95969e69d77774c7b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-e3ca6c25b66352881157edf687d9529846a5ac42311c531ea13575e62b0a112b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-49ca99f869cc0a2c1bd60d64b7809f986515441692b854ee5cc83909a8738e80
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -265,4 +265,4 @@ statements:
       the RePEc card ("This paper has been announced in the following NEP Reports", with NEP-MAC-2024-07-29 and NEP-PAY-2024-07-29
       listed) and the two issue pages ("twenty papers chosen by", "29 papers chosen by"), all read on 2026-12-26. The pages
       give no rating of the paper and no share of selected papers; none is stated here.'
-checksum: 036e705b22a6cc6e0bb034da48c318e5cd7ca7b2d8fa9bafac25699df0beaf68
+checksum: 2a0271c666e32429e7578e05622636b83da7dff90217731b8a6d7a0d9b2aff5a

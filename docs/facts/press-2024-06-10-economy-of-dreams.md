@@ -45,7 +45,7 @@ Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own
 
 Banchenko says the group tried to publish the market concept "in four countries: first in Great Britain, then in Kazakhstan, and finally in Latin America", and only the Russian economic publication (Moscow Economic Journal, August 2023) took it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -62,7 +62,7 @@ Banchenko says the group tried to publish the market concept "in four countries:
 
 Not for outside use (status: stated): Contact with a University of Padova group is stated by one side only; not a partnership.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -79,7 +79,7 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 
 Not for outside use (status: stated): The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment methods are already appearing are unproven; do not repeat.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -130,7 +130,7 @@ Not for outside use (status: stated): Stress-and-dreams result is announced in t
 
 The interview cites an essay by sleep scientists from MIT, Harvard and the University of Montreal on marketers trying to enter dreams, and an American company's test of targeted dream incubation (TDI) advertising in which, as brand representatives reported, "five of 18 test subjects dreamed of the advertised product".
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -147,7 +147,7 @@ The interview cites an essay by sleep scientists from MIT, Harvard and the Unive
 
 Interview with Denis Banchenko, "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10; archive status live on 2026-07-10. The journalist's lead calls him a "Kazakhstan-Russian scientist-enthusiast" studying lucid dreaming "for over 25 years".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L3-L11
 - **Say (EN):** AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026.
 - **Говорить (RU):** В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была доступна в июле 2026 года.

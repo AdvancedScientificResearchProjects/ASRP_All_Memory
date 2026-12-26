@@ -54,27 +54,27 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b9c3b90209afe48025824fab52e013b427ff5acbdb78fdfe799412e514c21bc6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -128,28 +128,28 @@ statements:
     source:
       source_id: s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: true
       level: LEVEL_U
     - source_id: s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -164,4 +164,4 @@ statements:
       EN and RU, has no word about a rating); the project is named, the negative is attributed and dated, and the activity
       counter is marked as resting on internal materials. Also: "only" removed from say_en and say_ru: the claim does not
       have it and the internal materials do not establish that nothing else exists.'
-checksum: 6865db253964e27278e1a838f66d95d75760afd2c8c5ebea2f99a5bb734a96aa
+checksum: 6dac607e4c50e967dacb8ebdc5e82d110dbd51fbe56de7e4cbcf344b6cd151db

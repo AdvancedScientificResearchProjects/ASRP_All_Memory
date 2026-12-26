@@ -47,22 +47,22 @@ statements:
     source:
       source_id: s-bbed602437fa382b7d2edba01a1dafe615bc4a821a06b0ea483473f00d7198e6
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -111,14 +111,14 @@ statements:
       relation: cited
       support: unknown
       availability: unavailable
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -169,16 +169,16 @@ statements:
     source:
       source_id: s-bbed602437fa382b7d2edba01a1dafe615bc4a821a06b0ea483473f00d7198e6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -192,4 +192,4 @@ statements:
       "The classic test" removed (no source for the rank); the result added to the claim with its numbers and chance level;
       "target from a sham" → locating a target, since the test had no sham; PubMed record added as a reference.'
     verified_by: agent:relready-2026-12-25
-checksum: 62806160cac958c06643717bb47e528d30e07799d3aa4edeec72a9e712d8ed62
+checksum: 551ed83031e23fa772bb9b7f521509b74f15d7500fc79907629f149eb021c0f5

@@ -47,16 +47,16 @@ statements:
     source:
       source_id: s-aa66a78f791880983bfe68054327a5af6ecd089e1e5653fc9ed0d2fe7339e8ab
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -103,16 +103,16 @@ statements:
     source:
       source_id: s-aa66a78f791880983bfe68054327a5af6ecd089e1e5653fc9ed0d2fe7339e8ab
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-a0a6d5a5aaeff34e7362d4c69af149e5f9a234771db40d81936aa52285f654a1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -127,4 +127,4 @@ statements:
       which also reviews clinical evidence; they now name crystals and fields, and the claim now covers 24-hour recordings,
       interpretation and clinical use. An archived copy of the full text is added.'
     verified_by: agent:relready-2026-12-25
-checksum: 9cd965fad229f9fa30286c9267a50a493373ec0fec6121cf9b4edc280f9c8c30
+checksum: 2c71fedce74d10b0b16a3a8b5e409f084456daef3d09b1acf20db7bf1af044bb

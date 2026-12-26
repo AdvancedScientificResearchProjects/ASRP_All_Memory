@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Blokhin's Dreaming Cell Concept (also called the Blokhin Dream Network Concept) is the framework of the dream-synchronisation paper DOI 10.33140/iimj.02.01.06 (publication #6). The paper takes the "dreaming cell" from the "Cubbit Theory" (Blokhin, Tsesarsky): seven members, six in ordinary sleep and one in a lucid dream, with a physical connection between them assumed. Ilya S. Blokhin is a co-author of the paper; the same person developed the Sleep Cube and is a co-author of V. B. Dorokhov in separate studies of weak electromagnetic fields and sleep. NOT Tatyana Blokhina (Institute of Higher Nervous Activity and Neurophysiology, RAS), a different person.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

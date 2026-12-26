@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Grivtsova stress diagnostics: stress diagnosis and management method (publication #4 in ASRP's archived publication list, 10.58372/2835-6276.1206; centre 'Strategy').
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Yurievich Banchenko
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
