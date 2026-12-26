@@ -11,7 +11,7 @@ visibility: public
 
 [Компания (EN)](../company.md) · [Направления](../directions/README.ru.md) · [Идеи](../ideas/README.ru.md) · [Проекты](../projects/README.ru.md) · [Публикации](../../publications/README.ru.md) · [Люди](../people/README.ru.md) · [Справки и списки](../../views/ru/catalog.md) · [Карта связей](../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../README.ru.md) › [Научный контекст](README.ru.md) › **Научный контекст**
+[Карта памяти ASRP](../../README.ru.md) › **Научный контекст**
 
 <!-- /build_public:nav -->
 

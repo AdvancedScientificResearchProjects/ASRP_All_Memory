@@ -25,11 +25,12 @@ from pathlib import Path
 import yaml
 
 if __package__:
-    from . import check_quotations as quotations, evidence_map, fact_support
+    from . import check_quotations as quotations, evidence_map, fact_support, source_links
 else:
     import check_quotations as quotations
     import evidence_map
     import fact_support
+    import source_links
 
 ROOT = Path(__file__).resolve().parent.parent
 V = ROOT / "views"
@@ -623,11 +624,34 @@ def _intro(T):
 RAW_IN_REPO = (("hyperbolic-saccharomyces.asset-inventory-2026-11-20", "hyperbolic-saccharomyces.live-repo-2026-11-20"),)
 
 
-# facts that report a null, negative or contrary result of an ASRP study: shown in their own say_en / say_ru
+# Facts that report a null, negative or contrary result of an ASRP study.
 NULL_RESULTS = ("pub-dream-synchronisation.lucid-dreams-did-not-rise",
                 "hyperbolic-saccharomyces.s-sac-2", "hyperbolic-saccharomyces.morphometry-area", "pub-chrono-regulatory.yeast-numbers-and-negative",
-                "hyperbolic-blood-plasma.s-blp-3", "pub-chrono-regulatory.caveat-p-0.027-multiplicity",
-                "hyperbolic-agricultural.s-agr-3", "hyperbolic-agricultural.s-agr-2")
+                "hyperbolic-saccharomyces.s-sac-4", "hyperbolic-blood-plasma.s-blp-3",
+                "pub-chrono-regulatory.caveat-p-0.027-multiplicity", "hyperbolic-agricultural.s-agr-3",
+                "hyperbolic-agricultural.s-agr-2", "hyperbolic-agricultural.microscopy-07-02-limits",
+                "uap-reverse-engineering.ai-control-2026-04-09")
+
+NULL_REPORT_TEXT = {
+    "hyperbolic-saccharomyces.s-sac-4": (
+        "The yeast report found no support for faster division under CH19 in the analysed image batch. "
+        "Static images could not measure the division rate.",
+        "В отчёте о дрожжах предсказанное ускорение деления при CH19 на изученном наборе снимков не подтвердилось. "
+        "Скорость деления по статическим снимкам измерить было нельзя.",
+    ),
+    "hyperbolic-agricultural.microscopy-07-02-limits": (
+        "The plant microscopy pilot found no difference in cell circularity between treated and control samples. "
+        "The frames lacked scale calibration and reliable segmentation, so cell size could not be measured.",
+        "В пилоте по микросъёмке растений различий в округлости клеток между опытными и контрольными образцами не обнаружили. "
+        "Без калибровки масштаба и надёжной сегментации размер клеток по этим кадрам измерить было нельзя.",
+    ),
+    "uap-reverse-engineering.ai-control-2026-04-09": (
+        "In the UAP control test, the image classifier could not statistically distinguish the fragment from sea-urchin fossils "
+        "by visual classification of photographs alone.",
+        "В контрольном тесте UAP классификатор не смог статистически отличить фрагмент от окаменелостей морских ежей "
+        "по одним только фотографиям.",
+    ),
+}
 
 
 def null_results(facts, ents, ru, out):
@@ -636,7 +660,22 @@ def null_results(facts, ents, ru, out):
     rows = [by_id[i] for i in NULL_RESULTS if i in by_id]
     IDS["evidence"][ru].update(x["id"] for x in rows)
     cav = " (с оговоркой)" if ru else " (caveat)"
-    return [f"- {esc(_say(x, ru))}{cav if x['external'] == 'caveat' else ''} <sub>{card(x, out / 'briefs', x['id'])}</sub>" for x in rows]
+    links = source_links.Links(ROOT)
+    lines = []
+    for fact in rows:
+        fid = fact["id"]
+        if fid in NULL_REPORT_TEXT:
+            say = NULL_REPORT_TEXT[fid][ru]
+            url = links.url(fact["source"])
+            if not url:
+                raise ValueError(f"{fid}: the evidence brief requires a verified public report link")
+            reference = f"[{'Отчёт' if ru else 'Report'}]({url})"
+        else:
+            say = _say(fact, ru)
+            reference = card(fact, out / "briefs", fid)
+        caveat = cav if fact["external"] == "caveat" else ""
+        lines.append(f"- {esc(say)}{caveat} <sub>{reference}</sub>")
+    return lines
 
 
 def extra_views(ents, facts):
@@ -674,7 +713,9 @@ def extra_views(ents, facts):
                 nodir += 1  # no direction: not rated here, no "company" bucket
             else:
                 groups[e["direction"]][_rung(x, replicated)].append((e, x, say))
-        lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n", _intro(T),
+        lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n",
+                 T("Entries link to their fact card or report. A line marked (caveat) may be quoted only together with its caveat.",
+                   "Записи ведут на карточку факта или отчёт. Строку с пометкой «с оговоркой» цитируйте только вместе с оговоркой."),
                  "\n" + T("Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).",
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
                  f"\n## [{title}](../evidence-map.md)\n", T(f"Counts as of {_as_of(facts)}.", f"Числа на {_as_of(facts)}."), "", *summary,
@@ -781,12 +822,17 @@ def extra_views(ents, facts):
         # ---- patents: only facts sourced to the Patents Hub
         its = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents) if str(x.get("source", "")).startswith("sources/legal/patents-hub") and _say(x, ru)]
         fixed = {x["id"]: x for _, x, _ in its}
-        lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n", _intro(T),
+        lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n",
+                 T("Every line links to its fact card: source, date and status. Quote lines marked (caveat) only with the source date "
+                   "and the stated limitations. Other lines may be quoted as written.",
+                   "Каждая строка ведёт на карточку факта: источник, дата, статус. Строки с пометкой «с оговоркой» цитируйте "
+                   "только с датой источника и указанными ограничениями. Остальные можно цитировать как есть."),
                  "\n" + T("Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`). Not every application has its own line here; the full list, with a card for each application, is in the [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
                            "Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`). Не у каждой заявки здесь есть своя строка; полный список с карточкой каждой заявки — в [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).") + "\n"]
         def pfmt(e, x, say):
             st = "" if x.get("status") == "proven" else T("; stated", "; заявлено")
-            return f"{esc(say)} ({T('as of', 'на')} {x.get('as_of')}, Patents Hub{st})"
+            caveat = T(" (caveat)", " (с оговоркой)") if x.get("external") == "caveat" else ""
+            return f"{esc(say)} ({T('as of', 'на')} {x.get('as_of')}, Patents Hub{st}){caveat}"
         lines.append(f"## {T('Headlines (from the backing facts, with date and status)', 'Главное (из фактов, с датой и статусом)')}\n")
         for fid in ("kazpatent.filed-by-individuals-no-assignment", "kazpatent.no-grant-documented"):
             if fid in fixed:

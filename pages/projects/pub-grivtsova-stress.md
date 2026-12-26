@@ -14,7 +14,7 @@ visibility: public
 
 > Neuron `pub-grivtsova-stress` · kind `work` · 8 public facts (5 documented, 2 stated, 0 open, 1 refuted), as of 2026-12-26, in [`brain/facts/pub-grivtsova-stress.yaml`](../../brain/facts/pub-grivtsova-stress.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
-> Also: [definition](../definitions.md#stress-diagnostics-paper-grivtsova-method--pub-grivtsova-stress) · [chronology](../chronology.md) (1 dated event)
+> Also: [definition](../definitions.md#stress-diagnostics-paper-grivtsova-method--pub-grivtsova-stress) · [chronology](../chronology.md) (1 dated event) · research context: [Binaural beats, EEG and stress](../context/grivtsova-stress-method.md)
 
 <!-- /build_public:nav -->
 
@@ -44,7 +44,7 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 |---|---|---|---|
 | 10 days | Receipt to acceptance | not applicable | A venue indicator, not a result [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages) |
 | 0 | Cited-by count in Crossref | not applicable | At the web check [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20) |
-| No results number | No outcome estimate establishing clinical efficacy is recorded | not documented | Not documented in public facts |
+| Selected EEG readings | The article charts alpha-range readings for selected participants | 25 participants overall. Subgroup sizes are unreported | The article reports no separate control group or statistical tests. The study does not establish clinical efficacy [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). |
 
 ## Known problems recorded in memory
 - The venue was not in PubMed or DOAJ on 2026-11-20; the fee charged was not found [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20).
