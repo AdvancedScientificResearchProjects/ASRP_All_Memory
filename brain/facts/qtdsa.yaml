@@ -548,12 +548,12 @@ facts:
     points are no longer given as unsolved, because the cited preprints propose methods for them (arXiv abstracts read 2026-12-25).'
   supersedes: qtdsa.k-context@2026-12-07
   origin: corner:qtdsa:t-main
-# --- end of generated block ---
   also:
   - https://arxiv.org/abs/1904.05849
   - https://arxiv.org/abs/2605.24419
   - sources/research-hub/studies/qtdsa/knowledge/runs/run-qtdsa-0801.yaml:21
   verified_by: agent:relready-2026-12-25
+# --- end of generated block ---
 - id: qtdsa.reanalysis-readout
   claim: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be
     checked against readings.

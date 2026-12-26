@@ -522,8 +522,8 @@ facts:
     of this claim.'
   supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-24
   origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
-# --- end of generated block ---
   verified_by: agent:relready-2026-12-25
+# --- end of generated block ---
 - id: research-hub.registry-14-studies
   claim: The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
   status: proven
