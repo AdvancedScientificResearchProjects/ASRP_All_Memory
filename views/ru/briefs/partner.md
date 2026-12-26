@@ -86,7 +86,7 @@
 <details><summary><b>ASRP.drift (PlayOne) — нейроинтеграция</b> (2)</summary>
 
 - Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development. (с оговоркой) <sub>[asrp-drift.current-status](../../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
-- ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. Это назначение продукта по карте. Формулировка исследовательского вопроса не документирована. (с оговоркой) <sub>[asrp-drift.ecosystem-map-intended-use](../../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
+- ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. (с оговоркой) <sub>[asrp-drift.ecosystem-map-intended-use](../../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 

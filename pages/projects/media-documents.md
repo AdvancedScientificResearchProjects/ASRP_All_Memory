@@ -29,7 +29,7 @@ The hub reports that a second agent checked each finding against a verbatim quot
 
 ## The corpus in numbers
 - Size: on 2026-11-21 the migrated archive held 29 documents, while the ASRP.media site itself counted 31 articles by 12 writers [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21). The newest article on the site is dated 2025-12-09 (checked 2026-12-24) [f:asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status).
-- Archive breakdown: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive. [f:media-documents.public-archive-inventory](../../docs/facts/media-documents.md#media-documents.public-archive-inventory)
+- Archive breakdown: The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform's status labels as recorded: four published and 25 todo. [f:media-documents.public-archive-inventory](../../docs/facts/media-documents.md#media-documents.public-archive-inventory)
 - Dates: of the 29 article folders with a publication date, 20 are dated 2023, three 2024 and six 2025 [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
 - The 2023 wave: twenty lucid-dream pieces, of them ten interviews (seven with outside researchers) and ten short explainers [f:asrp-media-2023-lucid-wave.composition](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.composition).
 

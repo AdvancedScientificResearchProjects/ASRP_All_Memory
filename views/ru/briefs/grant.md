@@ -342,7 +342,7 @@
 <details><summary><b>ASRP.drift (PlayOne) — нейроинтеграция</b> (2)</summary>
 
 - Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development. (с оговоркой) <sub>[asrp-drift.current-status](../../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
-- ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. Это назначение продукта по карте. Формулировка исследовательского вопроса не документирована. (с оговоркой) <sub>[asrp-drift.ecosystem-map-intended-use](../../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
+- ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. (с оговоркой) <sub>[asrp-drift.ecosystem-map-intended-use](../../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 
@@ -1044,7 +1044,7 @@
 
 <details><summary><b>Документы ASRP.media (статьи и интервью; уголок знаний)</b> (2)</summary>
 
-- По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа описывают архив. (с оговоркой) <sub>[media-documents.public-archive-inventory](../../../docs/facts/media-documents.md#media-documents.public-archive-inventory)</sub>
+- Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью, девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации: четыре published и 25 todo. (с оговоркой) <sub>[media-documents.public-archive-inventory](../../../docs/facts/media-documents.md#media-documents.public-archive-inventory)</sub>
 - По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила, у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась. (с оговоркой) <sub>[media-documents.public-verification-limits](../../../docs/facts/media-documents.md#media-documents.public-verification-limits)</sub>
 
 </details>

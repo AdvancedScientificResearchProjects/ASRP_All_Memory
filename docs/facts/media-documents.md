@@ -554,12 +554,12 @@ Not for outside use (status: stated): Interviewees in ASRP.media describe dreams
 
 ### `media-documents.public-archive-inventory`
 
-The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.
+The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform's status labels as recorded: four published and 25 todo.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/README.md#L36-L39
-- **Say (EN):** The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.
-- **Говорить (RU):** По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа описывают архив.
+- **Say (EN):** The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform's status labels as recorded: four published and 25 todo.
+- **Говорить (RU):** Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью, девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации: четыре published и 25 todo.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-media-documents.public-verification-limits"></a>

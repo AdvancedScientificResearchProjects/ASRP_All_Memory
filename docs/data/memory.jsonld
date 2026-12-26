@@ -18139,7 +18139,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use"
    },
    "identifier": "asrp-drift.ecosystem-map-intended-use",
-   "text": "ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented.",
+   "text": "ASRP describes the intended use of PlayOne as team synchronisation through neurointegration.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift"
    },
@@ -33791,7 +33791,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.public-archive-inventory"
    },
    "identifier": "media-documents.public-archive-inventory",
-   "text": "The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.",
+   "text": "The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform's status labels as recorded: four published and 25 todo.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
@@ -38276,7 +38276,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: supports in part",
     "external use: no"
    ]
   },

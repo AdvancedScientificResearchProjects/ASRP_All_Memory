@@ -2384,7 +2384,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:relready-2026-12-25
 - id: media-documents.public-archive-inventory
-  revision: b91fd9bc2ed48daad756c76962d62e76b9836efa205ffcd8f4a6f9ebab1e1b03
+  revision: 3a82f15d0f8f78746e99c274993245311e4a22b2f15f8ebda21f03387bbe1689
   order:
   - id
   - claim
@@ -2398,17 +2398,17 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
-      nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
-      counts describe the archive.
+    claim: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews,
+      nine articles and two research pieces. Separately, the hub copies the source platform''s status labels as recorded:
+      four published and 25 todo.'
     status: proven
     external: caveat
-    say_en: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
-      nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
-      counts describe the archive.
-    say_ru: По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять
-      статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа
-      описывают архив.
+    say_en: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews,
+      nine articles and two research pieces. Separately, the hub copies the source platform''s status labels as recorded:
+      four published and 25 todo.'
+    say_ru: 'Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью,
+      девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации:
+      четыре published и 25 todo.'
   qualifiers:
     as_of: '2026-12-19'
     checked: '2026-12-26'
@@ -2473,4 +2473,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: c969df1ef5f8a27751be2fa5689e0afe884b2b21eaf3615a7c42c50c4ebcf604
+checksum: 7be82916d7fe4592f2c6e756473c0122c170bcebac5996fbfb3b56c90c511428
