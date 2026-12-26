@@ -29,7 +29,7 @@ lang: ru
 
 ASRP.drift (PlayOne) — проект ASRP по направлению исследований сознания. Research Hub числит ASRP.drift запланированным, данных в нём нет [f:asrp-drift.current-status](../../docs/facts/asrp-drift.ru.md#asrp-drift.current-status). Остальные сведения на странице взяты из открытых фактов о связанных записях. Карта экосистемы включает ASRP.drift в кластер «Технологии сознания» [f:asrp-ecosystem-map.six-clusters](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.six-clusters) и называет Inspira-X модулем ASRP.drift [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.inspira-in-daat-stack). На странице исследований asrp.tech стоит метка «Development» [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.ru.md#portfolio.site-status-labels-nine). Это формулировка самого сайта, и эта память не подтверждает такой статус. В обзоре нейроинтерфейсов «мозг-компьютер» (BCI) на 184 страницах описаны устройства других компаний. Об опытах с ASRP.drift в нём не сообщается [f:pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.ru.md#pub-bci-neural-review.what-it-is).
 
-ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. Это назначение продукта по карте. Формулировка исследовательского вопроса не документирована [f:asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.ru.md#asrp-drift.ecosystem-map-intended-use).
+ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. [f:asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.ru.md#asrp-drift.ecosystem-map-intended-use).
 
 ## Карточка исследования
 
