@@ -6,8 +6,8 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-import source_links
 import build_public
+import source_links
 
 
 class SourceExports(unittest.TestCase):
@@ -16,6 +16,44 @@ class SourceExports(unittest.TestCase):
                "ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23")
         self.assertEqual(build_public.public_cite(url), url.replace("ASRP_ecosystem_marketing", "ASRP_Ecosystem_Marketing"))
         self.assertEqual(build_public.public_cite(url.replace("ASRP_ecosystem_marketing", "closed-demo")), build_public.CLOSED)
+
+    def test_fact_cards_link_additional_public_sources_in_order(self):
+        examples = {
+            "pub-banchenko-business-model.nep-reports-2024-07-29": [
+                "https://ideas.repec.org/p/osf/osfxxx/3k7tn.html",
+                "https://nep.repec.org/nep-mac/2024-07-29",
+                "https://nep.repec.org/nep-pay/2024-07-29",
+            ],
+            "banchenko-tarot-book-2018.kartaslov-usage-examples": [
+                "https://kartaslov.ru/",
+                "https://kartaslov.ru/",
+            ],
+        }
+        data = build_public.load()
+        data["facts"] = [fact for fact in data["facts"] if fact["id"] in examples]
+        cards = build_public.fact_pages(data)
+        for fid, expected in examples.items():
+            with self.subTest(fact=fid):
+                entity = fid.split(".", 1)[0]
+                card = cards[build_public.ROOT / "docs" / "facts" / f"{entity}.md"]
+                label = "- **Also / Также:** "
+                sources, = [line.removeprefix(label).split(" · ")
+                            for line in card.splitlines() if line.startswith(label)]
+                self.assertEqual(len(sources), len(expected))
+                for link, address in zip(sources, expected):
+                    self.assertTrue(link.startswith(f"<{address}"), link)
+                self.assertEqual(len(set(sources)), len(expected))
+                self.assertLess(card.index("- **Source:**"), card.index(label))
+
+    def test_additional_sources_hide_closed_addresses_and_fold_after_five(self):
+        closed = "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/private-example/main/notes.md"
+        public = [f"https://example.org/{i}" for i in range(6)]
+        rows = build_public.also_source_rows({"also": [closed, *public, "closed ASRP materials"]})
+        self.assertNotIn(closed, "\n".join(rows))
+        self.assertEqual(rows[0], "- **Also / Также:** " + " · ".join(f"<{url}>" for url in public[:5]))
+        self.assertIn("  <summary>Show 1 more / Ещё 1</summary>", rows)
+        self.assertIn(f"  - <{public[5]}>", rows)
+        self.assertEqual(build_public.also_source_rows({"also": [closed, "private/demo.md:7"]}), [])
 
     def test_pinned_source_in_three_exports(self):
         link = "https://example.org/blob/committed/source.md#L2"

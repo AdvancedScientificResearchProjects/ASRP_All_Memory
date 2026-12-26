@@ -27,7 +27,7 @@ visibility: public
 ## What it is
 ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The Research Hub lists it as planned and holds no data on it [f:asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status); the rest of this page comes from public facts about neighbouring records. The ecosystem map lists ASRP.drift in its Consciousness Technology cluster [f:asrp-ecosystem-map.six-clusters](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters) and names Inspira-X as an ASRP.drift module [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). “Development” is the label on the asrp.tech research page [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine); it is the site's own wording, not a state established by this memory. The 184-page review of brain-computer interfaces (BCI) covers other companies’ devices. It reports no experiment on ASRP.drift [f:pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.what-it-is).
 
-ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. [f:asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)
+ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration. [f:asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)
 
 ## Study card
 | Field | Value |

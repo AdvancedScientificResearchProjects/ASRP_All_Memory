@@ -1511,6 +1511,24 @@ def fact_page_ru(D, e, facts):
     return "\n".join(lines).rstrip() + "\n"
 
 
+def also_source_rows(fact: dict) -> list[str]:
+    links = []
+    for source in fact.get("also") or []:
+        if LINKS.closed.refs(source):
+            continue
+        url = public_cite(source)
+        if url != CLOSED:
+            links.append(f"<{url}>")
+    if not links:
+        return []
+    rows = ["- **Also / Также:** " + " · ".join(links[:5])]
+    if len(links) > 5:
+        more = len(links) - 5
+        rows += ["", "  <details>", f"  <summary>Show {more} more / Ещё {more}</summary>", "",
+                 *(f"  - {link}" for link in links[5:]), "", "  </details>", ""]
+    return rows
+
+
 def fact_pages(D: dict) -> dict:
     """docs/facts/<neuron>.md: every public fact under a stable anchor `#<fact-id>` (marketing and other repos link here)."""
     by = {}
@@ -1548,6 +1566,7 @@ def fact_pages(D: dict) -> dict:
                 labels, code, result = reproduction_links.checked(x)
                 L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
+            L.extend(also_source_rows(x))
             for r in archive_sources.of_fact(x, source_records()):  # ADR-0020 D3: a lost page says nothing about the status
                 note = archive_sources.reader_note(r)
                 if note:
