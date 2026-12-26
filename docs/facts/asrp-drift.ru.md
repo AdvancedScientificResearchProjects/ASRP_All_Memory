@@ -28,7 +28,7 @@ The Research Hub lists ASRP.drift as planned and holds no data on it; the site l
 
 ### `asrp-drift.ecosystem-map-intended-use`
 
-ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. Это назначение продукта по карте. Формулировка исследовательского вопроса не документирована.
+ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции.
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 26 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L300
@@ -36,6 +36,6 @@ ASRP описывает цель PlayOne как синхронизацию ко�
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented.
+ASRP describes the intended use of PlayOne as team synchronisation through neurointegration.
 
 </details>
