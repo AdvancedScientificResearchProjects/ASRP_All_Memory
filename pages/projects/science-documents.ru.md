@@ -31,10 +31,10 @@ visibility: public
 - С 22 декабря 2026 года три статьи распространяются под CC BY 4.0 с исключениями, перечисленными в NOTICE. Рисунок 1 статьи 002 распространяется под CC BY-SA 4.0 [f:science-documents.articles-licence-cc-by-and-figure-exception](../../docs/facts/science-documents.ru.md#science-documents.articles-licence-cc-by-and-figure-exception).
 - На 20 ноября 2026 года в Crossref записи были отнесены к типу «набор данных», без ISSN и без переданных библиографических ссылок [f:asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.ru.md#asrp-science.crossref-records-typed-dataset).
 
-## Что сказано в статьях
+## Утверждения о статьях
 
-- В статье 001 (Inspira-X) заявлен статистически значимый эффект. Группа сравнения и статистический метод не описаны. Пять из двенадцати процентов не пересчитываются по приведённым значениям «до» и «после» [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3).
-- В статье 002 (реинкарнация) прямо указано, что однозначного эмпирического доказательства нет [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-5).
+- В статье 001 (Inspira-X) заявлен значимый эффект. Группа сравнения и статистический метод не описаны. Пять из двенадцати процентных значений не сходятся при пересчёте по числам «до» и «после» из той же статьи [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3).
+- Авторы статьи 002 (реинкарнация) прямо указывают, что однозначного эмпирического доказательства нет [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-5).
 - В статье 003 (гиперболическое поле) авторы называют свой результат предварительным. Результат одного слепого прогона ИИ-модели не сохраняется после поправки на множественные сравнения [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-4).
 - В разделе 10 статьи 003 (июнь 2026 года) сказано, что к моменту подготовки отчёта в доступной документации проекта не было записей об одобрении этического комитета или документированном информированном согласии доноров для опытов с плазмой [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.ru.md#pub-chrono-regulatory.caveat-no-ethics).
 
