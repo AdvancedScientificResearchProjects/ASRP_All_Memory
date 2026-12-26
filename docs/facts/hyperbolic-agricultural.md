@@ -13,7 +13,7 @@ Original claim refuted. Correction — There are no field-trial results; the agr
 
 - **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60-L76
-- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TRACK_RECORD.md#L32>
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md#L91-L92> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TRACK_RECORD.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ROADMAP.md#L29-L30> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TRACK_RECORD.md#L32>
 - **Say (EN):** Original claim refuted. Correction — There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
 - **Replaces:** `hyperbolic-agricultural.c21-claim@2026-12-24`
