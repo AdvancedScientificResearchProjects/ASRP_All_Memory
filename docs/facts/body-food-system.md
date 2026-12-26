@@ -16,6 +16,7 @@ Body Food System is a nutrition concept: the ASRP ecosystem map (component statu
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ROADMAP.md#L49
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L303> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L293> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L281> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ROADMAP.md#L11>
 - **Say (EN):** Body Food System is a nutrition concept: the ASRP ecosystem map (component statuses as of 2026-Q2) lists it under active development, and its roadmap puts a first version (MVP) in Phase 3, 6–18 months; as read on 24 December 2026, the map documents no product, service or data set for it.
 - **Говорить (RU):** Body Food System — концепция питания: карта экосистемы ASRP (статусы компонентов на 2-й квартал 2026 года) относит её к активной разработке, а дорожная карта ставит первую версию (MVP) в фазу 3, 6–18 месяцев; по состоянию карты на 24 декабря 2026 года ни продукт, ни сервис, ни набор данных для неё не задокументированы.
 - **Replaces:** `body-food-system.current-status@2026-12-24`
@@ -30,6 +31,7 @@ The earliest dated record of Body Food System in the sources checked is the US c
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-10-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L25
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L29-L40> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L135> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L11>
 - **Say (EN):** A text titled "Body Food System" was registered with the US Copyright Office on 8 September 2018 (TXu002116250; a copyright record, not a patent). The earliest article about it in ASRP's press archive is dated 7 October 2021; its original publication has not been found.
 - **Говорить (RU):** Текст под названием Body Food System зарегистрирован в Бюро авторского права США 8 сентября 2018 года (TXu002116250; это запись об авторском праве, а не патент). Самая ранняя статья о Body Food System в пресс-архиве ASRP датирована 7 октября 2021 года; её исходная публикация не найдена.
 - **Replaces:** `body-food-system.first-appearance@2021-10-07`
@@ -44,6 +46,7 @@ The study repo asked where the term "Body Food System" originates and found no s
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2018-09-08 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L25>
 - **Say (EN):** Body Food System is an ASRP nutrition concept from 2018, separate from GFS.
 - **Говорить (RU):** Body Food System - концепция питания ASRP 2018 года, отдельная от GFS.
 - **Replaces:** `body-food-system.origin-answers-open-question@2018-09-08`

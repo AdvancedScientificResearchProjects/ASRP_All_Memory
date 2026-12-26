@@ -16449,7 +16449,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-programme-revisions"
    },
    "identifier": "arcanum12th-education.catalogue-programme-revisions",
-   "text": "Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.",
+   "text": "Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
    },
@@ -18139,12 +18139,12 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use"
    },
    "identifier": "asrp-drift.ecosystem-map-intended-use",
-   "text": "ASRP describes the intended use of PlayOne as team synchronisation through neurointegration.",
+   "text": "ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L300",
-   "dateCreated": "2026-12-26",
+   "dateCreated": "2026-06-30",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/asrp-drift.ecosystem-map-intended-use",
    "isPartOf": {
@@ -33791,12 +33791,12 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.public-archive-inventory"
    },
    "identifier": "media-documents.public-archive-inventory",
-   "text": "The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform's status labels as recorded: four published and 25 todo.",
+   "text": "The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate knowledge manifest counts 31 document records.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/README.md#L36-L39",
-   "dateCreated": "2026-12-19",
+   "dateCreated": "2026-12-25",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/media-documents.public-archive-inventory",
    "isPartOf": {
@@ -33822,7 +33822,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L21-L34",
-   "dateCreated": "2026-12-19",
+   "dateCreated": "2026-12-25",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/media-documents.public-verification-limits",
    "isPartOf": {
@@ -38185,7 +38185,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up"
    },
    "identifier": "pub-grivtsova-stress.article-sample-and-follow-up",
-   "text": "The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study does not establish clinical efficacy.",
+   "text": "The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress"
    },

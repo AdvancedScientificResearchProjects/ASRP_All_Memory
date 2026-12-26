@@ -30,6 +30,15 @@ The earliest dated text found in the ASRP press archive (checked 2026-12-25) on 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/meta.yaml#L5
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L11-L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577-L579> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf>
+
+  </details>
+
 - **Say (EN):** In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are dated January 2022; the journal article on the "Banchenko market" was published in August 2023.
 - **Говорить (RU):** В архиве прессы ASRP самые ранние найденные тексты о финансировании исследований осознанных сновидений и о связанном с ним NFT-токене датированы январём 2022 года; журнальная статья о «рынке Банченко» (Banchenko market) вышла в августе 2023 года.
 - **Replaces:** `banchenko-market.first-appearance@2022-01-18`

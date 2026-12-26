@@ -13,6 +13,7 @@ For the Hyperbolic Field Plants Study only a plan is documented: an OSF pre-regi
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L42
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L337>
 - **Say (EN):** For ASRP's Hyperbolic Field Plants Study, the Research Hub and the ecosystem map show only a plan as of 24 December 2026: an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether it was made.
 - **Говорить (RU):** По исследованию растений ASRP (Hyperbolic Field Plants Study) в Research Hub и на карте экосистемы на 24 декабря 2026 г. есть только план: предрегистрация на OSF намечалась на 22 апреля 2026 г., и Research Hub не записывает, состоялась ли она.
 - **Replaces:** `hyperbolic-plants.current-status@2026-12-24`
@@ -27,6 +28,7 @@ Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is a
 
 - **Status:** refuted · **source support:** supports · **as of** 2026-04-22 · checked 2026-12-25 · external: caveat
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
+- **Also / Также:** <https://doi.org/10.17605/OSF.IO/JGT3H> · <https://api.osf.io/v2/nodes/jgt3h/registrations/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L174>
 - **State of the source** https://api.osf.io/v2/nodes/jgt3h/registrations/: not checked automatically
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP's ecosystem map mentions one for plants only as planned for 22 April 2026.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей. Идентификатор регистрации для исследования растений не задокументирован: на 25 декабря 2026 года к проекту не приложено ни одной, в открытых списках OSF шести указанных в нём участников исследование растений не названо, а карта экосистемы ASRP упоминает её для растений только как запланированную на 22 апреля 2026 года.
@@ -45,6 +47,7 @@ The plant photographs and microscopy found in the memory on 2026-11-20 (tray pho
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L19
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L95> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L42>
 - **Say (EN):** The ASRP plant photographs and microscopy found as of 20 November 2026 (tray photos, a radish frame, germination experiment 29, broccoli microscopy) are in the repository of the Hyperbolic Field Agricultural Study. The kale and radish harvest biomass is reported separately, in a published ASRP article. Whether that study and the "Hyperbolic Field Plants Study" are the same remains open.
 - **Говорить (RU):** Фотографии и микроскопия растений ASRP, найденные на 20 ноября 2026 года (фото лотков, кадр с редисом, эксперимент 29 по проращиванию, микроскопия брокколи), лежат в репозитории аграрного исследования Hyperbolic Field Agricultural Study. Биомасса урожая кейла и редиса приведена отдельно, в опубликованной статье ASRP. Одно ли это исследование с «Hyperbolic Field Plants Study», не установлено.
 - **Replaces:** `hyperbolic-plants.pilot-data-lives-in-agricultural@2026-11-20`

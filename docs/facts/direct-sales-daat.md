@@ -34,6 +34,7 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 10 count
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L644>
 - **Say (EN):** The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified.
 - **Говорить (RU):** По словам владельца, оформлены договоры или предоплаты на 10 кристаллов DAAT по прайсовой цене 3500 долларов, 3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет.
 - **Replaces:** `direct-sales-daat.stated-10-units-prepaid@2026-12-21`

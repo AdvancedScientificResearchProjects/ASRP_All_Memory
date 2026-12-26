@@ -13,6 +13,7 @@ The abstract reports a theoretical prediction of strongly superradiant states in
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1021/acs.jpcb.3c07936
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/38641327/>
 - **Say (EN):** A 2024 paper (Babcock et al.) predicts a collective quantum optical effect, superradiance, in large networks of the amino acid tryptophan in microtubules, and reports laboratory fluorescence measurements on tubulin structures at thermal equilibrium that agree with the prediction. Its abstract says nothing about consciousness or crystals.
 - **Говорить (RU):** Статья 2024 года (Babcock и др.) предсказывает коллективный квантово-оптический эффект, сверхизлучение, в больших сетях аминокислоты триптофана в микротрубочках и сообщает о лабораторных измерениях флуоресценции структур из тубулина при тепловом равновесии, которые согласуются с предсказанием. В аннотации ничего не говорится о сознании и кристаллах.
 - **Replaces:** `ref-babcock-2024-superradiance.finding@2026-11-20`

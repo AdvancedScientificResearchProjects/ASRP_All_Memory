@@ -16,6 +16,7 @@ He says: "It is precisely by the surviving works of art that we assess how far a
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L286
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.ru.md#L286> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Say (EN):** In an interview published by ASRP.media on 10 August 2025, Denis Banchenko said: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed."
 - **Говорить (RU):** В интервью, опубликованном ASRP.media 10 августа 2025 года, Денис Банченко сказал: «Именно по уцелевшим произведениям искусства мы и оцениваем до какого уровня реально дошла цивилизация».
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.art-civilisation-quote@2025-08-10`
@@ -33,6 +34,7 @@ Not for outside use (status: stated): Risky money framing for ASRP.art (art as i
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L226-L288
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L33>
 - **Say (EN):** Not for outside use (status: stated): Risky money framing for ASRP.art (art as interstellar currency). For a campaign say only: ASRP.art studies how artworks affect viewers and treats art as a record of a civilisation's level.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная денежная рамка ASRP.art (искусство как межзвёздная валюта). Для кампании говорить только: ASRP.art изучает воздействие произведений на зрителя и рассматривает искусство как свидетельство уровня цивилизации.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -66,6 +68,7 @@ On gravity he presents gravitoelectromagnetism (the weak-field analogy with elec
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L290-L307
+- **Also / Также:** <https://arxiv.org/abs/1105.3456> · <https://doi.org/10.3390/universe7110451>
 - **Say (EN):** Frame dragging by the rotating Earth was measured by Gravity Probe B: -37.2 ± 7.2 milliarcseconds per year against -39.2 predicted by general relativity. The statement in a 2025 ASRP.media interview that "official science hides this topic" does not hold for gravitoelectromagnetism: it is discussed in openly published papers.
 - **Говорить (RU):** Увлечение систем отсчёта вращающейся Землёй измерено спутником Gravity Probe B: −37,2 ± 7,2 угловой миллисекунды в год при предсказании общей теории относительности −39,2. Слова из интервью ASRP.media 2025 года о том, что «официальная наука скрывает эту тему», для гравитоэлектромагнетизма неверны: он обсуждается в открыто опубликованных статьях.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.gem-physics@2025-08-10`
@@ -100,6 +103,7 @@ Not for outside use (status: stated): Do not repeat statements that named compan
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
+- **Also / Также:** <https://en.wikipedia.org/wiki/EG%26G>
 - **Say (EN):** Not for outside use (status: stated): Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не повторять утверждения, что названные компании ведут реверс-инжиниринг UAP; безопасна только публичная корпоративная история EG&G.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.named-companies@2025-08-10`
@@ -117,6 +121,7 @@ Speaking of the article on dream synchronisation, he says "we try to use the sci
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L63-L65
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Say (EN):** In a 2025 ASRP.media interview Denis Banchenko said that for the dream-synchronisation work the group did not take existing memes: in closed groups it came up with its own jokes and short phrases and took little-known works of art.
 - **Говорить (RU):** В интервью ASRP.media 2025 года Денис Банченко сказал, что для работы по синхронизации сновидений группа не брала готовые мемы: в закрытых группах придумывали свои шутки и короткие фразы и брали малоизвестные произведения искусства.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.own-memes-method@2025-08-10`
@@ -163,6 +168,7 @@ Long first-person interview with publication_date 2025-08-10 (topic tag "Lucid D
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L1-L331
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L5-L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/README.md#L129>
 - **Say (EN):** In August 2025 ASRP.media, ASRP's own media outlet, published a long interview with ASRP's founder on attention, UAP and art.
 - **Говорить (RU):** В августе 2025 года ASRP.media, собственное медиа ASRP, опубликовало большое интервью основателя ASRP о внимании, UAP и искусстве.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.what@2025-08-10`
@@ -180,6 +186,7 @@ He explains why ASRP built its own media: journalists may not write about intere
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L33-L35
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Say (EN):** In an interview published by ASRP.media in August 2025, Denis Banchenko says that the ASRP alliance created its own media system "to give a voice to everyone who has something to say".
 - **Говорить (RU):** В интервью, опубликованном ASRP.media в августе 2025 года, Денис Банченко говорит, что альянс ASRP создал свою систему СМИ, «чтобы дать высказаться всем, кому есть что сказать».
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.why-own-media@2025-08-10`

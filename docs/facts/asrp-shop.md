@@ -16,6 +16,7 @@ As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as plann
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L314
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L312>
 - **Say (EN):** As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
 - **Говорить (RU):** По состоянию на 24 декабря 2026 года карта экосистемы ASRP числит магазин ASRPshop запланированным, технический запуск впереди.
 - **Replaces:** `asrp-shop.current-status@2026-12-24`

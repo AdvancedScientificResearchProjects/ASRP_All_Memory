@@ -16,6 +16,18 @@ Not for outside use (status: stated): The caste doctrine of the 2020 essays rank
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md#L67
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md#L77> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md#L121>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L43>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L45>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L53>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L69>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Доктрина каст из эссе 2020 года ранжирует людей и не должна появляться ни в одной кампании.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.caste-series-2020@2020-11-03`
@@ -30,6 +42,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author's o
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L131
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L147>
 - **Say (EN):** Not for outside use (status: documented): The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Эссе о ковиде 2020 года - личный рассказ автора о двух болезнях и об эффектах для здоровья, которые он приписывает кристаллу-артефакту и дыхательным практикам; в кампании кристаллов использовать это нельзя; это не медицинская рекомендация.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.covid-essay-2020@2026-11-21`
@@ -47,6 +60,18 @@ Not for outside use (status: documented): The 2020 Covid essay is the author's o
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L130
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L167> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L200> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L211> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L222>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L231>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md#L153>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md#L37>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/content.en.md#L20-L22>
+
+  </details>
+
 - **Say (EN):** The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope.
 - **Говорить (RU):** Основатель писал в 2023 году, что эзотерической практике нужны приборы так же, как микробиологии был нужен микроскоп.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.does-magic-exist-2023@2023-02-20`
@@ -64,6 +89,21 @@ Not for outside use (status: stated): Two 2020-2021 essays survey fringe "techno
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L19
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L71> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L122> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/content.ru.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/content.ru.md#L71> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/content.ru.md#L121>
+
+  <details>
+  <summary>Show 7 more / Ещё 7</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/content.ru.md#L125>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/content.ru.md#L135>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L88>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L425>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/content.ru.md#L49>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/metadata.yaml#L8>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states); they are archive only.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни, якобы влияющие на состояние людей); это только архив.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.evp-2020@2020-11-03`
@@ -78,6 +118,16 @@ Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one n
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-06-30 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/when-everything-fell-into-place/content.ru.md#L13
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/when-everything-fell-into-place/content.ru.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/when-everything-fell-into-place/content.ru.md#L95> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/when-everything-fell-into-place/content.ru.md#L99> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/hard-in-learning-easy-in-space/content.ru.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md#L7>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/content.en.md#L7>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/content.en.md#L61>
+
+  </details>
+
 - **Say (EN):** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding; experiments in a group in Baikonur came later.
 - **Говорить (RU):** Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание; опыты в группе в Байконуре были позже.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30`
@@ -95,6 +145,17 @@ Not for outside use (status: stated): The "single network of sleepers" idea is r
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L150
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L51> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L112> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L120>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L140>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md#L156>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/metadata.yaml#L8>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Идея «единой сети спящих» повторена в эссе 2021 года; она остаётся непроверенным утверждением.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.psychokinesis-2021@2021-10-19`
@@ -112,6 +173,15 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and "visi
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md#L13
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md#L44> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md#L58> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md#L53> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md#L13>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md#L161>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): Two 2020 essays on reincarnation and "vision" are mythology of the school era.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два эссе 2020 года о реинкарнации и «видении» - мифология школьной эпохи.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.reincarnation-vision-essays@2020-12-03`
@@ -126,6 +196,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and "visi
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-04-30 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L249
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L236> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L241> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L109> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/metadata.yaml#L8>
 - **Say (EN):** A 2021 essay of the school says that dreams recorded in a diary "in a special way", when reread, shift the "assemblage point" to the position it had in that dream, or at least closer to it.
 - **Говорить (RU):** В эссе школы 2021 года говорится, что сны, записанные в дневник «особым образом», при перечитывании сдвигают «точку сборки» в то положение, которое она занимала в этом сне, или хотя бы приближают к нему.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.secret-spell-dream-diary@2021-04-30`
@@ -140,6 +211,16 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-01-22 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/liberate-yourself/content.en.md#L7
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/liberate-yourself/content.en.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/liberate-yourself/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/philosophy-and-the-secret-meaning-donation/content.ru.md#L84> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/philosophy-and-the-secret-meaning-donation/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/you-have-the-right/content.ru.md#L7>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/you-have-the-right/content.ru.md#L11>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/you-have-the-right/metadata.yaml#L8>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: documented): Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes a paid service, the other explains donations and lists ways to donate.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Два текста хаба документов Arcanum12th, оба за январь 2021 года, — страницы услуги или оплаты: один описывает платную услугу, другой объясняет пожертвования и перечисляет способы их внести.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.service-and-donation-texts@2021-01-22`
@@ -154,6 +235,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-11-03 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L53
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L57>
 - **Say (EN):** The Arcanum12th school’s essay “Know Your Caste” says that each tarot card has a subtle structure that links the physical card to one of the “system channels of Gaia”.
 - **Говорить (RU):** В эссе школы Arcanum12th «Знай свою Касту» говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи».
 - **Replaces:** `school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact@2020-11-03`
@@ -171,6 +253,18 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L109
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L101> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L115>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L121>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L137>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/metadata.yaml#L13>
+
+  </details>
+
 - **Say (EN):** A 2021 lesson of the Arcanum12th school says that "magical civilizations" made idols or animal figurines of a specific material that served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species.
 - **Говорить (RU):** В уроке школы Arcanum12th 2021 года сказано, что «магические цивилизации» делали идолов или фигурки животных из определённого материала и те служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.totem-2021@2021-03-13`
@@ -188,6 +282,7 @@ A collection neuron for the essays of the 2020-2023 school layer on the hub that
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/metadata.yaml#L8
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/hard-in-learning-easy-in-space/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/metadata.yaml#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L8-L11>
 - **Say (EN):** About twenty essays from the 2020-2023 school years are kept in the public documents repository of the Arcanum12th school.
 - **Говорить (RU):** Около двадцати эссе школьных лет 2020-2023 хранятся в публичном репозитории документов школы Arcanum12th.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.what-it-is@2023-06-30`

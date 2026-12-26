@@ -13,6 +13,7 @@ Not for outside use (status: documented): A 2020 article by the school's founder
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8>
 - **Say (EN):** Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье 2020 года основатель школы пишет от своего имени, что его артефакт Даат содержит частоты двух нумерованных каналов (17 и 15).
 - **Replaces:** `era-2020-school.channels-17-15-daat-artifact@2026-11-20`
@@ -27,6 +28,7 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 
 - **Status:** documented · **source support:** supports · **as of** 2020-10-09 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L165>
 - **Say (EN):** Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Курсы 2020 года - короткие курсы выходного дня; в статье цены указаны в тройских унциях золота с эквивалентом в фунтах стерлингов.
 - **Replaces:** `era-2020-school.course-format-and-price@2026-11-20`
@@ -41,6 +43,7 @@ The article about Covid-19 and creating courses, which describes the 2020 course
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml#L8>
 - **Say (EN):** The article about Covid-19 and creating courses is dated 9 October 2020 in the metadata of the Arcanum12th document archive. The earliest date in that metadata is 18 September 2020; some texts there have no date.
 - **Говорить (RU):** Статья о Covid-19 и создании курсов датирована в метаданных архива документов Arcanum12th 9 октября 2020 года. Самая ранняя дата в этих метаданных — 18 сентября 2020 года; у части текстов даты нет.
 - **Replaces:** `era-2020-school.covid-article-published-2020-10-09@2020-10-09`
@@ -58,6 +61,7 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8>
 - **Say (EN):** Not for outside use (status: stated): The earliest use of the name DAAT found in the memory's sources is an auction linked in a school-archive article dated 9 October 2020; that article does not identify the artifact with the later DAAT Crystal product.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Самое раннее найденное в источниках памяти употребление названия DAAT - аукцион, на который ссылается статья из архива школы от 9 октября 2020 года; эта статья не отождествляет артефакт с более поздним продуктом DAAT Crystal.
 - **Replaces:** `era-2020-school.daat-artifact-auction-2020@2020-10-09`
@@ -75,6 +79,7 @@ A school text whose metadata gives the date 3 December 2020 (approximate, becaus
 - **Publisher:** Arcanum12th school
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md#L123
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml#L8>
 - **Say (EN):** A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.
 - **Говорить (RU):** Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие школы, найденное пока в этой памяти.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
@@ -102,6 +107,7 @@ One 2020 lesson ("What are dreams") states that it was first published on Medium
 
 - **Status:** documented · **source support:** supports in part · **as of** 2020-11-14 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L233> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.ru.md#L285> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.ru.md#L564>
 - **Say (EN):** One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Some of the other 2020 texts name the author's Medium or Facebook page as the source to credit; none states when it was first published.
 - **Говорить (RU):** Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Часть остальных текстов 2020 года называет источником страницу автора в Medium или Facebook; когда они впервые опубликованы, в них не сказано.
 - **Replaces:** `era-2020-school.first-published-on-medium-facebook@2020-11-14`
@@ -116,6 +122,21 @@ The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml#L17>
+
+  <details>
+  <summary>Show 7 more / Ещё 7</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml#L17>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L17>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/meta.yaml#L17>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml#L17>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.ru.md#L41>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md#L76>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.ru.md#L41>
+
+  </details>
+
 - **Say (EN):** ASRP's original press archive lists 29 items dated August 2021 to June 2024. They are not 29 independent reports: at least eight were written or co-written by ASRP people.
 - **Говорить (RU):** В исходном пресс-архиве ASRP 29 материалов с августа 2021 по июнь 2024 года. Это не 29 независимых публикаций: не менее восьми из них написаны людьми ASRP или при их участии.
 - **Replaces:** `era-2020-school.press-mentions-2021-2024@2024-06-10`
@@ -130,6 +151,7 @@ Not for outside use (status: documented): The numbered-channel idea is older tha
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L243> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml#L8>
 - **Say (EN):** Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.
 - **Replaces:** `era-2020-school.system-channels-are-arcana@2021-03-15`
@@ -144,6 +166,18 @@ Four similar ideas can be found in the 2020 school texts and in later ASRP texts
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-11 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L75> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L117> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L229> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md#L11>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md#L19>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L97>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L130>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L99>
+
+  </details>
+
 - **Say (EN):** Several ideas in ASRP's 2025-2026 crystal texts resemble ideas already present in the 2020 school texts. The 2025-2026 texts call some of their statements hypotheses or ask for further validation, but state others strongly.
 - **Говорить (RU):** Несколько идей из текстов ASRP о кристаллах 2025-2026 годов похожи на идеи, которые уже были в текстах школы 2020 года. Тексты 2025-2026 годов называют часть своих утверждений гипотезами или говорят о необходимости дальнейшей проверки, но другие утверждения формулируют категорично.
 - **Replaces:** `era-2020-school.thread-2020-to-2026@2026-01-11`

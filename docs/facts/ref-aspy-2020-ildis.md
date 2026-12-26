@@ -13,6 +13,7 @@ Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:75 a
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01746
+- **Also / Также:** <https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/>
 - **Say (EN):** In the study by Aspy (2020), participants used the MILD technique for inducing lucid dreams after an alarm set for five hours after going to bed. Over a week of practice they reported lucid dreams on 16.5% of mornings on average (four MILD groups), which is about one night in six. The study did not test MILD without an alarm.
 - **Говорить (RU):** В исследовании Aspy (2020) участники применяли технику MILD для вызова осознанных снов после будильника, поставленного на пять часов позже отхода ко сну. За неделю практики они сообщали об осознанных снах в среднем в 16,5 % случаев, если считать по утрам (четыре группы с MILD), то есть примерно в одну ночь из шести. MILD без будильника в этом исследовании не проверяли.
 - **Replaces:** `ref-aspy-2020-ildis.asrp-use@2026-11-20`
@@ -27,6 +28,7 @@ The paper reports 355 participants with an interest in lucid dreaming who kept a
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01746
+- **Also / Также:** <https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/>
 - **Say (EN):** In a study of 355 volunteers (Aspy, 2020), the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control.
 - **Говорить (RU):** В работе с 355 добровольцами (Aspy, 2020) в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Данные — самоотчёты, группы без вмешательства не было.
 - **Replaces:** `ref-aspy-2020-ildis.finding@2026-11-20`
@@ -41,6 +43,7 @@ Crossref and PubMed (PMID 32765385, PMC7379166): Frontiers in Psychology 11:1746
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01746
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/32765385/>
 - **Say (EN):** External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.
 - **Говорить (RU):** Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.
 - **Replaces:** `ref-aspy-2020-ildis.record@2026-11-20`

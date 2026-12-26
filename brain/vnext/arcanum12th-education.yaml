@@ -1430,7 +1430,7 @@ statements:
   disputes: []
   extensions: {}
 - id: arcanum12th-education.catalogue-programme-revisions
-  revision: 2f874f8d24dd7d310f1548f7d79da8d220c1bc00e244c759194cad03dec604af
+  revision: 545e6dda1c2a90f7a7f53d3fba870e03e0419deb0304e1dd7b6ca50284ac239d
   order:
   - id
   - claim
@@ -1446,19 +1446,18 @@ statements:
   - origin
   assertion:
     claim: Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing
-      Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in
-      development. The single listed module does not establish the scope of the full planned course. On the same date the
-      catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
+      Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes
+      as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published
+      module lists for seven courses.
     status: proven
     external: caveat
     say_en: Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing
-      Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in
-      development. The single listed module does not establish the scope of the full planned course. On the same date the
-      catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
+      Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes
+      as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published
+      module lists for seven courses.
     say_ru: В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными
-      школой списками. Для каждой программы указан один вводный модуль и статус «в разработке». Объём полного планируемого
-      курса по этому списку неизвестен. В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными
-      школой списками модулей.
+      школой списками. В опубликованной программе каждой карточки указан один вводный модуль. Обе карточки помечены «в разработке».
+      В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей.
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-26'
@@ -1533,4 +1532,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 1e26fdbe83817d6076d65f2c047411f0bdfc38a58b22946ea3681ba49601a447
+checksum: 28ce603cdc5621eb3606efa2b48abba15b564018dd6740c69c82a8864b59839d

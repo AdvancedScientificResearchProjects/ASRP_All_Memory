@@ -36,6 +36,7 @@ sources:
   s-d55deb22cafb63a2d749a56a1d9ba7d562f511a9d6dc986aba43adb6acd41a0b: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:480-485
   s-2db978fde6d2c75502b0d16d40ece7b3e0bd4d210b41114b1eccf85a7ed8c107: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:528-540
   s-a1fb2414307bef4ec6002559beb90ff73a967dff04e847b9bdf95a43fcdf27bb: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:565-568
+  s-c6d77c0989b8bf7f989a265882184d461d942fafa9efe5157fa6a30e6ecb3442: sources/research-hub/knowledge/files/grivtsova-stress-diagnostics/paper.txt:749-754
 statements:
 - id: pub-grivtsova-stress.doi
   revision: 0247188081853e8b6a577fa00c94058cdec8a2d8d71279871f6a27f838fcb189
@@ -552,7 +553,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-grivtsova-stress.article-sample-and-follow-up
-  revision: f914242c7aa9abb2a91cf15ce2c7b30836399b151b69e0b58bd26e024e5806d2
+  revision: c44fb3280c1efaea4afb2a094aa467aa82eed279ff033a40756fe664b0b5cbee
   order:
   - id
   - claim
@@ -570,20 +571,22 @@ statements:
     claim: The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated
       from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings
       for selected participants, and say that some participants did not return and provide reports at the final stage. The
-      paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study
-      does not establish clinical efficacy.
+      paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors
+      conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
     status: proven
     external: caveat
     say_en: The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated
       from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings
       for selected participants, and say that some participants did not return and provide reports at the final stage. The
-      paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study
-      does not establish clinical efficacy.
+      paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors
+      conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies. The
+      ASRP Memory reviewer concludes that this study does not establish clinical efficacy.
     say_ru: В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей,
       созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики
       альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не
       предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны.
-      Исследование не устанавливает клиническую эффективность.
+      Авторы считают гипотезы подтверждёнными и призывают увеличить выборку и провести более строгие лабораторные исследования.
+      По оценке проверяющего ASRP Memory, исследование не устанавливает клиническую эффективность.
   qualifiers:
     as_of: '2024-09-05'
     checked: '2026-12-26'
@@ -624,8 +627,14 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-c6d77c0989b8bf7f989a265882184d461d942fafa9efe5157fa6a30e6ecb3442
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 78b3baa820fe65ec7a2fb21174c790e94aa73d5c8b5d12671063bef454a434fc
+checksum: 4093c3bec2dc705401e211e8ec8d5b188168cafd6fb71d60be22c629e065002e

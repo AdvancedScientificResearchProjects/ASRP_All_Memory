@@ -13,6 +13,7 @@ The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/11088215/> · <https://doi.org/10.1103/PhysRevE.65.061901>
 - **Say (EN):** Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski disputed the estimate for microtubules in a 2002 paper and calculated 10⁻⁵–10⁻⁴ s for the Penrose–Hameroff model.
 - **Говорить (RU):** По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский в статье 2002 года оспорили оценку для микротрубочек и получили 10⁻⁵–10⁻⁴ с для модели Пенроуза — Хамероффа.
 - **Replaces:** `ref-tegmark-2000-decoherence.finding@2026-12-24`
@@ -30,6 +31,7 @@ A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 
 - **Publisher:** American Physical Society (APS)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
+- **Also / Также:** <https://doi.org/10.1103/PhysRevE.65.061901>
 - **Say (EN):** Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied.
 - **Говорить (RU):** Tegmark (2000) утверждает, что декогеренция в мозге слишком быстра для квантовых вычислений; Hagan, Hameroff и Tuszynski (2002) ответили на это.
 - **Replaces:** `ref-tegmark-2000-decoherence.reading@2026-12-20`
@@ -44,6 +46,7 @@ Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 20
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/11088215/>
 - **Say (EN):** External reference: Tegmark 2000, Phys. Rev. E 61:4194.
 - **Говорить (RU):** Внешняя работа: Tegmark, 2000, Phys. Rev. E 61:4194.
 - **Replaces:** `ref-tegmark-2000-decoherence.record@2026-11-20`

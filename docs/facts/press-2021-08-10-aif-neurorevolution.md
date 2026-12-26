@@ -16,6 +16,7 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L35-L37
+- **Also / Также:** <https://www.osti.gov/api/v1/records/21137140>
 - **Say (EN):** In a 2021 AiF Samara interview Denis Banchenko describes a craft driven by a laser beam from the ground as a launch idea that needs no fuel, and refers to a 2008 article on the subject on the OSTI site of the US Department of Energy.
 - **Говорить (RU):** В интервью «АиФ-Самара» 2021 года Денис Банченко описывает аппарат, который движется в луче лазера с Земли, как идею запуска без топлива и ссылается на статью 2008 года на сайте OSTI Министерства энергетики США.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.laser-lightcraft@2021-08-10`
@@ -50,6 +51,7 @@ The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellu
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L55
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/metadata.yaml#L11>
 - **Say (EN):** Asked by ASRP.media in 2023 about Soviet work on "biological communication", the researcher Ilya Blokhin answered that electromagnetic communication between cells is very weak and does not go beyond the body, so it gives no ground to speak of "telepathic" processes; he did not comment on the Soviet rabbit experiments themselves.
 - **Говорить (RU):** На вопрос ASRP.media в 2023 году о советских работах по «биологической связи» исследователь Илья Блохин ответил, что электромагнитное сообщение между клетками очень слабое и не выходит за пределы организма, поэтому говорить на его основе о «телепатических» процессах не приходится; сами советские опыты на кроликах он не комментировал.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs@2021-08-10`
@@ -78,6 +80,7 @@ AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 202
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/README.md#L13>
 - **Say (EN):** The earliest dated item in the ASRP press archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
 - **Говорить (RU):** Самый ранний из датированных материалов пресс-архива ASRP — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.what@2026-07-10`

@@ -16,6 +16,7 @@ ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Res
 - **Publisher:** ROR
 - **Archive:** unknown
 - **Source:** https://api.ror.org/v2/organizations/03v7hjb52
+- **Also / Также:** <https://ror.org/03v7hjb52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/data/registry.jsonld#L16>
 - **Say (EN):** ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity.
 - **Говорить (RU):** Запись ROR 03v7hjb52 создана 15 декабря 2025 года. В ней для ASRP указан Байконур, Казахстан. Запись не устанавливает тождество юридических лиц.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -29,6 +30,7 @@ ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://api.ror.org/v2/organizations/03v7hjb52
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/CITATION.cff#L6-L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/LICENSE>
 - **Say (EN):** The Research Organization Registry (ROR) gives Baikonur, Kazakhstan as the location of Advanced Scientific Research Projects. The CITATION.cff file of the ASRP memory repository names Advanced Scientific Research Projects LLC, and its LICENSE file gives that company as the rights holder, in Florida, USA. Whether to request a change to the ROR record is for the owner to decide.
 - **Говорить (RU):** Реестр исследовательских организаций ROR указывает для Advanced Scientific Research Projects место: Байконур, Казахстан. В файле CITATION.cff репозитория памяти ASRP названа компания Advanced Scientific Research Projects LLC, а в файле LICENSE она указана как правообладатель из Флориды, США. Просить ли ROR изменить запись, решает владелец.
 - **Replaces:** `asrp.ror-location-review@2026-12-21`
@@ -46,6 +48,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L43>
 - **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
 - **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
 - **Replaces:** `asrp.team-cbe-cofounder@2026-11-17`
@@ -63,6 +66,7 @@ Not for outside use (status: stated): The public team page names founders and fi
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L42>
 - **Say (EN):** Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

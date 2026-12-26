@@ -13,6 +13,7 @@ No verified state: the project reports crystals booked with shipment pending (ow
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L307>
 - **Say (EN):** No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented.
 - **Говорить (RU):** Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено); поставка не задокументирована.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22

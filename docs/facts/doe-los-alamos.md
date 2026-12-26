@@ -16,6 +16,7 @@ Not for outside use (status: stated): No evidence supports the claim that DoE/LA
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/guide/EVIDENCE.md#L53
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/uap_kumu.json#L361> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/uap_kumu.json#L534> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L112> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TRACK_RECORD.md#L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TRACK_RECORD.md#L63>
 - **Say (EN):** Not for outside use (status: stated): No evidence supports the claim that DoE/LANL was a first reader of the repo.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Подтверждений того, что DoE/LANL был первым читателем репо, нет.
 - **Replaces:** `doe-los-alamos.c22-first-reader@2026-11-19`

@@ -30,6 +30,7 @@ Current activity not established: the channel inventory lists the account as act
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L185
+- **Also / Также:** <https://www.instagram.com/asrp.media/>
 - **State of the source** https://www.instagram.com/asrp.media/: not checked automatically
 - **Say (EN):** Whether the Instagram account @asrp.media is currently active is not established: the ASRP channel inventory lists it as active, and the public page showed a counter of 22 posts on 25 December 2026, but no post dates.
 - **Говорить (RU):** Активен ли сейчас аккаунт @asrp.media в Instagram, не установлено: в перечне каналов ASRP стоит пометка Active, а публичная страница на 25 декабря 2026 года показывала счётчик в 22 публикации, но не их даты.

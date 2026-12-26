@@ -13,6 +13,7 @@ The abstract reports that 21 Therapeutic Touch practitioners, tested blind on wh
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/9533499/>
 - **Say (EN):** In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
 - **Говорить (RU):** В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле человека», определил положение скрытой руки в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
 - **Replaces:** `ref-rosa-1998-therapeutic-touch.finding@2026-11-20`
@@ -30,6 +31,7 @@ The study is a template for a blinded detection check: can a person locate a tar
 - **Publisher:** American Medical Association (AMA)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/9533499/>
 - **Say (EN):** Rosa et al. (1998) tested 21 practitioners of Therapeutic Touch under blinded conditions: they correctly said which of their hands was closest to the investigator's unseen hand in 123 of 280 trials (44%), where 50% would be expected by chance.
 - **Говорить (RU):** Rosa и др. (1998) проверили вслепую 21 практикующего «терапевтическое прикосновение»: они верно назвали, к какой из их рук ближе невидимая им рука экспериментатора, в 123 из 280 проб (44 %); при случайном угадывании ожидалось бы 50 %.
 - **Replaces:** `ref-rosa-1998-therapeutic-touch.reading@2026-12-20`
@@ -44,6 +46,7 @@ Crossref and PubMed (PMID 9533499): JAMA 279(13):1005-1010, 1 April 1998. PubMed
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/9533499/>
 - **Say (EN):** External reference: Rosa et al. 1998, JAMA 279:1005.
 - **Говорить (RU):** Внешняя работа: Rosa и др., 1998, JAMA 279:1005.
 - **Replaces:** `ref-rosa-1998-therapeutic-touch.record@2026-11-20`

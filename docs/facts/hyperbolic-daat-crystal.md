@@ -13,6 +13,7 @@ Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Stud
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-daat-crystal.md#L34
+- **Also / Также:** <https://asrp.tech/en/researches> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-daat-crystal.md#L26>
 - **Say (EN):** As of 24 December 2026 the ASRP site labels the Hyperbolic Field DAAT Crystal Study Active, while the ASRP Research Hub lists it as not yet published, records only its title and family and claims no results. These two pages do not show what stage the study has reached.
 - **Говорить (RU):** По состоянию на 24 декабря 2026 года сайт ASRP ставит исследованию кристалла DAAT (Hyperbolic Field DAAT Crystal Study) метку Active, а Research Hub ASRP указывает, что оно ещё не опубликовано, записывает только название и семейство и не заявляет результатов. На какой стадии исследование, эти две страницы не показывают.
 - **Replaces:** `hyperbolic-daat-crystal.current-status@2026-12-24`
@@ -27,6 +28,16 @@ The crystal-and-centres line has dated texts: the Artifacts-course article on cr
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/CATALOG.md#L87>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/CATALOG.md#L94>
+
+  </details>
+
 - **Say (EN):** The DAAT crystal study lists among its ASRP articles a course article on crystals and chakras (29 September 2025) and a two-part hypothesis text (11 January 2026); the ASRP text catalogue describes both as hypothesis essays without data.
 - **Говорить (RU):** Исследование кристалла DAAT указывает среди своих статей ASRP статью курса о кристаллах и чакрах (29 сентября 2025 года) и текст-гипотезу в двух частях (11 января 2026 года); каталог текстов ASRP относит их к эссе с гипотезами, без данных.
 - **Replaces:** `hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29`

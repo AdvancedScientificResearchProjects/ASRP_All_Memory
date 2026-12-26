@@ -16,6 +16,7 @@ Two organisers of the BlockJam hackathon in Berlin say it ran five days: Siamon 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md#L1-L27
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L1-L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml#L33-L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml#L33-L34>
 - **Say (EN):** ASRP.media interviewed two organisers of a five-day hackathon in Berlin in 2025; the questions and answers do not mention ASRP's own project or result, although the page descriptions name ASRP's dream data.
 - **Говорить (RU):** ASRP.media взяло интервью у двух организаторов пятидневного хакатона в Берлине в 2025 году; в вопросах и ответах не упоминается ни проект ASRP, ни его результат, хотя в описаниях страниц названы данные о сновидениях ASRP.
 - **Replaces:** `asrp-media-blockjam-interviews-2025.five-days-incubator@2025-10-07`
@@ -30,6 +31,7 @@ Two short interviews recorded for ASRP.media at the THETA EuroCon conference and
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-10-07 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L3-L19
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml#L11-L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md#L3-L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml#L11-L19>
 - **Say (EN):** ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
 - **Говорить (RU):** Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
 - **Replaces:** `asrp-media-blockjam-interviews-2025.what@2025-10-07`

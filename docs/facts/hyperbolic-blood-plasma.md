@@ -13,6 +13,7 @@ Original claim refuted. Correction — The plasma result is suggestive but incon
 
 - **Status:** refuted · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L253> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L38-L46>
 - **Say (EN):** Original claim refuted. Correction — The plasma result is suggestive but inconclusive; it is not a demonstrated or reproduced effect.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Результат по плазме - наводящий, но неубедительный; эффект не доказан и не воспроизведён.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -26,6 +27,7 @@ The data README lists 7 patients, 101 images, 33 samples, experiment period Jan 
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L21
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L22> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L24>
 - **Say (EN):** The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026.
 - **Говорить (RU):** Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -42,6 +44,7 @@ In the study repository the 19 photo triplets come from 5 donors: P02 5 sets, P0
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L37-L45
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L138> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/DATA.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137>
 - **Say (EN):** In the repository of the plasma study the comparison uses 19 triplets (sets of three photographs) from 5 donors, while ASRP's combined report (DOI 10.66082/asrp-2026-003) speaks of seven donors with complete triplets; the text files of the repository do not record the number of operators (as of 2026-12-25).
 - **Говорить (RU):** В репозитории исследования плазмы в сравнении использованы 19 триплетов (наборов из трёх фотографий) от 5 доноров, а в сводном отчёте ASRP (DOI 10.66082/asrp-2026-003) говорится о семи донорах с полными триплетами; в текстовых файлах репозитория число операторов не указано (на 25.12.2026).
 - **Replaces:** `hyperbolic-blood-plasma.c19-data-unlocated@2026-11-20`
@@ -56,6 +59,7 @@ In the blood-plasma photo study, the -37 % (mean clot count) and -42 % (total cl
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228-L229
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L47-L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L75-L78> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/RESULTS.md#L49-L55>
 - **Say (EN):** In the blood-plasma photo study, the figures of 37% fewer clots and 42% smaller clot area on channel 19 than in control come from automatic image analysis to which the study's own later report gives a false positive rate of 95% or more.
 - **Говорить (RU):** В исследовании плазмы крови по фотографиям цифры «на 37% меньше сгустков» и «на 42% меньше их площадь» на канале 19 по сравнению с контролем получены автоматическим анализом снимков, для которого более поздний отчёт самого исследования указывает долю ложных срабатываний 95% и более.
 - **Replaces:** `hyperbolic-blood-plasma.c19-detector@2026-11-19`
@@ -70,6 +74,7 @@ In the article the authors themselves state that the one statistically significa
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.66082/asrp-2026-003
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L53> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L615>
 - **Say (EN):** The authors of the ASRP report on plasma, yeast and plants state themselves that the only statistically significant value in their blinded analysis of plasma photos (p = 0.027, one AI model, 11 of 19 photo sets) does not keep its significance after correction for multiple comparisons.
 - **Говорить (RU):** Авторы отчёта ASRP о плазме, дрожжах и растениях сами пишут, что единственное статистически значимое значение в их слепом анализе фотографий плазмы (p = 0,027, одна модель ИИ, 11 из 19 наборов фото) теряет значимость после поправки на множественные сравнения.
 - **Replaces:** `hyperbolic-blood-plasma.c19-multiplicity@2026-11-19`
@@ -84,6 +89,18 @@ p=0.027 is one run of one model (Gemini, 11 of 19 photo triplets). In the same b
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L112-L123> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L209> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L49-L53>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L39>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L31>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30-L31>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/generate_charts.py#L53>
+
+  </details>
+
 - **Say (EN):** In the ASRP blood-plasma pilot, p=0.027 rests on one run of one AI vision model, which picked channel 19 as the most coagulated in 11 of 19 photo triplets with labels in a fixed order; the exact one-sided binomial test gives 0.024, and the study's own article says the value does not keep its significance after correction for multiple comparisons.
 - **Говорить (RU):** В пилотном исследовании плазмы крови ASRP p=0,027 основано на одном прогоне одной модели ИИ: она назвала канал 19 самым свернувшимся в 11 из 19 троек фотографий, порядок меток был фиксированным. Точный односторонний биномиальный тест даёт 0,024, а статья самого исследования говорит, что после поправки на множественные сравнения значимость не сохраняется.
 - **Replaces:** `hyperbolic-blood-plasma.c19-pvalue@2026-11-19`
@@ -98,6 +115,7 @@ p=0.027 is one run of one model (Gemini, 11 of 19 photo triplets). In the same b
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-03-12 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L112-L119
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L169> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L231> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L53>
 - **Say (EN):** In a blinded comparison of plasma photos (March 2026) one of five AI models, Gemini, picked channel 19 as the most coagulated in 11 of 19 photo sets (57.9%, chance 33.3%); the other four picked it in 23.6% to 44.4% of verdicts, and no computer-vision model reached p<0.05. Channel 19 always carried the same letter, so a preference for that position is not excluded. Exploratory, not confirmatory.
 - **Говорить (RU):** В слепом сравнении фотографий плазмы (март 2026 г.) одна из пяти ИИ-моделей, Gemini, назвала канал 19 самым свернувшимся в 11 из 19 наборов фото (57,9 %, случайный уровень 33,3 %); остальные четыре выбирали его в 23,6–44,4 % вердиктов, и ни одна модель компьютерного зрения не достигла p<0,05. Канал 19 всегда стоял под одной и той же буквой, поэтому предпочтение позиции не исключено. Результат разведочный, не подтверждающий.
 - **Replaces:** `hyperbolic-blood-plasma.comparative-llm-2026-03-12@2026-03-12`
@@ -112,6 +130,17 @@ The exact one-sided binomial for 11 of 19 at 1/3 is 0.024. The number is one bli
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L226-L229> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L114> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L49>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L53>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/generate_charts.py#L53>
+
+  </details>
+
 - **Say (EN):** In one blinded run of the ASRP blood plasma study the Gemini model picked channel 19 as the most coagulated sample in 11 of 19 photo sets. The study report of 14 March 2026 and the ASRP combined report 10.66082/asrp-2026-003 print p = 0.027 for this. The one-sided binomial test they name, against a chance level of one third, gives 0.024. Neither value is corrected for the other models and modes tried.
 - **Говорить (RU):** В одном слепом прогоне исследования плазмы крови ASRP модель Gemini назвала образец канала 19 самым свернувшимся в 11 из 19 наборов фото. В отчёте исследования от 14 марта 2026 года и в сводном отчёте ASRP 10.66082/asrp-2026-003 для этого напечатано p = 0,027. Названный в них односторонний биномиальный тест при случайном уровне в одну треть даёт 0,024. Ни то, ни другое значение не поправлено на остальные испытанные модели и режимы.
 - **Replaces:** `hyperbolic-blood-plasma.comparative-llm-p-exact@2026-11-20`
@@ -126,6 +155,7 @@ The study calls itself active research, preliminary, content last updated 26 Mar
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md#L19
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-blood-plasma.md#L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md#L46> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md#L49>
 - **Say (EN):** The ASRP Hyperbolic Field Blood Plasma Study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are collected and scored, clotting parameters are not measured.
 - **Говорить (RU):** Исследование ASRP «Hyperbolic Field Blood Plasma Study» (плазма крови) называет себя активным и предварительным, содержание обновлено 26 марта 2026 года; пилотные снимки собраны и оценены, параметры свёртываемости не измерены.
 - **Replaces:** `hyperbolic-blood-plasma.current-status@2026-12-24`
@@ -140,6 +170,7 @@ Plasma data collection 2026-01-24..2026-02-07: 7 patients, 101 photos (data READ
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L24
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L22> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L13-L14> · <https://osf.io/gwa9e>
 - **Say (EN):** The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session.
 - **Говорить (RU):** Исследование плазмы: данные собраны 24 января - 7 февраля 2026 (7 участников, 101 фото); регистрация OSF датирована днём позже первой сессии.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -156,6 +187,7 @@ The study's ethics page says that its donor-level files should be treated as res
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/ETHICS.md#L24
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/ETHICS.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/RESULTS.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/DATA.md#L50>
 - **Say (EN):** The ethics page of the ASRP blood plasma study says that its donor-level files should be treated as restricted, that a review of them is needed, and that the study's pages carry aggregates only; other pages of the study do show photograph counts and shares per anonymous donor code.
 - **Говорить (RU):** На странице об этике исследования плазмы крови ASRP сказано, что с файлами по отдельным донорам следует обращаться как с материалом ограниченного доступа, что нужна их проверка и что на страницах исследования даны только агрегаты; при этом на других страницах исследования показаны число и доли фотографий по анонимным кодам доноров.
 - **Replaces:** `hyperbolic-blood-plasma.donor-files-under-review@2026-12-19`
@@ -183,6 +215,7 @@ Not for outside use (status: documented): The workspace record for "Time as Medi
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-26 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml#L8-L10
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L10-L12> · <https://api.osf.io/v2/registrations/gwa9e/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L24>
 - **Say (EN):** Not for outside use (status: documented): The workspace record for "Time as Medicine", which describes processing blood plasma, was created on 26 January 2026. No publication date is given.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Запись о тексте «Время как лекарство», где описана обработка плазмы крови, создана 26 января 2026 года. Дата публикации не указана.
 - **Replaces:** `hyperbolic-blood-plasma.first-concept-text@2026-01-26`
@@ -197,6 +230,7 @@ Not for outside use (status: documented): The plasma OSF framework registration 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-26 · external: no
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
+- **Also / Также:** <https://api.osf.io/v2/registrations/gwa9e/> · <https://api.datacite.org/dois/10.17605/osf.io/gwa9e> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L24> · <https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/>
 - **State of the source** https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/: not checked automatically
 - **Say (EN):** Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) says it was made before the data were created, but the experiment period in the study README starts on 2026-01-24; the two records disagree by one day. It is not a pre-registration of the results reported later.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В рамочной регистрации OSF по плазме (2026-01-25) указано, что она сделана до создания данных, но период эксперимента в README исследования начинается 2026-01-24; записи расходятся на один день. Это не предрегистрация позднее описанных результатов.
@@ -215,6 +249,7 @@ Not for outside use (status: stated): The plasma study's strongest blinded image
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L108-L109
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/RESULTS.md#L86-L94> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/results/fullres_comparative_blinded_gemini/results.json#L6-L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L367>
 - **Say (EN):** Not for outside use (status: stated): The plasma study's strongest blinded image-rating result comes from a single run of one model. A fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Самый сильный результат слепой оценки изображений в исследовании плазмы получен в одном запуске одной модели. Фиксированный порядок ответов мог дать преимущество одной позиции, поэтому результат не устанавливает эффект воздействия на плазму.
 - **Replaces:** `hyperbolic-blood-plasma.k-best-llm-run-confounded@2026-12-07`
@@ -266,6 +301,7 @@ Not for outside use (status: stated): Knowledge corner hyperbolic-blood-plasma: 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L45>
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on E0–E1; core 74 (67 on the source's own text); 23 failed the strict check.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний hyperbolic-blood-plasma: 291 выводов (E0 87, E1 204, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только на E0–E1; ядро 74 (на тексте источника 67); строгую проверку не прошли 23.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -299,6 +335,7 @@ Not for outside use (status: stated): In the plasma study's reports no computer-
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L224-L231
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L253> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L276-L277> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L311> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L112-L119> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L207-L208>
 - **Say (EN):** Not for outside use (status: stated): In the plasma study's reports no computer-vision model is significantly above chance; the best one scored 9 of 19 (p = 0.1462), which the report calls suggestive but inconclusive. In the comparative blinded mode the language models other than Gemini picked channel 19 in 23.6% to 44.4% of verdicts against a chance level of 33.3%; in the batch mode two of them gave 46.7% and 53.3% on 15 verdicts each.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По отчётам исследования плазмы ни одна модель компьютерного зрения не показала результата значимо выше случайного; лучшая дала 9 из 19 (p = 0,1462), и отчёт называет это указанием на возможный сигнал без убедительного подтверждения. В сравнительном слепом режиме языковые модели, кроме Gemini, выбирали канал 19 в 23,6–44,4 % вердиктов при случайном уровне 33,3 %; в пакетном режиме две из них дали 46,7 % и 53,3 % на 15 вердиктах каждая.
 - **Replaces:** `hyperbolic-blood-plasma.k-other-models-at-chance@2026-12-07`
@@ -333,6 +370,7 @@ Not for outside use (status: stated): Core of hyperbolic-blood-plasma rests on 2
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/sources.yaml#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/tools/import_corners.py#L117-127>
 - **Say (EN):** Not for outside use (status: stated): Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP's own; appraised 20 (read: abstract 1, full-text 19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро hyperbolic-blood-plasma опирается на 20 источников, из них собственных ASRP 20; оценено 20 (прочитано: abstract 1, full-text 19; уровень источников: E0 19, E1 1; верность цитирования: matches 19, not-checked 1); судьба источников: unknown 1.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -349,6 +387,17 @@ Not for outside use (status: stated): An exploratory pilot (7 donors, 101 smartp
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L5
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L112-L119> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L226-L231> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L253> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L56-L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L14>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L34>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30-L31>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L44>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: stated): An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel 19 and channel 21) asks whether the field changes plasma coagulation. The study's own reports do not show it: the best blinded LLM run in the comparative mode picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel 19); the other LLM providers picked it in 23.6 % to 44.4 % of verdicts in that mode (chance 33.3 %); no CV/ML model reaches p below 0.05 (the best, 9 of 19, is above chance but "suggestive but inconclusive", p=0.1462); and the repository holds no clotting-time, fibrinogen, D-dimer, PT or APTT data. It holds no measurement of the preregistered primary outcomes (OSF, 2026-01-25). The patent link is a filed application, not a granted patent.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследовательский пилот (7 доноров, 101 фотография плазмы на смартфон: контроль, гиперболический излучатель канал 19 и канал 21) спрашивает, меняет ли поле свёртывание плазмы. Собственные отчёты исследования этого не показывают: лучший слепой запуск LLM в сравнительном режиме выбрал канал 19 в 11 из 19 триплетов (точное одностороннее p около 0,024, но буква B всегда означает канал 19); остальные LLM-провайдеры выбирали его в этом режиме в 23,6–44,4 % вердиктов (случайный уровень 33,3 %); ни одна модель CV/ML не достигает p ниже 0,05 (лучший результат, 9 из 19, выше случайного, но «наводящий, но неубедительный», p=0,1462); данных о времени свёртывания, фибриногене, D-димере, ПВ и АЧТВ в репозитории нет. Измерений предрегистрированных первичных исходов (OSF, 25.01.2026) в нём тоже нет. Патентная ссылка — поданная заявка, а не выданный патент.
 - **Replaces:** `hyperbolic-blood-plasma.k-thesis@2026-12-07`
@@ -366,6 +415,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/compare/e6a8e69ac9235ee45f99ef2b3fce3984c244a147...6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/pull/13/files>
 - **Say (EN):** The plasma study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий исследования плазмы открыт на GitHub.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -379,6 +429,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-02-26 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L229> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L234> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L244> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L3-L6>
 - **Say (EN):** A language model analysed 101 photos of ASRP's plasma study in a report of 26 February 2026; the analysis was not blinded. The report itself treats the study's computer-vision clot detection as unreliable, because it picks up glass artifacts.
 - **Говорить (RU):** В отчёте от 26 февраля 2026 г. языковая модель разобрала 101 фото исследования плазмы ASRP; анализ не был слепым. Сам отчёт считает компьютерный поиск сгустков на этих фото ненадёжным, потому что тот реагирует на артефакты стекла.
 - **Replaces:** `hyperbolic-blood-plasma.llm-report-2026-02-26@2026-02-26`
@@ -393,6 +444,7 @@ Not for outside use (status: open): The plasma protocols disagree on exposure ti
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L17-L18
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/experiment_protocol_en.md#L4-L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md#L158-L177> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md#L36-L53>
 - **Say (EN):** Not for outside use (status: open): The plasma protocols disagree on exposure time (30 or 35-40 minutes per channel; about 72 minutes in total in the protocol summary, 68 to 94 minutes in the donor logs), tubes and centrifuge settings; the anticoagulant type is not verified. Unresolved.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Протоколы по плазме расходятся во времени экспозиции (30 или 35–40 минут на канал; всего около 72 минут в сводке протокола и от 68 до 94 минут в журналах доноров), пробирках и режиме центрифуги; тип антикоагулянта не проверен. Не устранено.
 - **Replaces:** `hyperbolic-blood-plasma.oq-blp-1@2026-11-19`
@@ -407,6 +459,15 @@ Not for outside use (status: open): Clocks: photo EXIF times and protocol times 
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/patient-01/en/README.md#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/patient-01/en/README.md#L32-L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/patient-01/en/README.md#L2>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L14>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: open): Clocks: photo EXIF times and protocol times do not match for several donors (photos before or within the irradiation window for four), so a clotting-time axis cannot be built; unresolved in the study repository. Do not cite affected numbers without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше или внутри окна облучения у четырёх), поэтому ось времени свёртывания построить нельзя; не решено в репозитории исследования. Не приводите затронутые числа без этой оговорки.
 - **Replaces:** `hyperbolic-blood-plasma.oq-blp-2@2026-11-19`
@@ -421,6 +482,16 @@ Not for outside use (status: open): Counting units: 7 donors, 101 photos, 40 sin
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L364
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L75-L82> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L28-L30> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/experiment_protocol_en.md#L32-L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L31>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: open): Counting units: 7 donors, 101 photos, 40 single-channel, 33 "samples", 19 triplets from 5 donors, "41 unique comparison sets"; 24 against 34 multichannel photos (24+10 reconciles, an inference); p 0.027 against the exact 0.024 by the same named test, the cause of the difference is unknown.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Счётные единицы: 7 доноров, 101 фото, 40 одноканальных, 33 «образца», 19 триплетов от 5 доноров, «41 unique comparison sets»; 24 против 34 мультиканальных фото (сходятся арифметикой 24+10, это вывод); p 0.027 против точного 0.024 по тому же названному тесту, причина расхождения неизвестна
 - **Replaces:** `hyperbolic-blood-plasma.oq-blp-3@2026-11-19`
@@ -435,6 +506,20 @@ Not for outside use (status: open): The plasma reports contradict themselves: th
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L96> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L99> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L326> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L387> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L25>
+
+  <details>
+  <summary>Show 6 more / Ещё 6</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L43>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md#L25-L28>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md#L151-L155>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md#L179>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/archive/README_2026-11-19_pre-showcase.md#L83>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L35-L41>
+
+  </details>
+
 - **Say (EN):** Not for outside use (status: open): The plasma reports contradict themselves: the 25 February one gives channel 19 the highest lysis while its table has channel 21 higher (0.626 against 0.595); fibrinogen is 'In Progress' yet has r = 0.72. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Отчёты по плазме противоречат себе: 25 февраля высший лизис приписан каналу 19, а в таблице он у канала 21 (0,626 против 0,595); фибриноген помечен «In Progress», но для него дан r = 0,72. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `hyperbolic-blood-plasma.oq-blp-4@2026-11-19`
@@ -449,6 +534,7 @@ Not for outside use (status: open): In the plasma study the mirror README (423 l
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L49
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L342> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/issues/4> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/issues/7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/issues/9>
 - **Say (EN):** Not for outside use (status: open): In the plasma study the mirror README (423 lines) differs from the root one (504 in the earlier version). In the repository files issues 4, 7 and 9 exist only as table rows; on GitHub they are open issues with their own text (checked 25 December 2026). Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В исследовании плазмы зеркальный README (423 строки) расходится с корневым (504 в прежней версии). В файлах репозитория задачи (issues) 4, 7 и 9 есть только как строки таблицы; на GitHub это открытые задачи с собственным текстом (проверено 25 декабря 2026 года). Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `hyperbolic-blood-plasma.oq-blp-7@2026-11-19`
@@ -463,6 +549,7 @@ The plasma study's registration file gives osf.io/8q42f as the OSF project ID an
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-22 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L13
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L20>
 - **Say (EN):** The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E).
 - **Говорить (RU):** У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E).
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -476,6 +563,7 @@ Not for outside use (status: documented): The plasma study itself says that its 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L78
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L501>
 - **Say (EN):** Not for outside use (status: documented): The plasma study itself says that its repository holds no clotting measurement and that the study should be read as hypothesis-generating.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Исследование плазмы само пишет, что в его репозитории нет измерений свёртываемости и что его следует читать как порождающее гипотезы.
 - **Replaces:** `hyperbolic-blood-plasma.readme-no-coagulation-measure@2026-11-20`
@@ -494,6 +582,7 @@ For 19 independent uniform choices among three labels, 11 or more votes for a fi
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/diagnostics.tsv#L2)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L114
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/RESULTS.md#L93>
 - **Say (EN):** For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
 - **Говорить (RU):** Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, а не свидетельство физиологического эффекта.
 - **Replaces:** `hyperbolic-blood-plasma.reanalysis-selection@2026-12-21`
@@ -512,6 +601,7 @@ The published 0.027 does not match the test the authors name, a one-sided binomi
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** no · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L8)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61>
 - **Say (EN):** The published 0.027 does not match the test the authors name, a one-sided binomial test for 11 of 19 at 1/3 (0.024072). The cause of the difference is unknown. These are model choices on images, not direct coagulation measurements.
 - **Говорить (RU):** Опубликовано p = 0,027. Названный авторами односторонний биномиальный тест для 11 из 19 при вероятности 1/3 даёт 0,024072. Причина расхождения неизвестна. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
 - **Replaces:** `hyperbolic-blood-plasma.reanalysis-tail@2026-12-21`
@@ -526,6 +616,7 @@ The dataset exists as described: 7 patients, 101 photos; the photo counts agree 
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L21
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/README.md#L22> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/DATA.md#L13>
 - **Say (EN):** The plasma dataset (7 participants, 101 photos) exists as described in its README.
 - **Говорить (RU):** Набор данных по плазме (7 участников, 101 фото) существует как описан в его README.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-1@2026-11-19`
@@ -568,6 +659,7 @@ The 2026-02-26 report rejects the study's own computer-vision methods: 95%+ fals
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L229
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L228> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L234> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L150> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L244> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md#L248>
 - **Say (EN):** ASRP's plasma-study report of 26 February 2026 treats the study's own computer-vision clot detection as unreliable, because it picks up glass artifacts. In the same report one language model, which knew the channels and the expected effects, labelled one photo of 101 as lysis: a single observation, not a confirmed effect.
 - **Говорить (RU):** Отчёт исследования плазмы ASRP от 26 февраля 2026 г. считает собственный компьютерный поиск сгустков ненадёжным, потому что тот реагирует на артефакты стекла. В том же отчёте одна языковая модель, знавшая каналы и ожидаемый эффект, отметила лизис на одном фото из 101: это единичное наблюдение, а не подтверждённый эффект.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-4@2026-11-19`
@@ -585,6 +677,19 @@ Issue 1 says 'Hypothesis Supported'; the README before the rewrite of 2026-11-19
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L114> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30>
+
+  <details>
+  <summary>Show 5 more / Ещё 5</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L39>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L40>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md#L482>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md#L317>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/archive/README_2026-11-19_pre-showcase.md#L84>
+
+  </details>
+
 - **Say (EN):** The p = 0.027 presented as significant rests on one blinded run of one AI model, which picked channel 19 in 11 of 19 photo triplets from 5 donors, with letter B always standing for channel 19. The exact one-sided binomial test gives 0.024, but the run cannot separate the channel from the letter position. No statistical test stands behind the -37% (clot count) and -42% (clot area) figures.
 - **Говорить (RU):** Значение p = 0,027, названное значимым, опирается на один слепой прогон одной модели ИИ: она выбрала канал 19 в 11 из 19 троек фотографий от 5 доноров, причём буква B всегда означала канал 19. Точный односторонний биномиальный тест даёт 0,024, но этот прогон не позволяет отделить канал от позиции буквы. Для −37 % (число сгустков) и −42 % (площадь сгустков) статистического теста нет.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-5@2026-11-19`
@@ -602,6 +707,16 @@ Claim: peer-reviewed article April-May 2026; preregistration 'before data collec
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L3-L14
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data/patient-01/en/README.md#L2> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L41-L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md#L151-L182>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/PUBLICATIONS.md#L47>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L9-L10>
+
+  </details>
+
 - **Say (EN):** As of 19 December 2026 the repository of the ASRP blood-plasma study held no manuscript of the planned peer-reviewed article, no submission record and no biochemistry data. The OSF preregistration is dated 25 January 2026, one day after the date of the first donor log. A combined ASRP report that includes the plasma experiment was published separately; its peer review is not documented.
 - **Говорить (RU):** На 19 декабря 2026 года в репозитории исследования плазмы крови ASRP не было рукописи запланированной рецензируемой статьи, записи о подаче и биохимических данных. Предварительная регистрация на OSF датирована 25 января 2026 года, на день позже даты первого журнала донора. Сводный отчёт ASRP, куда вошёл опыт с плазмой, опубликован отдельно; его рецензирование не задокументировано.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-6@2026-11-19`
@@ -619,6 +734,7 @@ Claim of the earlier README: 'reproducible signal across different models', imag
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/archive/README_2026-11-19_pre-showcase.md#L448
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/archive/README_2026-11-19_pre-showcase.md#L159> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/archive/README_2026-11-19_pre-showcase.md#L90> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L102-L118> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L194-L209> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L44-L49>
 - **Say (EN):** In the ASRP blood-plasma pilot no reproducible signal across AI models is shown: the result changes with the model and the mode of comparison. The dataset is 101 still photos, and KZ 2025/1095.1 is a patent application, not a granted patent.
 - **Говорить (RU):** В пилотном исследовании плазмы крови ASRP воспроизводимый сигнал между моделями ИИ не показан: результат меняется от модели к модели и от способа сравнения. Набор данных — 101 отдельная фотография, а KZ 2025/1095.1 — патентная заявка, а не выданный патент.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-7@2026-11-19`
@@ -633,6 +749,7 @@ Not yet done according to the study repository (copy of 2026-12-19): clotting-ti
 
 - **Status:** open · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/data.py#L18
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L52-L61>
 - **Say (EN):** As of 19 December 2026 the repository of the blood-plasma study holds no clotting-time measurements and no biochemical panel data, and the labels for blinded analysis are not randomized: A, B and C always stand for control, channel 19 and channel 21.
 - **Говорить (RU):** По состоянию на 19 декабря 2026 года в репозитории исследования плазмы крови нет измерений времени свёртывания и данных биохимической панели, а метки для слепого анализа не рандомизированы: A, B и C всегда означают контроль, канал 19 и канал 21.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-8@2026-11-19`

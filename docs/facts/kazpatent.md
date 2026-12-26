@@ -30,6 +30,7 @@ The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpat
 - **Status:** documented · **source support:** supports · **as of** 2026-07-14 · checked 2026-12-21 · external: caveat
 - **Value:** 7 applications
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/pct-kz2026-000010.md#L34>
 - **Say (EN):** The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents.
 - **Говорить (RU):** Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -44,6 +45,7 @@ The ASRP Patents Hub documents no grant for any of its 7 listed filings; they ar
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
 - **Value:** 0 grants
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L22
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L73>
 - **Say (EN):** The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates.
 - **Говорить (RU):** В ASRP Patents Hub перечислены 7 патентных заявок, а не патентов; ни по одной из них выдача патента не задокументирована на дату источника в каждой карточке (самая поздняя — 14 июля 2026 года), после этих дат ничего не подтверждено.
 - **Replaces:** `kazpatent.no-grant-documented@2026-07-14`

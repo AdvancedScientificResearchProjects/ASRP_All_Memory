@@ -64,6 +64,7 @@ Gorelik contrasts shared dreaming, where he says it is still very premature to t
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L23-L30
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L42-L52>
 - **Say (EN):** In a 2023 ASRP.media interview Gorelik sets what he regards as established about sleep rhythms (for example, that light is the most effective signal for circadian rhythms) apart from ideas of his own, such as a "Bermuda Triangle" sound-vibration hypothesis that he himself calls unconfirmed.
 - **Говорить (RU):** В интервью ASRP.media 2023 года Горелик отделяет то, что сам считает установленным о ритмах сна (например, что свет — самый эффективный сигнал для суточных ритмов), от собственных идей, таких как гипотеза о звуковых колебаниях в «Бермудском треугольнике», которую он сам называет неподтверждённой.
 - **Replaces:** `asrp-media-interview-2023-gorelik.rhythms-accepted@2023-05-25`
@@ -94,6 +95,7 @@ Long interview (6 questions) with Samuil Gorelik on sleep physiology, biorhythms
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-05-25 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L105-L109
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L78>
 - **Say (EN):** In May 2023 ASRP.media published an interview with Samuil Gorelik on sleep physiology and mathematical models.
 - **Говорить (RU):** В мае 2023 года ASRP.media опубликовало интервью с Самуилом Гореликом о физиологии сна и математических моделях.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

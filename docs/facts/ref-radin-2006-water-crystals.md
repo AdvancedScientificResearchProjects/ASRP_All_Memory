@@ -13,6 +13,7 @@ Not for outside use (status: documented): See the correction in the linked recor
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/16979104/>
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-radin-2006-water-crystals.reading"></a>
@@ -27,6 +28,7 @@ Radin et al. 2006 (M. Emoto is a co-author) is a pilot test under double-blind c
 - **Publisher:** Elsevier BV
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/16979104/>
 - **Say (EN):** The authors of the Radin et al. 2006 water-crystal pilot report support for their hypothesis; in ASRP's reading, one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims.
 - **Говорить (RU):** Авторы пилотного исследования Radin и др. (2006) с кристаллами воды сообщают о поддержке своей гипотезы; по оценке ASRP, одного пилота с субъективными эстетическими оценками недостаточно, чтобы доказать утверждения о воде или кристаллах.
 - **Replaces:** `ref-radin-2006-water-crystals.reading@2026-12-20`
@@ -41,6 +43,7 @@ Crossref and PubMed (PMID 16979104): Explore (NY) 2(5):408-411, Sept 2006; M. Em
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/16979104/>
 - **Say (EN):** External reference: Radin et al. 2006, Explore 2:408.
 - **Говорить (RU):** Внешняя работа: Radin и др., 2006, Explore 2:408.
 - **Replaces:** `ref-radin-2006-water-crystals.record@2026-11-20`

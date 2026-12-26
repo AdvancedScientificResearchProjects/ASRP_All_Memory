@@ -13,6 +13,7 @@ Crossref rechecked on 2026-11-20 (Phys. Life Rev. 11(1):39-78; 862 citing works)
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1016/j.plrev.2022.05.004
+- **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/35617922/>
 - **Say (EN):** Orch OR is a published but contested theory of consciousness; several physics papers argue against it.
 - **Говорить (RU):** Orch OR — опубликованная, но оспариваемая теория сознания; несколько работ физиков возражают против неё.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21

@@ -16,6 +16,7 @@ The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 t
 - **Publisher:** youtube.com
 - **Archive:** unknown
 - **Source:** https://www.youtube.com/@ASRPtech
+- **Also / Также:** <https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug>
 - **State of the source** https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug: not checked automatically
 - **Say (EN):** The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
 - **Говорить (RU):** На YouTube-канале @ASRPtech опубликованы видео; при проверке 2026-12-24 самое новое было датировано 2026-06-07.
@@ -34,6 +35,7 @@ YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 video
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L174
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L215>
 - **Say (EN):** ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
 - **Говорить (RU):** Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
 - **Replaces:** `youtube-asrptech.main-reach@2026-06-30`

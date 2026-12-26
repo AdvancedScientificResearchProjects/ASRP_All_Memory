@@ -16,6 +16,7 @@ Medical Center 'Strategy' (stress diagnostics) is presented as a partner on the 
 - **Publisher:** asrp.tech
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
+- **Also / Также:** <https://doi.org/10.58372/2835-6276.1206>
 - **Say (EN):** ASRP presents Medical Center 'Strategy' as a partner on its own collaborations page (asrp.tech, as of 25 December 2026); this is ASRP's statement, and the page carries no confirmation from the centre.
 - **Говорить (RU):** ASRP представляет медицинский центр «Стратегия» партнёром на своей странице коллабораций (asrp.tech, на 25.12.2026); это утверждение ASRP, подтверждения от центра на странице нет.
 - **Replaces:** `strategy-medical-center.partner-collaborations-page@2026-11-19`

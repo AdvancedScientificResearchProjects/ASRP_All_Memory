@@ -91,6 +91,7 @@ Interview (3 questions) with social anthropologist Alexis Karkotis about the pla
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-03-27 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L13-L16
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md#L50>
 - **Say (EN):** In March 2023 ASRP.media published an interview with anthropologist Alexis Karkotis on dreams among the Ngöbe of Panama.
 - **Говорить (RU):** В марте 2023 года ASRP.media опубликовало интервью с антропологом Алексисом Каркотисом о сновидениях у народа нгобе (Панама).
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -13,6 +13,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://arcanum12th.education/en/courses/c9af9eab-e4cb-44d8-bb5f-03cfdba94e28>
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -26,6 +27,17 @@ ASRP_Courses_Catalog lists the course "Fundamentals of Microelectronics and Digi
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/microelectronics.yaml#L6
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/microelectronics.yaml#L6-L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/microelectronics.yaml#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/microelectronics.yaml#L47> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/microelectronics.yaml#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/microelectronics.yaml#L31>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31>
+  - <https://arcanum12th.education/en/courses/fundamentals-of-microelectronics-and-digital-logic>
+  - <https://arcanum12th.education/ru/courses/fundamentals-of-microelectronics-and-digital-logic>
+
+  </details>
+
 - **Say (EN):** As of 21 Dec 2026 the course "Fundamentals of Microelectronics and Digital Logic" is on sale on the Arcanum12th school website (4 modules; the programme on the page names 1 lesson, although the counter at the top shows 0, checked 26 Dec 2026); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс «Основы микроэлектроники и цифровой логики» продаётся на сайте школы Arcanum12th (4 модуля; в программе на странице назван 1 урок, хотя счётчик вверху показывает 0, проверено 26.12.2026); подробности и покупка — на сайте школы.
 - **Replaces:** `microelectronics.public-catalog-entry-2026-12-21@2026-12-21`

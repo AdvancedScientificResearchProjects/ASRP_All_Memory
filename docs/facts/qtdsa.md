@@ -13,6 +13,7 @@ Original claim refuted. Correction — The archived QTDSA README describes a met
 
 - **Status:** refuted · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L5
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L56-L71> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L98>
 - **Say (EN):** Original claim refuted. Correction — The archived QTDSA README describes a metrology concept, an instability detector for an oscillator array, and not a biochronal sensor line of the hyperbolic platform.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В архивном README QTDSA описана метрологическая концепция детектора нестабильности массива осцилляторов, а не биохрональная сенсорная линия гиперболической платформы.
 - **Replaces:** `qtdsa.c24-biochronal@2026-11-20`
@@ -27,6 +28,7 @@ At tag pre-showcase-2026-11, before the restructuring of 2026-11-19, the QTDSA r
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L333
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L335> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L230> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L64> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L18>
 - **Say (EN):** QTDSA is a concept and specification: its README, as archived on 19 November 2026, says that no hardware has been built and that the project does not tie to any existing ASRP filing with Kazpatent, the patent office of Kazakhstan.
 - **Говорить (RU):** QTDSA — это концепция и спецификация: в README проекта, сохранённом в архиве 19 ноября 2026 года, сказано, что оборудование ещё не построено и что проект не привязан ни к одной из существующих заявок ASRP в Казпатенте, патентном ведомстве Казахстана.
 - **Replaces:** `qtdsa.c24-readme-only@2026-11-19`
@@ -41,6 +43,7 @@ Concept and design stage: a specification and roadmap exist; no hardware, firmwa
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/README.md#L75
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/qtdsa.md#L34>
 - **Say (EN):** QTDSA is at the concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements (as of 2026-12-24).
 - **Говорить (RU):** QTDSA — на стадии концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет (на 2026-12-24).
 - **Replaces:** `qtdsa.current-status@2026-12-24`
@@ -71,6 +74,7 @@ Not for outside use (status: documented): The QTDSA delay formula leaves connect
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-12 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L148
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L153>
 - **Say (EN):** Not for outside use (status: documented): The QTDSA delay formula leaves connector delay without its own term.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В формуле задержек QTDSA у разъёмов нет своего слагаемого.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -84,6 +88,7 @@ The specification lists as design values: sensors (quartz resonators 32 kHz to 5
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L30
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L77>
 - **Say (EN):** QTDSA is a written design for comparing many oscillators against a reference; nothing has been built.
 - **Говорить (RU):** QTDSA — письменный проект сравнения многих осцилляторов с эталоном; ничего не построено.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -117,6 +122,7 @@ Not for outside use (status: stated): The search found no independent literature
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L19
+- **Also / Также:** <https://arxiv.org/abs/1904.05849> · <https://arxiv.org/abs/2605.24419> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/runs/run-qtdsa-0801.yaml#L21>
 - **Say (EN):** Not for outside use (status: stated): The search found no independent literature that tests QTDSA itself or its claims; QTDSA is a concept with no hardware. Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis is limited to known weak points of those blocks (a lack of reliable confidence intervals for the three-cornered hat at long integration times; divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute the concept; the preprints that name these weak points also propose methods to overcome them (arXiv:1904.05849, arXiv:2605.24419). The literature was found by a keyword search of arXiv on 2026-12-07 (OpenAlex refused requests because its free daily budget was used up), so it is a sample of preprints, not a systematic review.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Поиск не нашёл независимой литературы, проверяющей сам QTDSA или его утверждения; QTDSA — концепция без оборудования. Независимые работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными слабыми местами этих блоков (нехватка надёжных доверительных интервалов для метода «трёх шапок» на больших временах усреднения; расходимость ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают; препринты, где названы эти слабые места, предлагают и способы их преодолеть (arXiv:1904.05849, arXiv:2605.24419). Литература найдена по ключевым словам в arXiv 2026-12-07 (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов, а не систематический обзор.
 - **Replaces:** `qtdsa.k-context@2026-12-07`
@@ -134,6 +140,7 @@ Not for outside use (status: stated): The QTDSA concept assumes that cable, hard
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L76
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L77> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L79> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L31>
 - **Say (EN):** Not for outside use (status: stated): The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The cited record contains no instrument measurements validating the assumption.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы остаточные вариации времени отражали нестабильность генераторов. В цитируемой записи нет измерений прибора, подтверждающих это допущение.
 - **Replaces:** `qtdsa.k-delay-compensation@2026-12-07`
@@ -151,6 +158,7 @@ Not for outside use (status: stated): Knowledge corner qtdsa: 49 findings (E0 17
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/findings.yaml#L3-L2576
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L23-L157>
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on E0–E1; core 20 (15 on the source's own text); 10 failed the strict check.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний qtdsa: 49 выводов (E0 17, E1 32, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только на E0–E1; ядро 20 (на тексте источника 15); строгую проверку не прошли 10.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -167,6 +175,7 @@ Not for outside use (status: stated): The QTDSA concept assumes that an array of
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L48
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L51> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/README.md#L76> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L28>
 - **Say (EN):** Not for outside use (status: stated): The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The cited record supplies no instrument test of that independence.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности для оценки отклонения времени. В цитируемой записи нет испытаний прибора, проверяющих эту независимость.
 - **Replaces:** `qtdsa.k-heterogeneous-array@2026-12-07`
@@ -247,6 +256,7 @@ Not for outside use (status: open): The documents of QTDSA (a design for a time-
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L139-L141> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L218-L221> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L275-L276>
 - **Say (EN):** Not for outside use (status: open): The documents of QTDSA (a design for a time-deviation sensor array; no hardware built) disagree. Channels: the specification sets a minimum of 8, Phase 1 plans 4-8. Resolution: ≤10-50 ps in the specification, ≤50 ps in the issue template. Time reference: Phase 4 plans atomic clocks, while the reference system lists GPSDO, a rubidium standard and OCXO. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Документы QTDSA (проект массива датчиков отклонения времени; оборудование не построено) расходятся. Каналы: в спецификации минимум 8, в фазе 1 — 4–8. Разрешение: ≤10–50 пс в спецификации, ≤50 пс в шаблоне задачи. Эталон времени: в фазе 4 — атомные часы, а в составе эталонной системы названы GPSDO, рубидиевый эталон и OCXO. Не устранено; эти данные приводить только с этой оговоркой.
 - **Replaces:** `qtdsa.oq-qtd-1@2026-11-19`
@@ -261,6 +271,7 @@ Not for outside use (status: open): The QTDSA repository defines four security l
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L314
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L322-L327> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L57-L58>
 - **Say (EN):** Not for outside use (status: open): The QTDSA repository defines four security levels but does not say which one applies to itself; its team composition is marked "TBD", and the investment contact reads "pending", with no URL. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В репозитории QTDSA описаны четыре уровня безопасности, но не сказано, какой относится к нему самому; состав команды помечен «TBD», а вместо контакта для инвесторов стоит «pending», без ссылки. Не устранено; эти данные приводить только с этой оговоркой.
 - **Replaces:** `qtdsa.oq-qtd-2@2026-11-19`
@@ -275,6 +286,7 @@ Not for outside use (status: open): The planned files of the QTDSA repository (`
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L59-L60
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L243> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L258-L261> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L396> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/README.md#L47-L57>
 - **Say (EN):** Not for outside use (status: open): The planned files of the QTDSA repository (`metadata.yaml` and three documents in `docs/`) have not been created, and no creation date is given. The repository also has no separate pages for open questions or figures (OPEN, FIGURES). Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Запланированные файлы репозитория QTDSA (`metadata.yaml` и три документа в `docs/`) не созданы, срок их создания не указан. Отдельных страниц об открытых вопросах и о рисунках (OPEN, FIGURES) в репозитории тоже нет. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `qtdsa.oq-qtd-3@2026-11-19`
@@ -293,6 +305,7 @@ The QTDSA snapshot provides design targets but no measurement series. The propos
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Calculation reproduced?** insufficient data · [code](../../tools/reproductions/qtdsa/reproduce.py) · [result](../../tools/reproductions/qtdsa/results.tsv#L20)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L63>
 - **Say (EN):** The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.
 - **Говорить (RU):** В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -309,6 +322,7 @@ At tag pre-showcase-2026-11 (the state before the restructuring of 2026-11-19) t
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L333
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L64> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L230> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/guide/EVIDENCE.md#L24>
 - **Say (EN):** QTDSA is at the concept and design stage: its README, as archived on 19 November 2026, says that no hardware has been built, no firmware written, no measurement data collected and that there is no patent filing yet.
 - **Говорить (RU):** QTDSA находится на стадии концепции и проектирования: в README проекта, сохранённом в архиве 19 ноября 2026 года, сказано, что оборудование не построено, прошивка не написана, измерительные данные не собраны, а патентной заявки пока нет.
 - **Replaces:** `qtdsa.s-qtd-1@2026-11-19`
@@ -326,6 +340,7 @@ Claim: minimum 8 channels (target 16-64); resolution ≤ 10-50 ps; delay model T
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L126-L127
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L148> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L218-L223> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L65> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L64-L65>
 - **Say (EN):** QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase has started.
 - **Говорить (RU):** В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты.
 - **Replaces:** `qtdsa.s-qtd-2@2026-11-19`
@@ -357,6 +372,7 @@ Not done: status 'concept and design stage'; planned structure (hardware/firmwar
 
 - **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L44>
 - **Say (EN):** QTDSA is at concept and design stage; the planned repository structure was not created and the team composition is not published.
 - **Говорить (RU):** QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован.
 - **Replaces:** `qtdsa.s-qtd-4@2026-11-20`
@@ -371,6 +387,7 @@ The specification states its own limits: 'Quartz is not absolute time. MCU is no
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L207
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L71>
 - **Say (EN):** The QTDSA design describes a detector of oscillator instability, not a clock.
 - **Говорить (RU):** Проект QTDSA описывает детектор нестабильности осцилляторов, а не часы.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -384,6 +401,7 @@ Not for outside use (status: documented): The QTDSA guide lists seven repository
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L48
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L62>
 - **Say (EN):** Not for outside use (status: documented): The QTDSA guide lists seven repository inconsistencies and says they remain unresolved in the source.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Руководство QTDSA перечисляет семь расхождений в репозитории и сообщает, что в источнике они не устранены.
 - **Replaces:** `qtdsa.seven-inconsistencies-self-listed@2026-11-20`
@@ -398,6 +416,7 @@ After the showcase restructuring of 2026-11-19 the public QTDSA repository holds
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/guide/EVIDENCE.md#L18-L19
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/tree/791127a> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/guide/DESIGN.md#L118>
 - **Say (EN):** As of 20 November 2026 the public QTDSA repository held documentation, diagrams, the scripts that build and check them, and a test file; it held no hardware, firmware or measurement data.
 - **Говорить (RU):** По состоянию на 20 ноября 2026 года в публичном репозитории QTDSA были документация, схемы, скрипты для их сборки и проверки и файл с тестами; оборудования, прошивки и измерительных данных в нём не было.
 - **Replaces:** `qtdsa.showcase-files-2026-11@2026-11-20`

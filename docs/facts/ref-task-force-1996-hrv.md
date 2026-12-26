@@ -16,6 +16,7 @@ The Task Force paper sets standards for heart-rate-variability measurement (time
 - **Publisher:** Ovid Technologies (Wolters Kluwer Health)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1161/01.CIR.93.5.1043
+- **Also / Также:** <http://web.archive.org/web/20180625092848/http://circ.ahajournals.org:80/content/93/5/1043.full>
 - **Say (EN):** The 1996 Task Force paper is a standard for measuring and interpreting heart rate variability; it does not deal with crystals or their fields and is not evidence for a crystal or field effect.
 - **Говорить (RU):** Документ Task Force 1996 года — стандарт измерения и толкования вариабельности сердечного ритма; о кристаллах и их полях в нём речи нет, и доказательством действия кристалла или поля он не служит.
 - **Replaces:** `ref-task-force-1996-hrv.reading@2026-12-20`

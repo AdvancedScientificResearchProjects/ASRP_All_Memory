@@ -89,6 +89,7 @@ sources:
   s-1615b10a0f16476963f8eda53c95fb9294af6b1c010db2f68f151a9e69e69e71: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:19
   s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
   s-b672d9a41cb420a443966579dc5a5e9ca19e80a09e94b3d24d177c10c7574360: sources/knowledge/media-documents/README.md:36-39
+  s-a9171e3d03999bc5f117a60defde89a430a590422da87cee5da0b0364f027add: sources/knowledge/media-documents/knowledge/manifest.yaml:4-5
   s-6d42c5382a241f81c99a265938a454c0f8c86670d574015f34270e0b8d38d87f: sources/knowledge/media-documents/knowledge/README.md:21-34
 statements:
 - id: media-documents.k-corpus-2026-12-12
@@ -2389,12 +2390,13 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:relready-2026-12-25
 - id: media-documents.public-archive-inventory
-  revision: 3a82f15d0f8f78746e99c274993245311e4a22b2f15f8ebda21f03387bbe1689
+  revision: 3314b3b5b7940e0889aa6246e5a7c949045329eb2f3caa297d18b47cf4f0ab04
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - external
@@ -2403,19 +2405,19 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews,
-      nine articles and two research pieces. Separately, the hub copies the source platform''s status labels as recorded:
-      four published and 25 todo.'
+    claim: The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine articles
+      and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate knowledge manifest
+      counts 31 document records.
     status: proven
     external: caveat
-    say_en: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews,
-      nine articles and two research pieces. Separately, the hub copies the source platform''s status labels as recorded:
-      four published and 25 todo.'
-    say_ru: 'Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью,
-      девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации:
-      четыре published и 25 todo.'
+    say_en: The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine articles
+      and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate knowledge manifest
+      counts 31 document records.
+    say_ru: В каталоге перенесённых материалов 29 двуязычных документов по девяти темам, в том числе 18 интервью, девять статей
+      и два исследовательских материала. Из исходной платформы перенесены статусы четырёх записей published и 25 записей todo.
+      Отдельный манифест раздела знаний насчитывает 31 запись о документах.
   qualifiers:
-    as_of: '2026-12-19'
+    as_of: '2026-12-25'
     checked: '2026-12-26'
   provenance:
     origin: agent:2026-12-26
@@ -2429,12 +2431,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-a9171e3d03999bc5f117a60defde89a430a590422da87cee5da0b0364f027add
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
 - id: media-documents.public-verification-limits
-  revision: 6369a2783a3a33836bf5be7bae3bf9b5ec14756a71f50dc90cad788576d8a369
+  revision: d1a6581fd1a7585d2cc6c024a2d626ff38fb552d64e25a2980f8aba023576cf5
   order:
   - id
   - claim
@@ -2460,7 +2469,7 @@ statements:
       оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи
       сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.
   qualifiers:
-    as_of: '2026-12-19'
+    as_of: '2026-12-25'
     checked: '2026-12-26'
   provenance:
     origin: agent:2026-12-26
@@ -2478,4 +2487,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: fbaee3ce6dccc2099184b6b5636cf7361b1e404ef64404358960c740022cf23a
+checksum: 354e60b74d35a81e35765e72aad4b2591ac1f16e141229b5817897a58089d83c

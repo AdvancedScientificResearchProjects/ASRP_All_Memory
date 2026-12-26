@@ -33,6 +33,7 @@ Not for outside use (status: stated): A dormant Medium mirror of interviews.
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://medium.com/@lorddenisbanchenko
+- **Also / Также:** <https://medium.com/feed/@lorddenisbanchenko>
 - **State of the source** https://medium.com/@lorddenisbanchenko: not checked automatically
 - **State of the source** https://medium.com/feed/@lorddenisbanchenko: not checked automatically
 - **Say (EN):** Not for outside use (status: stated): A dormant Medium mirror of interviews.
