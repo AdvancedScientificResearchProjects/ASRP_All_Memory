@@ -102,14 +102,14 @@
       "title": "Plasma · measurement error",
       "prediction": "False positives ≤5% on the reported negative controls.",
       "test": "Check the published error bound.",
-      "record": "Reported false positives exceed 95%. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.",
+      "record": "A later report of the study gives a false positive rate of 95% or more. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.",
       "method": "Primary = FP/(FP+TN). A lower bound above 5% fails the screen if the denominator includes all reference-negative cases. Request the final confusion table. A fraction among flagged results would be a different quantity."
     },
     "ru": {
       "title": "Плазма · ошибки измерения",
       "prediction": "Доля ложных срабатываний на отрицательном контроле ≤5%.",
       "test": "Проверить опубликованную границу ошибки.",
-      "record": "Указано свыше 95% ложных срабатываний. Оценки −37% (число сгустков) и −42% (площадь сгустков) получены тем же детектором и ненадёжны.",
+      "record": "Более поздний отчёт исследования указывает долю ложных срабатываний 95% и более. Оценки −37% (число сгустков) и −42% (площадь сгустков) получены тем же детектором и ненадёжны.",
       "method": "Метрика = FP/(FP+TN). Нижняя граница выше 5% исключает предложенный критерий, если знаменатель включает все действительно отрицательные случаи. Нужна итоговая матрица ошибок. Доля среди срабатываний измеряет другую величину."
     }
   },
@@ -378,14 +378,14 @@
       "title": "Art · recognizability",
       "prediction": "Balanced accuracy ≥0.60 on unseen works.",
       "test": "Compare masked binary attribution with chance.",
-      "record": "The cited record gives an interview about ASRP.art dated 2024-12-18 as the earliest located use of the term Mental Object. It supplies no accuracy table.",
+      "record": "The cited record gives the OSF preprint of the GMS/GFS paper, published 2024-10-07, as the earliest located use of the term Mental Object. The interview about ASRP.art dated 2024-12-18 is later. Neither supplies an accuracy table.",
       "method": "One independent archived collection per block. Mean recall for two preassigned motif classes against a 0.50 baseline. Require both class counts, hidden titles and exclusion of near-duplicates across splits. Style cues can explain recognition. No inference about consciousness."
     },
     "ru": {
       "title": "Искусство · узнаваемость",
       "prediction": "Сбалансированная точность ≥0,60 на новых работах.",
       "test": "Сравнить слепую бинарную атрибуцию со случайной.",
-      "record": "Самое раннее найденное употребление термина Mental Object, по цитируемой записи, — интервью об ASRP.art от 2024-12-18. Таблицы точности в ней нет.",
+      "record": "Самое раннее найденное употребление термина Mental Object, по цитируемой записи, — препринт статьи о GMS/GFS на OSF, опубликованный 2024-10-07. Интервью об ASRP.art от 2024-12-18 вышло позже. Таблицы точности нет ни там, ни там.",
       "method": "Блок — независимая архивная коллекция. Средняя полнота по двум заранее размеченным классам мотивов при ориентире 0,50. Нужны итоги обоих классов, скрытые названия и отсутствие почти одинаковых работ между выборками. Возможна подсказка стилем. Выводы о сознании исключены."
     }
   },
@@ -404,7 +404,7 @@
       "prediction": "Выигрыш точности над базовой моделью ≥5 п. п.",
       "test": "Сравнить опубликованные оценки на раздельных группах.",
       "record": "В реестре есть направление «нейроинтеграция». Обзор ASRP описывает устройства «мозг-компьютер» других производителей. Ни там, ни там такого сравнения нет.",
-      "method": "Блок — независимая сводная публикация. Сравнить сбалансированную точность на одной отложенной группе с заранее заданной базовой моделью в той же задаче. Нужны слепая оценка, численности классов и подтверждение разделения групп. Утечка или настройка на тесте исключает блок."
+      "method": "Блок — независимая сводная публикация. Сравнить сбалансированную точность на одной отложенной группе с заранее заданным базовым уровнем в той же задаче. Нужны слепая оценка, численности классов и подтверждение разделения групп. Утечка или настройка на тесте исключает блок."
     }
   },
   "ecp": {
@@ -414,14 +414,14 @@
       "title": "UAP · ECP agreement",
       "prediction": "Exact matches exceed decoys by ≥10 pp.",
       "test": "Compare masked aggregate target and decoy scores.",
-      "record": "One ECP session (Extended Cognitive Perception, a perception-session protocol) gave 7 exact, 2 partial and 1 miss across 10 attributes. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.",
+      "record": "One ECP session (Extended Cognitive Perception, a perception-session protocol) is counted in the report's summary as 7 exact, 2 partial and 1 miss across 10 attributes; the report's own row table shows 6 exact, 2 partial or indirect and 2 with no match. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.",
       "method": "One independent archived comparison per block. Subtract the mean decoy exact-match rate from the target rate on a fixed attribute list. Partial matches count as misses. Require masked evaluation and documented independence. Attributes within one comparison are dependent."
     },
     "ru": {
       "title": "UAP · согласие ECP",
       "prediction": "Преимущество цели над ложными целями по доле точных совпадений ≥10 п. п.",
       "test": "Сравнить сводные слепые оценки цели и ложных целей.",
-      "record": "Одна сессия ECP (Extended Cognitive Perception, протокол сеанса восприятия) дала 7 точных, 2 частичных совпадения и 1 промах по 10 признакам. Ослепление нарушено у 2 из 3 перципиентов, первый видел объект раньше, уровень случайных совпадений не задан.",
+      "record": "Одна сессия ECP (Extended Cognitive Perception, протокол сеанса восприятия) в сводке отчёта получила 7 точных, 2 частичных совпадения и 1 промах по 10 признакам; в построчной таблице того же отчёта 6 точных, 2 частичных или косвенных и 2 без совпадения. Ослепление нарушено у 2 из 3 перципиентов, первый видел объект раньше, уровень случайных совпадений не задан.",
       "method": "Блок — независимое архивное сравнение. Из доли точных совпадений цели по фиксированному списку вычесть среднюю долю по ложным целям. Частичные совпадения считать промахами. Нужны слепая оценка и подтверждение независимости. Признаки внутри сравнения зависимы."
     }
   },
