@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.media documents - articles and interviews as a knowledge corner**
 
-> Neuron `media-documents` · kind `work` · 33 public facts (0 documented, 33 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `media-documents` · kind `work` · 35 public facts (2 documented, 33 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpmedia-documents--media-documents)
 
@@ -25,8 +25,11 @@ machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008): wha
 and how it links to other texts and to ASRP research. Memory holds only the top layer: counts, the hub claims that
 passed a second agent's check, and links. This page retells only facts that may be quoted, with their caveats. Cards marked "Not for outside use" in the [fact cards](../../docs/facts/media-documents.md) are for reading, not for quoting.
 
+The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised. [f:media-documents.public-verification-limits](../../docs/facts/media-documents.md#media-documents.public-verification-limits)
+
 ## The corpus in numbers
 - Size: on 2026-11-21 the migrated archive held 29 documents, while the ASRP.media site itself counted 31 articles by 12 writers [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21). The newest article on the site is dated 2025-12-09 (checked 2026-12-24) [f:asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status).
+- Archive breakdown: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive. [f:media-documents.public-archive-inventory](../../docs/facts/media-documents.md#media-documents.public-archive-inventory)
 - Dates: of the 29 article folders with a publication date, 20 are dated 2023, three 2024 and six 2025 [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
 - The 2023 wave: twenty lucid-dream pieces, of them ten interviews (seven with outside researchers) and ten short explainers [f:asrp-media-2023-lucid-wave.composition](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.composition).
 

@@ -17,6 +17,19 @@ The About page describes Arcanum12th as integrating "cutting-edge scientific res
 - **Говорить (RU):** Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
+<a id="f-arcanum12th-education.breathing-catalogue-safety"></a>
+<a id="arcanum12th-education.breathing-catalogue-safety"></a>
+
+### `arcanum12th-education.breathing-catalogue-safety`
+
+According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting.
+- **Говорить (RU):** По данным каталога, у курса дыхательных практик есть собственная памятка. Она предостерегает от задержек дыхания, гипервентиляции и интенсивных практик при беременности, сердечно-сосудистых или неврологических рисках, панических состояниях либо без разрешения врача. Каталог не приводит клинической оценки рисков. В нём сказано, что учебный материал не заменяет врача и перед началом занятий следует обсудить противопоказания с квалифицированным специалистом.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
 <a id="f-arcanum12th-education.catalogue-14-courses"></a>
 <a id="arcanum12th-education.catalogue-14-courses"></a>
 
@@ -43,6 +56,32 @@ The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: luc
 - **Say (EN):** On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total; 58 of them were in the lucid dreaming and tarot courses.
 - **Говорить (RU):** 09.07.2026 на 14 карточках публичного каталога школы Arcanum12th было указано всего 62 урока, из них 58 — в курсах по осознанным снам и таро.
 - **Replaces:** `arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
+<a id="f-arcanum12th-education.catalogue-programme-revisions"></a>
+<a id="arcanum12th-education.catalogue-programme-revisions"></a>
+
+### `arcanum12th-education.catalogue-programme-revisions`
+
+Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L21-L24
+- **Say (EN):** Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
+- **Говорить (RU):** В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными школой списками. Для каждой программы указан один вводный модуль и статус «в разработке». Объём полного планируемого курса по этому списку неизвестен. В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
+<a id="f-arcanum12th-education.catalogue-technical-course-details"></a>
+<a id="arcanum12th-education.catalogue-technical-course-details"></a>
+
+### `arcanum12th-education.catalogue-technical-course-details`
+
+In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability.
+- **Говорить (RU):** При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком. По счётчику нельзя определить доступность уроков.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-15-courses-2026-12-21"></a>

@@ -391,6 +391,22 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-health-notice"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-reading-notices"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-release-1-0-0-and-licence"
      },
      "value": "unverifiable"
@@ -423,6 +439,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.breathing-catalogue-safety"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-14-courses"
      },
      "value": "unverifiable"
@@ -432,6 +456,22 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-lessons-62-of-14"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-programme-revisions"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-technical-course-details"
      },
      "value": "unverifiable"
     },
@@ -962,6 +1002,14 @@
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-drift.current-status"
      },
      "value": "2027-06-22"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-drift.ecosystem-map-intended-use"
+     },
+     "value": "unverifiable"
     },
     {
      "@type": "PropertyValue",
@@ -2551,6 +2599,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.archive-copies-and-labels"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.decornews-hoff-same-wording"
      },
      "value": "unverifiable"
@@ -3839,6 +3895,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-observability"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-scope"
      },
      "value": "unverifiable"
@@ -3888,6 +3952,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.two-anonymized-cases"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.voice-agent-testing"
      },
      "value": "unverifiable"
     },
@@ -4383,6 +4455,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.microscopy-07-02-limits"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.microscopy-07-03-details"
      },
      "value": "unverifiable"
@@ -4464,6 +4544,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.radish-frame-design"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.radish-panel-script"
      },
      "value": "unverifiable"
     },
@@ -6016,6 +6104,22 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-media-documents.kc-what-a-dream-is-differs"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-media-documents.public-archive-inventory"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-media-documents.public-verification-limits"
      },
      "value": "unverifiable"
     },
@@ -7954,6 +8058,22 @@
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-gms-gfs-whitepaper.submit-accept-2024-12"
      },
      "value": "2027-12-25"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.article-sample-and-follow-up"
+     },
+     "value": "current"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "next_review_at",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.article-sample-and-follow-up"
+     },
+     "value": "2027-12-26"
     },
     {
      "@type": "PropertyValue",
@@ -16088,6 +16208,58 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-health-notice",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-health-notice"
+   },
+   "identifier": "arcanum12th-documents.public-health-notice",
+   "text": "Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/arcanum12th-documents.public-health-notice",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-reading-notices",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-reading-notices"
+   },
+   "identifier": "arcanum12th-documents.public-reading-notices",
+   "text": "The archive labels all 68 texts by genre. For 32 it also places a notice above the text in both English and Russian, preserving the original wording. The archive index lists 11 cards with an editor’s note on errors and four with the label “ASRP hypothesis, no data”. An editor’s note on the Adrenochrome course excerpt challenges the author’s certainty about Gaia. It describes planetary self-regulation as a hypothesis and says the claim that Earth is a superorganism remains unestablished.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L29-L32",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/arcanum12th-documents.public-reading-notices",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-release-1-0-0-and-licence",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-documents.yaml",
    "subjectOf": {
@@ -16192,6 +16364,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.breathing-catalogue-safety",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.breathing-catalogue-safety"
+   },
+   "identifier": "arcanum12th-education.breathing-catalogue-safety",
+   "text": "According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/arcanum12th-education.breathing-catalogue-safety",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-14-courses",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
    "subjectOf": {
@@ -16239,6 +16437,58 @@
    "keywords": [
     "status: documented",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-programme-revisions",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-programme-revisions"
+   },
+   "identifier": "arcanum12th-education.catalogue-programme-revisions",
+   "text": "Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L21-L24",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/arcanum12th-education.catalogue-programme-revisions",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.catalogue-technical-course-details",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-technical-course-details"
+   },
+   "identifier": "arcanum12th-education.catalogue-technical-course-details",
+   "text": "In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/arcanum12th-education.catalogue-technical-course-details",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -17871,6 +18121,32 @@
    "dateCreated": "2026-12-24",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-drift.current-status",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-drift.ecosystem-map-intended-use",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-drift.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use"
+   },
+   "identifier": "asrp-drift.ecosystem-map-intended-use",
+   "text": "ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L300",
+   "dateCreated": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/asrp-drift.ecosystem-map-intended-use",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -22900,6 +23176,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.archive-copies-and-labels",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.archive-copies-and-labels"
+   },
+   "identifier": "asrp-press.archive-copies-and-labels",
+   "text": "On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalog has one undated CAMERTON Wikipedia entry with metadata and a link only.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/README.md#L94",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/asrp-press.archive-copies-and-labels",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.decornews-hoff-same-wording",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
    "subjectOf": {
@@ -26878,6 +27180,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-observability",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-observability"
+   },
+   "identifier": "engineering-portfolio.ai-agent-platform-observability",
+   "text": "ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a documented API.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L89-L90",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/engineering-portfolio.ai-agent-platform-observability",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-scope",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
    "subjectOf": {
@@ -27055,6 +27383,32 @@
    "keywords": [
     "status: stated",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.voice-agent-testing",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.voice-agent-testing"
+   },
+   "identifier": "engineering-portfolio.voice-agent-testing",
+   "text": "ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged transcripts, events and instructions for runs both directly against the model and through telephony. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L214-L216",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/engineering-portfolio.voice-agent-testing",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -28490,6 +28844,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.microscopy-07-02-limits",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/hyperbolic-agricultural.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-02-limits"
+   },
+   "identifier": "hyperbolic-agricultural.microscopy-07-02-limits",
+   "text": "The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-07-02",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/hyperbolic-agricultural.microscopy-07-02-limits",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.microscopy-07-03-details",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/hyperbolic-agricultural.yaml",
    "subjectOf": {
@@ -28745,6 +29125,32 @@
    "keywords": [
     "status: documented",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.radish-panel-script",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/hyperbolic-agricultural.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-panel-script"
+   },
+   "identifier": "hyperbolic-agricultural.radish-panel-script",
+   "text": "The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L5-L19",
+   "dateCreated": "2026-06-16",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/hyperbolic-agricultural.radish-panel-script",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -33378,6 +33784,58 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-media-documents.public-archive-inventory",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/media-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.public-archive-inventory"
+   },
+   "identifier": "media-documents.public-archive-inventory",
+   "text": "The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/media-documents.public-archive-inventory",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-media-documents.public-verification-limits",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/media-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/media-documents.md#media-documents.public-verification-limits"
+   },
+   "identifier": "media-documents.public-verification-limits",
+   "text": "The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L21-L34",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/media-documents.public-verification-limits",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-media-to-school-to-journal.reinforce-claim",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/media-to-school-to-journal.yaml",
    "subjectOf": {
@@ -37715,6 +38173,32 @@
    "keywords": [
     "status: stated",
     "source support: supports",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.article-sample-and-follow-up",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/pub-grivtsova-stress.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up"
+   },
+   "identifier": "pub-grivtsova-stress.article-sample-and-follow-up",
+   "text": "The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study does not establish clinical efficacy.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress"
+   },
+   "citation": "https://doi.org/10.58372/2835-6276.1206",
+   "dateCreated": "2024-09-05",
+   "dateModified": "2026-12-26",
+   "alternateName": "asrp:fact/pub-grivtsova-stress.article-sample-and-follow-up",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
     "external use: caveat"
    ]
   },

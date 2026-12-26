@@ -49,13 +49,13 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | direction | claimed (stated) | documented | replicated | open | refuted |
 |---|---|---|---|---|---|
 | Consciousness and dreams | 44 | 16 | 0 | 0 | 0 |
-| Consciousness | 10 | 4 | 0 | 1 | 0 |
+| Consciousness | 10 | 5 | 0 | 1 | 0 |
 | Hyperbolic field | 6 | 8 | 0 | 1 | 2 |
-| Research and development | 66 | 102 | 0 | 5 | 3 |
+| Research and development | 66 | 104 | 0 | 5 | 3 |
 | Science | 15 | 25 | 0 | 1 | 1 |
-| Education | 19 | 67 | 0 | 2 | 0 |
+| Education | 19 | 70 | 0 | 2 | 0 |
 | Media | 54 | 11 | 0 | 5 | 0 |
-| School, media and journal | 27 | 12 | 0 | 2 | 2 |
+| School, media and journal | 27 | 17 | 0 | 2 | 2 |
 | Commerce | 9 | 4 | 0 | 0 | 0 |
 | Business and IP | 20 | 1 | 0 | 0 | 0 |
 
@@ -96,9 +96,9 @@ Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not docume
 No fact documents independent replication.
 
 
-### documented (4)
+### documented (5)
 
-4 facts; the text of each is in the [newcomer brief](newcomer.md#consciousness), under the same heading.
+5 facts; the text of each is in the [newcomer brief](newcomer.md#consciousness), under the same heading.
 
 
 ### claimed (stated) (10)
@@ -178,9 +178,9 @@ Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not docume
 No fact documents independent replication.
 
 
-### documented (102)
+### documented (104)
 
-102 facts; the text of each is in the [newcomer brief](newcomer.md#research-and-development), under the same heading.
+104 facts; the text of each is in the [newcomer brief](newcomer.md#research-and-development), under the same heading.
 
 
 ### claimed (stated) (66)
@@ -336,9 +336,9 @@ Facts that mention datasets or raw data (a fact that says data exist does not sa
 No fact documents independent replication.
 
 
-### documented (67)
+### documented (70)
 
-67 facts; the text of each is in the [newcomer brief](newcomer.md#education), under the same heading.
+70 facts; the text of each is in the [newcomer brief](newcomer.md#education), under the same heading.
 
 
 ### claimed (stated) (19)
@@ -436,9 +436,9 @@ Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not docume
 No fact documents independent replication.
 
 
-### documented (12)
+### documented (17)
 
-12 facts; the text of each is in the [newcomer brief](newcomer.md#school-media-and-journal), under the same heading.
+17 facts; the text of each is in the [newcomer brief](newcomer.md#school-media-and-journal), under the same heading.
 
 
 ### claimed (stated) (27)
@@ -769,7 +769,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 145 facts, not rated.
+Neurons without a direction: 148 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 

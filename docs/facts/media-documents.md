@@ -548,3 +548,29 @@ Not for outside use (status: stated): Interviewees in ASRP.media describe dreams
 - **Say (EN):** Not for outside use (status: stated): Interviewees in ASRP.media describe dreams differently: a real subjective experience but not a separate reality (Schredl); a derivative of bodily experience (an interviewee); a space several people build together (Blokhin); a personal 'Sandbox' (Nelin); a dimension shared with spirits (the Ngobe, as Karkotis reports). These are different stances, not contradictions.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Собеседники ASRP.media описывают сон по-разному: реальный субъективный опыт, но не отдельная реальность (Шредль); производное телесного опыта (собеседник); пространство, которое строят несколько человек (Блохин); личная «Песочница» (Нелин); измерение, общее с духами (у нгобе, по словам Каркотиса). Это разные позиции, а не противоречия.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
+<a id="f-media-documents.public-archive-inventory"></a>
+<a id="media-documents.public-archive-inventory"></a>
+
+### `media-documents.public-archive-inventory`
+
+The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive.
+- **Говорить (RU):** По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа описывают архив.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
+<a id="f-media-documents.public-verification-limits"></a>
+<a id="media-documents.public-verification-limits"></a>
+
+### `media-documents.public-verification-limits`
+
+The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L21-L34
+- **Say (EN):** The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised.
+- **Говорить (RU):** По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила, у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

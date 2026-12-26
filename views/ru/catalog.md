@@ -199,10 +199,10 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 18 | действует |
+| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 21 | действует |
 | `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | действует |
 | `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства (EN)](../../pages/projects/asrp-art.md) | 3 | действует |
-| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция (EN)](../../pages/projects/asrp-drift.md) | 1 | запланировано |
+| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция (EN)](../../pages/projects/asrp-drift.md) | 2 | запланировано |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 1 | запланировано |
 | `asrp-fashion` | ASRP.fashion | 1 | запланировано |
 | `asrp-media` | [ASRP.media — официальное СМИ (EN)](../../pages/projects/asrp-media.md) | 47 | затихло |
@@ -216,7 +216,7 @@
 | `gms` | [Global Mental System (GMS) — мета-кластер (EN)](../../pages/projects/gms.md) | 4 | запланировано |
 | `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (EN)](../../pages/projects/hyperbolic-fish-caviar.md) | 3 | запланировано |
 | `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (EN)](../../pages/projects/hyperbolic-plants.md) | 3 | запланировано |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-исследование: план рандомизированного опыта и предварительные пилотные данные (EN)](../../pages/projects/hyperbolic-agricultural.md) | 39 | запланировано |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-исследование: план рандомизированного опыта и предварительные пилотные данные (EN)](../../pages/projects/hyperbolic-agricultural.md) | 41 | запланировано |
 | `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле) (EN)](../../pages/projects/hyperbolic-blood-plasma.md) | 42 | действует |
 | `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла (EN)](../../pages/projects/hyperbolic-daat-crystal.md) | 3 | не установлено |
 | `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи (EN)](../../pages/projects/hyperbolic-saccharomyces.md) | 49 | действует |
@@ -289,7 +289,7 @@
 | `press-2024-12-09-tproger-vr-lucid-athletes` | «Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09 | 1 | действует |
 | `press-2024-06-10-economy-of-dreams` | «Экономика сновидений», интервью с Денисом Банченко, «АиФ-Самара», 2024-06-10 | 9 | действует |
 | `artifacts` | Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины (курс школы; лекции 2020 года и репозиторий artifacts-course 2026 года) | 18 | действует |
-| `asrp-press` | [Архив прессы ASRP (asrp.press: материалы других изданий и собственные публикации ASRP, 2021-2026; уголок знаний `press`) (EN)](../../pages/projects/asrp-press.md) | 41 | действует |
+| `asrp-press` | [Архив прессы ASRP (asrp.press: материалы других изданий и собственные публикации ASRP, 2021-2026; уголок знаний `press`) (EN)](../../pages/projects/asrp-press.md) | 42 | действует |
 | `press-mentions-archive-2021-2024` | Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала) | 22 | действует |
 | `sixth-channel-tarot-spread-article-2020` | Банченко Д., «Сила притяжения или 6-й системный канал "Гения планеты Земля" и расклад в "Системе Таро", отражающий его работу» (урок школы, 2020-09-23) | 10 | действует |
 | `assembly-point-lecture-2020` | Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07) | 0 | действует |
@@ -300,13 +300,13 @@
 | `pub-banchenko-business-model` | Бизнес-модель Банченко (NFT-финансирование) | 4 | действует |
 | `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 2 | действует |
 | `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | действует |
-| `pub-grivtsova-stress` | [Гривцова — диагностика и управление стрессом (EN)](../../pages/projects/pub-grivtsova-stress.md) | 7 | действует |
-| `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний) (EN)](../../pages/projects/media-documents.md) | 33 | действует |
+| `pub-grivtsova-stress` | [Гривцова — диагностика и управление стрессом (EN)](../../pages/projects/pub-grivtsova-stress.md) | 8 | действует |
+| `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний) (EN)](../../pages/projects/media-documents.md) | 35 | действует |
 | `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`) (EN)](../../pages/projects/science-documents.md) | 13 | действует |
-| `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний) (EN)](../../pages/projects/arcanum12th-documents.md) | 37 | действует |
+| `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний) (EN)](../../pages/projects/arcanum12th-documents.md) | 39 | действует |
 | `breathing-practices` | Дыхательные практики | 2 | действует |
 | `ai-agents` | ИИ-агенты — от теории к живым системам | 2 | действует |
-| `engineering-portfolio` | Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`) | 9 | действует |
+| `engineering-portfolio` | Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`) | 11 | действует |
 | `asrp-media-blockjam-interviews-2025` | Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07) | 2 | действует |
 | `asrp-media-interview-2023-karkotis` | Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27) | 6 | действует |
 | `asrp-media-banchenko-uap-interview-2025` | Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10) | 11 | действует |

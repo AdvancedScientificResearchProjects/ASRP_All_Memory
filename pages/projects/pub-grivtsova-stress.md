@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Grivtsova stress diagnostics and management (article)**
 
-> Neuron `pub-grivtsova-stress` · kind `work` · 7 public facts (4 documented, 2 stated, 0 open, 1 refuted), as of 2026-12-26, in [`brain/facts/pub-grivtsova-stress.yaml`](../../brain/facts/pub-grivtsova-stress.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `pub-grivtsova-stress` · kind `work` · 8 public facts (5 documented, 2 stated, 0 open, 1 refuted), as of 2026-12-26, in [`brain/facts/pub-grivtsova-stress.yaml`](../../brain/facts/pub-grivtsova-stress.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#stress-diagnostics-paper-grivtsova-method--pub-grivtsova-stress) · [chronology](../chronology.md) (1 dated event)
 
@@ -29,9 +29,9 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 | Question as stated | Not documented in public facts |
 | Kind | Not documented in public facts |
 | Design | Not documented in public facts |
-| Sample | Not documented in public facts |
-| Intervention | Individually selected binaural-beat tracks after EEG, as described in the media interview, not in the article [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what) |
-| Outcome measures | Not documented in public facts |
+| Sample | The article reports 25 participants at the Strategy centre, aged 7 to 60. The sample describes this study. It does not establish clinical efficacy. [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up) |
+| Intervention | The article describes daily listening to tracks generated from EEG data [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). The separate ASRP.media interview describes individually selected binaural-beat tracks [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what). |
+| Outcome measures | The article describes EEG monitoring and three intended laboratory visits: at baseline, after a month and at about two months. Its figures give selected alpha-range readings. The authors report that some participants did not return and provide reports in the final phase [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up). |
 | Pre-registration | An OSF registration with DOI 10.17605/OSF.IO/JGUBD is recorded as live [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi); timing against data collection: not documented in public facts |
 | Raw data public | Not documented in public facts |
 | Code public | Not documented in public facts |
@@ -44,7 +44,7 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 |---|---|---|---|
 | 10 days | Receipt to acceptance | not applicable | A venue indicator, not a result [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages) |
 | 0 | Cited-by count in Crossref | not applicable | At the web check [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20) |
-| No results number | No outcome number of the article is recorded in public facts | not documented | Not documented in public facts |
+| No results number | No outcome estimate establishing clinical efficacy is recorded | not documented | Not documented in public facts |
 
 ## Known problems recorded in memory
 - The venue was not in PubMed or DOAJ on 2026-11-20; the fee charged was not found [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20).
@@ -54,8 +54,8 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 Not documented in public facts.
 
 ## Not documented
-- Question, design, sample, outcome measures and results of the article.
-- Control group and group statistics.
+- Study question and design in the public fact cards.
+- A separate control group, subgroup sizes, variability estimates and statistical tests [f:pub-grivtsova-stress.article-sample-and-follow-up](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.article-sample-and-follow-up).
 - Raw data and code.
 - Reviewer records.
 

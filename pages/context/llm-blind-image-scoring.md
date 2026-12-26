@@ -54,6 +54,6 @@ Published meta-epidemiological studies report larger estimated effects under non
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
-- Studies of order and position bias in language-model judges exist mainly as preprints; they are not listed here because this page keeps peer-reviewed articles with a DOI.
+- In CVPR 2025, Tian et al. found that the order of separate images affected predictions in multi-image vision-language tasks. This supports checking presentation order when using these models. The task differed from judging two sides of one radish photograph and provides no validation of ASRP’s scorer. DOI 10.1109/CVPR52734.2025.00991
 - One review row (Lancet 2002) was recorded by title only.
 - Not medical advice.

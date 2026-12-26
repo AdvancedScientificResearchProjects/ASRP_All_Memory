@@ -233,6 +233,19 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 - **Говорить (RU):** Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
+<a id="f-hyperbolic-agricultural.microscopy-07-02-limits"></a>
+<a id="hyperbolic-agricultural.microscopy-07-02-limits"></a>
+
+### `hyperbolic-agricultural.microscopy-07-02-limits`
+
+The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-02 · checked 2026-12-26 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames.
+- **Говорить (RU):** В пилоте по микросъёмке от 2 июля учтены восемь уникальных кадров. В описи прямо указан дубликат. По метрике округлости различий не обнаружено. Без калибровки масштаба и надёжной сегментации размер клеток по этим кадрам измерить не удалось.
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
 <a id="f-hyperbolic-agricultural.microscopy-07-03-details"></a>
 <a id="hyperbolic-agricultural.microscopy-07-03-details"></a>
 
@@ -371,6 +384,19 @@ The radish blind panel used one top-down tray frame captured 2026-05-11 with tre
 - **Say (EN):** In a pilot of the ASRP agricultural study, one AI vision model was shown a single photo of radish trays, treated and control side by side, ten times without being told which were treated (five times mirrored); the report says these runs are not independent.
 - **Говорить (RU):** В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где облучённые и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); отчёт говорит, что эти прогоны не независимы.
 - **Replaces:** `hyperbolic-agricultural.radish-frame-design@2026-06-16`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+
+<a id="f-hyperbolic-agricultural.radish-panel-script"></a>
+<a id="hyperbolic-agricultural.radish-panel-script"></a>
+
+### `hyperbolic-agricultural.radish-panel-script`
+
+The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-06-16 · checked 2026-12-26 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L5-L19
+- **Say (EN):** The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately.
+- **Говорить (RU):** Скрипт пилота с редисом готовит исходный и зеркальный кадры и суммирует записанные вердикты модели по сохранённым признакам правильности. Модель запускается отдельно.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.reanalysis-area"></a>

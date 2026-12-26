@@ -7,9 +7,9 @@
 
 # Partner brief
 
-Every line links to its fact card: source, date and status. A line marked (caveat) may be quoted only together with its caveat; the others may be quoted as written.
-
 **Products and services:** which are active, planned or dormant, with dates: [Current state](../current-state.md).
+
+Every line links to its fact card: source, date and status. A line marked (caveat) may be quoted only together with its caveat; the others may be quoted as written.
 
 ## Company and general records
 
@@ -83,9 +83,10 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>ASRP.drift (PlayOne)</b> (1)</summary>
+<details><summary><b>ASRP.drift (PlayOne)</b> (2)</summary>
 
 - The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development. (caveat) <sub>[asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
+- ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented. (caveat) <sub>[asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 
@@ -152,7 +153,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study</b> (24)</summary>
+<details><summary><b>Hyperbolic Field Agricultural Study</b> (26)</summary>
 
 - The README of ASRP's Hyperbolic Field Agricultural Study (version archived on 19 November 2026) says that no quantitative results exist yet and that the study asserts no separate IP claim of its own. Pilot reports in the same repository give numbers, but these are not results of the planned trial. <sub>[hyperbolic-agricultural.c21-no-results](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Agricultural pilot reports are not proof of a treatment effect. <sub>[hyperbolic-agricultural.c21-pilot](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
@@ -161,11 +162,13 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. (caveat) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
 - The agricultural study repository is public on GitHub. (caveat) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
 - A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it. (caveat) <sub>[hyperbolic-agricultural.llm-blind-panel-2026-06-16](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.llm-blind-panel-2026-06-16)</sub>
+- The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames. (caveat) <sub>[hyperbolic-agricultural.microscopy-07-02-limits](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-02-limits)</sub>
 - In a pilot analysis of the ASRP agricultural study, a classifier told 18 microscope frames of treated broccoli microgreens from 34 control frames, but the report calls this preliminary and says it may be a difference between samples or imaging sessions rather than a treatment effect. (caveat) <sub>[hyperbolic-agricultural.microscopy-07-03-details](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details)</sub>
 - A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. (caveat) <sub>[hyperbolic-agricultural.pattern-embedding-2026-07-03](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.pattern-embedding-2026-07-03)</sub>
 - In the study's set of 23 plant tray photos (May to June 2026) only one pair carries irradiated and non-irradiated labels in the frame, and the study's inventory records heavy white mould on one of the three trays in the control photo, the microgreen tray, and says that no comparison should be drawn from that frame. (caveat) <sub>[hyperbolic-agricultural.photo-set-labelled-pair](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-set-labelled-pair)</sub>
 - The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. (caveat) <sub>[hyperbolic-agricultural.photo-window-2026](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026)</sub>
 - In a pilot of the ASRP agricultural study, one AI vision model was shown a single photo of radish trays, treated and control side by side, ten times without being told which were treated (five times mirrored); the report says these runs are not independent. (caveat) <sub>[hyperbolic-agricultural.radish-frame-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design)</sub>
+- The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately. (caveat) <sub>[hyperbolic-agricultural.radish-panel-script](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-panel-script)</sub>
 - For nuclear area fraction in microscopy frames, the result depends on the adjustment across three metrics. Recalculated from the published per-frame data, adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of frames does not establish a plant-level effect. (caveat) <sub>[hyperbolic-agricultural.reanalysis-area](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area)</sub>
 - The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone. (caveat) <sub>[hyperbolic-agricultural.reanalysis-classifier](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier)</sub>
 - The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials. (caveat) <sub>[hyperbolic-agricultural.reanalysis-coherence](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence)</sub>
@@ -351,11 +354,14 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 ## Education
 
-<details><summary><b>Arcanum12th.education</b> (17)</summary>
+<details><summary><b>Arcanum12th.education</b> (20)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
+- According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting. (caveat) <sub>[arcanum12th-education.breathing-catalogue-safety](../../docs/facts/arcanum12th-education.md#arcanum12th-education.breathing-catalogue-safety)</sub>
 - The catalogue showed 14 courses on 9 July 2026. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
 - On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total; 58 of them were in the lucid dreaming and tarot courses. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses. (caveat) <sub>[arcanum12th-education.catalogue-programme-revisions](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-programme-revisions)</sub>
+- In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The counter does not establish lesson availability. (caveat) <sub>[arcanum12th-education.catalogue-technical-course-details](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-technical-course-details)</sub>
 - As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
 - The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
 - Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>

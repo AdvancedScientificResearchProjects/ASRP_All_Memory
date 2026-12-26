@@ -88,6 +88,8 @@ sources:
   s-b67827ad0ac650b8d5c67f27bb5d2200b76e70a9fc01ef08c59abb2dfef20454: sources/knowledge/media-documents/knowledge/claims.yaml:1800
   s-1615b10a0f16476963f8eda53c95fb9294af6b1c010db2f68f151a9e69e69e71: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:19
   s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
+  s-b672d9a41cb420a443966579dc5a5e9ca19e80a09e94b3d24d177c10c7574360: sources/knowledge/media-documents/README.md:36-39
+  s-6d42c5382a241f81c99a265938a454c0f8c86670d574015f34270e0b8d38d87f: sources/knowledge/media-documents/knowledge/README.md:21-34
 statements:
 - id: media-documents.k-corpus-2026-12-12
   revision: 81eee2bcd63094fbc2cf835727a41595b4813a9bbfe571fe0e79e550e8309e0a
@@ -2381,4 +2383,94 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:relready-2026-12-25
-checksum: ee80609ccd16c7cb56c179114823714bb0ef8237e7bb27e4d7b6aeff030b6682
+- id: media-documents.public-archive-inventory
+  revision: b91fd9bc2ed48daad756c76962d62e76b9836efa205ffcd8f4a6f9ebab1e1b03
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
+      nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
+      counts describe the archive.
+    status: proven
+    external: caveat
+    say_en: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
+      nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
+      counts describe the archive.
+    say_ru: По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью, девять
+      статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку todo. Числа
+      описывают архив.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-b672d9a41cb420a443966579dc5a5e9ca19e80a09e94b3d24d177c10c7574360
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: media-documents.public-verification-limits
+  revision: 6369a2783a3a33836bf5be7bae3bf9b5ec14756a71f50dc90cad788576d8a369
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the
+      record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected
+      records remain available for audit. Most sources behind the core findings have yet to be appraised.
+    status: proven
+    external: caveat
+    say_en: The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the
+      record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected
+      records remain available for audit. Most sources behind the core findings have yet to be appraised.
+    say_ru: По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила, у записи
+      оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи
+      сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-26'
+  provenance:
+    origin: agent:2026-12-26
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-6d42c5382a241f81c99a265938a454c0f8c86670d574015f34270e0b8d38d87f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: c969df1ef5f8a27751be2fa5689e0afe884b2b21eaf3615a7c42c50c4ebcf604
