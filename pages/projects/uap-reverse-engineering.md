@@ -23,7 +23,7 @@ visibility: public
 # UAP Reverse Engineering Study
 
 ## What it is
-The UAP Reverse Engineering Study (UAP: unidentified aerial phenomena) is a hub of 11 tracks; one is ASRP's own small experiment and ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). ASRP's own experiment in the repository is one group session of ECP (Extended Cognitive Perception, a perception-session protocol), one image-classifier control test and one percipient sketch; it holds no laboratory measurement of the object (the hardware folder is empty) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The asrp.tech site lists the study as an active research framework [f:uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing).
+The UAP Reverse Engineering Study (UAP: unidentified aerial phenomena) is a hub of 11 tracks; one is ASRP's own small experiment and ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). ASRP's own experiment in the repository is one group session of ECP (Extended Cognitive Perception, a perception-session protocol), one image-classifier control test and one percipient sketch, with the protocols, 13 control images and processed outputs published alongside [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory); it holds no laboratory measurement of the object (the hardware folder is empty) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The asrp.tech site lists the study as an active research framework [f:uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing).
 
 ## Recalculation of published numbers
 
@@ -62,7 +62,6 @@ Each item starts with the answer to one question: does the published number repr
 
 ## Known problems recorded in memory
 - Blinding was broken for 2 of 3 percipients, the first percipient saw the object earlier, and there is no chance baseline [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
-- The AI control test neither confirms nor excludes an anomalous origin [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2).
 - The pipeline cannot be reproduced: the source photo is missing [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3).
 - The artefact's function and "biometal" and "variable radioactivity" properties are unsupported by any measurement [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4).
 - Outreach and funding-target claims are graph nodes only; no correspondence is documented [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5).

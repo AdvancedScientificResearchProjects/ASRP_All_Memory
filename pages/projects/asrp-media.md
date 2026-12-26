@@ -30,7 +30,7 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.m
   [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); BlockJam [f:asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10); Dubna [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09).
 - The years above come from the publication dates in the archive metadata [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
 - **Live site, 2026-11-21:** the counter shows 31 articles by 12 writers, the newest item dated
-  2025-12-09, and the title still promises "medical" brain research [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
+  2025-12-09, and the site title speaks of "Medical Brain Research" [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 ## External media activity, 2021-2026 (the whole picture)
 The review of the original 29 archive items (six have no saved text) found no independent reporting on ASRP research by a journalist who was not given the text [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology).

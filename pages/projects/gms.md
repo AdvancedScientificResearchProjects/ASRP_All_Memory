@@ -34,7 +34,7 @@ GMS (Global Mental System) is ASRP's concept for synchronising cognitive process
 | Sample | Not documented in public facts |
 | Intervention | Not documented in public facts |
 | Outcome measures | Not documented in public facts |
-| Pre-registration | Not documented in public facts |
+| Pre-registration | An OSF registration with DOI 10.17605/OSF.IO/P9KHU exists [f:pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi); Crossref links the OSF preprint 10.31219/osf.io/yq5wt to it; its timing against the work is not documented, and a version link to the journal article is unverified [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) |
 | Raw data public | Not documented in public facts |
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |

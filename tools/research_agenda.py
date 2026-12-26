@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Bilingual research index and OSF drafts. No network, Git history or submodules.
 
 The source manifest records locations at the cited revision. CI checks live

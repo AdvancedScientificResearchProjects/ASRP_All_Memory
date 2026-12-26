@@ -51,7 +51,6 @@ A 2023 essay in an economics journal proposing that lucid-dream research could b
 ## Known problems recorded in memory
 - The grant-time statistic is quoted incompletely: 285 is the survey's respondent count, and the article omits that the 550 working years refer to 3,727 proposals [f:pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic).
 - The device table's prices are undated [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table).
-- The publication fee was not found on the journal page fetched [f:pub-banchenko-market.venue-status-2026-11-20](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20).
 
 ## What it does not show
 - Any funding raised, sale or token: the article reports none [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is).

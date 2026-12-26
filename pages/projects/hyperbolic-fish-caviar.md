@@ -36,7 +36,7 @@ The fish caviar study is named in ASRP's hyperbolic-field study family. The rese
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
 | Publication | Not documented in public facts. |
-| State | Planned; only a plan is documented: a pre-registration was planned for 2026-04-22, and the Research Hub does not record whether it was made [f:hyperbolic-fish-caviar.current-status](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.current-status). |
+| State | Planned: a pre-registration was planned for 2026-04-22, and the Research Hub does not record whether it was made [f:hyperbolic-fish-caviar.current-status](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.current-status). |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |

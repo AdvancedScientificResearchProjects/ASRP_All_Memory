@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """QTDSA. Автономная проверка документальных чисел. Вывод TSV в stdout."""
 from collections import Counter
 import argparse

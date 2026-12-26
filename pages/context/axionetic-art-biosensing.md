@@ -41,7 +41,7 @@ visibility: public
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| Group-level correlates of art viewing exist; in the reviews read, autonomic and facial signals did not give category-level emotion separation (contested) | a "Sensing Reactions Platform in Art" as an application title; ASRP has published no measurement [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | a defined reaction construct, sensor list, n, within-person test-retest, validation against self-report, held-out prediction accuracy |
+| Group-level correlates of art viewing exist; in the reviews read, autonomic and facial signals did not give category-level emotion separation (contested) | a "Sensing Reactions Platform in Art" as an application title [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | a defined reaction construct, sensor list, n, within-person test-retest, validation against self-report, held-out prediction accuracy |
 | Studies use controls (original vs reproduction) | ASRP has published no measurement on this | a preregistered stimulus set and control condition |
 
 ## In one sentence

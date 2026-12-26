@@ -21,7 +21,7 @@ visibility: public
 # Arcanum12th school documents (knowledge corner `arcanum12th-documents`)
 
 **What it is.** The texts of the ASRP school [[arcanum12th-education]] (lectures, course fragments, essays, memoirs,
-technical articles) with a machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008). The texts stay
+technical articles) with a machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008). The library has been public since 19 December 2026 under CC BY 4.0, except for third-party material [f:arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence). The texts stay
 the canon; the corner records what each text says, what it rests on and how it links to other texts and to ASRP
 research. Memory holds only the top layer: counts, the hub claims that passed a second agent's check, and links.
 An agent wrote these records and another agent checked them; no person has yet. This page retells only facts that may be quoted, with their caveats. Cards marked "Not for outside use" in the [fact cards](../../docs/facts/arcanum12th-documents.md) are for reading, not for quoting.

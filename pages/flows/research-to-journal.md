@@ -39,8 +39,8 @@ The first DOI articles appear in 2026 [f:asrp-science.three-doi-articles](../../
 - Patent-application wording in article 003 [f:asrp-science.003-patent-holder-wording](../../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording).
 
 ## Honest status
-Article claims are stronger than their own tables: in article 001, 5 of 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3);
-article 003 speaks of a "confirmed, though preliminary, empirical line", but the reported result of one blind AI-model run does not survive correction for multiple comparisons [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
+In article 001, 5 of 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3);
+article 003 speaks of a "confirmed, though preliminary, empirical line" and itself says this is not proof: the reported result of one blind AI-model run does not survive correction for multiple comparisons [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
 
 ## How to say it outside
 "ASRP publishes preliminary results in its own self-published journal with DOIs under its own prefix"

@@ -43,7 +43,7 @@ Numeric detection limits are not stated in the abstracts read and are not given 
 | Biosensor reports give limit of detection, selectivity and response time | ASRP has published no measurement on this | measured performance data |
 
 ## In one sentence
-Published work defines SPR as label-free, real-time optical sensing of molecular interactions through refractive-index change at a sensor surface [10.1007/s00216-003-2101-0](https://doi.org/10.1007/s00216-003-2101-0); [10.1016/j.biotno.2026.01.002](https://doi.org/10.1016/j.biotno.2026.01.002); ASRP uses "SPR" as the name "Sensing Platform of Reactions" for an art method [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); comparable independent data were not found, and no measurement by ASRP is published.
+Published work defines SPR as label-free, real-time optical sensing of molecular interactions through refractive-index change at a sensor surface [10.1007/s00216-003-2101-0](https://doi.org/10.1007/s00216-003-2101-0); [10.1016/j.biotno.2026.01.002](https://doi.org/10.1016/j.biotno.2026.01.002); ASRP uses "SPR" as the name "Sensing Platform of Reactions" for an art method [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition).
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.

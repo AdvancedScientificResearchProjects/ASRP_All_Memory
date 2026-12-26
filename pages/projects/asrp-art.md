@@ -48,7 +48,7 @@ ASRP.art is an ASRP project; ASRP describes its planned method as recording the 
 | 2026-03-07 / 2026-05-12 | PCT filing date / deemed-withdrawn date (not research numbers) | not applicable | The Kazpatent cabinet of 2026-07-14 still showed "Registration" [f:kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12) |
 
 ## Known problems recorded in memory
-- The label "Active" on the site contrasts with a plan-only record of the method [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine) [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan).
+- The site labels the project "Active"; for the method, only a plan is on record [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine) [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan).
 - The study repository does not use the abbreviation SPR, which the ecosystem map uses for the measurable layer of ASRP.art [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition).
 - The PCT application is deemed withdrawn [f:kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12).
 
