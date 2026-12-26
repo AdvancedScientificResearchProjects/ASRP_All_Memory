@@ -207,19 +207,23 @@ def entries(doc, cls):
 
 
 def shorten(lines, limit=NOTES_LIMIT):
-    """GitHub refuses a longer text. The last lines about single facts go (the feed puts the gravest first), and the text says how many."""
-    single = [n for n, line in enumerate(lines) if re.search(r"\([\w\\-]+\.[^\s()]+\)$", line)]
-    dropped = 0
-    while sum(len(line) + 1 for line in lines) > limit and single:
-        del lines[single.pop()]
-        dropped += 1
-    if dropped:
-        lines.insert(single[-1] + 1 if single else 0, f"- Not shown here for length: {dropped} more entries. The list of all changes below has every one of them.")
-    return lines
+    """GitHub refuses a longer text. Only the last `Weakened` lines may go, and the text says how many; refuted and corrected facts always stay."""
+    weak = [n for n, line in enumerate(lines) if line.startswith("- Weakened: ")]
+    kept, size = len(weak), sum(len(line) + 1 for line in lines)
+    while size > limit and kept:
+        kept -= 1
+        size -= len(lines[weak[kept]]) + 1
+    if size > limit:
+        raise Refused("the refuted and corrected entries alone are longer than the text GitHub accepts: shorten() needs a decision")
+    if kept == len(weak):
+        return lines
+    gone = set(weak[kept:])
+    note = f"- Not shown here for length: {len(gone)} more weakened entries. The list of all changes below has every one of them."
+    return [note if n == weak[kept] else line for n, line in enumerate(lines) if n == weak[kept] or n not in gone]
 
 
 def notes(version, commit, tree):
-    """The public text of the release: the item of the feed (ADR-0019 D5), so both say the same."""
+    """The public text of the release: the item of the feed (ADR-0019 D5), cut to the length GitHub accepts."""
     path = tree / "docs/data/feed.json"
     feed = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"items": []}
     item = next((i for i in feed["items"] if i["id"] == f"asrp-memory:{version}"), None)
