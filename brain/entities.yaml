@@ -79,7 +79,7 @@
   visibility: public
 - id: artifacts
   name: 'Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)'
-  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование'
+  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины (курс школы; лекции 2020 года и репозиторий artifacts-course 2026 года)'
   kind: work
   direction: education
   status: active
@@ -172,7 +172,7 @@
   visibility: public
 - id: asrp-fashion
   name: ASRP.fashion
-  name_ru: ASRP.fashion — идея одежды из живых биосовместимых тканей
+  name_ru: ASRP.fashion
   aliases:
   - ASRP Fashion
   - ASRP.fashion
@@ -1272,7 +1272,7 @@
   visibility: public
 - id: kokarev-pavlov-book
   name: Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024)
-  name_ru: Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр
+  name_ru: Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр (2022-2024)
   aliases:
   - book-pavlov
   kind: work
@@ -1283,7 +1283,7 @@
   visibility: public
 - id: kz-media-license
   name: KZ media license KZ20VPY00087939 (2024-02-21)
-  name_ru: Медиа-лицензия РК KZ20VPY00087939
+  name_ru: Медиа-лицензия РК KZ20VPY00087939 (2024-02-21)
   aliases:
   - KZ20VPY00087939
   - Media License No. KZ20VPY00087939
@@ -1571,6 +1571,7 @@
   visibility: public
 - id: press-2023-06-16-tproger-ai-lucid-dreams
   name: Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16
+  name_ru: Капустин, «Как ИИ помогает изучать осознанные сновидения», tproger.ru, 2023-06-16
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1708,7 +1709,7 @@
   visibility: public
 - id: pub-dream-synchronisation
   name: Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
-  name_ru: Метод мнемонической синхронизации сновидений Банченко
+  name_ru: Метод мнемонической синхронизации сновидений Банченко (концепция ячейки Блохина)
   aliases:
   - 10.33140/IIMJ.02.01.06
   - Dream Synchronization
@@ -1746,7 +1747,7 @@
   visibility: public
 - id: pub-gms-gfs-whitepaper
   name: Technological Transformations — GMS / GFS architectural whitepaper
-  name_ru: Архитектурная статья GMS / GFS
+  name_ru: Technological Transformations — архитектурная статья GMS / GFS
   aliases:
   - 10.33140/JIBF.03.01.03
   - Technological Transformations
@@ -1828,7 +1829,7 @@
   visibility: public
 - id: public-claims
   name: 'Flow: ASRP''s public claims to outside audiences (register)'
-  name_ru: 'Поток: публичные заявления ASRP (реестр)'
+  name_ru: 'Поток: публичные заявления ASRP для внешней аудитории (реестр)'
   aliases:
   - public claims register
   - реестр публичных заявлений
@@ -1840,7 +1841,7 @@
   visibility: public
 - id: qtdsa
   name: QTDSA — Quantum-Grade Time Deviation Sensor Array
-  name_ru: QTDSA — массив датчиков отклонения времени
+  name_ru: QTDSA (Quantum-Grade Time Deviation Sensor Array) — массив датчиков отклонения времени
   aliases:
   - QTDSA
   - Quantum Time Deviation Sensor Array
@@ -2263,7 +2264,7 @@
   visibility: public
 - id: robotics
   name: 'Robotics: systems design of robots (course repo robotics-course, draft)'
-  name_ru: Робототехника
+  name_ru: 'Робототехника: системное проектирование роботов (репозиторий курса robotics-course, черновик)'
   kind: work
   direction: education
   status: active
@@ -2386,6 +2387,7 @@
   visibility: public
 - id: stanford-nolan
   name: 'Stanford / Nolan Lab: claimed admin handoff, Feb 2026 (not documented)'
+  name_ru: 'Stanford / Nolan Lab: заявленная «admin-передача» (admin handoff), февраль 2026 (не задокументирована)'
   kind: event
   v1_type: outreach
   direction: rnd
@@ -2446,7 +2448,7 @@
   origin: agent:bio-2026-11-20
   visibility: public
 - id: taro-app
-  name: TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)
+  name: TARO, tarot card reference app for Android
   name_ru: TARO — справочник по картам Таро, приложение для Android
   aliases:
   - tech.asrp.tarot
@@ -2459,7 +2461,7 @@
   visibility: public
 - id: tarot
   name: Tarot course (12th Arcanum school; platform course and repo tarot-course)
-  name_ru: Курс по технологии взаимодействия и синергии в системе Таро как области исследования
+  name_ru: Курс по Таро (школа Arcanum12th; курс на платформе и репозиторий tarot-course)
   kind: work
   direction: education
   status: active
@@ -2591,7 +2593,7 @@
   visibility: public
 - id: uap
   name: UAP direction (unidentified aerial phenomena)
-  name_ru: Направление UAP (неопознанные аномальные явления)
+  name_ru: Направление UAP (неопознанные воздушные явления)
   aliases:
   - UAP
   - НЛО
