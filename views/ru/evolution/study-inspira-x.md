@@ -15,6 +15,6 @@ E1 относится только к указанным документаль�
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
-| 2025-09-13 | Дата в шапке статьи | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
+| 2025-09-13 | Дата в шапке статьи ASRP.science об Inspira-X; запись в журнале создана в апреле 2026 года | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

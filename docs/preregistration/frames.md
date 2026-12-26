@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-frames.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,11 +16,11 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-Reported balanced accuracy 0.921 across 52 frames with leakage. Neither this score nor the reported 51% panel result can be recomputed from the totals.
+A classifier separating treated from control broccoli-leaf frames reported balanced accuracy 0.921 across 52 frames, with data leakage. The blind AI-model panel scored 51%, which is chance level. Neither score can be recomputed from the totals. Pseudoreplication prevents inferring a treatment effect.
 
 ### Aggregate cross-check
 
-Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The aggregate audit gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py).
+Separate exploratory frame statistics (LEVEL_F). The coherence comparison reports p = 0.003. The recalculation from the per-frame metrics gives 0.002372952, which rounds to 0.002. For area fraction, adjustment over three tests yields 0.027639 with Holm and 0.082916 with Bonferroni. The conclusion at 0.05 depends on adjustment. These p-values are unrelated to classification accuracy. Neither the fold totals nor an independent sample count are available. The local arithmetic check uses fixed inputs from this separate calculation. [Numerical inputs](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/sensitivity.tsv#L2-L4) · [Recalculation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/agro/reproduce.py).
 
 `ASRP_Hyperbolic_Field_Agricultural_Study · reports/2026-07-03_pattern-embedding-analysis/report_en.md:40–49,55–65,67–68 @ 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08`
 
@@ -28,13 +28,13 @@ Separate exploratory frame statistics (LEVEL_F). The coherence comparison report
 
 Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.
 
-Primary = mean of class recalls on a documented disjoint test set. Below 0.90 fails the finite-table criterion. The 34 and 18 frames do not establish independence. Require final group-separated counts, reconciled labels and both recalls. The panel score uses another metric.
+Primary = mean of class recalls on a documented disjoint test set. Below 0.90 fails the finite-table criterion. The 34 control and 18 treated frames do not establish independence. The report labels the treated set as channels 17 and 19 plus a transferred fractal, while the researcher's correction says channel 17 only. Require final group-separated counts, reconciled labels and both recalls. The panel score uses another metric.
 
 ## Sampling plan and blinding
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -44,11 +44,11 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_U (no support for the target from these sources) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3) · `brain/facts/hyperbolic-agricultural.yaml:83` · ok
 - [f:hyperbolic-agricultural.microscopy-07-03-details](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details) · `brain/facts/hyperbolic-agricultural.yaml:312` · caveat

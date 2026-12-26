@@ -20,4 +20,4 @@ Project card · [`hyperbolic-plants`](../../pages/projects/hyperbolic-plants.md)
 
 Related project · [`hyperbolic-agricultural`](study-hyperbolic-agricultural.md)
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

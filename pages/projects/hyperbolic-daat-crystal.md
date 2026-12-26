@@ -33,12 +33,12 @@ The DAAT Crystal study is an ASRP study; what it measures is not recorded in pub
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| OSF record | OSF API, 2026-12-21. The identifier [m9h6g](https://api.osf.io/v2/guids/m9h6g/) identifies a user account. It does not identify a DAAT protocol. |
-| Raw data public | Not documented in public facts. |
-| Code public | Not documented in public facts. |
+| OSF record | OSF API, 2026-12-21. The identifier [m9h6g](https://api.osf.io/v2/guids/m9h6g/) identifies a user account. It does not identify a DAAT protocol [f:hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g). |
+| Raw data public | None recorded; the Research Hub records an unpublished repository [f:hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status). |
+| Code public | None recorded; the Research Hub records an unpublished repository [f:hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status). |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
 | Publication | Not documented in public facts; related dated texts: article of 2025-09-29, hypothesis text of 2026-01-11, name DAAT from 2020-10-09 [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). |
-| State | Not documented in public facts. |
+| State | No documented state: the site labels the study "Active", while the Research Hub records only its title and family, an unpublished repository and no claimed results [f:hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status). |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |

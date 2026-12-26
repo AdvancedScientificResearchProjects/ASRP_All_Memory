@@ -53,12 +53,12 @@ T = {
                  "Full graph: docs/graph/.",
         "asof": lambda d: f"As of {d}.",
         "count": lambda n, s, w: f"{n} {'neuron' if n == 1 else 'neurons'} · inside: {s} curated, {w} {'suggested link' if w == 1 else 'suggested links'}",
-        "count_m": lambda n, N: f"{n} of {N} neurons have public facts and are drawn",
+        "count_m": lambda n, N: f"{n} of {N} neurons are drawn",
         "inside_m": lambda s, w: f"Inside: {s} curated {'link' if s == 1 else 'links'} · {w} {'suggested link' if w == 1 else 'suggested links'}",
         "out_m": "To other corners: ",
         "hubs_m": "Hubs (links): ",
         "nohub_m": "No links among its drawn neurons.",
-        "scope_m": lambda z: (f"Only neurons with at least one public fact are counted; {z} neurons have none. A link "
+        "scope_m": lambda z: (f"Only neurons with at least one public fact, and the patent applications, are counted; {z} neurons are left out. A link "
                               "between two corners is listed on both cards."),
         "facts": lambda n: f"{n} {'fact' if n == 1 else 'facts'}",
         "more": lambda n: f"{n} more neurons are drawn without a label; every neuron is named in the figure description.",
@@ -84,19 +84,19 @@ T = {
         "kicker": "КАРТА ПАМЯТИ ASRP · КАРТА СВЯЗЕЙ",
         "title": lambda n, s, w: f"Нейронов на карте: {n} · курируемых связей: {s} · предполагаемых связей: {w}",
         "sub": ("Панель — один угол памяти. Внутри панели нарисована каждая связь; связи между панелями идут пучками "
-                "через канал между рядами. Площадь узла — число публичных фактов; положение — только раскладка. "
+                "через канал между рядами. Площадь узла — число публичных фактов; положение — только раскладка, расстояние ничего не значит. "
                 "Подписаны самые связанные нейроны: имя · фактов."),
         "sub_m": "Одна карточка на угол памяти: нейроны точками (площадь = публичные факты), связи и узлы-хабы. "
                  "Полный граф: docs/graph/.",
         "asof": lambda d: f"Данные на {d}.",
         "count": lambda n, s, w: f"нейронов: {n} · внутри: курируемых {s}, предполагаемых {w}",
-        "count_m": lambda n, N: f"с публичными фактами и нарисовано: {n} из {N} нейронов",
+        "count_m": lambda n, N: f"нарисовано нейронов: {n} из {N}",
         "inside_m": lambda s, w: f"Внутри: курируемых связей {s} · предполагаемых связей {w}",
         "out_m": "К другим углам: ",
         "hubs_m": "Хабы (связей): ",
         "nohub_m": "Связей между нарисованными нейронами нет.",
-        "scope_m": lambda z: (f"Учтены только нейроны, у которых есть хотя бы один публичный факт; у {z} нейронов "
-                              "фактов нет. Связь между двумя углами указана в обеих карточках."),
+        "scope_m": lambda z: (f"Учтены только нейроны, у которых есть хотя бы один публичный факт, и патентные заявки; не учтено "
+                              f"нейронов: {z}. Связь между двумя углами указана в обеих карточках."),
         "facts": lambda n: f"фактов: {n}",
         "more": lambda n: f"Ещё {n} нейронов без подписи; все нейроны названы в описании рисунка.",
         "recon": lambda s, S, w, W: (f"Курируемых связей между нарисованными нейронами {s} из {S}, предполагаемых связей {w} из {W}; "

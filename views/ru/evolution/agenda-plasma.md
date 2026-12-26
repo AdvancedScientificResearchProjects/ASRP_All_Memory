@@ -9,18 +9,20 @@
 
 [История свидетельств](../evolution.md) · [Повестка](../../../pages/research-agenda.ru.md) · [Черновик](../../../docs/preregistration/plasma.ru.md)
 
-Записи по 2026-12-24 · Только история черновика
+Записи по 2026-12-26 · Только история черновика
 
-Текущий черновик · unknown · Для этой редакции ступень доказательности не указана.
+Текущий черновик · E0 · Гипотеза сформулирована. Результат проверки здесь не зафиксирован.
 
-Даты относятся к редакциям черновика. Изменение текста не подтверждает регистрацию или результат проверки.
+Даты относятся к редакциям черновика. Изменение текста не подтверждает регистрацию или результат проверки. 2026-12-24 предсказание и правила для любого исхода закреплены под номером `plasma.1` в [реестре гипотез](../hypotheses.md), уже после знакомства с цитируемыми сводками; исход не записан.
 
 | Дата коммита | Черновик | Источник |
 |---|---|---|
 | 2026-12-21 | Первая редакция черновика в памяти | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L80) |
-| 2026-12-22 | Новая редакция черновика | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
-| 2026-12-24 | Новая редакция черновика | [`30808f8`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/30808f8f2cf40bcd53f5a0e0992f85dc97da0163/tools/research_agenda.json#L80) |
+| 2026-12-22 | Новая редакция черновика: предсказание помечено как проверяемое утверждение и называет пересчитанное значение 0,024072 | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
+| 2026-12-24 | Новая редакция черновика: предсказание прежнее | [`30808f8`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/30808f8f2cf40bcd53f5a0e0992f85dc97da0163/tools/research_agenda.json#L80) |
+| 2026-12-25 | Новая редакция черновика: предсказание прежнее | [`10544c2`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/10544c210706b631ff51c5ff5d085807aa42fee7/tools/research_agenda.json#L80) |
+| 2026-12-26 | Новая редакция черновика: предсказание прежнее | [`f6551b5`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/f6551b58763702e62e8019e1766c58c402c19a18/tools/research_agenda.json#L80) |
 
 ## История цитируемых утверждений
 
-У цитируемых утверждений нет доступного публичного журнала событий.
+У цитируемых утверждений нет связанного публичного журнала событий.

@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-plasma.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,19 +16,19 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-The upper tail is 0.024072. Label order was fixed. The report says the result fails multiplicity correction.
+In one run, one AI model picked channel 19 in 11 of 19 photo sets. In the blinded triplet runs, the other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. A batch run gave 15 of 30 (50%). The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction.
 
 ## Design, variables and controls
 
 Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.
 
-Sum Bin(19,1/3) from 11 through 19. Outside [0.0265,0.0275) contradicts this reconstruction only. The report names a one-sided binomial test at 33.3%; why it prints 0.027 is unknown. Position bias and dependence defeat a biological interpretation. A separate image analysis reported p = 0.1462. Request the complete final comparison family and adjustment rule.
+Sum Bin(19,1/3) from 11 through 19. Outside [0.0265,0.0275) contradicts this reconstruction only. The report names a one-sided binomial test at 33.3%; why it prints 0.027 is unknown. Position bias and dependence defeat a biological interpretation. The best computer-vision model, also on 19 sets, reported p = 0.1462, which is not significant. Request the complete final comparison family and adjustment rule.
 
 ## Sampling plan and blinding
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -38,11 +38,11 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_D (preclinical descriptive result) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) · `brain/facts/hyperbolic-blood-plasma.yaml:60` · ok
 - [f:hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact) · `brain/facts/hyperbolic-blood-plasma.yaml:378` · caveat

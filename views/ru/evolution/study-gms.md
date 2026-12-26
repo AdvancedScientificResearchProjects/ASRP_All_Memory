@@ -18,4 +18,4 @@ E1 относится только к указанным документаль�
 | 2024-12-11 | Указана подача программной статьи | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 | 2025-01-13 | Указано принятие программной статьи | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

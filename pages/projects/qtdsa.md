@@ -23,11 +23,11 @@ visibility: public
 # QTDSA (Quantum-Grade Time Deviation Sensor Array)
 
 ## What it is
-QTDSA is a specification for a time-deviation sensor array: a written design for comparing many oscillators against a reference, not a biological sensor [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition) [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components). It exists only as a specification and is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The design describes a detector of oscillator instability, not a clock [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits). The public repository contains documentation only [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11).
+QTDSA is a specification for a time-deviation sensor array: a written design for comparing many oscillators against a reference, not a biological sensor [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition) [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components). It exists only as a specification and is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The design describes a detector of oscillator instability, not a clock [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits). The public repository contains documentation, diagrams and helper scripts, and no hardware, firmware or measurement data [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11).
 
 ## Recalculation of published numbers
 
-Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
+Each item starts with the answer to one question: does the published number reproduce? Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
 
 - **Insufficient data.** The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings. [f:qtdsa.reanalysis-readout](../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [code](../../tools/reproductions/qtdsa/reproduce.py)
 
@@ -36,7 +36,7 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 |---|---|
 | Question as stated | A detector of instability, not a clock: "This system is not a clock - it is a detector of instability" [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits) |
 | Kind | Design spec (concept stage) [f:qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4) |
-| Design | No groups, control, randomisation or blinding. Design values: sensors (quartz resonators 32 kHz to 50 MHz, TCXO, OCXO, MCU clocks as an auxiliary experimental channel), a measurement core with FPGA and time-to-digital converter, references (GPSDO, rubidium standard, OCXO fallback), output metrics delta-f/f, phase deviation over time and Allan deviation; none is built or measured [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components) |
+| Design | No groups, control, randomisation or blinding. Design values: sensors (quartz resonators 32 kHz to 50 MHz, temperature-compensated crystal oscillators (TCXO), oven-controlled crystal oscillators (OCXO), microcontroller (MCU) clocks as an auxiliary experimental channel), a measurement core with a field-programmable gate array (FPGA) and time-to-digital converter, references (GPS-disciplined oscillator (GPSDO), rubidium standard, OCXO fallback), output metrics delta-f/f, phase deviation over time and Allan deviation; none is built or measured [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components) |
 | Sample | Not applicable: no hardware and no data [f:qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1) |
 | Intervention | None [f:qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4) |
 | Outcome measures | None measured; planned metrics only [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components) |

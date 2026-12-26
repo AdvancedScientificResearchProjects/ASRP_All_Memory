@@ -3,9 +3,13 @@
 
 [Компания (EN)](../../pages/company.md) · [Направления](../../pages/directions/README.ru.md) · [Идеи](../../pages/ideas/README.ru.md) · [Проекты](../../pages/projects/README.ru.md) · [Публикации](../../publications/README.ru.md) · [Люди](../../pages/people/README.ru.md) · **Представления** · [Карта связей](../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Открытые вопросы**
+[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Открытые вопросы (88)**
 
-# Открытые вопросы
+# Открытые вопросы (88)
+
+Здесь то, что память не смогла решить: публичное заявление, которому не нашлось подтверждения; источники, которые расходятся; состояние, которое не удалось проверить; или ещё не сделанная работа. Открытый вопрос не значит, что утверждение ложно. «Не подтверждено» и «не найдено» значат, что подтверждающего документа в этой памяти нет.
+
+Пометка в начале строки говорит, как пользоваться текстом вовне. «Нельзя цитировать вовне»: не повторять от имени ASRP; на запись можно дать ссылку. «Цитировать только с оговоркой»: приводить вместе с ограничениями из карточки факта.
 
 - **Открытый вопрос. Нельзя цитировать вовне.** Карта экосистемы ASRP — У обхода четырёх сайтов ASRP от 1 декабря 2026 года нет единого итога: строки таблицы дают 134 страницы и 1537 адресов, итоговая строка — 1448, а сводка — 122 страницы и 1360 адресов. До пересчёта одну цифру не приводить. [`asrp-ecosystem-map.site-crawl-url-totals-disagree`](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.site-crawl-url-totals-disagree) ⟵ `sources/ecosystem-map/docs/VALUATION.md:240`
 - **Открытый вопрос. Нельзя цитировать вовне.** ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) — Не использовать утверждение, что Ибн аль-Хайсам описал осознанные сны: статья не даёт ссылки, а такой раздел «Книги оптики» в научной литературе не известен. [`asrp-media-2023-lucid-wave.ibn-al-haytham-unverified`](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.ibn-al-haytham-unverified) ⟵ `sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:8-23`

@@ -22,8 +22,8 @@ Co-founder and CTO of ASRP [f:mykhailo-kapustin.role-cto](../../docs/facts/mykha
 
 ## What he is behind
 - The technology side of ASRP; the Arcanum12th Telegram bot [f:arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media).
-- A dream-matching AI model attributed to him in the dream-research study; its use in GFS is not documented [f:kapustin-dream-match-search.definition](../../docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.definition).
-- ASRP reports showing a GFS demo video at a Berlin hackathon on 2025-09-11; no document in memory shows a win [f:theta-hackathon-berlin.gfs-presented-2025-09-11](../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11) [f:theta-hackathon-berlin.c12-win](../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
+- A dream-matching AI model attributed to him in the dream-research study; its use in GFS (Global Forecasting System) is not documented [f:kapustin-dream-match-search.definition](../../docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.definition).
+- ASRP reports showing a GFS demo video at a Berlin hackathon on 2025-09-11; the report does not document a win [f:theta-hackathon-berlin.gfs-presented-2025-09-11](../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11).
 
 ## Built on
 - The 2023 dream research of the founders [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023); `pages/company.md` core 1 and core 3.

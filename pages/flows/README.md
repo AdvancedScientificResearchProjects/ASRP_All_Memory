@@ -18,16 +18,18 @@ generated: tools/build_public.py
 
 6 flows: how knowledge, people or content move from one direction to another. The directions themselves: [Directions](../directions/README.md).
 
+Under each name: the neuron's own state as recorded in the memory; "not established" means that no state is recorded.
+
 Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Flow | Facts | By status |
 |---|--:|---|
-| Flow: ASRP's public claims to outside audiences<br>`active` | 50 | ■ 2 · □ 11 · ┄ 31 · ✕ 6 |
-| [Flow: media to journal](media-to-journal.md)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| [Flow: one account across media, school and journal](media-to-school-to-journal.md)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Flow: school to research participants and data<br>`unknown` | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
-| [Flow: studies to journal articles](research-to-journal.md)<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| [Flow: UAP interviews to the UAP study](uap-media-to-study.md)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Flow: ASRP's public claims to outside audiences<br>active | 50 | ■ 2 · □ 11 · ┄ 31 · ✕ 6 |
+| [Flow: media to journal](media-to-journal.md)<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| [Flow: one account across media, school and journal](media-to-school-to-journal.md)<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Flow: school to research participants and data<br>not established | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
+| [Flow: studies to journal articles](research-to-journal.md)<br>active | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| [Flow: UAP interviews to the UAP study](uap-media-to-study.md)<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ---
 

@@ -19,4 +19,4 @@ Project card · [`hyperbolic-daat-crystal`](../../pages/projects/hyperbolic-daat
 | 2025-09-29 | Related article dated | [`brain/facts/hyperbolic-daat-crystal.yaml:16`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L16) |
 | 2026-01-11 | Related hypothesis text dated | [`brain/facts/hyperbolic-daat-crystal.yaml:17`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L17) |
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

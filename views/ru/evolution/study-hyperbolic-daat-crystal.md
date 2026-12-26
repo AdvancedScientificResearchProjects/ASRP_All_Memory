@@ -19,4 +19,4 @@ E1 относится только к указанным документаль�
 | 2025-09-29 | Датирована связанная статья | [`brain/facts/hyperbolic-daat-crystal.yaml:16`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L16) |
 | 2026-01-11 | Датирован связанный текст гипотезы | [`brain/facts/hyperbolic-daat-crystal.yaml:17`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L17) |
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

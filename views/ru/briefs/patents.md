@@ -9,7 +9,7 @@
 
 Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). При цитировании сохраняйте оговорки.
 
-Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`).
+Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`). Не у каждой заявки здесь есть своя строка; полный список с карточкой каждой заявки — в [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## Главное (из фактов, с датой и статусом)
 

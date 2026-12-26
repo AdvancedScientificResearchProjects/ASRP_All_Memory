@@ -16,7 +16,7 @@
 
 </details>
 
-**What is drawn** (the same in the map and the viewer): the 208 neurons that have at least one public fact, plus the patent applications; the 362 curated links and 166 suggested links whose two ends are drawn. The other links touch neurons without public facts.
+**What is drawn** (the same in the map and the viewer): 208 neurons, that is every neuron with at least one public fact, plus the patent applications even without one; the 362 curated links and 166 suggested links whose two ends are drawn. The other links touch neurons without public facts.
 
 **Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs no network and no CDN (Cytoscape from `graph/libs/`). It shows the same 208 neurons and 528 links, the same legend and the same dashing for suggested links. It works with the keyboard (Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.
 
@@ -28,7 +28,7 @@
 
 <details><summary>Figure description</summary>
 
-420 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 150, Works 40, People (roles) 2, Applications & IP 1, Context 2; Works → Company 2, Directions & ideas 15, Projects 38, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. 220 suggested links (weak) are drawn on the link map, not here.
+420 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 150, Works 40, People (roles) 2, Applications & IP 1, Context 2; Works → Company 2, Directions & ideas 15, Projects 38, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. Suggested links (weak, 220) are not drawn here; the link map draws those whose two ends are on it.
 
 </details>
 

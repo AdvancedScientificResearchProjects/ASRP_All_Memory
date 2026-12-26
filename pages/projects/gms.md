@@ -14,7 +14,7 @@ visibility: public
 
 > Neuron `gms` · kind `project` · 4 public facts (1 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
-> Also: [definition](../definitions.md#global-mental-system-gms--gms)
+> Also: [definition](../definitions.md#global-mental-system-gms--gms) · research context: [Global Mental System and Mental Object concepts](../context/global-mind-mental-object.md)
 
 > Study history · [English](../../views/evolution/study-gms.md) · [Русский](../../views/ru/evolution/study-gms.md)
 
@@ -38,8 +38,8 @@ GMS (Global Mental System) is ASRP's concept for synchronising cognitive process
 | Raw data public | Not documented in public facts |
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
-| Publication | GMS/GFS whitepaper in Journal of Investment, Banking and Finance [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01). DOI 10.33140/JIBF.03.01.03 (Opast) as recorded by ASRP, not independently resolved; submitted 2024-12-11, accepted 2025-01-13, published 2025-01 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12). The term "Mental Objects" first appears in this whitepaper, published 2025-01-23 [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers). Peer-review record: not documented |
-| State | asrp.tech labels GMS Development [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). Concept stage; whether anything is built: not documented in public facts |
+| Publication | GMS/GFS whitepaper in Journal of Investment, Banking and Finance [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01). DOI 10.33140/JIBF.03.01.03 (Opast), resolved in Crossref on 2026-11-20 [f:asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20); submitted 2024-12-11, accepted 2025-01-13, published 2025-01 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12). The term "Mental Objects" first appears in this whitepaper, published 2025-01-23 [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers). Peer-review record: not documented |
+| State | The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed [f:gms.current-status](../../docs/facts/gms.md#gms.current-status). The ecosystem map (second quarter of 2026) says that of the eight steps from GMS to the planned Banchenko-Market only the entry, a user in the Arcanum12th bot, runs; elsewhere it says that all five GMS components are live or in active development, which was not re-checked [f:gms.concept-flow-only-entry-runs](../../docs/facts/gms.md#gms.concept-flow-only-entry-runs). The label on asrp.tech is "Development" [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine) |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
@@ -51,7 +51,7 @@ GMS (Global Mental System) is ASRP's concept for synchronising cognitive process
 - The ecosystem map calls the Mental Objects database "planned" [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster).
 
 ## What it does not show
-Not documented in public facts.
+- Any result or deployed system: the Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed [f:gms.current-status](../../docs/facts/gms.md#gms.current-status).
 
 ## Not documented
 - Any working prototype, data or Mental Object.

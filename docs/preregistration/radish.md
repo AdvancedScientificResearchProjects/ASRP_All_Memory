@@ -6,7 +6,7 @@
 
 [Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-radish.md)
 
-**OSF Preregistration · Draft · Secondary analysis of existing data**
+**Open Science Framework (OSF) Preregistration · Draft · Secondary analysis of existing data**
 
 ## Study information and hypothesis
 
@@ -16,11 +16,11 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-The vote total checks out (10/10 on one frame). The report describes no pixel confirmation. Paired totals are missing.
+The vote total checks out (10/10 on one frame). Pixel metrics did not confirm the choice. Paired totals are missing.
 
 ### Aggregate cross-check
 
-The two reported subtotals are 5/5 and 5/5. Repeated votes are dependent. No paired numerical pixel contrast was available for verification.
+The treated side was chosen in 5/5 runs on the original photo and in 5/5 runs on its mirror image. Repeated votes are dependent. No paired numerical pixel contrast was available for verification.
 
 `ASRP_Hyperbolic_Field_Agricultural_Study · reports/2026-06-16_llm-blind-photo/report_en.md:78–104 @ 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08`
 
@@ -34,7 +34,7 @@ Count methods reporting a positive contrast with the control side in the final s
 
 Freeze the cited public version. This is a non-randomized secondary audit. Include only complete final aggregates linked by the cited records and meeting the specified contrast. Exclude duplicate reports, overlapping series, undocumented denominators and incompatible definitions. Log exclusions before scoring. No imputation, outlier removal, new allocation or optional stopping.
 
-Two reviewers independently extract the published totals with group names and conclusions hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
+Two reviewers independently extract the published totals with group names, conclusions and the authors' verdict hidden where possible. Freeze eligibility and calculations before revealing the key. Record visible labels and prior knowledge. Unresolved discrepancies block a decision.
 
 ## Analysis plan and decision
 
@@ -44,10 +44,10 @@ Census of the specified published totals. Sample size is fixed by the record. No
 
 ## Evidence profile and reporting
 
-RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F · proposed criterion LEVEL_F
+RESEARCH_INTERPRETATION · EVIDENCE_PROFILE · LEVEL_F (exploratory analysis) · proposed criterion LEVEL_F (exploratory analysis)
 
 High confidence in the cited record as documentary evidence. Low confidence in generalization. Report adverse, null and inconclusive results alike. Other contrasts are exploratory. Only public aggregate tables satisfying the conditions above can resolve missing information. Independent review pending.
 
-ASRP_All_Memory · `240e5c1cca8a34832f28eb1f100d666927c424aa` · [sources.tsv](sources.tsv)
+The line numbers below refer to ASRP_All_Memory at commit `240e5c1cca8a34832f28eb1f100d666927c424aa`. The fact links open the current version. [sources.tsv](sources.tsv)
 
 - [f:hyperbolic-agricultural.s-agr-2](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-2) · `brain/facts/hyperbolic-agricultural.yaml:68` · ok

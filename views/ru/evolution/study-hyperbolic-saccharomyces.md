@@ -20,4 +20,4 @@ E1 относится только к указанным документаль�
 
 История связанных утверждений · [`hyperbolic-saccharomyces.c20-flip`](hyperbolic-saccharomyces.c20-flip.md), [`hyperbolic-saccharomyces.c20-n2`](hyperbolic-saccharomyces.c20-n2.md), [`hyperbolic-saccharomyces.c20-prereg`](hyperbolic-saccharomyces.c20-prereg.md)
 
-Даты относятся к документам. Они не подтверждают эффект.
+Избранные датированные документы, а не полная история исследования; другие — в [хронологии](../timeline.md). Даты не подтверждают эффект.

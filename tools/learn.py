@@ -78,7 +78,7 @@ def main():
         weak_p.write_text("# Weak synapses — hypotheses, never facts (rules/schema.md §4). Weights: tools/learn.py.\n"
                           + yaml.safe_dump(weak, allow_unicode=True, sort_keys=False, width=120))
         if promote:
-            (ROOT / "owner/proposals").mkdir(exist_ok=True)
+            (ROOT / "owner/proposals").mkdir(parents=True, exist_ok=True)
             (ROOT / "owner/proposals/promote-links.yaml").write_text(
                 "# weak -> strong candidates (fired >= %d). Verifier checks evidence, picks a strong `type`.\n" % PROMOTE
                 + yaml.safe_dump(promote, allow_unicode=True, sort_keys=False, width=120))

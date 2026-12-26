@@ -48,7 +48,7 @@ repository that has a closed module (ASRP_Research_Hub, ASRP_Courses_Catalog, AS
 | Usage log, owner proposals, legal files | `private/` |
 | Topics the owner excluded from memory | nowhere (`rules/excluded.yaml` lists them) |
 | `sources/legal/data-dumps` | never read, never cited |
-| Generated files (README, views, docs/, publications) | only through `tools/build_public.py`; never edited by hand |
+| Generated files (README, views, publications, and docs/ except docs/agents/, docs/VERIFY*.md and docs/preregistration/power.py) | only through `tools/build_public.py`; never edited by hand |
 
 **Checks before a pull request:** `python3 tools/check_visibility.py` (V0–V5, V7; 0 errors) ·
 `python3 tools/check.py --schema` · `python3 tools/check.py --cites` · `python3 tools/build_public.py --check` ·
@@ -64,4 +64,4 @@ repository that has a closed module (ASRP_Research_Hub, ASRP_Courses_Catalog, AS
 4. **Public generators never read `private/`.** Only an internal build may.
 5. **Before merging**, the privacy and link checks must be clean. A leak committed once stays visible through old
    pull request pages even after a history rewrite.
-6. **Facts keep their status** (documented, stated, owner-reported, hypothesis) wherever they are quoted.
+6. **Facts keep their status** (documented, stated, open, refuted) wherever they are quoted.

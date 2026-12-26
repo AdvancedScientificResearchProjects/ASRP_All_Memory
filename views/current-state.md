@@ -16,7 +16,9 @@ How to read a state:
 - **dormant**: exists, but published nothing for more than a year.
 - **not established**: the sources do not document a state, or only a label says so.
 
-*Documented* and *stated* say what the sentence rests on: a document of the owning hub, or a web page or the project's own list. "Source: not checked" means that a second, separate check of the source is not recorded. Quote the state with its date.
+*Documented*, *stated* and *open* say what the sentence rests on: a document of the owning hub; a web page or the project's own list; or nothing yet that settles the state. "Source: not checked" means that a second, separate check of the source is not recorded. Quote the state with its date.
+
+Names used below: the *Research Hub* is ASRP's public repository of studies and reports; the *ecosystem map* is ASRP's own public description of its projects; the *channel inventory* is the list of media and channels in that map; *the site* is asrp.tech.
 
 ## Projects (27)
 

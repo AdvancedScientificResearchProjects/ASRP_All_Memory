@@ -26,7 +26,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map",
    "name": "ASRP memory map",
    "alternateName": "Карта памяти ASRP",
-   "description": "Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source and status, curated links and suggested links. Status 'documented' (stored as proven) means a document says so, not that the claim is true; patents are applications; asrp.science is ASRP's own imprint and the journal states it is peer-reviewed; no review records are documented.",
+   "description": "Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source and status, curated links and suggested links. Status 'documented' (stored as proven) means a document says so, not that the claim is true; patents are applications; asrp.science is ASRP's own imprint and the journal is self-published; no peer review is documented.",
    "keywords": [
     "knowledge graph",
     "provenance",
@@ -13701,7 +13701,7 @@
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
    },
-   "description": "Published in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented."
+   "description": "Published in asrp.science, ASRP's own imprint; the journal is self-published; no peer review is documented."
   },
   {
    "@type": "ScholarlyArticle",
@@ -13805,7 +13805,7 @@
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
    },
-   "description": "Published in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented."
+   "description": "Published in asrp.science, ASRP's own imprint; the journal is self-published; no peer review is documented."
   },
   {
    "@type": "ScholarlyArticle",
@@ -13848,7 +13848,7 @@
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
    },
-   "description": "Published in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented."
+   "description": "Published in asrp.science, ASRP's own imprint; the journal is self-published; no peer review is documented."
   },
   {
    "@type": "Thing",

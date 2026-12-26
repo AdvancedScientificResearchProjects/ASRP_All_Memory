@@ -11,40 +11,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 **Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.
 
-## business-ip
-
-<details><summary><b>US copyright registrations</b> (3)</summary>
-
-- Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>[us-copyrights.four-registrations](../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
-- The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
-- TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>[us-copyrights.not-a-patent](../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
-
-</details>
-
-
-## commerce
-
-<details><summary><b>ASRP trademark KZ certificate No. 94456</b> (1)</summary>
-
-- Kazakhstan trademark 94456 protects the ASRP logo, not a product. <sub>[asrp-trademark-kz-94456.logo-mark](../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
-
-</details>
-
-<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
-
-- The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified. (fact dated 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
-
-</details>
-
-<details><summary><b>Patrons</b> (2)</summary>
-
-- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
-- The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
-
-</details>
-
-
-## company
+## Company and general records
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
@@ -98,22 +65,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## education
-
-<details><summary><b>Banchenko tarot book/course copyright TXu 2-122-428</b> (1)</summary>
-
-- A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. (caveat) <sub>[banchenko-tarot-copyright.registration](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)</sub>
-
-</details>
-
-<details><summary><b>Woolf University</b> (1)</summary>
-
-- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
-
-</details>
-
-
-## rnd
+## Research and development
 
 <details><summary><b>ASRP.drift patent application (Kazakhstan)</b> (1)</summary>
 
@@ -134,7 +86,34 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## school-media-journal
+## Science
+
+<details><summary><b>Kazpatent</b> (4)</summary>
+
+- The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+
+</details>
+
+
+## Education
+
+<details><summary><b>Banchenko tarot book/course copyright TXu 2-122-428</b> (1)</summary>
+
+- A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. (caveat) <sub>[banchenko-tarot-copyright.registration](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)</sub>
+
+</details>
+
+<details><summary><b>Woolf University</b> (1)</summary>
+
+- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+
+## School, media and journal
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (7)</summary>
 
@@ -161,14 +140,35 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## science
+## Commerce
 
-<details><summary><b>Kazpatent</b> (4)</summary>
+<details><summary><b>ASRP trademark KZ certificate No. 94456</b> (1)</summary>
 
-- The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
-- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
-- The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
+- Kazakhstan trademark 94456 protects the ASRP logo, not a product. <sub>[asrp-trademark-kz-94456.logo-mark](../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
+
+</details>
+
+<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
+
+- The owner reports contracts or prepayments for 10 DAAT crystals at USD 3,500 list price, 3 of the 10 below full price or on prepayment terms. Shipment is pending. Not independently verified. (fact dated 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+
+</details>
+
+<details><summary><b>Patrons</b> (2)</summary>
+
+- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
+
+</details>
+
+
+## Business and IP
+
+<details><summary><b>US copyright registrations</b> (3)</summary>
+
+- Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>[us-copyrights.four-registrations](../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
+- The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>[us-copyrights.not-a-patent](../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>
 

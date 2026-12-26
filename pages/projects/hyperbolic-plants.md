@@ -31,17 +31,17 @@ The plants study is named in ASRP's hyperbolic-field study family. As of 2026-11
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) is an OSF project on yeast, not a registration. It does not establish pre-registration of this study. |
+| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) (DOI 10.17605/OSF.IO/JGT3H) is an OSF project titled as the yeast fermentation study, not a registration. It does not establish pre-registration of this study [f:hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h). |
 | Raw data public | The plant material found in memory sat in the agricultural study repository on 2026-11-20 [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
 | Publication | Not documented in public facts. |
-| State | Not documented in public facts. |
+| State | Planned; only a plan is documented: a pre-registration was planned for 2026-04-22, and the Research Hub does not record whether it was made [f:hyperbolic-plants.current-status](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.current-status). |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
 |---|---|---|---|
-| none | No number is recorded for this study in public facts | not documented | the plant data of the agricultural pilot are preliminary [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural) |
+| none | No number is recorded for this study in public facts | not documented | the plant data of the agricultural pilot are preliminary [f:hyperbolic-agricultural.current-status](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status) |
 
 ## Known problems recorded in memory
 - Unresolved: whether the plants study and the agricultural study are one study [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).

@@ -393,6 +393,16 @@ def record_dates(fact, cutoff, tr):
     ))
 
 
+def late_check(fact, group, tr):
+    """The wording was read again after the last review in the journal: say which reading the source mark belongs to."""
+    checked = str(fact.get("last_verified_at") or fact.get("checked") or "")
+    reviews = [e["date"] for e in group if e["event"] == "reviewed"]
+    if not reviews or not checked or max(reviews) >= checked:
+        return []
+    return [tr(f"The source mark above comes from the review of {max(reviews)}. The statement was checked again on {checked}; that check is not in the journal yet.",
+               f"Отметка об источнике выше относится к сверке {max(reviews)}. Утверждение перепроверено {checked}; в журнале этой проверки ещё нет."), ""]
+
+
 def history_levels(rows):
     """One level per draft or dated event, never a grade for a project."""
     groups = {}
@@ -403,8 +413,48 @@ def history_levels(rows):
     for claim, group in groups.items():
         state = replay(group, group[-1]["recorded"], "caveat")
         require(state["rank"] is not None, "restricted research event")
-        levels[claim] = state["evidence"]
+        # A reworded draft still only states a hypothesis (E0). Its journal takes nothing but `claimed` and `revised`.
+        draft = claim.startswith("agenda.") and {e["event"] for e in group} <= {"claimed", "revised"}
+        levels[claim] = "E0" if draft else state["evidence"]
     return levels
+
+
+LEVEL_WORDS = {
+    "E0": ("claimed only, no document shows data", "только заявлено, документа с данными нет"),
+    "E1": ("a document exists; data not shown or not reproducible", "документ есть; данные не показаны или не воспроизводимы"),
+    "E2": ("shown on data; the analysis is reproducible", "показано на данных; анализ воспроизводим"),
+    "E2r": ("the memory's own recalculation matched", "пересчёт памяти совпал"),
+    "E2f": ("the memory's own recalculation did not match", "пересчёт памяти не совпал"),
+    "E3": ("registered before the data", "зарегистрировано до данных"),
+    "E4": ("repeated independently", "независимо повторено"),
+}
+
+
+def state_words(state, card, tr):
+    """The four axes of a claim in words: level, support, outside use, rank. `card`: link to the fact record."""
+    import fact_support
+    level = state["evidence"]
+    shown = f"{level} ({tr(*LEVEL_WORDS[level])})" if level in LEVEL_WORDS else tr("not set", "не указан")
+    own = {"refuted": ("the claim is refuted", "утверждение опровергнуто"), "disputed": ("disputed", "оспаривается")}
+    support = tr(*own[state["support"]]) if state["support"] in own else tr("source: ", "источник: ") + fact_support.SUPPORT[tr("en", "ru")][state["support"]]
+    outside = tr("allowed as worded", "можно в этой формулировке") if state["external"] == "ok" else (
+        tr("only with the caveat of the ", "только с оговоркой из ") + f"[{tr('fact record', 'карточки факта')}]({card})")
+    record = tr("replaced or withdrawn", "заменена или снята") if state["rank"] == "deprecated" else tr("in use", "действует")
+    return (f"{tr('Evidence level', 'Уровень свидетельства')}: {shown} · {support} · "
+            f"{tr('outside use', 'вовне')}: {outside} · {tr('record', 'запись')}: {record}")
+
+
+def level_word(level, tr):
+    return tr("level not set", "уровень не указан") if level == "unknown" else level
+
+
+def support_word(support, tr):
+    """Words of tools/fact_support.py; `disputed` and `refuted` exist only in this replay."""
+    own = {"disputed": ("disputed", "оспаривается"), "refuted": ("contradicts", "противоречит")}
+    if support in own:
+        return tr(*own[support])
+    import fact_support
+    return tr(fact_support.SUPPORT["en"][support], fact_support.SUPPORT["ru"][support])
 
 
 def render(root, facts, public, out, write, tr):
@@ -417,8 +467,15 @@ def render(root, facts, public, out, write, tr):
     as_at = max(e["recorded"] for e in rows)
     title = tr("Evidence history", "История свидетельств")
     index = [f"# {title}", "", tr(
-        "Dates mark the scope of the record and its check. A source check does not establish the effect.",
-        "Даты обозначают срез записи и её проверку. Сверка с источником не доказывает эффект."), ""]
+        "Each line is one recorded statement with a link to its history. After it stand two marks. First, the evidence level: "
+        "E0, claimed only, no document shows data; E1, a document exists, but the data are not shown or not reproducible; E2, shown on "
+        "data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication. "
+        "Then what the cited source does for the recorded wording. A source check does not establish the effect.",
+        "Каждая строка — одна записанная формулировка со ссылкой на её историю. После неё две пометки. Сначала уровень свидетельства: "
+        "E0 — только заявлено, документа с данными нет; E1 — документ есть, но данные не показаны или не воспроизводимы; E2 — показано на "
+        "данных, анализ воспроизводим; E3 — показано с предрегистрацией, сделанной до данных; E4 — независимый повтор. "
+        "Затем — что даёт для этой формулировки указанный источник. Сверка с источником не "
+        "доказывает эффект."), ""]
     project_path = out / "evolution" / "research-projects.md"
     index.extend([f"[{tr(*project_events.TITLE)}](evolution/research-projects.md)", ""])
     visible_claims = set()
@@ -432,14 +489,16 @@ def render(root, facts, public, out, write, tr):
             continue
         require(re.fullmatch(r"[a-z0-9.-]+", key), "bad page id")
         visible_claims.add(key)
-        index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
+        said = tr(check_quotations.verdict(f) + check_quotations.say_text(f), check_quotations.verdict(f, True) + check_quotations.say_text(f, True))
+        index.append(f"- {said} ([{tr('history', 'история')}](evolution/{key}.md)) · {level_word(state['evidence'], tr)} · "
+                     f"{tr('source', 'источник')}: {support_word(state['support'], tr)}")
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
                  tr(check_quotations.verdict(f) + f["say_en"], check_quotations.verdict(f, True) + f["say_ru"]), "",
                  record_dates(f, as_at, tr), "",
-                 f"{state['evidence']} · "
-                 f"{state['support']} · {state['external']} · {state['rank']}", "",
+                 state_words(state, "../" * (len(out.relative_to(root).parts) + 1) + f"docs/facts/{f['_e']}.md#{key}", tr), "",
+                 *late_check(f, group, tr),
                  tr("Documentary support concerns the recorded statement. Replication requires its own event.",
-                    "Опора относится к формулировке записи. Для независимого повтора нужно отдельное событие."), "",
+                    "Опора относится к формулировке записи. Для повтора нужно отдельное событие."), "",
                  tr("| Date | Event | Source |", "| Дата | Событие | Источник |"), "|---|---|---|"]
         for e in sorted(group, key=lambda e: e["date"]):
             require(re.fullmatch(r"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/[a-f0-9]{40}/brain/facts/[a-z0-9.-]+\.yaml#L[0-9]+", e["link"]), "unapproved public source")
@@ -470,6 +529,9 @@ CHECKPOINTS = [
     (53817, "76cc9f718680756928eadff03d93a7356c17bee15a339ce8e2daba596b85e144"),
     (56439, "02cf7836fca2b8ddae9da7b9a5a45fff075fbe3671d2eb6b405981c319611714"),
     (56918, "103b54c9a10c5bd9cbb2f4b13fe1da97f3ef6689b0128da05463e4d20254865c"),
+    (68469, "055d63d817be3b31d421931877610171afca46c74e4678d3738464533ad57a2a"),
+    (69921, "c90ff4b1dd52d03228fc3ad017928218de71b409ed1cb2c5a1cc8d66de76a870"),
+    (70400, "3e6ae640b52b8dbe2495f8830acc4290d3b2675e486952d5544129bacd21f76d"),
 ]
 
 

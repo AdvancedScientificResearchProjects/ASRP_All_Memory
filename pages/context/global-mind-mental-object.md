@@ -18,7 +18,7 @@ visibility: public
 ## What ASRP states
 - ASRP states that the Global Mental System (GMS) is the synchronisation of cognitive processes [f:gms.definition](../../docs/facts/gms.md#gms.definition).
 - ASRP states that a Mental Object is a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised; ASRP's fact record notes it as a design concept that is not implemented [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).
-- The term "Mental Object" first appears in a 2025 white paper [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers); its journal DOI is 10.33140/JIBF.03.01.03 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi).
+- Among ASRP's papers, the term "Mental Object" first appears in a 2025 white paper [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers); its journal DOI is 10.33140/JIBF.03.01.03 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi). The earliest use located so far is in an interview dated 18 December 2024; its order relative to the white paper is unresolved [f:mental-object.first-appearance](../../docs/facts/mental-object.md#mental-object.first-appearance).
 - ASRP has published no measurement on either concept.
 
 ## What published research reports
@@ -34,8 +34,8 @@ visibility: public
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
 | Global Consciousness Project | RNG network, about 500 event tests | cumulative about 7 SD | contested: the reanalysis attributes it to a goal-oriented effect, not to a global field; no further peer-reviewed critiques with a DOI could be retrieved | [10.1016/j.explore.2016.12.003](https://doi.org/10.1016/j.explore.2016.12.003); [10.1016/j.explore.2011.08.003](https://doi.org/10.1016/j.explore.2011.08.003) |
-| Collective intelligence factor | 699 people, 2 studies | c factor | follow-up literature exists (for example Intelligence 2017;60:46-56, [10.1016/j.intell.2016.11.004](https://doi.org/10.1016/j.intell.2016.11.004), metadata only) | [10.1126/science.1193147](https://doi.org/10.1126/science.1193147) |
-| Extraction or tokenisation of neural patterns as transferable objects | no such method was found in the sources opened | none found | not attempted | none found |
+| Collective intelligence factor | 699 people, 2 studies | c factor | contested: a 2017 paper is titled "Smart groups of smart people: Evidence for IQ as the origin of collective intelligence in the performance of human groups" (Intelligence 2017;60:46-56, [10.1016/j.intell.2016.11.004](https://doi.org/10.1016/j.intell.2016.11.004); title only) | [10.1126/science.1193147](https://doi.org/10.1126/science.1193147) |
+| Extraction or tokenisation of neural patterns as transferable objects | no such method was found in the sources opened | none found | not found in the sources opened | none found |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
@@ -45,7 +45,7 @@ visibility: public
 | The engram review describes memory traces in individual brains and does not describe extraction or transfer; no extraction method was found in the sources opened | A Mental Object is an extractable "stable neural pattern" [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition) | A recording method, decoding accuracy on held-out data, test-retest stability; none is described in ASRP's fact record |
 
 ## In one sentence
-Published research measures collective intelligence as group task performance (c factor, 699 people) and holds memory patterns in individual brains; the Global Consciousness Project's 7 SD result is contested; ASRP describes Mental Objects and a Global Mental System as design, without measurement [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).
+Published research measures collective intelligence as group task performance (c factor, 699 people) and describes memory traces in individual brains; the Global Consciousness Project's 7 SD result is contested; ASRP describes Mental Object as a design concept that is not implemented [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition), and ASRP's Research Hub lists the Global Mental System as proposed and conceptual, with no results claimed (checked 2026-12-24) [f:gms.current-status](../../docs/facts/gms.md#gms.current-status).
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.

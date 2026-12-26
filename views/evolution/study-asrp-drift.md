@@ -9,10 +9,10 @@
 
 [Research project history](research-projects.md#asrp-drift)
 
-Event history · unknown · No evidence level can be assigned from this timeline.
+Event history · level not set · No evidence level can be assigned from this timeline.
 
 Project card · [`asrp-drift`](../../pages/projects/asrp-drift.md)
 
 No eligible event with a full date in the checked sources.
 
-Dates refer to documents. They do not establish an effect.
+Selected dated documents, not the full history of the study; more are in the [timeline](../timeline.md). Dates do not establish an effect.

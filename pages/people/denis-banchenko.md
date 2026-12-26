@@ -25,13 +25,13 @@ Founder & CEO of ASRP [f:denis-banchenko.role-founder-ceo](../../docs/facts/deni
 ## What he is behind
 - The dreaming method (the "Banchenko Algorithm", paper in Brain and Nerves; publication year unresolved, 2023 in the hub registry and 2022 in Crossref) and the 2023 dream-synchronisation pilot [f:pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023) [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023).
 - The school: a 2020 article describes his own online courses on dreaming and artifacts [f:denis-banchenko.school-author-2020](../../docs/facts/denis-banchenko.md#denis-banchenko.school-author-2020) [f:era-2020-school.first-gates-course-2020](../../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020).
-- The media and journal voice: a media interview calls him the creator of the journal ASRP.science, which is self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
+- The media and journal voice: an interview in ASRP's own media calls him the creator of the journal ASRP.science [f:asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line), which is self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
 
 ## His own account (2021 series)
 In June 2021 he published "How I found my way home", eleven parts left unfinished [f:way-home-series.publication](../../docs/facts/way-home-series.md#way-home-series.publication) [f:way-home-series.unfinished](../../docs/facts/way-home-series.md#way-home-series.unfinished) [f:denis-banchenko.wrote-way-home-series](../../docs/facts/denis-banchenko.md#denis-banchenko.wrote-way-home-series). Everything in it is his account, not checked fact:
 - childhood events in Jambyl (now Taraz), Kazakhstan, and early reading of Soviet popular-science magazines [f:denis-banchenko.childhood-jambyl](../../docs/facts/denis-banchenko.md#denis-banchenko.childhood-jambyl) [f:denis-banchenko.childhood-reading](../../docs/facts/denis-banchenko.md#denis-banchenko.childhood-reading);
 - about seven years close to wild nature with birds of prey [f:denis-banchenko.wildlife-years](../../docs/facts/denis-banchenko.md#denis-banchenko.wildlife-years); a 1996 experimental programme on renewable energy [f:denis-banchenko.1996-energy-program](../../docs/facts/denis-banchenko.md#denis-banchenko.1996-energy-program); first contact with Kozyrev's ideas on time [f:denis-banchenko.kozyrev-introduction](../../docs/facts/denis-banchenko.md#denis-banchenko.kozyrev-introduction);
-- a decades-long interest in UAP: a childhood encounter, a 1998 sighting near Taraz, his term "progressive aerospace transport" (PAT), and a "genetic bracelet" episode [f:denis-banchenko.long-term-uap-interest](../../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest) [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place) [f:progressive-aerospace-transport.term-usage](../../docs/facts/progressive-aerospace-transport.md#progressive-aerospace-transport.term-usage).
+- a decades-long interest in UAP: a childhood encounter, a 1998 sighting near the main building of Taraz State University, his term "progressive aerospace transport" (PAT), and a "genetic bracelet" episode [f:denis-banchenko.long-term-uap-interest](../../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest) [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place) [f:progressive-aerospace-transport.term-usage](../../docs/facts/progressive-aerospace-transport.md#progressive-aerospace-transport.term-usage) [f:way-home-series.parts-overview](../../docs/facts/way-home-series.md#way-home-series.parts-overview).
 The series never mentions ASRP, the school, dreaming or DAAT; its link to the later UAP study is a theme overlap only (hypothesis).
 
 ## Built on
@@ -39,7 +39,7 @@ The series never mentions ASRP, the school, dreaming or DAAT; its link to the la
 
 ## Leads to
 - Direction: `pages/directions/consciousness-dreams.md`; company picture `pages/company.md`.
-- Weak link (hypothesis, weight 0.5): the 2020 dreaming course is the practice behind the 2023 algorithm paper.
+- Weak link (hypothesis): the 2020 dreaming course is the practice behind the algorithm paper (publication year unresolved: 2023 in the hub registry, 2022 in Crossref) [f:pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023).
 
 ## Honest status
 - Documented: ORCID record [f:denis-banchenko.orcid](../../docs/facts/denis-banchenko.md#denis-banchenko.orcid).

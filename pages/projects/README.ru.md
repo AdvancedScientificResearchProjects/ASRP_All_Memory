@@ -18,6 +18,10 @@ generated: tools/build_public.py
 
 Нейронов видов `project`, `product`, `study`, `channel`: 54. Числа — публичные факты по статусам.
 
+Под именем — состояние самого нейрона, как оно записано в памяти; «не установлено» значит, что состояние не записано.
+
+В этой папке есть ещё страницы вида `work` (8), здесь они не посчитаны: [Документы школы Arcanum12th](arcanum12th-documents.md) (EN), [Документы ASRP.media](media-documents.md) (EN), [Документы ASRP.science (собственный импринт ASRP)](science-documents.md) (EN), [Banchenko-Market — финансирование фундаментальной науки на блокчейне](pub-banchenko-market.md) (EN), [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](pub-chrono-regulatory.md) (EN), [Гривцова — диагностика и управление стрессом](pub-grivtsova-stress.md) (EN), [Корпус прессы об ASRP](asrp-press.md) (EN), [Реинкарнация как объект междисциплинарного исследования](pub-reincarnation.md) (EN).
+
 ## `project` (27)
 
 Статусы: ■ задокументировано · □ заявлено · ┄ открыто · ✕ опровергнуто.
@@ -89,7 +93,7 @@ generated: tools/build_public.py
 | TikTok @arcanum12th<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.art<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.media<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| TikTok @asrp.science (собственный импринт ASRP)<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| TikTok @asrp.science<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.tech<br>действует | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Udemy instructor profile denis-banchenko<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | VK (planned)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |

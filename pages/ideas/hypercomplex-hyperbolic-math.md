@@ -24,10 +24,11 @@ visibility: public
 The mathematics comes from outside authors (the Kokarev-Pavlov book and related articles); the mathematics itself predates ASRP. Why this theory and not another is not documented.
 
 ## Built on
-- [[kokarev-pavlov-book]] (strong); the journal mirror and articles (strong, same source line).
+- [[kokarev-pavlov-book]] (strong link, documented).
 
 ## Leads to
-- [[hyperbolic-field-theory]] (strong, stated).
+- [[hyperbolic-field]] (strong link, documented: this knowledge base is part of that direction).
+- [[hyperbolic-field-theory]] (weak link, a hypothesis: the two are mentioned together).
 - (hypothesis) [[finsler-geometry]] course: shared Finsler vocabulary only, no document links them.
 
 ## Honest status

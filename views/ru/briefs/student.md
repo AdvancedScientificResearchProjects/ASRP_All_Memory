@@ -9,9 +9,9 @@
 
 Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). При цитировании сохраняйте оговорки.
 
-Эта справка не делает медицинских или оздоровительных утверждений и не является медицинской рекомендацией; описания курсов взяты из каталога - проверяйте страницу школы; фактов с медицинской формулировкой исключено: 10.
+Эта справка не делает медицинских или оздоровительных утверждений и не является медицинской рекомендацией. Строки о том, что курс продаётся, взяты из публичного каталога курсов; остальные описывают другие записи школы, например прежние лекции, тексты, сайт и каналы. Перед покупкой проверьте страницу школы. Фактов с медицинской формулировкой исключено: 10.
 
-## Курсы и статус (фактов: 68)
+## Курсы и статус (фактов: 70)
 
 <details><summary><b>Arcanum12th.education — образовательная платформа</b> (15)</summary>
 
@@ -142,6 +142,12 @@
 
 </details>
 
+<details><summary><b>ИИ-агенты — от теории к живым системам</b> (1)</summary>
+
+- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей; в русском описании указано 8); подробности и покупка — на сайте школы. (с оговоркой) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
+
+</details>
+
 <details><summary><b>Курс по технологии взаимодействия и синергии в системе Таро как области исследования</b> (1)</summary>
 
 - На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[tarot.public-catalog-entry-2026-12-21](../../../docs/facts/tarot.md#tarot.public-catalog-entry-2026-12-21)</sub>
@@ -184,10 +190,11 @@
 
 </details>
 
-<details><summary><b>Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)</b> (6)</summary>
+<details><summary><b>Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)</b> (7)</summary>
 
 - ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на платформе Arcanum12th агенты уже помогают ученикам. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
 - По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
+- У школы есть уроки для начинающих по цифровой электронике на русском языке. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
 - Инженерные статьи ASRP называют анализ снов среди направлений исследований. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
 - Технический директор ASRP публикует на сайте школы практические инженерные статьи. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.kapustin-authored](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.kapustin-authored)</sub>
 - Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
@@ -202,21 +209,11 @@
 </details>
 
 
-## Язык (фактов: 2)
+## Язык
 
-<details><summary><b>ИИ-агенты — от теории к живым системам</b> (1)</summary>
-
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей; в русском описании указано 8); подробности и покупка — на сайте школы. (с оговоркой) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
-
-</details>
-
-<details><summary><b>Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)</b> (1)</summary>
-
-- У школы есть уроки для начинающих по цифровой электронике на русском языке. (с оговоркой) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
-
-</details>
+Списка языков курсов в этой памяти нет: перед покупкой проверьте страницу курса на сайте школы.
 
 
 ## Каталог
 
-Публичный каталог курсов описан фактами `arcanum12th-education.courses-catalog-*` выше (сами курсы закрыты).
+Публичный каталог курсов — [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog); его описывают факты `arcanum12th-education.courses-catalog-*` выше. Курсы продаются на сайте школы; учебные материалы не публикуются.
