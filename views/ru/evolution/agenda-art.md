@@ -9,7 +9,7 @@
 
 [История свидетельств](../evolution.md) · [Повестка](../../../pages/research-agenda.ru.md) · [Черновик](../../../docs/preregistration/art.ru.md)
 
-Записи по 2026-12-25 · Только история черновика
+Записи по 2026-12-26 · Только история черновика
 
 Текущий черновик · E0 · Гипотеза сформулирована. Результат проверки здесь не зафиксирован.
 
@@ -20,6 +20,7 @@
 | 2026-12-21 | Первая редакция черновика в памяти | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L374) |
 | 2026-12-21 | Новая редакция черновика: предсказание прежнее | [`f801687`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/f801687b94a58936457b5f8a7c6d08f097487c85/tools/research_agenda.json#L374) |
 | 2026-12-25 | Новая редакция черновика: предсказание прежнее | [`10544c2`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/10544c210706b631ff51c5ff5d085807aa42fee7/tools/research_agenda.json#L374) |
+| 2026-12-26 | Новая редакция черновика: предсказание прежнее | [`a176101`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a176101fb1e6a4f9b359c86a91adb29fbc8740c3/tools/research_agenda.json#L374) |
 
 ## История цитируемых утверждений
 
