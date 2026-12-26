@@ -78,6 +78,8 @@ WORDS = {
                   "not checked": "not checked"},
         "closed": MASK, "broken": "target not shown", "lost": "text not shown",
         "weak": "the target is weak",
+        "refuted": "REFUTED statement", "holds": "What holds",
+        "wrong": "Wrong record (this does not disprove the claim)",
         "unsettled": "the target is unsettled",
         "retired": "retired", "replaced": "replaced by", "gone": "without a replacement",
         "open": "recheck open", "mark": "Mark", "event": "event",
@@ -106,6 +108,8 @@ WORDS = {
                   "closed": "закрыто", "not checked": "не проверено"},
         "closed": "закрытые материалы ASRP", "broken": "цель не показывается", "lost": "текст не показывается",
         "weak": "цель слаба",
+        "refuted": "ОПРОВЕРГНУТОЕ утверждение", "holds": "Как на самом деле",
+        "wrong": "Неверная запись (само утверждение этим не опровергнуто)",
         "unsettled": "цель под вопросом",
         "retired": "выведено из обращения", "replaced": "замена", "gone": "без замены",
         "open": "перепроверка открыта", "mark": "Пометка", "event": "событие",
@@ -214,7 +218,7 @@ class Book:
         self.trees = {**g.trees, "memory": G.Tree(cfg.memory, "HEAD", worktree=True)}
         self.standing = g.standings()
         self.edges = [e for e in g.edges if e.src in g.nodes and not e.home.endswith("#critical")]
-        self._lines, self.limit = {}, LIMITS[0]
+        self._lines, self._facts, self.limit = {}, {}, LIMITS[0]
         self.accepted = S.load_state(cfg.memory)
         live = {self.link_id(e) for e in g.edges}
         self.links, self.converted = {}, set()  # `converted`: statement and relation of the links that became closed
@@ -307,6 +311,24 @@ class Book:
         return sorted({1 if r not in ours and r.startswith(("doi:", "url:", "src:")) else 2 if r.startswith("doi:") else 3 for r in found},
                       reverse=True) or [0]
 
+    def refuted(self, key):
+        """The memory record behind a refuted statement (a thesis takes the fact it belongs to), {} for a finding of
+        another corner whose record was wrong, None when the statement is not refuted. `weak` alone does not say so: it has six causes."""
+        n = self.g.nodes[key]
+        corner, (path, _, ident) = key.split(":", 1)[0], n.at.partition(":")
+        if n.own != "weak" or n.kind not in ("fact", "finding") or path not in self.trees[corner].files:
+            return None
+        if (corner, path) not in self._facts:
+            d = G.load_yaml(self.trees[corner].read(path)) or {}
+            self._facts[corner, path] = {t["id"]: x for x in d.get("statements") or [] for t in x.get("theses") or []} \
+                if "statements" in d else {x["id"]: x for x in d.get("facts") or d.get("findings") or []}
+        x = self._facts[corner, path].get(ident) or {}
+        if corner != "memory":
+            return {} if x.get("record_status") == "refuted" else None
+        if "statement" in x:
+            return self.refuted("memory:" + x["statement"])
+        return x if x.get("status") == "refuted" else None
+
     def quiet(self, e):
         """A link between two records of one repository that needs nothing from the reader."""
         if e.src.split(":", 1)[0] != e.dst.split(":", 1)[0] or e.dst not in self.g.nodes or self.marks(e.src):
@@ -341,6 +363,19 @@ def _text(book, key, lang):
     return escape(t)                            # a number or a source title has no translation
 
 
+def _told(book, key, lang, bold=False):
+    """The text of a statement as a reader may take it: a refuted one is named so and followed by what holds; a wrong
+    record of a hub is named too, which does not disprove the claim."""
+    w, text, x = WORDS[lang], _text(book, key, lang), book.refuted(key)
+    text = f"**{text}**" if bold else text
+    if x is None:
+        return text
+    if not x:
+        return f"**{w['wrong']}:** {text}"
+    holds = plain(x.get(f"say_{lang}"), book.mask, 3 * book.limit)
+    return f"**{w['refuted']}:** {text}" + (f" **{w['holds']}:** {escape(holds)}" if holds else "")
+
+
 def _link_line(book, e, lang, incoming):
     w, rel = WORDS[lang], "idea" if e.idea else e.rel
     state, note, opened = book.state(e)
@@ -352,11 +387,11 @@ def _link_line(book, e, lang, incoming):
         body = w["closed"]
     elif not incoming and other in book.g.retired and other not in book.g.nodes:
         new = book.replacement(e)
-        body = f"{w['retired']}, " + (f"{w['replaced']}: {_text(book, new, lang)} — {_ref(book, new, lang, new)}" if new else w["gone"])
+        body = f"{w['retired']}, " + (f"{w['replaced']}: {_told(book, new, lang)} — {_ref(book, new, lang, new)}" if new else w["gone"])
     elif state == "broken" or other not in book.g.nodes:
         body = w["broken"]
     else:
-        body = f"{_text(book, other, lang)} — {_ref(book, other, lang, other)}"
+        body = f"{_told(book, other, lang)} — {_ref(book, other, lang, other)}"
     return ORDER.index(rel), f"{head}: {body}"
 
 
@@ -370,7 +405,7 @@ def _section(book, groups, lang, incoming):
         last = path
         lines = sorted({_link_line(book, e, lang, incoming) for e in groups[key]})
         whose = "; ".join(WORDS[lang]["whose"][i] for i in book.whose(key))
-        out.append(f"**{_text(book, key, lang)}** — {_ref(book, key, lang, key.split(':', 1)[1])}"
+        out.append(f"{_told(book, key, lang, bold=True)} — {_ref(book, key, lang, key.split(':', 1)[1])}"
                    + (f" · {WORDS[lang]['grounded']}: {whose}" if whose else "") + "\n")
         for m in book.marks(key) if not incoming else ():
             ground = f" — {_ref(book, m['ground'], lang, m['ground'])}" if m["ground"] in book.g.nodes else ""
