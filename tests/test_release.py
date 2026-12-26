@@ -280,6 +280,18 @@ class Texts(Repo):
         self.assertIn("- Refuted: Not \\*so\\* (e.a)\n- 1 more.", text)
         self.assertNotIn("e.b", text + json.dumps(R.release_json(V, "c", "t", None, res, {})))
 
+    def test_long_notes_are_cut_at_the_last_facts_and_say_so(self):
+        lines = ["Refuted: Not so. (e.a)", *(f"Weakened: {'w' * 200} (e.w-{n})" for n in range(1000)), "Clarified: 250.", "Not listed here."]
+        self.put(f"docs/data/changes/{V}.json", "{}")
+        self.put("docs/data/feed.json", json.dumps({"items": [{"id": f"asrp-memory:{V}", "content_text": "\n".join(lines)}]}))
+        text = R.notes(V, "c", self.root)
+        self.assertLess(len(text), 125_000)
+        shown = text.count("- Weakened: ")
+        self.assertIn(f"- Not shown here for length: {1000 - shown} more entries.", text)
+        for kept in ("- Refuted: Not so. (e.a)", "(e.w-0)", f"(e.w-{shown - 1})", "- Clarified: 250.", "- Not listed here."):
+            self.assertIn(kept, text)
+        self.assertNotIn(f"(e.w-{shown})", text)
+
 
 if __name__ == "__main__":
     unittest.main()

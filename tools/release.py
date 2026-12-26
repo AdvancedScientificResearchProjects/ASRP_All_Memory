@@ -31,6 +31,7 @@ GH = f"https://github.com/{REPO}"
 VERSION = re.compile(r"\d{4}\.\d{2}\.[1-9]\d*")
 ATTACHED = ("SHA256SUMS", "RELEASE.json", "fact-versions.jsonl")
 UPLOADED = (*ATTACHED, "NOTES.md")
+NOTES_LIMIT = 120_000  # characters of the list in NOTES.md; GitHub accepts 125,000 for the whole text of a release
 FIRST_COMMIT = {"2026.12": "a032b19a7af5fde62f09e7c7c6559fc18f974ac3"}  # published before releases had tags
 # generated files that carry the sentence "the reader test did not pass": they change together with a result that has an exception
 NOTICE = ("docs/data/feed.json", "views/corrections.md", "views/ru/corrections.md")
@@ -205,6 +206,18 @@ def entries(doc, cls):
     return [e for e in (doc or {}).get("entries") or [] if e.get("class") == cls]
 
 
+def shorten(lines, limit=NOTES_LIMIT):
+    """GitHub refuses a longer text. The last lines about single facts go (the feed puts the gravest first), and the text says how many."""
+    single = [n for n, line in enumerate(lines) if re.search(r"\([\w\\-]+\.[^\s()]+\)$", line)]
+    dropped = 0
+    while sum(len(line) + 1 for line in lines) > limit and single:
+        del lines[single.pop()]
+        dropped += 1
+    if dropped:
+        lines.insert(single[-1] + 1 if single else 0, f"- Not shown here for length: {dropped} more entries. The list of all changes below has every one of them.")
+    return lines
+
+
 def notes(version, commit, tree):
     """The public text of the release: the item of the feed (ADR-0019 D5), so both say the same."""
     path = tree / "docs/data/feed.json"
@@ -212,7 +225,7 @@ def notes(version, commit, tree):
     item = next((i for i in feed["items"] if i["id"] == f"asrp-memory:{version}"), None)
     if not item or not (tree / f"docs/data/changes/{version}.json").exists():
         raise Refused(f"docs/data has no feed item or list of changes for {version}: run tools/build_public.py")
-    text = "\n".join("- " + re.sub(r"([\\`*_\[\]<>|~@#])", r"\\\1", line) for line in item["content_text"].splitlines())
+    text = "\n".join(shorten(["- " + re.sub(r"([\\`*_\[\]<>|~@#])", r"\\\1", line) for line in item["content_text"].splitlines()]))
     here = f"{GH}/blob/{tag_of(version)}"
     return "\n".join([f"ASRP memory {version}: public facts with source and status.", "", text, "",
                       f"All changes: [docs/data/changes/{version}.json]({here}/docs/data/changes/{version}.json)",
