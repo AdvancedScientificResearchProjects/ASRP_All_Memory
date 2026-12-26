@@ -214,6 +214,7 @@
 | [ADR-0018](decisions/ADR-0018-grounds-graph.md) | Граф оснований ASRP: утверждения между репозиториями с привязкой к версии | `accepted` 2026-12-24 |
 | [ADR-0019](decisions/ADR-0019-trust-and-time.md) | Доверие и время (стандарт знаний 1.5) | `accepted` 2026-12-24 |
 | [ADR-0020](decisions/ADR-0020-source-archive-releases.md) | Архив источников и проверяемые выпуски | `accepted` 2026-12-24 |
+| [ADR-0021](decisions/ADR-0021-retired-tools.md) | Закрытые инструменты: «сон», карта меток, поля v1, разовые программы переключения | `accepted` 2026-12-26 |
 
 ADR написаны по-русски; `proposed` ждёт решения владельца.
 

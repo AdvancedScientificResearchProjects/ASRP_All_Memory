@@ -214,6 +214,7 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0018](decisions/ADR-0018-grounds-graph.md) | ASRP grounds graph: claims across repositories, pinned to versions | `accepted` 2026-12-24 |
 | [ADR-0019](decisions/ADR-0019-trust-and-time.md) | Trust and time (knowledge standard 1.5) | `accepted` 2026-12-24 |
 | [ADR-0020](decisions/ADR-0020-source-archive-releases.md) | Source archive and verifiable releases | `accepted` 2026-12-24 |
+| [ADR-0021](decisions/ADR-0021-retired-tools.md) | Retired tools: the sleep process, the link label map, v1 fields, one-off switch programs | `accepted` 2026-12-26 |
 
 ADRs are written in Russian; `proposed` waits for the owner.
 
