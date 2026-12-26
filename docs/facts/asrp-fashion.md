@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ASRP.fashion (living textiles) is a product idea: the ecosystem map lists it under active development. The map also states that such textiles are produced, and marks that as stated, their existence not re-checked. As of 2026-12-24 neither the map nor the project page on asrp.tech documents a prototype or an experiment.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

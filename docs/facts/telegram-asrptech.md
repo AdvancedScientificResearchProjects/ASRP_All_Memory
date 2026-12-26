@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The Telegram channel @ASRPtech has a public web page; as read there on 2026-12-24, its last post was dated 2025-11-26, more than a year earlier.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

@@ -53,22 +53,22 @@ statements:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,20 +123,20 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c03fe03ee1d05248521e814e967217921eaf0bec19e3e60d17414374d0987678
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-9cd87fe5a97c43d0b0d609fa5020ab597114ad593b3fa2c93cef89bb570f6c1b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -186,16 +186,16 @@ statements:
     source:
       source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -204,4 +204,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The text now names the study, the two places searched and the date, because the earlier
       line did not say which study it was about; the content is the same.'
-checksum: d523ca9e26ad388f354f72bdc7a8222cdbe99f8e59a8d335440b71534b6701d9
+checksum: 2fed03b085e247446a23775cd378d37c8bc174972cef30a5dd196d64fb771d32

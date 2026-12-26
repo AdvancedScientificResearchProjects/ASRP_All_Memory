@@ -48,22 +48,22 @@ statements:
     source:
       source_id: s-242b1836ade1f27e427d89b700fe218fe4c43c41f5998338298979b657247fd8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-20bc65f5e4660427f88d1552ae1e311c438f8e72d7ee7cd373c1b07e3d61c332
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -122,22 +122,22 @@ statements:
     source:
       source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-098cf0373b48e36ced6de5430a19add3e743e31cbb044baffbe3717779990407
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -152,4 +152,4 @@ statements:
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553 New version 2026-12-25:
       By p. 5 of the paper: the similarity index is calculated by Kapustin''s AI Dream Matching Model, not by the Kapustin
       Markers algorithm, which only extracts the elements; the page of the paper is added to also.'
-checksum: 7186990e35f09ccb2b71d810e78c2646a090fe3844c6dc8e3a363d3366ecda92
+checksum: e64e91c0b83869e79d7f3ffd401d0a23e1827c5b85935ccb37463b9de3d41aeb

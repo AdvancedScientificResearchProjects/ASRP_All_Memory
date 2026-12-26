@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (6 dated events) · 
 
 Not for outside use (status: stated): The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
 
-- **Status:** stated · **source support:** not checked · **as of** 2020-11-03 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2020-11-03 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -42,7 +42,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author's o
 
 "Does magic exist" (2023-02-20) and its earlier two-part Russian version "For the chosen ones" (2020-12-20, 2020-12-25) argue that disbelief in magic is like disbelief in unseen radio waves, give (in part one; the 2023 text links to it) an expanded definition of magic as the art of changing the surrounding space with ultra-high-technology devices, voice and audio commands and sequences of actions based on closed or secret information, retell the Semmelweis story as a parable of rejected knowledge, quote Castaneda's four enemies (fear, clarity, strength, old age), and say magic lacks people able to build "magical machines", artifacts and devices - "how will you study bacteria without a microscope".
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-02-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-02-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -59,7 +59,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author's o
 
 Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states); they are archive only.
 
-- **Status:** stated · **source support:** not checked · **as of** 2020-11-03 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2020-11-03 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -76,7 +76,7 @@ Not for outside use (status: stated): Two 2020-2021 essays survey fringe "techno
 
 Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation of Castaneda's "The Art of Dreaming" changed the author's understanding, and then describes later experiments in a group in Baikonur; "Hard in learning, easy in space" (2023-06-30, RU, one long paragraph) is an unfinished memoir of moving from Baikonur to Kaliningrad; "The path to the spirit, or the warrior's way" (2022-08-07) mentions work on a comic script from the author's life; "Why am I so complicated" (2020-09-18) defends long, dense writing.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-06-30 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-06-30 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/when-everything-fell-into-place/content.ru.md#L13
 - **Say (EN):** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding; experiments in a group in Baikonur came later.
 - **Говорить (RU):** Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание; опыты в группе в Байконуре были позже.
@@ -90,7 +90,7 @@ Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one n
 
 Not for outside use (status: stated): The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-10-19 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2021-10-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -107,7 +107,7 @@ Not for outside use (status: stated): The "single network of sleepers" idea is r
 
 Not for outside use (status: stated): Two 2020 essays on reincarnation and "vision" are mythology of the school era.
 
-- **Status:** stated · **source support:** not checked · **as of** 2020-12-03 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2020-12-03 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -124,7 +124,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and "visi
 
 "Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of yoga, music, reading and film, and says: "Castaneda kept a dream diary. By recording dreams in a special way, when read, they shift a person's assemblage point to a position corresponding to... that specific dream, or at least bring the assemblage point closer to that position... by rereading dream diaries, a person destabilizes the position of the assemblage point", which eases mastery of the art of dreaming. It also supposes ("Suppose...") that architects and engineers in both worlds make contact "through 'Dreams', that is, through 'Sephirah Netzach'".
 
-- **Status:** documented · **source support:** not checked · **as of** 2021-04-30 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2021-04-30 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L249
 - **Say (EN):** A 2021 essay of the school says that dreams recorded in a diary "in a special way", when reread, shift the "assemblage point" to the position it had in that dream, or at least closer to it.
 - **Говорить (RU):** В эссе школы 2021 года говорится, что сны, записанные в дневник «особым образом», при перечитывании сдвигают «точку сборки» в то положение, которое она занимала в этом сне, или хотя бы приближают к нему.
@@ -138,7 +138,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and "visi
 
 Not for outside use (status: documented): Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes a paid service, the other explains donations and lists ways to donate.
 
-- **Status:** documented · **source support:** not checked · **as of** 2021-01-22 · checked 2026-12-25 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2021-01-22 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/liberate-yourself/content.en.md#L7
 - **Say (EN):** Not for outside use (status: documented): Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes a paid service, the other explains donations and lists ways to donate.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Два текста хаба документов Arcanum12th, оба за январь 2021 года, — страницы услуги или оплаты: один описывает платную услугу, другой объясняет пожертвования и перечисляет способы их внести.
@@ -152,7 +152,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 
 "Know your caste" says the tarot deck is an artifact: each card "has a fine-material structure linked by one part of its range to one of the system channels of Gaia and by the other to the physical object itself", so that the reader working with the deck gains access to the collective unconscious.
 
-- **Status:** documented · **source support:** supports · **as of** 2020-11-03 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2020-11-03 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L53
 - **Say (EN):** The Arcanum12th school’s essay “Know Your Caste” says that each tarot card has a subtle structure that links the physical card to one of the “system channels of Gaia”.
 - **Говорить (RU):** В эссе школы Arcanum12th «Знай свою Касту» говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи».
@@ -183,7 +183,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 
 A collection neuron for the essays of the 2020-2023 school layer on the hub that are neither course lessons with their own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces, all signed or attributable to Denis Banchenko by byline or first-person voice. The corpus digest (internal, not public) files about 22 hub articles here (19 in its essay table, counting the two parts of "For the chosen ones" separately, plus "Totem", "Know your caste" and "You have the right"); the writer's count was 21. Most of the texts link to the author's Facebook or Medium pages; the hub cards do not record where each was first posted. Hub dates run 2020-09-18 to 2023-06-30.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-06-30 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-06-30 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

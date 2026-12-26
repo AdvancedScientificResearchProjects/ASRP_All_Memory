@@ -57,22 +57,22 @@ statements:
     source:
       source_id: s-bbc05519f689f41f62642359719903e5870c3fb9036d04a6da014e1c4fe99ea5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-850381faecf09777a750fd909bbdda85a8160b1a5db4231321d40d835565c35a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b2b5e1a672d6796235c4803c8747e58b729ece7d0902e46c5844c8bcef4adfc7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,16 +123,16 @@ statements:
     source:
       source_id: s-497404ac4bdb81212fb0d162626d33ea37b496fded85c25a6e0720dbbe2bde01
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-9bfc86821f1ac60675727d3002c8a3a904fb84cc907aa7ae43b3cc532140f4f1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -180,9 +180,9 @@ statements:
     source:
       source_id: s-37365587b9a45a024d1ef1a55b5a99f8d34e28195ef2bc3bd02c56c49e4facd7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -228,9 +228,9 @@ statements:
     source:
       source_id: s-c165e0e6c8d063963d9df9f90b9fd1014080b94685ca1f5873449e2a8bdc2995
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -287,28 +287,28 @@ statements:
     source:
       source_id: s-c8963f308a0b4ba37f49ec3f4ec04610a02a6a66e6bc6c0ba719d2c6d08a28b0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-d7400184cec816b0732711c055a96d4b3afb5ee2ad4a8aa710c3090461c31571
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e86964ee88202581f25bf293d857840ec45512ecbab84eeccc0649c4b9b56377
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -323,4 +323,4 @@ statements:
       1966, not to the rabbit experiments; Blokhin''s "does not go beyond the body" concerns electromagnetic communication
       between cells, and he did not comment on the rabbit experiments; "outside researcher" removed (not in the source); pointers
       article.en.md:51 -> :55, content.en.md:43 -> :39 and :43.'
-checksum: 8dc8a4adc592121edaa85bdc56d1a5b973f923d7f808083eecf1d563e60b0a5f
+checksum: 33822c76824168d7e7a24f18688327acaec0fbe62ed7654644c044b3437f2a34

@@ -52,40 +52,40 @@ statements:
     source:
       source_id: s-e6b7a9ad5665d61d5de919413f666a2c8623cdb7ddbc2ff48ae6a91c05516b0e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-20b9fd9bb0064dab59b154bc6a8be602625a72f5b515601c8952cd8eedc0f61e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fcbca7ba50fa6d2a5989e486d3751dc2015460470246b5f832144e91db91d3d7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-bf82d773c3dd4fa8ae9697d0c1b6657573803e8ad86bfc49ceeed6a9fc0f315c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -99,4 +99,4 @@ statements:
       New version 2026-12-25: "Same wording" replaced by "both give the roles", because the two tables word them differently;
       the two public commits of 2026-12-21 that carry the ruling are cited. The date of the ruling is unchanged.'
     verified_by: agent:relready-2026-12-25
-checksum: 9ee701592448767ec0b66d0b38f15aa7de593550052bf05bf4d2d3c3d2ac15e1
+checksum: b2fe9f9fe0e4c3e6a7187799fd0dc796c7a95b66f697a31de31651ed23e997a7

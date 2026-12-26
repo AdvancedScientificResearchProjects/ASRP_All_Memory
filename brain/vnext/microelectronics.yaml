@@ -114,58 +114,58 @@ statements:
     source:
       source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-932c1acf7874bc85eb30c2eab538a8f0e8301ae9c8dd23d50f20f02a0a5868c5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-76f41b63a86946bebe4f909b1741fb56bbc687772eef3748a56e776645bd563c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4d26d5b078e8cf3c58117ff71292fa22a8fd80c30004b58732368d15b941a618
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -176,4 +176,4 @@ statements:
       catalog value), but the programme on the same page says 1 lesson and names it under Module 1 (checked 2026-12-26). The
       course is named in say_en and say_ru; source line 6 -> 6-8 (status, group, frame); the school pages are added.'
     verified_by: agent:relready-2026-12-25
-checksum: a2eb46553502ca97c0e0bfbd27d3529b19a26fc746627e8d0f71e436eac1a10e
+checksum: 60fe41388d48128d00a959ca011215ab140b39605dab89b015415601a2f054f3

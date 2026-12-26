@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The Task Force paper sets standards for heart-rate-variability measurement (time- and frequency-domain methods; 5-minute short-term and nominal 24-hour long-term recordings) and also covers its physiological interpretation and clinical use; it does not deal with crystals or their fields and supports no crystal or field effect.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Task Force of the European Society of Cardiology the North A Electrophysiology
 - **Publisher:** Ovid Technologies (Wolters Kluwer Health)
 - **Archive:** unknown
@@ -28,7 +28,7 @@ The Task Force paper sets standards for heart-rate-variability measurement (time
 
 Crossref: Circulation 93(5):1043-1065, March 1996; 12 134 citing works in Crossref on 2026-11-20. The standard reference for heart-rate-variability measurement.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1161/01.CIR.93.5.1043
 - **Say (EN):** External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability.
 - **Говорить (RU):** Внешняя работа: Task Force, 1996, Circulation 93:1043, стандарт измерения вариабельности сердечного ритма.

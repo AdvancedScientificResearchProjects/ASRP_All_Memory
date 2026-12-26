@@ -47,15 +47,15 @@ statements:
     source:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -105,16 +105,16 @@ statements:
     source:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-95018ef38fb67db0d289c3563e50f179234d6269921923c31a2cbb1045ede975
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -170,4 +170,4 @@ statements:
       publisher: American Chemical Society (ACS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: a391c7db7190946149c5601441bd173504695dfc358f737ed968c945c5a90735
+checksum: 1a18c3b325778299e1d68705725ae4fa0f0538f32420ca9dd0193b7221524c3e

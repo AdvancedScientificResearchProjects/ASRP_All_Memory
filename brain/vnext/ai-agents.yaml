@@ -111,64 +111,64 @@ statements:
     source:
       source_id: s-aba927bfa74aa771399a30cf19e205ecbcee1924fb6d35c6833d55edae21c03a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-225846f559afbaf3ec5385af7b53b5aac230ee45ed9ecf7b23f489f0acea4d4a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5b8f1145762066b4440ec00fbe99003dff9e3b6456f12c743e5f675f65c4ae79
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1bf363b8f9b93e871014ba827c4900f0fe9b7a08f2903737b81358fedd9fbdcd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4aed3bf62719dc04e210316f2f21bc77b361e6e79c1bb1cd53f2f744c3dd835e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-abffc90a0a35cb4dd54a30cc5979bc396e73f5ddc32d25b4211fe439f5c658c0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7fcd5a4fabf396d96d3a3ab56f57ff4ce38e66c5ea83a64b5841ee90aeaafce2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-dd36de7f75c892942edee9e2c43e5f0d38d1c7c653cc4af0ae51cfa44dba0f04
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d6686842a0943976858e1477bf01aebd9991b86df6e0dd749a4beadb0c99f9ac
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d45eabdf7a8cb6f958e401519eade1994647f274f5349d13f818fd43962c8e23
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -179,4 +179,4 @@ statements:
       the 2026-12-21 site re-check moved: ext/ASRP_Courses_Catalog/CHANGELOG.md:31 (a blank line) -> 36; lines 7, 8 and 12
       of the course card added for group, frame and title (read 2026-12-25).'
     verified_by: agent:relready-2026-12-25
-checksum: ae5e24bf1bee41b17ef1a6a7b43da1765cac5b13c6493c5505080f60110d4727
+checksum: d59176e72ab5fa9931ccefe268992d1f6b4586c9043da757713e13989f3f1317

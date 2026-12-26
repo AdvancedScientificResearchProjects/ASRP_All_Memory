@@ -173,10 +173,10 @@ facts:
     снов (2024).
   supersedes: banchenko-dream-research.current-status@2026-12-24
   origin: agent:2026-12-24
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
   verified_by: agent:relready-2026-12-25
   note: 'New version 2026-12-25: ''the study'' → ''the Banchenko Dream Research study'', and the date of the hub''s state
     added, so that the negative can be quoted without the card; the content is unchanged.'
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: banchenko-dream-research.k-content-change
   claim: 'In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21
     to 55 and total dreams from 164 to 202.'

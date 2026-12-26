@@ -53,15 +53,15 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-dc95f7ab35860f3fc0f145dc5ffc5cb6b0f28ba477c9a0d265f024b8b41ec88c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -107,40 +107,40 @@ statements:
     source:
       source_id: s-ef0d81784d9558515454c6dcf2de7b100163fe2dd8d6f41f6e292d6ae8826e72
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-515bf1bf89f2422997a9aa8bfa7dea56ddeceec3192757e2748b87e378da6697
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2b55682cef0a704e282675b5f8c9083896d5b1d20ba4c7c895bbe873f8465651
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9ce151a1f3d64b0a3be322700fd15091df3617c8435a6dbde9ff194952deb060
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-48207566258b70712e89d87922a1e833f3f3a3ed920915f36ca442b39bcc2292
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -150,4 +150,4 @@ statements:
       now name the course; the claim and all references are unchanged (CHANGELOG.md:31 is right at the pinned commit d08cf18).
       There was only one reading of this fact.'
     verified_by: agent:relready-2026-12-25
-checksum: f19eb101078309a9f2c8cbca8581062c9e0616fa10331821ac1525e1429a35a1
+checksum: 7bddf57aaddfd1c615daf3f00d0d38ccc59cd140ff381a2c835285bb793ebf98

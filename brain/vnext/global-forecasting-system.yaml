@@ -104,27 +104,27 @@ statements:
       source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b21f37771850eeace2277991c6d6dd6b25607cf30407c3c6ae9e5db66dfd3b7f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -142,4 +142,4 @@ statements:
       the caption is given and the missing count is stated for both regressions; hub copy of the article added (pp. 6, 10),
       because the DOI page does not open.'
     verified_by: agent:relready-2026-12-25
-checksum: 2eed7186fcf47f8872254cd6f34c5ac2fa0f8c615dd8b8370eb9beb1ce26927c
+checksum: ab367d1a584efe33b481270859701659f1b770d60ce476aca4b7e65ed7f813d0

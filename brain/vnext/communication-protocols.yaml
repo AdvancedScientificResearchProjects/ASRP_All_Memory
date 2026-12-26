@@ -110,58 +110,58 @@ statements:
     source:
       source_id: s-b366e716b996cd1984efea31c7bc955563fec74dc2e39a695b3726be3ad25277
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0993fec27b47c79fb5e8de4279020214544c2cb5377c02ae93997a28f9145b37
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-404206172522a03f838d7b3b62fcd54796563b377335f91969342ff08e3df6b7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5c5e5aadcc92f8d78f71b097c2a84785da6d5c7c91e9db4517297dd2a5680374
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e05147a7420cf0a2628777c835c9e805f94e5b73ba8859fe92343f7210392d9a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-915997b18f0a986c53a482fb3bc12a4108d11872fada6b66798c401f9e85908e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4e5102e9504ef6e848e841c4480aa93acadf59fd02f6d196129a038cafc2cb87
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5aa2086b5f00f4b91ffbdc803fd37b12997b9a0fb2cdb063ea525910277a2fdb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -171,4 +171,4 @@ statements:
       short lines now name the course; references for group, frame and title added. CHANGELOG.md:31 stays: it is right at
       the pinned commit d08cf18; the readers had opened the newer working copy.'
     verified_by: agent:relready-2026-12-25
-checksum: 68fb7b7189d6e6e8caf95740fb5c3eaa7fa6bc711a77653a44644111abec6b2c
+checksum: d476d3082a03ada013a6b0563ac2db0df12dece18249442295cabaa55201ba32

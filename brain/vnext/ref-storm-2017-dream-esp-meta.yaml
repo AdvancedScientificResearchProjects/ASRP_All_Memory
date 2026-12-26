@@ -49,9 +49,9 @@ statements:
     source:
       source_id: s-db555df8fba642c14515437deb54886e25661860b7e8106a36db006c136dbc8c
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -66,4 +66,4 @@ statements:
       the copy is private (ADR-0009 D4, A14). New version 2026-12-25: "Dream-telepathy studies" → dream-ESP studies in three
       modes, precognition included; "not of forecasting from dreams" narrowed to real events.'
     verified_by: agent:relready-2026-12-25
-checksum: c53b616423bb926e1586006984c06419d28842f377afe483fc70166cb8144495
+checksum: 332004e9e65f0c27e41607b349598ca3ee043dbcb4723f8da7e91c45d3ab9448

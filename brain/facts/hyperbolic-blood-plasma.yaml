@@ -765,8 +765,8 @@ facts:
     is unchanged.'
   supersedes: hyperbolic-blood-plasma.readme-no-coagulation-measure@2026-11-20
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
   verified_by: agent:relready-2026-12-25
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-blood-plasma.k-thesis
   claim: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
     19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best
@@ -1058,8 +1058,8 @@ facts:
     sample, not a full review.'
   supersedes: hyperbolic-blood-plasma.k-context@2026-12-07
   origin: corner:hyperbolic-blood-plasma:t-main
-# --- end of generated block ---
   verified_by: agent:relready-2026-12-25
+# --- end of generated block ---
 - id: hyperbolic-blood-plasma.donor-files-under-review
   claim: The study's ethics page says that its donor-level files should be treated as restricted, that a review of them is
     needed, and that the study's pages carry aggregates only; other pages of the study do show photograph counts and shares

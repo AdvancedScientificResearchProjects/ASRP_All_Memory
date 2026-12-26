@@ -11,7 +11,7 @@ Around these facts: research context: [QTDSA oscillator-array concept](../../pag
 
 3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the abstract of the external paper does not use it.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** Gunther Kletetschka
 - **Publisher:** World Scientific Pub Co Pte Ltd
 - **Archive:** unknown

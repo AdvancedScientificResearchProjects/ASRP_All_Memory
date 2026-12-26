@@ -53,21 +53,21 @@ statements:
     source:
       source_id: s-8fddb3f1cbd17ec9386596a5924a73341fcb7cf565262b88ee322064b58e3de6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-cebc8c88b8f0cff4c39b026e38123e0866c57a749b6eb55a5cb28385dd1f47f6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-16c94a64f32adb2505ab74aa955cc9c93b9154bed4d1a83dce6579e3be2160b0
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -78,4 +78,4 @@ statements:
     note: 'Added 2026-12-26 at the owner''s request. The source line identifies the book by author and title; the two pages
       in `also` carry the statement, both read on 2026-12-26: each example is signed "Денис Юрьевич Банченко, Краткий курс
       по гаданию на картах Таро для начинающих, 2018". The year is the one KartaSlov prints.'
-checksum: 0eb961edcd4cab487fa2e0794869e5ddb9ce24e87d1e7bb70c3ec4be5121a14d
+checksum: 5408a6689252a373e6e1ad17de563d0756d026575cb741e4e078138296028dc0

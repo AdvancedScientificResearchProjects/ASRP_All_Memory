@@ -49,22 +49,22 @@ statements:
     source:
       source_id: s-0885e575ea1482eea7e579d6f4b5d15283c18d807e3ea79998da321b88bb8c71
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: true
       level: LEVEL_U
     - source_id: s-141fc805037806e86b772481c0328f4fc72741208c916fc2943f39c10439f55d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -73,4 +73,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: "Low-frequency" removed from the induced waves: in the abstract "very low frequency" describes
       the ambient background; journal, volume and page added to say_ru; PubMed record added as a reference.'
-checksum: 63ed729dab81139c544ca30dbc969892027964f3cf5bcb9035349f86092d1f29
+checksum: b52467f9c5e6f19d15dad8f30bdc4d78c802cea95127ea623d998004ea57a6de

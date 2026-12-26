@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ASRP's ecosystem map (figures as of 2026-Q2) lists a LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' with 50+ followers, says that ASRP runs two LinkedIn company pages plus project groups (ASRP.art, ASRP.science), and calls LinkedIn the highest-yield single channel. The map marks these statements NOT VERIFIED and gives no company-page URL; elsewhere it lists the project groups among platforms not yet represented in its public matrix.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -28,7 +28,7 @@ ASRP's ecosystem map (figures as of 2026-Q2) lists a LinkedIn company page 'ADVA
 
 Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L182
 - **Say (EN):** Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked.
 - **Говорить (RU):** Текущая активность страницы компании ASRP в LinkedIn не установлена: перечень каналов называет страницу, но адреса не даёт. В архиве прессы ASRP записана одна публикация этой страницы, примерно от 14 сентября 2025 года; есть ли записи новее, не проверялось.

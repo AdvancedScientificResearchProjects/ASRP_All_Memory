@@ -40,7 +40,7 @@ The Research Hub lists GMS as proposed and conceptual, not deployed, with no res
 
 GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the component list of the public ecosystem map). In that list dream and biosensor input is named for GFS, not for GMS.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

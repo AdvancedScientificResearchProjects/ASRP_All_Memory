@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract concludes that the Orch OR theory, "when based on the simplest version of gravity-related dynamical collapse, is highly implausible in all the cases analyzed", using results from the search for spontaneous radiation; it says that the paper also discusses limitations and future plans "toward the development of more realistic gravity-related collapse models".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.plrev.2022.05.004
 - **Say (EN):** Derakhshani et al. (2022) set the Orch OR theory of consciousness against results of the search for spontaneous radiation and concluded that the theory, when based on the simplest version of gravity-related collapse, is "highly implausible in all the cases analyzed"; they name more realistic collapse models as future work.
 - **Говорить (RU):** Derakhshani и др. (2022) сопоставили теорию сознания Orch OR с результатами поиска спонтанного излучения и заключили, что теория, если она основана на простейшей версии динамического коллапса, связанного с гравитацией, «крайне неправдоподобна во всех рассмотренных случаях»; более реалистичные модели такого коллапса они относят к будущей работе.
@@ -25,7 +25,7 @@ The abstract concludes that the Orch OR theory, "when based on the simplest vers
 
 Crossref and PubMed (PMID 35617922): Physics of Life Reviews 42:8-14, Sept 2022; PubMed lists a published comment (Phys Life Rev 2023;47:93-94).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.plrev.2022.05.004
 - **Say (EN):** External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8.
 - **Говорить (RU):** Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev. 42:8.

@@ -56,40 +56,40 @@ statements:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7786c55daba10d4214a59fec2639b700165956488835eb1f28f37899c566d925
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b31ddce35eb70e72fc9f158d8cb3b7102de96510aca6eb2c01e0b5e53b2b8c13
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9a22a95125da071d3e5d7ee86c561857047032de8071ea6b688f2edd520190c6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-27a0ff84b7f84f452d9af82e361845f0f39be246c22606c4713cfb19d19ca039
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -142,28 +142,28 @@ statements:
     source:
       source_id: s-9a22a95125da071d3e5d7ee86c561857047032de8071ea6b688f2edd520190c6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-7786c55daba10d4214a59fec2639b700165956488835eb1f28f37899c566d925
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b31ddce35eb70e72fc9f158d8cb3b7102de96510aca6eb2c01e0b5e53b2b8c13
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -177,4 +177,4 @@ statements:
     note: 'New version 2026-12-25: "Accreditation" → "registration": ASRP''s ecosystem README says the Tesla item is not an
       accreditation and grades it NOT VERIFIED; source "closed ASRP materials" → README.md:460, the closed reference moved
       to also; the date 2025-08-22 is unchanged.'
-checksum: 5a8f57c27ad7c0cd0988012893c74e270d39fe53d2ef61ab3f1605db671444bb
+checksum: 78a520836fd30ba71fb52b0cabe04f2871ff4b9e12e5956b116987a204b93d56

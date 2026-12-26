@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 NeuroSputnik (described there as a "laboratory of neuroresearch and prototyping of cognitive systems") is listed in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive interfaces, collective intelligence) on the collaborations page.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

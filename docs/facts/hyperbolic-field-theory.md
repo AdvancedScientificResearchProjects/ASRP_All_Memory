@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#hyperbolic-field-h-f
 
 Hyperbolic field (H-field): the name ASRP uses for the field whose action its small experiments on blood plasma, yeast and plants study. ASRP's combined report on the three experiments (issue 003, June 2026) calls the results preliminary and "not proof", says of the plasma experiment that no independent multi-laboratory reproduction exists yet, and says that the key physical parameters of the field (intensity, frequency, waveform, dose) are not disclosed.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -28,7 +28,7 @@ Hyperbolic field (H-field): the name ASRP uses for the field whose action its sm
 
 The earliest public ASRP text found that discusses Pavlov and Kokarev hyperbolic (H) fields (searched 2026-12-25 in the report PDFs of the ASRP Research Hub and in the ASRP.media, Arcanum12th and ASRP science documents) is the forecasting paper published 2024-07-04 (hypothesis 2 "Brain as a H-field antenna", p12; ref 48, p15); later ASRP texts that mention hyperbolic fields include the media interviews of 2025-03-12 and 2025-08-10, the crystals article of 2025-09-29 and the FBHFS filing of 2025-11-08.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The earliest ASRP text on hyperbolic fields found in its public reports and documents (searched on 25 December 2026) is a forecasting paper published in July 2024.
 - **Говорить (RU):** Самый ранний текст ASRP о гиперболических полях, найденный в её открытых отчётах и документах (поиск 25 декабря 2026 года), — статья о прогнозировании, опубликованная в июле 2024 года.

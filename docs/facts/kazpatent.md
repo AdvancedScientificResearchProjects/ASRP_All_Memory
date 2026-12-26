@@ -42,7 +42,7 @@ The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpat
 
 The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents (as of each card's source date, latest stage date 2026-07-14).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
 - **Value:** 0 grants
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L22
 - **Say (EN):** The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates.

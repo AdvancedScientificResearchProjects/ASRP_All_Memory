@@ -48,22 +48,22 @@ statements:
     source:
       source_id: s-70493b9fe870a51235c3fc414b3aa244c060b46da48540024078b61a9ec072fd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     - source_id: s-a7c6c8924222a88fc8407086eb6e93b911944824d35d5bdaf93438d9d14ea721
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -114,22 +114,22 @@ statements:
     source:
       source_id: s-70493b9fe870a51235c3fc414b3aa244c060b46da48540024078b61a9ec072fd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a7c6c8924222a88fc8407086eb6e93b911944824d35d5bdaf93438d9d14ea721
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e3862135e7b1feb6dd86f60dd9893ddeacc41b8cee3990fa0f63ed601da20727
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -176,16 +176,16 @@ statements:
     source:
       source_id: s-70493b9fe870a51235c3fc414b3aa244c060b46da48540024078b61a9ec072fd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e3862135e7b1feb6dd86f60dd9893ddeacc41b8cee3990fa0f63ed601da20727
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -198,4 +198,4 @@ statements:
     note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
       The Russian line now says for what decoherence is too fast (quantum computation), as the English one does.'
     verified_by: agent:relready-2026-12-25
-checksum: e3bea9efb6d2fb89f1419006bf0c52dbd264633a4141e9b98475c315969a3e41
+checksum: f0d9ddd2e20bb004d5efcf1f2f57f386debaf1a6eeef5369bdb57ec9bf2b71dc

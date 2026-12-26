@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -28,7 +28,7 @@ Kapustin Dream Match Search AI Model: AI model for dream matching/search (author
 
 In the 2024 paper "Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'" (p. 5), stage 4 of the method, "Data Merging and Analysis", first uses the Kapustin Markers algorithm to extract elements from dreams and other data sources (such as locations, objects, individuals, company names and stocks). Matches between dreams and real news are then compared; if several similar markers are found, Kapustin's AI Dream Matching Model attempts to reconstruct the events, notes discrepancies and calculates a similarity index for the dream. If the similarities are significant, a notification is sent to confirm the match.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown

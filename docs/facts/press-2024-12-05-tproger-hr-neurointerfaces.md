@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: stated): Not for citing: unvalidated HR-matching and state-transfer claims.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-12-05 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-12-05 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** tproger.ru
 - **Archive:** unknown
@@ -28,7 +28,7 @@ Not for outside use (status: stated): Not for citing: unvalidated HR-matching an
 
 tproger.ru article "Нейроинтерфейсы в HR: как технологии меняют подбор персонала", 2024-12-05, Russian, bylined by ASRP's CTO ("CTO, Advanced Scientific Research Projects & Association of Sleep Research Projects") with the outside neurotech founder from the 2024-10-06 ASRP.media conversation as co-author; says it was inspired by that ASRP.media interview; no advertising or partner label on the page; ASRP described as an international research group "Перспективные Научно-Исследовательские Разработки". Live 2026-11-21.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-12-05 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2024-12-05 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** tproger.ru
 - **Archive:** unknown

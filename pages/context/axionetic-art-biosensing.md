@@ -16,7 +16,7 @@ visibility: public
 # Biosignals and reactions to art: published research context
 
 ## What ASRP states
-- ASRP states that "SPR" (Sensing Platform of Reactions) is the ecosystem map's name for the measurable layer of ASRP.art; the application title is expanded as "Axionetic Sensing Reactions Platform in Art". [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
+- ASRP states that "SPR" (Sensing Platform of Reactions) is the ecosystem map's name for the measurable layer of ASRP.art. The Patents Hub uses "Axionetic Sensing Reactions Platform in Art" for the family of application KZ 2025/0592.1. The application card gives "Platform for noogenetic measurement of reactions to art" as an English translation. [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
 - An article on art and lucid dreams, whose annotation names ASRP, was printed in "Russkaya Galereya XXI" no. 6, 2024 (pp. 66-69). [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
 - ASRP has published no measurement on what is sensed or measured in reactions to art, in the sources opened.
 
@@ -41,7 +41,7 @@ visibility: public
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| Group-level correlates of art viewing exist; in the reviews read, autonomic and facial signals did not give category-level emotion separation (contested) | a "Sensing Reactions Platform in Art" as an application title [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | a defined reaction construct, sensor list, n, within-person test-retest, validation against self-report, held-out prediction accuracy |
+| Group-level correlates of art viewing exist; in the reviews read, autonomic and facial signals did not give category-level emotion separation (contested) | "Axionetic Sensing Reactions Platform in Art" as the family name for application KZ 2025/0592.1 [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | a defined reaction construct, sensor list, n, within-person test-retest, validation against self-report, held-out prediction accuracy |
 | Studies use controls (original vs reproduction) | ASRP has published no measurement on this | a preregistered stimulus set and control condition |
 
 ## In one sentence

@@ -44,7 +44,7 @@ Not for outside use (status: stated): Do not present nightmare-relief wording fr
 
 Asked about a lucid-dream market, pharmacology and special menus, Schredl answers that scientific data on the influence of substances and foods on lucid dreaming is inconclusive and that he has no recommendations.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -61,7 +61,7 @@ Asked about a lucid-dream market, pharmacology and special menus, Schredl answer
 
 Schredl names two key works: the 2021 study "Real-time dialogue between experimenters and dreamers during REM sleep" (two-way communication during lucid REM sleep, math problems and yes/no questions answered by eye or facial signals; the interview cites it by title only, it is Konkoly et al., Current Biology, 2021) and Lüth, Schmitt & Schredl, Somnologie 25(3), 197-204 (2021), a one-session telephone imagery-rehearsal counselling study for nightmares.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -78,7 +78,7 @@ Schredl names two key works: the 2021 study "Real-time dialogue between experime
 
 Short Q&A interview (3 questions) with dream researcher Michael Schredl, published on ASRP.media with publication_date 2023-03-10; byline: an ASRP.media author, translation and editing Mykhailo Kapustin. By publication_date it is one of the two earliest of the 29 dated ASRP.media documents in the public archive.
 
-- **Status:** documented · **source support:** not checked · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2023-03-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md#L3-L36
 - **Say (EN):** ASRP.media published a short interview with dream researcher Michael Schredl in March 2023.
 - **Говорить (RU):** ASRP.media опубликовало короткое интервью с исследователем сновидений Михаэлем Шредлем в марте 2023 года.
