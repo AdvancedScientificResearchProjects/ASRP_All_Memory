@@ -109,7 +109,17 @@ def nm(e, ru=False):
 
 def link(e, ru=False):
     base = "../../" if ru else "../"
-    return f"[{nm(e, ru)}]({base}{e['home']})" if e.get("home") else nm(e, ru)
+    title = nm(e, ru)
+    home = e.get("home")
+    if not home:
+        return title
+    if ru and home.endswith(".md") and not home.endswith(".ru.md"):
+        translated = home.removesuffix(".md") + ".ru.md"
+        if (ROOT / translated).is_file():
+            home = translated
+        else:
+            title += " (EN)"
+    return f"[{title}]({base}{home})"
 
 
 def card(x, out, text=None):
@@ -233,11 +243,11 @@ def write(path, text):
     up = "../" * (len(rel.parts) - 1)
     ru = rel.parts[:2] == ("views", "ru")
     cat = f"{up}views/ru/catalog.md" if ru else f"{up}views/catalog.md"
-    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › [Представления]({cat})" if ru else
-             f"[ASRP memory map]({up}README.md) › [Views]({cat})")
+    crumb = (f"[Карта памяти ASRP]({up}README.ru.md) › [Справки и списки]({cat})" if ru else
+             f"[ASRP memory map]({up}README.md) › [Briefs and lists]({cat})")
     h1 = next((ln[2:].strip() for ln in text.splitlines() if ln.startswith("# ")), "")
     if rel.name == "catalog.md" or not h1:  # the section index stops at the section
-        crumb = crumb.rsplit(" › ", 1)[0] + (" › **Представления**" if ru else " › **Views**")
+        crumb = crumb.rsplit(" › ", 1)[0] + (" › **Справки и списки**" if ru else " › **Briefs and lists**")
     else:
         crumb += f" › **{h1}**"
     head = HEADER(str(rel), ru) + "\n\n" if HEADER else ""
@@ -437,6 +447,9 @@ def render(*, check_export=False):
                     continue
                 groups[e.get("direction") or ("literature" if _outside(e, x) else "company")].append((e, x, say))
             lines = [f"# {T(en, r)}\n", *in_short(role, facts, ru, out / "briefs"), _intro(T)]
+            if role == "partner":
+                lines.append("\n" + T("**Products and services:** which are active, planned or dormant, with dates: [Current state](../current-state.md).",
+                                     "**Продукты и сервисы:** что действует, запланировано или затихло, с датами: [Текущее состояние](../current-state.md)."))
             if role == "investor":
                 lines.append("\n" + T("**Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.",
                                      "**Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов."))
@@ -598,14 +611,30 @@ def in_short(role, facts, ru, out):
 
 
 def _intro(T):
-    return T("These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. "
-             "Keep the caveats when quoting them.",
-             "Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). "
-             "При цитировании сохраняйте оговорки.")
+    return T("Every line links to its fact card: source, date and status. A line marked (caveat) may be quoted only together with its caveat; "
+             "the others may be quoted as written.",
+             "Каждая строка ведёт на карточку факта: источник, дата, статус. Строку с пометкой «с оговоркой» цитируйте только вместе с оговоркой; "
+             "остальные можно цитировать как есть.")
 
 
 # facts that together say "raw files lie in a public repository": (what is in the repository, the repository is public)
 RAW_IN_REPO = (("hyperbolic-saccharomyces.asset-inventory-2026-11-20", "hyperbolic-saccharomyces.live-repo-2026-11-20"),)
+
+
+# facts that report a null, negative or contrary result of an ASRP study: shown in their own say_en / say_ru
+NULL_RESULTS = ("pub-dream-synchronisation.lucid-dreams-did-not-rise",
+                "hyperbolic-saccharomyces.s-sac-2", "hyperbolic-saccharomyces.morphometry-area", "pub-chrono-regulatory.yeast-numbers-and-negative",
+                "hyperbolic-blood-plasma.s-blp-3", "pub-chrono-regulatory.caveat-p-0.027-multiplicity",
+                "hyperbolic-agricultural.s-agr-3", "hyperbolic-agricultural.s-agr-2")
+
+
+def null_results(facts, ents, ru, out):
+    """The short list of null results in the evidence brief; a fact that is no longer cleared drops out."""
+    by_id = {x["id"]: x for _, x in _cleared(facts, ents, ("proven", "stated"))}
+    rows = [by_id[i] for i in NULL_RESULTS if i in by_id]
+    IDS["evidence"][ru].update(x["id"] for x in rows)
+    cav = " (с оговоркой)" if ru else " (caveat)"
+    return [f"- {esc(_say(x, ru))}{cav if x['external'] == 'caveat' else ''} <sub>{card(x, out / 'briefs', x['id'])}</sub>" for x in rows]
 
 
 def extra_views(ents, facts):
@@ -647,6 +676,10 @@ def extra_views(ents, facts):
                  "\n" + T("Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).",
                            "Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md)."),
                  f"\n## [{title}](../evidence-map.md)\n", T(f"Counts as of {_as_of(facts)}.", f"Числа на {_as_of(facts)}."), "", *summary,
+                 f"\n<a id=\"null-results\"></a>\n\n## {T('Null and negative results', 'Нулевые и отрицательные результаты')}\n",
+                 T("Chosen by hand, not a full list. Every study with its limits: [Research agenda](../../pages/research-agenda.md); refuted statements: [Fact-checker brief](factcheck.md).",
+                   "Отобраны вручную, список неполный. Все исследования с ограничениями: [Исследовательская повестка](../../../pages/research-agenda.ru.md); опровергнутые утверждения: [Справка для фактчекера](factcheck.md).") + "\n",
+                 *null_results(facts, ents, ru, out),
                  "\n## " + T("All directions", "Все направления"),
                  "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> replicated (an independent study repeated it and is recorded as its repeat in the evidence map). A rung is never derived from the wording of a fact. What was measured, and in how many units, is on the study cards: [Projects and studies](../../pages/projects/README.md). Refuted and open claims are listed apart. Outside literature (not ASRP work) and neurons without a direction are not rated.",
                            "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> повторено (независимое исследование повторило результат и записано как его повтор в карте доказательств). Ступень не выводится из формулировки факта. Что измеряли и на скольких единицах, сказано в карточках исследований: [Проекты и исследования](../../../pages/projects/README.ru.md). Опровергнутое и открытое вынесены отдельно. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются."),
@@ -659,7 +692,8 @@ def extra_views(ents, facts):
                 items = groups[g].get(k, [])
                 lines.append(f"\n### {T(*SEC_LAB[k])} ({len(items)})\n")
                 if k in ("documented", "claimed") and items:
-                    lines.append(T(f"{len(items)} fact{'' if len(items) == 1 else 's'}; the text of each is in the [newcomer brief](newcomer.md), under the same heading.", f"Фактов: {len(items)}; тексты — в [справке для новичка](newcomer.md), под тем же заголовком.") + "\n")
+                    at = "newcomer.md#" + re.sub(r"[^\w\- ]", "", group_name(g, ru).lower()).replace(" ", "-")  # GitHub's anchor of the same heading
+                    lines.append(T(f"{len(items)} fact{'' if len(items) == 1 else 's'}; the text of each is in the [newcomer brief]({at}), under the same heading.", f"Фактов: {len(items)}; тексты — в [справке для новичка]({at}), под тем же заголовком.") + "\n")
                 elif items:
                     _fact_block(lines, items, ru, T, out)
                 elif k == "replicated":
@@ -696,8 +730,9 @@ def extra_views(ents, facts):
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
                   if _say(x, ru) and CONTRA.search(f"{x.get('claim', '')} {x.get('say_en', '')}")]
         lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n",
-                 T("These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep corrections, open questions and caveats together. Lines starting with \"Claim:\" quote the record's claim field: do not reuse those lines in isolation.",
-                   "Записи с пометкой external ok («можно говорить наружу как есть») или caveat («только с оговоркой»). Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.")]
+                 T("**Found an error?** [How to report it](#how-to-report-an-error).", "**Нашли ошибку?** [Как сообщить](#как-сообщить-об-ошибке).") + "\n",
+                 T("Every line links to its fact card. A line marked (caveat) may be quoted only together with its caveat. Keep corrections, open questions and caveats together. Lines starting with \"Claim:\" show the statement being checked: do not quote them on their own.",
+                   "Каждая строка ведёт на карточку факта. Строку с пометкой «с оговоркой» цитируйте только вместе с оговоркой. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» показывают проверяемое утверждение: не приводите их отдельно.")]
         for k in ("refuted", "open"):
             lines.append(f"\n## {T(*SEC_LAB[k])} ({len(items[k])})\n")
             _fact_block(lines, items[k], ru, T, out, FMT.get(k))
