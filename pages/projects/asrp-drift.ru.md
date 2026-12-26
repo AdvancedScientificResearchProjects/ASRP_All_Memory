@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **ASRP.drift (PlayOne)**
 
-> Нейрон `asrp-drift` · вид `project` · публичных фактов: 1 (1 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/asrp-drift.ru.md)
+> Нейрон `asrp-drift` · вид `project` · публичных фактов: 2 (2 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/asrp-drift.ru.md)
 
 > См. также: [определение](../definitions.ru.md#asrpdrift-playone--asrp-drift)
 

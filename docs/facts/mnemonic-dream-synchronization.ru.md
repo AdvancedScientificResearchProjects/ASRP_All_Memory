@@ -1,6 +1,6 @@
 **[English](mnemonic-dream-synchronization.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Идеи](../../pages/ideas/README.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/ideas/mnemonic-dream-synchronization.ru.md) › **Карточка фактов**
 
 # Метод мнемонической синхронизации сновидений (Банченко) — факты
 

@@ -1,6 +1,6 @@
 **[English](asrp-drift.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Проекты](../../pages/projects/README.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/projects/asrp-drift.ru.md) › **Карточка фактов**
 
 # ASRP.drift (PlayOne) — нейроинтеграция — факты
 
@@ -20,5 +20,22 @@ Research Hub числит ASRP.drift запланированным, данны�
 <details><summary>Формулировка записи (на английском)</summary>
 
 The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
+
+</details>
+
+<a id="f-asrp-drift.ecosystem-map-intended-use"></a>
+<a id="asrp-drift.ecosystem-map-intended-use"></a>
+
+### `asrp-drift.ecosystem-map-intended-use`
+
+ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции. Это назначение продукта по карте. Формулировка исследовательского вопроса не документирована.
+
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 26 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L300
+- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented.
 
 </details>

@@ -11,7 +11,7 @@ visibility: public
 
 [Company](../company.md) · [Directions](../directions/README.md) · [Ideas](../ideas/README.md) · [Projects](../projects/README.md) · [Publications](../../publications/README.md) · [People](../people/README.md) · [Briefs and lists](../../views/catalog.md) · [Link map](../../docs/graph/README.md)
 
-[ASRP memory map](../../README.md) › [Research context](README.md) › **Research context**
+[ASRP memory map](../../README.md) › **Research context**
 
 <!-- /build_public:nav -->
 

@@ -1,6 +1,6 @@
 **[English](media-to-school-to-journal.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Потоки](../../pages/flows/README.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/flows/media-to-school-to-journal.ru.md) › **Карточка фактов**
 
 # Поток: медиа, школа и журнал — факты
 

@@ -27922,7 +27922,7 @@
    "say_ru": "Не для внешнего использования (статус: задокументировано): В статье на графиках приведены показатели ЭЭГ отдельных участников и значения по группам участников, без статистических проверок и без численности групп; эффективность метода она не устанавливает.",
    "short_id": "asrp:fact/pub-grivtsova-stress.no-group-statistics",
    "source": "sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10",
-   "source_check_complete": false,
+   "source_check_complete": true,
    "source_support": "partial",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf",
    "status": "proven",

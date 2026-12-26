@@ -181,7 +181,10 @@
     h += '<p>' + total + ' ' + t.facts + '</p><p>';
     ['proven', 'stated', 'open', 'refuted'].forEach(s => { h += '<span class="st">' + stGlyph(s) + n.facts[s] + ' ' + esc(t.st[s].split(' — ')[0]) + '</span>'; });
     h += '</p>';
-    if (n.home) h += '<p><a href="../../' + esc(n.home) + '">' + t.page + '</a></p>';
+    if (n.home) {
+      const home = lang === 'ru' ? n.home.replace(/\.md$/, '.ru.md') : n.home;
+      h += '<p><a href="../../' + esc(home) + '">' + t.page + '</a></p>';
+    }
     if (total > 0) {
       h += '<p><a href="../facts/' + esc(n.id) + (lang === 'ru' ? '.ru.md' : '.md') + '">' + t.cards + '</a></p>';
       h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';

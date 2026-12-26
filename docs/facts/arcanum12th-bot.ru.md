@@ -33,7 +33,7 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 
 Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 2023 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 2023 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Заменяет:** `arcanum12th-bot.media-chain@2023`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —

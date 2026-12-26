@@ -1,6 +1,6 @@
 **[English](banchenko-algorithm.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Проекты](../../pages/projects/README.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/projects/banchenko-dream-research.ru.md) › **Карточка фактов**
 
 # Алгоритм Банченко — факты
 

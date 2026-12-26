@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Аграрное исследование гиперболического поля**
 
-> Нейрон `hyperbolic-agricultural` · вид `project` · публичных фактов: 39 (16 задокументировано, 18 заявлено, 4 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-agricultural.ru.md)
+> Нейрон `hyperbolic-agricultural` · вид `project` · публичных фактов: 41 (18 задокументировано, 18 заявлено, 4 открыто, 1 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/hyperbolic-agricultural.ru.md)
 
 > См. также: [определение](../definitions.ru.md#сельскохозяйственное-исследование--hyperbolic-agricultural) · [хронология](../chronology.ru.md) (событий с датой: 4) · научный контекст: [Эксперименты с гиперболическим полем](../context/hyperbolic-field-bioeffects.ru.md), [Оценка изображений моделью компьютерного зрения в экспериментах ASRP](../context/llm-blind-image-scoring.ru.md)
 

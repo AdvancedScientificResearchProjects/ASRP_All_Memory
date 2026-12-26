@@ -13,7 +13,7 @@
 
 Текст школы 2020 года сравнивает чакры с портами компьютера.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 23 сентября 2020 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L117
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -30,7 +30,7 @@ The article says &quot;chakras are similar to computer ports, from power ports t
 
 Не для внешнего использования (статус: задокументировано): Текст 2020 года называет науку частным случаем магии, а гипотезу Гайи - «аксиомой» для магии; наружу эта рамка не используется.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 23 сентября 2020 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L75
 - **Заменяет:** `sixth-channel-tarot-spread-article-2020.magic-over-science@2026-11-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -86,7 +86,7 @@ Not for outside use (status: documented): In 2020 the article stated a price, in
 
 В статье школы 2020 года притяжение (6-й аркан) и полноценное взаимодействие (15-й аркан) описаны как две разные стадии.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L229
 - **Заменяет:** `sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel@2020-09-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -104,7 +104,7 @@ The article places the 6th Major Arcanum, which describes the 6th system channel
 
 В методе школы расклад 6-го аркана - для начал: нового знакомства или ещё не подписанной сделки; 15-й - для уже совершённых сделок и их прочности.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L248
 - **Заменяет:** `sixth-channel-tarot-spread-article-2020.spread-purpose@2020-09-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -122,7 +122,7 @@ The spread of the 6th Major Arcanum is &quot;intended for the exploration of new
 
 В статье школы Arcanum12th 2020 года расклад Таро по 6-му Великому Аркану строится по схеме карты VI колоды Райдера-Уэйта: карты слева описывают одну сторону отношений, карты справа — другую.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L268
 - **Заменяет:** `sixth-channel-tarot-spread-article-2020.spread-rule@2020-09-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -161,7 +161,7 @@ Not for outside use (status: stated): The article says attraction between people
 
 На карте школы у состояния сна своё место на Древе - в столбце будущего.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L221
 - **Заменяет:** `sixth-channel-tarot-spread-article-2020.tree-time-columns@2020-09-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -179,7 +179,7 @@ The article divides the Tree of Sephiroth into three columns by time: Hod, Gebur
 
 В 2020 году школа опубликовала описание одного расклада таро - расклада 6-го Старшего аркана: его назначение и то, как читать карты слева и справа; рисунка самого расклада на хабе нет.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 23 сентября 2020 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml#L8
 - **Заменяет:** `sixth-channel-tarot-spread-article-2020.what-it-is@2020-09-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —

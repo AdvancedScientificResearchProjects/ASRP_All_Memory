@@ -33,7 +33,7 @@ Planned: the channel inventory names Pinterest as in scope and not yet represent
 
 По карте экосистемы ASRP (статусы на второй квартал 2026 года), отдельные каналы TikTok и YouTube для ASRP.drift, ASRP.exchange, Kapusta.money, Body Food System и Inspira-X и канал TikTok для ASRP.fashion ещё не запущены; доски Pinterest, VK и отдельные публикации проектов на Medium запланированы.
 
-- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

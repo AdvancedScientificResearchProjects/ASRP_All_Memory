@@ -1,6 +1,6 @@
 **[English](ref-erlacher-stumbrys-2020-wbtb-mild.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Индукция осознанных снов: контекст опубликованных исследований](../../pages/context/lucid-dream-induction.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Индукция осознанных снов](../../pages/context/lucid-dream-induction.ru.md) › **Карточка фактов**
 
 # Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 — факты
 

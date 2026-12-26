@@ -31,7 +31,7 @@ The abstract reports a two-group, three-week randomised trial at one centre with
 
 В одном малом исследовании открытое плацебо улучшило самооценку симптомов СРК больше, чем отсутствие лечения (Kaptchuk и др., 2010); это не основание для обещаний здоровья.
 
-- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 20 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 20 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** Ted J. Kaptchuk; Elizabeth Friedlander; John M. Kelley; M. Norma Sanchez; Efi Kokkotou; Joyce P. Singer; Magda Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo
 - **Издатель:** Public Library of Science (PLoS)
 - **Архив:** не указан

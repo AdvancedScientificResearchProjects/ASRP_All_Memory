@@ -1,6 +1,6 @@
 **[English](ref-french-2001-crystal-power.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Кристалл DAAT и гипотеза связи кристалла с тканью: контекст опубликованных исследований](../../pages/context/crystals-daat.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Кристалл DAAT и гипотеза связи кристалла с тканью](../../pages/context/crystals-daat.ru.md) › **Карточка фактов**
 
 # French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 — факты
 

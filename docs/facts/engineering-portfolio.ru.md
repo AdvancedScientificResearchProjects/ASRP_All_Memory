@@ -13,7 +13,7 @@
 
 По описанию в портфолио самой ASRP, платформа ИИ-агентов из анонимизированного кейса собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
 
-- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 20 августа 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 20 августа 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** ASRP
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
@@ -44,6 +44,23 @@ By the portfolio description, the platform builds an agent configuration from a 
 <details><summary>Формулировка записи (на английском)</summary>
 
 ASRP&#x27;s portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last checked on 20 August 2026.
+
+</details>
+
+<a id="f-engineering-portfolio.ai-agent-platform-observability"></a>
+<a id="engineering-portfolio.ai-agent-platform-observability"></a>
+
+### `engineering-portfolio.ai-agent-platform-observability`
+
+В обезличенном описании платформы ИИ-агентов ASRP указывает журналы действий и аудита, пошаговую запись выполнения и документированный API.
+
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L89-L90
+- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+ASRP’s anonymised AI platform case describes activity and audit logs, step-by-step execution traces and a documented API.
 
 </details>
 
@@ -174,7 +191,7 @@ The telephony delivery included a self-testing framework for the voice agent, ba
 
 В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP.
 
-- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** ASRP
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
@@ -185,5 +202,22 @@ The telephony delivery included a self-testing framework for the voice agent, ba
 <details><summary>Формулировка записи (на английском)</summary>
 
 The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP&#x27;s own account and have not been independently verified. It is not the project list on asrp.tech (neuron portfolio), which shows 19 projects (as of 2026-12-25).
+
+</details>
+
+<a id="f-engineering-portfolio.voice-agent-testing"></a>
+<a id="engineering-portfolio.voice-agent-testing"></a>
+
+### `engineering-portfolio.voice-agent-testing`
+
+По словам ASRP, разбор тестовых прогонов голосового агента выявил ошибки распознавания цифр и разбора дат. Описанный тестовый фреймворк сохранял расшифровки, события и инструкции при прогонах напрямую через модель и через телефонию. Для обработки относительных дат команда добавила текущую дату и разобранные примеры, такие как «в следующую пятницу». Тесты маршрутизации проверяют, что при одновременном ответе двух операторов блокировку получает один, а при сбое дозвона запускается запасной маршрут.
+
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L214-L216
+- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged transcripts, events and instructions for runs both directly against the model and through telephony. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.
 
 </details>

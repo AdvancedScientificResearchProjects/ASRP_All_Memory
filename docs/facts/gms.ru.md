@@ -1,6 +1,6 @@
 **[English](gms.md) | Русский**
 
-[Карта памяти ASRP](../../README.ru.md) › [Проекты](../../pages/projects/README.ru.md) › [Концепции Global Mental System и Mental Object: контекст опубликованных исследований](../../pages/context/global-mind-mental-object.ru.md) › **Карточка фактов**
+[Карта памяти ASRP](../../README.ru.md) › [Страница нейрона](../../pages/projects/gms.ru.md) › [Концепции Global Mental System и Mental Object](../../pages/context/global-mind-mental-object.ru.md) › **Карточка фактов**
 
 # Global Mental System (GMS) — мета-кластер — факты
 
@@ -50,7 +50,7 @@ The Research Hub lists GMS as proposed and conceptual, not deployed, with no res
 
 GMS (Global Mental System) — проект ASRP; публичная карта экосистемы ASRP называет его фокусом синхронизацию когнитивных процессов.
 
-- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** не указан

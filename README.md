@@ -229,7 +229,7 @@ ASRP_All_Memory/
 ├── START.md, AGENTS.md       entry for agents; the contract
 ├── brain/                    neurons, facts, links, usage log (source of truth)
 │   └── vnext/                generated v-next copy of the facts with link verdicts from the journal vnext-edge-events.jsonl (ADR-0014); do not edit
-├── pages/                    for people: stories on directions, projects, people (EN)
+├── pages/                    for people: stories on directions, projects, people (EN and RU)
 ├── publications/             works with a DOI and patent applications (generated)
 ├── views/                    for people: lists and briefs; Russian in views/ru/
 ├── docs/                     fact cards, link map, study plans; figures and data for machines (generated)
