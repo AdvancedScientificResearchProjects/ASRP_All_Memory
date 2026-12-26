@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-Reported false positives exceed 95%. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.
+A later report of the study gives a false positive rate of 95% or more. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.
 
 ## Design, variables and controls
 
