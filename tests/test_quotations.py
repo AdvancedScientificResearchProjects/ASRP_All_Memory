@@ -190,15 +190,17 @@ class IsolatedQuotes(unittest.TestCase):
         import yaml
         doc = yaml.safe_load((ROOT / "brain/facts/inspira-x.yaml").read_text())
         fact = next(x for x in doc["facts"] if x["id"] == "inspira-x.k-2")
-        for ru, source, review in ((False, "own imprint", "reports no independent review"),
-                                   (True, "собственное издание", "не проходила независимого рецензирования")):
+        for ru, source, review, counts in (
+            (False, "own imprint", "reports no independent review", "3 supporting, 0 undermining"),
+            (True, "собственное издание", "не проходила независимого рецензирования",
+             "3 поддерживающих, 0 подрывающих"),
+        ):
             exported = build_public.export_say(fact, ru)
             cells = q.CELL_DIVIDER.split(claim_row(fact, "Inspira-X", ru))
             for quote in (exported, cells[2].strip(), cells[5].strip()):
                 self.assertTrue(quote.startswith(q.verdict(fact, ru)))
-                for expected in (source, "10.66082/asrp-2026-001", review):
+                for expected in (source, "10.66082/asrp-2026-001", review, "E1", counts):
                     self.assertIn(expected, quote)
-                self.assertNotIn("E1", quote)
                 self.assertNotIn("clinically validated", quote)
                 self.assertFalse(q.unsafe(quote))
         self.assertEqual(build_public.claim_text(fact), build_public.export_say(fact))
