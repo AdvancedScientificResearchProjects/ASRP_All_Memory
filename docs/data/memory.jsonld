@@ -16219,7 +16219,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/NOTICES.md#L22",
    "dateCreated": "2026-12-19",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/arcanum12th-documents.public-health-notice",
@@ -16375,7 +16375,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/breathing-practices.md#L11-L12",
    "dateCreated": "2026-12-21",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/arcanum12th-education.breathing-catalogue-safety",
@@ -16479,7 +16479,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/README.md#L94-L102",
    "dateCreated": "2026-12-21",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/arcanum12th-education.catalogue-technical-course-details",
@@ -28855,7 +28855,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L38-L41",
    "dateCreated": "2026-07-02",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/hyperbolic-agricultural.microscopy-07-02-limits",
@@ -29384,7 +29384,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: ok"
    ]
   },
@@ -29436,7 +29436,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: caveat"
    ]
   },
@@ -33795,7 +33795,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-documents"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/README.md#L36-L39",
    "dateCreated": "2026-12-19",
    "dateModified": "2026-12-26",
    "alternateName": "asrp:fact/media-documents.public-archive-inventory",
@@ -38276,7 +38276,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },

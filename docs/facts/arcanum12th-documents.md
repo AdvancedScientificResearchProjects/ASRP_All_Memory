@@ -579,7 +579,7 @@ Not for outside use (status: stated): The Covid memoir (2020-10) and the Totem l
 Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/NOTICES.md#L22
 - **Say (EN):** Nine texts carry the archive’s health warning. It cautions against replacing or delaying treatment or stopping prescribed medication. It lists risks including fainting, drowning, seizures and hypothermia, warns people with psychosis, bipolar disorder, trauma or sleep disorders against altered-state practices and says ASRP does not recommend these practices.
 - **Говорить (RU):** У девяти текстов есть предупреждение о здоровье. Оно предостерегает от замены или отсрочки лечения и отмены назначенных лекарств. Указаны риски обморока, утопления, судорог и переохлаждения. Людей с психозом, биполярным расстройством, травмой или расстройством сна предостерегают от практик изменения сознания. ASRP не рекомендует эти практики.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
