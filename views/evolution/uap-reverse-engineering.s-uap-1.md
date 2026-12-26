@@ -11,7 +11,7 @@
 
 The ECP session gave descriptive matches only: of 10 parameters, 7 exact, 2 partial, 1 miss. Blinding was broken for two percipients, and the first had seen the object. No chance baseline was given; the report rejects independent convergence.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-24 · Journal cutoff 2026-12-25
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-24 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports in part · outside use: allowed as worded · record: in use
 

@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-In one run, one AI model picked channel 19 in 11 of 19 photo sets. The other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction.
+In one run, one AI model picked channel 19 in 11 of 19 photo sets. In the blinded triplet runs, the other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. A batch run gave 15 of 30 (50%). The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction.
 
 ## Design, variables and controls
 

@@ -9,9 +9,9 @@
 
 Места, где память или её источники расходились на момент проверки, места, где один источник повторён как несколько, и вопросы, на которые пока нет свидетельства. Цитаты и номера строк в записях (`brain/…:N`) взяты из памяти на 21.12.2026; карточки фактов по ссылкам показывают текущую формулировку, она может отличаться. Показаны только публичные стороны; сторона, которая опирается на непубличные материалы, помечена как скрытая. Открытая запись не говорит, какая сторона права.
 
-Коды типов: F-F — расходятся два факта или источника; P-F — страница и факт; M-H — память и другой репозиторий ASRP; ST-W и `say`↔`claim` — статус или готовая фраза и полное утверждение; F-VER — две версии или даты; SRC — утверждение и его источник; ECHO — повторы одного источника; EN-RU — два языка. Важность: H — высокая, M — средняя, L — низкая. `resolved:A` или `resolved:B`: верна эта сторона; `resolved:A+B`: каждая верна в своей области или решает свою часть. `round-2 register, row N` — строка внутренней таблицы, открыть её нельзя. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).
+Коды типов: F-F — расходятся два факта или источника; P-F — страница и факт; M-H — память и другой репозиторий ASRP; ST-W и `say`↔`claim` — статус или готовая фраза и полное утверждение; F-VER — две версии или даты; SRC — утверждение и его источник; ECHO — повторы одного источника; EN-RU — два языка; «Инструкция» — указание внутри готовой фразы. Пометка после M-H: «новее» — в другом репозитории более новая версия; «вне памяти» — обе стороны вне памяти. Важность: H — высокая, M — средняя, L — низкая. `resolved:A` или `resolved:B`: верна эта сторона; `resolved:A+B`: каждая верна в своей области или решает свою часть. `round-2 register, row N` — строка внутренней таблицы, открыть её нельзя. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).
 
-Записей: 285 · открытых: 196 · решённых: 89
+Записей: 285 · открытых: 198 · решённых: 87
 
 | id | о чём | тип | важность | статус | вывод проверки |
 |---|---|---|---|---|---|
@@ -100,7 +100,7 @@
 | [`U15`](#u15) | [`asrp-tech.public-partner-count`](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count) | F-F, ST-W | M | open |  |
 | [`U16`](#u16) | [`tesla-business-program.accreditation`](../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation) | ECHO, ST-W | M | open |  |
 | [`U17`](#u17) | [`pub-dream-synchronisation.submit-accept-publish-2024`](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.submit-accept-publish-2024) | M-H, ECHO | M | resolved:B |  |
-| [`U18`](#u18) | [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468) | M-H | M | resolved:B |  |
+| [`U18`](#u18) | [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468) | M-H | M | open |  |
 | [`U19`](#u19) | [`press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld`](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld) | ST-W | M | open |  |
 | [`U20`](#u20) | [`youtube-asrptech.main-reach`](../../docs/facts/youtube-asrptech.md#youtube-asrptech.main-reach) | ECHO | M | resolved:A+B |  |
 | [`U21`](#u21) | [`public-claims.seven-person-sync-2024`](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024) | F-F | L | resolved:B |  |
@@ -167,7 +167,7 @@
 | [`R3-F0350`](#r3-f0350) | [Research_Hub:metadata.yaml#L551-L553](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L551-L553) | SRC | M | open | documented_disagreement |
 | [`R3-F0352`](#r3-f0352) | [`banchenko-dream-research.s-drm-2`](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2) | F-F | M | open | open_question |
 | [`R3-F0355`](#r3-f0355) | [`banchenko-dream-research.sync-viewing-dates-2023`](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023) | F-F | M | open | open_question |
-| [`R3-F0358`](#r3-f0358) | [`banchenko-tarot-copyright.registration`](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration) | F-F | M | resolved:A+B | open_question |
+| [`R3-F0358`](#r3-f0358) | [`banchenko-tarot-copyright.registration`](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration) | F-F | M | open | open_question |
 | [`R3-F0370`](#r3-f0370) | [Courses_Catalog:CHANGELOG.md#L21](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/CHANGELOG.md#L21) | F-F | M | open | open_question |
 | [`R3-F0376`](#r3-f0376) | [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L1) | SRC | M | open | open_question |
 | [`R3-F0380`](#r3-f0380) | [`crystals-chakras-article-2025.lai-2012-checked-against-primary`](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary) | ST-W | M | resolved:A | open_question |
@@ -301,7 +301,7 @@
 | [`R3-F2001`](#r3-f2001) | [`asrp-media.asrpart-what`](../../docs/facts/asrp-media.md#asrp-media.asrpart-what) | F-F | L | resolved:B | documented_disagreement |
 | [`R3-F2002`](#r3-f2002) | [`asrp-media.no-independent-coverage-2026-11-21`](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21) | F-F | M | resolved:A+B | documented_disagreement |
 
-## Решённые (89)
+## Решённые (87)
 
 ### P1
 
@@ -742,7 +742,7 @@
   - факты: [`asrp-media.coverage-gaps-2026-11-21`](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)
   - register-only: round-2 register, row 80 — Реестр даёт ID или описание поля без пути и диапазона строк.
 
-Решение: Готовая фраза ограничена поиском 21.11.2026: внешних публикаций не найдено.
+Решение: Готовая фраза ограничена поиском 21.11.2026: внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X и UAP не найдено.
 
 Основание: round-2 register, row 80 (reconstructed)
 
@@ -1031,28 +1031,6 @@
 Основание: round-2 register, row 168 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L475
 
 Отвечает: Библиограф ASRP.drift
-
-### U18
-
-тип `M-H` · важность M · статус `resolved:B`
-
-Происхождение: round-2 register, row 169
-
-Снимок: Публичные версии раунда 2 по SHA в источниках стороны
-
-- **A**: `sources/ecosystem-map/README.md:468` «2024, US Copyright · BFS»
-  - legacy-source: [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468)
-
-- **B**: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L106 — 2018-09-08
-  - legacy-source: [Patents_Hub:README.md#L106](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L106)
-
-Решение: Карта экосистемы исправлена: авторская регистрация Body Food System датирована 8 сентября 2018 года.
-
-Основание: round-2 register, row 169 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L475; https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/RESEARCH_AND_IP.md#L96
-
-Что нужно: Приложить запись U.S. Copyright Office по номеру TXu002116250.
-
-Отвечает: Редактор хронологии авторских прав
 
 ### U20
 
@@ -1356,25 +1334,6 @@
 Основание: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L51-L52; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-science.yaml#L58
 
 Отвечает: Редактор кратких формулировок
-
-### R3-F0358
-
-тип `F-F` · важность M · статус `resolved:A+B` · `open_question`
-
-Снимок: Память раунда 3 и снимки источников по указанным SHA.
-
-- **A**: Статья школы: свидетельство TXu 2-122-428 от 23.10.2018 на «A Short Course on Tarot Card Divination for Beginners».
-  - crosscheck: [Arcanum12th_Documents:index.md#L39](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39)
-
-- **B**: Факт: регистрация TXu002122428 от 23.10.2018 на текст курса таро для начинающих.
-  - факты: [`banchenko-tarot-copyright.registration`](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)
-  - question-origin: [All_Memory:banchenko-tarot-copyright.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-tarot-copyright.yaml#L4)
-
-Решение: Обе записи называют TXu 2-122-428 и дату 23.10.2018. Название курса дано в двух вариантах; официальное — из регистрационной записи, с её написанием «couse».
-
-Основание: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39; https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-tarot-copyright.yaml#L4
-
-Отвечает: Куратор сверки источников
 
 ### R3-F0380
 
@@ -2183,7 +2142,7 @@
 
 Отвечает: Редактор ссылок и атрибуции
 
-## Открытые (196)
+## Открытые (198)
 
 ### P2
 
@@ -3101,6 +3060,24 @@
 
 Отвечает: Куратор аккредитаций компании
 
+### U18
+
+тип `M-H` · важность M · статус `open`
+
+Происхождение: round-2 register, row 169
+
+Снимок: Публичные версии раунда 2 по SHA в источниках стороны
+
+- **A**: `sources/ecosystem-map/README.md:468` «2024, US Copyright · BFS»
+  - legacy-source: [Ecosystem_Marketing:README.md#L468](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/957c07f7fee2cbe750a99801e912f70eda151651/README.md#L468)
+
+- **B**: https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L106 — 2018-09-08
+  - legacy-source: [Patents_Hub:README.md#L106](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L106)
+
+Что нужно: Сверить TXu002116250 и дату 08.09.2018 по карточке реестра и исправить год в карте экосистемы.
+
+Отвечает: Редактор хронологии авторских прав
+
 ### U19
 
 тип `ST-W` · важность M · статус `open`
@@ -3413,7 +3390,7 @@
 - **A**: Строка 3 интервью — вопрос о «песочнице».
   - crosscheck: [ASRP.media_Documents:content.en.md#L3](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L3)
 
-- **B**: Строки 5–7 — ответ:  «песочница» — внутренний личный мир, куда человек попадает, осознав себя во сне.
+- **B**: Строки 5–7 — ответ: «песочница» — внутренний личный мир, куда человек попадает, осознав себя во сне.
   - crosscheck: [ASRP.media_Documents:content.en.md#L5-L7](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md#L5-L7)
   - не хватает: ['Нужна безопасная публичная формулировка этой стороны.', 'Ревью оставило область или интерпретацию неопределённой.']
 
@@ -3927,6 +3904,25 @@
   - не хватает: ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Ревью оставило область или интерпретацию неопределённой.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
 
 Что нужно: Сохранить обе формулировки с указанием страниц. Установить, обозначают ли 16 дней фактические дни просмотра внутри календарного интервала, могло бы датированное расписание или пояснение авторов. Нет подтверждённого публичного якоря для всей формулировки B.
+
+Отвечает: Куратор сверки источников
+
+### R3-F0358
+
+тип `F-F` · важность M · статус `open` · `open_question`
+
+Снимок: Память раунда 3 и снимки источников по указанным SHA.
+
+- **A**: Публичную формулировку этой стороны нужно уточнить по привязанному полю или документу.
+  - crosscheck: [Arcanum12th_Documents:index.md#L39](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39)
+  - не хватает: ['Нужна безопасная публичная формулировка этой стороны.']
+
+- **B**: Доступный указатель не устанавливает, что источник утверждает об этом свойстве.
+  - факты: [`banchenko-tarot-copyright.registration`](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)
+  - question-origin: [All_Memory:banchenko-tarot-copyright.yaml#L4](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/banchenko-tarot-copyright.yaml#L4)
+  - не хватает: ['Нет подтверждённого публичного якоря для всей формулировки B.', 'Нужен фрагмент с явным утверждением о том же свойстве и в той же области.', 'Часть проверенных указателей не удалось привязать к стороне и диапазону.']
+
+Что нужно: Для официального названия используйте поле регистрационной записи, сохраняя написание «couse». Номер и дата в обоих источниках совпадают. Нет подтверждённого публичного якоря для всей формулировки B.
 
 Отвечает: Куратор сверки источников
 

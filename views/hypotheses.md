@@ -233,7 +233,7 @@ Each entry recomputes or re-reads a published record. The rules were written aft
 **no outcome recorded yet · open in 0 releases**
 
 - Statement: Tested statement: an exact tail reproduces the reported p = 0.027. The recalculation below gives 0.024072.
-- Already known from the cited record: In one run, one AI model picked channel 19 in 11 of 19 photo sets. The other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction. ([recalculation](../docs/preregistration/arithmetic.tsv))
+- Already known from the cited record: In one run, one AI model picked channel 19 in 11 of 19 photo sets. In the blinded triplet runs, the other four models picked it in 23.6% to 44.4% of answers, against 33.3% by chance. A batch run gave 15 of 30 (50%). The upper tail is 0.024072. Label order was fixed. The article says the result does not survive multiplicity correction. ([recalculation](../docs/preregistration/arithmetic.tsv))
 - Came true: The public record confirms the count of 11 out of 19 and the reference of 1/3, and the exact upper tail of Bin(19, 1/3) from 11 through 19 lies in [0.0265, 0.0275).
 - Failed: The public record confirms the count and the reference, and that tail lies below 0.0265 or is 0.0275 or higher. This contradicts the exact-tail reconstruction only.
 - Undetermined: The public record does not allow the count of 11 out of 19 or the reference of 1/3 to be confirmed.

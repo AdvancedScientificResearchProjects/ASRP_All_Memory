@@ -11,7 +11,7 @@
 
 The reported +83% is a difference in image cell counts from two cycles only.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-24 · Journal cutoff 2026-12-25
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-24 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports · outside use: allowed as worded · record: in use
 

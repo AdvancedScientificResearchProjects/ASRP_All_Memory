@@ -9,7 +9,7 @@
 
 [Evidence history](../evolution.md) · [Research agenda](../../pages/research-agenda.md) · [Draft](../../docs/preregistration/plasma.md)
 
-Recorded through 2026-12-25 · Draft history only
+Recorded through 2026-12-26 · Draft history only
 
 Current draft · E0 · The hypothesis has been stated. No test result is recorded here.
 
@@ -21,6 +21,7 @@ The dates below track edits to the draft. No registration or test outcome follow
 | 2026-12-22 | Revised draft: the prediction is now marked as a tested statement and gives the recalculated value 0.024072 | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
 | 2026-12-24 | Revised draft: the prediction is unchanged | [`30808f8`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/30808f8f2cf40bcd53f5a0e0992f85dc97da0163/tools/research_agenda.json#L80) |
 | 2026-12-25 | Revised draft: the prediction is unchanged | [`10544c2`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/10544c210706b631ff51c5ff5d085807aa42fee7/tools/research_agenda.json#L80) |
+| 2026-12-26 | Revised draft: the prediction is unchanged | [`f6551b5`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/f6551b58763702e62e8019e1766c58c402c19a18/tools/research_agenda.json#L80) |
 
 ## History of cited statements
 

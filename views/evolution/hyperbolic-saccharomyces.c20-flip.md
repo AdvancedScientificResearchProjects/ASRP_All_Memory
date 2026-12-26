@@ -11,7 +11,7 @@
 
 One of three yeast cycles contradicts the result.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-25
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports · outside use: allowed as worded · record: in use
 

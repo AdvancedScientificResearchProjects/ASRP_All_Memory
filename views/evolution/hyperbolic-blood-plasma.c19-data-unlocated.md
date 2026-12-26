@@ -11,7 +11,7 @@
 
 The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
 
-Fact as of (`as_of`) 2026-11-20 · Source checked 2026-12-24 · Journal cutoff 2026-12-25
+Fact as of (`as_of`) 2026-11-20 · Source checked 2026-12-24 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports in part · outside use: only with the caveat of the [fact record](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated) · record: in use
 

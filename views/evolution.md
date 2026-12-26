@@ -7,7 +7,7 @@
 
 # Evidence history
 
-Each line is one recorded statement with a link to its history. After it stand two marks. First, the evidence level: E0, claimed only, no document shows data; E1, a document exists, but the data are not shown or not reproducible; E2, shown on data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication or documented external peer review. Then what the cited source does for the recorded wording. A source check does not establish the effect.
+Each line is one recorded statement with a link to its history. After it stand two marks. First, the evidence level: E0, claimed only, no document shows data; E1, a document exists, but the data are not shown or not reproducible; E2, shown on data with a reproducible analysis; E3, shown with a preregistration made before the data; E4, independent replication. Then what the cited source does for the recorded wording. A source check does not establish the effect.
 
 [Research project history](evolution/research-projects.md)
 

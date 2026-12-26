@@ -11,7 +11,7 @@
 
 Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
-Fact as of (`as_of`) 2026-04-11 · Source checked 2026-11-21 · Journal cutoff 2026-12-25
+Fact as of (`as_of`) 2026-04-11 · Source checked 2026-11-21 · Journal cutoff 2026-12-26
 
 Evidence level: E0 (claimed only, no document shows data) · source: not checked · outside use: only with the caveat of the [fact record](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026) · record: in use
 

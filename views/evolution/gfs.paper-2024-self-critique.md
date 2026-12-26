@@ -11,7 +11,7 @@
 
 The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.
 
-Fact as of (`as_of`) 2024-07-04 · Source checked 2026-11-20 · Journal cutoff 2026-12-25
+Fact as of (`as_of`) 2024-07-04 · Source checked 2026-11-20 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports in part · outside use: only with the caveat of the [fact record](../../docs/facts/gfs.md#gfs.paper-2024-self-critique) · record: in use
 
